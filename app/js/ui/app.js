@@ -18,7 +18,6 @@ import { renderSearch, renderAsk } from "./views/find.js";
 import { renderNotebook, renderFavorites, renderJournal, renderHistory } from "./views/notebook.js";
 import { renderSettings } from "./views/settings.js";
 import { renderAbout, renderCredits, renderNotFound, renderWithdrawn } from "./views/info.js";
-import { renderPrayer } from "./prayer.js";
 import { localDate } from "../store/db.js";
 import { nextMidnightLocal } from "./time.js";
 
@@ -66,7 +65,6 @@ const VIEWS = {
   glossary: () => renderGlossary(),
   search: (m) => renderSearch(m.query),
   ask: (m) => renderAsk(m.query),
-  prayer: () => renderPrayer(),
   notebook: () => renderNotebook(),
   favorites: (m) => renderFavorites(m.query),
   journal: (m) => renderJournal(m.query),
@@ -157,7 +155,7 @@ let registration = null;
 let coldStart = true;
 
 function calmMoment() {
-  const busy = (audio.player && audio.player.state !== "idle") || current.view === "prayer" ||
+  const busy = (audio.player && audio.player.state !== "idle") ||
     (document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName)) || document.querySelector("dialog[open], .calm");
   return !busy && ["today", "explore", "notebook", "settings", "about", "credits"].includes(current.view);
 }

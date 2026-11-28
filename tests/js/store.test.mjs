@@ -133,8 +133,8 @@ test("settings validate values and use the neptic-fathers: prefix", () => {
   assert.equal(st.getItem("neptic-fathers:theme"), '"sepia"');
   assert.throws(() => settings.set("textSize", 130), RangeError);
   assert.throws(() => settings.set("nope", 1));
-  st.setItem("neptic-fathers:breathSeconds", "not json");
-  assert.equal(settings.get("breathSeconds"), 6);
+  st.setItem("neptic-fathers:textSize", "not json");
+  assert.equal(settings.get("textSize"), 100);
   assert.ok(settings.ownKeys().every((k) => k.startsWith("neptic-fathers:")));
 });
 

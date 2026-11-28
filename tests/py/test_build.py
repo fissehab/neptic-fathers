@@ -48,6 +48,17 @@ def test_every_route_exists(site):
     assert not (out / "templates").exists()
 
 
+def test_prayer_mode_is_gone(site):
+    # DESIGN Addendum C: no /prayer/ shell, no Prayer tab in any shell, nothing about it in the worker.
+    out, _ = site
+    assert not (out / "prayer").exists()
+    assert "prayer/" not in (out / "sw.js").read_text()
+    for page in (out / "index.html", out / "404.html", out / "explore" / "index.html"):
+        html = page.read_text()
+        assert 'data-tab="prayer"' not in html and 'href="prayer/"' not in html, page
+        assert html.count('class="tab"') == 4, page
+
+
 def test_share_pages_have_complete_og_tags(site):
     out, _ = site
     for p in ["d/humility-01", "s/fx-desert-alpha-001"]:
@@ -109,7 +120,7 @@ def test_web_manifest(site):
     m = json.loads((out / "manifest.webmanifest").read_text())
     assert m["id"] == "/neptic-fathers/" and m["start_url"] == "./" and m["scope"] == "./"
     assert m["display"] == "standalone" and m["name"] == "The Neptic Fathers" and m["short_name"] == "Neptic Fathers"
-    assert [s["url"] for s in m["shortcuts"]] == ["./today/", "./prayer/", "./journal/"]
+    assert [s["url"] for s in m["shortcuts"]] == ["./today/", "./journal/"]
     for i in m["icons"]:
         if (out / "icons").exists():
             assert (out / i["src"]).exists()

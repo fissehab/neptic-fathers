@@ -16,7 +16,6 @@
     { "name": "path", "path": "/path/:id/", "view": "path", "tab": "explore", "enumerate": "paths" },
 
     { "name": "ask", "path": "/ask/", "view": "ask", "tab": "ask", "title": "Ask the Fathers", "query": ["q"] },
-    { "name": "prayer", "path": "/prayer/", "view": "prayer", "tab": "prayer", "title": "The Jesus Prayer" },
     { "name": "notebook", "path": "/notebook/", "view": "notebook", "tab": "notebook", "title": "Notebook" },
 
     { "name": "favorites", "path": "/favorites/", "view": "favorites", "tab": "notebook", "title": "Favorites" },
@@ -33,7 +32,6 @@
   "fallback": { "file": "404.html", "view": "notfound", "title": "This page isn't here" },
   "shortcuts": [
     { "name": "Today", "url": "./today/" },
-    { "name": "Prayer", "url": "./prayer/" },
     { "name": "Journal", "url": "./journal/" }
   ]
 }

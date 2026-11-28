@@ -19,7 +19,7 @@ test("every route path ends in / and names a view", () => {
 test("DESIGN §2.1 routes are all present", () => {
   const paths = new Set(doc.routes.map((x) => x.path));
   for (const p of ["/", "/today/", "/d/:id/", "/s/:id/", "/theme/:id/", "/saint/:id/", "/work/:id/", "/scripture/:book/",
-    "/path/:id/", "/explore/", "/ask/", "/prayer/", "/notebook/", "/favorites/", "/journal/", "/history/", "/glossary/",
+    "/path/:id/", "/explore/", "/ask/", "/notebook/", "/favorites/", "/journal/", "/history/", "/glossary/",
     "/lives/", "/paths/", "/search/", "/settings/", "/about/", "/credits/"]) {
     assert.ok(paths.has(p), p);
   }
@@ -47,6 +47,14 @@ test("unknown paths fall back to the 404 view", () => {
   assert.equal(r.match("/neptic-fathers/d/a/b/").view, "notfound");
 });
 
+test("the Jesus Prayer mode is gone: /prayer/ is not a route and falls back to the 404 view", () => {
+  assert.ok(!doc.routes.some((x) => x.path === "/prayer/" || x.view === "prayer" || x.tab === "prayer"));
+  assert.ok(!doc.shortcuts.some((s) => /prayer/.test(s.url)));
+  assert.equal(r.match("/neptic-fathers/prayer/").view, "notfound");
+  const tabs = [...new Set(doc.routes.map((x) => x.tab).filter(Boolean))];
+  assert.deepEqual(tabs, ["today", "explore", "ask", "notebook"]);
+});
+
 test("href builds base-relative URLs and round-trips", () => {
   assert.equal(r.href("day", { id: "humility-07" }), "d/humility-07/");
   assert.equal(r.href("today"), "./");
@@ -65,5 +73,5 @@ test("the share alias is not shareable and carries noindex; shortcuts match DESI
   const alias = doc.routes.find((x) => x.name === "today-alias");
   assert.equal(alias.noindex, true);
   assert.equal(alias.shareable, false);
-  assert.deepEqual(doc.shortcuts.map((s) => s.url), ["./today/", "./prayer/", "./journal/"]);
+  assert.deepEqual(doc.shortcuts.map((s) => s.url), ["./today/", "./journal/"]);
 });

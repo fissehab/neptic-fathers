@@ -117,7 +117,7 @@ Install before you start a journal: Safari can clear data kept by websites that 
 2. Tap **Install app** when it is offered, or open the browser menu (⋮) and tap **Install app** or **Add to Home screen**.
 3. Open **Neptic Fathers** from the home screen or app drawer.
 
-Long-press the icon for the shortcuts **Today**, **Prayer** and **Journal**.
+Long-press the icon for the shortcuts **Today** and **Journal**.
 
 ### Desktop (Windows, macOS, Linux)
 
@@ -147,10 +147,6 @@ Browse by **Themes** (with the passions and their remedies), **Saints**, **Works
 ### Ask
 
 Type a struggle or a topic ("anger", "can't pray", "pride") or tap a suggestion. Up to three days come first, then up to six sayings, never more than two from one Father. "Matched:" shows which themes your words found. These are passages from the Fathers, not advice; the app does not replace a spiritual father or confession.
-
-### Prayer
-
-The Jesus Prayer, always on a dark screen, with an optional breath guide (4 to 10 seconds each way) and an optional prayer rope of 33, 50 or 100 knots that vibrates softly at each knot where the device can. The screen stays awake while it is open. Nothing is counted or saved. "The Fathers on the prayer" collects verified sayings about it.
 
 ### Notebook
 

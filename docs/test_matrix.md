@@ -28,7 +28,7 @@ Automated coverage, for reference:
 | 1.2 | The icon is the flame over the open book on oxblood, unclipped (maskable on Android) | | | | | | | |
 | 1.3 | Opens standalone, with no browser bar; the status bar colour fits the theme | | | | | | | |
 | 1.4 | The first launch shows "Preparing for offline reading…", then "Ready to read offline" | | | | | | | |
-| 1.5 | Long-press shortcuts: Today, Prayer, Journal (Android, desktop) | – | – | | | | | |
+| 1.5 | Long-press shortcuts: Today, Journal (Android, desktop) | – | – | | | | | |
 | 1.6 | Opening a shared `/d/<id>/` link in the installed app shows that day; Back reaches Today | | | | | | | |
 
 ## 2. Offline
@@ -87,11 +87,10 @@ Run every share page that `deploy.sh` lists as changed.
 | 6.5 | Calm reading: larger text, section jumps I, II, III and Meditation; Esc closes | | | | | |
 | 6.6 | VoiceOver / TalkBack: role labels read inside the headings ("Saying 1 of 3, the teaching") | | | | | |
 
-## 7. Reminder, data and prayer
+## 7. Reminder and data
 
 | # | Check | IP | AND (installed) | WIN (installed Edge) |
 |---|---|---|---|---|
 | 7.1 | Morning reminder: the iPhone shows the plain "not available" note with no toggle | | – | – |
 | 7.2 | Reminder on: permission asked only from the tap; a notification arrives after the chosen time on a day the app was not opened; tapping it opens Today | – | | |
 | 7.3 | Export, then Erase all, then Import: journal, favorites and paths come back; nothing outside `neptic-fathers` was touched | | | |
-| 7.4 | Prayer: always dark; breath guide; rope counter vibrates where supported; the screen stays awake | | | |

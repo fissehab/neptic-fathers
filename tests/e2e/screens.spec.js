@@ -10,7 +10,7 @@ const ROUTES = [
   ["theme/humility/", "Humility"], ["saint/gamma-elder/", "St Gamma the Elder"], ["work/fixture-arena/", "The Fixture Arena"],
   ["scripture/psalms/", "Psalms"], ["paths/", "Reading paths"], ["path/seven-days-humility/", "Seven Days on Humility"],
   ["lives/", "Lives of the Fathers"], ["glossary/", "Glossary"], ["search/?q=fixture", "Search"], ["ask/?q=anger", "Ask the Fathers"],
-  ["prayer/", "The Jesus Prayer"], ["notebook/", "Notebook"], ["favorites/", "Favorites"], ["journal/", "Journal"],
+  ["notebook/", "Notebook"], ["favorites/", "Favorites"], ["journal/", "Journal"],
   ["history/", "History"], ["settings/", "Settings"], ["about/", "About"], ["credits/", "Credits"], ["no-such-page/", "This page isn't here"],
 ];
 
@@ -51,13 +51,33 @@ test("in-app navigation uses real URLs and the tab state follows", async ({ page
   await expect(page).toHaveURL(/\/explore\/$/);
 });
 
+test("four tabs in the bar and the rail: Today, Explore, Ask, Notebook", async ({ page }) => {
+  for (const width of [390, 800, 1200]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto("");
+    await ready(page);
+    await expect(page.locator(".tabs .tab")).toHaveText(["Today", "Explore", "Ask", "Notebook"]);
+    await expect(page.locator('.tab[data-tab="today"]')).toHaveAttribute("aria-current", "page");
+    await expect(page.locator('.tab[aria-current="page"]')).toHaveCount(1);
+  }
+});
+
+test("the removed /prayer/ URL falls back to the 404 page", async ({ page }) => {
+  const errors = watchErrors(page);
+  await page.goto("prayer/");
+  await ready(page);
+  await expect(page.locator("main h1")).toHaveText("This page isn't here");
+  await expect(page.locator('.tab[aria-current="page"]')).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
 test("withdrawn and unknown IDs never show content", async ({ page }) => {
   await page.goto("d/humility-99/");
   await expect(page.locator("main h1")).toHaveText("This page isn't here");
 });
 
 test("no streaks, points, badges or 'missed' messages anywhere", async ({ page }) => {
-  for (const p of ["", "notebook/", "history/", "journal/", "prayer/", "settings/"]) {
+  for (const p of ["", "notebook/", "history/", "journal/", "settings/"]) {
     await page.goto(p);
     await ready(page);
     const text = (await page.locator("main").innerText()).toLowerCase();
@@ -66,7 +86,7 @@ test("no streaks, points, badges or 'missed' messages anywhere", async ({ page }
 });
 
 const AXE_SCREENS = ["", "d/humility-01/", "s/fixture-abba-001/", "explore/", "theme/humility/", "saint/abba-alpha/", "work/fixture-arena/",
-  "scripture/psalms/", "paths/", "path/seven-days-humility/", "lives/", "glossary/", "search/?q=fixture", "ask/?q=anger", "prayer/",
+  "scripture/psalms/", "paths/", "path/seven-days-humility/", "lives/", "glossary/", "search/?q=fixture", "ask/?q=anger",
   "notebook/", "journal/", "history/", "settings/", "about/", "credits/", "no-such-page/"];
 
 for (const theme of ["light", "sepia", "dark"]) {

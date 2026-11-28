@@ -84,7 +84,7 @@ def test_install_criteria(site, browser):
     assert man["display"] == "standalone" and man["start_url"] == "./" and man["scope"] == "./"
     assert {i["sizes"] for i in man["icons"]} >= {"192x192", "512x512"}
     assert any(i.get("purpose") == "maskable" for i in man["icons"])
-    assert [s["url"] for s in man["shortcuts"]] == ["./today/", "./prayer/", "./journal/"]
+    assert [s["url"] for s in man["shortcuts"]] == ["./today/", "./journal/"]
     for name in ("apple-touch-icon", "theme-color", "apple-mobile-web-app-capable", "mobile-web-app-capable"):
         assert page.locator(f'[rel="{name}"], meta[name="{name}"]').count() >= 1, name
     wait_controlled(page)
@@ -135,6 +135,18 @@ def test_not_found_page(site, browser):
     resp = page.goto(site["base"] + "no-such-page/")
     assert resp.status == 404
     assert "neptic-fathers" in page.content()
+    ctx.close()
+
+
+def test_removed_prayer_url_falls_back_to_404(site, browser):
+    # The Jesus Prayer mode was removed (DESIGN Addendum C): an old /prayer/ URL gets the 404 page.
+    ctx = browser.new_context()
+    page = ctx.new_page()
+    resp = page.goto(site["base"] + "prayer/")
+    assert resp.status == 404
+    page.locator("main h1").first.wait_for(timeout=15000)
+    assert page.locator("main h1").first.inner_text() == "This page isn't here"
+    assert page.locator('.tab[data-tab="prayer"]').count() == 0
     ctx.close()
 
 

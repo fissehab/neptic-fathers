@@ -6,8 +6,6 @@
 //   textSize       87.5 | 100 | 112.5 | 125 | 150
 // Voice, speed and the default Listen mode belong to the audio module
 // (app/js/audio/voices.js, keys "neptic-fathers:audio.*"); Settings calls it.
-//   prayerVibrate  boolean     prayerWake  boolean
-//   breathSeconds  4 .. 10     ropeKnots   33 | 50 | 100
 //   reminder       {enabled, time: "HH:MM"}
 //   themeOverride  {theme, until}  a manual choice from calm mode, held until
 //                  the next evening boundary
@@ -24,10 +22,6 @@ export const DEFAULTS = Object.freeze({
   theme: "auto",
   eveningTheme: "sepia",
   textSize: 100,
-  prayerVibrate: true,
-  prayerWake: true,
-  breathSeconds: 6,
-  ropeKnots: 33,
   reminder: Object.freeze({ enabled: false, time: "07:00" }),
   themeOverride: null,
 });
@@ -36,10 +30,6 @@ const VALID = {
   theme: (v) => THEMES.includes(v),
   eveningTheme: (v) => ["sepia", "dark", "off"].includes(v),
   textSize: (v) => TEXT_SIZES.includes(v),
-  prayerVibrate: (v) => typeof v === "boolean",
-  prayerWake: (v) => typeof v === "boolean",
-  breathSeconds: (v) => Number.isInteger(v) && v >= 4 && v <= 10,
-  ropeKnots: (v) => [33, 50, 100].includes(v),
   reminder: (v) => v && typeof v.enabled === "boolean" && /^([01]\d|2[0-3]):[0-5]\d$/.test(v.time),
   themeOverride: (v) => v === null || (v && ["light", "sepia", "dark"].includes(v.theme) && typeof v.until === "number"),
 };

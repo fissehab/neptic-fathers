@@ -1,7 +1,6 @@
 /* The Neptic Fathers: colour, type and spacing tokens (DESIGN §2.4).
-   Paper by day, true sepia for the evening, a deep warm dark (never pure
-   black) and a deeper night for Prayer mode. The Fathers' words sit on a
-   bright "leaf"; "For Meditation" on a deeper tinted panel. Oxblood is the
+   Paper by day, true sepia for the evening and a deep warm dark (never pure
+   black). The Fathers' words sit on a bright "leaf"; "For Meditation" on a deeper tinted panel. Oxblood is the
    one liturgical accent (the saying rule and the saint line), gilt the
    ornament. Body text is at least 7:1, every text pair at least 4.5:1 and
    UI boundaries at least 3:1 (asserted in tests/js/tokens.test.mjs). */
@@ -67,7 +66,7 @@
   --leaf-shadow: 0 1px 0 rgba(108, 79, 13, .06), 0 6px 18px -10px rgba(108, 79, 13, .22);
   color-scheme: light;
 }
-:root[data-theme="dark"], .prayer-mode {
+:root[data-theme="dark"] {
   --bg: #1B1714;             /* deep warm dark */
   --surface: #24201B;
   --leaf: #26201A;
@@ -88,16 +87,6 @@
   --shadow: 0 1px 2px rgba(0, 0, 0, .35), 0 10px 30px rgba(0, 0, 0, .32);
   --leaf-shadow: 0 1px 0 rgba(0, 0, 0, .2);
   color-scheme: dark;
-}
-/* Prayer mode: the same dark palette on a deeper night. */
-body .prayer-mode {
-  --bg: #14110E;
-  --surface: #1C1814;
-  --leaf: #1E1914;
-  --panel: #262019;
-  --rule: #352D25;
-  --control: #7D6F5F;
-  --accent-soft: #3A2224;
 }
 /* Without JavaScript (a pre-rendered share page), follow the system. */
 @media (prefers-color-scheme: dark) {

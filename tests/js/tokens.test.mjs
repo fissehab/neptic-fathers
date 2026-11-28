@@ -1,5 +1,5 @@
-// Colour tokens meet WCAG 2.2 (DESIGN §2.4) in Light, Sepia, Dark and the
-// Prayer-mode night: body text (ink, ink-2) at least 7:1 (AAA) on every
+// Colour tokens meet WCAG 2.2 (DESIGN §2.4) in Light, Sepia and Dark:
+// body text (ink, ink-2) at least 7:1 (AAA) on every
 // reading surface, every other text pair at least 4.5:1 (AA), UI boundaries
 // at least 3:1. Also: no pure black or white backgrounds, no pure black ink,
 // and the Fathers' leaf and the meditation panel are visibly distinct.
@@ -20,12 +20,10 @@ const lum = (hex) => {
 };
 const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
 
-const dark = block(':root[data-theme="dark"], .prayer-mode');
 const themes = {
   light: block(":root"),
   sepia: block(':root[data-theme="sepia"]'),
-  dark,
-  prayer: { ...dark, ...block("body .prayer-mode") },
+  dark: block(':root[data-theme="dark"]'),
 };
 
 // The ratios this palette was designed to (rounded down); a regression below
@@ -34,7 +32,6 @@ const DESIGNED = {
   light: { "ink/bg": 14.2, "ink/leaf": 15.2, "ink/panel": 12.5, "ink-2/bg": 10.0, "muted/bg": 5.9, "accent/bg": 8.2, "gilt/bg": 5.9, "gilt/panel": 5.3 },
   sepia: { "ink/bg": 11.8, "ink/leaf": 12.8, "ink/panel": 10.2, "ink-2/bg": 8.7, "muted/bg": 6.2, "accent/bg": 7.8, "gilt/bg": 6.2, "gilt/panel": 5.3 },
   dark: { "ink/bg": 13.8, "ink/leaf": 12.5, "ink/panel": 11.0, "ink-2/bg": 10.5, "muted/bg": 7.1, "accent/bg": 8.5, "gilt/bg": 9.0, "gilt/panel": 7.2 },
-  prayer: { "ink/bg": 14.6, "ink-2/bg": 11.1, "muted/bg": 7.5, "accent/bg": 9.0, "gilt/bg": 9.6 },
 };
 
 const SURFACES = ["bg", "surface", "leaf", "panel"];
@@ -77,8 +74,3 @@ for (const [name, t] of Object.entries(themes)) {
     assert.notEqual(t.leaf, t.bg, "the leaf differs from the page");
   });
 }
-
-test("prayer mode keeps its deep night background", () => {
-  assert.equal(themes.prayer.bg.toUpperCase(), "#14110E");
-  assert.ok(lum(themes.dark.bg) > lum(themes.prayer.bg), "the dark theme is lighter than the prayer night");
-});

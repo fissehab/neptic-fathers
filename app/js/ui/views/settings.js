@@ -1,13 +1,11 @@
 // Settings (DESIGN §2.3): theme, evening theme, text size; voice, speed and
-// default Listen mode through the audio module; prayer toggles where the
-// device supports them; the morning reminder (DESIGN §5.12); export, import,
-// Erase all; version.
+// default Listen mode through the audio module; the morning reminder
+// (DESIGN §5.12); export, import, Erase all; version.
 
 import { h, toast, confirmSheet, downloadBlob } from "../dom.js";
 import { ctx, href, pageTitle } from "../blocks.js";
 import { audio } from "../services.js";
 import { reminderSupport, setReminder } from "../reminder.js";
-import { supports as prayerSupports } from "../prayer.js";
 import * as settings from "../../store/settings.js";
 import * as backup from "../../store/backup.js";
 
@@ -62,17 +60,6 @@ export function renderSettings() {
     listen.append(h("p", { class: "note" }, "Listening isn't available in this browser."));
   }
   el.append(listen);
-
-  // ---- prayer (only where supported)
-  const prayer = h("fieldset", null, h("legend", null, "Jesus Prayer mode"));
-  const toggle = (key, label) => {
-    const input = h("input", { type: "checkbox", checked: settings.get(key) });
-    input.addEventListener("change", () => settings.set(key, input.checked));
-    return h("label", { class: "switch" }, input, label);
-  };
-  if (prayerSupports.vibrate()) prayer.append(toggle("prayerVibrate", "Vibrate softly at each knot"));
-  if (prayerSupports.wakeLock()) prayer.append(toggle("prayerWake", "Keep the screen awake while praying"));
-  if (prayer.children.length > 1) el.append(prayer);
 
   // ---- reminder
   el.append(reminderControls());

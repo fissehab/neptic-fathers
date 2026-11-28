@@ -70,7 +70,7 @@ i[lang="el-Latn"], .greek { font-style: italic; }
 
 .tabs {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
-  display: grid; grid-template-columns: repeat(5, 1fr);
+  display: grid; grid-template-columns: repeat(4, 1fr);
   background: var(--surface); border-top: 1px solid var(--rule);
   padding-bottom: env(safe-area-inset-bottom);
 }
@@ -81,7 +81,7 @@ i[lang="el-Latn"], .greek { font-style: italic; }
   transition: color .18s var(--ease), background-color .18s var(--ease);
 }
 .tab[aria-current="page"]::before {
-  content: ""; position: absolute; top: 0; left: 32%; right: 32%; height: 2px; border-radius: 0 0 2px 2px; background: var(--accent);
+  content: ""; position: absolute; top: 0; left: 36%; right: 36%; height: 2px; border-radius: 0 0 2px 2px; background: var(--accent);
 }
 .tab svg { width: 22px; height: 22px; }
 .tab[aria-current="page"] { color: var(--accent); font-weight: 700; }
@@ -466,49 +466,6 @@ dialog::backdrop { background: rgba(27, 20, 14, .42); -webkit-backdrop-filter: b
 .calm-bar .sep { width: 1px; background: var(--rule); margin: 6px 2px; }
 .calm h1, .calm h2 { scroll-margin-top: 2rem; }
 
-/* ------------------------------------------------------------ prayer mode */
-
-.prayer-mode {
-  position: relative; min-height: calc(100vh - 140px); background: var(--bg); color: var(--ink);
-  margin: -20px -16px 0; padding: 32px 20px 48px; text-align: center;
-}
-body.in-prayer { background: #14110E; }
-body.in-prayer .topbar, body.in-prayer .tabs { background: #14110E; border-color: #352D25; -webkit-backdrop-filter: none; backdrop-filter: none; }
-body.in-prayer .tab, body.in-prayer .brand, body.in-prayer .icon-btn { color: #AFA391; }
-body.in-prayer .brand { color: #EAE2D4; }
-body.in-prayer .tab[aria-current="page"] { color: #E5A49B; background: transparent; }
-body.in-prayer .tab[aria-current="page"]::before { background: #E5A49B; }
-body.in-prayer .icon-btn:hover { background: #3A2224; color: #EAE2D4; }
-@media (min-width: 720px) { .prayer-mode { margin: -40px -32px 0; } }
-@media (max-width: 359px) { .prayer-mode { margin: -20px -12px 0; padding-left: 16px; padding-right: 16px; } }
-.prayer-text { font: 400 clamp(1.65rem, 6.4vw, 2.5rem)/1.45 var(--font-saying); margin: 32px auto 36px; max-width: 26rem; color: var(--ink); text-wrap: balance; }
-.prayer-text::after { content: ""; display: block; width: 44px; height: 1px; margin: 28px auto 0; background: var(--gilt); opacity: .7; }
-.prayer-text span { display: block; }
-.prayer-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 0 24px; }
-.breath { display: flex; flex-direction: column; align-items: center; gap: 14px; margin: 12px 0 28px; }
-.breath-circle {
-  width: 140px; height: 140px; border-radius: 50%; border: 1.5px solid var(--gilt);
-  background: radial-gradient(circle, color-mix(in srgb, var(--gilt) 22%, transparent) 0%, transparent 70%);
-  transform: scale(.72); transition-property: transform; transition-timing-function: ease-in-out; transition-duration: var(--breath, 6s);
-}
-.breath-circle.in { transform: scale(1); }
-.breath-phase { font: 500 1rem/1.4 var(--font-ui); color: var(--ink-2); min-height: 1.4em; }
-.rope { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: 8px 0 28px; }
-.rope-svg { width: 220px; height: 220px; }
-.rope-svg circle { fill: var(--rule); }
-.rope-svg circle.done { fill: var(--gilt); }
-.rope-svg circle.current { fill: var(--accent); }
-.rope-tap { min-width: 180px; min-height: 64px; font-size: 1rem; }
-.prayer-teaching { text-align: left; max-width: var(--measure); margin: 32px auto 0; }
-.prayer-teaching summary { list-style: none; min-height: var(--tap); display: flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer;
-  font: 600 var(--fs-label)/1.4 var(--font-ui); letter-spacing: .16em; text-transform: uppercase; color: var(--gilt);
-  border-top: 1px solid var(--rule); padding-top: 20px; }
-.prayer-teaching summary::-webkit-details-marker { display: none; }
-.prayer-teaching summary::after { content: "›"; font: 400 1.25rem/1 var(--font-ui); letter-spacing: 0; transition: transform .2s var(--ease); }
-.prayer-teaching[open] summary::after { transform: rotate(90deg); }
-.prayer-howto { text-align: left; max-width: 30rem; margin: 0 auto; color: var(--ink-2); font-size: 1rem; }
-.prayer-howto p:first-child { font: italic 400 1.0625rem/1.65 var(--font-body); color: var(--ink); }
-
 /* ------------------------------------------------------------ pre-rendered share pages (tools/og_images.py) */
 
 .nf-main { max-width: calc(var(--measure) + 32px); }
@@ -542,13 +499,12 @@ body.in-prayer .icon-btn:hover { background: #3A2224; color: #EAE2D4; }
 @keyframes nf-pop { from { opacity: 0; transform: scale(.98); } to { opacity: 1; transform: none; } }
 @keyframes nf-sheet { from { transform: translateY(24px); opacity: .4; } to { transform: none; opacity: 1; } }
 @keyframes nf-settle { from { transform: translateY(8px); } to { transform: none; } }
-main > article, main > section, main > div:not(.prayer-mode) { animation: nf-settle .32s var(--ease) both; }
+main > article, main > section, main > div { animation: nf-settle .32s var(--ease) both; }
 .toast { transform: translateX(-50%) translateY(6px); }
 .toast.show { transform: translateX(-50%); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
-  .breath-circle { transform: none !important; }
 }
 @media print {
   .topbar, .tabs, #dock, .day-actions, .saying-actions, .journal, .toast { display: none !important; }

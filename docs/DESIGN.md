@@ -24,7 +24,7 @@
   - one practical question.
   - A day is 500–700 words: about 4½–6 minutes of listening, plus reflection.
 - **Sources:** every saying is verified word for word against the owner's books in `source_books/` (17 usable books) and cited with saint, work, reference, translation and page. Scripture in the commentary is verified against Brenton (LXX) and the KJV.
-- **Further reading:** browse by theme, saint, work and Scripture; search; Ask the Fathers; favorites of days or single sayings; history; journal; reading paths; glossary; lives; Jesus Prayer mode; calm reading; Listen; sharing with day and saying pages; quote cards and a theme card; a background Coptic calendar (feasts, seasons, Pascha); an optional morning reminder.
+- **Further reading:** browse by theme, saint, work and Scripture; search; Ask the Fathers; favorites of days or single sayings; history; journal; reading paths; glossary; lives; calm reading; Listen; sharing with day and saying pages; quote cards and a theme card; a background Coptic calendar (feasts, seasons, Pascha); an optional morning reminder.
 - **Hosting:** `https://fissehab.github.io/neptic-fathers/`, repo `fissehab/neptic-fathers`, served from `gh-pages`. It installs exactly like LexiMaster.
 - **Principles:**
   - The Fathers' words are never altered, cut or invented.
@@ -48,7 +48,6 @@ The wireframes, type and colour tokens, icon and responsive rules are those of `
 | Today | today's day |
 | Explore | Themes (first), Saints, Works, Scripture; search; paths; lives; glossary |
 | Ask | Ask the Fathers |
-| Prayer | Jesus Prayer mode |
 | Notebook | Favorites, Journal, History |
 
 **Settings, About and Credits** open from the gear button.
@@ -65,14 +64,14 @@ The wireframes, type and colour tokens, icon and responsive rules are those of `
 | Content, pre-rendered with OG tags | `/d/<day-id>/`, `/s/<saying-id>/` |
 | Alias | `/today/`: renders the pinned day, carries `noindex` and site-level OG tags, and is **never** shared. Copy and Share always produce `/d/<id>/` |
 | Browse | `/theme/<id>/`, `/saint/<id>/`, `/work/<id>/`, `/scripture/<book>/`, `/path/<id>/` |
-| Tab roots | `/` (Today), `/explore/`, `/ask/`, `/prayer/`, `/notebook/` |
+| Tab roots | `/` (Today), `/explore/`, `/ask/`, `/notebook/` |
 | Pages | `/favorites/`, `/journal/`, `/history/`, `/glossary/`, `/lives/`, `/paths/`, `/search/`, `/settings/`, `/about/`, `/credits/` |
 | Queries | `/search/?q=`, `/ask/?q=` |
 | Fallback | `404.html` (the same shell: "This page isn't here") |
 
 **Further route rules:**
 - Back always reaches Today, even after a standalone launch on a deep link.
-- The manifest `shortcuts` are Today (`./today/`), Prayer and Journal. `start_url` is `./`.
+- The manifest `shortcuts` are Today (`./today/`) and Journal. `start_url` is `./`.
 
 ### 2.2 Today, day and saying views
 
@@ -139,14 +138,6 @@ The wireframes, type and colour tokens, icon and responsive rules are those of `
 - A Safari-tab hint suggests installing first.
 - **Export and import** are as in section 5.15.
 
-**Prayer mode:**
-- Always dark, showing the prayer text.
-- Optional breath guide (4–10 s per phase).
-- Optional rope counter (33, 50 or 100 knots), with `navigator.vibrate(15)` where supported.
-- Wake Lock where supported.
-- "The Fathers on the prayer" shows about 12 verified sayings.
-- Nothing is saved.
-
 **Calm reading:**
 - 25% larger text, a 34rem column, line height 1.8.
 - Section jumps: I, II, III, Meditation.
@@ -156,7 +147,6 @@ The wireframes, type and colour tokens, icon and responsive rules are those of `
 - Theme: Auto, Light, Sepia or Dark.
 - Text size in 5 steps (87.5–150%).
 - Voice and speed (0.9× default), and the default Listen mode.
-- Prayer toggles, shown only where supported.
 - Morning reminder.
 - Export, Import, Erase all.
 - Version.
@@ -1599,3 +1589,9 @@ The owner added three more books (see SOURCES.md rows 19–21 and work/CONTEXT.m
 - **Ward's copyright cap:** published Ward sayings must average 43 words or fewer to stay under 2%. The Composer prefers the short ones.
 - **Feasts with no qualifying Ward saying** (Basil, Hilarion) get `no-qualifying-set` this release.
 - **OCR flag:** every saying with `excerpt.ocr: true` also carries `review_flag` "ocr". This is applied by a mechanical pass after review.
+
+## Addendum C (owner decision, 2026-11-28): Jesus Prayer mode removed as unnecessary complexity
+- The app has four tabs: **Today, Explore, Ask, Notebook**, in the bottom bar below 720 px and in the rail from 720 px.
+- Removed: the `/prayer/` route and its shell, the Prayer tab, the manifest shortcut (shortcuts are now Today and Journal), the prayer screen (breath guide, rope counter, vibration, Wake Lock), its settings (`prayerVibrate`, `prayerWake`, `breathSeconds`, `ropeKnots`), its night palette and CSS, and the glossary term "Prayer rope".
+- An old `/prayer/` URL gets the app's 404 page ("This page isn't here").
+- Unchanged: the prayer themes, prayer-themed days and sayings, and the glossary term "The Jesus Prayer".
