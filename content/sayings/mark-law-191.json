@@ -1,0 +1,97 @@
+{
+  "id": "mark-law-191",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark_counsels",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 191,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Spiritual Law 191"
+  },
+  "excerpt": {
+    "text": "The Lord is hidden within his own commandments, and is found by those who seek him in proportion to their efforts.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 110,
+      "printed_end": 110,
+      "pdf": 112,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Christ is found by keeping his commandments, and he is found in the measure that one strives to keep them.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love",
+    "asceticism"
+  ],
+  "subthemes": [
+    "commandments",
+    "seeking-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "courage-and-perseverance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete aphorism, no referent outside it.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Short but a whole teaching; best paired with a deepening saying.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Points the reader to obedience as the way to meet the Lord.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One of Mark's most cited sayings; the hidden presence of Christ in the commandments runs through his works.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paradox: the Lord hidden within his own commandments.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Quoted whole.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

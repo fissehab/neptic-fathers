@@ -1,0 +1,97 @@
+{
+  "id": "mark-law-120",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark_counsels",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 120,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Spiritual Law 120"
+  },
+  "excerpt": {
+    "text": "After you have sinned, do not blame your action but rather your thought; had your intellect not run ahead, your body would not have followed right behind it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 103,
+      "printed_end": 103,
+      "pdf": 105,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Sin begins in the thought, so repentance must look past the deed to the thought that led it.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "repentance"
+  ],
+  "subthemes": [
+    "sin-begins-in-thought"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "stages-of-a-thought"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A whole numbered chapter, clear without context.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel with its reason.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches where to direct repentance and vigilance.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The priority of thought over act is Mark's signature teaching in this work.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Image of the intellect running ahead and the body following behind.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Quoted whole.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

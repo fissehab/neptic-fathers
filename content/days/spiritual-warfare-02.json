@@ -1,0 +1,135 @@
+{
+  "id": "spiritual-warfare-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Rowing Against the Current",
+  "theme": "spiritual-warfare",
+  "day_theme": "courage-and-perseverance",
+  "sayings": [
+    {
+      "id": "cassian-conf-06-14",
+      "role": "core"
+    },
+    {
+      "id": "neilos-discourse-p0236",
+      "role": "deepening"
+    },
+    {
+      "id": "isaiah-disc-16-01",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "apostles-fast"
+  ],
+  "context_note": "Abba Theodore, an Egyptian elder of great learning, speaks in the sixth of St John Cassian's Conferences, a talk on what is truly good and evil, written down in Gaul in the 420s. St Neilos the Ascetic, a monk of Ankyra in Asia Minor who died around 430, wrote the Ascetic Discourse found in the first volume of the Philokalia; here he speaks of the pull of old habits. Abba Isaiah, a monk of Scetis who later lived near Gaza and died around 490, gives this counsel in his Ascetic Discourses.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-06-14": "The mind cannot stay in one state: like a man rowing against a strong current, it either presses upward or is swept back.",
+      "neilos-discourse-p0236": "Habit hardens into a set disposition and then into a kind of second nature, which may yield a little under pressure but quickly reasserts itself.",
+      "isaiah-disc-16-01": "After God, a courageous heart helps the soul, and the strength of those who seek the virtues is that when they fall they are not discouraged but try again."
+    },
+    "paragraphs": [
+      "Abba Theodore answers a simple question: can the mind stay in the same condition? It cannot. Like a man forcing a boat against a strong current, it either pulls with all its strength and rises, or lets its hands slacken and is carried away downstream. There is no resting place in the middle. St Neilos shows why the current is so strong. The force of habit holds us, he says; habit becomes a settled disposition, and that disposition becomes a kind of second nature, which gives way a little under pressure and then returns to its old shape. In the same discourse he adds that only prolonged effort changes it. Abba Isaiah then speaks to the one who has slackened and been carried back. After God, a courageous heart is the soul's helper, as boredom is the helper of evil. Those who seek the virtues are strong not because they never fall, but because when they fall they are not discouraged and begin again.",
+      "Abba Theodore himself begins his answer from the words of the Apostle Paul, who did not count himself to have arrived: [[s1]]. The Apostle's forgetting of what lies behind is the opposite of the backward look that St Neilos warns against. The Old Testament sees the same courage in the righteous: [[s2]]. Righteousness here is not the absence of falls, but the refusal to stay down. The rower who has been swept back a little does not abandon the oars; he takes them up again, trusting in God more than in his own arms. So the day asks a simple thing of us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Phil 3:13",
+        "tr": "kjv",
+        "quote": "this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Prov 24:16",
+        "tr": "brenton",
+        "quote": "For a righteous man will fall seven times, and rise again",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where have I let my hands slacken, and what one small effort will I take up again today without discouragement?",
+  "coherence": {
+    "agreement": "The mind cannot stand still: like a rower against the current, whoever stops pulling is swept back; habit hardens into second nature, so the strength of those who seek virtue is that when they fall they try again.",
+    "roles": {
+      "core": "Abba Theodore in Cassian gives the core: the mind cannot remain in one state; like a man rowing upstream, it rises or is whirled back.",
+      "deepening": "St Neilos deepens it: habit becomes a set disposition and a 'second nature', hard to shift once formed.",
+      "application": "Abba Isaiah applies it: a courageous heart is, after God, the soul's helper; those who seek virtue are not discouraged when they fall, but try again."
+    },
+    "no_distortion": "'Nature' in Neilos is habit become second nature, not the God-given nature.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern perseverance against the pull of habit.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, danger, courage.",
+        "voices": "Desert and Byzantine voices: two buckets.",
+        "fit": "Isaiah's saying is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: no standing still; habit and courage.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "No standstill, habit as second nature, a courageous heart begins again.",
+        "voices": "Cassian's Theodore, Neilos, Isaiah of Scetis (no Zosimas IX that day).",
+        "fit": "Cassian opens with 'And therefore'; lengths fine."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in our words. Theodore (Conf. 6.14), Neilos (habit as second nature; 'prolonged effort' and Lot's wife on the same page) and Isaiah Disc. 16 verified. Fixed: P2 said Theodore 'draws his image from the Apostle Paul'; the rowing image is Theodore's own, he begins his answer from Phil 3:13. Now reads 'begins his answer from the words of the Apostle Paul'. Phil 3:13 and Prov 24:16 LXX verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "humility-07",
+  "status": "draft",
+  "kind": "ordinary",
+  "title": "A Synthetic Day",
+  "theme": "humility",
+  "day_theme": "not-judging",
+  "sayings": [
+    {"id": "ward-moses-002", "role": "core"},
+    {"id": "isaac-hom-064-12", "role": "deepening"},
+    {"id": "shenouda-spirit-p0088", "role": "application"}
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": ["great-lent"],
+  "context_note": "Synthetic context.",
+  "meditation": {
+    "meanings": {"ward-moses-002": "m", "isaac-hom-064-12": "m", "shenouda-spirit-p0088": "m"},
+    "paragraphs": ["Synthetic paragraph [[s1]].", "Second [[f1]]."],
+    "scripture": [{"id": "s1", "ref": "Ps 50:17", "tr": "brenton", "quote": "broken spirit", "allusion_keywords": null}],
+    "fathers": [{"id": "f1", "mode": "paraphrase", "saint": "john-climacus", "work": "ladder",
+                 "ref": {"kind": "step", "number": 25, "paragraph": 3, "label": "Step 25"},
+                 "page": {"pdf": 98}, "anchor_sha": "0000000000000000000000000000000000000000000000000000000000000000"}]
+  },
+  "question": "A synthetic question?",
+  "coherence": {
+    "agreement": "Synthetic agreement sentence.",
+    "roles": {"core": "c", "deepening": "d", "application": "a"},
+    "no_distortion": "Synthetic.",
+    "curator": {"same_teaching": 5, "agreement": 5, "progression": 4, "voices": 5, "fit": 4, "why": {}},
+    "reviewer": null
+  },
+  "review": {"selection": {"curator": "accept", "reviewer": "pending", "reason": null, "date": null},
+             "theology": null, "priest": "awaiting"},
+  "audio": {"intro": null, "notes": null}
+}

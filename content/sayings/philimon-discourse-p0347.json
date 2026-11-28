@@ -1,0 +1,97 @@
+{
+  "id": "philimon-discourse-p0347",
+  "status": "published",
+  "use": "main",
+  "saint": "philimon",
+  "speaker": null,
+  "work": "philimon-discourse",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 2,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "A Discourse on Abba Philimon"
+  },
+  "excerpt": {
+    "text": "Keep watch in your heart; and with watchfulness say in your mind with awe and trembling \"Lord Jesus Christ, have mercy upon me.\"",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 347,
+      "printed_end": 347,
+      "pdf": 582,
+      "scheme": "printed"
+    }
+  },
+  "source_note": "The host work, A Discourse on Abba Philimon (Philokalia vol. 2), is anonymous; the excerpt is Abba Philimon's own speech as the Discourse records it.",
+  "teaching": "Abba Philimon's counsel to a distracted brother: watch the heart and say the Jesus Prayer inwardly with awe.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "jesus-prayer"
+  ],
+  "day_themes": [
+    "jesus-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "A direct instruction; the prayer is quoted in full.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete instruction.",
+      "reviewer_why": "Complete counsel"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The simplest form of the Jesus Prayer.",
+      "reviewer_why": "Jesus Prayer with watchfulness"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Philimon's discourse is a classic witness to the Prayer.",
+      "reviewer_why": "Central to the Discourse"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The prayer itself.",
+      "reviewer_why": "Classic formula"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Philimon's words to the brother John.",
+      "reviewer_why": "Philimon's own direct speech to the brother John"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept; Philimon's own words.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

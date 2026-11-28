@@ -1,0 +1,100 @@
+{
+  "id": "mark-nicholas-03",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark_counsels",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": 4,
+    "abba": null,
+    "label": "A Letter to Nicholas 3.4"
+  },
+  "excerpt": {
+    "text": "Illumined with divine grace through the illumination of gospel knowledge, the mind knows that the person cannot become a true Christian who does not give himself up completely to the cross in a spirit of humility and self-denial, who does not throw himself beneath everyone to be trampled on and despised, wronged and ridiculed and mocked.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 62,
+      "printed_end": 62,
+      "pdf": 64,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "No one becomes a true Christian without giving himself wholly to the cross in humility, accepting to be the last of all and to bear contempt.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "cross-bearing",
+    "self-abasement"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "self-reproach",
+    "the-cross"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Opens with a full clause naming its subject (the mind enlightened by grace); no outside referent.",
+      "reviewer_why": "\"the mind\" is the subject of the letter's preceding sentences; clear enough"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One full sentence stating the condition of true discipleship.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A searching measure of Christian humility for daily self-examination.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Humility through the cross runs through the whole Letter, which presents it as the cure for anger and pride.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Vivid image of throwing oneself beneath everyone to be trampled on.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "In context it describes the mind returning after a fall into anger; the sentence keeps its full sense alone.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

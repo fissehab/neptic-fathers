@@ -1,0 +1,129 @@
+{
+  "id": "purity-of-heart-09",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Healing at the root",
+  "theme": "purity-of-heart",
+  "day_theme": "chastity",
+  "sayings": [
+    {
+      "id": "palamas-xenia-042",
+      "role": "core"
+    },
+    {
+      "id": "nikitas-practice-051",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0329",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Gregory Palamas (1296–1359), an Athonite monk who became Archbishop of Thessalonica, wrote a long letter To the Most Reverend Nun Xenia on the passions and virtues, found in the fourth volume of the Philokalia. Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople, wrote On the Practice of the Virtues, also in the Philokalia. St Silouan the Athonite (1866–1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his chapter on grace. The intellect, or nous, is the inner eye of the soul.",
+  "meditation": {
+    "meanings": {
+      "palamas-xenia-042": "Carnal passions arise first in the passion-charged intellect, so healing must begin there through prayer and humility; fighting them with fasting and hardship alone is labour in vain.",
+      "nikitas-practice-051": "As seasickness comes from the body's disorder, not from the sea, so the soul's turmoil at another's beauty comes from its own evil disposition, not from the beauty.",
+      "silouan-p0329": "Be obedient and sober, do not find fault, keep mind and heart from evil thoughts and think all people good and beloved of God; for such humility the Spirit's grace will dwell in you."
+    },
+    "paragraphs": [
+      "St Gregory Palamas teaches that the carnal passions arise first in the intellect, and so healing must begin there. You cannot put out a raging fire by slashing at the flames from above; take away the fuel from below, and it dies down. If we do not cut off the inward flow of evil thoughts by prayer and humility, but fight only with fasting and bodily hardship, we labour in vain. Palamas does not reject fasting; he places it beneath prayer and humility. Nikitas Stithatos locates the root more exactly. Seasickness comes not from the sea but from a disorder already in the body; so the soul's confusion at seeing a beautiful face comes not from the beauty, which God made good, but from the soul's own disposition. St Silouan gives a way of tending that root day by day. Be obedient and sober, do not find fault, keep mind and heart from evil thoughts, and think that all people are good and beloved of the Lord. For such humility the grace of the Holy Spirit will dwell in you.",
+      "The Lord Himself pointed to the source: [[s1]]. St Paul gives the other side, the reason Nikitas will not blame the beauty of creation: [[s2]]. Purity is not won by hating what God made, but by the healing of the eye that looks."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 15:19",
+        "tr": "kjv",
+        "quote": "For out of the heart proceed evil thoughts"
+      },
+      {
+        "id": "s2",
+        "ref": "Titus 1:15",
+        "tr": "kjv",
+        "quote": "Unto the pure all things are pure"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When an unclean thought comes today, will you turn first to prayer and humility rather than blaming what you saw?",
+  "coherence": {
+    "agreement": "Carnal passions arise first in the intellect, so healing must begin there through prayer and humility; turmoil at beauty comes from our own disposition, not from what we see, so we keep mind and heart from evil thoughts and think all men good.",
+    "roles": {
+      "core": "St Gregory Palamas gives the core: the passions of impurity arise in the intellect; cut off the inner flow of evil thoughts by prayer and humility, not by fasting alone.",
+      "deepening": "Nikitas Stithatos deepens it: as seasickness comes from the body's disorder, not the sea, so turmoil at beauty comes from the soul's own disposition.",
+      "application": "St Silouan applies it: be obedient and sober, find no fault, keep mind and heart from evil thoughts, and think all men good."
+    },
+    "no_distortion": "'Body' in Nikitas is the body's own disorder (body-temple sense of the body as not evil in itself).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern inner purity.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, diagnosis, practice.",
+        "voices": "Byzantine and modern Athonite voices: two buckets.",
+        "fit": "Palamas is long."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Chastity healed from the intellect and disposition; Silouan's guard over thoughts and good thoughts of others applies it more broadly.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Root in the intellect, the soul's disposition, daily practice.",
+        "voices": "Palamas and Nikitas are both Byzantine (two Philokalia, the limit); Silouan gives the second era.",
+        "fit": "Palamas is long; acceptable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Palamas Xenia 42 (context: the body still needs hardship, so fasting is placed beneath prayer, not rejected), Nikitas 51 (context 50: creation is good) and Silouan ('On Grace') agree. Mt 15:19 and Titus 1:15 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

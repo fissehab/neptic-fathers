@@ -1,0 +1,100 @@
+{
+  "id": "brianchaninov-arena-47-p0356",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 47,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 47"
+  },
+  "excerpt": {
+    "text": "The acquisition of one virtue brings into the soul another virtue, akin to and inseparable from the first. On the other hand, deliberate submission to one sinful thought induces an involuntary submission to another. The acquisition of one sinful passion attracts to the soul another passion akin to it. The deliberate commission of one sin leads to an involuntary fall into another sin born of the previous one.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 356,
+      "printed_end": 356,
+      "pdf": 356,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Virtues draw other virtues and sins draw other sins, so each deliberate choice opens the way to more of the same.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "chain-of-sin",
+    "virtue",
+    "thoughts"
+  ],
+  "day_themes": [
+    "chain-of-sin",
+    "virtue",
+    "thoughts",
+    "stages-of-a-thought"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Both halves of the law",
+      "reviewer_why": "Complete parallel statement."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Motivates vigilance",
+      "reviewer_why": "Shows how choices compound."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Chapter thesis",
+      "reviewer_why": "His chapter on affinity of virtues and vices."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Balanced parallels",
+      "reviewer_why": "Balanced parallelism."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 47, his own words; complete.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

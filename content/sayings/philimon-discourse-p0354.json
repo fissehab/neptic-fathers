@@ -1,0 +1,96 @@
+{
+  "id": "philimon-discourse-p0354",
+  "status": "published",
+  "use": "main",
+  "saint": "philimon",
+  "speaker": null,
+  "work": "philimon-discourse",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 2,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "A Discourse on Abba Philimon"
+  },
+  "excerpt": {
+    "text": "You have to struggle. The heart has to strive and to suffer. Things worth striving and suffering for do not come to us if we sleep or are indolent. Even earth's blessings do not come to us without effort on our part.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 354,
+      "printed_end": 354,
+      "pdf": 588,
+      "scheme": "printed"
+    }
+  },
+  "source_note": "The host work, A Discourse on Abba Philimon (Philokalia vol. 2), is anonymous; the excerpt is Abba Philimon's own speech as the Discourse records it.",
+  "teaching": "Abba Philimon's counsel: purity of heart costs effort, as even earthly goods do.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "effort"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "the-cross"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete short counsel.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Bracing.",
+      "reviewer_why": "Effort"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "His answer to how to gain a pure intellect.",
+      "reviewer_why": "Philimon's counsel"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Plain and direct.",
+      "reviewer_why": "Short and firm"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "His own words.",
+      "reviewer_why": "Philimon's own reply to the disciple"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept; Philimon's own words.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

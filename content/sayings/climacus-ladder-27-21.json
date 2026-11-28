@@ -1,0 +1,97 @@
+{
+  "id": "climacus-ladder-27-21",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 27,
+    "paragraph": 21,
+    "abba": null,
+    "label": "Step 27, 21"
+  },
+  "excerpt": {
+    "text": "Those whose mind has learned true prayer converse with the Lord face to face, as if speaking into the ear of the Emperor. Those who make vocal prayer fall down before Him as if in the presence of the whole senate. But those who live in the world petition the Emperor amidst the clamour of all the crowds.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 112,
+      "printed_end": 112,
+      "pdf": 112,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer deepens from distracted petition, to vocal prayer, to intimate converse with God.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "pure-prayer",
+    "attention-in-prayer"
+  ],
+  "day_themes": [
+    "pure-prayer",
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names all three groups.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The complete threefold image.",
+      "reviewer_why": "Three degrees complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Draws the reader towards inner prayer.",
+      "reviewer_why": "Stages of prayer"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Step 27's well-known image of prayer.",
+      "reviewer_why": "Step 27 on stillness and prayer"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The emperor's ear is vivid.",
+      "reviewer_why": "Emperor and senate image"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Omits the closing remark on learning the art; nothing lost.",
+      "reviewer_why": "Next sentence only says the experienced will understand. Note: 'world' here means secular life amid crowds; declared sense 'passions' is acceptable"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

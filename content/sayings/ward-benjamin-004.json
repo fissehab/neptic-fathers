@@ -1,0 +1,97 @@
+{
+  "id": "ward-benjamin-004",
+  "status": "published",
+  "use": "main",
+  "saint": "benjamin",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": "benjamin",
+    "label": "Abba Benjamin 4"
+  },
+  "excerpt": {
+    "text": "As he was dying, Abba Benjamin said to his sons, 'If you observe the following, you can be saved, \"Be joyful at all times, pray without ceasing and give thanks for all things.\" '",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 44,
+      "printed_end": 44,
+      "pdf": 78,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Joy, unceasing prayer and thanksgiving are a sufficient way of salvation.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "unceasing-prayer"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "unceasing-prayer",
+    "resurrection-joy"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A rule anyone can keep.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "His dying word.",
+      "reviewer_why": "His deathbed word; essentially 1 Thess 5:16-18."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Apostolic triad, memorable.",
+      "reviewer_why": "Memorable through the Pauline triad. Note: contains 'the following' (lint)."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": "'the following' introduces the saying quoted in the same sentence (inside the excerpt), not material outside it.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

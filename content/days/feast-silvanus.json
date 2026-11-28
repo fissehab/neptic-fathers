@@ -1,0 +1,132 @@
+{
+  "id": "feast-silvanus",
+  "status": "published",
+  "kind": "feast",
+  "title": "The Thought Not Let In",
+  "theme": "watchfulness",
+  "day_theme": "guarding-thoughts",
+  "sayings": [
+    {
+      "id": "ward-silvanus-006",
+      "role": "core"
+    },
+    {
+      "id": "neilos-discourse-p0226",
+      "role": "deepening"
+    },
+    {
+      "id": "isaiah-guarding-027",
+      "role": "application"
+    }
+  ],
+  "feast_for": "silvanus",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Silvanus, a desert Father of the late fourth and fifth centuries, lived in Scetis and later led his disciples to Sinai and then to Palestine near Gaza; this saying is from the Sayings of the Desert Fathers. St Neilos of Ankyra, a monastic teacher in Asia Minor in the early fifth century, wrote the Ascetic Discourse in the first volume of the Philokalia. Abba Isaiah of Scetis, a fifth-century monk who later lived as a recluse near Gaza, gives the counsel in his texts On Guarding the Intellect, in the same volume.",
+  "meditation": {
+    "meanings": {
+      "ward-silvanus-006": "Silvanus grew wise by never letting into his heart a thought that would bring God's displeasure upon him.",
+      "neilos-discourse-p0226": "A shameful thought kept in the mind is a secret idol, and searching again for images already driven out draws the mind back to the passion.",
+      "isaiah-guarding-027": "When a shameful thought is sown in the heart, resist it at once and call God to mind, for He sees every thought."
+    },
+    "paragraphs": [
+      "Asked how he had become so wise, Abba Silvanus gave a single answer: he had never let into his heart a thought that would bring God's displeasure upon him. His wisdom grew from a guarded door. St Neilos shows why the guarding matters. Every shameful thought formed in the mind is a secret idol; it is dangerous to set it up in a hidden place, and more dangerous still to search out images that have already vanished, because the mind readily turns back to a passion it once drove out and is drawn to it by pleasure. Abba Isaiah gives the practice. If a shameful thought is sown in your heart as you sit in your cell, watch, and resist it before it gains control; make every effort to remember God, who is looking at you and sees plainly whatever you are thinking in your heart.",
+      "The prophet Ezekiel was shown the secret idols of which St Neilos speaks: [[s1]]. Their idolatry was hidden because they told themselves the Lord did not see. Abba Isaiah's remedy is the opposite conviction, the one the Psalmist confesses: [[s2]]. The remembrance of God's gaze brings the fear of God, as Abba Isaiah goes on to say, and in its light the secret idol is seen for what it is and can be refused. On the feast of Abba Silvanus, the question concerns the door of the heart."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ezek 8:12",
+        "tr": "brenton",
+        "quote": "Thou hast seen, son of man, what the elders of the house of Israel do, each one of them in their secret chamber: because they have said, The Lord sees not",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 138:2",
+        "tr": "brenton",
+        "quote": "thou understandest my thoughts long before",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When an unclean thought comes today, will I refuse it at once by remembering that God sees my heart?",
+  "coherence": {
+    "agreement": "Wisdom is to let no thought that offends God enter the heart, for a cherished shameful thought is a hidden idol; so resist it at once by remembering that God sees.",
+    "roles": {
+      "core": "Abba Silvanus' answer gives the core: I never let a thought that would anger God enter my heart.",
+      "deepening": "St Neilos explains the danger: a shameful thought set up in secret is an idol, and recalling expelled passions invites them back.",
+      "application": "Abba Isaiah gives the practice: resist the evil thought at once and call God to mind, for He sees your heart."
+    },
+    "no_distortion": "All three speak of thoughts consented to or entertained, not of involuntary first suggestions.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "One teaching: guarding the heart's entrance against sinful thoughts.",
+        "agreement": "Consistent; Isaiah's 'resist at once' is Silvanus' rule in practice.",
+        "progression": "Rule, reason, practice.",
+        "voices": "Desert and Byzantine voices.",
+        "fit": "Balanced length and tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about guarding the heart from thoughts.",
+        "agreement": "Consistent; Silvanus's 'anger of God' is God's just displeasure, not human anger.",
+        "progression": "Rule, then why (a thought kept is a secret idol), then practice (resist and remember God sees).",
+        "voices": "Three different Fathers (silvanus, neilos-ascetic, isaiah-scetis); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Similar length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Silvanus 6, Neilos (Ascetic Discourse, PDF 159) and Isaiah, On Guarding the Intellect 27, read in context. The life facts (Scetis, then Sinai, then Gaza) agree with Ward. Fixed in place: the meditation had called the remembrance of judgment a light rather than a warning, which contradicted Abba Isaiah, who goes straight on to the fear of God; it now says the remembrance brings the fear of God.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

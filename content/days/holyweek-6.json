@@ -1,0 +1,134 @@
+{
+  "id": "holyweek-6",
+  "status": "published",
+  "kind": "holy-week",
+  "title": "The Immortal Chose the Cross",
+  "theme": "spiritual-warfare",
+  "day_theme": "the-cross",
+  "sayings": [
+    {
+      "id": "macarius-hom-15-44",
+      "role": "core"
+    },
+    {
+      "id": "mark-nicholas-03",
+      "role": "deepening"
+    },
+    {
+      "id": "unseen-warfare-1-40-p0202",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": 6,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "The Spiritual Homilies attributed to St Macarius of Egypt, a classic of early Eastern monastic teaching, speak here of the love of God shown in the Incarnation and the Cross. St Mark the Monk, a fifth-century ascetic writer, writes in his Letter to Nicholas of what makes a true Christian. Unseen Warfare, the guide to the inner struggle edited by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse, asks the reader to receive personally the Lord's command to take up the cross.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-15-44": "The Word took flesh, hid His Godhead and laid down His life on the cross; out of love the Immortal chose to be crucified for each of us.",
+      "mark-nicholas-03": "Whoever does not give himself wholly to the cross in humility and self-denial, accepting contempt, cannot become a true Christian.",
+      "unseen-warfare-1-40-p0202": "The Lord's command to take up the cross is addressed to each of us, and the cross is the one He has laid on our shoulders now, knowing our strength."
+    },
+    "paragraphs": [
+      "On Great Friday the Macarian homily sets before us the counsel of heaven. The King's Son took counsel with His Father, the Word was sent, put on the garment of flesh and concealed His Godhead, so that like might be saved by like, and He laid down His life on the cross. So great is God's love for man that the Immortal chose to be crucified for each one of us. St Mark shows what this asks of those who belong to Christ. Enlightened by the Gospel, the mind knows that no one becomes a true Christian without giving himself completely to the cross, in humility and self-denial, willing to be the last of all, wronged and mocked. Unseen Warfare brings the cross from the general to the personal. The Lord's command is meant for you, and the cross is the one He has placed on your shoulders at present; do not call it too heavy, for God understands your strength better than you do.",
+      "The Apostle sums up the mystery of this day: [[s1]]. The humility of the Immortal on the cross is the source of the humility St Mark asks of us, which is a share in His. And the Lord's call reaches each disciple: [[s2]]. The cross is daily, and it is the one at hand, not one we would choose. On this day of the Lord's Passion, the question is about our own cross."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Phil 2:8",
+        "tr": "kjv",
+        "quote": "he humbled himself, and became obedient unto death, even the death of the cross",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Luke 9:23",
+        "tr": "kjv",
+        "quote": "If any man will come after me, let him deny himself, and take up his cross daily, and follow me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What cross has the Lord placed on my shoulders today, and will I carry it with Him without complaint?",
+  "coherence": {
+    "agreement": "The Immortal chose to be crucified for each of us; no one becomes a true Christian without giving himself wholly to the cross in humility, and we take up the cross He has laid on us now.",
+    "roles": {
+      "core": "St Macarius states the core of Good Friday: the Word put on flesh and laid down His life on the cross; the Immortal chose to be crucified for you.",
+      "deepening": "St Mark deepens it: no one can become a true Christian who does not give himself completely to the cross in humility, accepting to be despised and mocked.",
+      "application": "Unseen Warfare applies it: the cross the Lord asks you to take up is the one He has put on your shoulders now; He knows your strength."
+    },
+    "no_distortion": "'Cross' is Christ's Cross in the first saying and our share in it in the second and third.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about the Cross.",
+        "agreement": "Consistent; the application follows from the Lord's own cross.",
+        "progression": "The saving event, the call to share it, the personal cross today.",
+        "voices": "Two desert voices and Unseen Warfare: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about the Cross: Christ's and ours.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "God's love on the Cross, then the Christian's self-giving to the cross, then 'take up the cross given to you now'.",
+        "voices": "Three different Fathers (macarius-homilies, mark-monk, nicodemus-hagiorite); 2 era buckets (egyptian-desert, russian-athonite).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Macarius Hom. 15.44 (Mason), Mark, Letter to Nicholas 3.4 and Unseen Warfare 1.40 read in context. Great Friday framing is correct. Phil 2:8 and Luke 9:23 verified. Fixed in place: Mason reads 'The King, the King's Son, held council with His Father'. 'The King, the King's Son' is one person, so our 'The King and the King's Son took counsel with the Father' added a third party; it now reads 'The King's Son took counsel with His Father'.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

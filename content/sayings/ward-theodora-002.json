@@ -1,0 +1,97 @@
+{
+  "id": "ward-theodora-002",
+  "status": "published",
+  "use": "main",
+  "saint": "theodora",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": null,
+    "abba": "theodora",
+    "label": "Amma Theodora 2"
+  },
+  "excerpt": {
+    "text": "Amma Theodora said, 'Let us strive to enter by the narrow gate. Just as the trees, if they have not stood before the winter's storms cannot bear fruit, so it is with us; this present age is a storm and it is only through many trials and temptations that we can obtain an inheritance in the kingdom of heaven.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 83,
+      "printed_end": 83,
+      "pdf": 117,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "As trees bear fruit only after winter storms, so we reach the kingdom only through trials.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "use-of-temptations",
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole saying with speaker.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and application.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Gives meaning to trials.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Characteristic of Theodora.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Winter-storm image.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

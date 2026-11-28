@@ -1,0 +1,95 @@
+{
+  "id": "matthew-prayer-p0236",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 3,
+    "number": 14,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 3, ch. 14: Spiritual Aridity"
+  },
+  "excerpt": {
+    "text": "Spiritual aridity does not take away the power to pray or to persist in prayer. It only deprives one of the fruit of solace one may have relied on in prayer. But if prayer ceases on the pretext of spiritual aridity or lack of comfort, the spiritual life begins to ebb, and then, needlessly, a dangerous, negative experience begins, namely, murmuring against God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 236,
+      "printed_end": 236,
+      "pdf": 234,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Dryness takes away the comfort of prayer, not the power to pray; the danger begins only when we stop praying because of it.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "dryness-in-prayer",
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "dryness-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names its subject (spiritual aridity).",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "What dryness does, what it does not do, and the real danger.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Keeps the dry soul praying.",
+      "reviewer_why": "Very practical for dryness"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Core teaching of his chapter on aridity.",
+      "reviewer_why": "Spiritual aridity"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear distinction between solace and the power to pray.",
+      "reviewer_why": "Clear distinction"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole sentences; meaning intact.",
+      "reviewer_why": "Faithful. OCR checked (pdf 234)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Core practical teaching on dryness in prayer; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

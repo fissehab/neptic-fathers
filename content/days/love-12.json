@@ -1,0 +1,133 @@
+{
+  "id": "love-12",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Love, the Progress of Eternity",
+  "theme": "love",
+  "day_theme": "love-of-god",
+  "sayings": [
+    {
+      "id": "climacus-ladder-30-35",
+      "role": "core"
+    },
+    {
+      "id": "maximos-love1-010",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0354",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St John Climacus, the seventh-century abbot of Sinai, ends The Ladder of Divine Ascent with Step 30, on faith, hope and love, the highest rung of the ladder. St Maximos the Confessor (580-662), monk and theologian, opens his Four Hundred Texts on Love, found in the Philokalia, with texts on the intellect's love for God. St Silouan the Athonite (1866-1938), a simple Russian peasant who became a monk of Mount Athos, writes on the knowledge of God, insisting that poor monks and shepherds may know the Lord through the Holy Spirit as truly as the learned.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-30-35": "Love is the source of prophecy and miracles, an abyss of light and a fountain of fire, the state of the angels and an endless progress.",
+      "maximos-love1-010": "When the intellect is carried out of itself by intense love for God and illumined by His infinite light, it no longer senses itself or created things, as the eye no longer sees the stars when the sun rises.",
+      "silouan-p0354": "To know the Lord we need not wealth or learning but obedience, sobriety, humility and love for others, and to such a soul the Lord reveals Himself of His own accord."
+    },
+    "paragraphs": [
+      "At the top of his Ladder, St John Climacus can only praise. Love bestows prophecy and yields miracles; it is an abyss of illumination and a fountain of fire that inflames the thirsty soul the more it springs up; it is the state of the angels and the progress of eternity, for in love there is no end to going forward. St Maximos describes what this love does to the intellect at its height. When it goes out of itself in the intensity of its love for God and is illumined by His infinite light, it becomes insensible to everything He has made, just as the eye no longer sees the stars once the sun has risen. Such heights might seem to belong to a few. St Silouan answers that they do not. We need neither wealth nor learning to know the Lord, only obedience, sobriety, a humble spirit and love for our fellow men; the Lord loves such a soul, reveals Himself to her of His own accord and teaches her love and humility.",
+      "St Silouan's confidence echoes the Lord's own thanksgiving: [[s1]]. The knowledge of God is not a reward for cleverness but a gift to the humble. And St John's praise of love as the progress of eternity agrees with the Apostle: [[s2]]. Prophecy and knowledge pass away; love remains and keeps growing in the age to come. In this Paschal season, when the risen Lord fills all things with light, we are reminded that the way to this love begins in small obedience and humble care for those around us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 11:25",
+        "tr": "kjv",
+        "quote": "I thank thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Cor 13:8",
+        "tr": "kjv",
+        "quote": "Charity never faileth: but whether there be prophecies, they shall fail",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What simple act of obedience, humility or love for another can open my heart to the Lord today?",
+  "coherence": {
+    "agreement": "Love is the source of every gift and the progress of eternity; in its intensity the mind is so filled with God's light that created things fade like stars at sunrise, and the way to it needs no learning, only obedience, humility and love of neighbour.",
+    "roles": {
+      "core": "St John Climacus gives the core: love bestows prophecy and miracles; love is an abyss of illumination, the state of angels, the progress of eternity.",
+      "deepening": "St Maximos deepens it: illumined by God's infinite light, the intellect becomes insensible to created things as the eye to the stars when the sun rises.",
+      "application": "St Silouan applies it: to know the Lord we need not wealth or learning but obedience, sobriety, humility and love of our fellows."
+    },
+    "no_distortion": "'Knowledge' in Silouan is knowledge of God (knowledge-gnosis).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about love of God and its height.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Praise of love, its experience, the humble way to it.",
+        "voices": "Sinai, Byzantine and modern Athonite voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about love of God.",
+        "agreement": "Consistent; Silouan's 'knowledge' is knowing God (gnosis).",
+        "progression": "Hymn to love, then ecstatic love, then the humble way any soul can know the Lord.",
+        "voices": "Three different Fathers (john-climacus, maximos-confessor, silouan); 3 era buckets (byzantine-neptic, modern, sinai-palestine).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Climacus 30.35 ('love is the progress of eternity'), Maximos Love 1.10 (the intellect rapt out of itself) and Silouan on knowing God by humility and love, not learning, agree. Mt 11:25 and 1 Cor 13:8 checked; the gloss that love keeps growing in the age to come is patristic (endless progress) and not attributed to Scripture's words. Paschal reference fits the season.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

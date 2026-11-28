@@ -1,0 +1,94 @@
+{
+  "id": "ward-epiphanius-016",
+  "status": "published",
+  "use": "main",
+  "saint": "epiphanius-cyprus",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": null,
+    "abba": "epiphanius",
+    "label": "Epiphanius, Bishop of Cyprus 16"
+  },
+  "excerpt": {
+    "text": "God sells righteousness at a very low price to those who wish to buy it: a little piece of bread, a cloak of no value, a cup of cold water, a mite.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 59,
+      "printed_end": 59,
+      "pdf": 93,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Small acts of mercy are the price at which God gives righteousness.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-neighbour"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained; the name line supplies the speaker.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Encourages small acts of mercy.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Characteristic of his sayings on mercy.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Memorable list of small prices.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Begins after 'He also said'; unchanged.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

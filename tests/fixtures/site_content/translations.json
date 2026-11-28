@@ -1,0 +1,76 @@
+{
+ "policy": {
+  "saying_words": {
+   "target_min": 40,
+   "target_max": 80,
+   "warn": 80,
+   "fail": 100,
+   "fail_pd": 120
+  },
+  "day_saying_words": {
+   "min": 90,
+   "max": 210
+  },
+  "book_percent": {
+   "warn": 1.5,
+   "fail": 2.0
+  },
+  "spacing_words": 1500,
+  "max_per_unit": 3,
+  "own_words_ratio": 1.5,
+  "commentary_quote_max_words": 40,
+  "author_caps": {
+   "shenouda-iii": 25,
+   "evagrios": 4,
+   "zosimas": 4
+  },
+  "work_caps": {}
+ },
+ "translations": [
+  {
+   "id": "fx-desert-1975",
+   "book": "fx-desert",
+   "title": "Fixture Sayings of the Desert",
+   "translator": "A. Fixture Translator",
+   "publisher": "Fixture Press",
+   "year": "2000",
+   "status": "copyrighted"
+  },
+  {
+   "id": "fx-homilies-1984",
+   "book": "fx-homilies",
+   "title": "Fixture Homilies",
+   "translator": "A. Fixture Translator",
+   "publisher": "Fixture Press",
+   "year": "2000",
+   "status": "copyrighted"
+  },
+  {
+   "id": "fx-ladder-1959",
+   "book": "fx-ladder",
+   "title": "The Fixture Ladder",
+   "translator": "A. Fixture Translator",
+   "publisher": "Fixture Press",
+   "year": "2000",
+   "status": "copyrighted"
+  },
+  {
+   "id": "fx-conferences-1894",
+   "book": "fx-conferences",
+   "title": "Fixture Conferences",
+   "translator": "A. Fixture Translator",
+   "publisher": "Fixture Press",
+   "year": "2000",
+   "status": "public-domain"
+  },
+  {
+   "id": "fx-modern-2003",
+   "book": "fx-modern",
+   "title": "Fixture Modern Counsels",
+   "translator": "A. Fixture Translator",
+   "publisher": "Fixture Press",
+   "year": "2000",
+   "status": "copyrighted"
+  }
+ ]
+}

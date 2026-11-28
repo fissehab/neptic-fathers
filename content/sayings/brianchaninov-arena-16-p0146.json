@@ -1,0 +1,100 @@
+{
+  "id": "brianchaninov-arena-16-p0146",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 16"
+  },
+  "excerpt": {
+    "text": "Through humility in your dealings with your neighbor, and through love for your neighbor, hardness and callousness is expelled from the heart. It is rolled away like a heavy rock from the entrance to a tomb, and the heart revives for spiritual relations with God for which it has been hitherto dead.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 146,
+      "printed_end": 146,
+      "pdf": 146,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility and love toward our neighbor roll the stone of hardness away from the heart so that it revives toward God.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "hardness-of-heart",
+    "humility-toward-neighbor",
+    "compunction"
+  ],
+  "day_themes": [
+    "hardness-of-heart",
+    "humility-toward-neighbor",
+    "compunction",
+    "humility-before-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One image complete",
+      "reviewer_why": "Cause, image and result."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Links neighbor and prayer",
+      "reviewer_why": "Shows how humility revives the heart."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Thesis of ch. 16",
+      "reviewer_why": "Humility toward neighbour as the key to prayer is central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stone rolled from the tomb",
+      "reviewer_why": "The stone rolled from the tomb."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opening of paragraph",
+      "reviewer_why": "Faithful; what follows only develops it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 16, his own words; complete with a vivid image.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,134 @@
+{
+  "id": "repentance-17",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Sorrow That Turns to Joy",
+  "theme": "repentance",
+  "day_theme": "joyful-sorrow",
+  "sayings": [
+    {
+      "id": "palamas-xenia-055",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-07-45",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0468",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Gregory Palamas (1296-1359), monk of Mount Athos and later Archbishop of Thessalonica, wrote a long letter of counsel to the nun Xenia, included in the fourth volume of the Philokalia. St John Climacus, abbot of Sinai in the seventh century, speaks in Step 7 of The Ladder of Divine Ascent, on mourning that brings joy. St Silouan the Athonite (1866-1938), a Russian monk of the Monastery of St Panteleimon on Athos, reflects on the force of habit in writings gathered by his disciple, Archimandrite Sophrony.",
+  "meditation": {
+    "meanings": {
+      "palamas-xenia-055": "Freedom from possessions leads to attentiveness and prayer, these bring grief and tears that wash out passionate dispositions, and then joy and the soul's blessed laughter break through.",
+      "climacus-ladder-07-45": "God does not desire our sorrow but our joy in Him; tears of sorrow belong to the wound of sin and are not needed where there is no wound.",
+      "silouan-p0468": "Soul and mind form habits, so whoever makes a custom of continual prayer, love of neighbour and weeping for the whole world will find the soul drawn to prayer, tears and love."
+    },
+    "paragraphs": [
+      "St Gregory Palamas traces a path with clear steps. Letting go of possessions frees the heart from anxiety; freedom from anxiety allows attentiveness and prayer; attentiveness and prayer bring grief and tears; and these wash away the dispositions shaped by the passions. When the obstacles are gone and the conscience no longer reproaches, joy breaks through. The tears are not the goal but the way. St John Climacus deepens this by naming what God desires: not that we mourn from sorrow of heart, but that we rejoice in Him with spiritual laughter. Tears answer the wound of sin, as a bandage answers a wound; where there is no wound, the bandage is not needed. St Silouan shows how such tears are learned. Soul and mind take on habits, and God helps with His grace the one who forms good ones. Whoever makes it a custom to pray, to love his neighbour and to weep in prayer for the whole world will find himself drawn to prayer, tears and love.",
+      "The Psalm sung by those returning from captivity holds the whole movement in a single line: [[s1]]. The seed is sown in weeping, but the harvest is gladness. Christ, on the night before His Passion, promised His disciples the same turning: [[s2]]. In the Paschal season the Church lives in the joy of that promise, yet the tears of compunction are not forgotten; they are the sowing from which the joy of the Resurrection is reaped. So each of us may ask which small habit of prayer or love we will begin to keep."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 125:5",
+        "tr": "brenton",
+        "quote": "They that sow in tears shall reap in joy",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "John 16:20",
+        "tr": "kjv",
+        "quote": "ye shall be sorrowful, but your sorrow shall be turned into joy",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which small habit of prayer, of love for my neighbour, or of compunction will I begin to keep from today?",
+  "coherence": {
+    "agreement": "Shedding possessions frees from anxiety, attention and prayer bring grief and tears, and these clear the path until joy breaks through; God desires not our sorrow but our joy, tears being for the wound of sin, so we make prayer, love and tears our habit.",
+    "roles": {
+      "core": "St Gregory Palamas gives the core: freedom from possessions gives attentiveness and prayer, these induce grief and tears, and then joy and the soul's blessed laughter break through.",
+      "deepening": "St John Climacus deepens it: God does not desire that we mourn from sorrow but rejoice with spiritual laughter; remove sin and the bandage is not needed.",
+      "application": "St Silouan applies it: soul and mind form habits; make it your custom to pray, love your neighbour and weep for the world, and your soul will be drawn to them."
+    },
+    "no_distortion": "'Tears' are compunction (tears-compunction) in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern joyful sorrow.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Path, God's purpose, habit.",
+        "voices": "Byzantine, Sinai and modern Athonite voices.",
+        "fit": "Silouan is long."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: grief that turns into joy.",
+        "agreement": "No tension; Climacus says God wants joy, Palamas shows how grief leads there.",
+        "progression": "Ladder from grief to joy, God's desire, the habit of tears and love.",
+        "voices": "Palamas, Climacus, Silouan.",
+        "fit": "Lengths 66/56/87 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Palamas to Xenia 55, Ladder 7.45 and Silouan (force of habit, p. 468) read in context; Climacus's bandage image and Silouan's habit teaching faithfully given. Ps 125:5 LXX and John 16:20 verified. The Paschal-season sentence fits the day's 'paschal' tag.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "brianchaninov-arena-40-p0294",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 40,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 40"
+  },
+  "excerpt": {
+    "text": "We must never neglect tares that spring up from the heart, or sinful thoughts that appear to the mind. Thoughts should at once be rejected and banished, and sinful feelings uprooted and destroyed by opposing them with the commandments of the Gospel and by having recourse to prayer. Tares are easily got rid of when they are young and frail. But when they take root with time and habit, then their removal calls for the greatest efforts.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 294,
+      "printed_end": 294,
+      "pdf": 294,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Reject sinful thoughts and uproot sinful feelings at once with the commandments and prayer, for young tares are easily pulled but rooted ones need great effort.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "thoughts",
+    "commandments",
+    "habit",
+    "prayer"
+  ],
+  "day_themes": [
+    "thoughts",
+    "commandments",
+    "habit",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with clear subject",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel plus image",
+      "reviewer_why": "Counsel plus image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical watchfulness",
+      "reviewer_why": "Practical."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Chapter's practical conclusion",
+      "reviewer_why": "Cutting off thoughts at once is central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Tares image",
+      "reviewer_why": "Young tares image."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 40, his own words; complete.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

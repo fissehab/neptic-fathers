@@ -1,0 +1,100 @@
+{
+  "id": "cassian-conf-24-25",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "abraham-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 24,
+    "paragraph": 25,
+    "abba": null,
+    "label": "Conference 24, ch. 25 (Abba Abraham)"
+  },
+  "excerpt": {
+    "text": "The way of the Lord then has refreshment if it is kept to according to His law. But it is we who by troublesome distractions bring sorrows and troubles upon ourselves, while we try even with the utmost exertion and difficulty to follow the crooked and perverse ways of this world.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 684,
+      "printed_end": 684,
+      "pdf": 704,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Christ's yoke is light; it is our own clinging to the world's crooked ways that makes the road hard.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "asceticism",
+    "repentance"
+  ],
+  "subthemes": [
+    "easy-yoke"
+  ],
+  "day_themes": [
+    "renunciation",
+    "freedom-from-cares",
+    "narrow-way"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Opens with its subject; 'then' a light connective.",
+      "reviewer_why": "\"then\" connective only"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Affirmation and its contrary.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Moves the reader to stop blaming God for the hardness of the way.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Abraham's answer on 'My yoke is easy' (ch. 22-25).",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The refreshing way of the Lord versus the crooked ways of the world.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Two consecutive sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

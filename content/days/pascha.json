@@ -1,0 +1,144 @@
+{
+  "id": "pascha",
+  "status": "published",
+  "kind": "pascha",
+  "title": "Christ Is Risen, the Firstfruits",
+  "theme": "love",
+  "day_theme": "resurrection-joy",
+  "sayings": [
+    {
+      "id": "ward-theodora-010",
+      "role": "core"
+    },
+    {
+      "id": "theognostos-practice-012",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-benjamin-004",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "Amma Theodora, one of the desert mothers of fourth- and fifth-century Egypt, answers an elder's question about the resurrection of the dead in the Sayings of the Desert Fathers. St Theognostos, a Byzantine priest and monk whose date is uncertain, perhaps of the thirteenth or fourteenth century, wrote On the Practice of the Virtues, Contemplation and the Priesthood, found in the Philokalia; this text describes the signs that the pledge of salvation has been received. Abba Benjamin, a priest of Kellia, the settlement of hermits in the Egyptian desert known as the Cells, gives his last words to his spiritual sons as he is dying.",
+  "meditation": {
+    "meanings": {
+      "ward-theodora-010": "Christ our God, who died for us and is risen, is the pledge, example and prototype of our own resurrection.",
+      "theognostos-practice-012": "Whoever is free from passion, yearns ever more for God and no longer fears death has received the pledge of salvation and carries the kingdom of heaven within with inexpressible joy.",
+      "ward-benjamin-004": "As he was dying, Abba Benjamin left his disciples a way of salvation: to rejoice always, pray without ceasing and give thanks for all things."
+    },
+    "paragraphs": [
+      "Asked how we shall rise at the resurrection of the dead, Amma Theodora does not speculate. She points to a Person: we have as pledge, example and prototype Him who died for us and is risen, Christ our God. What happened to His body is the promise and the pattern of what will happen to ours. St Theognostos shows that this future already touches the present. When the heart is untroubled by passion, yearns more and more for God, and no longer fears death but regards it as a dream, even longing for release, it has received the pledge of salvation and carries the kingdom of heaven within, rejoicing with inexpressible joy. Abba Benjamin, on his deathbed, gives the rule of life that flows from this joy. His last counsel to his sons is drawn from the Apostle [[s3]]: to be joyful at all times, to pray without ceasing and to give thanks for all things. On the threshold of death, he speaks of joy.",
+      "St Paul proclaims the mystery that stands behind Amma Theodora's answer: [[s1]]. The firstfruits are the first sheaf of a harvest still to come, and in the risen Christ the rising of all who have fallen asleep has already begun. For this reason the Church, keeping Pascha as the feast of feasts, sings with the psalmist: [[s2]]. This joy is not a passing feeling but the joy St Theognostos describes, born of a heart freed from the fear of death. Christ is risen, and death has lost its terror. So the day invites us to do as Abba Benjamin taught: to rejoice, to pray and to give thanks, carrying the light of the Resurrection into every hour."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Cor 15:20",
+        "tr": "kjv",
+        "quote": "But now is Christ risen from the dead, and become the firstfruits of them that slept",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 117:24",
+        "tr": "brenton",
+        "quote": "This is the day which the Lord has made: let us exult and rejoice in it",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
+        "ref": "1 Thess 5:16-18",
+        "tr": "kjv",
+        "quote": null,
+        "allusion_keywords": [
+          "Rejoice evermore",
+          "Pray without ceasing",
+          "give thanks"
+        ]
+      }
+    ],
+    "fathers": []
+  },
+  "question": "How can I carry the joy of the Resurrection into this day through prayer and thanksgiving for all things?",
+  "coherence": {
+    "agreement": "The risen Christ is the pledge and pattern of our resurrection; the kingdom is already carried within when we no longer fear death, and its life is joy, unceasing prayer and thanksgiving.",
+    "roles": {
+      "core": "Amma Theodora gives the core: we have as pledge, example and prototype Him who died for us and is risen, Christ our God.",
+      "deepening": "St Theognostos shows the kingdom already present: a heart longing for God that does not fear death carries the kingdom within with inexpressible joy.",
+      "application": "Abba Benjamin gives the Paschal rule: be joyful at all times, pray without ceasing, give thanks for all things."
+    },
+    "no_distortion": "'Death' is bodily death, robbed of its fear by the Resurrection; Benjamin's joy is the Apostle's 'rejoice evermore', not mere cheerfulness.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three speak of resurrection life and its joy.",
+        "agreement": "They agree; Theognostos' joy and Benjamin's joy are the same Paschal gladness.",
+        "progression": "The Resurrection, its presence within, its daily form.",
+        "voices": "Desert and Byzantine voices: two buckets.",
+        "fit": "Three short sayings of similar tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about resurrection joy and freedom from fear of death.",
+        "agreement": "Consistent; Theognostos's 'fear' of death is the passion sense.",
+        "progression": "Christ the prototype of our rising, then the pledge of salvation felt now, then joy and thanksgiving as a rule of life.",
+        "voices": "Three different Fathers (theodora, theognostos, benjamin); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Benjamin's saying is short."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with two fixes in our words; reviewed with particular care for the feast. Theodora 10 (Christ who died and is risen is pledge, example and prototype of our resurrection), Theognostos 12 (freedom from fear of death, the pledge of salvation, the kingdom within) and Benjamin 4 (rejoice always, pray, give thanks) build from the Resurrection to its joy to its daily practice. 1 Cor 15:20 (firstfruits; the general resurrection, no universalist claim about salvation), Ps 117:24 (118:24 KJV), sung at Pascha in the Church, and 1 Thess 5:16-18 (the Apostle behind Benjamin's words) checked. Fixed in place: (1) the context note dated Theognostos 'perhaps of the thirteenth century'; the Philokalia note gives '? 14th century' (not before the late 8th, perhaps the 14th), so it now reads 'a Byzantine priest and monk whose date is uncertain, perhaps of the thirteenth or fourteenth century'; (2) 'A dying man speaks of joy, because death no longer has the last word' attributed a motive Benjamin does not state, and the idiom is modern; it now reads 'On the threshold of death, he speaks of joy.' The Paschal proclamation (Christ is risen, death has lost its terror) is sound.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

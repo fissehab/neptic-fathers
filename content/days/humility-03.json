@@ -1,0 +1,132 @@
+{
+  "id": "humility-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Humble Cannot Fall",
+  "theme": "humility",
+  "day_theme": "pride-and-humility",
+  "sayings": [
+    {
+      "id": "macarius-hom-19-08",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-wars-p0017",
+      "role": "deepening"
+    },
+    {
+      "id": "brianchaninov-arena-41-p0300",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "The Spiritual Homilies attributed to St Macarius of Egypt, a classic of early Eastern monastic teaching, speak here of humility and pride. Pope Shenouda III (†2012), the 117th Pope of Alexandria, writes in his book on the wars of the devil, in its opening chapter on the nature of these wars, of why God permits temporary defeat. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, gives these counsels in The Arena, his guide for those beginning the monastic life.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-19-08": "The humble cannot fall, being lower than all; pride is a great humiliation and humility a great exaltation.",
+      "shenouda-wars-p0017": "God sometimes allows even saints to be defeated for a time, so that they learn humility of heart and compassion for others in the same struggle.",
+      "brianchaninov-arena-41-p0300": "Seek neither praise, fame, an easy life nor love from people, but demand from yourself love and compassion for others."
+    },
+    "paragraphs": [
+      "The Macarian homily begins with a paradox. The humble never fall, for where could they fall from, being lower than all? The proud mind is itself a great humiliation, and the humble mind a great exaltation, honour and dignity. Pope Shenouda III shows how God guards His servants from the height from which one can fall. He sometimes permits even saints to be defeated for a time, for their own benefit, because one who always conquers may be attacked by pride; God does not cause the fall, but permits it and turns it to healing, so that they become humble of heart and compassionate toward brothers in the same warfare. St Ignatius then gives the daily rule of the humble. Do not seek praise and approval, fame and glory, or an easy life full of comforts; do not seek love from people, but demand of yourself love and compassion for others.",
+      "The Psalmist found the same mercy in his trials: [[s1]]. Affliction received from God's hand teaches what success alone could not. And the Lord shows why seeking praise harms faith itself: [[s2]]. Honour sought from people closes the heart to the honour that comes from God. The humble person, seeking nothing for himself, has nowhere to fall from and much to give. The counsel of St Ignatius is not coldness toward people but freedom from needing their approval, so that love can be given freely. The question for today concerns praise."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 118:71",
+        "tr": "brenton",
+        "quote": "It is good for me that thou hast afflicted me; that I might learn thine ordinances",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "John 5:44",
+        "tr": "kjv",
+        "quote": "How can ye believe, which receive honour one of another, and seek not the honour that cometh from God only?",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where am I seeking praise or love from others today, and how can I give love instead without expecting a return?",
+  "coherence": {
+    "agreement": "The humble cannot fall, being lowest of all; God even lets the strong be defeated for a time so that defeat may cure their pride, so we seek neither praise nor love from people but demand love from ourselves.",
+    "roles": {
+      "core": "St Macarius gives the core: the humble never falls, for whence could he fall, being lower than all?",
+      "deepening": "Pope Shenouda deepens it: God sometimes allows even saints to be defeated for a time, lest constant victory make them proud, and to teach them compassion for the tempted.",
+      "application": "St Ignatius applies it: do not seek praise, fame or an easy life, nor expect love from people; demand from yourself love and compassion for others."
+    },
+    "no_distortion": "'Defeated' in Shenouda is a temporary fall permitted for healing, not God causing sin; Ignatius' 'do not expect love' is detachment from human approval, not coldness.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about humility as the soul's safety.",
+        "agreement": "Consistent; Shenouda shows how God guards the humility Macarius praises.",
+        "progression": "Principle, God's pedagogy, practice.",
+        "voices": "Desert, modern Coptic and Russian voices.",
+        "fit": "Macarius' saying is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about pride and humility.",
+        "agreement": "Consistent; Shenouda's 'temporary defeat' is God's teaching, not despair.",
+        "progression": "The humble cannot fall, then God allows falls to humble, then 'do not seek praise'.",
+        "voices": "Three different Fathers (macarius-homilies, shenouda-iii, ignatius-brianchaninov); 3 era buckets (egyptian-desert, modern, russian-athonite).",
+        "fit": "Ignatius is a string of imperatives; acceptable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Macarius Hom. 19.8, Shenouda (Diabolic Wars ch. 1) and Arena ch. 41 read in context. Ps 118:71 and John 5:44 verified. 'God does not cause the fall, but permits it' rightly guards Shenouda's 'permits'.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

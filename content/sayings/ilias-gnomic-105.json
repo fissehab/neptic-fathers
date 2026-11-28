@@ -1,0 +1,98 @@
+{
+  "id": "ilias-gnomic-105",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 105,
+    "paragraph": null,
+    "abba": null,
+    "label": "Ilias the Presbyter, A Gnomic Anthology I-II, 105"
+  },
+  "excerpt": {
+    "text": "Whenever the soul, paying no attention to external things, is concentrated in prayer, then a kind of flame surrounds it, as fire surrounds iron, and makes it wholly incandescent. The soul remains the same, but can no longer be touched, just as red-hot iron cannot be touched by the hand.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 46,
+      "printed_end": 46,
+      "pdf": 628,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "When the soul is gathered in prayer it is set aflame like iron in fire, remaining itself yet transfigured.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "stillness"
+  ],
+  "subthemes": [
+    "prayer-of-the-heart",
+    "grace"
+  ],
+  "day_themes": [
+    "pure-prayer",
+    "fire-of-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole saying 105."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "One complete image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on prayer, stillness: a teaching to take into the day.",
+      "reviewer_why": "Shows what gathered prayer does to the soul."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Part II is on prayer and this text crowns its account of pure prayer.",
+      "reviewer_why": "Pure prayer is central to Ilias's anthology."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Classic image of red-hot iron for the soul in prayer.",
+      "reviewer_why": "Red-hot iron that cannot be touched."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "106 ('this state') follows; the excerpt itself needs nothing."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": "macarius-hom-15-22",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 22,
+    "abba": null,
+    "label": "Homily 15, §22"
+  },
+  "excerpt": {
+    "text": "If a man loves God, then God also mingles His love with him. Once trusted by man, He adds to him the trust of heaven, and the man becomes a twofold being. Whatever part of yourself you offer to Him, He mingles with your soul a like part of His own, that all that you do may be purely done, and your love pure and your prayer pure.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 116,
+      "printed_end": 116,
+      "pdf": 172,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Whatever we offer to God he answers by mingling a like part of himself with our soul, purifying our love and prayer.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "synergy",
+    "union-with-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "grace-and-effort",
+    "fire-of-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Principle and its fruit.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Encourages self-offering to God.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Mingling of divine and human love is a hallmark of Macarian teaching.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'The man becomes a twofold being.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,100 @@
+{
+  "id": "brianchaninov-arena-50-p0378",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 50,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 50"
+  },
+  "excerpt": {
+    "text": "From the fallen human spirit, God accepts only one sacrifice—repentance. Other sacrifices, even the strictest asceticism such as might be called a whole burnt offering or holocaust, are rejected as being defiled by sin and needing purification by repentance before they can be offered in sacrifice. This is the one sacrifice of fallen man that God does not despise by refusing it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 378,
+      "printed_end": 379,
+      "pdf": 378,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Repentance is the one sacrifice God accepts from fallen man; all other ascetic offerings need to be purified by it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "sacrifice",
+    "humility",
+    "asceticism"
+  ],
+  "day_themes": [
+    "sacrifice",
+    "humility",
+    "asceticism",
+    "repentance-as-sacrifice"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Repentance",
+      "reviewer_why": "Repentance as the acceptable sacrifice."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Chapter's foundation",
+      "reviewer_why": "Repentance chapter, central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Repentance as the only accepted sacrifice",
+      "reviewer_why": "Echoes Ps 50:17."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 50, his own words; complete.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

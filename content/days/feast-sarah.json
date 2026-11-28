@@ -1,0 +1,132 @@
+{
+  "id": "feast-sarah",
+  "status": "published",
+  "kind": "feast",
+  "title": "Give Me Strength",
+  "theme": "spiritual-warfare",
+  "day_theme": "courage-and-perseverance",
+  "sayings": [
+    {
+      "id": "ward-sarah-001",
+      "role": "core"
+    },
+    {
+      "id": "diadochos-knowledge-098",
+      "role": "deepening"
+    },
+    {
+      "id": "unseen-warfare-1-06-p0032",
+      "role": "application"
+    }
+  ],
+  "feast_for": "sarah",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Amma Sarah, a desert mother of Egypt in the fourth or fifth century, is one of the few women whose words are kept in the Sayings of the Desert Fathers, where amma, mother, is the title given to such elders. St Diadochos, bishop of Photiki in northern Greece in the fifth century, defines dispassion in his hundred texts On Spiritual Knowledge and Discrimination in the Philokalia. Unseen Warfare, the guide to the inner struggle edited by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse, speaks of the unending struggle.",
+  "meditation": {
+    "meanings": {
+      "ward-sarah-001": "For thirteen years Amma Sarah fought the demon of fornication and asked not that the warfare cease but that God give her strength.",
+      "diadochos-knowledge-098": "Dispassion is not freedom from the demons' attacks, which would mean leaving the world, but remaining undefeated when they attack.",
+      "unseen-warfare-1-06-p0032": "In the unseen warfare only the one who never stops fighting and keeps faith in God is not lost, for God does not forsake those who fight in His ranks."
+    },
+    "paragraphs": [
+      "For thirteen years Amma Sarah was assailed by the demon of fornication, and she never asked God to end the warfare. Her prayer was only that God would give her strength. She did not measure holiness by the absence of struggle. St Diadochos gives the teaching behind her prayer. Dispassion is not freedom from attack, for to be free of attack we would have to leave the world altogether; it is to remain undefeated when the attack comes. Unseen Warfare turns this into a call to perseverance. In this battle everyone is a loser except the one who never stops fighting and keeps his faith in God, because God never abandons those who fight in His ranks, even when He allows them to be wounded. The struggle itself, held in faith, is the place of victory.",
+      "Amma Sarah's prayer is also the Psalmist's confession: [[s1]]. Strength is God's gift, asked for anew each day, not a possession of our own. The Apostle tells the believer how to stand in the battle: [[s2]]. To stand after having done all is what Amma Sarah's thirteen years were: not a single triumph but a daily refusal to give ground, sustained by grace. Unseen Warfare gives the ground of such perseverance: God does not forsake those who fight, even when He allows them to be wounded, and so we too may keep asking, as she did, for strength rather than release. On the feast of this holy mother of the desert, the question is about our own longest battle."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 17:33",
+        "tr": "brenton",
+        "quote": "It is God that girds me with strength",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Eph 6:13",
+        "tr": "kjv",
+        "quote": "take unto you the whole armour of God, that ye may be able to withstand in the evil day, and having done all, to stand",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In the temptation that troubles me most, will I ask God today not to remove it but to give me strength?",
+  "coherence": {
+    "agreement": "In long temptation we ask not that the battle cease but for strength, since holiness is not freedom from attack but remaining undefeated, and only the one who never stops fighting is never lost.",
+    "roles": {
+      "core": "Amma Sarah's thirteen years of warfare show the core: 'O God, give me strength', not 'take the battle away'.",
+      "deepening": "St Diadochos explains why: dispassion is not freedom from demonic attack but remaining undefeated.",
+      "application": "Unseen Warfare applies it: keep fighting and keep faith; God never forsakes His fighters."
+    },
+    "no_distortion": "'Warfare' and 'fight' are the inner struggle against passions and demons in all three; Diadochos' dispassion is victory under attack, not insensibility.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three teach perseverance in an unending inner war.",
+        "agreement": "Diadochos' definition explains exactly why Sarah prayed as she did.",
+        "progression": "Example, doctrine, encouragement to persevere.",
+        "voices": "Desert, Byzantine and Russian traditions.",
+        "fit": "Unseen Warfare is more rhetorical than the two spare sayings."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about persevering in warfare rather than asking for it to end.",
+        "agreement": "Sarah's 'give me strength', Diadochos's 'undefeated when attacked' and UW's 'never stop fighting' agree.",
+        "progression": "Example, then definition, then exhortation.",
+        "voices": "Three different Fathers (sarah, diadochos, nicodemus-hagiorite); 3 era buckets (byzantine-neptic, egyptian-desert, russian-athonite).",
+        "fit": "UW is hortatory but fits."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Sarah 1, Diadochos 98 and Unseen Warfare 1.6 read in context. Life facts agree with Ward and saints.json. Ps 17:33 and Eph 6:13 verified. Fixed in place: a sentence made Unseen Warfare's reasoning (God does not forsake the wounded) into Amma Sarah's own inner motive, which no source records. It is now given as the book's teaching about perseverance: 'Unseen Warfare gives the ground of such perseverance... and so we too may keep asking, as she did, for strength rather than release'.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "mark-baptism-17",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark_counsels",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "Concerning Holy Baptism, Seventeenth Question"
+  },
+  "excerpt": {
+    "text": "How often have we besmirched the commandments! How often have we heartlessly condemned our neighbor! How often have we hated or even mistreated someone who has done us no harm! If this is the way things are, why do we still blame Adam for the evils we do?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 325,
+      "printed_end": 325,
+      "pdf": 327,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Our sins are our own doing, so instead of blaming Adam we must own our failures toward God and neighbour.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "responsibility"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Exclamations stand alone; 'this' refers inside the excerpt.",
+      "reviewer_why": "\"blame Adam\" alludes to the ancestral-sin debate, but reads alone"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-accusation and conclusion together.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Moves the reader to honest self-examination.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Personal responsibility for sin after baptism is the thesis of Concerning Holy Baptism.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Threefold 'How often...!' and the pointed question about Adam.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Mark speaks against shifting blame onto ancestral sin; he does not deny the Fall's consequences (death), as the context shows.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

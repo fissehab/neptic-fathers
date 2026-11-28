@@ -1,0 +1,96 @@
+{
+  "id": "cassian-conf-10-07",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "isaac-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": 7,
+    "abba": null,
+    "label": "Conference 10, ch. 7 (Abba Isaac)"
+  },
+  "excerpt": {
+    "text": "This, I say, is the end of all perfection, that the mind purged from all carnal desires may daily be lifted towards spiritual things, until the whole life and all the thoughts of the heart become one continuous prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 326,
+      "printed_end": 326,
+      "pdf": 346,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "The goal of perfection is a purified mind lifted daily to God until one's whole life becomes a single unbroken prayer.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "goal-of-monastic-life"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'This' is explained by the following clause.",
+      "reviewer_why": "\"This, I say\" is resolved inside the sentence (\"that the mind...\")"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Defines the end of perfection completely.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Sets the horizon of the whole spiritual life.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Isaac's summary statement of the monk's goal.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'One continuous prayer.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Isaac's own conclusion to ch. 7.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": "'This' points forward to the 'that'-clause inside the same sentence, not to earlier text.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

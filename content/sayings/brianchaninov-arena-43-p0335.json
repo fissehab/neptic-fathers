@@ -1,0 +1,101 @@
+{
+  "id": "brianchaninov-arena-43-p0335",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 43,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 43"
+  },
+  "excerpt": {
+    "text": "One who has a living faith in God and who surrenders himself to God with self-renunciation, remains untroubled in all trials and temptations caused by evil spirits, and sees in the fiends only the blind tools of divine providence. Without paying any attention to them during trials caused by them, he surrenders himself entirely to the will of God. Surrender to the will of God is a calm, restful haven in all trials and afflictions.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 335,
+      "printed_end": 335,
+      "pdf": 335,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Living faith and surrender to God's will leave one untroubled by demonic trials, seeing the demons as blind tools of providence.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "surrender-to-god",
+    "faith",
+    "providence",
+    "peace"
+  ],
+  "day_themes": [
+    "surrender-to-god",
+    "faith",
+    "providence",
+    "enemy-tactics"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Self-contained",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole teaching",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Peace in trials",
+      "reviewer_why": "Peace through surrender to God."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Chapter's closing teaching",
+      "reviewer_why": "Central to his chapters on the spirits."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Haven image",
+      "reviewer_why": "'Blind tools of divine providence'; 'calm, restful haven'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful",
+      "reviewer_why": "Faithful; preceded by Macarius on God's permission."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 43, his own words; complete.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

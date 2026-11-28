@@ -1,0 +1,97 @@
+{
+  "id": "shenouda-rep-p0349",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_rep",
+  "translation": "shenouda-rep-copt-1990",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 4,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Four, 5: Contrition and humility"
+  },
+  "excerpt": {
+    "text": "You my brother were a sinner, and you are still a sinner. The difference between your previous and your present condition, is that you were a sinner and continued in sin, and perhaps you were not aware of yourself. As for now, you are a sinner, you feel you are a sinner, and you struggle with the grace of the Lord to repent.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 349,
+      "printed_end": 349,
+      "pdf": 349,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The repentant is still a sinner; the only difference is that now he knows it and struggles by grace to repent.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "self-reproach",
+    "humility-before-god"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "lifelong-repentance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct address; self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contrasts past and present state completely.",
+      "reviewer_why": "Complete paradox"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Guards the repentant against pride.",
+      "reviewer_why": "Guards the repentant against pride"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "His insistence that repentance lasts all of life.",
+      "reviewer_why": "Core of 'Contrition and humility'"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Paradox: were a sinner, still a sinner.",
+      "reviewer_why": "'You were a sinner and you are still a sinner' is striking"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contiguous span, unaltered.",
+      "reviewer_why": "Context warns against 'when I was a sinner'"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Sobering paradox against spiritual pride after conversion; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

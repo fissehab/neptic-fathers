@@ -1,0 +1,589 @@
+{
+  "_note": "Glossary of ascetic terms (DESIGN 3.7), written for this app in our own words. Pronunciations follow the 'stress' respellings in content/pronunciations.json. 'match' lists the words that count as a use of the term in the sayings or days.",
+  "terms": [
+    {
+      "id": "abba-amma",
+      "term": "Abba, Amma",
+      "definition": "Aramaic for \"father\" and \"mother.\" In the Egyptian desert these were the names given to experienced monks and nuns who guided others. An abba or amma was not an office but a person whose life and words had been tested, and to whom younger monks came asking for \"a word.\"",
+      "pronunciation": "AB-ba, AM-ma",
+      "lang": null,
+      "match": [
+        "abba",
+        "amma"
+      ]
+    },
+    {
+      "id": "akedia",
+      "term": "akedia",
+      "definition": "Greek for \"listlessness\" or \"despondency\"; also spelled acedia or accidie. It is a heavy weariness of soul that makes prayer and work seem pointless and the cell unbearable, and urges the monk to escape. The Fathers call it the \"noonday demon\" and answer it with perseverance and manual work.",
+      "pronunciation": "uh-KEE-dee-uh",
+      "lang": "el-Latn",
+      "match": [
+        "akedia",
+        "acedia",
+        "accidie",
+        "despondency",
+        "listlessness",
+        "listless"
+      ]
+    },
+    {
+      "id": "apatheia",
+      "term": "apatheia",
+      "definition": "Greek for \"dispassion.\" It is not indifference or lack of feeling, but freedom from the tyranny of the passions, so that the soul's powers are turned towards God and love becomes possible without hindrance. The Fathers see it as a gift of grace, reached through long struggle.",
+      "pronunciation": "ah-puh-THEE-uh",
+      "lang": "el-Latn",
+      "match": [
+        "apatheia",
+        "dispassion",
+        "dispassionate"
+      ]
+    },
+    {
+      "id": "askesis",
+      "term": "askesis",
+      "definition": "Greek for \"training\" or \"exercise,\" the word from which \"ascetic\" comes. It means the disciplines of the spiritual life, such as fasting, vigil, prayer, silence and labour, undertaken not for their own sake but to free the soul from the passions and open it to grace.",
+      "pronunciation": "as-KEE-sis",
+      "lang": "el-Latn",
+      "match": [
+        "askesis",
+        "ascesis",
+        "ascetic",
+        "asceticism",
+        "ascetics"
+      ]
+    },
+    {
+      "id": "attention",
+      "term": "Attention",
+      "definition": "Translating the Greek prosochē, the steady turning of the mind to God and to what passes within oneself. Attention and watchfulness are closely linked in the Fathers: without attention prayer becomes mere words, and the thoughts enter unnoticed.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "attention",
+        "attentive",
+        "attentiveness"
+      ]
+    },
+    {
+      "id": "cell",
+      "term": "Cell",
+      "definition": "The small dwelling of a monk or nun. In the desert the cell was more than a room: staying in it with patience was itself a spiritual discipline, and the elders taught that the cell, patiently kept, would teach the monk everything he needed.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "cell"
+      ]
+    },
+    {
+      "id": "compunction",
+      "term": "Compunction",
+      "definition": "Translating the Greek katanyxis, a \"piercing\" of the heart. It is the deep inner tenderness and sorrow that comes when the heart is touched by the awareness of sin and of God's love. It often brings tears and leads to humble, grateful prayer.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "compunction",
+        "katanyxis",
+        "contrition",
+        "contrite"
+      ]
+    },
+    {
+      "id": "dejection",
+      "term": "Dejection",
+      "definition": "Translating the Greek lypē, a sorrow that discourages and weighs the soul down, often born of disappointed desires or wounded pride. The Fathers distinguish it from godly sorrow, which leads to repentance and joy, and count it among the eight principal passions.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "dejection",
+        "dejected"
+      ]
+    },
+    {
+      "id": "demons",
+      "term": "Demons",
+      "definition": "In the Fathers, fallen angels who tempt human beings, chiefly by suggesting thoughts. The desert teaching is sober about them: they have no power over a humble soul that calls on Christ, and they are defeated above all by humility.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "demon",
+        "demons",
+        "devil",
+        "enemy"
+      ]
+    },
+    {
+      "id": "discernment",
+      "term": "Discernment",
+      "definition": "Translating the Greek diakrisis, also rendered \"discrimination\" or \"discretion.\" It is the God-given ability to tell good thoughts from evil and true grace from deception, and to keep the right measure in ascetic effort. The desert fathers taught that it is born of humility and of opening one's thoughts to an elder.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "discernment",
+        "discrimination",
+        "discretion",
+        "diakrisis"
+      ]
+    },
+    {
+      "id": "fasting",
+      "term": "Fasting",
+      "definition": "Abstaining from food or from certain foods, as practised by the Church in its seasons and by monks in their rule. The Fathers value it as a weapon against the passions, but insist that it is useless without humility and love, and harmful if done to be seen.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "fasting",
+        "fast",
+        "fasts"
+      ]
+    },
+    {
+      "id": "fear-of-god",
+      "term": "Fear of God",
+      "definition": "In Scripture \"the beginning of wisdom.\" The Fathers distinguish the fear of punishment, proper to beginners, from the reverent fear of grieving God whom one loves. The perfect love of the saints casts out the first but keeps the second.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "fear of god"
+      ]
+    },
+    {
+      "id": "grace",
+      "term": "Grace",
+      "definition": "God's own life and power freely given to human beings, which heals, enlightens and unites them to Him. The Fathers teach that grace is planted in the heart at baptism and grows active as we cooperate with it through repentance and the commandments.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "grace"
+      ]
+    },
+    {
+      "id": "heart",
+      "term": "Heart",
+      "definition": "In Scripture and the Fathers, the heart is not only the seat of feeling but the spiritual centre of the whole person, where we meet God and where the battle with sin is fought. To \"descend into the heart\" is to gather the mind there in prayer.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "heart"
+      ]
+    },
+    {
+      "id": "hesychia",
+      "term": "hesychia",
+      "definition": "Greek for \"stillness\" or \"quiet.\" It means outward quiet, such as solitude and silence, but above all an inner calm in which the mind, freed from distraction, rests in God through prayer. Those who devote themselves to it are called hesychasts.",
+      "pronunciation": "hess-ee-KEE-uh",
+      "lang": "el-Latn",
+      "match": [
+        "hesychia",
+        "stillness",
+        "hesychast",
+        "hesychasts",
+        "hesychasm"
+      ]
+    },
+    {
+      "id": "humility",
+      "term": "Humility",
+      "definition": "For the Fathers, the foundation and guardian of all virtues: a true knowledge of oneself before God, which ascribes every good to Him and thinks oneself the least of all. It is not self-contempt but freedom from self-importance, and it is learned from Christ, who was meek and humble of heart.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "humility",
+        "humble",
+        "humbled"
+      ]
+    },
+    {
+      "id": "logismoi",
+      "term": "logismoi",
+      "definition": "Greek for \"thoughts\" (singular logismos). In ascetic writing the word often means the suggestions, images and inner arguments that press on the mind and, if welcomed, lead to sin. The Fathers teach us to notice them early and to reject them with prayer.",
+      "pronunciation": "loh-ghiz-MOY",
+      "lang": "el-Latn",
+      "match": [
+        "logismoi",
+        "logismos",
+        "thoughts",
+        "evil thoughts"
+      ]
+    },
+    {
+      "id": "metanoia",
+      "term": "metanoia",
+      "definition": "Greek for \"repentance,\" literally a change of mind. It is not only regret for past sins but a turning of the whole person back to God, renewed every day. In Orthodox usage the word also means a prostration, the bodily sign of that turning.",
+      "pronunciation": "meh-tuh-NOY-uh",
+      "lang": "el-Latn",
+      "match": [
+        "metanoia",
+        "repentance",
+        "repent",
+        "penitence"
+      ]
+    },
+    {
+      "id": "mount-athos",
+      "term": "Mount Athos",
+      "definition": "A mountainous peninsula in northern Greece, called the Holy Mountain, devoted to monastic life for more than a thousand years and dedicated to the Mother of God. It became the heart of the hesychast tradition. Its monks are called Athonites or Hagiorites.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "athos",
+        "athonite",
+        "holy mountain"
+      ]
+    },
+    {
+      "id": "nepsis",
+      "term": "nepsis",
+      "definition": "Greek for \"watchfulness\" or \"sobriety\": the alert, clear attention of the heart that keeps guard over the thoughts and turns continually to God. From it comes the word \"neptic,\" used of the Fathers who wrote on this inner watch, and of the Philokalia, the great collection of their writings.",
+      "pronunciation": "NEP-sis",
+      "lang": "el-Latn",
+      "match": [
+        "nepsis",
+        "neptic",
+        "watchfulness",
+        "watchful",
+        "sobriety",
+        "sober"
+      ]
+    },
+    {
+      "id": "kellia-nitria",
+      "term": "Nitria and Kellia",
+      "definition": "Two great monastic settlements south of Alexandria. Nitria was founded about 330 by St Amoun; Kellia, \"the Cells,\" grew up deeper in the desert for monks seeking greater solitude, its cells spread out so that the monks could not see or hear one another.",
+      "pronunciation": "NIT-ree-uh and KEL-ee-uh",
+      "lang": null,
+      "match": [
+        "nitria",
+        "kellia",
+        "the cells"
+      ]
+    },
+    {
+      "id": "nous",
+      "term": "nous",
+      "definition": "Greek for the highest faculty of the soul, often translated \"intellect\" or \"mind.\" It is not reasoning alone but the spiritual eye by which a person can know God directly. When purified and gathered into the heart, the nous becomes the place of prayer.",
+      "pronunciation": "NOOSE",
+      "lang": "el-Latn",
+      "match": [
+        "nous",
+        "intellect",
+        "mind",
+        "noetic"
+      ]
+    },
+    {
+      "id": "obedience",
+      "term": "Obedience",
+      "definition": "In the monastic life, the free cutting off of one's own will by submitting to a spiritual father or community for Christ's sake. The Fathers praise it as a path to humility and freedom from the passions, since self-will is the root of many falls.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "obedience",
+        "obedient"
+      ]
+    },
+    {
+      "id": "passions",
+      "term": "Passions",
+      "definition": "In the Fathers, disordered desires and habits that have taken hold of the soul, such as gluttony, lust, avarice, anger, dejection, despondency, vainglory and pride. They are distortions of good powers given by God, and the ascetic life seeks their healing, not the destruction of human nature.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "passion",
+        "passions"
+      ]
+    },
+    {
+      "id": "penthos",
+      "term": "penthos",
+      "definition": "Greek for \"mourning.\" It is the sorrow of the heart for one's sins and for separation from God, together with longing for Him. The Fathers call it a joyful sorrow, since it is full of hope, and they link it to the Lord's beatitude, \"Blessed are they that mourn.\"",
+      "pronunciation": "PEN-thos",
+      "lang": "el-Latn",
+      "match": [
+        "penthos",
+        "mourning",
+        "mourn"
+      ]
+    },
+    {
+      "id": "philokalia",
+      "term": "Philokalia",
+      "definition": "Greek for \"love of the beautiful.\" A collection of writings by Fathers from the fourth to the fifteenth century on watchfulness, prayer and the inner life, compiled by St Nicodemus the Hagiorite and St Makarios of Corinth and published in Venice in 1782.",
+      "pronunciation": "fil-oh-kuh-LEE-uh",
+      "lang": null,
+      "match": [
+        "philokalia"
+      ]
+    },
+    {
+      "id": "praxis",
+      "term": "praxis",
+      "definition": "Greek for \"practice\": the active part of the spiritual life, keeping the commandments, struggling against the passions and acquiring the virtues. The Fathers teach that praxis purifies the soul and prepares it for contemplation, and that the two belong together.",
+      "pronunciation": "PRAK-sis",
+      "lang": "el-Latn",
+      "match": [
+        "praxis",
+        "practice of the virtues",
+        "practice"
+      ]
+    },
+    {
+      "id": "prayer-rope",
+      "term": "Prayer rope",
+      "definition": "A cord of knotted wool, usually of thirty-three, fifty or a hundred knots, used to keep count of prayers such as the Jesus Prayer. Called komboskini in Greek and chotki in Russian, it helps keep the attention but is a servant of prayer, never a measure of achievement.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "prayer rope",
+        "prayer-rope",
+        "chotki",
+        "komboskini"
+      ],
+      "used_in": "app: Jesus Prayer screen (rope counter)"
+    },
+    {
+      "id": "prelest",
+      "term": "prelest",
+      "definition": "A Russian word (from the Slavonic) meaning spiritual delusion: the state of one who mistakes pride, imagination or false experiences for holiness and grace. St Ignatius Brianchaninov and others warn that humility, obedience and honest counsel from a spiritual father are the safeguards against it.",
+      "pronunciation": "PREH-lest",
+      "lang": "ru-Latn",
+      "match": [
+        "prelest",
+        "delusion",
+        "self-deception",
+        "deceived"
+      ]
+    },
+    {
+      "id": "pride",
+      "term": "Pride",
+      "definition": "The last and deadliest of the passions in the Fathers' teaching: the soul attributing its goods to itself instead of God and setting itself above others. It cuts the soul off from grace. Its remedy is humility, self-reproach and gratitude for every gift.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "pride",
+        "proud",
+        "self-conceit"
+      ]
+    },
+    {
+      "id": "pure-prayer",
+      "term": "Pure prayer",
+      "definition": "Prayer freed from distracting thoughts and images, in which the mind stands before God alone. The Fathers describe it as a gift of grace that follows the purification of the heart, and warn against confusing it with imagined visions.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "pure prayer"
+      ]
+    },
+    {
+      "id": "recluse",
+      "term": "Recluse",
+      "definition": "A monk or nun who lives in strict solitude, sometimes never leaving the cell, devoted to prayer. Anchorites and hermits likewise live apart from community. The Fathers regard this as a calling for the experienced, not an escape, and recluses such as St Theophan often guided many by letter.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "recluse",
+        "reclusion",
+        "hermit",
+        "anchorite",
+        "anchorites"
+      ]
+    },
+    {
+      "id": "remembrance-of-death",
+      "term": "Remembrance of death",
+      "definition": "The steady awareness that this life is short and that we shall stand before God. The Fathers do not intend it to cause fear for its own sake, but to bring sobriety, repentance and freedom from attachment, so that each day is lived as a gift.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "remembrance of death",
+        "death"
+      ]
+    },
+    {
+      "id": "remembrance-of-god",
+      "term": "Remembrance of God",
+      "definition": "Keeping God continually present to the mind and heart, often through a short prayer such as the Jesus Prayer. The Fathers teach that idle talk, distraction and the passions scatter it, while watchfulness and humility preserve it.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "remembrance of god",
+        "remembrance of the lord",
+        "remember god"
+      ]
+    },
+    {
+      "id": "renunciation",
+      "term": "Renunciation",
+      "definition": "Leaving behind possessions, worldly ambition and finally one's own self-will in order to follow Christ. St John Cassian describes three renunciations: of material things, of former habits and passions, and of everything visible for the sake of the things of God.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "renunciation",
+        "self-renunciation",
+        "renounce"
+      ]
+    },
+    {
+      "id": "scetis",
+      "term": "Scetis",
+      "definition": "A desert valley west of the Nile Delta, today the Wadi el-Natrun, where St Macarius the Great settled about 330. It became one of the great centres of early monasticism. Several of its ancient monasteries are still inhabited by Coptic monks today.",
+      "pronunciation": "SKEE-tis",
+      "lang": null,
+      "match": [
+        "scetis",
+        "scete",
+        "sketis"
+      ]
+    },
+    {
+      "id": "self-distrust",
+      "term": "Self-distrust",
+      "definition": "A key teaching of Unseen Warfare and of many Fathers: we should not rely on our own strength, judgement or virtue, which fail us, but place all our trust in God. Distrust of self and trust in God belong together, so that weakness leads to prayer rather than despair.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "self-distrust",
+        "distrust of oneself",
+        "distrust"
+      ]
+    },
+    {
+      "id": "self-reproach",
+      "term": "Self-reproach",
+      "definition": "Taking the blame on oneself rather than accusing others or circumstances. The desert fathers saw it as a short and sure way to peace and humility. It is not anxious self-hatred but an honest acceptance of one's own responsibility before the mercy of God.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "self-reproach",
+        "self-condemnation",
+        "self-condemning",
+        "blame"
+      ]
+    },
+    {
+      "id": "spiritual-father",
+      "term": "Spiritual father",
+      "definition": "A priest or experienced elder who guides a person in the spiritual life, hears the confession of sins and of thoughts, and prays for them. The Fathers insist on the need for such guidance and warn against relying on one's own judgement alone.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "spiritual father",
+        "father confessor",
+        "confession",
+        "confessor"
+      ]
+    },
+    {
+      "id": "spiritual-warfare",
+      "term": "Spiritual warfare",
+      "definition": "The Fathers' name for the inner struggle against the passions and the temptations of the demons, fought chiefly in the thoughts. Its weapons are prayer, watchfulness, humility, the name of Jesus and the sacraments, and its victory belongs to Christ.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "warfare",
+        "unseen warfare",
+        "struggle",
+        "battle"
+      ]
+    },
+    {
+      "id": "stages-of-a-thought",
+      "term": "Stages of a thought",
+      "definition": "The Fathers describe how a sin grows: first a provocation, a thought or image that simply appears; then attention and conversation with it; then assent; then captivity, when the soul is carried off against its will; and finally a settled passion. Watchfulness aims to stop the thought at the first stage.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "provocation",
+        "assent",
+        "prepossession",
+        "assault",
+        "captivity"
+      ]
+    },
+    {
+      "id": "staretz",
+      "term": "staretz",
+      "definition": "Russian for \"elder\" (plural startsy): an experienced monk, often but not always a priest, who guides others in the spiritual life through prayer, counsel and discernment. Elders like those of Optina and St Silouan continued the tradition of the desert abbas.",
+      "pronunciation": "STAR-ets",
+      "lang": "ru-Latn",
+      "match": [
+        "staretz",
+        "starets",
+        "startsy",
+        "elder",
+        "elders"
+      ]
+    },
+    {
+      "id": "tears",
+      "term": "Tears",
+      "definition": "The Fathers speak often of the \"gift of tears\": weeping in prayer that springs from compunction, from grief over sin or from joy in God's love. They value such tears as cleansing the soul, but warn against forcing them or taking pride in them.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "tears"
+      ]
+    },
+    {
+      "id": "jesus-prayer",
+      "term": "The Jesus Prayer",
+      "definition": "The short prayer \"Lord Jesus Christ, Son of God, have mercy on me, a sinner,\" or a shorter form of it, repeated with attention and humility. Rooted in the Gospel cries for mercy and in the desert practice of short prayers, it became the central prayer of the hesychast tradition.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "jesus prayer",
+        "prayer of jesus",
+        "lord jesus christ"
+      ]
+    },
+    {
+      "id": "theoria",
+      "term": "theoria",
+      "definition": "Greek for \"contemplation\" or \"vision.\" In the Fathers it means the spiritual seeing of God's purpose in creation and, at its height, of God Himself, given to those purified by the practice of the virtues. It is a gift of grace, not a technique.",
+      "pronunciation": "thee-oh-REE-uh",
+      "lang": "el-Latn",
+      "match": [
+        "theoria",
+        "contemplation"
+      ]
+    },
+    {
+      "id": "unceasing-prayer",
+      "term": "Unceasing prayer",
+      "definition": "St Paul's call to \"pray without ceasing,\" which the desert monks took literally. They sought to keep remembrance of God through work, rest and conversation, often by repeating a short prayer, until prayer became the steady background of the whole of life.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "unceasing",
+        "without ceasing",
+        "ceaseless",
+        "pray always"
+      ]
+    },
+    {
+      "id": "vainglory",
+      "term": "Vainglory",
+      "definition": "The desire to be praised and admired by others, sometimes called self-esteem in the Philokalia. The Fathers warn that it attacks even good deeds, fasting and prayer, turning them into display. It is overcome by doing good in secret and by humility.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "vainglory",
+        "self-esteem",
+        "vain-glory"
+      ]
+    },
+    {
+      "id": "vigil",
+      "term": "Vigil",
+      "definition": "Keeping watch in prayer through part or all of the night, in obedience to the Lord's command to watch and pray. With fasting, it is one of the bodily disciplines the Fathers recommend, always with discretion and as a help to the inner watch.",
+      "pronunciation": null,
+      "lang": null,
+      "match": [
+        "vigil",
+        "vigils"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "watchfulness-05",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "As If Dying Tomorrow",
+  "theme": "watchfulness",
+  "day_theme": "remembrance-of-death",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-28-p0199",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-06-11",
+      "role": "deepening"
+    },
+    {
+      "id": "evagrios-watchfulness-001",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Ignatius Brianchaninov, a nineteenth-century Russian bishop, opens a chapter of The Arena on the remembrance of death, which he counsels monks to practise daily. St John Climacus, a seventh-century abbot of the monastery on Mount Sinai, devotes the sixth step of The Ladder of Divine Ascent to the same remembrance. Evagrios the Solitary, a fourth-century deacon who became a monk in the Egyptian deserts of Nitria and Kellia, gives this counsel first in a collection of short texts on watchfulness preserved in the Philokalia.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-28-p0199": "Our fallen mind forgets death unless we compel ourselves to remember it, and then we live as if immortal, giving all our activity to the world.",
+      "climacus-ladder-06-11": "The remembrance of death, judgment and God cannot be kept by one who yields at the same time to material cares and distractions.",
+      "evagrios-watchfulness-001": "A monk should act as if he will die tomorrow, to stay diligent, yet care for his body as if it will live long, to keep his self-control balanced."
+    },
+    "paragraphs": [
+      "St Ignatius begins with a hard truth about our fallen state: the mind is so darkened that unless we compel ourselves to remember death we forget it entirely. Then we live on earth as if we were immortal, giving all our activity to the world and none to the passage into eternity. St John Climacus shows why the remembrance slips away so easily. It cannot live alongside a heart given over to material cares and distractions; to try to hold both, he says, is like swimming while trying to clap one's hands. St Ignatius and St John both speak of effort, and Evagrios gives that effort its proper measure. Act as if you will die tomorrow, and listlessness is cut off and diligence grows; yet treat the body as if it will live for many years, so that it stays sound and self-control remains balanced. The remembrance of death is not anxiety or harshness, but a sober readiness that keeps the soul awake.",
+      "The wise man of the Old Testament puts the whole teaching in one line: [[s1]]. To remember the end is not to despise this life but to do each thing in its light. The Lord's parable of the rich man shows what St Ignatius means by living as if immortal: a man filling his barns, planning for many years, and never thinking of the night when his soul would be required: [[s2]]. The question for us is how to keep the end in view in the middle of ordinary tasks, without letting cares crowd it out and without neglecting the body God has given."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Sir 7:36",
+        "tr": "brenton",
+        "quote": "Whatsoever thou takest in hand, remember the end, and thou shalt never do amiss",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Luke 12:20",
+        "tr": "kjv",
+        "quote": "Thou fool, this night thy soul shall be required of thee: then whose shall those things be, which thou hast provided?",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What one task today can I do while deliberately remembering that my life will end, without hurry and without neglecting my body?",
+  "coherence": {
+    "agreement": "Unless we compel ourselves to remember death we forget it and live as if immortal; that remembrance cannot live amid cares, and it is kept with balance, acting as if we die tomorrow while caring for the body as if we live long.",
+    "roles": {
+      "core": "St Ignatius gives the core: our darkened mind forgets death unless forced to remember, and then lives on earth as if immortal.",
+      "deepening": "St John Climacus deepens it: to keep the remembrance of death while yielding to cares is like swimming while clapping one's hands.",
+      "application": "Evagrios applies it with discretion: act as if you will die tomorrow, but treat your body as if it will live many years."
+    },
+    "no_distortion": "'World' in Ignatius is life given over to earthly concerns (world-passions); 'fear' is the reverent fear of the transition to eternity (fear-of-god).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern remembrance of death.",
+        "agreement": "Consistent; Evagrios adds balance without weakening it.",
+        "progression": "Need, obstacle, balanced practice.",
+        "voices": "Russian, Sinai and desert voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: remembrance of death.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Why we forget, cares make it impossible, balanced practice.",
+        "voices": "Brianchaninov, Climacus, Evagrios.",
+        "fit": "Lengths 67/40/55 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in punctuation. Arena ch. 28, Ladder 6.11 and Evagrios (Extracts on Watchfulness 1) verified; the balance in Evagrios is kept. Fixed: P2 had the marker standing as its own sentence ('would be required. [[s2]].'); now 'would be required: [[s2]].' Sir 7:36 LXX and Luke 12:20 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

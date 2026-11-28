@@ -1,0 +1,132 @@
+{
+  "id": "stillness-08",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Inner Chamber",
+  "theme": "stillness",
+  "day_theme": "solitude",
+  "sayings": [
+    {
+      "id": "peter-treasury-p0107",
+      "role": "core"
+    },
+    {
+      "id": "ward-syncletica-019",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-09-35",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Peter of Damaskos, a twelfth-century Byzantine monk, wrote A Treasury of Divine Knowledge, found in the third volume of the Philokalia; this passage comes from his chapter on obedience and stillness. Amma Syncletica, a fourth-century Desert Mother of Alexandria, is among the few women whose sayings are kept in the Sayings of the Desert Fathers. Abba Isaac speaks in St John Cassian's ninth Conference, the first of two on prayer, where he explains the Gospel command to pray in one's chamber with the door shut.",
+  "meditation": {
+    "meanings": {
+      "peter-treasury-p0107": "Stillness alone engenders knowledge of God, helping even the weakest by freeing them from the cares and encounters that darken the intellect.",
+      "ward-syncletica-019": "Solitude is a matter of the mind: one may live in the mountains as if in a town, or be solitary in mind while living in a crowd.",
+      "cassian-conf-09-35": "To pray in the inner chamber is to withdraw the heart from the din of thoughts and anxieties and to speak to God in silence and secret."
+    },
+    "paragraphs": [
+      "St Peter of Damaskos speaks with confidence: stillness alone engenders knowledge of God, and it helps not only the strong but even the weakest and those most troubled by the passions. It lets them live without distraction, withdrawn from the cares and encounters that darken the intellect. Amma Syncletica shows where that withdrawal must finally take place. Many live in the mountains and behave as if they were in town, and waste their time; one can be solitary in mind amid a crowd, and a solitary can live in the crowd of his own thoughts. She does not deny the value of the desert, but she insists that outward solitude without inward solitude is empty. Abba Isaac in Cassian then shows how to enter that inner solitude. Explaining the Lord's command, he says we pray in our chamber when we draw our hearts away from the din of thoughts and anxieties, with the door shut when we pray with closed lips to the One who searches hearts, not words.",
+      "The words Abba Isaac is explaining are Christ's own: [[s1]]. Hannah, the mother of the prophet Samuel, prayed in silence, from the heart, before the Lord in His house: [[s2]]. Her prayer was hidden even from the priest who watched her, yet God heard it and answered. Whatever our outward circumstances, we can find the inner chamber, close its door for a few moments, and speak to God from the heart."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Matt 6:6",
+        "tr": "kjv",
+        "quote": "But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Kgdms 1:13",
+        "tr": "brenton",
+        "quote": "And she was speaking in her heart, and her lips moved, but her voice was not heard",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Amid today's noise, when will I close the door of my heart for a few moments and pray to God in secret?",
+  "coherence": {
+    "agreement": "Stillness alone engenders knowledge of God, helping even the weak; yet solitude is a matter of the mind, for one may be solitary in a crowd or crowded in solitude, so we pray in the inner chamber with the door of the heart closed.",
+    "roles": {
+      "core": "St Peter of Damaskos gives the core: stillness alone engenders knowledge of God, even for the weakest, freeing them from cares that darken the intellect.",
+      "deepening": "Amma Syncletica deepens it: many live in the mountains as in a town; one may be solitary in a crowd and crowded in solitude.",
+      "application": "Abba Isaac in Cassian applies it: we pray in our chamber when we withdraw our hearts from the din of thoughts and pray in silence to the searcher of hearts."
+    },
+    "no_distortion": "'Knowledge' in Peter is knowledge of God (knowledge-gnosis); the 'chamber' in Isaac is the inner heart.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern inner solitude.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Value, inwardness, practice.",
+        "voices": "Byzantine and desert voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: solitude of mind and heart.",
+        "agreement": "Peter's withdrawal and Syncletica's inner solitude complement each other.",
+        "progression": "Stillness engenders knowledge, solitude is inward, praying in the inner chamber.",
+        "voices": "Peter of Damaskos, Syncletica, Cassian's Isaac.",
+        "fit": "Lengths 47/60/87 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in our words. Peter of Damaskos (Obedience and Stillness), Syncletica 19 and Isaac (Conf. 9.35) verified. Fixed: P2 said Hannah prayed 'in just this way', but Cassian specifies 'closed lips' while Hannah's lips moved; now reads 'prayed in silence, from the heart'. Matt 6:6 and 1 Kgdms 1:13 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

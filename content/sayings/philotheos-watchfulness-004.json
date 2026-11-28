@@ -1,0 +1,101 @@
+{
+  "id": "philotheos-watchfulness-004",
+  "status": "published",
+  "use": "main",
+  "saint": "philotheos-sinai",
+  "speaker": null,
+  "work": "philotheos-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Philotheos of Sinai, Forty Texts on Watchfulness 4"
+  },
+  "excerpt": {
+    "text": "Where humility is combined with the remembrance of God that is established through watchfulness and attention, and also with recurrent prayer inflexible in its resistance to the enemy, there is the place of God, the heaven of the heart in which because of God's presence no demonic army dares to make a stand.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 17,
+      "printed_end": 17,
+      "pdf": 607,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility joined to watchful remembrance of God and persistent prayer makes the heart a heaven where God dwells and no demon can stand.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "humility",
+    "prayer"
+  ],
+  "subthemes": [
+    "remembrance-of-god",
+    "guarding-the-heart"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "the-heart-as-heaven"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole text 4."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on watchfulness, humility, prayer: a teaching to take into the day.",
+      "reviewer_why": "Humility + watchfulness + prayer."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Watchfulness and remembrance of God are the subject of the Forty Texts.",
+      "reviewer_why": "Central to Philotheos."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image of the heart as a heaven, the place of God.",
+      "reviewer_why": "Heaven of the heart; no demonic army dares stand."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Context consistent."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

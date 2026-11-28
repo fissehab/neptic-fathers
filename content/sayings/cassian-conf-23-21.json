@@ -1,0 +1,96 @@
+{
+  "id": "cassian-conf-23-21",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "theonas",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 23,
+    "paragraph": 21,
+    "abba": null,
+    "label": "Conference 23, ch. 21 (Abba Theonas)"
+  },
+  "excerpt": {
+    "text": "we ought not to suspend ourselves from the Lord's Communion because we confess ourselves sinners, but should more and more eagerly hasten to it for the healing of our soul, and purifying of our spirit, and seek the rather a remedy for our wounds with humility of mind and faith, as considering ourselves unworthy to receive so great grace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 653,
+      "printed_end": 653,
+      "pdf": 673,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Knowing ourselves sinners should send us to Holy Communion humbly for healing, not keep us away from it.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "holy-communion"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "humility-before-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Begins after the all-caps 'YET' (dropped); fully clear.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel and its spirit.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical, sacramental counsel against scrupulous self-exclusion.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The practical conclusion of the whole Conference on sinlessness.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Communion as remedy for wounds rather than reward for the worthy.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole sentence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

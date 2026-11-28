@@ -1,0 +1,132 @@
+{
+  "id": "spiritual-warfare-07",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Untroubled in God's Hands",
+  "theme": "spiritual-warfare",
+  "day_theme": "enemy-tactics",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-43-p0335",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0429",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-23-41",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Ignatius Brianchaninov (1807-1867), a Russian bishop and ascetic writer, wrote The Arena as counsel for monks; this passage ends a chapter on how the fallen spirits make war on people. St Silouan the Athonite (1866-1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, writes on spiritual warfare from his own experience of having been deceived. St John Climacus, abbot of Sinai in the seventh century, speaks in Step 23 of The Ladder of Divine Ascent, on pride and on blasphemous thoughts.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-43-p0335": "One who has living faith and surrenders himself to God remains untroubled in trials caused by evil spirits, seeing them only as blind tools of providence, and finds in God's will a calm haven.",
+      "silouan-p0429": "Weeping and humility keep the soul under the protection of grace, while the proud mind is open to intrusive thoughts and false visions, even to the point of conversing with devils.",
+      "climacus-ladder-23-41": "No one should think that blasphemous thoughts are his own guilt, for the Lord who knows the heart knows they come from our enemies."
+    },
+    "paragraphs": [
+      "St Ignatius teaches that the evil spirits can tempt only as far as God allows. One who has a living faith and gives himself to God with self-renunciation therefore remains untroubled in all their trials. He sees in them only blind instruments of a providence that is still at work, pays them no attention, and rests in the will of God as in a quiet harbour. St Silouan deepens this by naming what keeps the soul in that harbour. When we weep and humble ourselves, grace preserves us; when we abandon weeping and humility, intrusive thoughts and visions can lead us astray. The humble soul neither sees visions nor wants to, but prays with an undistracted mind, while the puffed-up mind is open to imaginings and even to the devils themselves. He writes this, he says, because he was twice deceived. St John Climacus then speaks to one of the most painful assaults, blasphemous thoughts. No one need think the guilt is his, for the Lord knows the heart and knows that such words come from our foes. In the same step he adds that these thoughts lose their power when they are confessed rather than hidden.",
+      "The Psalmist prays in the humility St Silouan describes: [[s1]]. The humble heart does not reach for extraordinary experiences, and so the enemy finds nothing to seize. When Samuel looked at the sons of Jesse, God taught him the truth that St John Climacus relies on: [[s2]]. The Lord judges the heart, not the noise that passes through the mind. So we may ask whether we will rest in His will and let the noise pass."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 130:1",
+        "tr": "brenton",
+        "quote": "O Lord, my heart is not exalted, neither have mine eyes been haughtily raised: neither have I exercised myself in great matters, nor in things too wonderful for me",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Kgdms 16:7",
+        "tr": "brenton",
+        "quote": "God sees not as a man looks; for man looks at the outward appearance, but God looks at the heart",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When unwanted or disturbing thoughts come today, will I humbly entrust myself to God's will instead of fearing them as my own?",
+  "coherence": {
+    "agreement": "One who surrenders to God's will stays untroubled in demonic trials, seeing the demons as blind tools of providence; weeping and humility keep us from delusion, and unwanted blasphemous thoughts are not our guilt, for God knows they come from the enemy.",
+    "roles": {
+      "core": "St Ignatius gives the core: living faith and self-surrender leave one untroubled in all trials caused by evil spirits; surrender to God's will is a calm haven.",
+      "deepening": "St Silouan deepens it: when we weep and humble ourselves, grace preserves us; the puffed-up mind is open to intrusive thoughts and visions.",
+      "application": "St John Climacus applies it: no one need think blasphemous thoughts are his own guilt; the Lord knows they come from our foes."
+    },
+    "no_distortion": "'Visions' in Silouan are false visions sought by pride; all three speak of the demons' assaults.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern calm and humility under demonic assault.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, safeguard, consolation.",
+        "voices": "Russian, modern Athonite and Sinai voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: how the enemy works and how to be untouched.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Surrender to God, humility guards from delusion, blasphemous thoughts are not ours.",
+        "voices": "Brianchaninov, Silouan, Climacus.",
+        "fit": "Lengths 75/75/42 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Arena ch. 43 (closing paragraph), Silouan on his two delusions, and Ladder 23.41 (with 23.40 on confession) verified; 'visions' are the false visions pride seeks. Ps 130:1 LXX and 1 Kgdms 16:7 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

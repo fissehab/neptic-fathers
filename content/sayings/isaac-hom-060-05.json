@@ -1,0 +1,95 @@
+{
+  "id": "isaac-hom-060-05",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 60,
+    "paragraph": 5,
+    "abba": null,
+    "label": "Homily 60, ¶5"
+  },
+  "excerpt": {
+    "text": "Those who are truly righteous always think within themselves that they are unworthy of God. They are proven to be truly righteous by the fact that they consider themselves wretched and unworthy of God’s care.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 293,
+      "printed_end": 293,
+      "pdf": 397,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The truly righteous always count themselves unworthy of God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-reproach"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "humility-before-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Claim and proof.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Sets a clear mark of holiness.",
+      "reviewer_why": "Righteous count themselves unworthy"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Homily 60 on not seeking signs.",
+      "reviewer_why": "Homily 60 (OCR, image pdf 397 checked)"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Plain but pointed paradox.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paragraph opening.",
+      "reviewer_why": "Context consistent"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 397 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

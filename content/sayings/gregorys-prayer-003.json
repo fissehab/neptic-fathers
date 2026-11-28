@@ -1,0 +1,97 @@
+{
+  "id": "gregorys-prayer-003",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Gregory of Sinai, On Prayer: Seven Texts 3"
+  },
+  "excerpt": {
+    "text": "No one can master the intellect unless he himself is mastered by the Spirit. For the intellect is uncontrollable, not because it is by nature ever-active, but because through our continual remissness it has been given over to distraction and has become used to that.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 276,
+      "printed_end": 276,
+      "pdf": 1071,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Only one mastered by the Spirit can master the intellect, which is unruly not by nature but by our habit of remissness.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "prayer"
+  ],
+  "subthemes": [
+    "distraction-in-prayer",
+    "grace"
+  ],
+  "day_themes": [
+    "distraction-in-prayer",
+    "nepsis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Opens the section 'How to Master the Intellect in Prayer'."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete: paradox plus its explanation."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on watchfulness, prayer: a teaching to take into the day.",
+      "reviewer_why": "Explains distraction as habit, not nature: hopeful and practical."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Opening of his text 'How to Master the Intellect in Prayer'.",
+      "reviewer_why": "Mastering the intellect in prayer is central to Gregory."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Mastering and being mastered. (less vivid than his best texts).",
+      "reviewer_why": "'No one can master the intellect unless he himself is mastered by the Spirit.'"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "The following lines develop it; nothing qualifies it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

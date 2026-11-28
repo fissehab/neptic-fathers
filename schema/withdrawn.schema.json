@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/withdrawn.schema.json",
+  "title": "Withdrawn IDs (content/withdrawn.json); a withdrawn ID is never reused",
+  "type": "object",
+  "required": ["withdrawn"],
+  "properties": {
+    "withdrawn": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false, "required": ["id", "kind", "date", "reason"],
+      "properties": {"id": {"type": "string"}, "kind": {"enum": ["day", "saying"]}, "date": {"$ref": "_defs.schema.json#/$defs/date"},
+                     "reason": {"type": "string"}, "replaced_by": {"type": ["string", "null"]}}}}
+  }
+}

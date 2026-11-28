@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/theme.schema.json",
+  "title": "Theme registry (content/themes.json), frozen (DESIGN 4.5)",
+  "oneOf": [{"type": "array", "items": {"$ref": "#/$defs/theme"}},
+            {"type": "object", "required": ["themes"], "properties": {"themes": {"type": "array", "items": {"$ref": "#/$defs/theme"}}}}],
+  "$defs": {
+    "theme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "level", "label"],
+      "properties": {
+        "id": {"$ref": "_defs.schema.json#/$defs/slug"},
+        "level": {"enum": ["primary", "day-theme", "subtheme"]},
+        "parent": {"type": ["string", "null"]},
+        "label": {"type": "string"},
+        "definition": {"type": ["string", "null"]},
+        "synonyms": {"type": "array", "items": {"type": "string"}},
+        "phrases": {"type": "array", "items": {"type": "string"}},
+        "opposite": {"type": ["string", "null"]},
+        "senses": {"type": "array", "items": {"type": "object", "required": ["term", "senses"], "additionalProperties": false,
+          "properties": {"term": {"type": "string"}, "senses": {"type": "array", "minItems": 2, "items": {
+            "type": "object", "required": ["id", "label"], "additionalProperties": false,
+            "properties": {"id": {"type": "string"}, "label": {"type": "string"}}}}}}},
+        "season_affinity": {"type": "array", "items": {"$ref": "_defs.schema.json#/$defs/season"}},
+        "family": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

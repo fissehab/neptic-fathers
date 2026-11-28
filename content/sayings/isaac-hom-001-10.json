@@ -1,0 +1,99 @@
+{
+  "id": "isaac-hom-001-10",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": 10,
+    "abba": null,
+    "label": "Homily 1, ¶10"
+  },
+  "excerpt": {
+    "text": "The beginning of a man's true life is the fear of God. But the fear of God does not consent to dwell in a soul that is distracted over outward things.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 4,
+      "printed_end": 4,
+      "pdf": 120,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "True life begins with the fear of God, which cannot dwell in a soul scattered among outward things.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness",
+    "asceticism"
+  ],
+  "subthemes": [
+    "guarding-thoughts",
+    "freedom-from-cares"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "freedom-from-cares",
+    "fear-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained numbered maxim.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Statement and condition.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Points to recollection as the soil of godly fear.",
+      "reviewer_why": "Fear of God and distraction"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens Isaac's whole teaching in Homily 1.",
+      "reviewer_why": "Homily 1 on renunciation; Homily 1 has printed paragraph numbers and this is para 10 (label correct)"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Plain but pointed.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole paragraph.",
+      "reviewer_why": "Numbered paragraph stands alone"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

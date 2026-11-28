@@ -1,0 +1,99 @@
+{
+  "id": "matthew-prayer-p0191",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 9: Bridling the Mind"
+  },
+  "excerpt": {
+    "text": "When the love of God warms the heart, it holds sway not merely over the mind or senses, but the whole person. We are ushered into a repose and quietude, which are nothing other than paradise. This is due to the degree of security and infinite tranquility that a person feels when living in the presence of the almighty, omnipotent God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 191,
+      "printed_end": 191,
+      "pdf": 189,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "When the love of God warms the heart it gathers the whole person into a stillness like paradise, the peace of living in God's presence.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "attention-in-prayer",
+    "love-of-god",
+    "remembrance-of-god"
+  ],
+  "day_themes": [
+    "attention-in-prayer",
+    "love-of-god",
+    "one-thing-needful"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names its subject (the love of God).",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cause (love) and fruit (repose in God's presence).",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Shows love as the way to a collected mind in prayer.",
+      "reviewer_why": "Love as the way to stillness"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "His answer to distraction: love, not coercion.",
+      "reviewer_why": "Bridling the mind"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Nothing other than paradise' stays in the mind.",
+      "reviewer_why": "Paradise image"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole sentences; meaning intact.",
+      "reviewer_why": "Faithful. OCR checked (pdf 189)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Love as the true bridle of the mind in prayer; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

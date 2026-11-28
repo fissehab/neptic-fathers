@@ -1,0 +1,99 @@
+{
+  "id": "macarius-hom-11-15-b",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 11,
+    "paragraph": 15,
+    "abba": null,
+    "label": "Homily 11, §15"
+  },
+  "excerpt": {
+    "text": "Near as the body is to the soul, the Lord is nearer, to come and open the locked doors of the heart, and to bestow on us the riches of heaven. He is good and kind to man, and His promises cannot lie, if only we continue seeking Him to the end.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 88,
+      "printed_end": 88,
+      "pdf": 144,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "The Lord is nearer to us than our body to our soul, ready to open the heart if we keep seeking him to the end.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "nearness-of-god",
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "courage-and-perseverance",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear alone.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and promise with condition.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Deep consolation joined to a call to persevere.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Closing promise of Homily 11, typical of the Homilies' theme of seeking.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'Near as the body is to the soul, the Lord is nearer.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences before the doxology.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

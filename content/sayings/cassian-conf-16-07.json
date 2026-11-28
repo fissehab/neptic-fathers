@@ -1,0 +1,100 @@
+{
+  "id": "cassian-conf-16-07",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "joseph-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": 7,
+    "abba": null,
+    "label": "Conference 16, ch. 7 (Abba Joseph)"
+  },
+  "excerpt": {
+    "text": "For all things, however useful and necessary they seem, should yet be disregarded that disturbing anger may be avoided, and all things even which we think are unfortunate should be undertaken and endured that the calm of love and peace may be preserved unimpaired, because we should reckon nothing more damaging than anger and vexation, and nothing more advantageous than love.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 449,
+      "printed_end": 449,
+      "pdf": 469,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Give up anything, however useful, rather than fall into anger, and endure anything to keep love and peace.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "love-before-all",
+    "anger"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Opening 'For' is light; the rule is complete.",
+      "reviewer_why": "Opens \"For\"; complete statement"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Rule and reason.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Plain rule for community life.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Heart of Joseph's teaching on friendship (ch. 7 title: nothing before love, nothing below anger).",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear antithesis of anger and love.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Quoted in sequence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": "Opening 'For' is a light explanatory connective; the sentence is a complete rule.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

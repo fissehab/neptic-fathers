@@ -1,0 +1,132 @@
+{
+  "id": "repentance-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "No stain God cannot wash away",
+  "theme": "repentance",
+  "day_theme": "hope-against-despair",
+  "sayings": [
+    {
+      "id": "karpathos-supplement-p0324",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-04-24",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-faith-p0036",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nineveh",
+    "great-lent"
+  ],
+  "context_note": "St John of Karpathos, probably a seventh-century bishop of the island of Karpathos, added A Supplement to his One Hundred Texts for monks who had written to him; it is in the first volume of the Philokalia. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here urge a quick and hopeful conversion. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, wrote The Life of Faith; this passage comes from its chapter on what faith is. Despair here means losing hope in God's mercy.",
+  "meditation": {
+    "meanings": {
+      "karpathos-supplement-p0324": "No stain belongs to our nature; if oil removes tar from the hands, how much more easily can the Lord cleanse us with His mercy, though we are tempted every day.",
+      "macarius-hom-04-24": "Despair over past sins is itself a wrong, breeding sloth and recklessness, when the Lord's great kindness is over all people.",
+      "shenouda-faith-p0036": "Even in a fall, believe that there is a power to save you: if you are weaker than the devils, God who loves you is stronger."
+    },
+    "paragraphs": [
+      "St John of Karpathos speaks to a monk overwhelmed by his sins. What distresses you so much? No stain is intrinsic. A man with tar on his hands removes it with a little oil; how much more can you be made clean with the oil of God's mercy. You wash your clothes without difficulty; it is easier still for the Lord to cleanse you, even though you will be tempted every day. St Macarius names the danger that hides inside a sense of sin. When the memory of sins takes such hold of a person that it leads to despair, and from despair to slackness and sloth, so that he does not turn to the Lord, that despair is itself a wrong. The Lord's great kindness is over the whole human race. Pope Shenouda gives the act of faith that answers despair. Even in your fall, believe that there is a power to save you. If you are weaker than the devils, believe that God who loves you is stronger, and able to deliver you from sin. None of the three makes light of sin; all three refuse to let it have the last word.",
+      "David, after his great fall, prayed in words the Church still uses: [[s1]]. St John the Apostle gives the promise behind Karpathos' oil: [[s2]]. The cleansing is God's; our part is to come, as Macarius says, with a heart truly turned."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 50:7",
+        "tr": "brenton",
+        "quote": "thou shalt wash me, and I shall be made whiter than snow"
+      },
+      {
+        "id": "s2",
+        "ref": "1 John 1:9",
+        "tr": "kjv",
+        "quote": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is there a sin you secretly believe God cannot wash away, and will you bring it to Him today in faith?",
+  "coherence": {
+    "agreement": "No stain belongs to our nature, and God's mercy cleanses more easily than oil removes tar; despair over past sins is itself a sin that breeds sloth, so even in a fall we believe that God who loves us is stronger than the devils.",
+    "roles": {
+      "core": "St John of Karpathos gives the core: no stain is intrinsic; if a little oil removes tar, how much more will the oil of God's mercy cleanse you.",
+      "deepening": "St Macarius deepens it: to let the memory of sins lead to despair is itself an iniquity, for the Lord's kindness is over all.",
+      "application": "Pope Shenouda applies it: even in your fall believe there is a power to save you; if you are weaker than the devils, God who loves you is stronger."
+    },
+    "no_distortion": "'Despair' is loss of hope in God's mercy in all three; none makes light of sin.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about God's mercy against despair, fit for the Fast of Nineveh.",
+        "agreement": "Fully consistent.",
+        "progression": "Mercy, the sin of despair, faith in a fall.",
+        "voices": "Byzantine, desert and modern Coptic voices.",
+        "fit": "Comparable length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about hope against despair after sin.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "No stain is intrinsic, despair is itself sin, believe God is stronger.",
+        "voices": "John of Karpathos, Pseudo-Macarius, Shenouda III.",
+        "fit": "Lengths 73/78/39 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Karpathos Supplement, Macarius Hom. 4.24 and Shenouda (Life of Faith ch. 2) oppose despair without making light of sin. Ps 50:7 (51:7 KJV) and 1 John 1:9 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

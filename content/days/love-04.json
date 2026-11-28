@@ -1,0 +1,133 @@
+{
+  "id": "love-04",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Forgive, and Then Pray",
+  "theme": "love",
+  "day_theme": "forgiveness",
+  "sayings": [
+    {
+      "id": "isaiah-disc-18-01",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-09-22",
+      "role": "deepening"
+    },
+    {
+      "id": "maximos-love1-053",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, writes on forgiveness in the eighteenth of his Ascetic Discourses. Abba Isaac, a priest and elder of Scetis, speaks on prayer in the ninth of St John Cassian's Conferences, where he expounds the Lord's Prayer clause by clause; Cassian recorded these talks in Latin in Gaul in the fifth century. St Maximos the Confessor (580-662), the theologian who suffered for confessing Christ's two wills, wrote the Four Hundred Texts on Love found in the Philokalia.",
+  "meditation": {
+    "meanings": {
+      "isaiah-disc-18-01": "The Lord's word that our Father forgives us as we forgive others is fearful, because unless our heart is pure towards everyone we can ask nothing from God.",
+      "cassian-conf-09-22": "Whoever prays the Lord's Prayer without forgiving his brother from the heart calls down on himself not forgiveness but condemnation.",
+      "maximos-love1-053": "To keep the love of God we must never let a brother, or ourselves, go to sleep irritated, but be reconciled first and then offer our prayer."
+    },
+    "paragraphs": [
+      "Abba Isaiah calls it a fearful word: the Lord's command to forgive our debtors so that our Father may forgive us. Unless we see that our heart is pure towards all, we can ask nothing from God. Abba Isaac, explaining the Lord's Prayer, shows the danger hidden in its familiar words. The one who prays to be forgiven as he forgives, while refusing to forgive his brother from the heart, asks by his own lips to be judged more severely, calling down not pardon but condemnation. St Maximos turns this into a rule for each day. If we do not wish to fall away from the love of God, we must not let a brother go to bed irritated with us, nor go to bed irritated with him; we are reconciled first, and then come to Christ with a clear conscience to offer the gift of prayer.",
+      "The Lord gave this teaching a face in the parable of the servant forgiven a vast debt who would not forgive a small one. The master's question to him is addressed to every one of us: [[s1]]. Our forgiveness of others is not a price paid for God's mercy but the sign that we have truly received it. St Maximos draws his counsel from the Sermon on the Mount: [[s2]]. Prayer and reconciliation are one movement of the heart. So before we pray tonight, we look honestly to see whether anyone stands outside our peace."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 18:33",
+        "tr": "kjv",
+        "quote": "Shouldest not thou also have had compassion on thy fellowservant, even as I had pity on thee",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 5:24",
+        "tr": "kjv",
+        "quote": "first be reconciled to thy brother, and then come and offer thy gift",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is there anyone I have not forgiven from the heart, and can I make peace with him before tonight's prayer?",
+  "coherence": {
+    "agreement": "The Lord ties our forgiveness to our forgiving others, so we can ask nothing unless our heart is pure toward all; to pray the Lord's Prayer while unforgiving is to ask for condemnation, so we are reconciled before nightfall and then pray.",
+    "roles": {
+      "core": "Abba Isaiah gives the core: 'Forgive, and your Father will forgive you' is a fearful word; unless your heart is pure toward all, you can ask nothing from God.",
+      "deepening": "Abba Isaac in Cassian deepens it: whoever prays 'Forgive us as we forgive' without forgiving calls down not forgiveness but condemnation.",
+      "application": "St Maximos applies it: do not let your brother go to bed irritated with you; be reconciled, then offer your prayer."
+    },
+    "no_distortion": "All three speak of personal offences between brothers; 'condemnation' is God's judgment invoked on oneself.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about forgiveness as the condition of prayer.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, the Lord's Prayer, practice.",
+        "voices": "Desert and Byzantine voices: two buckets.",
+        "fit": "Balanced in length and tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about forgiveness as the condition of prayer.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "The Lord's command, then the Lord's Prayer as self-condemnation, then 'do not let the sun set'. The first two are close.",
+        "voices": "Three different Fathers (isaiah-scetis, isaac-cassian, maximos-confessor); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Isaiah Disc. 18, Abba Isaac, rightly named as Cassian's speaker (Conf. 9.22 on the Lord's Prayer), and Maximos Love 1.53 agree on forgiveness before prayer. The meditation's line that our forgiveness is 'not a price paid for God's mercy but the sign that we have truly received it' keeps out a juridical reading. Mt 18:33 and Mt 5:24 checked (Mt 5:24 is Maximos' own citation).",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

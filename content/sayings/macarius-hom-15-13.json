@@ -1,0 +1,96 @@
+{
+  "id": "macarius-hom-15-13",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 13,
+    "abba": null,
+    "label": "Homily 15, §13"
+  },
+  "excerpt": {
+    "text": "Go to prayer, and observe thy heart and mind, and determine to send up thy prayer to God pure, and look well there, whether there be nothing to hinder it, whether the prayer be pure, whether thy mind is wholly occupied with the Lord, as the husbandman's with his husbandry, the married man's with his wife, the merchant's with his merchandise; or whether thou bendest thy knees to prayer, while others pluck thy thoughts asunder.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 112,
+      "printed_end": 112,
+      "pdf": 168,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "At prayer, watch the heart to see whether the mind is wholly occupied with the Lord or torn apart by other thoughts.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "self-examination-in-prayer"
+  ],
+  "day_themes": [
+    "attention-in-prayer",
+    "pure-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A direct instruction.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practice and test.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A concrete self-examination for prayer.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "The inward source of thoughts and pure prayer is argued in Homily 15 §13.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Husbandman, married man, merchant; thoughts 'plucked asunder'.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,1003 @@
+{
+ "$comment": "Listen pronunciation map (DESIGN 5.11), owned by the audio stream (11.8). 'spoken' replaces the term in the device-voice text only; displayed text is never changed. 'stress' is a human respelling (capitals mark the stressed syllable) for narrators of recorded audio. Matching is whole-word and case-insensitive unless case_sensitive is true; 'forms' are variant spellings said the same way.",
+ "version": 1,
+ "entries": [
+  {
+   "term": "Abba",
+   "kind": "title",
+   "spoken": "Abba",
+   "stress": "AB-ba"
+  },
+  {
+   "term": "Amma",
+   "kind": "title",
+   "spoken": "Amma",
+   "stress": "AM-ma"
+  },
+  {
+   "term": "Antony",
+   "kind": "saint",
+   "spoken": "Antony",
+   "stress": "AN-tuh-nee",
+   "forms": [
+    "Anthony"
+   ]
+  },
+  {
+   "term": "Arsenius",
+   "kind": "saint",
+   "spoken": "Ar-see-nee-us",
+   "stress": "ar-SEE-nee-us",
+   "forms": [
+    "Arsenios"
+   ]
+  },
+  {
+   "term": "Agathon",
+   "kind": "saint",
+   "spoken": "Ag-a-thon",
+   "stress": "AG-uh-thon"
+  },
+  {
+   "term": "Achilles",
+   "kind": "saint",
+   "spoken": "A-kill-eez",
+   "stress": "uh-KIL-eez"
+  },
+  {
+   "term": "Ammonas",
+   "kind": "saint",
+   "spoken": "Am-oh-nas",
+   "stress": "AM-oh-nas"
+  },
+  {
+   "term": "Ammoes",
+   "kind": "saint",
+   "spoken": "Am-oh-eez",
+   "stress": "AM-oh-eez"
+  },
+  {
+   "term": "Ammonius",
+   "kind": "saint",
+   "spoken": "A-moh-nee-us",
+   "stress": "uh-MOH-nee-us"
+  },
+  {
+   "term": "Amoun",
+   "kind": "saint",
+   "spoken": "A-moon",
+   "stress": "uh-MOON"
+  },
+  {
+   "term": "Anoub",
+   "kind": "saint",
+   "spoken": "A-noob",
+   "stress": "uh-NOOB"
+  },
+  {
+   "term": "Alonius",
+   "kind": "saint",
+   "spoken": "A-loh-nee-us",
+   "stress": "uh-LOH-nee-us"
+  },
+  {
+   "term": "Bessarion",
+   "kind": "saint",
+   "spoken": "Beh-sair-ee-on",
+   "stress": "beh-SAIR-ee-on"
+  },
+  {
+   "term": "Dioscorus",
+   "kind": "saint",
+   "spoken": "Dy-oss-kor-us",
+   "stress": "dy-OSS-kor-us"
+  },
+  {
+   "term": "Doulas",
+   "kind": "saint",
+   "spoken": "Doo-las",
+   "stress": "DOO-las"
+  },
+  {
+   "term": "Evagrius",
+   "kind": "saint",
+   "spoken": "Eh-vag-ree-us",
+   "stress": "eh-VAG-ree-us",
+   "forms": [
+    "Evagrios"
+   ]
+  },
+  {
+   "term": "Ephrem",
+   "kind": "saint",
+   "spoken": "Ef-rem",
+   "stress": "EF-rem",
+   "forms": [
+    "Ephraim"
+   ]
+  },
+  {
+   "term": "Gelasius",
+   "kind": "saint",
+   "spoken": "Jeh-lay-shus",
+   "stress": "jeh-LAY-shus"
+  },
+  {
+   "term": "Hyperechius",
+   "kind": "saint",
+   "spoken": "Hy-per-ek-ee-us",
+   "stress": "hy-per-EK-ee-us"
+  },
+  {
+   "term": "Isidore",
+   "kind": "saint",
+   "spoken": "Iz-i-dor",
+   "stress": "IZ-i-dor"
+  },
+  {
+   "term": "Colobos",
+   "kind": "saint",
+   "spoken": "Kol-o-bos",
+   "stress": "KOL-oh-bos",
+   "forms": [
+    "Kolobos"
+   ],
+   "note": "John the Dwarf"
+  },
+  {
+   "term": "Panephysis",
+   "kind": "place",
+   "spoken": "Pan-ef-i-sis",
+   "stress": "pan-EF-i-sis"
+  },
+  {
+   "term": "Longinus",
+   "kind": "saint",
+   "spoken": "Lon-jy-nus",
+   "stress": "lon-JY-nus"
+  },
+  {
+   "term": "Macarius",
+   "kind": "saint",
+   "spoken": "Ma-kair-ee-us",
+   "stress": "muh-KAIR-ee-us",
+   "forms": [
+    "Makarios",
+    "Macarios"
+   ]
+  },
+  {
+   "term": "Matoes",
+   "kind": "saint",
+   "spoken": "Ma-toh-eez",
+   "stress": "muh-TOH-eez"
+  },
+  {
+   "term": "Megethius",
+   "kind": "saint",
+   "spoken": "Meh-geth-ee-us",
+   "stress": "meh-GETH-ee-us"
+  },
+  {
+   "term": "Mios",
+   "kind": "saint",
+   "spoken": "Mee-oss",
+   "stress": "MEE-os"
+  },
+  {
+   "term": "Moses",
+   "kind": "saint",
+   "spoken": "Moses",
+   "stress": "MOH-zez"
+  },
+  {
+   "term": "Netras",
+   "kind": "saint",
+   "spoken": "Net-ras",
+   "stress": "NET-ras"
+  },
+  {
+   "term": "Nisterus",
+   "kind": "saint",
+   "spoken": "Nis-ter-us",
+   "stress": "NIS-ter-us",
+   "forms": [
+    "Nistheros",
+    "Nisteros"
+   ]
+  },
+  {
+   "term": "Nilus",
+   "kind": "saint",
+   "spoken": "Ny-lus",
+   "stress": "NY-lus",
+   "forms": [
+    "Neilos"
+   ]
+  },
+  {
+   "term": "Abba Or",
+   "kind": "saint",
+   "spoken": "Abba Ore",
+   "stress": "AB-ba OR",
+   "case_sensitive": true
+  },
+  {
+   "term": "Pambo",
+   "kind": "saint",
+   "spoken": "Pam-bo",
+   "stress": "PAM-boh"
+  },
+  {
+   "term": "Paphnutius",
+   "kind": "saint",
+   "spoken": "Paf-noo-shus",
+   "stress": "paf-NOO-shus",
+   "forms": [
+    "Paphnutios"
+   ]
+  },
+  {
+   "term": "Pachomius",
+   "kind": "saint",
+   "spoken": "Pa-koh-mee-us",
+   "stress": "puh-KOH-mee-us"
+  },
+  {
+   "term": "Paesius",
+   "kind": "saint",
+   "spoken": "Pay-see-us",
+   "stress": "PAY-see-us",
+   "forms": [
+    "Paisius",
+    "Paisios"
+   ]
+  },
+  {
+   "term": "Pior",
+   "kind": "saint",
+   "spoken": "Pee-or",
+   "stress": "PEE-or"
+  },
+  {
+   "term": "Pistus",
+   "kind": "saint",
+   "spoken": "Pis-tus",
+   "stress": "PIS-tus"
+  },
+  {
+   "term": "Poemen",
+   "kind": "saint",
+   "spoken": "Pee-men",
+   "stress": "PEE-men",
+   "forms": [
+    "Poimen"
+   ]
+  },
+  {
+   "term": "Rufus",
+   "kind": "saint",
+   "spoken": "Roo-fus",
+   "stress": "ROO-fus"
+  },
+  {
+   "term": "Sarah",
+   "kind": "saint",
+   "spoken": "Sarah",
+   "stress": "SAIR-uh"
+  },
+  {
+   "term": "Serapion",
+   "kind": "saint",
+   "spoken": "Seh-rap-ee-on",
+   "stress": "seh-RAP-ee-on"
+  },
+  {
+   "term": "Sarmatas",
+   "kind": "saint",
+   "spoken": "Sar-ma-tas",
+   "stress": "SAR-muh-tas"
+  },
+  {
+   "term": "Silvanus",
+   "kind": "saint",
+   "spoken": "Sil-vay-nus",
+   "stress": "sil-VAY-nus"
+  },
+  {
+   "term": "Sisoes",
+   "kind": "saint",
+   "spoken": "Siss-oh-eez",
+   "stress": "SIS-oh-eez"
+  },
+  {
+   "term": "Syncletica",
+   "kind": "saint",
+   "spoken": "Sin-klet-i-ka",
+   "stress": "sin-KLET-i-kuh"
+  },
+  {
+   "term": "Theodora",
+   "kind": "saint",
+   "spoken": "Thee-o-dor-a",
+   "stress": "thee-oh-DOR-uh"
+  },
+  {
+   "term": "Theodore",
+   "kind": "saint",
+   "spoken": "Thee-o-dor",
+   "stress": "THEE-oh-dor"
+  },
+  {
+   "term": "Pherme",
+   "kind": "place",
+   "spoken": "Fur-mee",
+   "stress": "FUR-mee"
+  },
+  {
+   "term": "Enaton",
+   "kind": "place",
+   "spoken": "En-a-ton",
+   "stress": "EN-uh-ton"
+  },
+  {
+   "term": "Theophilus",
+   "kind": "saint",
+   "spoken": "Thee-off-i-lus",
+   "stress": "thee-OFF-i-lus"
+  },
+  {
+   "term": "Tithoes",
+   "kind": "saint",
+   "spoken": "Tith-oh-eez",
+   "stress": "TITH-oh-eez"
+  },
+  {
+   "term": "Xanthias",
+   "kind": "saint",
+   "spoken": "Zan-thee-as",
+   "stress": "ZAN-thee-as"
+  },
+  {
+   "term": "Zeno",
+   "kind": "saint",
+   "spoken": "Zee-no",
+   "stress": "ZEE-noh"
+  },
+  {
+   "term": "Zacharias",
+   "kind": "saint",
+   "spoken": "Zak-a-ry-as",
+   "stress": "zak-uh-RY-as"
+  },
+  {
+   "term": "Cassian",
+   "kind": "saint",
+   "spoken": "Kass-ee-un",
+   "stress": "KASS-ee-un"
+  },
+  {
+   "term": "Germanus",
+   "kind": "saint",
+   "spoken": "Jer-may-nus",
+   "stress": "jer-MAY-nus"
+  },
+  {
+   "term": "Chaeremon",
+   "kind": "saint",
+   "spoken": "Kair-eh-mon",
+   "stress": "KAIR-eh-mon"
+  },
+  {
+   "term": "Serenus",
+   "kind": "saint",
+   "spoken": "Seh-ree-nus",
+   "stress": "seh-REE-nus"
+  },
+  {
+   "term": "Scetis",
+   "kind": "place",
+   "spoken": "Skee-tis",
+   "stress": "SKEE-tis",
+   "forms": [
+    "Scete"
+   ]
+  },
+  {
+   "term": "Nitria",
+   "kind": "place",
+   "spoken": "Nit-ree-a",
+   "stress": "NIT-ree-uh"
+  },
+  {
+   "term": "Kellia",
+   "kind": "place",
+   "spoken": "Kel-ee-a",
+   "stress": "KEL-ee-uh"
+  },
+  {
+   "term": "Thebaid",
+   "kind": "place",
+   "spoken": "Thee-bay-id",
+   "stress": "THEE-bay-id"
+  },
+  {
+   "term": "Zosimas",
+   "kind": "saint",
+   "spoken": "Zoss-i-mas",
+   "stress": "ZOS-i-mas",
+   "forms": [
+    "Zosimus"
+   ]
+  },
+  {
+   "term": "Philokalia",
+   "kind": "work",
+   "spoken": "Fil-o-ka-lee-a",
+   "stress": "fil-oh-kuh-LEE-uh"
+  },
+  {
+   "term": "Hesychios",
+   "kind": "saint",
+   "spoken": "Heh-see-kee-oss",
+   "stress": "heh-SEE-kee-os",
+   "forms": [
+    "Hesychius"
+   ]
+  },
+  {
+   "term": "Diadochos",
+   "kind": "saint",
+   "spoken": "Dy-ad-o-koss",
+   "stress": "dy-AD-oh-kos",
+   "forms": [
+    "Diadochus"
+   ]
+  },
+  {
+   "term": "Photiki",
+   "kind": "place",
+   "spoken": "Fo-tee-kee",
+   "stress": "foh-tee-KEE",
+   "forms": [
+    "Photike"
+   ]
+  },
+  {
+   "term": "Karpathos",
+   "kind": "place",
+   "spoken": "Kar-pa-thoss",
+   "stress": "KAR-puh-thos"
+  },
+  {
+   "term": "Theodoros",
+   "kind": "saint",
+   "spoken": "Thee-o-dor-oss",
+   "stress": "thee-oh-DOR-os"
+  },
+  {
+   "term": "Philotheos",
+   "kind": "saint",
+   "spoken": "Fi-loth-ee-oss",
+   "stress": "fi-LOTH-ee-os"
+  },
+  {
+   "term": "Ilias",
+   "kind": "saint",
+   "spoken": "Ee-lee-as",
+   "stress": "ee-LEE-as"
+  },
+  {
+   "term": "Theognostos",
+   "kind": "saint",
+   "spoken": "Thee-og-noss-toss",
+   "stress": "thee-og-NOS-tos"
+  },
+  {
+   "term": "Philimon",
+   "kind": "saint",
+   "spoken": "Fi-lee-mon",
+   "stress": "fi-LEE-mon"
+  },
+  {
+   "term": "Maximos",
+   "kind": "saint",
+   "spoken": "Max-i-moss",
+   "stress": "MAX-i-mos",
+   "forms": [
+    "Maximus"
+   ]
+  },
+  {
+   "term": "Thalassios",
+   "kind": "saint",
+   "spoken": "Tha-lass-ee-oss",
+   "stress": "thuh-LASS-ee-os"
+  },
+  {
+   "term": "Damaskos",
+   "kind": "place",
+   "spoken": "Da-mass-koss",
+   "stress": "duh-MASS-kos"
+  },
+  {
+   "term": "Symeon",
+   "kind": "saint",
+   "spoken": "Sim-ee-on",
+   "stress": "SIM-ee-on"
+  },
+  {
+   "term": "Metaphrastis",
+   "kind": "saint",
+   "spoken": "Met-a-fras-tis",
+   "stress": "met-uh-FRAS-tis",
+   "forms": [
+    "Metaphrastes"
+   ]
+  },
+  {
+   "term": "Nikitas",
+   "kind": "saint",
+   "spoken": "Ni-kee-tas",
+   "stress": "ni-KEE-tas"
+  },
+  {
+   "term": "Stithatos",
+   "kind": "saint",
+   "spoken": "Stith-a-toss",
+   "stress": "STITH-uh-tos"
+  },
+  {
+   "term": "Theoliptos",
+   "kind": "saint",
+   "spoken": "Thee-o-lip-toss",
+   "stress": "thee-oh-LIP-tos"
+  },
+  {
+   "term": "Nikiphoros",
+   "kind": "saint",
+   "spoken": "Ni-kee-fo-ross",
+   "stress": "ni-KEE-foh-ros",
+   "forms": [
+    "Nikephoros"
+   ]
+  },
+  {
+   "term": "Palamas",
+   "kind": "saint",
+   "spoken": "Pal-a-mas",
+   "stress": "PAL-uh-mas"
+  },
+  {
+   "term": "Sinai",
+   "kind": "place",
+   "spoken": "Sy-ny",
+   "stress": "SY-ny"
+  },
+  {
+   "term": "Sinaite",
+   "kind": "place",
+   "spoken": "Sy-ny-ite",
+   "stress": "SY-ny-ite"
+  },
+  {
+   "term": "Kallistos",
+   "kind": "saint",
+   "spoken": "Ka-lis-toss",
+   "stress": "kuh-LIS-tos"
+  },
+  {
+   "term": "Ignatios",
+   "kind": "saint",
+   "spoken": "Ig-nah-tee-oss",
+   "stress": "ig-NAH-tee-os"
+  },
+  {
+   "term": "Xanthopoulos",
+   "kind": "saint",
+   "spoken": "Zan-thop-oo-loss",
+   "stress": "zan-THOP-oo-los",
+   "forms": [
+    "Xanthopouloi"
+   ]
+  },
+  {
+   "term": "Angelikoudis",
+   "kind": "saint",
+   "spoken": "An-geh-li-koo-dis",
+   "stress": "an-geh-li-KOO-dis"
+  },
+  {
+   "term": "Kataphygiotis",
+   "kind": "saint",
+   "spoken": "Ka-ta-fee-gee-oh-tis",
+   "stress": "kuh-tuh-fee-gee-OH-tis"
+  },
+  {
+   "term": "Neophytos",
+   "kind": "saint",
+   "spoken": "Neh-off-i-toss",
+   "stress": "neh-OFF-i-tos"
+  },
+  {
+   "term": "Isaac",
+   "kind": "saint",
+   "spoken": "Isaac",
+   "stress": "EYE-zuk"
+  },
+  {
+   "term": "Nineveh",
+   "kind": "place",
+   "spoken": "Nin-eh-veh",
+   "stress": "NIN-eh-veh"
+  },
+  {
+   "term": "Syriac",
+   "kind": "term",
+   "spoken": "Seer-ee-ak",
+   "stress": "SEER-ee-ak"
+  },
+  {
+   "term": "Climacus",
+   "kind": "saint",
+   "spoken": "Klim-a-kus",
+   "stress": "KLIM-uh-kus",
+   "forms": [
+    "Klimakos"
+   ]
+  },
+  {
+   "term": "Brianchaninov",
+   "kind": "saint",
+   "spoken": "Bree-an-chah-nee-noff",
+   "stress": "bree-an-CHAH-nee-nof"
+  },
+  {
+   "term": "Ignatius",
+   "kind": "saint",
+   "spoken": "Ig-nay-shus",
+   "stress": "ig-NAY-shus"
+  },
+  {
+   "term": "Theophan",
+   "kind": "saint",
+   "spoken": "Thee-o-fan",
+   "stress": "THEE-oh-fan",
+   "forms": [
+    "Feofan"
+   ]
+  },
+  {
+   "term": "Nicodemus",
+   "kind": "saint",
+   "spoken": "Nik-o-dee-mus",
+   "stress": "nik-oh-DEE-mus",
+   "forms": [
+    "Nikodimos"
+   ]
+  },
+  {
+   "term": "Hagiorite",
+   "kind": "term",
+   "spoken": "Hah-yee-or-ite",
+   "stress": "hah-yee-OR-ite"
+  },
+  {
+   "term": "Scupoli",
+   "kind": "saint",
+   "spoken": "Skoo-po-lee",
+   "stress": "SKOO-poh-lee"
+  },
+  {
+   "term": "Silouan",
+   "kind": "saint",
+   "spoken": "See-loo-ahn",
+   "stress": "SEE-loo-ahn"
+  },
+  {
+   "term": "Athonite",
+   "kind": "term",
+   "spoken": "Ath-o-nite",
+   "stress": "ATH-oh-nite"
+  },
+  {
+   "term": "Sophrony",
+   "kind": "saint",
+   "spoken": "Soff-ro-nee",
+   "stress": "SOF-roh-nee",
+   "forms": [
+    "Sophronius"
+   ]
+  },
+  {
+   "term": "Sakharov",
+   "kind": "saint",
+   "spoken": "Sah-kha-roff",
+   "stress": "SAH-khuh-rof"
+  },
+  {
+   "term": "Staretz",
+   "kind": "term",
+   "spoken": "Star-ets",
+   "stress": "STAR-ets",
+   "forms": [
+    "Starets",
+    "Startsy"
+   ]
+  },
+  {
+   "term": "Optina",
+   "kind": "place",
+   "spoken": "Op-tee-na",
+   "stress": "OP-tee-nuh"
+  },
+  {
+   "term": "Shenouda",
+   "kind": "saint",
+   "spoken": "Sheh-noo-da",
+   "stress": "sheh-NOO-duh"
+  },
+  {
+   "term": "Matta El-Meskeen",
+   "kind": "saint",
+   "spoken": "Mat-ta el Mes-keen",
+   "stress": "MAT-tuh el mes-KEEN",
+   "forms": [
+    "Matta El Meskeen",
+    "Matta al-Miskin"
+   ]
+  },
+  {
+   "term": "Meskeen",
+   "kind": "saint",
+   "spoken": "Mes-keen",
+   "stress": "mes-KEEN"
+  },
+  {
+   "term": "Matta",
+   "kind": "saint",
+   "spoken": "Mat-ta",
+   "stress": "MAT-tuh"
+  },
+  {
+   "term": "Kyrillos",
+   "kind": "saint",
+   "spoken": "Kee-ree-loss",
+   "stress": "kee-REE-los"
+  },
+  {
+   "term": "Tawadros",
+   "kind": "saint",
+   "spoken": "Ta-wad-ross",
+   "stress": "tuh-WAD-ros"
+  },
+  {
+   "term": "Chryssavgis",
+   "kind": "author",
+   "spoken": "Kree-sahv-yees",
+   "stress": "kree-SAHV-yees"
+  },
+  {
+   "term": "Barsanuphius",
+   "kind": "saint",
+   "spoken": "Bar-sa-noo-fee-us",
+   "stress": "bar-suh-NOO-fee-us"
+  },
+  {
+   "term": "nepsis",
+   "kind": "term",
+   "spoken": "nep-sis",
+   "stress": "NEP-sis"
+  },
+  {
+   "term": "neptic",
+   "kind": "term",
+   "spoken": "nep-tik",
+   "stress": "NEP-tik"
+  },
+  {
+   "term": "hesychia",
+   "kind": "term",
+   "spoken": "hess-ee-kee-a",
+   "stress": "hess-ee-KEE-uh"
+  },
+  {
+   "term": "hesychast",
+   "kind": "term",
+   "spoken": "hess-i-kast",
+   "stress": "HESS-i-kast",
+   "forms": [
+    "hesychasts"
+   ]
+  },
+  {
+   "term": "hesychasm",
+   "kind": "term",
+   "spoken": "hess-i-kaz-um",
+   "stress": "HESS-i-kaz-um"
+  },
+  {
+   "term": "apatheia",
+   "kind": "term",
+   "spoken": "ah-pa-thee-a",
+   "stress": "ah-puh-THEE-uh"
+  },
+  {
+   "term": "logismoi",
+   "kind": "term",
+   "spoken": "lo-ghiz-moy",
+   "stress": "loh-ghiz-MOY"
+  },
+  {
+   "term": "logismos",
+   "kind": "term",
+   "spoken": "lo-ghiz-moss",
+   "stress": "loh-ghiz-MOSS"
+  },
+  {
+   "term": "prelest",
+   "kind": "term",
+   "spoken": "preh-lest",
+   "stress": "PREH-lest",
+   "forms": [
+    "prelest'"
+   ]
+  },
+  {
+   "term": "penthos",
+   "kind": "term",
+   "spoken": "pen-thoss",
+   "stress": "PEN-thos"
+  },
+  {
+   "term": "theoria",
+   "kind": "term",
+   "spoken": "thee-oh-ree-a",
+   "stress": "thee-oh-REE-uh"
+  },
+  {
+   "term": "metanoia",
+   "kind": "term",
+   "spoken": "meh-ta-noy-a",
+   "stress": "meh-tuh-NOY-uh"
+  },
+  {
+   "term": "akedia",
+   "kind": "term",
+   "spoken": "a-kee-dee-a",
+   "stress": "uh-KEE-dee-uh",
+   "forms": [
+    "akēdia"
+   ]
+  },
+  {
+   "term": "acedia",
+   "kind": "term",
+   "spoken": "a-see-dee-a",
+   "stress": "uh-SEE-dee-uh"
+  },
+  {
+   "term": "philautia",
+   "kind": "term",
+   "spoken": "fil-ow-tee-a",
+   "stress": "fil-ow-TEE-uh"
+  },
+  {
+   "term": "nous",
+   "kind": "term",
+   "spoken": "noose",
+   "stress": "NOOSE"
+  },
+  {
+   "term": "noetic",
+   "kind": "term",
+   "spoken": "no-et-ik",
+   "stress": "noh-ET-ik"
+  },
+  {
+   "term": "praxis",
+   "kind": "term",
+   "spoken": "prak-sis",
+   "stress": "PRAK-sis"
+  },
+  {
+   "term": "theosis",
+   "kind": "term",
+   "spoken": "thee-oh-sis",
+   "stress": "thee-OH-sis"
+  },
+  {
+   "term": "katanyxis",
+   "kind": "term",
+   "spoken": "ka-ta-nik-sis",
+   "stress": "kuh-tuh-NIK-sis"
+  },
+  {
+   "term": "diakrisis",
+   "kind": "term",
+   "spoken": "dee-ak-ri-sis",
+   "stress": "dee-AK-ri-sis"
+  },
+  {
+   "term": "xeniteia",
+   "kind": "term",
+   "spoken": "ksen-i-tee-a",
+   "stress": "ksen-i-TEE-uh"
+  },
+  {
+   "term": "kenosis",
+   "kind": "term",
+   "spoken": "keh-no-sis",
+   "stress": "keh-NOH-sis"
+  },
+  {
+   "term": "askesis",
+   "kind": "term",
+   "spoken": "as-kee-sis",
+   "stress": "as-KEE-sis"
+  },
+  {
+   "term": "agape",
+   "kind": "term",
+   "spoken": "a-gah-pay",
+   "stress": "uh-GAH-pay",
+   "case_sensitive": true
+  },
+  {
+   "term": "Theotokos",
+   "kind": "term",
+   "spoken": "Thee-o-toh-koss",
+   "stress": "thee-oh-TOH-kos"
+  },
+  {
+   "term": "Kyrie eleison",
+   "kind": "term",
+   "spoken": "Kee-ree-ay eh-lay-ee-son",
+   "stress": "KEE-ree-ay eh-LAY-ee-son"
+  },
+  {
+   "term": "Pascha",
+   "kind": "term",
+   "spoken": "Pass-ka",
+   "stress": "PAS-kuh"
+  },
+  {
+   "term": "Paschal",
+   "kind": "term",
+   "spoken": "Pass-kal",
+   "stress": "PAS-kul"
+  },
+  {
+   "term": "Synaxarium",
+   "kind": "term",
+   "spoken": "Sin-ak-sair-ee-um",
+   "stress": "sin-ak-SAIR-ee-um"
+  },
+  {
+   "term": "Apophthegmata",
+   "kind": "term",
+   "spoken": "A-pof-theg-ma-ta",
+   "stress": "uh-pof-THEG-muh-tuh"
+  },
+  {
+   "term": "Apophthegmata Patrum",
+   "kind": "term",
+   "spoken": "A-pof-theg-ma-ta Pah-trum",
+   "stress": "uh-pof-THEG-muh-tuh PAH-trum"
+  },
+  {
+   "term": "ihidaya",
+   "kind": "term",
+   "spoken": "ee-hee-dah-ya",
+   "stress": "ee-hee-DAH-yuh",
+   "note": "Syriac: the single-hearted solitary"
+  },
+  {
+   "term": "shelya",
+   "kind": "term",
+   "spoken": "shel-ya",
+   "stress": "SHEL-yuh",
+   "note": "Syriac: stillness, silence"
+  }
+ ]
+}

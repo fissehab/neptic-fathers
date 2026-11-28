@@ -1,0 +1,132 @@
+{
+  "id": "asceticism-07",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Fire Hidden in the Wood",
+  "theme": "asceticism",
+  "day_theme": "grace-and-effort",
+  "sayings": [
+    {
+      "id": "theophan-sl-25-01",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-16-07",
+      "role": "deepening"
+    },
+    {
+      "id": "peter-treasury-p0087",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Theophan the Recluse, a nineteenth-century Russian bishop who spent his last decades in seclusion, wrote the letters of The Spiritual Life to a young woman under his guidance; this letter speaks of the hidden action of baptismal grace. The Spiritual Homilies attributed to St Macarius of Egypt describe grace forming love in the heart. St Peter of Damaskos, a twelfth-century Byzantine monk, writes in the introduction to his Treasury of Divine Knowledge, in the third volume of the Philokalia, about how good and bad habits are formed and strengthened over time.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-25-01": "The grace given in baptism works hiddenly within and breaks out more often when we stir ourselves by effort, as fire appears from rubbed wood.",
+      "macarius-hom-16-07": "Grace works secretly in the heart, like a bee forming its comb, changing bitterness into sweetness.",
+      "peter-treasury-p0087": "Time strengthens every habit, so we should practise the good until it acts readily, for great battles are won by small victories."
+    },
+    "paragraphs": [
+      "St Theophan reminds his spiritual daughter that the grace of baptism is already within her, hidden like fire in wood. Rub one piece of wood against another and smoke rises, then flame; chafe yourself a little more often in the Christian life and the action of grace shows itself more often. The effort does not make the fire; it uncovers it. The Macarian homily describes what this grace does when it is not seen. Like a bee building her comb in the darkness of the hive, it forms in the heart a love for itself, turning bitterness into sweetness and roughness into smoothness. St Peter of Damaskos then speaks of our part over time. Every habit, good or bad, feeds on time as fire feeds on wood, so the good must be practised until it acts readily when needed; the Fathers won their great battles through victories in small things.",
+      "St Paul writes to Timothy in St Theophan's very spirit: [[s1]]. The gift is already given; it is to be fanned into flame. Yet the Apostle never lets this become our achievement: [[s2]]. Effort and grace are not rivals. We rub the wood, and the fire is God's; we keep the small faithful practices, and it is grace that slowly turns the bitter heart sweet. Neither the fire nor the honey appears all at once; both come from what is hidden and patient. The question for today is about one such small practice."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "2 Tim 1:6",
+        "tr": "kjv",
+        "quote": "stir up the gift of God, which is in thee",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Phil 2:13",
+        "tr": "kjv",
+        "quote": "For it is God which worketh in you both to will and to do of his good pleasure",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which small good practice will I keep faithfully today, trusting that God's grace is at work in it?",
+  "coherence": {
+    "agreement": "Baptismal grace is hidden in us like fire in wood and breaks out when we stir ourselves; grace works secretly like a bee forming its comb, and we cultivate good habits, for the fathers won great battles through small victories.",
+    "roles": {
+      "core": "St Theophan gives the core: grace acts secretly; rub wood against wood and fire appears; chafe yourself and grace will act more often.",
+      "deepening": "St Macarius deepens it: grace forms love in the heart secretly, like a bee in the hive, changing bitterness into sweetness.",
+      "application": "St Peter of Damaskos applies it: practise the good until it becomes habit; the fathers won their great battles through victories in small things."
+    },
+    "no_distortion": "All three hold grace and effort together; none makes grace our product.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three concern grace and effort.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, hidden work, practice.",
+        "voices": "Russian, desert and Byzantine voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Grace and effort run through all three, but each stresses one side (Theophan both, Macarius grace, Peter effort).",
+        "agreement": "No tension: Theophan's chafing, Macarius's hidden bee and Peter's slow habit fit together.",
+        "progression": "Grace awakened by effort, then grace's hidden work, then patient practice; Peter is about habit more than grace.",
+        "voices": "Three different Fathers (theophan-recluse, macarius-homilies, peter-damaskos); 3 era buckets (byzantine-neptic, egyptian-desert, russian-athonite).",
+        "fit": "Comparable length; Macarius is brief."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theophan Letter 25 (context is baptismal grace), Macarius Hom. 16.7 and Peter of Damaskos, Treasury intro, read in context. 2 Tim 1:6 and Phil 2:13 verified. Grace and effort are held together in Orthodox terms ('the effort does not make the fire; it uncovers it').",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

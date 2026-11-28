@@ -1,0 +1,98 @@
+{
+  "id": "cassian-conf-10-10",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "isaac-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": 10,
+    "abba": null,
+    "label": "Conference 10, ch. 10 (Abba Isaac)"
+  },
+  "excerpt": {
+    "text": "I am affected by the passion of gluttony. I ask for food of which the desert knows nothing, and in the squalid desert there are wafted to me odours of royal dainties and I find that even against my will I am drawn to long for them. I must at once say: \"O God, make speed to save me: O Lord, make haste to help me.\"",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 331,
+      "printed_end": 331,
+      "pdf": 351,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "When a passion rises, answer it at once with the short prayer 'O God, make speed to save me: O Lord, make haste to help me'.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "monologic-prayer",
+    "gluttony"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "fasting",
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Situation and prayer are both given in the excerpt.",
+      "reviewer_why": "A light connective only; understood without context."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "A complete worked example of the formula.",
+      "reviewer_why": "One worked example of the verse; complete as temptation and response"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Gives a ready prayer for any temptation.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Illustrates the celebrated formula of Conf 10, the root of the Western and Eastern monologic prayer tradition.",
+      "reviewer_why": "The \"O God, make speed to save me\" practice is the heart of Conference 10"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Odours of royal dainties in the squalid desert.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One of Isaac's own examples; chosen because the formula's first statement carries a footnote callout in the text layer.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

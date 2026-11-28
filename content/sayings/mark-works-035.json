@@ -1,0 +1,94 @@
+{
+  "id": "mark-works-035",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-works-pk",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 35,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Those who Think that They are Made Righteous by Works: 226 Texts, 35"
+  },
+  "excerpt": {
+    "text": "Prayer is called a virtue, but in reality it is the mother of the virtues: for it gives birth to them through union with Christ.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 128,
+      "printed_end": 128,
+      "pdf": 85,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is not one virtue among others but the mother of them all, because it unites us with Christ.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "prayer-mother-of-virtues"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Claim and reason.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Shows why prayer comes first.",
+      "reviewer_why": "Prayer"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Prayer's primacy runs through this work.",
+      "reviewer_why": "Central and often cited"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'Mother of the virtues.'",
+      "reviewer_why": "Mother of the virtues"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

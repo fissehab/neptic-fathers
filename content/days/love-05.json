@@ -1,0 +1,131 @@
+{
+  "id": "love-05",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "No Grievance Past Nightfall",
+  "theme": "love",
+  "day_theme": "remembrance-of-wrongs",
+  "sayings": [
+    {
+      "id": "thalassios-love1-016",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0101",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-agathon-004",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Thalassios the Libyan, a seventh-century abbot of a monastery in the Libyan desert and a friend and correspondent of St Maximos the Confessor, wrote short texts On Love, Self-control and Life in accordance with the Intellect, gathered in the Philokalia. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, is quoted here by his disciple St Sophrony, in the chapter setting out the staretz's teaching on how the measure of grace in a person shows in his attitude to his neighbour. Abba Agathon, a monk of Scetis in the late fourth and early fifth centuries, was remembered among the desert fathers for his discernment and his guarded tongue.",
+  "meditation": {
+    "meanings": {
+      "thalassios-love1-016": "Love cannot live in a soul that keeps rancour, any more than perfume can be found in mud.",
+      "silouan-p0101": "Whoever sees the Holy Spirit in his brother has much grace himself, while whoever hates his brother shows that he is in thrall to an evil spirit.",
+      "ward-agathon-004": "Abba Agathon never went to sleep holding a grievance against anyone, and as far as he could never let anyone go to sleep holding one against him."
+    },
+    "paragraphs": [
+      "St Thalassios gives the teaching in a single image. Perfume is not found in mud, and the fragrance of love is not found in a soul that nurses rancour. The two cannot share one dwelling. St Silouan explains why the stakes are so high. How we regard our brother reveals what spirit lives in us: the one who sees the Holy Spirit in his brother has a great measure of grace himself, but the one who hates his brother is in thrall to an evil spirit. The remembrance of wrongs is therefore not a small private matter; it decides whether grace or darkness has room in the heart. Abba Agathon shows how the old desert fathers kept the heart clean. He never went to sleep with a grievance against anyone, and as far as it lay with him, he never let anyone go to sleep with a grievance against him. Each night, before he lay down to rest, the account with his brothers was closed.",
+      "The Law given through Moses already joined these things together: [[s1]]. Love of neighbour begins with a hand that does not avenge and a heart that does not stay angry. St John the Theologian, the apostle of love, speaks in words very close to St Silouan's: [[s2]]. Hatred and light cannot coexist, just as perfume and mud cannot. Abba Agathon's rule makes this concrete. Before sleep we can ask two questions: do I hold anything against anyone, and does anyone hold anything against me that I could still mend? The fragrance of love returns where the mud of remembered wrongs is washed away, often by a single humble word of reconciliation spoken before the day is over."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lev 19:18",
+        "tr": "brenton",
+        "quote": "And thy hand shall not avenge thee; and thou shalt not be angry with the children of thy people; and thou shalt love thy neighbour as thyself",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 John 2:9-10",
+        "tr": "kjv",
+        "quote": "He that saith he is in the light, and hateth his brother, is in darkness even until now",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before I sleep tonight, is there a grievance I am holding, or one held against me, that I can mend?",
+  "coherence": {
+    "agreement": "Love cannot live in a rancorous soul any more than perfume in mud; seeing the Spirit in a brother shows grace in us, hating him shows bondage to an evil spirit, so we never let a day end with a grievance held or caused.",
+    "roles": {
+      "core": "St Thalassios gives the core: perfume is not found in mud, nor the fragrance of love in a rancorous soul.",
+      "deepening": "St Silouan deepens it: to see the Holy Spirit in a brother is a sign of grace; to hate him is to be in thrall to an evil spirit.",
+      "application": "Abba Agathon applies it: I have never gone to sleep with a grievance against anyone, nor let anyone sleep with one against me."
+    },
+    "no_distortion": "'Hatred' in Silouan is hatred of a neighbour (hatred-of-neighbour).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about rancour and love.",
+        "agreement": "Fully consistent.",
+        "progression": "Image, spiritual diagnosis, daily rule.",
+        "voices": "Byzantine, modern Athonite and desert voices.",
+        "fit": "Three short sayings."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about rancour and grievance.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Image, then the spiritual diagnosis, then Agathon's rule.",
+        "voices": "Three different Fathers (thalassios, silouan, agathon); 3 era buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Thalassios is very short."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one small fix in our words. Thalassios Love 1.16, Silouan's words as recorded by St Sophrony (credited as Sophrony quoting the staretz; context note says so, and Sophrony's frame, the measure of grace shown in one's attitude to one's neighbour, matches) and Agathon 4 agree. Fixed in place: 'concrete and measurable' became 'concrete' (a modern self-help word). Lev 19:18 and 1 John 2:9-10 checked. Thalassios correctly placed (7th c., Libya, friend of Maximos).",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "matthew-prayer-p0179",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 8: Struggle and Constraint"
+  },
+  "excerpt": {
+    "text": "In your obedience to God’s commandments, never give up your struggle or constraint however you fail or whatever your temptations. For behind your vanquished soul stands Christ and in his hand the crown for your struggle. You are then responsible not for your success, but for your effort.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 179,
+      "printed_end": 179,
+      "pdf": 177,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Never give up the struggle however often you fail, for Christ holds the crown, and we answer for our effort, not our success.",
+  "senses": {
+    "obedience": "obedience-to-god"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "repentance"
+  ],
+  "subthemes": [
+    "perseverance-after-failure"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "hope-against-despair",
+    "hatred-of-sin"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct counsel, no outside referent.",
+      "reviewer_why": "Self-contained (item 6)"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel, reason and conclusion in three sentences.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Strong encouragement against discouragement after falls.",
+      "reviewer_why": "Encourages perseverance"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Core of his signposts for lawful struggle in ch. 8.",
+      "reviewer_why": "Struggle and constraint"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Vivid image of Christ behind the vanquished soul holding the crown; quotable last line.",
+      "reviewer_why": "'Responsible not for your success, but for your effort'"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole of signpost 6; meaning intact.",
+      "reviewer_why": "Faithful. OCR checked (pdf 177)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Signpost 6 of his own list (opened by the narrowed rule); 0% quotation; page image PDF 177 checked. ALTERNATE: only 603 source words from matthew-prayer-p0180, so the two are mutually exclusive (spacing); prefer this one if choosing.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

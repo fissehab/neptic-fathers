@@ -1,0 +1,97 @@
+{
+  "id": "theophan-sl-45-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 45,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 45"
+  },
+  "excerpt": {
+    "text": "Prayer is a spiritual barometer for self-observation. A barometer tells how light or heavy the air is, and prayer shows how high or low our spirit has gone in its petition to God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 198,
+      "printed_end": 198,
+      "pdf": 200,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is the barometer of the soul, showing how high or low our spirit stands before God.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "self-observation",
+    "state-of-soul"
+  ],
+  "day_themes": [
+    "self-observation",
+    "state-of-soul",
+    "prayer-as-self-knowledge"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "clear without context",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "short but whole",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "directly applicable",
+      "reviewer_why": "Self-observation in prayer."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "core theme of the range",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "barometer image",
+      "reviewer_why": "Barometer image."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful to context",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 45. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": "peter-treasury-p0077",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Peter of Damaskos, A Treasury of Divine Knowledge, Book I, Introduction"
+  },
+  "excerpt": {
+    "text": "Just as sick people need surgery and cautery to recover the health they have lost, so we need trials, and toils of repentance, and fear of death and punishment, so that we may regain our former health of soul and shake off the sickness which our folly has induced.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 77,
+      "printed_end": 77,
+      "pdf": 653,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Trials, labours of repentance and the fear of death are God's surgery that restores the soul's health.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "patience-in-trials",
+    "god-the-physician"
+  ],
+  "day_themes": [
+    "patience-in-trials",
+    "obedience-to-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Self-contained simile."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on repentance, passions and virtues: a teaching to take into the day.",
+      "reviewer_why": "Trials as healing."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Gratitude for healing trials runs through his introduction; one of several themes.",
+      "reviewer_why": "Physician theme recurs in Peter."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Surgery and cautery as the image of trials.",
+      "reviewer_why": "Surgery and cautery."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Ends inside a longer sentence or paragraph; the sense is not altered, but some nuance of context is lost.",
+      "reviewer_why": "Continuation confirms (accept suffering with thanks)."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

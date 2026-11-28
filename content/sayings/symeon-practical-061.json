@@ -1,0 +1,99 @@
+{
+  "id": "symeon-practical-061",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-practical",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 61,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Symeon the New Theologian, One Hundred and Fifty-Three Practical and Theological Texts 61"
+  },
+  "excerpt": {
+    "text": "Even should you see someone overwhelmed by some passion, execrate, not him, but the passions that fight against him. And if he is mastered by desires and prepossessions, have even greater compassion for him; for you too may be tempted, subject as you are to the same fluctuations of beguiling materiality.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 37,
+      "printed_end": 37,
+      "pdf": 896,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Hate the passion, not the person overcome by it, and have all the more compassion, since you too can be tempted.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "not-judging",
+    "compassion"
+  ],
+  "day_themes": [
+    "not-judging",
+    "love-of-sinners"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Begins at a fresh sentence; stands alone."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on love, humility: a teaching to take into the day.",
+      "reviewer_why": "Practical compassion."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Seeing Christ in each of the faithful is the frame of text 61.",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'Execrate, not him, but the passions.'",
+      "reviewer_why": "Clear."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "62 (excluding the corrupt) concerns community order; does not change it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,98 @@
+{
+  "id": "macarius-hom-16-11",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": 11,
+    "abba": null,
+    "label": "Homily 16, §11"
+  },
+  "excerpt": {
+    "text": "If a mother has an only son, very handsome, wise, adorned with all things good, upon whom she sets all her hopes, and it falls out that she buries him, then endless distress comes upon her, and mourning that cannot be comforted. So ought the mind, when the soul has died to God, to take up mourning and tears, endless distress, to have a contrite heart, to be in fear and care, and at the same time to have a hunger and thirst for what is good continually.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 139,
+      "printed_end": 139,
+      "pdf": 195,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "As a mother mourns her only son, so the soul dead to God should mourn, with a contrite heart and hunger for goodness.",
+  "senses": {
+    "tears": "tears-compunction",
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "mourning-for-sin"
+  ],
+  "day_themes": [
+    "tears-and-mourning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete parable and application.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and lesson.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Moves to compunction joined with hope.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Mourning and contrition are pillars of Macarian spirituality.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The mother burying her only son.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences; the following lines add that such mourning turns to joy.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

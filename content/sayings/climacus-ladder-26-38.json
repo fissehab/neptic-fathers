@@ -1,0 +1,99 @@
+{
+  "id": "climacus-ladder-26-38",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 38,
+    "abba": null,
+    "label": "Step 26, Brief summary of all the previous steps, 38"
+  },
+  "excerpt": {
+    "text": "As a ray of sun, passing through a crack, lights everything in the house and shows up even the finest dust, so the fear of the Lord, entering a man’s heart, reveals to him all his sins.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 109,
+      "printed_end": 109,
+      "pdf": 109,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "The fear of God, like a ray of sunlight, reveals even the smallest sins of the heart.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "self-reproach",
+    "nepsis"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "nepsis",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained comparison.",
+      "reviewer_why": "Self-contained simile"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One complete image.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Invites honest self-knowledge.",
+      "reviewer_why": "Fear of God reveals sin"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "From the summary closing Step 26, which gathers the Ladder's teaching.",
+      "reviewer_why": "Step 26 summary section (heading 'Brief summary of all the previous steps', pdf 107-109; label is correct though long)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The sunbeam showing dust is unforgettable.",
+      "reviewer_why": "Ray of sun and dust"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole paragraph.",
+      "reviewer_why": "Separate simile in a list of similes"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

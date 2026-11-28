@@ -1,0 +1,96 @@
+{
+  "id": "neilos-discourse-p0226",
+  "status": "published",
+  "use": "main",
+  "saint": "neilos-ascetic",
+  "speaker": null,
+  "work": "neilos-discourse",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Ascetic Discourse"
+  },
+  "excerpt": {
+    "text": "Every shameful thought formed in the mind is a secret idol. If it is disgraceful to disclose such thoughts to others, it is also dangerous to set them as an idol in a secret place; and it is even more dangerous to search for images that have already been made to disappear, since our mind readily inclines towards a passion that we have previously expelled, and we are drawn towards it by sensual pleasure.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 226,
+      "printed_end": 226,
+      "pdf": 159,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "A cherished shameful thought is a hidden idol, and recalling a passion already driven out invites it back.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "secret-idols",
+    "not-reviving-old-passions"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own thesis.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and reasoning.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Warns against dwelling on old sins.",
+      "reviewer_why": "Not cherishing thoughts"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Part of his long teaching on fantasies and the passions.",
+      "reviewer_why": "Neilos' teaching on thoughts"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'A secret idol.'",
+      "reviewer_why": "Secret idol"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'Disclose' means parading such thoughts, not confession; read as written it stands.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

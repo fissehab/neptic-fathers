@@ -1,0 +1,95 @@
+{
+  "id": "shenouda-faith-p0036",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_faith",
+  "translation": "shenouda-faith-coepa-1997",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Chapter 2: What Is Faith?"
+  },
+  "excerpt": {
+    "text": "Even in your fall, believe that there is a power to save you. If you are weaker than the devils then believe that God who loves you is stronger, and that He is able to save you from sin.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 36,
+      "printed_end": 36,
+      "pdf": 36,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Even after a fall, believe in the power that saves: if you are weaker than the devils, God who loves you is stronger.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "hope-against-despair",
+    "faith-in-battle"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct address; no antecedent.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Command and its reason.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Hope after sin.",
+      "reviewer_why": "Strong hope after a fall"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Faith in God's unseen power, section 11.",
+      "reviewer_why": "Faith as power"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Weaker than the devils, but God is stronger.",
+      "reviewer_why": "Short and memorable contrast"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before the scriptural citation.",
+      "reviewer_why": "Faithful"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Own counsel against despair; 0% quotation. 39 words, just under the 40-word mark.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

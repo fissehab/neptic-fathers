@@ -1,0 +1,102 @@
+{
+  "id": "gregorys-grace-009",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-grace",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Gregory of Sinai, On the Signs of Grace and Delusion 9"
+  },
+  "excerpt": {
+    "text": "The energy of grace is the power of spiritual fire that fills the heart with joy and gladness, stabilizes, warms and purifies the soul, temporarily stills our provocative thoughts, and for a time suspends the body's impulsions. The signs and fruits that testify to its authenticity are tears, contrition, humility, self-control, silence, patience, self-effacement and similar qualities, all of which constitute undeniable evidence of its presence.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 262,
+      "printed_end": 262,
+      "pdf": 1061,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The energy of grace warms and purifies the heart with joy and is known by its fruits: tears, contrition, humility, self-control, silence, patience.",
+  "senses": {
+    "tears": "tears-compunction",
+    "silence": "silence-virtue",
+    "body": "body-adversary"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "discernment",
+    "grace"
+  ],
+  "day_themes": [
+    "discerning-grace",
+    "discernment"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole text 9; defines the energy of grace on its own."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "One teaching: what grace does and its signs."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on prayer, watchfulness: a teaching to take into the day.",
+      "reviewer_why": "Gives the reader criteria for discernment."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Discerning grace from delusion is the purpose of the work.",
+      "reviewer_why": "Signs of grace versus delusion is the subject of the whole work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Fruits by which grace is known.",
+      "reviewer_why": "List of fruits is clear; image of spiritual fire."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Context contrasts grace and delusion; the excerpt is the positive half and is not distorted."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

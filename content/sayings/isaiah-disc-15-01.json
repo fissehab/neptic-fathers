@@ -1,0 +1,98 @@
+{
+  "id": "isaiah-disc-15-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "Discourse 15"
+  },
+  "excerpt": {
+    "text": "You should think that God is watching you in everything that you do, that God can see through your every thought. Whatever you are ashamed to do before others, you should also be ashamed to think in secret, for 'the tree is known by its fruit'.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 115,
+      "printed_end": 115,
+      "pdf": 117,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Because God sees every thought, we should be as ashamed to entertain in secret what we would be ashamed to do in public.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "presence-of-god",
+    "thoughts"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete; begins with a direct counsel.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ground (God sees) and practice (shame at secret thoughts).",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A practical test for the inner life.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Remembrance of God's gaze is one of Isaiah's chief remedies against thoughts.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Clear, quotable rule of thumb.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Context on detachment does not change the sense.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

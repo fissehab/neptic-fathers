@@ -1,0 +1,100 @@
+{
+  "id": "brianchaninov-arena-50-p0390",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 50,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 50"
+  },
+  "excerpt": {
+    "text": "The mind can see its sins when the grace of God touches it. Darkened by the fall, of itself it is incapable of seeing them. The sight of our sins and our sinfulness is a gift of God. The Holy Orthodox Church teaches her children to ask God for this gift with fasting and prostrations, especially during the days of holy Lent.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 390,
+      "printed_end": 391,
+      "pdf": 390,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Seeing our own sins is a gift of grace that the Church teaches us to ask for with fasting and prostrations, especially in Lent.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "prayer"
+  ],
+  "subthemes": [
+    "seeing-ones-sins",
+    "grace",
+    "lent"
+  ],
+  "day_themes": [
+    "seeing-ones-sins",
+    "grace",
+    "lent"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical, liturgical",
+      "reviewer_why": "Prayer for the sight of sins."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Central to chapter",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Recalls the Lenten prayer of St Ephrem",
+      "reviewer_why": "Clear; Lenten link."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 50, his own words; complete.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

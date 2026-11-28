@@ -1,0 +1,100 @@
+{
+  "id": "theophan-sl-09-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 9"
+  },
+  "excerpt": {
+    "text": "The spirit comes from God, it seeks God, it wants to taste Him and, abiding in the living communion and bond with Him, it rests in Him. When it attains this, it is at peace, and, until it has attained it, it cannot have peace. No matter how many creature comforts and blessings a person has, he has very little.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 63,
+      "printed_end": 63,
+      "pdf": 65,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The spirit comes from God and can rest only in communion with Him; no created comfort can satisfy it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "stillness"
+  ],
+  "subthemes": [
+    "longing-for-god",
+    "rest-in-god",
+    "dissatisfaction-with-creation"
+  ],
+  "day_themes": [
+    "longing-for-god",
+    "rest-in-god",
+    "dissatisfaction-with-creation"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'the spirit' defined in sentence",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "complete thought",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "longing for God",
+      "reviewer_why": "Rest only in God."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "key anthropological teaching of the book",
+      "reviewer_why": "The spirit seeking God is central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Augustinian echo, restless until rest",
+      "reviewer_why": "Clear."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 9. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

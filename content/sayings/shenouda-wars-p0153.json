@@ -1,0 +1,99 @@
+{
+  "id": "shenouda-wars-p0153",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_wars",
+  "translation": "shenouda-wars-coepa-1997",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Chapter 4: How to overcome diabolic wars"
+  },
+  "excerpt": {
+    "text": "There was a drum hung to a tree blown by the wind causing an awful noise. A fox passed by it and was alarmed by the noise, he was afraid at first, then he was encouraged and attacked it. When he saw it was empty from within, he laughed and despised it. This resembles also a big balloon which appears huge, but the prick of a small pin makes it nothing. The devil is like this, clamour with no power.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 153,
+      "printed_end": 154,
+      "pdf": 153,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The devil makes a great noise but has no real power; the one who faces him boldly finds him hollow.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "courage-and-perseverance",
+    "faith-in-battle",
+    "fear-of-demons"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "faith-in-battle"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "The parable stands on its own and names the devil at the end.",
+      "reviewer_why": "Self-contained fable and point"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Story, a second image, and the lesson.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Frees the reader from fear of the enemy.",
+      "reviewer_why": "Removes fear of the devil"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "His 'Do not be afraid' section is one of the main parts of chapter 4.",
+      "reviewer_why": "Overcoming wars chapter"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Fox and drum, balloon and pin: very vivid.",
+      "reviewer_why": "Fox and drum is very memorable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contiguous; only the sentence introducing the story is left out.",
+      "reviewer_why": "Context: the devil has no power except as God allows"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Fox-and-drum parable showing the devil as noise without power; his own story, 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

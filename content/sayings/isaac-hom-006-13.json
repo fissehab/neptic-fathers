@@ -1,0 +1,97 @@
+{
+  "id": "isaac-hom-006-13",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": 13,
+    "abba": null,
+    "label": "Homily 6, ¶13"
+  },
+  "excerpt": {
+    "text": "It is better to elude the passions by the recollection of the virtues than by resisting and disputing with them. For when the passions leave their place and arise for battle, they imprint on the mind images and idols, and this warfare has great force, able to weaken the mind and violently to perturb and confuse a man's thinking.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 58,
+      "printed_end": 58,
+      "pdf": 174,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Turn from passions by remembering the virtues rather than arguing with them, which leaves images in the mind.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "guarding-thoughts",
+    "enemy-tactics"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "enemy-tactics"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel and reason.",
+      "reviewer_why": "Complete with reason"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A wise method in temptation.",
+      "reviewer_why": "Method against passions"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A distinctive and often-cited Isaac counsel.",
+      "reviewer_why": "Homily 6"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear rather than vivid.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Omits the final sentence restating the rule.",
+      "reviewer_why": "Next sentence ('the first rule we have mentioned') refers back to this very counsel"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": "'It is better to ...' is an impersonal construction, not a dangling pronoun.",
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

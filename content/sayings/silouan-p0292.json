@@ -1,0 +1,95 @@
+{
+  "id": "silouan-p0292",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. II 'On Prayer'"
+  },
+  "excerpt": {
+    "text": "He who loves the Lord is ever mindful of Him, and the thought of God begets prayer. If you are forgetful of the Lord, you will not pray, and without prayer the soul will not dwell in the love of God, for the grace of the Holy Spirit comes through prayer. Prayer preserves a man from sin, for the prayerful mind stays intent on God, and in humbleness of spirit stands before the Face of the Lord, Whom the soul of him who prays knoweth.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 292,
+      "printed_end": 292,
+      "pdf": 302,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Remembrance of God begets prayer, prayer brings the grace of the Spirit and keeps a man from sin; forgetfulness of God ends prayer.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "remembrance-of-god",
+    "grace"
+  ],
+  "day_themes": [
+    "remembrance-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The opening words of the chapter 'On Prayer'; needs nothing before it.",
+      "reviewer_why": "Opening paragraph of ch. II; 'He who' is generic."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A full chain: love, remembrance, prayer, grace, preservation from sin.",
+      "reviewer_why": "Whole chain: remembrance, prayer, grace, protection from sin."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Directly applicable to the daily rule of prayer.",
+      "reviewer_why": "Very edifying."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The opening statement of his chapter on prayer.",
+      "reviewer_why": "Prayer and remembrance of God are central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear causal chain, 'the thought of God begets prayer'.",
+      "reviewer_why": "'The thought of God begets prayer'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Chapter opening; nothing is cut away.",
+      "reviewer_why": "The following paragraph turns to the need for a guide; nothing qualifies this one."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: p. 292, chapter opening; image matches. | Reviewer: p. 292, chapter opening; image matches.",
+    "code": null,
+    "lint_override": "Opens with the generic relative subject 'He who ...', whose antecedent is inside the same clause; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

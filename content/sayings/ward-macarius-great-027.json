@@ -1,0 +1,101 @@
+{
+  "id": "ward-macarius-great-027",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 27,
+    "paragraph": null,
+    "abba": "macarius-great",
+    "label": "Abba Macarius the Great 27"
+  },
+  "excerpt": {
+    "text": "Abba Isaiah questioned Abba Macarius saying, 'Give me a word.' The old man said to him, 'Flee from men,' Abba Isaiah said to him, 'What does it mean to flee from men?' The old man said, 'It means to sit in your cell and weep for your sins.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 133,
+      "printed_end": 133,
+      "pdf": 167,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Flight from men means staying in one's place and weeping for one's own sins.",
+  "senses": {
+    "flight": "flight-from-people",
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "stillness"
+  ],
+  "subthemes": [
+    "tears-and-mourning",
+    "keeping-the-cell"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "keeping-the-cell"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete exchange.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Saying and its interpretation.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Turns withdrawal into repentance.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Characteristic of Macarius.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Plain but pointed.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The saying explains itself.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

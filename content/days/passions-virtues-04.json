@@ -1,0 +1,131 @@
+{
+  "id": "passions-virtues-04",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Anger That Blinds",
+  "theme": "passions-virtues",
+  "day_theme": "anger-and-meekness",
+  "sayings": [
+    {
+      "id": "cassian-vices-p0083",
+      "role": "core"
+    },
+    {
+      "id": "zosimas-refl-13",
+      "role": "deepening"
+    },
+    {
+      "id": "isaiah-disc-27-01",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Cassian, the fifth-century monk who brought the teaching of the Egyptian desert to Gaul, wrote On the Eight Vices, found in the Philokalia; in the chapter on anger he insists that no anger against a brother is necessary or reasonable. Abba Zosimas, a sixth-century abbot in Palestine near Caesarea, speaks in the Reflections his disciples recorded, translated in John Chryssavgis's In the Heart of the Desert. Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, gives counsel on correcting a brother in the twenty-seventh of his Ascetic Discourses.",
+  "meditation": {
+    "meanings": {
+      "cassian-vices-p0083": "Anger, whatever provokes it and however reasonable it seems, blinds the soul to the Sun of righteousness, as gold leaf over the eyes blinds as surely as lead.",
+      "zosimas-refl-13": "We need great vigilance because the devil sometimes troubles us out of nothing and sometimes offers a plausible reason, so that we think our anger just.",
+      "isaiah-disc-27-01": "If we must correct a brother but find ourselves angry and distressed, we should say nothing at all to him until we are calm."
+    },
+    "paragraphs": [
+      "St John Cassian makes no exception for anger that feels justified. Whatever provokes it, anger blinds the eyes of the soul so that it cannot see the Sun of righteousness. A leaf of gold over the eyes blinds as surely as a leaf of lead; the worth of the cause does not lessen the blindness. Only against our own passions and evil thoughts, he explains, is our incensive power rightly turned. Abba Zosimas shows how the enemy makes anger look respectable. Sometimes the devil troubles us out of nothing at all; at other times he offers a reasonable excuse, so that we suppose we were justly angered for a good reason. That is why great vigilance and prudence are needed. Abba Isaiah gives the practical rule. If you must correct a brother but feel angry and distressed, say absolutely nothing to him; only when prayer has calmed your heart, he adds, speak to him in humility, not accusing but warning.",
+      "St James teaches the same with a single reason: [[s1]]. Even when we wish to defend what is right, our wrath cannot accomplish God's righteousness; it only darkens our sight. Cassian himself reads the psalmist's words as a call to turn our anger against our own sins: [[s2]]. The bed, the place of silence and night, is where anger is examined before God rather than spent on our neighbour. Abba Isaiah's counsel of silence is therefore not mere self-control but a turning of the heart towards God, until it is calm enough to speak with love."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jas 1:19-20",
+        "tr": "kjv",
+        "quote": "let every man be swift to hear, slow to speak, slow to wrath: For the wrath of man worketh not the righteousness of God",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 4:4",
+        "tr": "brenton",
+        "quote": "Be ye angry, and sin not; feel compunction upon your beds for what ye say in your hearts",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I feel justly angry today, will I keep silent and pray until my heart is calm?",
+  "coherence": {
+    "agreement": "Anger, reasonable or not, blinds the soul to the Sun of righteousness; the devil stirs it from nothing or with a plausible excuse that makes it seem just, so when angry we say nothing until we are calm.",
+    "roles": {
+      "core": "St John Cassian gives the core: leaves of gold or lead over the eyes blind alike; so anger, whether reasonable or unreasonable, obstructs spiritual vision.",
+      "deepening": "Abba Zosimas deepens it: the devil sometimes troubles us out of nothing, and sometimes proposes a reasonable excuse so that we think our anger just.",
+      "application": "Abba Isaiah applies it: if you must reprimand a brother but feel angry, say nothing at all to him."
+    },
+    "no_distortion": "'Anger' is the passion (anger-passion) in all three; Cassian's 'reasonable' anger is anger at persons, not zeal against sin.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three concern anger.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, the enemy's ruse, practice.",
+        "voices": "Desert and Palestinian voices: two buckets.",
+        "fit": "Short sayings of similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about anger as a passion, even when it seems reasonable.",
+        "agreement": "Consistent: Cassian's 'reasonable or unreasonable' and Zosimas's 'a reasonable excuse' both reject justified anger toward people.",
+        "progression": "It blinds, then the devil's pretext, then a practice (keep silent when angry).",
+        "voices": "Three different Fathers (john-cassian, zosimas, isaiah-scetis); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Cassian, Eight Vices on anger (no anger against a brother reasonable; incensive power rightly turned only against our own passions), Zosimas Refl. 13 and Isaiah Disc. 27 agree. Jas 1:19-20 and Ps 4:4 (Cassian's own reading of it) checked. Isaiah's further counsel is paraphrased faithfully from the surrounding lines.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

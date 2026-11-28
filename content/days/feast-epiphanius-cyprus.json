@@ -1,0 +1,132 @@
+{
+  "id": "feast-epiphanius-cyprus",
+  "status": "published",
+  "kind": "feast",
+  "title": "Prayer at Every Hour",
+  "theme": "prayer",
+  "day_theme": "unceasing-prayer",
+  "sayings": [
+    {
+      "id": "ward-epiphanius-003",
+      "role": "core"
+    },
+    {
+      "id": "theodoros-century-060",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-lucius-001",
+      "role": "application"
+    }
+  ],
+  "feast_for": "epiphanius-cyprus",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Epiphanius (†403), born in Palestine, founded a monastery there before becoming bishop of Salamis in Cyprus; this saying from the Sayings of the Desert Fathers records his answer to the abbot of that monastery. St Theodoros the Great Ascetic, to whom the Philokalia ascribes A Century of Spiritual Texts, is a figure of uncertain date, sometimes identified with a ninth-century bishop of Edessa. Abba Lucius, a fifth-century monk of the Enaton near Alexandria, shows visitors how he prays while working. Terce, Sext and None are the third, sixth and ninth hours of prayer.",
+  "meditation": {
+    "meanings": {
+      "ward-epiphanius-003": "Prayer is not limited to the appointed hours; the true monk keeps prayer and psalmody continually in his heart.",
+      "theodoros-century-060": "Pure, unceasing prayer is a fortress and harbour that guards the virtues, destroys the passions and consoles those who suffer.",
+      "ward-lucius-001": "Abba Lucius prays without interruption while plaiting ropes, repeating a short prayer for God's mercy."
+    },
+    "paragraphs": [
+      "St Epiphanius gently corrects the monks who assured him they were careful to keep the third, sixth and ninth hours. If prayer stops between the hours, he says, the rest of the day is left untended; the true monk carries prayer and psalmody continually in his heart. St Theodoros explains why this matters. Prayer that is unceasing and uninterrupted is a safe fortress and a sheltered harbour; it protects the virtues and destroys the passions, brings vigour to the soul and purity to the intellect, gives rest to those who suffer and consoles those who mourn. Abba Lucius then shows how it is done in an ordinary working day. Soaking his reeds and plaiting his ropes, he sits with God and repeats a short cry for mercy, so that the work of his hands and the prayer of his heart become one.",
+      "The words Abba Lucius repeats are the opening of the great psalm of repentance: [[s1]]. The Church has prayed this psalm for centuries, and here a desert monk breathes its first verse over his work. In this way he fulfils the Apostle's command: [[s2]]. Unceasing prayer, as St Epiphanius teaches, does not abolish the appointed hours but carries them into every hour. On the feast of the holy bishop of Cyprus, the question is about our own work."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 50:1",
+        "tr": "brenton",
+        "quote": "Have mercy upon me, O God, according to thy great mercy",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Thess 5:17",
+        "tr": "kjv",
+        "quote": "Pray without ceasing",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What work of my hands today can I accompany with a short, repeated prayer for God's mercy?",
+  "coherence": {
+    "agreement": "Prayer is not bounded by set hours: the true monk keeps prayer continually in the heart, for unceasing prayer is a fortress, and it can be joined to the work of one's hands.",
+    "roles": {
+      "core": "St Epiphanius corrects the monks: the true monk has prayer and psalmody continually in his heart.",
+      "deepening": "St Theodoros shows its worth: unceasing pure prayer is a fortress and harbour, a destroyer of passions.",
+      "application": "Abba Lucius shows how: while plaiting ropes he prays 'God, have mercy on me' without interruption."
+    },
+    "no_distortion": "'Prayer' in all three is personal prayer of the heart; Epiphanius does not dismiss the hours but goes beyond them.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about unceasing prayer.",
+        "agreement": "No tension; Lucius shows in practice what Epiphanius commands.",
+        "progression": "Teaching, value, method.",
+        "voices": "Palestinian-Cypriot, Palestinian-Syrian and desert voices: two buckets.",
+        "fit": "Two Ward sayings and a short Philokalia text of similar tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about unceasing prayer.",
+        "agreement": "No tension between the three sayings.",
+        "progression": "Epiphanius's rule, then Theodoros on what such prayer does, then Lucius's way of praying while working.",
+        "voices": "Three different Fathers (epiphanius-cyprus, theodoros-great-ascetic, lucius); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Comparable length and tone."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Epiphanius 3, Theodoros Century 60 and Lucius 1 read in context. Life facts agree with Ward's headnote and saints.json (born in Palestine, monastery at Besanduk, bishop of Salamis, †403). Lucius was abbot of the Enaton (Ward); the context 'monk of the Enaton' is acceptable. Theodoros's date agrees with the Philokalia note ('? 9th century', bishop of Edessa). Ps 50:1 (Lucius's prayer is its opening) and 1 Thess 5:17 verified. Fixed in place: the abbot only says 'we are very careful to recite Terce, Sext and None'; 'monks who were proud of keeping' read pride into the saying, now 'monks who assured him they were careful to keep'.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

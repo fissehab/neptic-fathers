@@ -1,0 +1,96 @@
+{
+  "id": "thalassios-love4-039",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 39,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Love, Self-control and Life in accordance with the Intellect, 4.39"
+  },
+  "excerpt": {
+    "text": "Just as the gardener who does not weed his garden chokes his vegetables, so the intellect that does not purify its thoughts is wasting its efforts.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 327,
+      "printed_end": 327,
+      "pdf": 566,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Unweeded thoughts choke the soul's good growth, as weeds choke a garden.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "weeding-thoughts"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "nepsis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and lesson.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Everyday image for watchfulness.",
+      "reviewer_why": "Purifying thoughts"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Purifying thoughts runs through his centuries.",
+      "reviewer_why": "Thalassios' theme"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The unweeded garden.",
+      "reviewer_why": "Gardener and weeds"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

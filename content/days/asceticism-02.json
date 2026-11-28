@@ -1,0 +1,134 @@
+{
+  "id": "asceticism-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Soil, Not the Fruit",
+  "theme": "asceticism",
+  "day_theme": "purpose-of-ascesis",
+  "sayings": [
+    {
+      "id": "peter-discourses-p0238",
+      "role": "core"
+    },
+    {
+      "id": "ward-poemen-184",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-02-23",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Peter of Damaskos, a twelfth-century Byzantine monk, wrote the Twenty-four Discourses found in the third volume of the Philokalia; this one is on the remembrance of Christ's sufferings. Abba Poemen of Scetis, the fifth-century Egyptian elder most often quoted in the Sayings of the Desert Fathers, answers a fellow abba who asks why others treat their bodies so harshly. Abba Moses of Scetis, speaking in the second of St John Cassian's Conferences, describes the measure of fasting approved by the Fathers. Ascesis is the Greek word for the disciplined labour of the Christian life.",
+  "meditation": {
+    "meanings": {
+      "peter-discourses-p0238": "Ascetic practice is not the goal but the soil from which, with God's help, purity of intellect and union with God grow.",
+      "ward-poemen-184": "The Fathers were taught to put to death the passions, not the body.",
+      "cassian-conf-02-23": "The approved measure is to eat each day yet rise a little hungry, so that neither fasting nor fullness disturbs the mind."
+    },
+    "paragraphs": [
+      "St Peter of Damaskos sets ascetic labour in its proper place. Fasting, vigil and toil are good, but they are the earth and not the fruit; tilled with time, labour and the help of God, they bear the purity of intellect and the union with God for which they exist. Abba Poemen names the true target. Found washing his feet, he tells Abba Isaac that the Fathers were taught to kill their passions, not their bodies. The body is not the enemy; it is the passions that must die. Abba Moses then gives the measure that follows from this: daily food taken together with daily hunger, so that the mind is neither weakened by exhausting fasts nor weighed down by fullness. The fast serves the mind's freedom for God, and so it is kept steadily rather than violently.",
+      "The Apostle Paul writes in the same spirit: [[s1]]. He does not despise bodily discipline; he gives it its rank beneath godliness, which is its purpose. And when he speaks of what must die, he names the passions: [[s2]]. This is what Abba Poemen was taught, the crucifixion of the passions in a body that is honoured as God's creation. As the Fast unfolds, the Fathers ask not how much we can endure but whether our fasting is tilling the soil in which the love of God can grow. The question for today is a simple one about measure."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Tim 4:8",
+        "tr": "kjv",
+        "quote": "For bodily exercise profiteth little: but godliness is profitable unto all things",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Gal 5:24",
+        "tr": "kjv",
+        "quote": "And they that are Christ's have crucified the flesh with the affections and lusts",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is my fasting today aimed at my passions rather than my body, and is it kept with a steady measure?",
+  "coherence": {
+    "agreement": "Ascetic practice is the soil, not the fruit, which is purity of intellect and union with God; we are taught to kill not our bodies but our passions, so the fathers' measure is to eat daily yet rise a little hungry.",
+    "roles": {
+      "core": "St Peter of Damaskos gives the core: ascetic practice is not the real task but the earth from which, by God's help, the fruit comes: purity of intellect and union with God.",
+      "deepening": "St Poemen deepens it: 'We have not been taught to kill our bodies, but to kill our passions.'",
+      "application": "Abba Moses in Cassian applies it: the fathers' measure is that daily hunger go with daily meals, so that the mind neither faints from fasting nor is weighed down by eating."
+    },
+    "no_distortion": "Poemen's 'body' is honoured (body-temple); Moses' moderation is discernment, not laxity.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three concern the right aim and measure of asceticism.",
+        "agreement": "Fully consistent.",
+        "progression": "Purpose, rule, measure.",
+        "voices": "Byzantine and desert voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Each says ascesis is a means: preparation, killing passions not the body, measured daily abstinence.",
+        "agreement": "No tension: Poemen's 'kill passions, not bodies' sharpens Peter's 'not the fruit but the earth'.",
+        "progression": "Goal, then the right target, then the daily measure.",
+        "voices": "Three different Fathers (peter-damaskos, poemen, moses-cassian); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Cassian's text opens 'Wherefore' and ends without a full stop; the tone is comparable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Peter of Damaskos (Discourse IX, end), Poemen 184 and Cassian Conf. 2.23 read in context. 1 Tim 4:8 and Gal 5:24 verified; reading 'affections' as the passions is patristic. 'As the Fast unfolds' fits the great-lent season.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "silouan-p0275",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. I 'Yearning for God'"
+  },
+  "excerpt": {
+    "text": "The Holy Spirit teaches us to love our enemies, so that the soul pities them as if they were her own children. There are people who desire the destruction, the torment in hell-fire of their enemies, or the enemies of the Church. They think like this because they have not learnt divine love from the Holy Spirit, for he who has learned the love of God will shed tears for the whole world.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 275,
+      "printed_end": 275,
+      "pdf": 285,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The Holy Spirit teaches us to pity our enemies like our own children; wishing them hell shows we have not yet learned God's love, which weeps for the whole world.",
+  "senses": {
+    "hell": "eternal-torment",
+    "world": "world-creation",
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-enemies",
+    "compassion"
+  ],
+  "day_themes": [
+    "love-of-enemies"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject and states the whole contrast; no outside referent.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One teaching: the Spirit's love pities enemies, and its absence is shown by wishing them torment.",
+      "reviewer_why": "Complete: the Spirit teaches pity for enemies; wishing them hell shows lack of divine love."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Searching for anyone who harbours ill-will toward opponents.",
+      "reviewer_why": "Strong teaching on love of enemies."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Love of enemies taught by the Holy Spirit is the single idea Sophrony says governs all Silouan's writing.",
+      "reviewer_why": "Love of enemies and tears for the world are Silouan's signature."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Strong image of pitying enemies 'as if they were her own children' and of tears for the whole world.",
+      "reviewer_why": "Enemies pitied 'as if they were her own children'; 'shed tears for the whole world'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The surrounding page develops exactly this point; nothing is narrowed.",
+      "reviewer_why": "Context (the paradise / heart of steel passage) confirms the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Part II, ch. I, p. 275; image matches. Note: senses uses 'hell: eternal-torment', not one of the two hell senses listed in DESIGN (silouan-mind-in-hell / despair); it is accurate here, but the composer/validator should accept or map that sense. | Reviewer: Part II, ch. I, p. 275; image matches. Note: senses uses 'hell: eternal-torment', not one of the two hell senses listed in DESIGN (silouan-mind-in-hell / despair); it is accurate here, but the composer/validator should accept or map that sense.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

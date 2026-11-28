@@ -1,0 +1,96 @@
+{
+  "id": "neilos-discourse-p0245",
+  "status": "published",
+  "use": "main",
+  "saint": "neilos-ascetic",
+  "speaker": null,
+  "work": "neilos-discourse",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Ascetic Discourse"
+  },
+  "excerpt": {
+    "text": "A cloak measured to fit the body is both necessary and in good taste; while one which is too long, getting entangled in our feet and dragging on the ground, not only looks unsightly, but also proves a hindrance in every kind of work. Similarly, possessions superfluous to our bodily needs are an obstacle to virtue, and are strongly condemned by those capable of understanding the true nature of things.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 245,
+      "printed_end": 245,
+      "pdf": 173,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Possessions beyond our real needs trip us up like an over-long cloak.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "sufficiency"
+  ],
+  "day_themes": [
+    "poverty",
+    "renunciation"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and application.",
+      "reviewer_why": "Image and application"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Concrete measure for possessions.",
+      "reviewer_why": "Non-possessiveness"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Poverty and sufficiency are central to Neilos.",
+      "reviewer_why": "Neilos' theme"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The cloak that drags on the ground.",
+      "reviewer_why": "Over-long cloak"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to context.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,102 @@
+{
+  "id": "brianchaninov-arena-36-p0264",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 36,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 36"
+  },
+  "excerpt": {
+    "text": "If you want to be a true, zealous son of the Orthodox Church, you can do so by the fulfillment of the commandments of the Gospel in regard to your neighbor. Do not dare to convict him. Do not dare to teach him. Do not dare to condemn or reproach him. To correct your neighbor in this way is not an act of faith, but one of foolish zeal, self-opinion, and pride.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 264,
+      "printed_end": 264,
+      "pdf": 264,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "True zeal for the Church is shown by keeping the commandments toward one's neighbor, not by convicting, teaching or condemning him.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "not-judging",
+    "false-zeal",
+    "pride-and-humility"
+  ],
+  "day_themes": [
+    "not-judging",
+    "false-zeal",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Opens with 'If you want'",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full counsel",
+      "reviewer_why": "Complete counsel."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Not judging",
+      "reviewer_why": "Against censorious zeal."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Chapter's main counsel",
+      "reviewer_why": "His chapter on false zeal."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Triple 'Do not dare'",
+      "reviewer_why": "Triple 'Do not dare'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Faithful",
+      "reviewer_why": "He leaves correction to those charged with it; consistent with the excerpt."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 36, his own words; complete teaching against foolish zeal.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

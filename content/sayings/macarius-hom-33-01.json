@@ -1,0 +1,96 @@
+{
+  "id": "macarius-hom-33-01",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 33,
+    "paragraph": 1,
+    "abba": null,
+    "label": "Homily 33, §1"
+  },
+  "excerpt": {
+    "text": "As the body, when at work, is entirely occupied with the work on which it is engaged, and all the members of it help one another, so let the soul be entirely given up to asking and love towards the Lord, not wandering and carried about with thoughts, but with all its might endeavouring and gathering itself up with all its thoughts, and bent upon waiting for Christ.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 240,
+      "printed_end": 240,
+      "pdf": 296,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "As the whole body is absorbed in its work, so in prayer the whole soul should be gathered up in asking and love for the Lord.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "undistracted-prayer"
+  ],
+  "day_themes": [
+    "attention-in-prayer",
+    "pure-prayer",
+    "prayer-of-the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete simile.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and counsel.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear practical guidance for prayer.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Homily 33 is wholly on attentive, continual prayer.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The body wholly absorbed in its work.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One complete sentence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

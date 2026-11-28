@@ -1,0 +1,134 @@
+{
+  "id": "watchfulness-04",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Mindful of God",
+  "theme": "watchfulness",
+  "day_theme": "nepsis",
+  "sayings": [
+    {
+      "id": "ward-john-dwarf-027",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-23-09",
+      "role": "deepening"
+    },
+    {
+      "id": "brianchaninov-arena-34-p0249",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St John the Dwarf was a monk of Scetis in Egypt in the late fourth and early fifth centuries, remembered in the Sayings of the Desert Fathers for his obedience and humility. Abba Theonas speaks in St John Cassian's twenty-third Conference, on why even the saints are not wholly without sin, since their minds are drawn away from the contemplation of God; here he describes the care with which the recollection of God is kept. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, writes in The Arena for monks at the beginning of the ascetic life.",
+  "meditation": {
+    "meanings": {
+      "ward-john-dwarf-027": "Watchfulness means staying in one's cell and being always mindful of God.",
+      "cassian-conf-23-09": "Those who keep the recollection of God are like rope-dancers on a high, narrow line, for whom the least swerve is a fall.",
+      "brianchaninov-arena-34-p0249": "Vigilance is gained gradually, through long practice of attentive reading and prayer and attention to every word, deed, thought and feeling."
+    },
+    "paragraphs": [
+      "St John the Dwarf gives watchfulness its simplest form: to sit in the cell and be always mindful of God. Watching is not first a technique but a remembrance, kept in the place where one has been set. Abba Theonas shows how much is at stake in that remembrance. The saints who hold fast to the recollection of God walk, he says, like rope-dancers on a line stretched high above the ground, where the slightest slip of the foot is fatal; their whole safety lies in that narrow path. St Ignatius then reassures the beginner who hears this and is afraid. Such vigilance is not given at a stroke. It is obtained gradually, by long practice: by attentive reading and prayer, by weighing beforehand each word and action, and by attending to our thoughts and feelings so as not to become the prey of sin.",
+      "In the same chapter St Ignatius recalls the Apostle Peter, who joins vigilance to the struggle against the enemy: [[s1]]. The rope-dancer watches his feet because the fall is real; the Christian watches his heart because the adversary is real, though not stronger than the faith that resists him. The Psalmist shows the other side of the same watch, the eyes fixed not on danger but on God: [[s2]]. To keep the Lord before one's face is the remembrance of which St John the Dwarf speaks, and it is this remembrance that keeps the feet from being moved on the narrow way. It is learned, as St Ignatius says, little by little, through the ordinary hours of each day."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Pet 5:8",
+        "tr": "kjv",
+        "quote": "Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 15:8",
+        "tr": "brenton",
+        "quote": "I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "At what ordinary moment of this day can I deliberately recall that God is before me, and practise keeping that remembrance?",
+  "coherence": {
+    "agreement": "Watching means staying in one's place mindful of God; the saints keep that remembrance like dancers on a high rope, where the least swerve brings a fall, and such vigilance is learned gradually by long practice.",
+    "roles": {
+      "core": "St John the Dwarf gives the core: watching means to sit in the cell and be always mindful of God.",
+      "deepening": "Abba Theonas deepens it: those who keep the recollection of God walk like rope-dancers on a line, where the slightest swerve is fatal.",
+      "application": "St Ignatius applies it: vigilance is obtained gradually, by attentive reading and prayer and by weighing every word and thought."
+    },
+    "no_distortion": "'Watch' is nepsis (watch-nepsis) in all three; 'cell' in John may be read as the place God has set us.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about watchful remembrance of God.",
+        "agreement": "Consistent; Ignatius' 'gradually' tempers Theonas' severity without contradicting it.",
+        "progression": "Definition, its precariousness, how it is learned.",
+        "voices": "Desert and Russian voices: two buckets.",
+        "fit": "Theonas' image is long."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: watchfulness as remembrance of God.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Definition, the tightrope image, how vigilance is acquired.",
+        "voices": "John the Dwarf, Cassian's Theonas, Brianchaninov.",
+        "fit": "Cassian is 92 words, public domain."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. John the Dwarf 27, Theonas (Conf. 23.9, rope-dancers) and Arena ch. 34 (with 1 Pet 5:8 quoted in the same chapter) verified. 1 Pet 5:8 and Ps 15:8 LXX verified. Ps 15:8 duplicates stillness-06 (and prayer-09); recommended non-blocking swap to Ps 24:15 LXX in B_returns.json.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "ward-moses-002",
+  "status": "published",
+  "use": "main",
+  "saint": "moses-black",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": null,
+    "abba": "moses",
+    "label": "Abba Moses 2"
+  },
+  "excerpt": {
+    "text": "A council was called to which Abba Moses was invited, but he refused to go to it. Then the priest sent someone to say to him, 'Come, for everyone is waiting for you.' So he got up and went. He took a leaking jug, filled it with water and carried it with him. The others came out to meet him and said to him, 'What is this, Father?' The old man said to them, 'My sins run out behind me, and I do not see them, and today I am coming to judge the errors of another.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 138,
+      "printed_end": 139,
+      "pdf": 172,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "One who does not see his own many sins has no place judging the faults of another.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "not-judging",
+    "self-reproach"
+  ],
+  "day_themes": [
+    "not-judging",
+    "self-reproach"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Complete scene.",
+      "reviewer_why": "First sentence ('A brother at Scetis committed a fault') is dropped; the purpose of the council is still clear from the end."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends on Moses' answer.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches not judging.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The defining story of Abba Moses.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The leaking jug is unforgettable.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Opening line (a brother had sinned) and closing line (he was forgiven) omitted to fit the length cap; Moses' answer makes the situation plain.",
+      "reviewer_why": "Ends before 'they forgave him'; point unchanged."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

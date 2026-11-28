@@ -1,0 +1,134 @@
+{
+  "id": "watchfulness-09",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Not Trusting One's Own Judgment",
+  "theme": "watchfulness",
+  "day_theme": "discernment",
+  "sayings": [
+    {
+      "id": "cassian-conf-02-10",
+      "role": "core"
+    },
+    {
+      "id": "mark-nicholas-11",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-wars-p0092",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "Abba Moses of Scetis speaks in the second of St John Cassian's Conferences, devoted to discretion, which he calls the guide of all the virtues. St Mark the Monk, a fifth-century ascetic writer, gives this warning in a letter of counsel to a young man named Nicholas. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church of Alexandria, writes in Diabolic Wars on the methods of the enemy, here on his haste, which he contrasts with the calm and deliberate way in which God works.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-02-10": "True discretion is secured only by true humility, first shown by laying all one's deeds and thoughts before the elders instead of trusting one's own judgment.",
+      "mark-nicholas-11": "It is dangerous to live by one's own devices without guidance, or among the spiritually inexperienced, because the enemy's traps are many and hidden.",
+      "shenouda-wars-p0092": "A thought that pushes us to act at once, with burning urgency and no time to examine it, shows the devil's work."
+    },
+    "paragraphs": [
+      "Abba Moses answers the question of how discretion is gained, and his answer is unexpected: not by sharper intelligence, but by humility. Its first proof is to keep nothing hidden, neither deeds nor thoughts, but to lay everything before the scrutiny of the elders and not to trust in one's own judgment. St Mark gives the reason. It is dangerous to live by one's own devices, unsupervised, and dangerous also to live among those who are inexperienced in spiritual warfare, because the enemy's ambushes are many and his traps are laid everywhere. Pope Shenouda shows one of those traps in daily life. The devil presents a thought and pushes, so that it burns to be done at once, with no time to examine it from every side. In the same chapter he explains the purpose of this haste: to keep a person alone with the thought, without a father confessor, guide or friend to consult.",
+      "The wise man of Proverbs says the same in a single image: [[s1]]. The young Samuel, hearing a voice in the night, could not tell at first whose it was. Three times he ran to the old priest Eli, and it was Eli who discerned that the Lord was calling and taught him how to answer: [[s2]]. Samuel's readiness to go and ask is the humility of which Abba Moses speaks, and his answer is the opposite of haste. The question for us is where we act alone and in a hurry, and where we might first stop and ask."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Prov 11:14",
+        "tr": "brenton",
+        "quote": "They that have no guidance fall like leaves: but in much counsel there is safety",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Kgdms 3:9",
+        "tr": "brenton",
+        "quote": "Speak, for thy servant hears",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is there a decision or thought I am rushing to act on alone, which I should first examine or bring to my spiritual father?",
+  "coherence": {
+    "agreement": "True discretion comes only through humility that lays every thought before experienced elders; living by one's own devices leaves us open to hidden traps, and a thought that drives us to act at once betrays the enemy.",
+    "roles": {
+      "core": "Abba Moses in Cassian gives the core: true discretion is secured by true humility, shown by laying every deed and thought before the elders.",
+      "deepening": "St Mark deepens it: it is dangerous to live by one's own devices or among the inexperienced, for the enemy's ambushes are many.",
+      "application": "Pope Shenouda applies it: a thought that burns to be carried out at once, with no time to examine it, is the devil's."
+    },
+    "no_distortion": "'Obedience' in Moses is to experienced spiritual fathers (obedience-to-elder); 'the Enemy' is the devil in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern discernment through humility and testing.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, danger, test.",
+        "voices": "Desert and modern Coptic voices: two buckets.",
+        "fit": "The set is at the 210-word limit."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: discernment through humility, guidance and testing.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Discretion by humility, danger of self-direction, haste as the enemy's sign.",
+        "voices": "Cassian's Moses, Mark the Monk, Shenouda III.",
+        "fit": "Lengths 72/60/78 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Moses (Conf. 2.10), Mark to Nicholas 11.3 and Shenouda (Diabolic Wars, speed; the purpose 'to be alone with you' on the same page; repentance excluded by him and not misapplied here) verified. Prov 11:14 LXX and 1 Kgdms 3:9 verified; Samuel ran to Eli three times (1 Kgdms 3:4-8).",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

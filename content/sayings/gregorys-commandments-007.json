@@ -1,0 +1,97 @@
+{
+  "id": "gregorys-commandments-007",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-commandments",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Gregory of Sinai, On Commandments and Doctrines 7"
+  },
+  "excerpt": {
+    "text": "A true sanctuary, even before the life to come, is a heart free from distractive thoughts and energized by the Spirit, for all is done and said there spiritually. If we do not attain such a state in this life, we may because of our other virtues be a stone fit for building into the temple of God; but we will not ourselves be a temple or a celebrant of the Spirit.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 213,
+      "printed_end": 213,
+      "pdf": 1024,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The true sanctuary is a heart free from distracting thoughts and moved by the Spirit; without it we are stones in the temple, not temples.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "stillness"
+  ],
+  "subthemes": [
+    "heart",
+    "inner-stillness"
+  ],
+  "day_themes": [
+    "the-heart-as-temple",
+    "pure-in-heart-see-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Opens text 7 cleanly; 'such a state' refers inside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "The whole of text 7: sanctuary, and the contrast stone/temple."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on purity of heart, stillness: a teaching to take into the day.",
+      "reviewer_why": "Calls the reader to a heart freed from distraction."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Inner liturgy of the heart is characteristic of Gregory.",
+      "reviewer_why": "Purity of heart as the Spirit's temple is core Gregory of Sinai."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stone in the temple versus temple and celebrant.",
+      "reviewer_why": "Stone fit for the temple versus being the temple: vivid."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Text 7 is self-contained; texts 6 and 8 treat other topics."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

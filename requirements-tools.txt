@@ -1,0 +1,8 @@
+# Build, verification and test tools (tools/*.py, tests/py). Exact versions, as tested.
+# Python 3.12. System requirements (not pip): poppler (pdftotext, pdftoppm) for `make ingest`
+# and page images; Node 22+ for the JavaScript tests and the e2e server.
+jsonschema==4.26.0
+referencing==0.37.0
+playwright==1.64.1
+Pillow==13.0.0
+-r requirements-test.txt

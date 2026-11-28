@@ -1,0 +1,131 @@
+{
+  "id": "passions-virtues-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "From Patience to Thanksgiving",
+  "theme": "passions-virtues",
+  "day_theme": "patience",
+  "sayings": [
+    {
+      "id": "isaac-hom-042-11",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-thanks-p0070",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-06-10",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes on patience and faintheartedness in the forty-second of his Ascetical Homilies, after describing the trials that come with pride. Pope Shenouda III (1923-2012), the 117th Pope of Alexandria of the Coptic Orthodox Church, explains in The Life of Thanksgiving why we give thanks even in hardship. Abba Theodore, a desert elder of Kellia, speaks in the sixth of St John Cassian's Conferences on how the righteous use both prosperity and adversity.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-042-11": "Affliction borne without patience doubles the torment, while patience, a strength born of largeness of heart, is the mother of consolation.",
+      "shenouda-thanks-p0070": "Endurance bears distress without grumbling, but thanksgiving goes further, trusting that what has happened is good and giving thanks to God for it.",
+      "cassian-conf-06-10": "We are truly ambidextrous when neither plenty nor want moves us, but we give thanks to God in both and draw the same profit from good and bad fortune."
+    },
+    "paragraphs": [
+      "St Isaac begins with what every sufferer knows. Adversity without patience brings a double torment, the trouble itself and the anguish of a faint heart; patience casts off distress and is the mother of consolation, a strength born of largeness of heart. He adds at once that this strength is hard to find without a gift from God, sought in prayer and tears. Pope Shenouda shows that patience is not the summit. A patient person bears distress without grumbling, but a thankful person goes further: he trusts that what has happened is good and gives thanks to God for it, seeing by faith what the eye cannot yet see. Abba Theodore, in Cassian, gives this a vivid name. The perfect are ambidextrous, using both hands alike: abundance does not make them careless and want does not drive them to despair or complaint, for, giving thanks in either case, they draw one and the same benefit from good and bad fortune.",
+      "The righteous Job shows this thanksgiving at its most costly. Stripped of everything in a single day, he said: [[s1]]. He did not only endure; he blessed. Abba Theodore points to the Apostle Paul as the truly ambidextrous man, who wrote: [[s2]]. For both, thanksgiving rests on trust that God governs all things for our salvation. We need not wait for great trials to learn this. The ordinary disappointments of a day are where patience is first learned, and where it may begin to turn into thanks."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Job 1:21",
+        "tr": "brenton",
+        "quote": "the Lord gave, the Lord has taken away: as it seemed good to the Lord, so has it come to pass; blessed be the name of the Lord",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Phil 4:12",
+        "tr": "kjv",
+        "quote": "I know both how to be abased, and I know how to abound",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What disappointment today can I accept not only patiently but with thanks to God?",
+  "coherence": {
+    "agreement": "Affliction without patience doubles the torment, while patience is the mother of consolation; thanksgiving goes beyond patient endurance, trusting that what happens is good, so we give thanks alike in plenty and in want.",
+    "roles": {
+      "core": "St Isaac gives the core: adversity without patience produces double torment; patience, born of largeness of heart, is the mother of consolation.",
+      "deepening": "Pope Shenouda deepens it: endurance bears distress without grumbling; thanksgiving trusts that the event is good and thanks God for it.",
+      "application": "Abba Theodore in Cassian applies it: be 'ambidextrous', giving thanks to God alike in abundance and in want."
+    },
+    "no_distortion": "All three speak of trials and their right use; none treats suffering as good in itself.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about patience and thanksgiving in trials.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, its higher degree, practice.",
+        "voices": "Syriac, modern Coptic and desert voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about patience growing into thanksgiving.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Patience as a strength, then thanksgiving beyond endurance, then 'ambidextrous' thanks in both fortunes.",
+        "voices": "Three different Fathers (isaac-syrian, shenouda-iii, theodore-cassian); 3 era buckets (egyptian-desert, modern, syriac).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Isaac Hom. 42 (patience the mother of consolation; the meditation keeps his following sentence that it comes as God's gift through prayer and tears), Shenouda (thanksgiving beyond endurance) and Abba Theodore, rightly named as Cassian's speaker (Conf. 6.10, the 'ambidextrous'), agree. Job 1:21 and Phil 4:12 (cited by Theodore) checked. Theodore of Kellia correct.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

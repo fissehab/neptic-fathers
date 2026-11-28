@@ -1,0 +1,117 @@
+{
+  "id": "silouan-p0298-r",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. III 'On Humility'"
+  },
+  "excerpt": {
+    "text": "The first year after I received the Holy Spirit, I thought to myself, 'The Lord has forgiven me my sins: grace is witness to this. What more do I need?' But that is not the way to think. Though our sins be forgiven, we must remember them and grieve over them all our lives, so as to remain contrite.",
+    "ocr": true,
+    "ocr_corrections": [
+      {
+        "source": "Spinit,",
+        "excerpt": "Spirit,",
+        "pdf_page": 308,
+        "checked": "curator D2, page image work/page_images/silouan-p0308.png, 2026-11-28"
+      },
+      {
+        "source": "1s",
+        "excerpt": "is",
+        "pdf_page": 308,
+        "occurrence": 1,
+        "checked": "curator D2, page image work/page_images/silouan-p0308.png, 2026-11-28"
+      },
+      {
+        "source": "need?”",
+        "excerpt": "need?'",
+        "pdf_page": 308,
+        "checked": "curator D2, page image work/page_images/silouan-p0308.png, 2026-11-28"
+      }
+    ],
+    "page": {
+      "printed": 298,
+      "printed_end": 298,
+      "pdf": 308,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Even when our sins are forgiven we must remember and grieve over them all our lives, so as to stay contrite; he learned this when he stopped doing so.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "contrition",
+    "remembrance-of-sins"
+  ],
+  "day_themes": [
+    "lifelong-repentance",
+    "tears-and-mourning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained first-person account.",
+      "reviewer_why": "First-person, self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The mistaken thought and its correction.",
+      "reviewer_why": "Error, correction and rule in three sentences."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical for the penitent.",
+      "reviewer_why": "Lifelong contrition for forgiven sins."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Lifelong contrition underlies 'Keep thy mind in hell'.",
+      "reviewer_why": "Contrition and humility, ch. III."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'What more do I need?' then the correction.",
+      "reviewer_why": "Plain but personal and clear."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The next sentences describe the suffering that followed; meaning unchanged.",
+      "reviewer_why": "Stops before 'I did not do this... and suffered greatly' (the lead-in to 'Keep thy mind in hell'); the rule stands without it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Words and all three corrections (Spinit,->Spirit,; 1s->is in 'grace is witness'; need?”->need?') confirmed against the image of pdf 308.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

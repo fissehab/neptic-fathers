@@ -1,0 +1,97 @@
+{
+  "id": "macarius-hom-27-12",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 27,
+    "paragraph": 12,
+    "abba": null,
+    "label": "Homily 27, §12"
+  },
+  "excerpt": {
+    "text": "To many who sought after God, the door has been opened, and they have seen a treasure, and have entered into it; and in the midst of their joy, while they were saying, \"We have found a treasure,\" He has shut the doors upon them. Then they began to cry aloud, and to mourn, and to seek the more. \" We found a treasure and have lost it.\" Grace withdraws of set purpose, that we may seek more earnestly. The treasure is shown, to encourage us to seek after it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 207,
+      "printed_end": 207,
+      "pdf": 263,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "God sometimes withdraws the felt presence of grace on purpose, so that we may seek him more earnestly.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "withdrawal-of-grace"
+  ],
+  "day_themes": [
+    "dryness-in-prayer",
+    "courage-and-perseverance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete small narrative with its moral.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Experience and explanation.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Consoles those in dryness.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The pedagogical withdrawal of grace recurs throughout the Homilies.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The door opened and shut; 'We found a treasure and have lost it.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

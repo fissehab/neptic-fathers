@@ -1,0 +1,131 @@
+{
+  "id": "purity-of-heart-06",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The inner heaven of dispassion",
+  "theme": "purity-of-heart",
+  "day_theme": "dispassion",
+  "sayings": [
+    {
+      "id": "palamas-defence-002",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-29-02",
+      "role": "deepening"
+    },
+    {
+      "id": "theophan-sl-60-01",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Gregory Palamas (1296–1359), an Athonite monk who became Archbishop of Thessalonica, wrote In Defence of Those who Devoutly Practise a Life of Stillness, found in the fourth volume of the Philokalia. St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent; Step 29 describes dispassion as heaven on earth. St Theophan the Recluse (1815–1894), a Russian bishop who lived in seclusion, wrote The Spiritual Life as letters to a young woman. Dispassion is not indifference but freedom from the passions. The incensive power is the soul's capacity for anger, which can be turned against evil.",
+  "meditation": {
+    "meanings": {
+      "palamas-defence-002": "When the body is purified by self-control, the incensive power and desire are made to serve virtue through love, and the intellect is cleansed by prayer, we see within ourselves the grace promised to the pure in heart.",
+      "climacus-ladder-29-02": "As stars adorn the firmament, the virtues adorn dispassion, which is an inner heaven of the mind that treats the tricks of the demons as toys.",
+      "theophan-sl-60-01": "The heart is troubled because the passions gnaw at it; strike each passion in the Lord's name as soon as it shows its head, and peace will come."
+    },
+    "paragraphs": [
+      "St Gregory Palamas describes the whole person brought into order. The body is purified through self-control; the incensive power and desire are turned by divine love into incentives for virtue; and the intellect is offered to God cleansed by prayer. Then, he says, we possess and see within ourselves the grace promised to the pure in heart. Nothing in us is destroyed; everything is healed and directed to God. St John Climacus gives this healed state its name and image. As the firmament has the stars for its beauty, dispassion has the virtues for its adornment. It is an inner heaven of the mind, which regards the tricks of the demons as mere toys. St Theophan, writing to someone whose heart was troubled, shows how the struggle is waged on the way. The passions gnaw at the heart, and the heart is like a pit of snakes. Whenever a passion shows its head, strike it in the name of the Lord, and it will recoil; strike the next, and the next.",
+      "The Lord's beatitude stands behind Palamas' words: [[s1]]. The Psalm's promise to the one who trusts in God fits Theophan's snakes and Climacus' toys: [[s2]]. The struggle is real, but it is fought in the Lord's name, and dispassion is His gift, not our achievement."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 5:8",
+        "tr": "kjv",
+        "quote": "Blessed are the pure in heart: for they shall see God"
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 90:13",
+        "tr": "brenton",
+        "quote": "Thou shalt tread on the asp and basilisk: and thou shalt trample on the lion and dragon"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which passion most often raises its head in you, and will you meet it today, at its first appearance, with the name of the Lord?",
+  "coherence": {
+    "agreement": "When body, desire and anger are purified and the intellect cleansed by prayer, we see the grace promised to the pure in heart; dispassion is an inner heaven that treats the demons' tricks as toys, and we keep it by striking each passion in the Lord's name as it rises.",
+    "roles": {
+      "core": "St Gregory Palamas gives the core: purify the body by self-control, turn desire and anger to virtue by love, offer an intellect cleansed by prayer, and you will see the grace promised to the pure in heart.",
+      "deepening": "St John Climacus deepens it: dispassion is the interior heaven of the mind, adorned with virtues, which regards the demons' tricks as toys.",
+      "application": "St Theophan applies it: the passions are snakes in the heart's pit; strike each head in the name of the Lord as it appears."
+    },
+    "no_distortion": "'Body' in Palamas is purified (body-temple); 'desire' is turned to God (desire-divine-eros).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern purity and dispassion.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Path, goal, practice.",
+        "voices": "Byzantine, Sinai and Russian voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern dispassion: its fruit, its nature, how to reach it.",
+        "agreement": "No tension; 'desire' in Palamas is redirected eros, no other sense on the day.",
+        "progression": "Purification leads to vision, dispassion as inner heaven, strike each passion.",
+        "voices": "Palamas, Climacus, Theophan.",
+        "fit": "Lengths 55/40/82 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Palamas Defence 2 (faculties healed, not destroyed), Climacus 29.2 and Theophan Letter 60 agree; dispassion stated as God's gift with real struggle. Ps 90:13 (91:13 KJV) as treading on the passions/demons is a patristic reading; Mt 5:8 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "ward-anthony-007",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": "anthony",
+    "label": "Abba Anthony 7"
+  },
+  "excerpt": {
+    "text": "Abba Anthony said, 'I saw the snares that the enemy spreads out over the world and I said groaning, \"What can get through from such snares?\" Then I heard a voice saying to me, \"Humility.\" '",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 2,
+      "printed_end": 2,
+      "pdf": 36,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Only humility passes untouched through the snares the enemy has spread over the world.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "humility-before-god",
+    "enemy-tactics"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "enemy-tactics"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete vision narrative with its answer.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Question and answer in one span.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches humility as the safeguard against the enemy.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One of the most cited sayings of Antony.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Vivid image of snares over the world and a one-word answer.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Nothing in the context alters it.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

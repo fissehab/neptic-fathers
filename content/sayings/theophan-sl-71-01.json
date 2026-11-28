@@ -1,0 +1,100 @@
+{
+  "id": "theophan-sl-71-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 71,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 71"
+  },
+  "excerpt": {
+    "text": "First zeal is given to something that is done for the first time. If when undertaking prayer, you go about it as if you have never prayed properly yet, and only now do you want to do so for the first time, you will always carry out your prayer with first zeal. And it will go well.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 288,
+      "printed_end": 288,
+      "pdf": 290,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Approach every prayer as though praying properly for the first time, and you will always pray with first zeal.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "coldness-in-prayer",
+    "zeal",
+    "beginners-mind"
+  ],
+  "day_themes": [
+    "coldness-in-prayer",
+    "zeal",
+    "beginners-mind",
+    "fire-of-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "self-contained",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "principle and practice",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "remedy for lukewarm prayer",
+      "reviewer_why": "Practical."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "the letter's diagnosis",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'first zeal'",
+      "reviewer_why": "'First zeal'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 71. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

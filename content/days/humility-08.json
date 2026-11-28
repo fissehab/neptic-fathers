@@ -1,0 +1,131 @@
+{
+  "id": "humility-08",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Trusting the Will of God",
+  "theme": "humility",
+  "day_theme": "surrender-to-gods-will",
+  "sayings": [
+    {
+      "id": "theophan-sl-37-01",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-faith-p0092",
+      "role": "deepening"
+    },
+    {
+      "id": "isaiah-disc-04-02",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, wrote the letters of The Spiritual Life to a young woman seeking to live attentively before God; this one urges her to do everything by His will. Pope Shenouda III (1923-2012), the 117th Pope of Alexandria of the Coptic Orthodox Church, writes in The Life of Faith on the obedience of faith and a life of joyful submission to God. Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, gives counsel on spiritual warfare in the fourth of his Ascetic Discourses.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-37-01": "Whoever begins to act by the will of God in everything is filled with a clear, warm and joyful peace that is paradise for the soul.",
+      "shenouda-faith-p0092": "The believer, trusting God's wisdom and love and believing His will to be always good, does not complain but submits to it with joy and thanksgiving.",
+      "isaiah-disc-04-02": "When we pray for a struggle to be taken away and God does not remove it, we should not lose heart, for He knows better than we do what benefits us."
+    },
+    "paragraphs": [
+      "St Theophan sets out the promise first: once a person begins to act according to the will of God in everything, a peace comes that is clear, warm and joyous, a paradise for the soul. Pope Shenouda shows the faith from which this peace grows. The believer does not murmur, because he trusts God's wisdom and love and is convinced that His will is always good and useful; so he submits to it not grudgingly but with joy, and joy does not leave his heart. Abba Isaiah then tests this trust at its hardest point. When we beg God to remove a particular struggle and He does not, we are not to lose heart, for He knows far better than we do what is to our benefit. Surrender is not proved when our prayers are granted but when they are not, and we still give thanks.",
+      "The Apostle Paul lived exactly what Abba Isaiah describes. He prayed three times about the thorn in his flesh and received this answer: [[s1]]. The struggle was not taken away, yet with it came grace, so that he could glory in his weakness and find in it the power of Christ resting upon him. Behind his obedience stands the Lord Himself in the garden, asking that the cup pass and yet adding: [[s2]]. In Christ the human will gives itself freely to the Father, and from that surrender comes the peace St Theophan promises. Our part is small and daily: to place each concern in God's hands and to receive His answer, whatever it is, without complaint."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "2 Cor 12:7-9",
+        "tr": "kjv",
+        "quote": "My grace is sufficient for thee: for my strength is made perfect in weakness",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 22:42",
+        "tr": "kjv",
+        "quote": "nevertheless not my will, but thine, be done",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What struggle have I asked God to remove, and can I accept today that He knows better what I need?",
+  "coherence": {
+    "agreement": "Acting by God's will in everything brings a clear and joyful peace; the believer trusts God's wisdom and love and so submits without complaint, and when a struggle is not removed he does not lose heart, for God knows better.",
+    "roles": {
+      "core": "St Theophan gives the core: once you act by the will of God in everything, you will have clear, warm, joyous peace.",
+      "deepening": "Pope Shenouda deepens it: the believer does not complain but gives thanks, believing God's will is always good, and submits to it in joy.",
+      "application": "Abba Isaiah applies it: if you pray about a struggle and God does not remove it, do not lose heart, for He knows better what benefits you."
+    },
+    "no_distortion": "'Obedience' in Shenouda is to God (obedience-to-god); 'peace' is inner peace in God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about surrender to God's will.",
+        "agreement": "Fully consistent.",
+        "progression": "Fruit, inner disposition, conduct in unanswered prayer.",
+        "voices": "Russian, modern Coptic and desert voices.",
+        "fit": "Short sayings of similar tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about surrender to God's will.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Peace from doing God's will, then joyful submission, then do not lose heart when a prayer is not granted.",
+        "voices": "Three different Fathers (theophan-recluse, shenouda-iii, isaiah-scetis); 3 era buckets (egyptian-desert, modern, russian-athonite).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theophan Letter 37 (peace in doing God's will in everything), Shenouda (joyful submission to a will believed good) and Isaiah Disc. 4 (God knows better when He does not remove a struggle) build without distortion. 2 Cor 12:7-9 and Lk 22:42 checked; the remark that in Christ the human will gives itself freely to the Father is sound dyothelite teaching. Dates for Theophan and Shenouda correct.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

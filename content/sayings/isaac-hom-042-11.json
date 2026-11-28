@@ -1,0 +1,94 @@
+{
+  "id": "isaac-hom-042-11",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 42,
+    "paragraph": 11,
+    "abba": null,
+    "label": "Homily 42, ¶11"
+  },
+  "excerpt": {
+    "text": "Every adversity and affliction, if not accompanied by patience, produces double torment; for a man’s patience casts off his distress, while faintness of heart is the mother of anguish. Patience is the mother of consolation and is a certain strength which is usually born of largeness of heart.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 211,
+      "printed_end": 211,
+      "pdf": 315,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Affliction borne without patience doubles the torment, while patience, born of a large heart, brings consolation.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "patience"
+  ],
+  "day_themes": [
+    "patience"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens the section 'On Patience'; subject named.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cause and remedy both given.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical for every hardship.",
+      "reviewer_why": "Patience in affliction"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Patience in affliction is central to Isaac.",
+      "reviewer_why": "Homily 42, 'On Patience' (OCR, image pdf 315 checked)"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Mother of consolation' and 'mother of anguish' balance well.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before the note that patience is God's gift, which does not change its sense.",
+      "reviewer_why": "Context consistent"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 315 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

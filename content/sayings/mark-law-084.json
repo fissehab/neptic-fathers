@@ -1,0 +1,98 @@
+{
+  "id": "mark-law-084",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-law",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 84,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Spiritual Law: 200 Texts, 84"
+  },
+  "excerpt": {
+    "text": "Do not say: 'I do not know what is right, therefore I am not to blame when I fail to do it.' For if you did all the good about which you do know, what you should do next would then become clear to you, as if you were passing through a house from one room to another.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 115,
+      "printed_end": 116,
+      "pdf": 74,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Doing the good we already know opens the way to the next step, like walking from room to room.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "asceticism",
+    "repentance"
+  ],
+  "subthemes": [
+    "knowledge-through-practice"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "discernment",
+    "renunciation"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained address.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Excuse, answer and image.",
+      "reviewer_why": "Counsel and image"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical and encouraging.",
+      "reviewer_why": "Do the good you know"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Knowledge through action is central to Mark.",
+      "reviewer_why": "Central to Mark"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Passing from room to room.",
+      "reviewer_why": "Room to room"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Text 84; the rest only adds 1 Cor 8:1.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

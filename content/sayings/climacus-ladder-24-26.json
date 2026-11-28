@@ -1,0 +1,98 @@
+{
+  "id": "climacus-ladder-24-26",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 24,
+    "paragraph": 26,
+    "abba": null,
+    "label": "Step 24, 26"
+  },
+  "excerpt": {
+    "text": "Let all of us who wish to attract the Lord to ourselves draw near to Him as disciples to the Master, simply, without hypocrisy, without duplicity or guile, not out of idle curiosity. He Himself is simple and absolute, and He wants souls that come to Him to be simple and innocent. For you will surely never see simplicity separated from humility.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 82,
+      "printed_end": 82,
+      "pdf": 82,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Approach the simple God with simplicity and without guile; simplicity and humility go together.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "single-mindedness",
+    "humility-before-god"
+  ],
+  "day_themes": [
+    "single-mindedness",
+    "humility-before-god",
+    "simplicity"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained exhortation.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel, reason and link to humility.",
+      "reviewer_why": "Complete counsel with reason"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear and inviting.",
+      "reviewer_why": "Simplicity before God"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Heart of Step 24 on simplicity.",
+      "reviewer_why": "Step 24 on simplicity"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Plain style; 'He Himself is simple' stays.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole paragraph.",
+      "reviewer_why": "Separate numbered saying"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

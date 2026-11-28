@@ -1,0 +1,96 @@
+{
+  "id": "cassian-conf-02-23",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "moses-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": 23,
+    "abba": null,
+    "label": "Conference 2, ch. 23 (Abba Moses)"
+  },
+  "excerpt": {
+    "text": "Wherefore this is the moderate and even allowance and measure of abstinence, of which we spoke, which has the approval also of the judgment of the fathers; viz., that daily hunger should go hand in hand with our daily meals, preserving both body and soul in one and the same condition, and not allowing the mind either to faint through weariness from fasting, nor to be oppressed by over-eating",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 70,
+      "printed_end": 70,
+      "pdf": 90,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "The fathers' measure of fasting is to eat daily but rise a little hungry, so that neither excess nor exhaustion disturbs the mind.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "moderation",
+    "daily-measure"
+  ],
+  "day_themes": [
+    "fasting",
+    "purpose-of-ascesis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Of which we spoke' looks back, but the rule itself is fully stated.",
+      "reviewer_why": "Contains \"of which we spoke\", but the measure is fully defined inside the sentence"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Defines the rule and its purpose.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Sound, usable counsel on moderate daily fasting.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The royal-road teaching on food concludes Moses' account of discretion.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Daily hunger should go hand in hand with our daily meals.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before the subsidiary clause; meaning unchanged.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. Transcription note: source reads \"over-eating\"; record has \"overeating\".",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

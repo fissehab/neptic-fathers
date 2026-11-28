@@ -1,0 +1,99 @@
+{
+  "id": "cassian-conf-10-14",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "isaac-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": 14,
+    "abba": null,
+    "label": "Conference 10, ch. 14 (Abba Isaac)"
+  },
+  "excerpt": {
+    "text": "There are three things which make a shifting heart steadfast, watchings, meditation, and prayer, diligence in which and constant attention will produce steadfast firmness of mind.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 338,
+      "printed_end": 338,
+      "pdf": 358,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Vigils, meditation and prayer, kept with diligence, make an unstable heart firm.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "asceticism"
+  ],
+  "subthemes": [
+    "stability-of-heart"
+  ],
+  "day_themes": [
+    "vigil",
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names the three things and their effect.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Short but a whole counsel.",
+      "reviewer_why": "Short but whole: three remedies named"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Simple threefold rule for a wandering mind.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Isaac's answer to the question of stability that closes Conf 10.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Easy triad.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opening sentence of the answer.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

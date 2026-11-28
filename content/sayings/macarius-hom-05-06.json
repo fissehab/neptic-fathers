@@ -1,0 +1,99 @@
+{
+  "id": "macarius-hom-05-06",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 6,
+    "abba": null,
+    "label": "Homily 5, §6"
+  },
+  "excerpt": {
+    "text": "The blessings for which a seeker of the kingdom of heaven hopes are no trifle. Thou desirest to reign with Christ through ages without end; wilt thou not readily welcome the conflicts and labours and temptations of this short span of life, even unto death?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 43,
+      "printed_end": 43,
+      "pdf": 99,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Eternal reign with Christ is worth gladly accepting the struggles of this short life.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "asceticism"
+  ],
+  "subthemes": [
+    "eternal-reward"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "use-of-temptations",
+    "narrow-way"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear alone.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Premise and challenge.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Puts present hardships in eternal perspective.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Endurance for the kingdom is a main thread of Homily 5.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Pointed rhetorical question.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. Note: Mason prints this part of section 6 from a Berlin MS (Floss), absent from the Bodleian and Holkham MSS; he judges it \"quite in Macarius's manner\".",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

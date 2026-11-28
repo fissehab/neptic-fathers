@@ -1,0 +1,100 @@
+{
+  "id": "cassian-conf-20-10",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "pinufius",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 20,
+    "paragraph": 10,
+    "abba": null,
+    "label": "Conference 20, ch. 10 (Abba Pinufius)"
+  },
+  "excerpt": {
+    "text": "we must endeavour to rouse ourselves to this praiseworthy contrition, by aiming at virtue and by the desire for the kingdom of heaven rather than by dangerous recollections of sins, for a man is sure to be suffocated by the pestilential smells of the sewer as long as he chooses to stand over it or to stir its filth.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 575,
+      "printed_end": 575,
+      "pdf": 595,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Compunction should be stirred by longing for virtue and the kingdom, not by dwelling on past sins, which only defiles the mind again.",
+  "senses": {
+    "tears": "tears-compunction",
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "remembrance-of-sins"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Begins after 'WHEREFORE' (all-caps chapter opening); 'this praiseworthy contrition' is clear from the phrase itself.",
+      "reviewer_why": "\"this praiseworthy contrition\" names its object"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel and image complete the chapter.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical guidance for those who brood over old sins.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Pinufius's counsel against recalling sins (ch. 9-10).",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The sewer image.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The whole chapter minus its opening 'WHEREFORE'.",
+      "reviewer_why": "Pinufius' qualification on remembering sins is kept with its reason (the sewer image)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

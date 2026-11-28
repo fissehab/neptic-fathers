@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/saying.schema.json",
+  "title": "Saying (content/sayings/<id>.json), frozen (DESIGN 4.2)",
+  "description": "One verified excerpt. use=commentary records are quotations inside a meditation (id <day-id>-cN, no URL). The build computes words, day, card, og_image and the display citation; they are never stored.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "status", "use", "saint", "speaker", "work", "translation", "ref", "excerpt", "source_note",
+               "teaching", "senses", "roles", "themes", "subthemes", "day_themes", "review_flag", "feast_eligible",
+               "scores", "review", "audio"],
+  "properties": {
+    "id": {"$ref": "_defs.schema.json#/$defs/id"},
+    "status": {"enum": ["published", "withdrawn"]},
+    "use": {"enum": ["main", "commentary"]},
+    "saint": {"$ref": "_defs.schema.json#/$defs/saint_id"},
+    "speaker": {"anyOf": [{"$ref": "_defs.schema.json#/$defs/saint_id"}, {"type": "null"}]},
+    "work": {"$ref": "_defs.schema.json#/$defs/slug"},
+    "translation": {"$ref": "_defs.schema.json#/$defs/slug"},
+    "ref": {"$ref": "_defs.schema.json#/$defs/ref"},
+    "excerpt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "ocr", "ocr_corrections", "page"],
+      "properties": {
+        "text": {"type": "string", "minLength": 1},
+        "ocr": {"type": "boolean"},
+        "ocr_corrections": {"type": "array", "items": {
+          "type": "object", "additionalProperties": false, "required": ["source", "excerpt", "pdf_page"],
+          "properties": {"source": {"type": "string", "pattern": "^\\S+$"},
+                         "excerpt": {"type": "string", "pattern": "^\\S+$"},
+                         "pdf_page": {"type": "integer", "minimum": 1},
+                         "occurrence": {"type": "integer", "minimum": 1, "description": "which occurrence of the excerpt token (1-based), when the token repeats in the excerpt"},
+                         "checked": {"type": "string", "description": "who checked it against the page image, and when"}}}},
+        "page": {"$ref": "_defs.schema.json#/$defs/page"}
+      }
+    },
+    "source_note": {"type": ["string", "null"]},
+    "teaching": {"type": "string", "minLength": 1},
+    "senses": {"type": "object", "additionalProperties": {"type": "string"}},
+    "roles": {"type": "array", "items": {"$ref": "_defs.schema.json#/$defs/role"}, "uniqueItems": true},
+    "themes": {"type": "array", "items": {"$ref": "_defs.schema.json#/$defs/slug"}},
+    "subthemes": {"type": "array", "items": {"$ref": "_defs.schema.json#/$defs/slug"}},
+    "day_themes": {"type": "array", "items": {"$ref": "_defs.schema.json#/$defs/slug"}},
+    "review_flag": {
+      "description": "Flags for the reviewer: \"catholic-origin\" (required for Unseen Warfare), \"ocr\" (an excerpt from an OCR page). One flag, a list of flags, or null.",
+      "anyOf": [{"type": "null"}, {"$ref": "#/$defs/flag"},
+                {"type": "array", "items": {"$ref": "#/$defs/flag"}, "uniqueItems": true, "minItems": 1}]},
+    "feast_eligible": {"type": "boolean"},
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "standalone": {"$ref": "#/$defs/crit"}, "complete": {"$ref": "#/$defs/crit"},
+        "edifying": {"$ref": "#/$defs/crit"}, "central": {"$ref": "#/$defs/crit"},
+        "memorable": {"$ref": "#/$defs/crit"}, "undistorted": {"$ref": "#/$defs/crit"}
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["curator", "reviewer"],
+      "properties": {
+        "curator": {"$ref": "_defs.schema.json#/$defs/verdict"},
+        "reviewer": {"$ref": "_defs.schema.json#/$defs/verdict"},
+        "reason": {"type": ["string", "null"]},
+        "code": {"type": ["string", "null"]},
+        "lint_override": {"type": ["string", "null"]},
+        "theology": {"type": ["string", "null"], "description": "Unseen Warfare: the Theological Reviewer's written confirmation"},
+        "date": {"type": ["string", "null"]}
+      }
+    },
+    "audio": {"$ref": "_defs.schema.json#/$defs/audio"}
+  },
+  "$defs": {
+    "flag": {"enum": ["catholic-origin", "ocr"]},
+    "crit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "curator": {"$ref": "_defs.schema.json#/$defs/score"},
+        "reviewer": {"$ref": "_defs.schema.json#/$defs/score"},
+        "curator_why": {"type": ["string", "null"]},
+        "reviewer_why": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

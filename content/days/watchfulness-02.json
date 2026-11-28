@@ -1,0 +1,132 @@
+{
+  "id": "watchfulness-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Weeding the Garden of the Heart",
+  "theme": "watchfulness",
+  "day_theme": "guarding-thoughts",
+  "sayings": [
+    {
+      "id": "thalassios-love4-039",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-006-13",
+      "role": "deepening"
+    },
+    {
+      "id": "brianchaninov-arena-40-p0294",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Thalassios, a seventh-century abbot in Libya and a friend of St Maximos the Confessor, wrote short texts On Love, Self-control and Life in accordance with the Intellect, found in the second volume of the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who returned to the hermit's life, wrote the Ascetical Homilies; Homily 6 treats the warfare of thoughts. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, wrote The Arena as counsel for monks of his day; chapter 40 urges vigilance over small sins.",
+  "meditation": {
+    "meanings": {
+      "thalassios-love4-039": "As a garden left unweeded chokes its vegetables, so an intellect that does not purify its thoughts wastes its labour.",
+      "isaac-hom-006-13": "It is better to elude the passions by recalling the virtues than to dispute with them, for the battle imprints images on the mind and troubles it.",
+      "brianchaninov-arena-40-p0294": "Sinful thoughts and feelings must be rejected at once with the commandments of the Gospel and prayer, for young tares are easily pulled while rooted ones need great effort."
+    },
+    "paragraphs": [
+      "St Thalassios uses an image every gardener knows. A garden that is not weeded chokes its own vegetables; so an intellect that does not purify its thoughts wastes all its labour. The good seed is there, but it is overgrown. St Isaac deepens this with a wise counsel about how to weed. It is better to elude the passions by the recollection of the virtues than by resisting and disputing with them, for when the passions rise up to fight they leave images in the mind and confuse a man's thinking. In the same homily he urges us to seize the first thoughts swiftly, before they open the way to worse. St Ignatius then gives the practical rule. Never neglect the tares that spring up in the heart. Reject thoughts at once, uproot sinful feelings by setting against them the commandments of the Gospel and by prayer. Young tares come up easily; rooted by time and habit, they need the greatest efforts.",
+      "St Paul shows where the mind should turn instead of arguing with what is evil: [[s1]]. This is Isaac's recollection of the virtues: the heart is filled with what is good, and evil finds less room. The Song of Songs gives an image of early vigilance: [[s2]]. The vines are tender, and small foxes can ruin them before the grapes ripen. The work of today is to notice one small weed early, and to turn from it to prayer and to the good, without stopping to dispute with it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Phil 4:8",
+        "tr": "kjv",
+        "quote": "whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Song 2:15",
+        "tr": "brenton",
+        "quote": "Take us the little foxes that spoil the vines: for our vines put forth tender grapes",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which small thought or habit is taking root in me now, and will I turn from it today to prayer?",
+  "coherence": {
+    "agreement": "A mind that does not weed its thoughts wastes its labour; it is wiser to turn from passions by recalling the virtues than to argue with them, and to pull up sinful thoughts at once while they are young.",
+    "roles": {
+      "core": "St Thalassios gives the core: as a garden left unweeded chokes its vegetables, so the intellect that does not purify its thoughts wastes its efforts.",
+      "deepening": "St Isaac deepens it: elude the passions by recalling the virtues rather than disputing with them, for the battle imprints images on the mind.",
+      "application": "St Ignatius applies it: reject sinful thoughts at once with the commandments and prayer; young tares come up easily, rooted ones only with great effort."
+    },
+    "no_distortion": "Isaac's 'not disputing' and Ignatius' 'rejecting at once' agree: neither entertains the thought; Ignatius' 'opposing' is by commandment and prayer, not debate.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about weeding the thoughts early.",
+        "agreement": "They agree on not entertaining thoughts; Isaac's method and Ignatius' urgency are complementary, not opposed.",
+        "progression": "Image, method, urgency of practice.",
+        "voices": "Byzantine, Syriac and Russian voices.",
+        "fit": "Thalassios is brief; Ignatius longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: weeding the thoughts.",
+        "agreement": "Isaac's 'elude rather than dispute' and Arena's 'reject at once with the commandments and prayer' agree on not lingering.",
+        "progression": "Image, the better method, act early.",
+        "voices": "Thalassios, Isaac, Brianchaninov.",
+        "fit": "Lengths 26/59/77 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Thalassios 4.39, Isaac Hom. 6 (seize the first thoughts swiftly, same page) and Arena ch. 40 verified. Phil 4:8 verified; Song 2:15 LXX verified and acceptably used, but the same verse is used on watchfulness-10, where it is integral (Shenouda's chapter title quotes it). Recommendation to vary it here is in B_returns.json; non-blocking.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

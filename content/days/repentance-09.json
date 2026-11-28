@@ -1,0 +1,131 @@
+{
+  "id": "repentance-09",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Mourning that keeps us humble",
+  "theme": "repentance",
+  "day_theme": "tears-and-mourning",
+  "sayings": [
+    {
+      "id": "macarius-hom-16-11",
+      "role": "core"
+    },
+    {
+      "id": "theophan-sl-36-01",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0298-r",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here describe the mourning of a soul that has died to God. St Theophan the Recluse (1815–1894), a Russian bishop who lived his last decades in seclusion, wrote The Spiritual Life as letters to a young woman; this passage comes from his letter on repentance. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his chapter on humility. Contrition is a heart broken by sorrow for sin.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-16-11": "As a mother mourns the death of her only son, so the mind should mourn when the soul has died to God, with a contrite heart and a continual hunger for what is good.",
+      "theophan-sl-36-01": "We should not merely examine our faults dispassionately but mourn them, because mourning begets a humble resolve to flee them, while bare knowledge leads to pride.",
+      "silouan-p0298-r": "Even when our sins are forgiven, we must remember and grieve over them all our lives so as to remain contrite."
+    },
+    "paragraphs": [
+      "St Macarius begins with one of the deepest griefs a person can know. A mother who buries her only son, on whom all her hopes rested, mourns without comfort. So the mind ought to mourn when the soul has died to God, with tears and a contrite heart, and at the same time with a continual hunger and thirst for what is good. Mourning is not despair; it is joined to longing. St Theophan warns against a cooler substitute. Do not merely seek out your shortcomings without feeling; mourn them, and sincerely regret them. Mourning gives birth to a humble resolution to flee faults, while knowledge alone, even with good intentions, leads to pride. St Silouan learned this by experience. In the first year after he received the grace of the Holy Spirit, he thought that, since the Lord had forgiven him, nothing more was needed. But that is not the way to think, he says. Though our sins are forgiven, we must remember them and grieve over them all our lives, so as to remain contrite.",
+      "David prayed [[s1]]. St Paul gives the reason Theophan distinguishes mourning from mere self-knowledge: [[s2]]. Remembering sin in sorrow before God keeps the heart humble, and, as Macarius says, it goes together with a hunger for what is good."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 50:3",
+        "tr": "brenton",
+        "quote": "For I am conscious of mine iniquity; and my sin is continually before me"
+      },
+      {
+        "id": "s2",
+        "ref": "2 Cor 7:10",
+        "tr": "kjv",
+        "quote": "For godly sorrow worketh repentance to salvation not to be repented of: but the sorrow of the world worketh death"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When you notice a fault today, will you simply note it, or will you bring it to God with real sorrow and ask for mercy?",
+  "coherence": {
+    "agreement": "The soul dead to God should mourn as a mother mourns her only son; knowledge of our faults must become mourning, or it breeds pride, and even when forgiven we keep our sins in mind all our lives to stay contrite.",
+    "roles": {
+      "core": "St Macarius gives the core: as a mother mourns her only son, so the mind should mourn when the soul has died to God, with a contrite heart and hunger for good.",
+      "deepening": "St Theophan deepens it: do not be a passionless seeker of your faults; mourn them, for knowledge without mourning leads to pride.",
+      "application": "St Silouan applies it: though our sins be forgiven, remember them and grieve over them all our lives, so as to remain contrite."
+    },
+    "no_distortion": "'Fear' in Macarius is the fear of God (fear-of-god); 'knowledge' in Theophan is self-knowledge (knowledge-learning), distinct from the knowledge of God; 'flee' is fleeing faults (flight-from-temptation).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about mourning for sin.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Image, warning, lifelong practice.",
+        "voices": "Desert, Russian and modern Athonite voices.",
+        "fit": "Macarius is long."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: mourning over sin.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Image of the bereaved mother, mourning rather than mere self-analysis, lifelong remembrance.",
+        "voices": "Pseudo-Macarius, Theophan, Silouan.",
+        "fit": "Lengths 88/49/59 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Macarius Hom. 16.11 (mourning joined to hunger for the good), Theophan Letter 36 (on repentance) and Silouan ('On Humility') agree. Ps 50:3 (51:3 KJV) and 2 Cor 7:10 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

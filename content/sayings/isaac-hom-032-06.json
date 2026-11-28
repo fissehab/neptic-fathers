@@ -1,0 +1,98 @@
+{
+  "id": "isaac-hom-032-06",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 32,
+    "paragraph": 6,
+    "abba": null,
+    "label": "Homily 32, ¶6"
+  },
+  "excerpt": {
+    "text": "He who hates his sins will cease to sin, and he who confesses them will receive forgiveness. It is impossible for a man to forsake the habit of sin if he does not first acquire a hatred of sin; and it is impossible to receive forgiveness before a confession of iniquities.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 152,
+      "printed_end": 152,
+      "pdf": 268,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Hatred of sin ends sinning, and confession brings forgiveness.",
+  "senses": {
+    "hatred": "hatred-of-sin"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "openness-confession",
+    "daily-new-beginning"
+  ],
+  "day_themes": [
+    "openness-confession",
+    "daily-new-beginning",
+    "hatred-of-sin"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Generic subject.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Twofold teaching complete.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear path of repentance.",
+      "reviewer_why": "Hatred of sin and confession"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Homily 32's central lines.",
+      "reviewer_why": "Homily 32"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Balanced maxims.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before the explanation of terms.",
+      "reviewer_why": "Next sentence explains the 'latter/former' of this excerpt"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,133 @@
+{
+  "id": "love-15",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Nothing Before Love",
+  "theme": "love",
+  "day_theme": "love-of-neighbour",
+  "sayings": [
+    {
+      "id": "cassian-conf-16-07",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0138",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-10-07",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "Abba Joseph of Thmuis in Egypt speaks on friendship in the sixteenth of St John Cassian's Conferences, recorded in Latin in Gaul in the fifth century; this chapter teaches that nothing should be put before love. Fr Matthew the Poor (1919-2006), a Coptic Orthodox monk and spiritual father of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life on the purification of the heart and the whole-hearted love God seeks. St John Climacus, the seventh-century abbot of Sinai, writes against slander and judging in Step 10 of The Ladder of Divine Ascent.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-16-07": "Anything, however useful, should be given up to avoid anger, and anything endured to keep love and peace, for nothing is more harmful than anger or more profitable than love.",
+      "matthew-prayer-p0138": "God seeks not emotional love, which dies when wounded, but the love of the whole heart, given with the renunciation of the self, which wounds and sufferings only strengthen.",
+      "climacus-ladder-10-07": "When someone speaks against his neighbour to us, we should stop him by confessing our own graver sins, so healing both ourselves and him."
+    },
+    "paragraphs": [
+      "Abba Joseph sets love above everything. Things that seem useful and even necessary should be let go so that anger may be avoided, and things that seem unfortunate should be accepted so that the calm of love and peace is kept, for nothing does more harm than anger and nothing more good than love. Fr Matthew, speaking of our love for God, shows what kind of love can bear such a cost. God is not interested in emotional love, however intense, for it dies as soon as the emotions are wounded or insulted. He seeks the love of the heart, in which a person has renounced his ego with all his being, a love that wounds incite, sufferings hone and death perfects. A heart given to God in this way can also bear injury from a brother without letting love die. St John Climacus shows such love at work in conversation. When someone disparages his neighbour to us, we say: stop, brother, I fall into graver sins every day, so how can I criticise him? One plaster heals both.",
+      "The Song of Songs describes the love Fr Matthew speaks of: [[s1]]. The waters of insult and hurt cannot put out a love rooted in the heart rather than in feeling. In the same step St John recalls the Lord's command: [[s2]]. To refuse to join in condemning another is a quiet act of love for him, and also for the one who speaks. In our homes, workplaces and conversations, Abba Joseph's rule is tested many times a day, and each time we may choose love over anger, as he teaches."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Song 8:7",
+        "tr": "brenton",
+        "quote": "Much water will not be able to quench love, and rivers shall not drown it",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 7:1",
+        "tr": "kjv",
+        "quote": "Judge not, that ye be not judged",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When others criticise someone in my presence today, will I refuse to join in and remember my own sins?",
+  "coherence": {
+    "agreement": "Nothing is more damaging than anger and nothing more advantageous than love, so we give up anything to keep love and peace; God seeks not emotional love but the love of the heart that wounds and insults only strengthen, and when someone gossips about a neighbour we answer by confessing our own sins.",
+    "roles": {
+      "core": "Abba Joseph in Cassian gives the core: disregard anything, however useful, to avoid anger, and endure anything to keep love and peace unimpaired.",
+      "deepening": "Fr Matthew deepens it: God is not interested in emotional love, extinguished when wounded, but in the love of the heart which wounds incite and sufferings hone.",
+      "application": "St John Climacus applies it: when someone disparages his neighbour to you, say, 'Stop, brother! I fall into graver sins every day; how can I criticize him?'"
+    },
+    "no_distortion": "'Anger' in Joseph is the passion (anger-passion); 'criticize' in Climacus is condemning (judging-condemning).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern guarding love among brothers.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, the quality of love, practice.",
+        "voices": "Desert, modern Coptic and Sinai voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Love of neighbour; Matthew's passage is about love of God in its source, though its 'love that wounds incite' reads here as love that survives offence.",
+        "agreement": "Read beside Cassian, Matthew's love of God becomes a general teaching on love that survives offence; acceptable, but the no-distortion note should say his subject is love for God.",
+        "progression": "Nothing before love, then love of the heart rather than emotion, then the practice of stopping slander.",
+        "voices": "Three different Fathers (joseph-cassian, matthew-poor, john-climacus); 3 era buckets (egyptian-desert, modern, sinai-palestine).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one small fix in our words. Abba Joseph (of Thmuis), rightly named as Cassian's speaker (Conf. 16.7), Fr Matthew and Climacus 10.7 agree. Fr Matthew is checked in context (Orthodox Prayer Life pp. 138-139): he speaks of man's love for God, whole-hearted love of the heart, not emotional love; the meditation says so expressly ('speaking of our love for God') and the Song of Songs link (Song 8:7) is read of that love. The bridge to bearing injury from a brother is in our own words and not attributed to him. Fixed in place: 'choose love over being right' (self-help idiom) became 'choose love over anger, as he teaches' (Joseph). Mt 7:1 is quoted by Climacus right after the excerpt.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

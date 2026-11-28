@@ -1,0 +1,98 @@
+{
+  "id": "hesychios-watchfulness-155",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 155,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Watchfulness and Holiness, 155"
+  },
+  "excerpt": {
+    "text": "Whenever possible, we should always remember death, for this displaces all cares and vanities, allowing us to guard our intellect and giving us unceasing prayer, detachment from our body and hatred of sin. Indeed, it is a source of almost every virtue. We should therefore, if possible, use it as we use our own breathing.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 189,
+      "printed_end": 190,
+      "pdf": 133,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Remembering death clears away cares and vanities and becomes a source of almost every virtue.",
+  "senses": {
+    "hatred": "hatred-of-sin"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "remembrance-of-death"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel, fruits and method.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical and freeing.",
+      "reviewer_why": "Remembrance of death"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Remembrance of death is one of his four kinds of watchfulness.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'As we use our own breathing.'",
+      "reviewer_why": "Use it like breathing"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

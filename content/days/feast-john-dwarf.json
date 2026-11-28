@@ -1,0 +1,132 @@
+{
+  "id": "feast-john-dwarf",
+  "status": "published",
+  "kind": "feast",
+  "title": "The Light Burden of Self-Accusation",
+  "theme": "humility",
+  "day_theme": "self-reproach",
+  "sayings": [
+    {
+      "id": "ward-john-dwarf-021",
+      "role": "core"
+    },
+    {
+      "id": "zosimas-refl-04",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-18-11",
+      "role": "application"
+    }
+  ],
+  "feast_for": "john-dwarf",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John the Dwarf, a monk of Scetis in the late fourth and early fifth centuries, is remembered for his obedience to his elder, who set him to water a dry stick; this saying is from the Sayings of the Desert Fathers. Abba Zosimas, a Palestinian abba of the late fifth and early sixth centuries, speaks of the humble person in his Reflections, here in Fr John Chryssavgis's translation. Abba Piamun, an Egyptian elder speaking in St John Cassian's eighteenth Conference, describes true humility of heart and how it is tested.",
+  "meditation": {
+    "meanings": {
+      "ward-john-dwarf-021": "Self-accusation is a light burden and self-justification a heavy one, yet we have exchanged the first for the second.",
+      "zosimas-refl-04": "No one can persuade the humble to brood against another, for they take every suffering as an occasion to reproach themselves.",
+      "cassian-conf-18-11": "True humility is inward, proved not by boasting of sins but by bearing others' accusations and wrongs calmly."
+    },
+    "paragraphs": [
+      "St John the Dwarf names a strange exchange. We have set down the light burden of accusing ourselves and taken up the heavy burden of justifying ourselves. Self-justification is heavy because it must be carried everywhere and defended against everyone; self-accusation is light because it has nothing left to defend. Abba Zosimas shows this lightness at work in the humble. No one can persuade them to weave thoughts against another, because whatever they suffer or hear becomes an occasion to reproach themselves. Abba Piamun guards the teaching from a counterfeit. Humility is not proved by talking about our sins, which no one believes; it shows itself when someone else insolently accuses us and we think nothing of it, bearing the wrong with gentle equanimity. The test of our self-accusation is how we receive the accusations of others.",
+      "The Psalmist asks to be kept from the habit St John calls heavy: [[s1]]. To find pretexts for sin is the whole labour of self-justification. On Golgotha one of the thieves crucified with Christ shows the light burden instead. He rebukes his companion and accuses himself: [[s2]]. In that moment of self-accusation he hears the promise of Paradise. The other thief only railed at Christ, demanding to be saved; the penitent thief laid the heavy burden down and found the door of the Kingdom open. Abba Piamun's test is the same: whether, when accused, we reach first for a defence or for the truth about ourselves. On the feast of St John the Dwarf, the question is a simple one."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 140:4",
+        "tr": "brenton",
+        "quote": "Incline not my heart to evil things, to employ pretexts for sins",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Luke 23:41",
+        "tr": "kjv",
+        "quote": "And we indeed justly; for we receive the due reward of our deeds",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I am blamed today, rightly or wrongly, will I lay down my defence and accuse myself before God?",
+  "coherence": {
+    "agreement": "Self-accusation is the light burden: the humble turn every injury into an occasion to blame themselves, and so bear accusation and wrong calmly instead of defending themselves.",
+    "roles": {
+      "core": "St John states the teaching in one image: self-accusation is light, self-justification heavy.",
+      "deepening": "Abba Zosimas shows its inner working: the humble cannot be made to brood against others, since every injury becomes self-reproach.",
+      "application": "Abba Piamun in Cassian gives the test in practice: true humility is shown not by self-accusing words but by calmly bearing another's accusations and wrongs."
+    },
+    "no_distortion": "'Self-accusation' and 'self-reproach' mean taking the blame before God, not self-hatred; Piamun warns only against affected, boastful self-accusation, which John's teaching does not mean.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "One teaching, self-accusation against self-justification, in all three.",
+        "agreement": "They agree; Piamun guards John's teaching from becoming a show of words.",
+        "progression": "Image, inner disposition, conduct when accused: a clear build.",
+        "voices": "Desert and Palestinian voices (two buckets).",
+        "fit": "Piamun's passage is longer and more discursive than the two short sayings."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about self-accusation instead of self-justification.",
+        "agreement": "Zosimas and Piamun show how the humble take accusation; they agree with John.",
+        "progression": "Principle, then the inner disposition, then patience under accusation as the test.",
+        "voices": "Three different Fathers (john-dwarf, zosimas, piamun); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Piamun is long; tone comparable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. John the Dwarf 21, Zosimas Reflection 4 and Cassian Conf. 18.11 (Piamun) read in context. Life facts (Scetis, obedience, the dry stick) agree with Ward, the Synaxarium entry in feasts.json and saints.json. Ps 140:4 (the Fathers' verse against self-justification) and Luke 23:41 verified. The Piamun passage (Conf. 18.11, humility proved by bearing accusation calmly) is distinct from humility-11's (Conf. 18.13, patience needs humility, not the desert): different chapters, different points, and each context note describes its own. Fixed in place: Luke 23:39 says only that the other thief 'railed on him, saying, If thou be Christ, save thyself and us'; 'blaming everyone but himself' went beyond the text, now 'only railed at Christ, demanding to be saved'.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "prayer-12",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Entering the inner chamber",
+  "theme": "prayer",
+  "day_theme": "pure-prayer",
+  "sayings": [
+    {
+      "id": "palamas-prayer-001",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-023-02",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-06-03",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Gregory Palamas (1296–1359), an Athonite monk who became Archbishop of Thessalonica and defended the hesychasts, wrote Three Texts on Prayer and Purity of Heart, found in the fourth volume of the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, speaks here, in his Ascetical Homilies, of pure prayer. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here warn against noisy and showy prayer. Pure prayer is prayer freed from distraction, in which the mind stands before God alone.",
+  "meditation": {
+    "meanings": {
+      "palamas-prayer-001": "The virtues make us fit to receive God, but prayer, as a bond between creature and Creator, actually brings about our ascent to and union with Him.",
+      "isaac-hom-023-02": "The words and movements of prayer are keys, but beyond them lies an inner chamber where tongue, heart and mind fall silent because the Master of the house has come.",
+      "macarius-hom-06-03": "The foundation of prayer is gathered attention and quiet peace, without disturbing others, and such prayer, persevered in with grace, edifies others more."
+    },
+    "paragraphs": [
+      "St Gregory Palamas makes a careful distinction. The virtues are likenesses of God, and practising them makes us fit to receive Him, but they do not of themselves unite us to Him. Prayer does, for it is the bond between noetic creatures and their Creator, and through it our ascent and union are brought about. St Isaac shows what this union is like from within. The movements of tongue and heart in prayer are keys; what comes after them is entry into secret chambers. There every mouth falls silent, and the heart, the intellect and the restless mind become still, because the Master of the house has come. St Macarius brings us back to the threshold. The true foundation of prayer, he says, is to gather the attention and to pray in great quietness and peace, giving no offence to those around. One who perseveres in this quiet, and receives grace, edifies others more than any display could. Isaac's silence is the end; Macarius' quiet attention is where the road begins.",
+      "The Lord gave the same instruction: [[s1]]. The closed door of the Gospel is both an outward room and the inward chamber Isaac describes. The Psalm adds God's own invitation to that stillness: [[s2]]. Palamas' union, Isaac's silence and Macarius' quiet are all found behind that door."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 6:6",
+        "tr": "kjv",
+        "quote": "But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret"
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 45:10",
+        "tr": "brenton",
+        "quote": "Be still, and know that I am God"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before you pray today, how will you shut the door, outwardly and inwardly, and gather your attention in quiet?",
+  "coherence": {
+    "agreement": "The virtues make us fit for God, but prayer unites us to Him; the words of prayer are keys to an inner chamber where all falls silent before the Master, so we pray with gathered attention in quietness and peace.",
+    "roles": {
+      "core": "St Gregory Palamas gives the core: prayer, not virtue alone, actualizes our union with God.",
+      "deepening": "St Isaac deepens it: the movements of tongue and heart are keys; beyond them every tongue falls silent, for the Master of the house has come.",
+      "application": "St Macarius gives the practice: the true foundation of prayer is to gather the attention and pray in great quietness and peace, without outward show."
+    },
+    "no_distortion": "'Silent' in Isaac is the stillness of pure prayer (silence-virtue); Macarius' 'quietness' is outward and inward calm, not a technique.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about pure prayer and union with God.",
+        "agreement": "They agree; Macarius' quiet attention is the threshold of Isaac's chamber.",
+        "progression": "Doctrine, experience, practice.",
+        "voices": "Byzantine, Syriac and desert voices.",
+        "fit": "Isaac is the most lyrical; the others plainer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Union in prayer, the silent inner chamber and gathered quiet attention all describe pure prayer; Macarius' quietness is its outward condition.",
+        "agreement": "No tension; Macarius' 'quietness' agrees with Isaac's stilling of tongue and heart.",
+        "progression": "What prayer does, where it leads, the plain foundation of attention.",
+        "voices": "Palamas, Isaac the Syrian and Pseudo-Macarius: three traditions.",
+        "fit": "Isaac's excerpt lacks its final full stop (known text-layer issue)."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Palamas Three Texts 1 (virtues fit us, prayer unites), Isaac Hom. 23 (keys and the silent inner chamber; context shows this is the threshold of what is beyond prayer) and Macarius Hom. 6.3 (quiet, no offence to others) agree. Reading the 'closet' of Mt 6:6 as also the inner chamber is patristic. Ps 45:10 (46:10 KJV) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

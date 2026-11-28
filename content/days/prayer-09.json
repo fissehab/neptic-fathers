@@ -1,0 +1,131 @@
+{
+  "id": "prayer-09",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "God is with us; are we with Him?",
+  "theme": "prayer",
+  "day_theme": "remembrance-of-god",
+  "sayings": [
+    {
+      "id": "theophan-sl-42-01",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0292",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-09-13",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theophan the Recluse (1815–1894), a Russian bishop who lived his last decades in seclusion, wrote The Spiritual Life as letters to a young woman; here he speaks of the unceasing remembrance of God. St Silouan the Athonite (1866–1938), a Russian peasant who became a monk of the Monastery of St Panteleimon on Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage opens his chapter on prayer. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here urge an undivided love for the Lord. By the world Macarius means attachment to passing things.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-42-01": "God is always with us and in us, but we are not with Him, because we forget Him, and in forgetting Him we allow ourselves what we otherwise would not.",
+      "silouan-p0292": "Love for the Lord keeps Him in mind, the thought of God begets prayer, and prayer brings the grace of the Spirit and keeps us from sin.",
+      "macarius-hom-09-13": "Even when the body is busy with the work and obedience laid on us, the mind should not be parted from its love and longing for the Lord."
+    },
+    "paragraphs": [
+      "St Theophan points to a simple asymmetry. God is everywhere, always with us, by us and in us; but we are not always with Him, because we do not remember Him. And because we forget, we let ourselves do many things we would never do if we remembered. St Silouan traces the same line from the other end. Whoever loves the Lord is mindful of Him, and the thought of God begets prayer; without prayer the soul does not abide in God's love, for the grace of the Holy Spirit comes through prayer. Prayer in turn keeps a man from sin, because the praying mind stands humbly before the face of the Lord. St Macarius brings this into working life. We are to attach our souls to the Lord alone; and when the body must be busy with tasks and obedience laid on us for God's sake, the mind is not to be parted from its love and longing for Him. Remembrance is not a retreat from duty but the heart's direction within it.",
+      "The Psalmist describes this habit of soul: [[s1]]. St Paul, speaking to the Athenians, said of the God they did not know [[s2]]. The Lord is nearer than our own breath; what is missing is our turning towards Him. St Theophan's remedy and St Macarius' counsel meet here: to set the Lord before us in the midst of what we are already doing."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 15:8",
+        "tr": "brenton",
+        "quote": "I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved"
+      },
+      {
+        "id": "s2",
+        "ref": "Acts 17:28",
+        "tr": "kjv",
+        "quote": "For in him we live, and move, and have our being"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "During your work today, what simple sign could remind you to turn your mind back to the Lord who is already with you?",
+  "coherence": {
+    "agreement": "God is always with us but we are not with Him, because we forget; the remembrance of God begets prayer and guards from sin, so even in work the mind must not be parted from longing for Him.",
+    "roles": {
+      "core": "St Theophan gives the core: God is always with us, but we are not with Him, and forgetting Him we sin.",
+      "deepening": "St Silouan deepens it: the thought of God begets prayer, prayer brings the Spirit's grace, and the prayerful mind is kept from sin.",
+      "application": "St Macarius applies it: when the body is busy with duties, let the mind never be parted from love and longing for the Lord."
+    },
+    "no_distortion": "'World' in Macarius is attachment to worldly things (world-passions); 'remembrance' is conscious turning to God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about remembrance of God.",
+        "agreement": "Consistent; each links forgetting God with sin and remembrance with prayer.",
+        "progression": "Diagnosis, the chain of grace, daily practice.",
+        "voices": "Russian, modern Athonite and desert voices.",
+        "fit": "Silouan is longer; the total stays within limits."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about remembering God and the cost of forgetting Him.",
+        "agreement": "Theophan's forgetfulness-leads-to-sin and Silouan's remembrance-begets-prayer are one teaching; Macarius applies it to work.",
+        "progression": "God is with us but we forget; remembrance begets prayer and grace; keep the mind on Him even at work.",
+        "voices": "Russian, modern Athonite and Pseudo-Macarian: three eras.",
+        "fit": "Macarius ends without a full stop in the source cut; tone comparable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Strong set. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theophan Letter 42, Silouan (opening of 'On Prayer') and Macarius Hom. 9.13 read in context; Macarius' severing from 'the love of the world' is rightly glossed as attachment, and his counsel is applied to work and obedience without stretching. Ps 15:8 (16:8 KJV) and Acts 17:28 checked and apt.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

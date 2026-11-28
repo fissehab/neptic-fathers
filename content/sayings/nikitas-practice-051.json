@@ -1,0 +1,99 @@
+{
+  "id": "nikitas-practice-051",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-practice",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 1,
+    "number": 51,
+    "paragraph": null,
+    "abba": null,
+    "label": "Nikitas Stithatos, On the Practice of the Virtues: One Hundred Texts 51"
+  },
+  "excerpt": {
+    "text": "Just as seasickness is due, not to the sea's nature, but to the already existing disorder of the body's humors, so the soul's confusion and turmoil are due, not to the beauty of countenance in the person that it perceives, but to its pre-existing evil disposition.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 91,
+      "printed_end": 92,
+      "pdf": 934,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "As seasickness comes from the body's disorder, not the sea, so turmoil at beauty comes from the soul's own disposition.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "causes-of-temptation",
+    "purity"
+  ],
+  "day_themes": [
+    "purity-of-heart",
+    "chastity"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Simile resolves inside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete teaching."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on purity of heart, passions and virtues: a teaching to take into the day.",
+      "reviewer_why": "Responsibility for one's own passions."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "His teaching that creation is good and passion lies in us (I, 50-52).",
+      "reviewer_why": "Inner disposition as cause recurs in Nikitas."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Seasickness compared with inner turmoil.",
+      "reviewer_why": "Seasickness not from the sea."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Text 50 says the same thing at length."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

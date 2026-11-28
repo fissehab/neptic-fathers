@@ -1,0 +1,2 @@
+# Everything for local work: tools + tests (make setup installs this).
+-r requirements-tools.txt

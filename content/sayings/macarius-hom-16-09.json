@@ -1,0 +1,96 @@
+{
+  "id": "macarius-hom-16-09",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": 9,
+    "abba": null,
+    "label": "Homily 16, §9"
+  },
+  "excerpt": {
+    "text": "We need sobriety in all things, then, in order that the good things that we seem to have may not turn to our hurt. For those who are naturally kind, unless they secure themselves, are gradually drawn aside by their very kindness; and those who have wisdom are deceived by their wisdom. A man must be well tempered together in all directions, kindness with severity, wisdom with discretion, word with deed, in everything to trust in the Lord, not in himself.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 139,
+      "printed_end": 139,
+      "pdf": 195,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Even good qualities can mislead us without sobriety; virtues must be balanced and our trust placed in the Lord.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "balance-of-virtues"
+  ],
+  "day_themes": [
+    "discernment",
+    "nepsis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The inferential 'then' is light; the passage is self-explanatory.",
+      "reviewer_why": "\"then\" connective only"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Warning, examples, and remedy.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical self-knowledge about one's strengths.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Sobriety and discernment run through Homily 16.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Kindness drawn aside by kindness; virtue seasoned like food.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. OCR: page image (PDF 195) checked.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

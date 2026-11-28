@@ -1,0 +1,132 @@
+{
+  "id": "feast-antony-great",
+  "status": "published",
+  "kind": "feast",
+  "title": "Humility Through the Snares",
+  "theme": "humility",
+  "day_theme": "humility-before-god",
+  "sayings": [
+    {
+      "id": "ward-anthony-007",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-035-04",
+      "role": "deepening"
+    },
+    {
+      "id": "unseen-warfare-1-19-p0090",
+      "role": "application"
+    }
+  ],
+  "feast_for": "antony-great",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Antony the Great (†356), the Egyptian father of monks, gave away his inheritance as a young man and withdrew ever deeper into the desert, where disciples gathered around him; this saying comes from the Sayings of the Desert Fathers. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in one of his Ascetical Homilies of the city of humility. Unseen Warfare, the classic guide to the inner struggle edited by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse, warns one who has received grace against presumption.",
+  "meditation": {
+    "meanings": {
+      "ward-anthony-007": "Seeing the enemy's snares spread over the world, St Antony learned that humility alone passes through them.",
+      "isaac-hom-035-04": "A seeming rest from the passions before one has reached humility is not to be trusted, for it is the enemy's trap.",
+      "unseen-warfare-1-19-p0090": "If grace has been given, let no one imagine himself beyond attack, for the one who trusts in his own strength falls at once."
+    },
+    "paragraphs": [
+      "On the feast of St Antony we hear the vision that became one of his best-known sayings. He saw the snares of the enemy spread over the whole world and groaned, asking what could pass through them, and a voice answered him: humility. Not strength, not learning, not even ascetic labour, but lowliness before God. St Isaac shows one of these snares from the inside. If we find rest from the passions before we have entered the city of humility, we should not believe it; it is a trap, a calm that invites us to think ourselves safe. Unseen Warfare carries the warning to the moment when things seem to go well. If God has given some grace or a healthy disposition, do not suppose you are someone the enemy would not dare to attack. The moment we think so, we fall as easily as a leaf in autumn.",
+      "The Apostle gives the same caution in a few words: [[s1]]. The humble do not think they stand by their own strength, and so the snare of presumption does not hold them. The Psalmist speaks from the other side of that experience: [[s2]]. It is the simple and the lowly whom the Lord keeps, and the one brought low whom He delivers. St Antony's long life in the desert was a school of this humility, and his voice still leads monks and lay people of every age to it. The question for his feast is a practical one."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Cor 10:12",
+        "tr": "kjv",
+        "quote": "Wherefore let him that thinketh he standeth take heed lest he fall",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 114:6",
+        "tr": "brenton",
+        "quote": "The Lord preserves the simple: I was brought low, and he delivered me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where do I feel safe and strong today, and how can I lay that strength humbly before God instead?",
+  "coherence": {
+    "agreement": "Humility alone passes through the enemy's snares, so a seeming calm before humility is itself a snare and any trust in one's own strength is the first step of a fall.",
+    "roles": {
+      "core": "St Antony's vision states the teaching: only humility passes the snares.",
+      "deepening": "St Isaac names a hidden snare: rest from the passions before humility is a trap.",
+      "application": "Unseen Warfare turns it into a daily check against self-confidence after grace received."
+    },
+    "no_distortion": "All three use 'enemy' for the demons; 'humility' throughout means a lowly mind before God, not low self-esteem. Unseen Warfare's 'hate them' refers to hatred of sin (the foes), not of persons.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three speak of humility as the one safe passage through the enemy's traps.",
+        "agreement": "Isaac and Unseen Warfare explain the vision without changing it; no tension.",
+        "progression": "Vision, then the hidden trap of false calm, then a concrete warning about self-trust.",
+        "voices": "Desert, Syriac and Russian voices.",
+        "fit": "Unseen Warfare is longer (87 words) and more hortatory than the two terse sayings."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about humility as the only safety from the enemy's snares.",
+        "agreement": "Antony's snares, Isaac's 'trap of the enemy' and UW's warning against presumption agree closely.",
+        "progression": "Humility gets through, then false rest before humility is a trap, then a guard against presumption when grace is given.",
+        "voices": "Three different Fathers (antony-great, isaac-syrian, nicodemus-hagiorite); 3 era buckets (egyptian-desert, russian-athonite, syriac).",
+        "fit": "UW is longer and hortatory."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Antony 7, Isaac Hom. 35 and Unseen Warfare 1.19 read in context. Life facts (†356, gave away his inheritance, withdrew deeper into the desert, disciples gathered) agree with saints.json and Ward. 1 Cor 10:12 and Ps 114:6 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

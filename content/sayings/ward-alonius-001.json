@@ -1,0 +1,100 @@
+{
+  "id": "ward-alonius-001",
+  "status": "published",
+  "use": "main",
+  "saint": "alonius",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "alonius",
+    "label": "Abba Alonius 1"
+  },
+  "excerpt": {
+    "text": "Abba Alonius said, 'If a man does not say in his heart, in the world there is only myself and God, he will not gain peace.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 35,
+      "printed_end": 35,
+      "pdf": 69,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Peace comes when the heart lives as if alone before God.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "hesychia",
+    "single-mindedness"
+  ],
+  "day_themes": [
+    "hesychia",
+    "single-mindedness",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches inner solitude before God.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "His best-known saying.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Striking formula.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

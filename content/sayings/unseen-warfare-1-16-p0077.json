@@ -1,0 +1,102 @@
+{
+  "id": "unseen-warfare-1-16-p0077",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 16"
+  },
+  "excerpt": {
+    "text": "Be armed with a mistrust of yourself and a bold hope in God. Use prayer and be unyielding in forcing yourself to labor in spiritual works. Above all else be equipped with mental prayer in your heart: \"Lord Jesus Christ, have mercy on me.\" Borne in the heart as a double-edged sword, this fearful name cuts down devils and passions, and pushes them off.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 77,
+      "printed_end": 77,
+      "pdf": 77,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Arm yourself each day with self-distrust, hope in God, effort and above all the Jesus Prayer in the heart.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "jesus-prayer",
+    "self-distrust",
+    "morning-prayer"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "self-distrust",
+    "morning-prayer",
+    "unceasing-prayer"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete set of counsels; no outside reference.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Gathers the four weapons with the Jesus Prayer as chief.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Concrete daily practice.",
+      "reviewer_why": "Arms for the struggle."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Summarises the book's four weapons and its teaching on the Jesus Prayer.",
+      "reviewer_why": "Jesus Prayer central to the Orthodox edition."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Double-edged sword image.",
+      "reviewer_why": "Double-edged sword."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The chapter's own summary of the morning rule.",
+      "reviewer_why": "Faithful; preceding merit-like wording ('purchase the Kingdom') is outside the excerpt."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Part 1 ch. 16. Orthodox check: self-distrust, hope in God and the Jesus Prayer in the heart are Orthodox hesychast teaching (St Theophan's addition); no Catholic terms.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

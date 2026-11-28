@@ -1,0 +1,131 @@
+{
+  "id": "prayer-16",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Prayer shows the state of the soul",
+  "theme": "prayer",
+  "day_theme": "prayer-as-self-knowledge",
+  "sayings": [
+    {
+      "id": "theophan-sl-45-01",
+      "role": "core"
+    },
+    {
+      "id": "peter-treasury-p0202",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0257",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theophan the Recluse (1815–1894), a Russian bishop who lived his last decades in seclusion, wrote The Spiritual Life as letters to a young woman; this saying comes from his letter on undistracted prayer. St Peter of Damaskos, a Byzantine monk of the twelfth century, wrote A Treasury of Divine Knowledge, found in the third volume of the Philokalia; here he explains why we make requests of God at all. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, wrote Orthodox Prayer Life; this passage opens a chapter on why prayer fades when we lose sight of its purpose. Contrition is the heart's sorrow before God.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-45-01": "Prayer is a spiritual barometer, showing how high or low our spirit has risen in its turning to God.",
+      "peter-treasury-p0202": "We bring specific requests to God not to inform Him, since He knows our hearts, but so that we may be brought to contrition.",
+      "matthew-prayer-p0257": "We should test the motives that move us to pray and the aim we seek in prayer, for a sound motive keeps prayer going and a true aim keeps it fervent."
+    },
+    "paragraphs": [
+      "St Theophan offers a homely image. A barometer shows whether the air is light or heavy; prayer shows how high or low our spirit stands in its petition to God. Prayer itself becomes a means of self-observation: in it we learn the truth about where we stand before God. St Peter of Damaskos explains the purpose of our requests. When we ask God for particular things, it is not to tell Him what He does not know, for He already knows our hearts; we ask so that we may be brought to contrition. Petition is itself a way of coming to see our need. Fr Matthew carries this into the question of why we pray at all. Prayer is a spiritual work, prompted by motives and directed to an aim, so we must keep testing the reasons that move us and the goal we seek. A sound motive keeps prayer from dying out; a true aim keeps it fervent and writes it on our hearts. In each case prayer is not a performance before God, but the place where He shows us ourselves.",
+      "The Lord Himself said of the Father [[s1]]. Our asking adds nothing to God's knowledge; it opens us to His. The Psalmist therefore prays [[s2]]. To pray in that spirit is to let Theophan's barometer be read, to let Peter's contrition come, and to let Fr Matthew's questions be asked honestly."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 6:8",
+        "tr": "kjv",
+        "quote": "your Father knoweth what things ye have need of, before ye ask him"
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 138:23",
+        "tr": "brenton",
+        "quote": "Prove me, O God, and know my heart; examine me, and know my paths"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "After you pray today, ask yourself honestly: what moved me to pray, and what was I really seeking from God?",
+  "coherence": {
+    "agreement": "Prayer is the barometer of the soul; we bring requests not to inform God but so that we may be brought to contrition, and we test our motives and aims in prayer so that it stays sound and fervent.",
+    "roles": {
+      "core": "St Theophan gives the core: prayer shows how high or low our spirit stands before God.",
+      "deepening": "St Peter of Damaskos deepens it: God already knows our hearts; we make our requests so that we may be brought to contrition.",
+      "application": "Fr Matthew applies it: question the reasons that press us to pray and the aim we seek, for a sound motive keeps prayer alive."
+    },
+    "no_distortion": "None of the three reduces prayer to self-analysis; each speaks of the soul before God.",
+    "curator": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three treat prayer as revealing the soul before God, though from different sides.",
+        "agreement": "They agree without strain.",
+        "progression": "State, purpose, examination; the build is real but gentle.",
+        "voices": "Russian, Byzantine and modern Coptic voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "Prayer as the measure of the soul: barometer, requests that bring contrition, testing our motives.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Image, the inner purpose of petition, examining one's motives: a build.",
+        "voices": "Theophan, Peter of Damaskos, Matthew the Poor.",
+        "fit": "Lengths and tone well matched."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in our words. Theophan Letter 45 (barometer), Peter of Damaskos (requests bring us to contrition) and Matthew Part 3 ch. 16 (test motive and aim) agree; nothing reduces prayer to self-analysis. Fixed in place: 'not by thinking about our souls but by praying and noticing what happens' was the writer's own opposition, not Theophan's; now 'Prayer itself becomes a means of self-observation: in it we learn the truth about where we stand before God.' Mt 6:8 and Ps 138:23 (139:23 KJV) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted with fixes in our words, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

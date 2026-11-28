@@ -1,0 +1,95 @@
+{
+  "id": "mark-repentance-12",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark_counsels",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Repentance 12"
+  },
+  "excerpt": {
+    "text": "If we struggle and fight by repenting, even to the point of death, we do not thereby fulfill our obligation, for such struggle does not entitle us to the kingdom of heaven. Just as we eat and drink and speak and hear, so too by nature ought we to repent.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 161,
+      "printed_end": 161,
+      "pdf": 163,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Repentance is not a debt we can pay off to earn the kingdom but as natural and constant a part of life as eating and speaking.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "lifelong-repentance"
+  ],
+  "day_themes": [
+    "daily-new-beginning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens a new paragraph with a full conditional; no outside referent.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Two sentences: the negation and the positive image.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Frees repentance from bargaining and makes it daily.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The thesis of On Repentance: repentance is needed until death by all.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Homely comparison to eating, drinking, speaking and hearing.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to Mark's argument that repentance never ends.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

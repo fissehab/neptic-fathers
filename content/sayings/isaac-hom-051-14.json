@@ -1,0 +1,98 @@
+{
+  "id": "isaac-hom-051-14",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 14,
+    "abba": null,
+    "label": "Homily 51, ¶14"
+  },
+  "excerpt": {
+    "text": "Rebuke no one, revile no one, not even men who live very wickedly. Spread your cloak over the man who is falling and cover him. And if you cannot take upon yourself his sins and receive his chastisement in his stead, then at least patiently suffer his shame and do not disgrace him.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 247,
+      "printed_end": 247,
+      "pdf": 351,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not rebuke or expose a falling brother; cover him with your cloak and at least bear his shame.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "not-judging",
+    "love-of-neighbour"
+  ],
+  "day_themes": [
+    "not-judging",
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Imperatives with their objects.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel complete through its final clause.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Concrete charity.",
+      "reviewer_why": "Cover the fallen"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A famous passage of Homily 51.",
+      "reviewer_why": "Homily 51 (OCR, image pdf 351 checked)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Spreading the cloak is vivid.",
+      "reviewer_why": "Spread your cloak"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before an unrelated bracketed section.",
+      "reviewer_why": "Context consistent"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 351 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

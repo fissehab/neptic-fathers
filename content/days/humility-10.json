@@ -1,0 +1,145 @@
+{
+  "id": "humility-10",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Counting Ourselves Unworthy",
+  "theme": "humility",
+  "day_theme": "humility-before-god",
+  "sayings": [
+    {
+      "id": "isaac-hom-060-05",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-thanks-p0049",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-26-11",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Isaac the Syrian, the seventh-century Bishop of Nineveh who returned to the life of solitude, teaches in his sixtieth homily that the truly righteous seek no signs and do not ask to be spared hardship. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church, writes in The Life of Thanksgiving that thanksgiving in its depth needs humility and a broken heart. The Fifty Spiritual Homilies attributed to St Macarius of Egypt describe, in the twenty-sixth homily, the mark of a Christian, together with the daily hope that carries him through his labours.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-060-05": "The truly righteous always count themselves unworthy of God, and this is the proof of their righteousness.",
+      "shenouda-thanks-p0049": "The humble person feels he deserves nothing, and so gives thanks and rejoices for everything God gives, however little.",
+      "macarius-hom-26-11": "However much a Christian toils, he feels he has done nothing and makes a fresh beginning every day."
+    },
+    "paragraphs": [
+      "St Isaac says that the truly righteous always think themselves unworthy of God, and that this is the very proof of their righteousness: they count themselves wretched and unworthy even of His care. Pope Shenouda shows what grows from this. The humble person feels that he deserves nothing, and therefore gives thanks for everything; whatever God gives, however little, he receives with joy, knowing in his depths that it was not his due. St Macarius makes this the mark of a Christian. However much a man toils and however many righteous deeds he performs, he is to feel that he has done nothing, to say of his fasting that it is not fasting and of his prayer that it is not prayer, and to make a beginning every day.",
+      "The Lord taught His disciples the same: [[s1]]. These words do not belittle the commandments or the labour of keeping them; they guard the heart from claiming a reward as its due. Abraham, interceding with God for Sodom, stood before Him in this spirit: [[s2]]. St Isaac's righteous man, Pope Shenouda's humble man and St Macarius's Christian are one person seen from three sides: unworthy in his own eyes, thankful for everything, and always beginning. Such lowliness does not darken the soul. In the same homily St Macarius joins it to daily hope and joy in the coming kingdom, and Pope Shenouda joins it to thanksgiving. The one who claims nothing receives everything as a gift, and so finds reasons for gratitude in each hour."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 17:10",
+        "tr": "kjv",
+        "quote": "when ye shall have done all those things which are commanded you, say, We are unprofitable servants: we have done that which was our duty to do",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Gen 18:27",
+        "tr": "brenton",
+        "quote": "Now I have begun to speak to my Lord, and I am earth and ashes",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What gift of today, however small, can I receive as undeserved and give thanks to God for it?",
+  "coherence": {
+    "agreement": "The truly righteous count themselves unworthy of God; the humble feel they deserve nothing and so give thanks for everything, and however much we do we say, 'This is not fasting, this is not prayer; I am only beginning.'",
+    "roles": {
+      "core": "St Isaac gives the core: the truly righteous always think within themselves that they are unworthy of God and of His care.",
+      "deepening": "Pope Shenouda deepens it: the humble person feels he deserves nothing, so he gives thanks and rejoices for every gift, however small.",
+      "application": "St Macarius applies it: however much a man toils, let him feel he has done nothing and say in fasting, 'This is not fasting', and in praying, 'This is not prayer; I only make a beginning every day.'"
+    },
+    "no_distortion": "'Unworthy' is humble self-knowledge before God, not denial of His love; Macarius does not despise fasting or prayer but forbids counting them.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern humility before God.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Disposition, its fruit in thanksgiving, its practice in daily labour.",
+        "voices": "Syriac, modern Coptic and desert voices.",
+        "fit": "Macarius is longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about humility before God: counting oneself unworthy and having done nothing.",
+        "agreement": "Consistent.",
+        "progression": "The righteous think themselves unworthy, then the humble deserve nothing and give thanks, then say in every work 'I am only beginning'.",
+        "voices": "Three different Fathers (isaac-syrian, shenouda-iii, macarius-homilies); 3 era buckets (egyptian-desert, modern, syriac).",
+        "fit": "Macarius is long (94 words); total 174."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accept. Read Isaac Hom. 60 (the righteous seek no signs and do not ask to be freed from hardship), Shenouda, Life of Thanksgiving pp. 48-50, Macarius Hom. 26.9-12, Lk 17:10 and Gen 18:27 (Abraham interceding for Sodom). Accurate, coherent, and the closing link of lowliness to hope and thanksgiving is Macarius' own (26.11) and Shenouda's. Shenouda's juridical analogy on the same page is rightly not used. No changes.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "date": "2026-11-28",
+        "by": "composer",
+        "change": "set recomposed after set review",
+        "previous_sayings": [
+          "isaac-hom-060-05",
+          "shenouda-thanks-p0049",
+          "antony-character-170"
+        ],
+        "previous_selection_reason": "Set reviewer: reject. The application (Antony-attributed 170) moves to thanksgiving at bedtime and leaves the day theme. Repairable: see half1_proposals.json."
+      },
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-E",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": []
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

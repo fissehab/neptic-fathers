@@ -1,0 +1,99 @@
+{
+  "id": "brianchaninov-arena-23-p0176",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 23,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 23"
+  },
+  "excerpt": {
+    "text": "In psalmody, the diversity of thought in which prayer is clothed involuntarily attracts the attention of the mind and causes it some diversion. But in the case of the Jesus Prayer, the mind is concentrated on a single thought: the thought of the sinner’s forgiveness by Jesus. Outwardly this activity is the most dry, but in practice it proves to be the most fruitful of all the soul’s activities. Its power and value derive from the all-powerful, all-holy name of the Lord Jesus Christ.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 176,
+      "printed_end": 176,
+      "pdf": 176,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "The Jesus Prayer gathers the mind into one thought, the sinner's forgiveness by Jesus, and its power is His holy name.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "jesus-prayer",
+    "attention",
+    "name-of-jesus"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "attention",
+    "name-of-jesus"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Names both practices it contrasts",
+      "reviewer_why": "'In psalmody' is clear enough by itself."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Contrast, effect and source of power",
+      "reviewer_why": "Comparison and conclusion complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Encourages the Jesus Prayer",
+      "reviewer_why": "Encourages the Jesus Prayer."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Core of ch. 23",
+      "reviewer_why": "Jesus Prayer chapters are central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'most dry... most fruitful' paradox",
+      "reviewer_why": "'Most dry ... most fruitful' paradox."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Whole sequence of sentences",
+      "reviewer_why": "Faithful; the next lines give Scripture on the Name."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 23, his own words; complete comparison of psalmody and the Jesus Prayer.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

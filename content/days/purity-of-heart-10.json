@@ -1,0 +1,129 @@
+{
+  "id": "purity-of-heart-10",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The keys to the inner treasury",
+  "theme": "purity-of-heart",
+  "day_theme": "seeking-god-within",
+  "sayings": [
+    {
+      "id": "maximos-theology2-035",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-2-20-p0348",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0414-r",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Maximos the Confessor (about 580–662), a Byzantine monk and theologian, wrote Two Hundred Texts on Theology and the Incarnate Dispensation of the Son of God, found in the second volume of the Philokalia. Unseen Warfare is a Western book on spiritual combat that St Nicodemus of the Holy Mountain reworked in the eighteenth century and St Theophan the Recluse revised in the nineteenth; this passage comes from its counsel on inner gifts. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage belongs to his chapter on monks. A staretz is an elder and spiritual father.",
+  "meditation": {
+    "meanings": {
+      "maximos-theology2-035": "Those who seek the Lord should not look for Him outside themselves but within, through faith made manifest in action.",
+      "unseen-warfare-2-20-p0348": "Humility, giving up oneself and surrender to God's will are the keys that open the treasury of spiritual gifts and lock the door to dryness.",
+      "silouan-p0414-r": "Above all we must strive for obedience, humility and love; without them our labours are like water poured into a trough full of holes."
+    },
+    "paragraphs": [
+      "St Maximos turns the seeker inward. Those who seek the Lord should not look for Him outside themselves; they must seek Him within, through faith made manifest in action. The search is inward, but it is not idle: faith shows itself in what we do. Unseen Warfare names the keys to this inner place. Humility, giving up oneself and surrender to God's will unlock the hidden treasury of spiritual gifts, the perception and love that come from God; the same keys lock the door against ignorance and spiritual dryness. St Silouan shows what happens without them. A certain staretz saw in a vision a man pouring water into a trough with holes in its bottom; he laboured and laboured, but the trough never filled. So it is with us, Silouan says: we may struggle constantly, but if we neglect obedience, humility and love, our souls remain a desert. The inward search of Maximos, the keys of Unseen Warfare and Silouan's warning all point to the same few virtues that hold the water.",
+      "St Maximos completes his own saying with words of St Paul: [[s1]]. Christ is near, in the heart, and found by faith. St Paul also gives the warning Silouan's vision illustrates: [[s2]]. Without love, even the greatest labour runs out through the holes; and the faith made manifest in action, of which Maximos speaks, is that same love at work."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Rom 10:8",
+        "tr": "kjv",
+        "quote": "The word is nigh thee, even in thy mouth, and in thy heart: that is, the word of faith"
+      },
+      {
+        "id": "s2",
+        "ref": "1 Cor 13:3",
+        "tr": "kjv",
+        "quote": "though I give my body to be burned, and have not charity, it profiteth me nothing"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which of the three, obedience, humility or love, is the hole through which your efforts most often drain away?",
+  "coherence": {
+    "agreement": "Those who seek the Lord should seek Him within, through faith shown in action; humility, self-renunciation and surrender to God's will are the keys to His treasury, so we strive above all for obedience, humility and love, without which our labours drain away.",
+    "roles": {
+      "core": "St Maximos gives the core: those who seek the Lord must not look for Him outside themselves but within, through faith made manifest in action.",
+      "deepening": "Unseen Warfare deepens it: humility, giving up oneself and surrender to God's will are the keys that unlock the treasure of spiritual gifts and lock out dryness.",
+      "application": "St Silouan applies it: strive at all costs for obedience, humility and love, or all our feats are water poured into a trough full of holes."
+    },
+    "no_distortion": "'Obedience' in Silouan is to spiritual authority (obedience-to-elder); 'within' in Maximos is the heart, not a private religion.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern finding God through humble self-surrender.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Where to seek, the keys, the practice.",
+        "voices": "Byzantine, Russian and modern Athonite voices.",
+        "fit": "Maximos is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Seeking God within through faith in deeds; humility and love are the keys to that inner treasury.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Where to seek, what unlocks it, the virtues to strive for.",
+        "voices": "Maximos, Unseen Warfare (not core), Silouan.",
+        "fit": "Lengths 27/39/88 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Maximos Theology 2.35 (completed by Rom 10:8, as the context shows), Unseen Warfare 2.20 and Silouan ('Concerning Monks') agree; Unseen Warfare not core, no Theophan or Arena that day. Rom 10:8 and 1 Cor 13:3 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

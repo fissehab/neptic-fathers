@@ -1,0 +1,96 @@
+{
+  "id": "ward-theodora-004",
+  "status": "published",
+  "use": "main",
+  "saint": "theodora",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": "theodora",
+    "label": "Amma Theodora 4"
+  },
+  "excerpt": {
+    "text": "The same Amma Theodora said, 'A devout man happened to be insulted by someone, and he said to him, \"I could say as much to you, but the commandment of God keeps my mouth shut.\"'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 83,
+      "printed_end": 83,
+      "pdf": 117,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The commandment of God, not weakness, keeps the Christian from answering insult with insult.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "anger-and-meekness",
+    "silence"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "silence"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'The same' is a light connective; the name is given.",
+      "reviewer_why": "'The same Amma Theodora' names her; minor back-reference."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete anecdote.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical counsel under insult.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Typical of Theodora's teaching.",
+      "reviewer_why": "Restraint of the tongue under insult."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Memorable reply.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained; the following sentence is a separate saying.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

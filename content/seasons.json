@@ -1,0 +1,202 @@
+{
+  "_note": "Season pools (DESIGN 3.5, 5.10). `themes` are the theme ids that fit a season (used when no tagged day is eligible); `days` lists the ordinary days tagged with the season. Holy Week and Pascha are reserved days, listed under holy_week. Composer, 2026-11-28.",
+  "seasons": [
+    {
+      "id": "great-lent",
+      "label": "Great Lent",
+      "themes": [
+        "repentance",
+        "asceticism",
+        "watchfulness",
+        "humility",
+        "spiritual-warfare",
+        "prayer",
+        "tears-and-mourning",
+        "fasting",
+        "remembrance-of-death",
+        "hope-against-despair",
+        "daily-new-beginning",
+        "seeing-ones-sins",
+        "confession",
+        "the-cross",
+        "self-reproach",
+        "renunciation"
+      ],
+      "minimum_days": 30,
+      "days": [
+        "asceticism-02",
+        "asceticism-03",
+        "asceticism-04",
+        "asceticism-05",
+        "asceticism-08",
+        "asceticism-09",
+        "asceticism-11",
+        "humility-01",
+        "humility-04",
+        "humility-06",
+        "humility-09",
+        "love-04",
+        "prayer-09",
+        "prayer-16",
+        "purity-of-heart-03",
+        "repentance-01",
+        "repentance-02",
+        "repentance-03",
+        "repentance-04",
+        "repentance-06",
+        "repentance-07",
+        "repentance-09",
+        "repentance-10",
+        "repentance-11",
+        "repentance-13",
+        "repentance-15",
+        "spiritual-warfare-02",
+        "spiritual-warfare-05",
+        "watchfulness-03",
+        "watchfulness-05",
+        "watchfulness-06",
+        "watchfulness-10",
+        "watchfulness-13",
+        "watchfulness-14"
+      ]
+    },
+    {
+      "id": "nineveh",
+      "label": "The Fast of Nineveh",
+      "themes": [
+        "repentance",
+        "hope-against-despair",
+        "daily-new-beginning",
+        "fasting"
+      ],
+      "minimum_days": 3,
+      "days": [
+        "repentance-03",
+        "repentance-04",
+        "repentance-13"
+      ]
+    },
+    {
+      "id": "paschal",
+      "label": "The Paschal season",
+      "themes": [
+        "love",
+        "resurrection-joy",
+        "love-of-god",
+        "joyful-sorrow",
+        "pure-in-heart-see-god",
+        "dispassion",
+        "rest-in-god",
+        "fire-of-prayer",
+        "pure-prayer",
+        "purity-of-heart",
+        "one-thing-needful",
+        "use-of-temptations"
+      ],
+      "minimum_days": 15,
+      "days": [
+        "humility-05",
+        "love-02",
+        "love-10",
+        "love-11",
+        "love-12",
+        "passions-virtues-06",
+        "prayer-12",
+        "prayer-17",
+        "purity-of-heart-02",
+        "purity-of-heart-06",
+        "repentance-17",
+        "spiritual-warfare-04",
+        "stillness-03",
+        "stillness-09",
+        "watchfulness-07"
+      ]
+    },
+    {
+      "id": "nativity-fast",
+      "label": "The Nativity Fast",
+      "themes": [
+        "watchfulness",
+        "humility",
+        "christ-born-in-us",
+        "almsgiving",
+        "love-of-neighbour",
+        "jesus-prayer",
+        "fasting",
+        "nepsis",
+        "guarding-thoughts",
+        "peace",
+        "return-to-the-image",
+        "humility-of-heart"
+      ],
+      "minimum_days": 12,
+      "days": [
+        "asceticism-04",
+        "humility-02",
+        "humility-10",
+        "love-07",
+        "love-08",
+        "prayer-05",
+        "prayer-08",
+        "purity-of-heart-04",
+        "purity-of-heart-07",
+        "repentance-05",
+        "watchfulness-01",
+        "watchfulness-04"
+      ]
+    },
+    {
+      "id": "apostles-fast",
+      "label": "The Apostles' Fast",
+      "themes": [
+        "love",
+        "obedience",
+        "love-of-neighbour",
+        "love-of-enemies",
+        "faith",
+        "fasting",
+        "courage-and-perseverance",
+        "discernment",
+        "love-of-sinners"
+      ],
+      "minimum_days": 8,
+      "days": [
+        "asceticism-03",
+        "humility-07",
+        "love-01",
+        "love-06",
+        "love-09",
+        "love-15",
+        "passions-virtues-09",
+        "spiritual-warfare-02",
+        "watchfulness-09"
+      ]
+    }
+  ],
+  "holy_week": {
+    "order": [
+      "holyweek-1",
+      "holyweek-2",
+      "holyweek-3",
+      "holyweek-4",
+      "holyweek-5",
+      "holyweek-6",
+      "holyweek-7"
+    ],
+    "labels": [
+      "Palm Sunday",
+      "Holy Monday",
+      "Holy Tuesday",
+      "Holy Wednesday",
+      "Covenant Thursday",
+      "Good Friday",
+      "Holy Saturday"
+    ],
+    "pascha": "pascha",
+    "fallback_themes": [
+      "the-cross",
+      "humility",
+      "watchfulness"
+    ]
+  }
+}

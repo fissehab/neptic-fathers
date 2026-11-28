@@ -1,0 +1,95 @@
+{
+  "id": "silouan-p0479",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XIX 'Reminiscences and Conversations', 'Father Stratonicos'"
+  },
+  "excerpt": {
+    "text": "With might and main, and to our last breath, we must strive to preserve our initial fervour, which many have lost and not recovered. To retain this fervour, we must live with the idea of death always in mind, for if the soul is even partially prepared for death, she is not afraid, humility and repentance come, and all earthly things are forgotten. The mind continues undistracted, and prayer is diligent.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 479,
+      "printed_end": 479,
+      "pdf": 489,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "To keep our first fervour we must keep death always in mind; then humility and repentance come, the mind is undistracted and prayer diligent.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "remembrance-of-death",
+    "fervour"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Opens a new section with 'we must'."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete counsel and fruits.",
+      "reviewer_why": "Gives the problem (lost fervour), the means (remembering death) and the fruits."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical.",
+      "reviewer_why": "Practical."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Remembrance of death recurs in his counsels.",
+      "reviewer_why": "Remembrance of death and keeping first fervour."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear.",
+      "reviewer_why": "'With might and main, and to our last breath'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Unchanged.",
+      "reviewer_why": "Silouan's own counsel after the Stratonicos memoir, not Stratonicos's reported words (the next page says 'I talked much concerning these things with ... Fr Stratonicos')."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image. | Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

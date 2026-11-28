@@ -1,0 +1,95 @@
+{
+  "id": "neilos-discourse-p0250",
+  "status": "published",
+  "use": "main",
+  "saint": "neilos-ascetic",
+  "speaker": null,
+  "work": "neilos-discourse",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Ascetic Discourse"
+  },
+  "excerpt": {
+    "text": "From malice men often speak slanderously of what is good; but the tribunal on high gives judgment with impartiality, and delivers its verdict in accordance with the truth. Let us, then, bring joy to this heavenly tribunal, which rejoices in our acts of righteousness. We need not worry about men's opinions, for men can neither reward those who have lived well nor punish those who have lived otherwise.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 250,
+      "printed_end": 250,
+      "pdf": 176,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Live for God's judgment, not for human opinion, which can neither reward nor punish.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "indifference-to-opinion"
+  ],
+  "day_themes": [
+    "hidden-virtue",
+    "vainglory"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "'what is good' is general but clear"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contrast and counsel.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Frees from fear of what others think.",
+      "reviewer_why": "Living for God's judgment"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The Discourse's closing exhortation.",
+      "reviewer_why": "Neilos' theme"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The heavenly tribunal.",
+      "reviewer_why": "Heavenly tribunal"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to context.",
+      "reviewer_why": "Context (slander of the monastic life) agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

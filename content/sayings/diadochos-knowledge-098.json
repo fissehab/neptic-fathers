@@ -1,0 +1,99 @@
+{
+  "id": "diadochos-knowledge-098",
+  "status": "published",
+  "use": "main",
+  "saint": "diadochos",
+  "speaker": null,
+  "work": "diadochos-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 98,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Spiritual Knowledge and Discrimination: One Hundred Texts, 98"
+  },
+  "excerpt": {
+    "text": "Dispassion is not freedom from attack by the demons, for to be free from such attack we must, as the Apostle says, 'go out of the world' (1 Cor. 5:10); but it is to remain undefeated when they do attack.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 294,
+      "printed_end": 294,
+      "pdf": 204,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Dispassion means not that temptations stop but that they no longer defeat us.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "what-dispassion-is"
+  ],
+  "day_themes": [
+    "dispassion",
+    "courage-and-perseverance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Defines its term.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete definition.",
+      "reviewer_why": "Definition complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Corrects a common misunderstanding.",
+      "reviewer_why": "Dispassion"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A classic definition of dispassion.",
+      "reviewer_why": "Classic Diadochos definition"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Clear and quotable.",
+      "reviewer_why": "Paradoxical definition"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opening of text 98.",
+      "reviewer_why": "Armour image that follows confirms it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

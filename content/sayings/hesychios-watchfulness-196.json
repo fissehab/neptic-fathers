@@ -1,0 +1,95 @@
+{
+  "id": "hesychios-watchfulness-196",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 196,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Watchfulness and Holiness, 196"
+  },
+  "excerpt": {
+    "text": "Truly blessed is the man whose mind and heart are as closely attached to the Jesus Prayer and to the ceaseless invocation of His name as air to the body or flame to the wax. The sun rising over the earth creates the daylight; and the venerable and holy name of the Lord Jesus, shining continually in the mind, gives birth to countless intellections radiant as the sun.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 197,
+      "printed_end": 197,
+      "pdf": 139,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The name of Jesus held continually in the heart fills the mind with light as the sun fills the day.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "jesus-prayer"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete beatitude.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Beatitude and image.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Inspires love for the Prayer.",
+      "reviewer_why": "Jesus Prayer"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "His central teaching.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Air to body, flame to wax, the rising sun.",
+      "reviewer_why": "Air to body, flame to wax, sun"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

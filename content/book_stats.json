@@ -1,0 +1,168 @@
+{
+  "generated_by": "tools/ingest.py",
+  "books": {
+    "arena": {
+      "words_body": 94851,
+      "words_total": 114699,
+      "pages": 619,
+      "pdf_sha256": "5d478f5419cbb90e0d07416324e52769a76312cceab65a0bfbdaae5606497494",
+      "norm_sha256": "eb299c151012db1142ceb4659515f5d9aa2c6d069e4a7c15d40077be176d38b5",
+      "ingest_version": "2"
+    },
+    "cassian": {
+      "words_body": 203887,
+      "words_total": 208951,
+      "pages": 720,
+      "pdf_sha256": "a63eed983984ebc0f4a2475dc71b4195c1327d7444c942c75e74d2ab04c1ea48",
+      "norm_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
+      "ingest_version": "2"
+    },
+    "chryssavgis": {
+      "words_body": 48154,
+      "words_total": 53442,
+      "pages": 206,
+      "pdf_sha256": "55b3d517c6ef17d63f4013ce3ec878205c4914512d5ccbc87c1b7808a29bfcaf",
+      "norm_sha256": "e51cbd9f7b04f258f48be7fb9221583753a6b8be3ed4db07a65c27a36161f7d6",
+      "ingest_version": "2",
+      "sections": {
+        "zosimas-reflections": 15692
+      }
+    },
+    "isaac": {
+      "words_body": 156948,
+      "words_total": 198717,
+      "pages": 489,
+      "pdf_sha256": "9c8689fc13894a8ac8f94dbe31b528f66b7623601a0a2e7437460402022a759f",
+      "norm_sha256": "737f6ac2b9769eba96068a292ce8cef3b75313350408d5fc7c622f2906ee3a57",
+      "ingest_version": "2"
+    },
+    "isaiah_scetis": {
+      "words_body": 61069,
+      "words_total": 77442,
+      "pages": 284,
+      "pdf_sha256": "6da9c6a855485856b7c57eb414f23867de99fa52557e93e7c2376e7ddfcde301",
+      "norm_sha256": "c68248dcbed25524c46a782a9fb7e31170687ed24e111553b2a174a63e0bbc69",
+      "ingest_version": "2"
+    },
+    "ladder": {
+      "words_body": 81178,
+      "words_total": 81178,
+      "pages": 129,
+      "pdf_sha256": "290cea83cb796435d02d797b78fc103b8ab93c3713a897a76a54d1fa17073940",
+      "norm_sha256": "53bb3f0c38de99a6ed55af6781e2f5e588cc6817479b2ddac635f34939ce6aa1",
+      "ingest_version": "2"
+    },
+    "macarius": {
+      "words_body": 100339,
+      "words_total": 119791,
+      "pages": 392,
+      "pdf_sha256": "a9f52f945ebd9a4102a1c8410b5182e76b096c8e31996bce69b791df47b79e1e",
+      "norm_sha256": "87009d0d842a837494dbaa4f979f9e06eb73fe9ec02bb1bdd70df489095427a5",
+      "ingest_version": "2"
+    },
+    "mark_counsels": {
+      "words_body": 74868,
+      "words_total": 102431,
+      "pages": 342,
+      "pdf_sha256": "89539d8e3bb46b5f010185c5fcad1942a17f27e0cce0ae2af6701c3222d37a0d",
+      "norm_sha256": "84cee3f179b3da51fae1bdcc7ab594d518f4a51df0502af58dc42752dcf2c4e0",
+      "ingest_version": "2"
+    },
+    "matthew": {
+      "words_body": 82864,
+      "words_total": 112776,
+      "pages": 290,
+      "pdf_sha256": "9639dd10a7c497d6a889cfa33c28df0d6247540fb3adcd109ec536c137a48608",
+      "norm_sha256": "65d908226f382e8f0be9e256b382ac76b2f41cad03cf950c41c28630059b09b3",
+      "ingest_version": "2"
+    },
+    "philokalia": {
+      "words_body": 587433,
+      "words_total": 612321,
+      "pages": 1189,
+      "pdf_sha256": "ee70304f25e0abbede00187bc0d60e06a21e7b7055756d57d612951e4b764f2b",
+      "norm_sha256": "a941625ec748451bd08ea7e635763f83e1635ac9e5d21939634184ddfb6a3482",
+      "ingest_version": "2"
+    },
+    "shen_disc": {
+      "words_body": 13665,
+      "words_total": 13778,
+      "pages": 74,
+      "pdf_sha256": "0177aa8f23bfbc2d224d2a30df11cbceff13200003e2eaf7fda665717f3fb68f",
+      "norm_sha256": "de8665443ace4f58b5d8bdf7ec5243c8a22e3795386a13606007cb6a86c1e9e6",
+      "ingest_version": "2"
+    },
+    "shen_faith": {
+      "words_body": 34302,
+      "words_total": 34446,
+      "pages": 151,
+      "pdf_sha256": "f4e277f42ac4b2c2f5396a1c6a6d8aebbff523320b0d7b66350d87795c49d10e",
+      "norm_sha256": "84b2fb921adf5e516da8d2e5f63378716ea4ddf732b5bc9640dc75ff49e2aef8",
+      "ingest_version": "2"
+    },
+    "shen_rep": {
+      "words_body": 111175,
+      "words_total": 111824,
+      "pages": 449,
+      "pdf_sha256": "20f050e57817d9278ba67dace5483b68c5c50d9ce88f320fccf32a1dd0051347",
+      "norm_sha256": "8a23db4f33f2045396e415537aa9ee699479492bfc7042ce67bd0eb43ed1b20e",
+      "ingest_version": "2"
+    },
+    "shen_spirit": {
+      "words_body": 60199,
+      "words_total": 60400,
+      "pages": 211,
+      "pdf_sha256": "e23f5907ee506c8078332430beba1cf0d7cb4f4ec583d3f5bc569c83ecd06fae",
+      "norm_sha256": "c2469280f60c5d1e35a8dfddf245619fb1fabe55406c91f165ecbde55194c7ef",
+      "ingest_version": "2"
+    },
+    "shen_thanks": {
+      "words_body": 16038,
+      "words_total": 16067,
+      "pages": 76,
+      "pdf_sha256": "f15de778b385e1e3ad5ab0580493744d9023bde5a6f85b74b65c58e246d38539",
+      "norm_sha256": "d16595814be2808f11f0838d8f9ce0f9ba2261dfb3a6d18b4d5c64cff267e8f7",
+      "ingest_version": "2"
+    },
+    "shen_wars": {
+      "words_body": 42788,
+      "words_total": 42893,
+      "pages": 190,
+      "pdf_sha256": "5c186ea0b2fae35c376fe37ca587e6e1dc7e910ed3b8436a859e829bf77789b7",
+      "norm_sha256": "d404d36bb831fe81afdf26562c9a68d1c7ee1c7ce02ea1b791fe664f0c572c55",
+      "ingest_version": "2"
+    },
+    "silouan": {
+      "words_body": 156587,
+      "words_total": 158843,
+      "pages": 514,
+      "pdf_sha256": "6caf8ba963c3df791975a35e47f2b86892ee9e25bb738507904935e480ee1836",
+      "norm_sha256": "a0d824e93b90631f2d9ecdc1d40465a5fac58c6ddde731883b0c91f5b7d724d3",
+      "ingest_version": "2"
+    },
+    "theophan_spiritual_life": {
+      "words_body": 93839,
+      "words_total": 101094,
+      "pages": 324,
+      "pdf_sha256": "229a75b5f495b90c5d684430df8c53d01acb7c1be05298cdbb7b5136d454b3ad",
+      "norm_sha256": "8a59673085b01c0b1acdc2cd0d1529773fdcfcc616405a46b7d51c3d58e7ba40",
+      "ingest_version": "2"
+    },
+    "unseen_warfare": {
+      "words_body": 83153,
+      "words_total": 177769,
+      "pages": 720,
+      "pdf_sha256": "b2ef1916103ce1a6a214d23822194b2c38265f9161511fd7130877287bc983e1",
+      "norm_sha256": "c7b0228c196b86c7e04ab732839f33d85879e89aa3759f458983e6512a3e5ac0",
+      "ingest_version": "2"
+    },
+    "ward": {
+      "words_body": 93496,
+      "words_total": 107472,
+      "pages": 302,
+      "pdf_sha256": "2f4b6932737ea4b3514078b4e327ceebf6a88cc9ca4f08d621f2e05fb3f1b4c4",
+      "norm_sha256": "0a15a501acda366d664e75d7186bc0bace23ce4501d51ae36db204e1e9877f97",
+      "ingest_version": "2"
+    }
+  }
+}

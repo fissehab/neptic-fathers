@@ -1,0 +1,131 @@
+{
+  "id": "prayer-17",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The fire of prayer",
+  "theme": "prayer",
+  "day_theme": "fire-of-prayer",
+  "sayings": [
+    {
+      "id": "ilias-gnomic-105",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-15-22",
+      "role": "deepening"
+    },
+    {
+      "id": "theophan-sl-71-01",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "Ilias the Presbyter, a Byzantine monk and priest of the eleventh or twelfth century, compiled A Gnomic Anthology of short sayings on prayer and the virtues, found in the third volume of the Philokalia. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here speak of how God answers the soul that loves Him. St Theophan the Recluse (1815–1894), a Russian bishop who lived his last decades in seclusion, wrote The Spiritual Life as letters to a young woman; here he tells her why her prayer had grown cold. The fire in these sayings is the grace of God in prayer.",
+  "meditation": {
+    "meanings": {
+      "ilias-gnomic-105": "When the soul gathers itself in prayer, a flame surrounds it as fire surrounds iron; it remains itself, yet is made wholly incandescent.",
+      "macarius-hom-15-22": "Whatever part of ourselves we offer to God in love, He mingles with our soul a like part of His own, so that our love and prayer become pure.",
+      "theophan-sl-71-01": "If we approach prayer each time as though we had never yet prayed properly, we will always pray with first zeal."
+    },
+    "paragraphs": [
+      "Ilias the Presbyter uses the image of iron in a forge. When the soul pays no attention to outward things and is gathered in prayer, a flame surrounds it as fire surrounds iron, and makes it wholly incandescent. The soul remains what it is, yet it can no longer be touched, as red-hot iron cannot be held in the hand. St Macarius explains where this fire comes from. If a man loves God, God mingles His own love with him; whatever part of yourself you offer to Him, He mingles a like part of His own with your soul, so that your love and your prayer become pure. The fire is not something we produce; it is God's answer to what we give. St Theophan, writing to someone whose prayer had cooled, shows how to keep offering. First zeal belongs to what is done for the first time. So go to prayer as if you have never yet prayed properly and only now want to begin, and you will always pray with first zeal.",
+      "St Peter writes that we are called to become [[s1]]. Ilias' iron, which stays iron while it glows, pictures that union: grace transfigures the soul without destroying what it is. The Lord's warning to the church at Ephesus shows the danger Theophan addresses: [[s2]]. First love is not recovered by feeling but by beginning again."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "2 Pet 1:4",
+        "tr": "kjv",
+        "quote": "partakers of the divine nature"
+      },
+      {
+        "id": "s2",
+        "ref": "Rev 2:4",
+        "tr": "kjv",
+        "quote": "I have somewhat against thee, because thou hast left thy first love"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Can you begin your prayer tonight as though it were the first time you had ever truly prayed?",
+  "coherence": {
+    "agreement": "When the soul is gathered in prayer it is set aflame like iron in fire; whatever we offer God He answers by mingling a like part of Himself with us, purifying our prayer, and the way to keep that fire is to pray each time as if for the first time.",
+    "roles": {
+      "core": "Ilias the Presbyter gives the core: the soul concentrated in prayer is surrounded by flame like red-hot iron, remaining itself yet untouchable.",
+      "deepening": "St Macarius deepens it: whatever part of yourself you offer God, He mingles with your soul a like part of His own, so that your love and prayer become pure.",
+      "application": "St Theophan applies it: approach each prayer as if you had never prayed properly, and you will keep first zeal."
+    },
+    "no_distortion": "'Flame' and 'fire' are the grace of fervent prayer, not physical phenomena sought for their own sake.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about fervour in prayer as God's gift met by our offering.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Image, God's answering gift, practice; the middle step is more general.",
+        "voices": "Byzantine, desert and Russian voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Ilias' fire and Macarius' mingling of love describe the soul transfigured in prayer; Theophan's 'first zeal' is the fervour that keeps it alight.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Image of the incandescent soul, how God answers love with Himself, how to keep first zeal.",
+        "voices": "Ilias, Pseudo-Macarius, Theophan: three eras.",
+        "fit": "Lengths 50/68/57 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Ilias 105 (iron in fire; the soul remains the same), Macarius Hom. 15.22 and Theophan Letter 71 (context: prayer neglected after quick help, to be acquired again from the beginning and asked of the Lord) agree. Iron-in-fire as union without destruction of nature, with 2 Pet 1:4, is the Orthodox reading; Rev 2:4 checked. Ilias late 11th-early 12th c. per Philokalia.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

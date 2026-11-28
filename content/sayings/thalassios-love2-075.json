@@ -1,0 +1,96 @@
+{
+  "id": "thalassios-love2-075",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 2,
+    "number": 75,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Love, Self-control and Life in accordance with the Intellect, 2.75"
+  },
+  "excerpt": {
+    "text": "If you are not willing to repent through freely choosing to suffer, unsought sufferings will providentially be imposed on you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 317,
+      "printed_end": 317,
+      "pdf": 552,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Embrace repentance's hardship freely, or providence will send hardship unsought.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "voluntary-and-involuntary-suffering"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "daily-new-beginning",
+    "repentance-as-sacrifice"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Condition and consequence.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "A sober call to repent now.",
+      "reviewer_why": "Voluntary repentance"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Voluntary and involuntary suffering is a theme of this century.",
+      "reviewer_why": "Thalassios on hardship"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear antithesis.",
+      "reviewer_why": "Clear antithesis"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context (sin and hardship) agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "theognostos-practice-048",
+  "status": "published",
+  "use": "main",
+  "saint": "theognostos",
+  "speaker": null,
+  "work": "theognostos-practice",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 48,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Practice of the Virtues, Contemplation and the Priesthood, 48"
+  },
+  "excerpt": {
+    "text": "When you fall from a higher state, do not become panic-stricken, but through remorse, grief, rigorous self-reproach and, above all, through copious tears shed in a contrite spirit, correct yourself and return quickly to your former condition.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 370,
+      "printed_end": 370,
+      "pdf": 600,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "After a fall, do not panic; return quickly through remorse, self-reproach and tears.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "after-a-fall"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "tears-and-mourning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete counsel.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical hope after failure.",
+      "reviewer_why": "Rising after a fall"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Repentance is a theme of his work.",
+      "reviewer_why": "Theognostos' theme"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Do not become panic-stricken.'",
+      "reviewer_why": "Clear counsel"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "First sentence of text 48.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

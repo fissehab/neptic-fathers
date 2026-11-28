@@ -1,0 +1,131 @@
+{
+  "id": "repentance-05",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The image that is never lost",
+  "theme": "repentance",
+  "day_theme": "return-to-the-image",
+  "sayings": [
+    {
+      "id": "palamas-topics-039",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-048-02",
+      "role": "deepening"
+    },
+    {
+      "id": "theophan-sl-19-01",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Gregory Palamas (1296–1359), an Athonite monk who became Archbishop of Thessalonica, wrote One Hundred and Fifty Texts on the soul, knowledge and the life of grace, found in the fourth volume of the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, speaks in his Ascetical Homilies of God's correction. St Theophan the Recluse (1815–1894), a Russian bishop who lived in seclusion, wrote The Spiritual Life as letters to a young woman. The Fathers distinguish God's image, given to every human being, from His likeness, the fulfilment of that image in holiness.",
+  "meditation": {
+    "meanings": {
+      "palamas-topics-039": "Through the fall we suffered the death of the soul, its separation from God, and cast away the divine likeness, yet we did not lose the divine image.",
+      "isaac-hom-048-02": "God chastises with love, never for revenge, seeking to make His image whole again.",
+      "theophan-sl-19-01": "Our inner disorder is not our true nature, and if we undertake to be cured we can do something about it."
+    },
+    "paragraphs": [
+      "St Gregory Palamas teaches the sober truth of the fall. After our forefather's transgression in paradise, we suffered the death of the soul, its separation from God, even before bodily death. We cast away our divine likeness. Yet, he says, we did not lose the divine image. Something of God remains in every person, waiting to be restored. St Isaac shows how God sets about that restoration. One who corrects in order to heal corrects with love; one who seeks vengeance has no love. God chastises with love, not for revenge, far from it, but seeking to make whole His image. Whatever He allows is for healing. St Theophan draws the practical conclusion. Hold firmly to the conviction that our disorder is not natural to us, and do not listen to those who say that this is simply how we are made and nothing can be done. It is not how we are made, and if we undertake our cure, we can do something about it.",
+      "The first chapter of Scripture speaks of what God intended for us: [[s1]]. Palamas' distinction between image and likeness has its root here. The Epistle to the Hebrews gives Isaac's teaching in a single line: [[s2]]. Correction is a sign of sonship, not of rejection. Theophan's confidence that we can be cured rests on this: the image remains, and the One who made it is at work to restore it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 1:26",
+        "tr": "brenton",
+        "quote": "Let us make man according to our image and likeness"
+      },
+      {
+        "id": "s2",
+        "ref": "Heb 12:6",
+        "tr": "kjv",
+        "quote": "For whom the Lord loveth he chasteneth"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What fault have you excused by saying that is just how I am, and will you begin today to ask God to heal it?",
+  "coherence": {
+    "agreement": "Through the fall we lost God's likeness but not His image; God chastises with love to make His image whole, so our inner disorder is not our nature and can be healed if we undertake the cure.",
+    "roles": {
+      "core": "St Gregory Palamas gives the core: after the transgression we suffered the soul's death and cast away the divine likeness, yet did not lose the divine image.",
+      "deepening": "St Isaac deepens it: God chastises with love, never for revenge, seeking to make whole His image.",
+      "application": "St Theophan applies it: our disorder is not natural to us; if we undertake to cure ourselves, we can."
+    },
+    "no_distortion": "'Image' and 'likeness' are used in the patristic sense; Isaac's 'chastisement' is healing correction, not retribution.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about the restoration of God's image by repentance.",
+        "agreement": "Fully consistent.",
+        "progression": "Doctrine, God's purpose, hope and effort.",
+        "voices": "Byzantine, Syriac and Russian voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "The image not lost, God's healing of it, our disorder not our nature.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Doctrine, God's healing chastisement, the conviction that cure is possible.",
+        "voices": "Palamas, Isaac, Theophan.",
+        "fit": "Lengths 47/40/65 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Palamas 150 Texts 39 (likeness lost, image kept; context: the image is possessed inalienably), Isaac Hom. 48 (chastisement for healing, not revenge) and Theophan Letter 19 agree; no juridical-penal framing. Gen 1:26 (Brenton) and Heb 12:6 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

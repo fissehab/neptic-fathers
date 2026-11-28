@@ -1,0 +1,98 @@
+{
+  "id": "macarius-hom-04-05",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 5,
+    "abba": null,
+    "label": "Homily 4, §5"
+  },
+  "excerpt": {
+    "text": "The man to whom He gives help is the one who turns away from material pleasures and from his former habits, who drags his mind at all times to the Lord, whether it will or no, who denies himself and seeks the Lord only.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 23,
+      "printed_end": 23,
+      "pdf": 79,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "God helps the one who turns from pleasures and habits and drags his mind back to the Lord even against its will.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "asceticism"
+  ],
+  "subthemes": [
+    "recalling-the-mind",
+    "renunciation"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "renunciation",
+    "habit"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Capitalised 'He' is clearly God; otherwise self-contained.",
+      "reviewer_why": "\"He\" is clearly God"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A full portrait of the one God helps.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Concrete: drag the mind to the Lord 'whether it will or no'.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Homily 4 is on heedful running of the race with God's help.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Vivid phrase about dragging the mind.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete sentence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,100 @@
+{
+  "id": "ward-syncletica-013",
+  "status": "published",
+  "use": "main",
+  "saint": "syncletica",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 13,
+    "paragraph": null,
+    "abba": "syncletica",
+    "label": "Amma Syncletica 13"
+  },
+  "excerpt": {
+    "text": "Why hate the man who has grieved you? It is not he who has done the wrong, but the devil. Hate sickness but not the sick person.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 233,
+      "printed_end": 233,
+      "pdf": 267,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Hate the sickness of sin, never the person who has wronged you.",
+  "senses": {
+    "hatred": "hatred-of-neighbour",
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "love-of-enemies",
+    "anger-and-meekness"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "anger-and-meekness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained; the name line supplies the speaker.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Complete argument.",
+      "reviewer_why": "Second half of saying 13; stands as a whole teaching."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical counsel against resentment.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Typical of her teaching on anger.",
+      "reviewer_why": "Distinguishing sin from sinner."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'Hate sickness but not the sick person'.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Begins after her preceding words on anger; the point stands alone.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,96 @@
+{
+  "id": "cassian-conf-23-19",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "theonas",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 23,
+    "paragraph": 19,
+    "abba": null,
+    "label": "Conference 23, ch. 19 (Abba Theonas)"
+  },
+  "excerpt": {
+    "text": "however far the human mind may have advanced and progressed towards a finer purity of contemplation, so much the more will it see itself to be unclean, as it were in the mirror of its purity, because while the soul raises itself for a loftier vision and as it looks forth yearns for greater things than it performs, it is sure always to despise as inferior and worthless the things in which it is mixed up.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 651,
+      "printed_end": 651,
+      "pdf": 671,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "The purer the mind grows, the more clearly it sees its own impurity, as in a mirror.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "growth-reveals-sin"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Begins after 'For' (dropped); complete correlative sentence.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paradox stated and explained.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Guards the advancing against pride and the discouraged against despair.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Key to Theonas's teaching that the saints rightly call themselves sinners.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Seeing oneself unclean 'in the mirror of its purity'.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole sentence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

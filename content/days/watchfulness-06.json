@@ -1,0 +1,134 @@
+{
+  "id": "watchfulness-06",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Draft Still Open",
+  "theme": "watchfulness",
+  "day_theme": "remembrance-of-death",
+  "sayings": [
+    {
+      "id": "isaac-hom-062-26",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-03-08",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-rep-p0073",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who returned to the solitary life, closes his sixty-second homily with this image. Abba Paphnutius of Scetis speaks in the third of St John Cassian's Conferences, on the three renunciations: of outward goods, of our former ways and vices, and of all that is passing. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church of Alexandria, writes in The Life of Repentance and Purity on what sin is and why it must be fled.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-062-26": "Life in this world is like a rough draft that can still be corrected, while the life to come is a sealed document to which nothing can be added.",
+      "cassian-conf-03-08": "The sins acquired in our former life are our very own possessions, and unless we cut them off while in the flesh they will accompany us after death.",
+      "shenouda-rep-p0073": "Our true age is counted only in the days lived with God, for times spent in sin are times of spiritual death."
+    },
+    "paragraphs": [
+      "St Isaac gives the image that holds the whole day. Life in this world is a manuscript still in rough draft: we can add to it, strike things out, and correct it. In the world to come the document is written on a clean scroll and sealed with the royal seal, and nothing more can be changed. Abba Paphnutius shows what must be erased while the draft is open. The sins we have gathered are our very own possessions, clinging to body and soul; unless we cut them off while we are still in the flesh, they will go with us beyond death. Pope Shenouda turns from bodily death to another kind. Days spent in sin are, in his words, periods of death, so that a man's true age is counted only in the days he has lived with God. He asks each reader plainly whether he is alive or dead, meaning alive or dead to God now.",
+      "In the same chapter Pope Shenouda recalls the patriarch Jacob standing before Pharaoh and naming his days: [[s1]]. Jacob was a hundred and thirty, yet he spoke of his years as few, and Pope Shenouda suggests that most of us, asked our age, would answer as Jacob did. The Apostle Paul shows that the draft is open only for a time, and that the time is the present: [[s2]]. St Isaac's sealed scroll and St Paul's accepted time say the same thing from two sides. Today is still written in our own hand. What we correct today is corrected; what we leave, we carry."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 47:9",
+        "tr": "brenton",
+        "quote": "The days of the years of my life, wherein I sojourn, are a hundred and thirty years; few and evil have been the days of the years of my life",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "2 Cor 6:2",
+        "tr": "kjv",
+        "quote": "behold, now is the accepted time; behold, now is the day of salvation",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What is one line in the draft of my life, a sin or habit, that I can begin to erase today, while I still can?",
+  "coherence": {
+    "agreement": "This life is a rough draft we can still correct, while the life to come is sealed; our sins are possessions that go with us beyond death unless we cast them off now, and our true age is counted only in days lived with God.",
+    "roles": {
+      "core": "St Isaac gives the core: life in this world is a manuscript in draft; in the world to come the scroll is sealed.",
+      "deepening": "Abba Paphnutius in Cassian deepens it: the sins we acquire are our very own possessions and will follow us after death unless we cut them off in the flesh.",
+      "application": "Pope Shenouda applies it: our life is measured only by the days spent with God; ask yourself whether you are alive or dead."
+    },
+    "no_distortion": "'Death' in Shenouda's question is spiritual death in sin, distinct from but linked to the bodily death of Isaac and Paphnutius.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about using this life before death seals it.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Image, what we carry beyond death, self-examination.",
+        "voices": "Syriac, desert and modern Coptic voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: using this life before death seals it.",
+        "agreement": "Shenouda's 'death' is spiritual death in sin, Isaac's and Paphnutius' bodily death; linked, but the meditation must keep them apart.",
+        "progression": "Draft and sealed scroll, what goes with us, count days with God.",
+        "voices": "Isaac, Cassian's Paphnutius, Shenouda III.",
+        "fit": "Lengths 67/71/62 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one factual fix in our words. Fixed: the context note said Isaac 'opens' his sixty-second homily with the rough-draft image; it is para. 26, the closing passage before the doxology and Homily 63, so now 'closes'. Paphnutius (Conf. 3.8) and Shenouda (Jacob before Pharaoh on the same page) verified. Gen 47:9 LXX and 2 Cor 6:2 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

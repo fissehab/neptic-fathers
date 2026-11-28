@@ -1,0 +1,99 @@
+{
+  "id": "isaiah-disc-07-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Discourse 7"
+  },
+  "excerpt": {
+    "text": "There are three virtues which bestow light on the intellect at all times: knowing no evil against anyone, doing good to those who wrong you, and enduring calmly the things which come your way. These three virtues give rise to another three which are still greater: knowing no evil against anyone gives rise to love, doing good to those who wrong you produces peace, and enduring calmly the things which come your way brings meekness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 81,
+      "printed_end": 81,
+      "pdf": 83,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Bearing no malice, doing good to those who wrong us and calmly enduring what comes give light to the mind and give birth to love, peace and meekness.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "virtues-chain",
+    "non-retaliation"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "anger-and-meekness",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names all its terms; needs no context.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The full pairing of three virtues with their three fruits.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Concrete virtues toward those who wrong us.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Discourse 7 'On Virtues' is Isaiah's best-known catalogue; this is its heart.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Memorable triad-to-triad structure.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained unit of the catalogue.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

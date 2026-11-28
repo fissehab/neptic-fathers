@@ -1,0 +1,134 @@
+{
+  "id": "watchfulness-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Small Beginnings of Sin",
+  "theme": "watchfulness",
+  "day_theme": "stages-of-a-thought",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-47-p0356",
+      "role": "core"
+    },
+    {
+      "id": "mark-law-120",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-005-08",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Ignatius Brianchaninov (1807-1867), a Russian bishop, wrote The Arena as counsel for monks beginning the ascetic life; this chapter treats the close kinship between the virtues and between the vices. St Mark the Monk, a fifth-century ascetic writer, gives short chapters in On the Spiritual Law. St Isaac the Syrian, a seventh-century bishop of Nineveh who returned to the solitary life, writes in his fifth homily that each passion must be fought early and with its own remedy.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-47-p0356": "As one virtue brings its kindred virtue, so a deliberate yielding to one sinful thought leads to further, involuntary falls.",
+      "mark-law-120": "When we have sinned we should look past the deed to the thought that ran ahead of it, for the body only followed the mind.",
+      "isaac-hom-005-08": "A fault must be uprooted while it is still small, for if it is neglected it becomes a master and we its slaves."
+    },
+    "paragraphs": [
+      "St Ignatius begins with a law of the inner life: virtues and sins both come in families. One virtue draws in its kin, and in the same way a deliberate yielding to one sinful thought leads to an involuntary submission to another, and one sin to a fall born of it. St Mark shows where this chain begins. When we have fallen, he says, we should not only blame the act but the thought, for the intellect ran ahead and the body followed close behind. Repentance therefore looks deeper than the deed, to the moment when the mind first consented. St Isaac then turns this into a plain counsel. The fault that seems slight must be plucked up while it is still small and blossoming, before it spreads over the whole field; neglected, it becomes an inhuman master, while the one who fights a passion from the start soon subdues it.",
+      "The Apostle James traces the same growth from within: [[s1]]. What the three Fathers describe is this conception and birth, seen early enough to be stopped. David prays in the Psalm for help against the beginnings he cannot always see, and asks that sin may not rule him: [[s2]]. Dominion is Isaac's image of the shackled slave; blamelessness is the freedom of the one who refused the first consent. We do not keep watch over great sins only, but over the small thought, the slight carelessness, the first step that seems to cost nothing, because these are where the chain of St Ignatius begins and where it is most easily broken."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jas 1:14-15",
+        "tr": "kjv",
+        "quote": "But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 18:13",
+        "tr": "brenton",
+        "quote": "if they do not gain the dominion over me, then shall I be blameless, and I shall be clear from great sin",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which small fault, thought or habit that I have treated as slight should I uproot today, while it is still small?",
+  "coherence": {
+    "agreement": "One sin draws another as one virtue draws another; every sin begins in a thought that ran ahead of the body, so we uproot the fault while it is still small.",
+    "roles": {
+      "core": "St Ignatius gives the core: deliberate submission to one sinful thought leads to an involuntary fall into another, as virtue brings its kin.",
+      "deepening": "St Mark shows the root: after sinning, blame the thought, not only the act, for the body followed the intellect.",
+      "application": "St Isaac applies it: pluck up the transgression while it is small, before it becomes an inhuman master."
+    },
+    "no_distortion": "All three speak of the progression from thought to habit; Mark's 'blame your thought' is examination for repentance, not excuse.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about how sin grows from small beginnings.",
+        "agreement": "Fully consistent.",
+        "progression": "Law of growth, its root in the thought, early remedy.",
+        "voices": "Russian, desert and Syriac voices.",
+        "fit": "Comparable length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: how sin grows from small beginnings.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Sins draw sins, the thought leads the body, pluck it while small.",
+        "voices": "Brianchaninov, Mark the Monk, Isaac.",
+        "fit": "Lengths 68/28/63 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Arena ch. 47, Mark Spiritual Law 120 and Isaac Hom. 5 verified. Jas 1:14-15 and Ps 18:13 LXX verified; reading the 'strangers' who must not gain dominion as the sins that rule a man is a standard patristic reading.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

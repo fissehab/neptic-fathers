@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/_defs.schema.json",
+  "title": "Shared definitions (frozen, DESIGN 4.1)",
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)+$", "maxLength": 40},
+    "day_id": {"type": "string", "maxLength": 40,
+      "pattern": "^(pascha|holyweek-[1-7]|feast-[a-z0-9]+(-[a-z0-9]+)*|[a-z]+(-[a-z]+)*-[0-9]{2})$"},
+    "saint_id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 40},
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+([-_][a-z0-9]+)*$", "maxLength": 60},
+    "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "verdict": {"enum": ["accept", "reject", "pending"]},
+    "score": {"type": ["integer", "null"], "minimum": 1, "maximum": 5},
+    "season": {"enum": ["great-lent", "nineveh", "paschal", "nativity-fast", "apostles-fast"]},
+    "role": {"enum": ["core", "deepening", "application"]},
+    "ref": {
+      "type": "object",
+      "required": ["kind", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"enum": ["text", "homily", "step", "saying", "conference", "chapter", "page", "reflection"]},
+        "volume": {"type": ["integer", "null"]},
+        "part": {"type": ["integer", "null"]},
+        "number": {"type": ["integer", "null"]},
+        "paragraph": {"type": ["integer", "null"]},
+        "abba": {"type": ["string", "null"]},
+        "label": {"type": "string", "minLength": 1}
+      }
+    },
+    "page": {
+      "type": "object",
+      "required": ["printed", "pdf", "scheme"],
+      "additionalProperties": false,
+      "properties": {
+        "printed": {"type": "integer", "minimum": 1},
+        "printed_end": {"type": "integer", "minimum": 1},
+        "pdf": {"type": "integer", "minimum": 1},
+        "scheme": {"enum": ["printed", "pdf-edition", "ccel", "mason"]}
+      }
+    },
+    "audio": {
+      "type": ["object", "null"],
+      "required": ["src", "sha256", "duration"],
+      "additionalProperties": false,
+      "properties": {
+        "src": {"type": "string"},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "duration": {"type": "number", "exclusiveMinimum": 0},
+        "voice": {"type": ["string", "null"]},
+        "cues": {"type": "array", "items": {"type": "object", "required": ["seg", "t"],
+                 "properties": {"seg": {"type": "integer", "minimum": 0}, "t": {"type": "number", "minimum": 0}},
+                 "additionalProperties": false}}
+      }
+    }
+  }
+}

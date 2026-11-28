@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/saint.schema.json",
+  "title": "Saint registry (content/saints.json), frozen (DESIGN 4.4)",
+  "oneOf": [{"type": "array", "items": {"$ref": "#/$defs/saint"}},
+            {"type": "object", "required": ["saints"], "properties": {"saints": {"type": "array", "items": {"$ref": "#/$defs/saint"}}}}],
+  "$defs": {
+    "saint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "name_line", "descriptor", "tradition_bucket", "modern", "feast_core_allowed"],
+      "properties": {
+        "id": {"$ref": "_defs.schema.json#/$defs/saint_id"},
+        "kind": {"enum": ["father", "speaker", "editors", "anonymous"]},
+        "name_line": {"type": "string", "minLength": 1},
+        "descriptor": {"type": "string", "maxLength": 48},
+        "descriptor_short": {"type": "string", "maxLength": 12},
+        "attribution_prefix": {"type": ["string", "null"]},
+        "honorific": {"type": ["string", "null"]},
+        "aliases": {"type": "array", "items": {"type": "string"}},
+        "identity_note": {"type": ["string", "null"]},
+        "possibly_same": {"type": ["string", "null"]},
+        "era": {"type": ["string", "null"]},
+        "tradition_bucket": {"enum": ["egyptian-desert", "syriac", "sinai-palestine", "byzantine-neptic", "russian-athonite", "modern"]},
+        "modern": {"type": "boolean"},
+        "feast_core_allowed": {"type": "boolean"},
+        "life": {"type": ["string", "null"]},
+        "life_review": {"type": ["object", "null"]},
+        "works": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

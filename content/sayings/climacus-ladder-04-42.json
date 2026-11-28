@@ -1,0 +1,95 @@
+{
+  "id": "climacus-ladder-04-42",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 42,
+    "abba": null,
+    "label": "Step 4, 42"
+  },
+  "excerpt": {
+    "text": "To admire the labours of the saints is good; to emulate them wins salvation; but to wish suddenly to imitate their life in every point is unreasonable and impossible.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 19,
+      "printed_end": 19,
+      "pdf": 19,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Admire and emulate the saints, but do not try to copy their whole life at once.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "humility"
+  ],
+  "subthemes": [
+    "discernment"
+  ],
+  "day_themes": [
+    "discernment"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One sentence, fully self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Three degrees in a single balanced counsel.",
+      "reviewer_why": "Three-part gradation complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Guards beginners against zeal without discretion.",
+      "reviewer_why": "Wise counsel against imprudent zeal"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Climacus's recurring teaching on discretion and gradual ascent.",
+      "reviewer_why": "Discretion in imitating the saints recurs through the Ladder"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Crisp threefold aphorism.",
+      "reviewer_why": "Admire / emulate / imitate triad is memorable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The whole paragraph.",
+      "reviewer_why": "Separate numbered saying after the narrative of the prison; context does not alter it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

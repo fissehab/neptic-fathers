@@ -1,0 +1,98 @@
+{
+  "id": "macarius-hom-05-06-b",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 6,
+    "abba": null,
+    "label": "Homily 5, §6"
+  },
+  "excerpt": {
+    "text": "Whether it be a little thing of the world or a great that ties him, the man is kept down by it, and not allowed to rise. Whatever passion a man does not bravely war against, is an object of his affection; and it holds him fast, and weighs him down, and becomes to him a hindrance and a fetter, preventing his mind from going up to God and pleasing Him, and from serving Him only and thereby proving fit for the kingdom and obtaining eternal life.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 46,
+      "printed_end": 46,
+      "pdf": 102,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Any attachment, small or great, that we do not fight becomes a fetter that keeps the mind from rising to God.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "asceticism"
+  ],
+  "subthemes": [
+    "attachment"
+  ],
+  "day_themes": [
+    "renunciation",
+    "single-mindedness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'Him' is the man of the preceding list, but the sentence defines him as anyone tied to the world.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Principle with its consequence.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Exposes small attachments.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Undivided love vs worldly attachment is the theme of Homily 5.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Fetter, weight; 'a little thing ... or a great'.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

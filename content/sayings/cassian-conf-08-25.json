@@ -1,0 +1,99 @@
+{
+  "id": "cassian-conf-08-25",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "serenus",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": 25,
+    "abba": null,
+    "label": "Conference 8, ch. 25 (Abba Serenus)"
+  },
+  "excerpt": {
+    "text": "Wherefore let us pray the Lord that both His fear and His love, which cannot fail, may continue steadfast in us, and make us wise in all things, and ever shield us unharmed, from the darts of the devil. For with these guards it is impossible for anyone to fall into the snares of death.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 272,
+      "printed_end": 272,
+      "pdf": 292,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Pray that the fear and love of God stay steadfast in us, for with these two guards no one falls into the snares of death.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "love"
+  ],
+  "subthemes": [
+    "fear-and-love-of-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "faith-in-battle",
+    "enemy-tactics"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'Wherefore' is a light link; the prayer is complete.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Prayer and its reason.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "A prayer the reader can take up directly.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Serenus' closing exhortation to both conferences.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Fear and love as two guards against the devil's darts.",
+      "reviewer_why": "\"With these guards it is impossible ... to fall into the snares of death\" is quotable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Two whole sentences.",
+      "reviewer_why": "Closing prayer of the Conference; nothing qualifies it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

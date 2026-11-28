@@ -1,0 +1,131 @@
+{
+  "id": "purity-of-heart-04",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Christ portrayed in the soul",
+  "theme": "purity-of-heart",
+  "day_theme": "christ-born-in-us",
+  "sayings": [
+    {
+      "id": "macarius-hom-30-04",
+      "role": "core"
+    },
+    {
+      "id": "nikitas-knowledge-023",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-21-26",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here speak of the soul born of the Spirit. Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and a disciple of St Symeon the New Theologian, wrote On Spiritual Knowledge, Love and the Perfection of Living, found in the fourth volume of the Philokalia. St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the twenty-first, Abba Theonas speaks of the firstfruits Christians offer to God. Firstfruits are the first portion of a harvest, given to God.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-30-04": "As a painter can draw the king only while the king's face is turned towards him, so Christ portrays His heavenly image in those who keep their gaze fixed on Him.",
+      "nikitas-knowledge-023": "Growing ardour of faith and love for God is a sign that Christ is being born within us and is raising the soul towards its dwelling in heaven.",
+      "cassian-conf-21-26": "Those who consecrate their first waking thoughts to God, before any business enters the heart, offer Him daily firstfruits through Christ the High Priest."
+    },
+    "paragraphs": [
+      "St Macarius draws on the work of a portrait painter. While the king keeps his face turned towards the painter, the portrait comes easily and well; when the king turns away, the painter cannot draw. In the same way Christ, the good artist, portrays a heavenly man after His own image in those who believe Him and gaze at Him continually. Our part is to keep looking; the painting is His. Nikitas Stithatos gives a sign by which we may know that this work is under way. When you notice a growing ardour in your inner faith and love for God, he says, you are bringing Christ to birth within you, and it is He who lifts your soul above visible things and prepares a dwelling for it in heaven. Abba Theonas shows where the gaze can begin each day. On waking, before any impulse, memory or business enters the heart, the faithful consecrate their first thoughts to God, offering Him the firstfruits of the day through Christ, as a figure of the daily resurrection.",
+      "St Paul describes the painter's work in his own words: [[s1]]. Theonas' morning offering echoes the Psalmist's: [[s2]]. The first glance of the morning, turned towards Christ, is the first stroke of the portrait. The ardour Nikitas describes is not something we manufacture; it is Christ's own work in the one who keeps looking at Him."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "2 Cor 3:18",
+        "tr": "kjv",
+        "quote": "But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory"
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 5:4",
+        "tr": "brenton",
+        "quote": "In the morning thou shalt hear my voice: in the morning will I wait upon thee"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Tomorrow, before you look at your phone or think about the day's business, what will your first thought towards God be?",
+  "coherence": {
+    "agreement": "Christ paints His heavenly image in those who keep their gaze on Him; growing ardour of faith and love is a sign that He is being born within us, so each morning we offer Him our first thoughts before any business enters the heart.",
+    "roles": {
+      "core": "St Macarius gives the core: as a painter needs the king's face turned toward him, so Christ portrays His image in those who gaze continually at Him.",
+      "deepening": "Nikitas Stithatos deepens it: when faith and love grow ardent, know that you are bringing Christ to birth within yourself.",
+      "application": "Abba Theonas in Cassian applies it: consecrate your first waking thoughts to God, the daily firstfruits offered through Christ."
+    },
+    "no_distortion": "'Birth' in Nikitas is Christ's indwelling by grace, fitting the Nativity Fast.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern Christ formed in the soul.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Image, sign, daily practice.",
+        "voices": "Desert and Byzantine voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Christ's image formed in those who gaze at Him; first thoughts offered to Him are the daily form of that gaze.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Image, sign of Christ's birth in us, a morning practice.",
+        "voices": "Pseudo-Macarius, Nikitas Stithatos, Cassian's Theonas.",
+        "fit": "Cassian opens in lower case; lengths fine."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Macarius Hom. 30.4 (Christ the painter, context: birth from above), Nikitas 23 and Cassian's Theonas (Conf. 21.26, daily firstfruits) agree; the ardour is stated to be Christ's work, not ours. 2 Cor 3:18 and Ps 5:4 (5:3 KJV) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

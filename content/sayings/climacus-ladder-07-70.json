@@ -1,0 +1,98 @@
+{
+  "id": "climacus-ladder-07-70",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": 70,
+    "abba": null,
+    "label": "Step 7, 70"
+  },
+  "excerpt": {
+    "text": "When our soul leaves this world we shall not be blamed for not having worked miracles, or for not having been theologians or contemplatives. But we shall certainly have to give an account to God of why we have not unceasingly mourned.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 43,
+      "printed_end": 43,
+      "pdf": 43,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "God will not ask for miracles or contemplation but for repentant mourning.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "tears-and-mourning",
+    "remembrance-of-death"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "remembrance-of-death"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Fully self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contrast and conclusion.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Recentres the reader on repentance.",
+      "reviewer_why": "Re-orders priorities toward repentance"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Famous closing teaching of Step 7.",
+      "reviewer_why": "Closing summary of Step 7"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Striking contrast of miracles and mourning.",
+      "reviewer_why": "Strong contrast of miracles and mourning"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole paragraph.",
+      "reviewer_why": "Final saying of the step; the epilogue line is excluded correctly"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

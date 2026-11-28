@@ -1,0 +1,105 @@
+{
+  "id": "theophan-sl-32-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 32,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 32"
+  },
+  "excerpt": {
+    "text": "A remedy against the straying of thoughts is mental attention, attention to the fact that the Lord is before us and we are before Him. One must place the entire mind in this thought and not deviate from it. The attention is attached to the Lord by the fear of God and by the desire to please God. From these come warmth of the heart, which draws the attention to the One Lord. Work at stirring the heart, and you will see for yourself how it keeps the thought in check.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 152,
+      "printed_end": 152,
+      "pdf": 154,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The cure for wandering thoughts in prayer is attention to standing before the Lord, held by fear of God and warmed heart.",
+  "senses": {
+    "fear": "fear-of-god",
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "attention",
+    "undistracted-prayer",
+    "warmth-of-heart",
+    "fear-of-god"
+  ],
+  "day_themes": [
+    "attention",
+    "undistracted-prayer",
+    "warmth-of-heart",
+    "attention-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "clear without context",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "one whole counsel",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "directly applicable",
+      "reviewer_why": "Remedy for distraction."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "core theme of the range",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "clear practical remedy",
+      "reviewer_why": "Clear."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful to context",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 32. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,98 @@
+{
+  "id": "evagrios-watchfulness-001",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Extracts from the Texts on Watchfulness, 1"
+  },
+  "excerpt": {
+    "text": "A monk should always act as if he was going to die tomorrow; yet he should treat his body as if it was going to live for many years. The first cuts off the inclination to listlessness, and makes the monk more diligent; the second keeps his body sound and his self control well balanced.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 53,
+      "printed_end": 53,
+      "pdf": 28,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Live as if dying tomorrow to stay diligent, but care for the body as if living long to keep ascetic effort balanced.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "asceticism"
+  ],
+  "subthemes": [
+    "remembrance-of-death",
+    "balance"
+  ],
+  "day_themes": [
+    "remembrance-of-death",
+    "listlessness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete text; no referents outside.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paradox and its explanation together.",
+      "reviewer_why": "Whole text 1"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Balanced practical wisdom.",
+      "reviewer_why": "Remembrance of death with balance"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A famous Evagrian saying (Praktikos 29).",
+      "reviewer_why": "Classic Evagrian counsel"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Striking die-tomorrow/live-long paradox.",
+      "reviewer_why": "Die tomorrow / live many years"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The whole of text 1.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

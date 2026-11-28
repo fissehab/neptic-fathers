@@ -1,0 +1,101 @@
+{
+  "id": "theophan-sl-60-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 60,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 60"
+  },
+  "excerpt": {
+    "text": "Why is the heart troubled? Because the passions gnaw at it. Kill the passions, and it will receive peace. One of the Fathers likens the heart to a pit filled with snakes. These snakes are the passions. When a passion shows itself from the heart, it is like a snake thrusting its head out of the pit. Strike at its head in the name of the Lord, and it will recoil. When another shows itself, strike it, too. Strike down each one.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 256,
+      "printed_end": 256,
+      "pdf": 258,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The passions are snakes in the heart's pit: strike each head in the Lord's name whenever it rises and peace returns.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "cleansing-the-heart",
+    "name-of-the-lord",
+    "inner-peace"
+  ],
+  "day_themes": [
+    "cleansing-the-heart",
+    "name-of-the-lord",
+    "inner-peace",
+    "dispassion"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "self-contained",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "image complete; letter continues the image further",
+      "reviewer_why": "Complete image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "vivid counsel",
+      "reviewer_why": "Strike each passion."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "cleansing heart",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "snake pit image",
+      "reviewer_why": "Snake pit."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful; his own words reporting a patristic image."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 60. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

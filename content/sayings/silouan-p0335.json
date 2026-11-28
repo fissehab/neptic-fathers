@@ -1,0 +1,96 @@
+{
+  "id": "silouan-p0335",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VI 'On the Will of God and on Freedom'"
+  },
+  "excerpt": {
+    "text": "How are you to know if you are living according to the will of God? Here is a sign: if you are distressed over anything, it means that you have not fully surrendered to God's will, although it may seem to you that you are living according to His will.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 335,
+      "printed_end": 335,
+      "pdf": 345,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The sign of living by God's will is freedom from anxiety: if anything distresses us, we have not yet fully surrendered to Him.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "will-of-god",
+    "anxiety"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "rest-in-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Question and answer, self-contained.",
+      "reviewer_why": "Question and answer stand alone."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One test, complete.",
+      "reviewer_why": "Complete sign with its qualification."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A practical examination of conscience.",
+      "reviewer_why": "Searching test for self-examination."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Surrender to God's will has its own chapter.",
+      "reviewer_why": "Surrender to God's will is a main Part II theme."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Simple, striking sign.",
+      "reviewer_why": "Memorable sign: distress shows incomplete surrender."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful; the next sentences expand the same sign.",
+      "reviewer_why": "Context goes on in the same sense."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Excellent; checked on pdf 345. | Reviewer: Excellent; checked on pdf 345.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

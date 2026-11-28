@@ -1,0 +1,132 @@
+{
+  "id": "stillness-06",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Alone with God, at Peace",
+  "theme": "stillness",
+  "day_theme": "inner-peace",
+  "sayings": [
+    {
+      "id": "ward-alonius-001",
+      "role": "core"
+    },
+    {
+      "id": "isaiah-disc-24-01",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-spirit-p0109",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Alonius, a monk of the Egyptian desert in the fourth or fifth century, is remembered for a few short sayings in the Sayings of the Desert Fathers. Abba Isaiah, a monk of Scetis who later lived near Gaza and died around 490, wrote the Ascetic Discourses; Discourse 24 describes tranquillity as the rest that crowns a long journey of struggle. Pope Shenouda III, the 117th Pope of Alexandria, who died in 2012, wrote The Spiritual Man; this passage comes from its chapter on rest and labour.",
+  "meditation": {
+    "meanings": {
+      "ward-alonius-001": "Peace comes only to the one who says in his heart that in the world there is only himself and God.",
+      "isaiah-disc-24-01": "Tranquillity dwells in God and lacks nothing, and whoever still fears a passion or holds an accusation against another is far from it.",
+      "shenouda-spirit-p0109": "The spiritual man places God between himself and his problems, thinking of God rather than of the problem, and so has peace."
+    },
+    "paragraphs": [
+      "Abba Alonius gives the root of peace in one sentence: unless a man says in his heart, in the world there is only myself and God, he will not gain peace. The rest of creation is not denied; it is no longer allowed to stand between the soul and its Lord. Abba Isaiah describes the peace that follows. Tranquillity lacks nothing, for it dwells in God and God in it. Then he names two signs that we are still far from it: fear of some passion, and a heartfelt accusation against another. In the same discourse he calls tranquillity the rest at the end of a long road, warning that many think they have reached it while the passions still live in them. Pope Shenouda brings this to the trials of every day. The spiritual man places God between himself and his problems; he thinks not about the problem but about God, saying, the Lord exists, and his faith gives him peace of heart.",
+      "The Psalmist shows what it means to stand alone before God: [[s1]]. To set the Lord always before one's face is what Alonius means by saying there is only God and myself, and it brings the same steadiness. Christ gives His disciples this peace on the night before His Passion: [[s2]]. His peace is not the calm of easy circumstances but His own gift, given in the face of the Cross. Today, when a problem fills the mind, we can turn our attention from it to the One who stands between us and it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 15:8",
+        "tr": "brenton",
+        "quote": "I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "John 14:27",
+        "tr": "kjv",
+        "quote": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which problem fills my mind today, and can I set God between myself and it in a short prayer?",
+  "coherence": {
+    "agreement": "A man gains peace only when he says in his heart, 'In the world there is only myself and God'; true tranquillity dwells in God and is far from anyone who fears a passion or holds a grievance, so in every trouble we put God between ourselves and the problem.",
+    "roles": {
+      "core": "Abba Alonius gives the core: if a man does not say in his heart that in the world there is only himself and God, he will not gain peace.",
+      "deepening": "Abba Isaiah deepens it: tranquillity dwells in God and lacks nothing; whoever fears a passion or accuses another in his heart is a stranger to it.",
+      "application": "Pope Shenouda applies it: the spiritual man places God between himself and the problems and thinks of God rather than the problem."
+    },
+    "no_distortion": "'World' in Alonius is creation set aside in the heart (world-creation), not the passions.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern inner peace in God.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, conditions, practice.",
+        "voices": "Desert and modern Coptic voices: two buckets.",
+        "fit": "Alonius is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: inner peace in God.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Alone with God, what tranquillity excludes, put God between you and the problem.",
+        "voices": "Alonius, Isaiah of Scetis, Shenouda III.",
+        "fit": "Lengths 26/78/76 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Alonius 1, Isaiah Disc. 24 (tranquillity as the rest beyond the journey; the 'ignorant think they have arrived') and Shenouda (The Spiritual Man, rest and labour) verified. Ps 15:8 LXX and John 14:27 verified. Ps 15:8 also appears on watchfulness-04 (and on prayer-09, outside this batch); here it is the strongest of the uses, tied directly to Alonius's 'only myself and God', so this day should keep it (see recommendation for watchfulness-04 in B_returns.json).",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

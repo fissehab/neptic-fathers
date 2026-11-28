@@ -1,0 +1,132 @@
+{
+  "id": "feast-macarius-alexandria",
+  "status": "published",
+  "kind": "feast",
+  "title": "Judge No One Else",
+  "theme": "humility",
+  "day_theme": "not-judging",
+  "sayings": [
+    {
+      "id": "ward-macarius-alex-002",
+      "role": "core"
+    },
+    {
+      "id": "ward-poemen-027",
+      "role": "deepening"
+    },
+    {
+      "id": "brianchaninov-arena-36-p0264",
+      "role": "application"
+    }
+  ],
+  "feast_for": "macarius-alexandria",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Macarius of Alexandria (†c. 393), priest of the monastic settlement of Kellia, was famed for his austerity; this saying from the Sayings of the Desert Fathers records his visit to St Pachomius, founder of the communal monasteries of Tabennisi. Abba Poemen, the fifth-century elder of Scetis most often quoted in the Sayings, speaks of true silence. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, writes in The Arena, his guide for those beginning the monastic life, on zeal toward one's neighbour.",
+  "meditation": {
+    "meanings": {
+      "ward-macarius-alex-002": "Those placed in our care are to be corrected and judged with justice, but no one else is ours to judge.",
+      "ward-poemen-027": "One who is outwardly silent but condemns others in his heart is babbling without ceasing, while one who speaks only what profits is truly silent.",
+      "brianchaninov-arena-36-p0264": "True zeal for the Church is keeping the Gospel commandments toward our neighbour, not convicting, teaching or condemning him."
+    },
+    "paragraphs": [
+      "St Macarius answers St Pachomius, who as abbot had to deal with brothers who would not keep the rule. Correct and judge justly those subject to you, he says, but judge no one else. A superior's duty of correction is real, and it has limits; beyond them lie all the others whom God alone judges. Abba Poemen takes the question within. A man may keep his lips shut while his heart condemns others without pause, and that inner condemnation is ceaseless babbling; another may talk from morning till night and remain truly silent, because he says nothing unprofitable. St Ignatius brings this to the zealous believer. Love for the Orthodox Church is shown by keeping the commandments of the Gospel toward one's neighbour; to make oneself his corrector, teacher and judge is not faith but a foolish zeal born of self-opinion and pride.",
+      "St Paul asks the question to which St Macarius gives the answer: [[s1]]. Each servant stands before his own Master, and God is able to hold him up. The Apostle also shows what we owe a neighbour in place of judgment: [[s2]]. The same mouth that would condemn is given to bless, and the same heart that would babble in silent judgment is given to pray. On the feast of St Macarius of Alexandria, the question concerns the judgments we pass in silence."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Rom 14:4",
+        "tr": "kjv",
+        "quote": "Who art thou that judgest another man's servant? to his own master he standeth or falleth",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 13:10",
+        "tr": "kjv",
+        "quote": "Love worketh no ill to his neighbour: therefore love is the fulfilling of the law",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whom have I been judging silently in my heart, and how can I keep a commandment of love toward that person today?",
+  "coherence": {
+    "agreement": "Judgment belongs only where God has given responsibility; beyond it, even silent condemnation in the heart is idle babbling, and true zeal is keeping the commandments toward a neighbour rather than convicting him.",
+    "roles": {
+      "core": "St Macarius of Alexandria gives the rule: correct justly those in your care, but judge no one else.",
+      "deepening": "St Poemen shows that judging is first an inner act: a silent man whose heart condemns is babbling ceaselessly.",
+      "application": "St Ignatius applies it: do not dare to convict, teach or condemn your neighbour; that is foolish zeal and pride."
+    },
+    "no_distortion": "'Judge' in Poemen and Ignatius is condemning (judging-condemning); Macarius' 'correct and judge justly' is a superior's pastoral duty, which the set keeps distinct from condemning others.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three draw the line against condemning others.",
+        "agreement": "Macarius allows pastoral correction, Ignatius forbids self-appointed correction: they agree, and the no-distortion note keeps them apart.",
+        "progression": "Rule, inner root, concrete warning; the step from Poemen to Ignatius is direct.",
+        "voices": "Two desert voices and one Russian: two buckets.",
+        "fit": "Comparable length; Ignatius is more emphatic."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Not judging, with Macarius's saying drawing the boundary (correct those in your care, judge no one else).",
+        "agreement": "Macarius allows a superior's correction, Ignatius forbids correcting one's neighbour; consistent, because the neighbour is not in one's care. The no-distortion note must keep the two senses of 'judge' apart.",
+        "progression": "Rule, then the inner root (condemning in the heart), then a concrete warning.",
+        "voices": "Three different Fathers (macarius-alexandria, poemen, ignatius-brianchaninov); 2 era buckets (egyptian-desert, russian-athonite).",
+        "fit": "Ignatius is more emphatic."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Macarius of Alexandria 2, Poemen 27 and Arena ch. 36 read in context. Life facts (priest of the Cells, austerity, visit to Pachomius, †c. 393) agree with Ward's headnote and saints.json. Rom 14:4 and 13:10 verified. The set keeps a superior's duty to correct apart from condemnation, as Macarius's 1 Cor 5:12-13 requires.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

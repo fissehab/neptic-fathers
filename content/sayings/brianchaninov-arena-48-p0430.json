@@ -1,0 +1,99 @@
+{
+  "id": "brianchaninov-arena-48-p0430",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 48,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, rule 48"
+  },
+  "excerpt": {
+    "text": "Everything depends on habit. If we are slack, we shall get into a bad habit that will rule over us like a cruel master over his slaves. If we force ourselves, we shall acquire a good habit that will act in us like a beneficial natural property. Choose what is good for you, and practice it; habit will make what is good pleasant.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 430,
+      "printed_end": 430,
+      "pdf": 430,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Everything depends on habit: slackness forges a cruel master, while forcing oneself builds a good habit that makes the good pleasant.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "habit",
+    "self-compulsion",
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "habit",
+    "self-compulsion",
+    "courage-and-perseverance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole",
+      "reviewer_why": "Complete maxim."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Universal",
+      "reviewer_why": "Practical."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Key principle of Part II",
+      "reviewer_why": "His rules stress habit."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Habit as cruel master or natural property",
+      "reviewer_why": "'Habit will make what is good pleasant'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Faithful",
+      "reviewer_why": "Applied in context to staying in the monastery, but stated generally."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Part II rule 48 (PDF 430, his own rules); complete general maxim.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

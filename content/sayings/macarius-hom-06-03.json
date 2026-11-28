@@ -1,0 +1,98 @@
+{
+  "id": "macarius-hom-06-03",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": 3,
+    "abba": null,
+    "label": "Homily 6, §3"
+  },
+  "excerpt": {
+    "text": "The true foundation of prayer is this, to concentrate attention, and to pray in great quietness and peace, so as to give no offence to those outside. Such a man, if he receives the grace of God upon his prayer, and continues to the last in his quietness, will edify other people more.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 57,
+      "printed_end": 57,
+      "pdf": 113,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is founded on gathered attention and quiet peace, not on outward show, and such prayer edifies others.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "stillness"
+  ],
+  "subthemes": [
+    "quiet-prayer"
+  ],
+  "day_themes": [
+    "attention-in-prayer",
+    "hesychia",
+    "pure-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Defines its subject in the first clause.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Definition and its fruit.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Plain counsel for daily prayer.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The thesis of Homily 6 on quiet prayer.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'The true foundation of prayer is this.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

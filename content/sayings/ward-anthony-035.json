@@ -1,0 +1,97 @@
+{
+  "id": "ward-anthony-035",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 35,
+    "paragraph": null,
+    "abba": "anthony",
+    "label": "Abba Anthony 35"
+  },
+  "excerpt": {
+    "text": "Abba Anthony said, 'Whoever hammers a lump of iron, first decides what he is going to make of it, a scythe, a sword, or an axe. Even so we ought to make up our minds what kind of virtue we want to forge or we labour in vain.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 8,
+      "printed_end": 8,
+      "pdf": 42,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "As a smith decides first what he will forge, so we must decide which virtue we are labouring to acquire.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "single-mindedness",
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "single-mindedness",
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete image and application.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and lesson both included.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical counsel on purposeful ascetic effort.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Typical of Antony's practical teaching.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Vivid smithy image.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "No context needed.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

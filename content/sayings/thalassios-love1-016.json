@@ -1,0 +1,96 @@
+{
+  "id": "thalassios-love1-016",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Love, Self-control and Life in accordance with the Intellect, 1.16"
+  },
+  "excerpt": {
+    "text": "Perfume is not to be found in mud, nor the fragrance of love in the soul of a rancorous man.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 308,
+      "printed_end": 308,
+      "pdf": 539,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Love cannot live in a heart that holds grudges, as perfume cannot be found in mud.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "rancor-excludes-love"
+  ],
+  "day_themes": [
+    "remembrance-of-wrongs",
+    "forgiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One image, one teaching.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A sharp check on resentment.",
+      "reviewer_why": "Rancour"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Love and rancor are a constant pairing in Thalassios.",
+      "reviewer_why": "Thalassios on love"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Perfume and mud.",
+      "reviewer_why": "Perfume in mud"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,100 @@
+{
+  "id": "macarius-hom-04-17",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 17,
+    "abba": null,
+    "label": "Homily 4, §17"
+  },
+  "excerpt": {
+    "text": "Only let us be on the watch, making sure of a good intention, and let us be converted straight and fair, seeking help from Him, and He is ready to save us. He is looking for our will to turn to Him with a fervent impulse, to the best of our power, and for faith and zeal that springs from a good purpose; the whole success of the endeavour is His own work in us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 30,
+      "printed_end": 30,
+      "pdf": 86,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "God asks of us only a fervent turning of the will and good purpose; the whole success is his work in us.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "grace-and-effort",
+    "conversion"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "grace-and-effort",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Him' is plainly God; 'Only let us' reads as an exhortation.",
+      "reviewer_why": "\"Only\" looks back to God's longsuffering, but the counsel is whole"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Our part and God's part both stated.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Encourages conversion without fear of our weakness.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The balance of will and grace is the Homilies' central theme.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'The whole success of the endeavour is His own work in us.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

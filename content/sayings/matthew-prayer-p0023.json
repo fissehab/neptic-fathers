@@ -1,0 +1,95 @@
+{
+  "id": "matthew-prayer-p0023",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 1: A Definition of Prayer and Its Efficacy"
+  },
+  "excerpt": {
+    "text": "Prayer is the only bond that links us to God. It stands before our hearts as the eternal life, which is our hope. Prayer is the condition in which we discover our own divine image, on which the stamp of the Holy Trinity is impressed. When we lose prayer, we actually lose the glory of our image, and we no longer resemble God in any way.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 23,
+      "printed_end": 24,
+      "pdf": 21,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is where we find the divine image in ourselves; when we lose prayer we lose that likeness to God.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "unceasing-prayer",
+    "remembrance-of-god"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names its own subject; needs no context.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One teaching: prayer as the bond and the place of the image.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Draws the reader to prayer as a matter of being, not habit.",
+      "reviewer_why": "Lifts up prayer as our bond with God"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The opening thesis of the book: we were created for prayer.",
+      "reviewer_why": "Definition of prayer, central"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Clear contrast: to keep prayer is to keep the image, to lose it is to lose the likeness.",
+      "reviewer_why": "'Only bond', 'stamp of the Holy Trinity'"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole sentences; the cut drops only a lead-in clause.",
+      "reviewer_why": "Context continues the same thought. OCR checked against page image (pdf 21-22)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Matthew's founding claim that prayer is the bond in which man finds God's image; 0% quotation, all his own words.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": "silouan-p0468",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XIX 'Reminiscences and Conversations'"
+  },
+  "excerpt": {
+    "text": "Both soul and mind can acquire habits, and a man will act according to the habits he has formed. If he makes sin a habit, he will constantly be drawn towards sin, and in this, devils will further him; but if he acquires good habits, God will help him by His grace. If, then, you make it your custom to pray continually, to love your neighbour and to weep in prayer for the whole world, you will find your soul drawn to prayer, to tears and love.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 468,
+      "printed_end": 468,
+      "pdf": 478,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Soul and mind form habits; make prayer, love of neighbour and tears for the world your custom, and your soul will be drawn to them.",
+  "senses": {
+    "tears": "tears-compunction",
+    "world": "world-creation"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "prayer"
+  ],
+  "subthemes": [
+    "habit"
+  ],
+  "day_themes": [
+    "good-habits",
+    "joyful-sorrow"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Starts with a general claim; it drops only the 'sixty years' frame."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Principle and application.",
+      "reviewer_why": "Gives the principle and the application."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Very practical.",
+      "reviewer_why": "Very practical."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Habit is a recurring theme in his counsels.",
+      "reviewer_why": "Habits of prayer, love and tears."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear counsel.",
+      "reviewer_why": "Clear practical rule."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Unchanged.",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image. | Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

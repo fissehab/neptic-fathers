@@ -1,0 +1,25 @@
+{
+  "_note": "The senses of the ambiguous terms (DESIGN 3.3), used by the lints until content/themes.json carries its own 'senses' lists (which then take precedence). Each sense has a canonical id and the shorter forms curators may write; the day lint compares canonical ids. The 'hell' senses hades-judgment, place-of-death and eternal-torment were added at the curators' request.",
+  "terms": {
+    "fear": {"fear-of-god": ["of-god"], "fear-passion": ["passion"]},
+    "tears": {"tears-compunction": ["compunction"], "tears-self-pity": ["self-pity"]},
+    "anger": {"anger-righteous": ["righteous"], "anger-passion": ["passion"]},
+    "flight": {"flight-from-people": ["from-people"], "flight-from-temptation": ["from-temptation"]},
+    "watch": {"watch-nepsis": ["nepsis"], "watch-eschatological": ["eschatological"]},
+    "silence": {"silence-virtue": ["virtue"], "silence-sullen": ["sullen"]},
+    "hell": {"hell-silouan": ["silouan-mind-in-hell", "keep-mind-in-hell"], "hell-despair": ["despair"],
+             "hades-judgment": ["hell-hades-judgment"], "place-of-death": ["hell-place-of-death"],
+             "eternal-torment": ["hell-eternal-torment"]},
+    "hatred": {"hatred-of-own-will": ["of-own-will"], "hatred-of-neighbour": ["of-neighbour", "of-a-neighbour"],
+               "hatred-of-sin": ["of-sin"]},
+    "self-love": {"philautia": ["self-love-philautia"], "self-love-proper-care": ["proper-care"]},
+    "world": {"world-creation": ["creation"], "world-passions": ["passions", "the-passions"]},
+    "body": {"body-adversary": ["adversary"], "body-temple": ["temple"]},
+    "knowledge": {"knowledge-gnosis": ["gnosis"], "knowledge-learning": ["learning"]},
+    "desire": {"desire-divine-eros": ["divine-eros"], "desire-lust": ["lust"]},
+    "judging": {"judging-discernment": ["discernment"], "judging-condemning": ["condemning"],
+                "judging-last-judgment": ["last-judgment"]},
+    "obedience": {"obedience-to-elder": ["elder", "to-elder", "to-an-elder"], "obedience-to-thoughts": ["to-thoughts"],
+                  "obedience-to-god": ["to-god"]}
+  }
+}

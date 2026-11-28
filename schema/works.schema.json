@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/works.schema.json",
+  "title": "Works registry (content/works.json), frozen (DESIGN 4.1)",
+  "description": "One entry per citable work. `book` is the tools/books.toml key the excerpts are verified against; `id_pattern` is the regex every saying ID of that work must match (the build rejects any other). Philokalia sub-works (e.g. hesychios-watchfulness) are added by curation with book 'philokalia'.",
+  "type": "object",
+  "required": ["works"],
+  "properties": {
+    "_note": {"type": "string"},
+    "works": {"type": "array", "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "book", "title", "translation", "status", "scheme", "id_pattern", "modern", "own_words_rule"],
+      "properties": {
+        "id": {"$ref": "_defs.schema.json#/$defs/slug"},
+        "book": {"type": "string"},
+        "title": {"type": "string"},
+        "short_title": {"type": "string"},
+        "author": {"type": ["string", "null"], "description": "canonical saint id of the author, when one author"},
+        "translation": {"$ref": "_defs.schema.json#/$defs/slug"},
+        "status": {"enum": ["copyrighted", "public-domain"]},
+        "scheme": {"enum": ["printed", "pdf-edition", "ccel", "mason"]},
+        "id_pattern": {"type": "string"},
+        "id_example": {"type": "string"},
+        "modern": {"type": "boolean", "description": "20th-century author (Shenouda III, Matthew the Poor, Silouan)"},
+        "own_words_rule": {"type": "boolean", "description": "the 70% own-words rule applies (modern books, The Arena, Unseen Warfare)"},
+        "catholic_terms_lint": {"type": "boolean"},
+        "feast_eligible": {"type": "boolean"},
+        "secondary": {"type": "boolean", "description": "quotations of other Fathers in this work are never main sayings"},
+        "citation": {"type": "string", "description": "how the page is shown, e.g. 'ch. {chapter} · p. {page} of this edition'"},
+        "note": {"type": "string"}
+      }
+    }}
+  }
+}

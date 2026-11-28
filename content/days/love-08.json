@@ -1,0 +1,133 @@
+{
+  "id": "love-08",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Peace with God and with All",
+  "theme": "love",
+  "day_theme": "peace",
+  "sayings": [
+    {
+      "id": "peter-discourses-p0260",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0318",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-or-015",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Peter of Damaskos, a Byzantine monk probably of the twelfth century, devotes one of the Twenty-Four Discourses in the Philokalia to peace, which he treats as a fruit of the Lord's gift to His disciples. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, wrote the pages on peace from which this passage comes; they were gathered by his disciple Archimandrite Sophrony. Abba Or, a fourth-century Egyptian monk praised for his humility and simplicity, gives a counsel recorded near the end of the alphabetical Sayings of the Desert Fathers.",
+  "meditation": {
+    "meanings": {
+      "peter-discourses-p0260": "The soul is at peace with God when it is at peace with itself and has been conformed to God, and when it is at peace with all people, even if it suffers terrible things at their hands.",
+      "silouan-p0318": "There is no peace of soul without love for all, so the Lord commanded us to love our enemies, for only then does peace dwell in us day and night.",
+      "ward-or-015": "If we have spoken evil of a brother and feel remorse, we should kneel before him, confess it and promise not to spread it further, for slander is death to the soul."
+    },
+    "paragraphs": [
+      "St Peter of Damaskos joins peace with God and peace with others so closely that one cannot be had without the other. The soul is at peace with God when it is at peace with itself and has become wholly conformed to Him, and when it is at peace with all people, even if it suffers terrible things at their hands. St Silouan, from long experience, explains why this is so. Peace in the soul is impossible unless we beg the Lord with all our hearts for love towards all. The Lord knew that without love for our enemies we would have no peace, and so He gave the commandment to love them; without it we are only now and then at ease, but with it peace dwells in us day and night. Abba Or shows the humble act by which broken peace is restored. If we have spoken evil of a brother and are pierced with remorse, we go and kneel before him, admit it, and promise not to spread the slander further, for detraction is death to the soul.",
+      "The psalmist describes the same way: [[s1]]. Peace is not waited for but pursued, and Abba Or's kneeling brother is pursuing it with his whole body. The Apostle adds a word of realism: [[s2]]. We cannot command the hearts of others, but we can leave nothing undone on our side, as St Peter teaches when he speaks of peace kept even with those who wrong us. In this season when the Church awaits the coming of the Prince of Peace, we can ask for the love that makes peace possible and take one step to restore it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 33:14",
+        "tr": "brenton",
+        "quote": "Turn away from evil, and do good; seek peace, and pursue it",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 12:18",
+        "tr": "kjv",
+        "quote": "If it be possible, as much as lieth in you, live peaceably with all men",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Have I spoken against anyone recently, and how can I go to that person and restore peace today?",
+  "coherence": {
+    "agreement": "The soul is at peace with God when it is at peace with all men, even those who wrong it; there is no peace without love for enemies, so when we have wronged a brother we kneel before him at once and repair it.",
+    "roles": {
+      "core": "St Peter of Damaskos gives the core: the soul is at peace with God when at peace with all men, even if it suffers terrible things at their hands.",
+      "deepening": "St Silouan deepens it: unless we love our enemies we shall only now and then be easy; if we love them, peace dwells in us day and night.",
+      "application": "Abba Or applies it: if you have spoken evil of your brother, go and kneel before him and promise not to spread it further."
+    },
+    "no_distortion": "'Peace' is peace with God and neighbour in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about peace through love.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, its condition, practice of reconciliation.",
+        "voices": "Byzantine, modern Athonite and desert voices.",
+        "fit": "Silouan is longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about peace with God through peace with people.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Peace with all, then love of enemies as the condition, then a concrete act of reconciliation.",
+        "voices": "Three different Fathers (peter-damaskos, silouan, or); 3 era buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Peter of Damaskos Disc. XXI (peace with God and with all, even when suffering at their hands), Silouan 'On Peace' (no peace without love for enemies) and Or 15 agree. 'Wholly deiform' is rendered 'wholly conformed to Him', acceptable. Ps 33:14 (34:14 KJV) and Rom 12:18 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

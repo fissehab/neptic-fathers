@@ -1,0 +1,99 @@
+{
+  "id": "maximos-love4-080",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 80,
+    "paragraph": null,
+    "abba": null,
+    "label": "Four Hundred Texts on Love, 4.80"
+  },
+  "excerpt": {
+    "text": "Bridle your soul's incensive power with love, quench its desire with self-control, give wings to its intelligence with prayer, and the light of your intellect will never be darkened.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 110,
+      "printed_end": 110,
+      "pdf": 341,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Love tames anger, self-control quenches desire, prayer lifts the mind: then the inner light stays bright.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "prayer"
+  ],
+  "subthemes": [
+    "three-powers-healed"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "dispassion"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Three counsels and the result.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A compact rule of life.",
+      "reviewer_why": "Three powers healed"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "His summary of the healing of the soul's three powers.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Bridle, quench, give wings.",
+      "reviewer_why": "Bridle, quench, give wings"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

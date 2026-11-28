@@ -1,0 +1,144 @@
+{
+  "id": "holyweek-4",
+  "status": "published",
+  "kind": "holy-week",
+  "title": "Peter's Tears, Not Judas' Despair",
+  "theme": "repentance",
+  "day_theme": "hope-against-despair",
+  "sayings": [
+    {
+      "id": "karpathos-monks-085",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0249",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-025-08",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": 4,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John of Karpathos, an ascetic writer probably of the seventh century, wrote one hundred texts to encourage monks in India who had written to him; they are in the first volume of the Philokalia. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life, in his chapter on spiritual languor, of the dark seasons of prayer. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, warns against despair in his Ascetical Homilies.",
+  "meditation": {
+    "meanings": {
+      "karpathos-monks-085": "To lose hope is worse than to sin: Judas despaired and hanged himself, while Peter, after a terrible fall, rose and wept bitter tears.",
+      "matthew-prayer-p0249": "In the trial of spiritual darkness, trust, faith and love may vanish from sight, but they are preserved in the depths of the soul and will spring up again.",
+      "isaac-hom-025-08": "Beware of despair, for we serve not a tyrant but a kind Lord who has given us everything."
+    },
+    "paragraphs": [
+      "On this Wednesday the Church remembers the betrayal agreed by Judas, and St John of Karpathos sets him beside St Peter. Losing hope, he says, is more serious than sinning. Judas, inexperienced in spiritual warfare, was overwhelmed by despair and went and hanged himself; Peter, though brought down by a terrible fall, was not broken, but leapt up and wept bitter tears from a contrite and humbled heart. Fr Matthew the Poor speaks to those who feel their faith has faded in a time of darkness. Trust may fade from view but is never lost, faith may halt but does not end, and love may sink out of sight yet be kept in the depths of the soul, to spring up when the trial is over. St Isaac gives the reason despair has no ground: we do not serve a tyrant but a kind Lord who, taking nothing from us, has given us everything.",
+      "The Gospel tells the end of Peter's denial in one line: [[s1]]. His tears were not despair but the beginning of his return, and after the Resurrection the Lord restored him, asking three times for his love [[s3]]. The Psalmist gives the ground of that hope: [[s2]]. The Fathers do not make light of Judas' betrayal, yet they see that it was despair that closed the door against mercy. In these days of the Passion, the question is about the moment after a fall."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Matt 26:75",
+        "tr": "kjv",
+        "quote": "And he went out, and wept bitterly",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 129:7",
+        "tr": "brenton",
+        "quote": "Let Israel hope in the Lord: for with the Lord is mercy, and with him is plenteous redemption",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
+        "ref": "John 21:17",
+        "tr": "kjv",
+        "quote": null,
+        "allusion_keywords": [
+          "lovest thou me",
+          "Feed my sheep"
+        ]
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I fall today, will I turn back to God with tears and hope instead of hiding in discouragement?",
+  "coherence": {
+    "agreement": "Judas fell by despair, Peter rose by tears; in the dark trial trust and love may sink from sight but are never lost, so no one despairs, for we serve a kind Lord.",
+    "roles": {
+      "core": "St John of Karpathos gives the core: losing hope is worse than sin; Judas despaired, Peter wept and rose.",
+      "deepening": "Fr Matthew deepens it: trust may fade from view but is never lost; faith may halt but never ends, and love rises again at the end of the trial.",
+      "application": "St Isaac applies it: beware of despair, for you do not serve a tyrant but a kind Lord."
+    },
+    "no_distortion": "'Despair' in all three is loss of hope in God's mercy; Matthew's 'trial' is spiritual darkness, not sin.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about Judas' despair against Peter's hope.",
+        "agreement": "They agree without strain.",
+        "progression": "Contrast of Judas and Peter, the hidden endurance of faith, encouragement to hope.",
+        "voices": "Byzantine, modern Coptic and Syriac voices.",
+        "fit": "Similar tone; Isaac's line closes briefly."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about hope against despair.",
+        "agreement": "Consistent; Matthew's 'trust may fade but is never lost' fits Peter's recovery.",
+        "progression": "Judas and Peter, then hope hidden in trial, then 'you serve a kind Lord'.",
+        "voices": "Three different Fathers (john-karpathos, matthew-poor, isaac-syrian); 3 era buckets (byzantine-neptic, modern, syriac).",
+        "fit": "Isaac is short."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. John of Karpathos 85, Matthew the Poor ch. 15 (his own text, before the 'Sayings of the Fathers' section) and Isaac Hom. 25 read in context. Holy Wednesday's remembrance of Judas's betrayal is correct for both the Byzantine and the Coptic use. Matt 26:75, Ps 129:7 and John 21:17 (allusion) verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

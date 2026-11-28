@@ -1,0 +1,139 @@
+{
+  "id": "prayer-06",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The warmth of the Jesus Prayer",
+  "theme": "prayer",
+  "day_theme": "jesus-prayer",
+  "sayings": [
+    {
+      "id": "gregorys-prayer-007",
+      "role": "core"
+    },
+    {
+      "id": "brianchaninov-arena-23-p0176",
+      "role": "deepening"
+    },
+    {
+      "id": "hesychios-watchfulness-098",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Gregory of Sinai (died 1346) was a monk of Sinai who taught stillness and prayer on Mount Athos and in the Balkans; his short chapters On Prayer are in the fourth volume of the Philokalia. St Ignatius Brianchaninov (1807–1867), a Russian bishop and ascetic writer, gave guidance to monks in The Arena; this passage comes from his chapter on the Jesus Prayer. St Hesychios the Priest, associated with Sinai and probably of the eighth or ninth century, wrote On Watchfulness and Holiness, also in the Philokalia. By thoughts these Fathers mean the suggestions that rise in the mind and draw it towards sin.",
+  "meditation": {
+    "meanings": {
+      "gregorys-prayer-007": "Authentic prayer is the warmth of the Jesus Prayer kindled by Christ, which burns up the passions and wells up in the heart like a spring from the Holy Spirit.",
+      "brianchaninov-arena-23-p0176": "The Jesus Prayer gathers the mind into the single thought of the sinner's forgiveness by Jesus, and its power comes from His holy name.",
+      "hesychios-watchfulness-098": "When evil thoughts crowd in, we should call on the Lord Jesus Christ in their midst, and they scatter like smoke."
+    },
+    "paragraphs": [
+      "St Gregory of Sinai describes what true prayer is when it is given: a warmth that Jesus Himself kindles in the heart, consuming the passions like thorns and filling the soul with joy. It does not come from outside, he says, but wells up from within like a spring, from the life-giving Spirit. St Ignatius explains where its strength lies. Psalmody clothes prayer in many thoughts, and the mind is drawn this way and that; the Jesus Prayer holds the mind to one thought, the sinner's forgiveness by Jesus. Outwardly it is the driest of works, yet it proves the most fruitful, because its power is the holy name of the Lord. St Hesychios gives the practical use of that name. When evil thoughts fill us, we throw the invocation of Christ into their midst, and experience shows them dispersed like smoke in the air. The fire Gregory speaks of and the plain repetition St Ignatius describes are one prayer, seen from within and from without.",
+      "St Gregory himself recalls the Lord's word about bringing fire to the earth [[s3]]. After the Resurrection two disciples walked with a stranger to Emmaus, and when they knew Him they said [[s1]]. St Paul, quoting the prophet Joel, gives the promise on which St Ignatius rests the whole prayer: [[s2]]. The warmth is Christ's gift; the calling on His name is ours to offer."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 24:32",
+        "tr": "kjv",
+        "quote": "Did not our heart burn within us, while he talked with us by the way"
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 10:13",
+        "tr": "kjv",
+        "quote": "For whosoever shall call upon the name of the Lord shall be saved"
+      },
+      {
+        "id": "s3",
+        "ref": "Lk 12:49",
+        "tr": "kjv",
+        "quote": null,
+        "allusion_keywords": [
+          "fire",
+          "earth"
+        ]
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When a troubling or unclean thought comes today, will you answer it at once by calling on the name of Jesus?",
+  "coherence": {
+    "agreement": "Authentic prayer is the warmth of the Jesus Prayer welling up from the Spirit; it gathers the mind into the one thought of the sinner's forgiveness, and its name scatters evil thoughts like smoke.",
+    "roles": {
+      "core": "St Gregory of Sinai gives the core: authentic prayer is the warmth of the Jesus Prayer, which consumes the passions like thorns.",
+      "deepening": "St Ignatius explains its power: it concentrates the mind on one thought, forgiveness by Jesus, and draws its strength from His holy name.",
+      "application": "St Hesychios applies it: when evil thoughts crowd in, throw the name of Jesus into their midst and they scatter."
+    },
+    "no_distortion": "'Warmth' in Gregory is the Spirit's grace in the heart, not emotion; 'thoughts' in Hesychios are evil suggestions.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern the Jesus Prayer and its power.",
+        "agreement": "Consistent; Ignatius' 'dry outwardly but fruitful' balances Gregory's warmth.",
+        "progression": "The gift, why it works, use in battle.",
+        "voices": "Byzantine, Russian and Sinai voices.",
+        "fit": "Ignatius is longer and more explanatory."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about the Jesus Prayer: its warmth, its single thought, its use against thoughts.",
+        "agreement": "Arena's 'outwardly dry' describes the method, not the experience, so it does not clash with Gregory's warmth.",
+        "progression": "Fruit of the prayer, why it is powerful (the Name), how to use it against evil thoughts.",
+        "voices": "Gregory of Sinai and Hesychios (both Philokalia, at the limit of two) with Brianchaninov: three Fathers, two to three eras.",
+        "fit": "Comparable length and register."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Sound set; Arena and Unseen Warfare are not on the same day. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Gregory of Sinai's warmth 'from the life-quickening Spirit', Brianchaninov's single thought of the sinner's forgiveness (outwardly dry, inwardly fruitful) and Hesychios 98 agree without distortion. Lk 12:49 is Gregory's own allusion; Rom 10:13 is cited by Ignatius immediately after the excerpt (Joel/Paul), so the link is sound; Lk 24:32 apt. Dates accurate.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "silouan-p0306",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. III 'On Humility'"
+  },
+  "excerpt": {
+    "text": "The soul of the humble man is like the sea. Throw a stone into the sea — for a moment it will ruffle the surface, and then sink to the bottom. Thus do afflictions disappear down in the heart of the humble man because the strength of the Lord is with him.",
+    "ocr": true,
+    "ocr_corrections": [
+      {
+        "source": "1t",
+        "excerpt": "it",
+        "pdf_page": 316,
+        "checked": "curator D2, page image work/page_images/silouan-p0316.png, 2026-11-28"
+      }
+    ],
+    "page": {
+      "printed": 306,
+      "printed_end": 306,
+      "pdf": 316,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The humble soul is like the sea: afflictions ruffle her surface for a moment and then sink, because the Lord's strength is with her.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "affliction",
+    "peace"
+  ],
+  "day_themes": [
+    "bearing-affliction",
+    "pride-and-humility",
+    "bearing-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens a new paragraph with its own subject; no referent outside.",
+      "reviewer_why": "Self-contained image."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and its meaning, complete.",
+      "reviewer_why": "Image and its application both included."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Consoling and practical in trouble.",
+      "reviewer_why": "Consoling."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Humility as the soul's peace is the theme of his longest chapter.",
+      "reviewer_why": "Humility is Silouan's centre."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The stone thrown into the sea is one of his best-known images.",
+      "reviewer_why": "Stone sinking in the sea is vivid."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The following lines praise the humble soul further; nothing is narrowed.",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: p. 306. Declared correction '1t'->'it' confirmed on the image. | Reviewer: p. 306. Declared correction '1t'->'it' confirmed on the image.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

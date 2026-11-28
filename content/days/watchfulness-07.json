@@ -1,0 +1,134 @@
+{
+  "id": "watchfulness-07",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Testing What Enters the Heart",
+  "theme": "watchfulness",
+  "day_theme": "discernment",
+  "sayings": [
+    {
+      "id": "gregorys-stillness-010",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-07-03",
+      "role": "deepening"
+    },
+    {
+      "id": "brianchaninov-arena-07-p0075",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Gregory of Sinai (died 1346), a monk of Sinai who later taught the prayer of the heart on Mount Athos, writes On Stillness, preserved in the Philokalia, warning against images and visions in prayer. The Fifty Spiritual Homilies handed down under the name of St Macarius the Egyptian date from around 400; here a question asks how grace can be told apart from sin disguised as grace. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, writes in The Arena about the danger of trusting the merely natural goodness of our fallen nature.",
+  "meditation": {
+    "meanings": {
+      "gregorys-stillness-010": "The true beginning of prayer is a warmth of heart that burns away the passions and gives joy and steady love, while whatever leaves the heart in doubt is not from God.",
+      "macarius-hom-07-03": "Grace is known by joy, peace, love and truth, while the forms of sin are disordered and bitter, however much they may resemble grace.",
+      "brianchaninov-arena-07-p0075": "Even a good thought or impulse should not be followed at once, but stopped and checked against the Gospel."
+    },
+    "paragraphs": [
+      "St Gregory of Sinai describes what comes from God in prayer: a warmth of heart that burns away the passions, fills the soul with joy, and establishes it in unwavering love and surety. He adds what the holy fathers teach: if the heart is left in doubt whether to accept something that enters it, that thing is not from God. St Macarius gives the reason, and the signs. The things of grace come with joy, peace, love and truth; the forms of sin are disordered and have no love or joy towards God, even when they look alike, as bitter endive looks like sweet lettuce. St Ignatius then guards against a quieter danger. Not only evil thoughts must be tested, but good ones too. When a good thought or impulse comes, stop; do not rush to act on it, but check it with the Gospel, for the good of our fallen nature is, as he says in the same chapter, mixed with evil.",
+      "St John the Theologian gives the same counsel to the whole Church: [[s1]]. St Ignatius's pause before acting is this same trying of the spirits, brought into the small decisions of each day. St Paul names the fruit by which the Spirit is known, and its first words are those St Macarius uses: [[s2]]. Where these grow, the heart has its surety; where there is unrest and doubt, it is wiser to wait and ask. So the question of the day is not only what we feel moved to do, but whether it bears the Gospel's likeness."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 John 4:1",
+        "tr": "kjv",
+        "quote": "Beloved, believe not every spirit, but try the spirits whether they are of God",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Gal 5:22",
+        "tr": "kjv",
+        "quote": "But the fruit of the Spirit is love, joy, peace",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before acting on an impulse today, even a good one, will I pause and ask whether it agrees with the Gospel?",
+  "coherence": {
+    "agreement": "The true beginning of prayer is a warmth that brings joy and surety, while what leaves the heart in doubt is not from God; grace is known by joy, peace and love, and every impulse, even a good one, is tested against the Gospel.",
+    "roles": {
+      "core": "St Gregory of Sinai gives the core: the warmth of heart that burns up passions and establishes unwavering love is from God; what leaves the heart in doubt is from the devil.",
+      "deepening": "St Macarius deepens it: grace brings joy, peace, love and truth, while sin's imitations are bitter, as endive resembles lettuce.",
+      "application": "St Ignatius applies it: stop before acting on a good thought or impulse and check it with the Gospel."
+    },
+    "no_distortion": "'Warmth' is grace in the heart, not emotion; Ignatius' testing guards Gregory's criterion from self-deception.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about discerning what comes from God.",
+        "agreement": "They agree; Ignatius adds the Gospel as the measure.",
+        "progression": "Criterion, signs, practice.",
+        "voices": "Byzantine, desert and Russian voices.",
+        "fit": "Similar length and tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Discernment of what is from God; Gregory's first sentence is on prayer's warmth.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Sign of the heart, fruits of grace versus sin, stop and test by the Gospel.",
+        "voices": "Gregory of Sinai, Pseudo-Macarius, Brianchaninov.",
+        "fit": "Lengths 69/52/65 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Gregory of Sinai On Stillness 10, Macarius Hom. 7.3 and Arena ch. 7 (the good of fallen nature mixed with evil) verified. 1 John 4:1 and Gal 5:22 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

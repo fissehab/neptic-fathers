@@ -1,0 +1,95 @@
+{
+  "id": "macarius-hom-19-08",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 19,
+    "paragraph": 8,
+    "abba": null,
+    "label": "Homily 19, §8"
+  },
+  "excerpt": {
+    "text": "The humble never falls. Whence indeed could he fall, being lower than all? A proud mind is a great humiliation; a humble mind is a great exaltation and honour and dignity.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 161,
+      "printed_end": 161,
+      "pdf": 217,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "The humble cannot fall, being lowest of all; pride is humiliation and humility is true dignity.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "safety-of-humility"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Aphorism complete in itself.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Short but a whole teaching with its paradox.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A memorable reason to love humility.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Among the most cited Macarian sayings; humility as the dwelling of the Spirit closes Homily 19.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'Whence indeed could he fall, being lower than all?'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

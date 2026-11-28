@@ -1,0 +1,95 @@
+{
+  "id": "cassian-conf-15-07",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "nesteros",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 7,
+    "abba": null,
+    "label": "Conference 15, ch. 7 (Abba Nesteros)"
+  },
+  "excerpt": {
+    "text": "Humility therefore is the mistress of all virtues, it is the surest foundation of the heavenly building, it is the special and splendid gift of the Saviour. For he can perform all the miracles which Christ wrought, without danger of being puffed up, who follows the gentle Lord not in the grandeur of His miracles, but in the virtues of patience and humility.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 434,
+      "printed_end": 434,
+      "pdf": 454,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility, not wonder-working, is the foundation of all virtue; we follow Christ truly in his patience and lowliness.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-over-miracles"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "anger-and-meekness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names its subject at once.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Praise of humility and its practical meaning.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Redirects spiritual ambition toward humility.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Thesis of Conference 15.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'Mistress of all virtues.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Quoted in sequence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

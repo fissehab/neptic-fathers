@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/registry.schema.json",
+  "title": "Small registries: seasons.json, paths.json, glossary.json (shapes frozen; owners fill them)",
+  "$defs": {
+    "seasons": {"type": "object", "required": ["seasons"], "properties": {"seasons": {"type": "array", "items": {
+      "type": "object", "required": ["id", "label"],
+      "properties": {"id": {"$ref": "_defs.schema.json#/$defs/season"}, "label": {"type": "string"},
+                     "themes": {"type": "array", "items": {"type": "string"}}, "minimum_days": {"type": "integer"}}}}}},
+    "paths": {"type": "object", "required": ["paths"], "properties": {"paths": {"type": "array", "items": {
+      "type": "object", "required": ["id", "title", "intro", "days"],
+      "properties": {"id": {"$ref": "_defs.schema.json#/$defs/id"}, "title": {"type": "string"}, "intro": {"type": "string"},
+                     "days": {"type": "array", "items": {"$ref": "_defs.schema.json#/$defs/day_id"}, "uniqueItems": true},
+                     "required": {"type": "boolean"}}}}}},
+    "glossary": {"type": "object", "required": ["terms"], "properties": {"terms": {"type": "array", "items": {
+      "type": "object", "required": ["id", "term", "definition"],
+      "properties": {"id": {"type": "string"}, "term": {"type": "string"}, "definition": {"type": "string"},
+                     "pronunciation": {"type": ["string", "null"]}, "lang": {"type": ["string", "null"]},
+                     "match": {"type": "array", "items": {"type": "string"}}}}}}}
+  }
+}

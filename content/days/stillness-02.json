@@ -1,0 +1,132 @@
+{
+  "id": "stillness-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Silence That Teaches",
+  "theme": "stillness",
+  "day_theme": "silence",
+  "sayings": [
+    {
+      "id": "ward-isidore-pelusia-001",
+      "role": "core"
+    },
+    {
+      "id": "gregorys-commandments-104",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-sisoes-005",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isidore of Pelusium, a monk and priest in the Nile Delta who died around 450, left a great many letters; this saying of his is kept in the Sayings of the Desert Fathers. St Gregory of Sinai, a fourteenth-century hesychast who taught stillness and prayer on Sinai and Mount Athos, wrote the texts On Commandments and Doctrines found in the fourth volume of the Philokalia. Abba Sisoes, a fifth-century monk of Scetis who later lived on the mountain of St Antony, speaks in the Sayings with disarming frankness about his own struggle.",
+  "meditation": {
+    "meanings": {
+      "ward-isidore-pelusia-001": "A right life teaches even in silence, while words without life do no good; words and life together are true wisdom.",
+      "gregorys-commandments-104": "Solitude with self-awareness and utter silence humble the soul as nothing else does, while talkativeness and five other passions destroy inner stillness.",
+      "ward-sisoes-005": "Even a great elder spent thirty years asking the Lord Jesus to save him from his tongue, confessing that he still falls by it every day."
+    },
+    "paragraphs": [
+      "St Isidore begins with a reversal that is easy to remember: it is better to live without speaking than to speak without living. The life itself teaches, and when words grow out of such a life, the two together are the whole of philosophy, the love of true wisdom. St Gregory of Sinai shows what silence does within. Solitude embraced with self-awareness, and utter silence, fill the heart with contrition and humble the soul; and among the passions that most destroy inner stillness he names talkativeness, beside insolence, distraction and self-conceit. Abba Sisoes brings the teaching home with startling honesty. For thirty years, he says, he has not prayed to God about his faults but has made this one prayer, Lord Jesus, save me from my tongue; and still he falls by it every day. If such an elder must pray so long, we need not be surprised by our own failures, only patient in the same prayer.",
+      "The Psalmist makes the same request of God that Abba Sisoes made: [[s1]]. The guard on the lips is asked of God, for silence is sought in prayer and not only by effort. St James the Apostle shows how much depends on it: [[s2]]. The tongue is a small member, but whoever is given mastery of it has been given mastery of much else, and stillness of heart begins there. So the day's practice is simple: fewer words, and a short prayer of Abba Sisoes when the tongue is about to run ahead of the heart."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 140:3",
+        "tr": "brenton",
+        "quote": "Set a watch, O Lord, on my mouth, and a strong door about my lips",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jas 3:2",
+        "tr": "kjv",
+        "quote": "If any man offend not in word, the same is a perfect man, and able also to bridle the whole body",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where today is my tongue most likely to run ahead of my heart, and will I pray before speaking there?",
+  "coherence": {
+    "agreement": "To live without speaking is better than to speak without living; solitude with self-awareness and silence humbles the soul, while talkativeness destroys stillness, and even a great elder prays daily, 'Lord Jesus, save me from my tongue.'",
+    "roles": {
+      "core": "St Isidore of Pelusium gives the core: the one who lives rightly does good even by his silence; words and life together are the whole of philosophy.",
+      "deepening": "St Gregory of Sinai deepens it: nothing humbles the soul like solitude embraced with self-awareness and utter silence; talkativeness is among the passions that destroy stillness.",
+      "application": "Abba Sisoes applies it: for thirty years he prayed only, 'Lord Jesus, save me from my tongue.'"
+    },
+    "no_distortion": "'Silence' is the virtue (silence-virtue) in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern silence and the tongue.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, its fruit and enemies, prayer.",
+        "voices": "Desert and Byzantine voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Silence and the tongue; Isidore weighs life over words.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Life before speech, silence humbles, a lifelong prayer against the tongue.",
+        "voices": "Isidore of Pelusium, Gregory of Sinai, Sisoes.",
+        "fit": "Lengths 53/56/50 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in our words. Isidore of Pelusium 1, Gregory of Sinai Commandments 104 and Sisoes 5 verified. Fixed: P1 said 'his one prayer' for thirty years; Sisoes says he has not prayed about his faults but has made this prayer. Now reads 'he has not prayed to God about his faults but has made this one prayer'. Ps 140:3 LXX and Jas 3:2 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

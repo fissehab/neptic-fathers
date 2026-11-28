@@ -1,0 +1,61 @@
+<!doctype html>
+<!--
+  Build-time renderer for Open Graph images (1200x630) and the card-fit
+  precheck. Loaded only by tools/og_images.py inside Playwright Chromium;
+  never deployed. It runs the same cardlayout.js, card.js and share.js code
+  that the device runs, so the precheck and the cards agree.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Open Graph renderer</title>
+</head>
+<body>
+<canvas id="og" width="1200" height="630"></canvas>
+<script type="module">
+import * as share from "../js/ui/share.js";
+import * as card from "../js/ui/card.js";
+import { layoutOgSaying, layoutOgDay, FORMATS } from "../js/core/cardlayout.js";
+
+const canvas = document.getElementById("og");
+const ctx = canvas.getContext("2d");
+const measure = card.canvasMeasure(ctx);
+
+function stripPrecomputed(r) {
+  const { card: _c, theme_card: _t, ...rest } = r;
+  return rest;
+}
+
+window.nfOg = {
+  /** Register content and load the bundled fonts. Resolves to the font status. */
+  async init({ registries, fonts }) {
+    share.configure(registries);
+    return card.ensureFonts(fonts);
+  },
+
+  /** The exact text input the OG image is drawn from (used as the cache key). */
+  input(kind, record) {
+    return kind === "day" ? share.ogDayInput(record) : share.ogSayingInput(record);
+  },
+
+  /** Draw one OG image; returns { dataUrl, mode, fontPx }. */
+  render(kind, record) {
+    const input = this.input(kind, record);
+    const layout = kind === "day" ? layoutOgDay(input, measure) : layoutOgSaying(input, measure);
+    if (!layout.ok) throw new Error(`og layout failed for ${record.id}: ${layout.reason}`);
+    card.drawLayout(ctx, layout, FORMATS.og);
+    return { dataUrl: canvas.toDataURL("image/png"), mode: layout.mode, fontPx: layout.fontPx };
+  },
+
+  /** Card-fit precheck with the device code path (build results stripped first). */
+  precheck(sayings, days) {
+    const out = { sayings: {}, days: {} };
+    for (const s of sayings) out.sayings[s.id] = card.availability(stripPrecomputed(s));
+    for (const d of days) out.days[d.id] = card.themeAvailability(stripPrecomputed(d));
+    return out;
+  },
+};
+window.nfOgReady = true;
+</script>
+</body>
+</html>

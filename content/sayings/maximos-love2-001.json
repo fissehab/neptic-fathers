@@ -1,0 +1,99 @@
+{
+  "id": "maximos-love2-001",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Four Hundred Texts on Love, 2.1"
+  },
+  "excerpt": {
+    "text": "He who truly loves God prays entirely without distraction, and he who prays entirely without distraction loves God truly. But he whose intellect is fixed on any worldly thing does not pray without distraction, and consequently he does not love God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 65,
+      "printed_end": 65,
+      "pdf": 293,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Undistracted prayer and true love for God go together; attachment to worldly things breaks both.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "prayer-and-love"
+  ],
+  "day_themes": [
+    "attention-in-prayer",
+    "love-of-god",
+    "pure-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete chiasmus.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A searching test of prayer.",
+      "reviewer_why": "Prayer and love"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens the Second Century; central to Maximos.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Memorable reciprocal form.",
+      "reviewer_why": "Chiasmus"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": "'He who' is a generic relative subject, not a pronoun pointing outside the excerpt.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

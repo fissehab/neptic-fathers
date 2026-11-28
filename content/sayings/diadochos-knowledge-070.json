@@ -1,0 +1,98 @@
+{
+  "id": "diadochos-knowledge-070",
+  "status": "published",
+  "use": "main",
+  "saint": "diadochos",
+  "speaker": null,
+  "work": "diadochos-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 70,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Spiritual Knowledge and Discrimination: One Hundred Texts, 70"
+  },
+  "excerpt": {
+    "text": "When the door of the steam baths is continually left open, the heat inside rapidly escapes through it; likewise the soul, in its desire to say many things, dissipates its remembrance of God through the door of speech, even though everything it says may be good.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 276,
+      "printed_end": 276,
+      "pdf": 193,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Too much talk, even good talk, lets the warmth of the remembrance of God escape.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "talkativeness"
+  ],
+  "day_themes": [
+    "silence",
+    "one-thing-needful"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and application.",
+      "reviewer_why": "Image and application"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Everyday counsel on speech.",
+      "reviewer_why": "Guarding speech"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "His teaching on silence and the remembrance of God.",
+      "reviewer_why": "Central to Diadochos on silence and remembrance of God"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The open door of the steam bath.",
+      "reviewer_why": "Steam-bath door left open"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opening of text 70; the rest praises timely silence.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Excellent.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

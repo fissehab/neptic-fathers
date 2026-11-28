@@ -1,0 +1,97 @@
+{
+  "id": "matthew-prayer-p0257",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 3,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 3, ch. 16: Loss of Purpose"
+  },
+  "excerpt": {
+    "text": "Prayer is a spiritual work, and every spiritual work is prompted by motives and justified by its aims. Therefore, we must always question the validity of the reasons that press us to pray. We also have to probe the genuineness of the aim or goal we seek after in prayer. A sound motive guarantees that prayer will continue: a genuine aim keeps it fervent, revives its energy, and impresses it on our hearts.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 257,
+      "printed_end": 257,
+      "pdf": 255,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "We should test why we pray and what we seek in prayer, for a sound motive keeps prayer going and a true aim keeps it fervent.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "discernment",
+    "single-mindedness"
+  ],
+  "day_themes": [
+    "discernment",
+    "prayer-as-self-knowledge"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with a general statement about prayer.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Principle, practice (examine motive and aim) and result.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Leads to honest self-examination about prayer.",
+      "reviewer_why": "Examine motives in prayer"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The thesis of his chapter on loss of purpose.",
+      "reviewer_why": "Loss of purpose"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Neat pairing of motive and aim.",
+      "reviewer_why": "Clear counsel"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole paragraph unchanged.",
+      "reviewer_why": "Faithful. OCR checked (pdf 255)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "His thesis that prayer lives by sound motive and genuine aim; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

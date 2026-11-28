@@ -1,0 +1,100 @@
+{
+  "id": "macarius-hom-15-37",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 37,
+    "abba": null,
+    "label": "Homily 15, §37"
+  },
+  "excerpt": {
+    "text": "The enjoyment of God is insatiable. The more any one tastes and eats of Him, the more he hungers. Such men's ardour and passion for God is beyond restraint, and the more they endeavour to get on and make progress, the more they esteem themselves poor, as those that are in need and have nothing. This is what they say: \" I am not fit for this sun to shine upon me.\" This is the sign of Christianity, this humility.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 124,
+      "printed_end": 125,
+      "pdf": 180,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "The more one tastes God the more one hungers, and progress shows itself in an ever deeper sense of poverty: humility is the sign of the Christian.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "insatiable-longing"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "love-of-god",
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with a self-contained statement.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paradox, its expression, and conclusion.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Shows humility as the fruit of love.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Humility as 'the sign of Christianity' is among the most cited Macarian teachings.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'I am not fit for this sun to shine upon me.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences; the source prints a space after the opening quotation mark.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

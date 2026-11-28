@@ -1,0 +1,99 @@
+{
+  "id": "macarius-hom-30-04",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 30,
+    "paragraph": 4,
+    "abba": null,
+    "label": "Homily 30, §4"
+  },
+  "excerpt": {
+    "text": "As the portrait painter keeps an eye upon the king's face and draws, and when the king's face is towards him, attending to him at his painting, he draws the portrait easily and well, but when he turns his face away, he cannot draw, because the face is not gazing at the painter; in like manner Christ, the good artist, for those who believe Him and gaze continually at Him, straightway portrays after His own image a heavenly man.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 224,
+      "printed_end": 225,
+      "pdf": 280,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Christ paints his heavenly image in those who keep their gaze fixed on him, as a painter needs the king's face turned towards him.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "gazing-on-christ",
+    "image-of-god"
+  ],
+  "day_themes": [
+    "attention-in-prayer",
+    "remembrance-of-god",
+    "christ-born-in-us"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete simile and application.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and meaning in one sentence.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Invites constant, loving attention to Christ.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Christ imprinting his image on the soul is the theme of Homily 30.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The portrait painter and the king's face.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One complete sentence; crosses pdf 280-281, checked against the page image.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

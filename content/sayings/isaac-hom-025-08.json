@@ -1,0 +1,93 @@
+{
+  "id": "isaac-hom-025-08",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": 8,
+    "abba": null,
+    "label": "Homily 25, ¶8"
+  },
+  "excerpt": {
+    "text": "Beware of despair. You do not serve a tyrant, but your service is to a kind Lord, Who, taking nothing from you, yet has given you all.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 127,
+      "printed_end": 127,
+      "pdf": 243,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not despair: we serve not a tyrant but a kind Lord who has given us everything.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "hope-against-despair"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Warning and reason.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Strong remedy for despair.",
+      "reviewer_why": "Against despair"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Homily 25.",
+      "reviewer_why": "Homily 25"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Not a tyrant but a kind Lord.",
+      "reviewer_why": "Tyrant vs kind Lord"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Next sentence continues God's gifts"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

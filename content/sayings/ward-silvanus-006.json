@@ -1,0 +1,97 @@
+{
+  "id": "ward-silvanus-006",
+  "status": "published",
+  "use": "main",
+  "saint": "silvanus",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": "silvanus",
+    "label": "Abba Silvanus 6"
+  },
+  "excerpt": {
+    "text": "One day someone asked Abba Silvanus, 'How have you lived, father, in order to become so wise?' He replied, 'I have never let a thought that would bring the anger of God upon me enter my heart.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 223,
+      "printed_end": 223,
+      "pdf": 257,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Wisdom grows from refusing entry to any thought that would offend God.",
+  "senses": {
+    "anger": "anger-righteous"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "guarding-thoughts"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches guarding the heart.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "His own summary of his life.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Clear more than vivid.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

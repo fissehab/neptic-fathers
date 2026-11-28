@@ -1,0 +1,98 @@
+{
+  "id": "shenouda-disc-p0013",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_disc",
+  "translation": "shenouda-disc-coepa-1997",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Necessary Conditions of Discipleship"
+  },
+  "excerpt": {
+    "text": "Anyone who wants to be a disciple of the Lord Jesus must take on what he has heard and been taught as his duty, and carry it out, thereby transforming what he has learnt in theory into his practical life. What use are words if we just listen to them and then forget them, or memorise them just for the sake of information?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 13,
+      "printed_end": 13,
+      "pdf": 13,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Hearing a teaching makes no one a disciple; what has been learnt must be taken up as a duty and turned into one's way of life.",
+  "senses": {
+    "obedience": "obedience-to-god"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "discernment",
+    "obedience"
+  ],
+  "day_themes": [
+    "obedience",
+    "obedience-to-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names its own subject ('anyone who wants to be a disciple'); no backward reference.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Claim and the rhetorical question that drives it home form one unit.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Calls the reader to put teaching into practice.",
+      "reviewer_why": "Practical call to live what is learnt"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The book's thesis: discipleship is a way of living, not facts.",
+      "reviewer_why": "Condition of discipleship"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Pointed question about words heard and forgotten.",
+      "reviewer_why": "Clear rhetorical question"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before the Desert Fathers' 'word to live by' example; sense intact.",
+      "reviewer_why": "Faithful"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Opening thesis of the book in his own words; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

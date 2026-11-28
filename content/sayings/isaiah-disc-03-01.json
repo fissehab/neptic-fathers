@@ -1,0 +1,100 @@
+{
+  "id": "isaiah-disc-03-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Discourse 3"
+  },
+  "excerpt": {
+    "text": "If someone says something harsh to you, do not raise your heart against him, but try to be reconciled with him before any blame arises in your heart, for anger arises very swiftly.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 49,
+      "printed_end": 49,
+      "pdf": 51,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "When someone speaks harshly to us we should make peace at once, before resentment can take root, because anger kindles quickly.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "love"
+  ],
+  "subthemes": [
+    "reconciliation",
+    "anger"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "forgiveness",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete conditional counsel; no outside referent.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One counsel with its reason (anger arises swiftly).",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Directly practicable in daily relations.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Freedom from anger and quick reconciliation recur through Isaiah's rules for beginners.",
+      "reviewer_why": "A practical rule from the beginners' discourse; reconciliation is a recurring theme."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear practical counsel with a sharp closing reason.",
+      "reviewer_why": "Plain counsel with a sharp closing reason."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The surrounding rules are a list of such counsels; nothing depends on context.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "karpathos-monks-057",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-monks",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 57,
+    "paragraph": null,
+    "abba": null,
+    "label": "For the Encouragement of the Monks in India who had Written to Him: One Hundred Texts, 57"
+  },
+  "excerpt": {
+    "text": "Sin itself drives us towards God, once we repent and have become aware of its burden, foul stink and lunacy. But if we refuse to repent, sin does not drive us towards God. In itself it holds us fast with bonds that we cannot break, making the desires which drive us to our own destruction all the more vehement and fierce.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 311,
+      "printed_end": 311,
+      "pdf": 216,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Once repented, even sin's burden drives us to God; unrepented, it binds us ever tighter.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "sin-and-repentance"
+  ],
+  "day_themes": [
+    "return-of-the-prodigal",
+    "daily-new-beginning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Both sides complete.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Turns guilt toward God.",
+      "reviewer_why": "Repentance"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Repentance is his core message.",
+      "reviewer_why": "Karpathos' theme"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "A striking paradox.",
+      "reviewer_why": "Stink and lunacy of sin"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,147 @@
+{
+  "id": "purity-of-heart-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Where the Mind Dwells",
+  "theme": "purity-of-heart",
+  "day_theme": "pure-in-heart",
+  "sayings": [
+    {
+      "id": "cassian-discrimination-p0095",
+      "role": "core"
+    },
+    {
+      "id": "maximos-theology1-012",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-27-18",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Cassian (c. 360-c. 435) wrote for Abba Leontios an account of the Fathers of Scetis and their teaching on discrimination, found in the Philokalia; here Abba Moses explains to Cassian and Germanos the purpose of the monastic life. St Maximos the Confessor (c. 580-662), the monk and theologian who suffered for the faith, wrote Two Hundred Texts on Theology and the Incarnate Dispensation, also in the Philokalia. The Fifty Spiritual Homilies attributed to St Macarius of Egypt speak, in the twenty-seventh homily, of the fear and trembling with which Christians guard the treasure of grace.",
+  "meditation": {
+    "meanings": {
+      "cassian-discrimination-p0095": "All renunciation is for purity of heart; forget that purpose, and one who gave up everything may still rage over a needle.",
+      "maximos-theology1-012": "God shines on all alike; the soul that cleaves to God softens like wax, while the soul that cleaves to matter hardens like clay, by its own choice.",
+      "macarius-hom-27-18": "Outward renunciation is not enough; each must ask whether his mind too has left the world, for where the mind is fixed, there is its treasure."
+    },
+    "paragraphs": [
+      "Abba Moses teaches that all renunciation has one immediate purpose, purity of heart, without which the kingdom of God is not reached. Forget that purpose, and a man who gave up country, family and possessions may still fly into a rage over a needle or a book. St Maximos shows why the same light of God can soften one soul and harden another. God, the Sun of righteousness, shines on all alike; the soul that cleaves to God grows soft like wax, while the soul that cleaves to matter hardens like clay, and which it becomes depends on its own will. St Macarius turns this into a question each must put to himself. The body may be a stranger to the world, but has the mind left it too? A soldier or a merchant has his mind fixed where his body labours, and there is his treasure; the one who has renounced the world must ask where his own mind is fixed.",
+      "St Macarius goes on at once to recall the Lord's words: [[s1]]. Outward renunciation shows where the body is; purity of heart is shown by where the mind and its treasure are. The psalmist knew that this purity is God's gift before it is our work, and asked for it: [[s2]]. A heart that cleaves to God does not cling to a needle, because its treasure is elsewhere, and so it can bear a brother's offence without anger."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 6:21",
+        "tr": "kjv",
+        "quote": "For where your treasure is, there will your heart be also",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 50:10",
+        "tr": "brenton",
+        "quote": "Create in me a clean heart, O God; and renew a right spirit in my inward parts",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where did my mind wander today, and what small thing still holds a piece of my heart?",
+  "coherence": {
+    "agreement": "We give up everything to acquire purity of heart, and forgetting that aim we rage over a needle; the same divine light softens the soul that cleaves to God and hardens the soul that cleaves to matter, so we ask ourselves whether our mind, and not only our body, has left the world.",
+    "roles": {
+      "core": "Abba Moses in Cassian gives the core: we renounce country and possessions to gain purity of heart; forgetting this, some who gave up all flew into a rage over a needle.",
+      "deepening": "St Maximos deepens it: the Sun of righteousness shines on all; the soul is wax if it cleaves to God, clay if it cleaves to matter, and the choice is ours.",
+      "application": "St Macarius applies it: look well to yourself; your body is a stranger to this world, but is your mind? Where the mind is fixed, there is your treasure."
+    },
+    "no_distortion": "'World' is attachment (world-passions) in Moses and Macarius; 'matter' in Maximos is attachment to material things, not creation as evil.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern purity of heart as the aim of renunciation.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Aim, choice, self-examination.",
+        "voices": "Desert and Byzantine voices; three distinct traditions within them.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about purity of heart as the inner purpose of renunciation.",
+        "agreement": "Consistent: 'world' means the passions throughout.",
+        "progression": "Purpose of renunciation, then the will that makes the soul wax or clay, then a self-examination (is your mind also alienated from the world?).",
+        "voices": "Three different Fathers (moses-cassian, maximos-confessor, macarius-homilies); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accept. Read Cassian, On the Holy Fathers of Sketis pp. 94-97 (Abba Moses: purity of heart the immediate purpose, the kingdom the goal; rage over a needle; renunciation for love), Maximos, Theology I.5-18, Macarius Hom. 27.16-21 (Macarius himself cites Mt 6:21), and Ps 50:10. Sound and coherent. Fixed in place (our words): 'St Maximos shows why the same outward life can soften or harden' -> 'why the same light of God can soften one soul and harden another': in Maximos it is the one Sun of righteousness that softens wax and hardens clay.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "date": "2026-11-28",
+        "by": "composer",
+        "change": "set recomposed after set review",
+        "previous_sayings": [
+          "cassian-discrimination-p0095",
+          "maximos-theology1-012",
+          "cassian-conf-03-07"
+        ],
+        "previous_selection_reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Rejected: two Cassian sayings with one teaching. Repair: swap cassian-conf-03-07 (see half2_proposals.json). Min 3."
+      },
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-E",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": [
+          "paragraphs[0]: 'St Maximos shows why the same outward life can soften or harden.' -> 'St Maximos shows why the same light of God can soften one soul and harden another.'"
+        ]
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

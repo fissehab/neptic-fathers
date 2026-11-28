@@ -1,0 +1,98 @@
+{
+  "id": "macarius-hom-17-10",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": 10,
+    "abba": null,
+    "label": "Homily 17, §10"
+  },
+  "excerpt": {
+    "text": "A fish cannot live out of the water; no one can walk without feet, or see light without eyes, or speak without a tongue, or hear without ears. So without the Lord Jesus, and the working of divine power, no one can know the mysteries and wisdom of God, or be rich and a Christian.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 147,
+      "printed_end": 147,
+      "pdf": 203,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "As a fish needs water, so no one can know God's mysteries or be a true Christian without the Lord Jesus.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "prayer"
+  ],
+  "subthemes": [
+    "need-for-christ"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "pure-in-heart-see-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained images and conclusion.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Comparisons and conclusion.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Centres everything on Christ.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Thesis of Homily 17: without Christ no one can be saved.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Fish out of water.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

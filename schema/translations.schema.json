@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/translations.schema.json",
+  "title": "Translations and quotation limits (content/translations.json), frozen (DESIGN 3.2)",
+  "description": "The only home of the copyright limits; tools/quote_ledger.py reads them from here.",
+  "type": "object",
+  "required": ["policy", "translations"],
+  "properties": {
+    "_note": {"type": "string"},
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["saying_words", "day_saying_words", "book_percent", "spacing_words", "max_per_unit", "own_words_ratio"],
+      "properties": {
+        "saying_words": {"type": "object", "additionalProperties": false, "required": ["target_min", "target_max", "warn", "fail", "fail_pd"],
+          "properties": {"target_min": {"type": "integer"}, "target_max": {"type": "integer"}, "warn": {"type": "integer"},
+                         "fail": {"type": "integer"}, "fail_pd": {"type": "integer"}}},
+        "day_saying_words": {"type": "object", "additionalProperties": false, "required": ["min", "max"],
+          "properties": {"min": {"type": "integer"}, "max": {"type": "integer"}}},
+        "book_percent": {"type": "object", "additionalProperties": false, "required": ["warn", "fail"],
+          "properties": {"warn": {"type": "number"}, "fail": {"type": "number"}}},
+        "spacing_words": {"type": "integer"},
+        "max_per_unit": {"type": "integer"},
+        "own_words_ratio": {"type": "number"},
+        "commentary_quote_max_words": {"type": "integer"},
+        "author_caps": {"type": "object", "additionalProperties": {"type": "integer"}},
+        "work_caps": {"type": "object", "additionalProperties": {"type": "integer"}}
+      }
+    },
+    "translations": {"type": "array", "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "book", "title", "translator", "publisher", "year", "status"],
+      "properties": {
+        "id": {"$ref": "_defs.schema.json#/$defs/slug"},
+        "book": {"type": "string"},
+        "title": {"type": "string"},
+        "translator": {"type": ["string", "null"]},
+        "publisher": {"type": "string"},
+        "year": {"type": ["string", "integer"]},
+        "status": {"enum": ["copyrighted", "public-domain"]},
+        "status_note": {"type": ["string", "null"]},
+        "credit": {"type": ["string", "null"]},
+        "limits": {"type": "object", "additionalProperties": false, "properties": {
+          "max_sayings": {"type": "integer"},
+          "count_min": {"type": "integer"},
+          "avg_words_max": {"type": "number"},
+          "commentary_quote": {"type": "boolean"},
+          "max_per_abba": {"type": "integer"},
+          "max_per_abba_except": {"type": "object", "additionalProperties": {"type": "integer"}},
+          "no_consecutive_numbers": {"type": "boolean"},
+          "max_ocr_sayings": {"type": "integer"},
+          "author_quota_group": {"type": "string"}
+        }}
+      }
+    }}
+  }
+}

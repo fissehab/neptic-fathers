@@ -1,0 +1,96 @@
+{
+  "id": "peter-treasury-p0160",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Peter of Damaskos, A Treasury of Divine Knowledge, That We Should Not Despair Even If We Sin Many Times"
+  },
+  "excerpt": {
+    "text": "Even if you are not what you should be, you should not despair. It is bad enough that you have sinned; why in addition do you wrong God by regarding Him in your ignorance as powerless? Is He, who for your sake created the great universe that you behold, incapable of saving your soul?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 160,
+      "printed_end": 160,
+      "pdf": 720,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Despair after sin wrongs God by treating Him as powerless to save; He who made the universe can save the soul.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "against-despair",
+    "faith-and-trust"
+  ],
+  "day_themes": [
+    "against-despair",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on repentance: a teaching to take into the day.",
+      "reviewer_why": "Against despair."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "This is the theme of the section's own heading.",
+      "reviewer_why": "Section title is this teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Rhetorical question: is the Creator unable to save your soul?",
+      "reviewer_why": "Rhetorical questions are vivid."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Continuation (repent) consistent."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

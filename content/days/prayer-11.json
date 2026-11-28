@@ -1,0 +1,129 @@
+{
+  "id": "prayer-11",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "One centre for every thought",
+  "theme": "prayer",
+  "day_theme": "remembrance-of-god",
+  "sayings": [
+    {
+      "id": "cassian-conf-24-06",
+      "role": "core"
+    },
+    {
+      "id": "mark-works-122",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0382",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the last of them Abba Abraham speaks of how a monk guards his thoughts. St Mark the Monk, an ascetic teacher of the fifth century, wrote short sayings collected under the title Concerning Those Who Imagine That They Are Justified by Works, warning against trust in our own deeds. St Silouan the Athonite (1866–1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage belongs to his chapter on love. Recollection of God means keeping Him consciously in mind.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-24-06": "All a monk's thoughts should circle around the recollection of God, as a builder draws the curve of an arch from its fixed centre.",
+      "mark-works-122": "Recollection of God costs the heart a godly pain, while the one who forgets God grows self-indulgent and unfeeling.",
+      "silouan-p0382": "Remembering God's gifts never wearies the soul but draws her to think on Him more, and the more we think on God the more we burn with love, as wood feeds a fire."
+    },
+    "paragraphs": [
+      "Abba Abraham uses a builder's image. To raise a round arch, a mason keeps drawing his line from one exact centre, and only so does the curve come out true. In the same way every thought of a monk is to be held to one point, the recollection of God; when the centre is lost, the whole curve goes astray. St Mark adds that this is not effortless. Recollection of God is a pain the heart accepts for the sake of godliness, while forgetfulness of God leaves a person self-indulgent and unfeeling. Yet St Silouan shows that the labour feeds itself. We eat bread and drink water every day and need them again tomorrow; so the recollection of God's gifts never wearies the soul but makes her want to think of Him still more. The more wood you put on a fire, the more heat it gives, and the more we think on God the more we are kindled with love for Him. The cost Mark names and the joy Silouan describes are not opposed; they are the same fire seen at its kindling and at its burning.",
+      "The Psalmist knew this kindling: [[s1]]. Moses, preparing Israel to enter a land of plenty, warned them of the opposite danger: [[s2]]. Plenty tempts us to forget, and forgetfulness, as St Mark says, leaves us self-indulgent and unfeeling; remembrance, as Abba Abraham teaches, is kept by returning to the centre."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 38:3",
+        "tr": "brenton",
+        "quote": "My heart grew hot within me, and a fire would kindle in my meditation"
+      },
+      {
+        "id": "s2",
+        "ref": "Deut 8:11",
+        "tr": "brenton",
+        "quote": "Take heed to thyself that thou forget not the Lord thy God"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which of God's gifts to you will you deliberately recall several times today, so that your thoughts return to Him as their centre?",
+  "coherence": {
+    "agreement": "All our thoughts should circle round the remembrance of God as an arch round its centre; that remembrance costs the heart an ache, yet the more we think on God the more we burn with love, as wood feeds a fire.",
+    "roles": {
+      "core": "Abba Abraham in Cassian gives the core: fix the whole attention on one point, the recollection of God, as a builder draws his arch from its centre.",
+      "deepening": "St Mark deepens it: recollection of God is a pain the heart bears for godliness, while forgetting God makes one self-indulgent and unfeeling.",
+      "application": "St Silouan applies it: recall God's bounties daily like daily bread; the more wood on the fire, the more heat, and the more we think on God the more we burn with love."
+    },
+    "no_distortion": "'Pain' in Mark is the ache of spiritual effort, not distress; Silouan's 'fire' is fervent love for God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about constant remembrance of God.",
+        "agreement": "Mark's ache and Silouan's fervour are two sides of one practice.",
+        "progression": "Principle, its cost, its fruit and practice.",
+        "voices": "Desert and modern Athonite voices: two buckets.",
+        "fit": "Comparable length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about recollection of God as the centre of the mind.",
+        "agreement": "Mark's 'pain' of recollection and Silouan's 'never wearies' are not opposed: costly labour that kindles love.",
+        "progression": "Fix all thoughts on one centre, its cost, the way it feeds itself like wood on a fire.",
+        "voices": "Cassian's Abraham, Mark the Monk and Silouan: three eras.",
+        "fit": "Cassian opens mid-sentence in lower case ('thus'), slightly abrupt; lengths fine."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in our words. Cassian's Abba Abraham (Conf. 24.6, arch and centre), Mark (Works 122) and Silouan ('On Love') agree. Fixed in place: paragraph 2 said forgetfulness 'grows easily in comfort, as St Mark says', reversing Mark's sense (he says the one who forgets God becomes self-indulgent); now 'Plenty tempts us to forget, and forgetfulness, as St Mark says, leaves us self-indulgent and unfeeling', which keeps Deut 8:11 (Moses before the land of plenty) and Mark each to his own meaning. Ps 38:3 (39:3 KJV) and Deut 8:11 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted with fixes in our words, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

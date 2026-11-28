@@ -1,0 +1,98 @@
+{
+  "id": "ilias-gnomic2-116",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic2",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 2,
+    "number": 116,
+    "paragraph": null,
+    "abba": null,
+    "label": "Ilias the Presbyter, A Gnomic Anthology III-IV, 116"
+  },
+  "excerpt": {
+    "text": "No one can pray purely if he is constrained by the passions of ostentation and ambition. For the attachments and frivolous thoughts in which these passions involve him will twine around him like ropes, and during prayer will drag his intellect down like a fettered bird that is trying to fly.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 62,
+      "printed_end": 62,
+      "pdf": 641,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Ostentation and ambition bind the intellect so that it cannot rise in pure prayer, like a fettered bird.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "pride-and-vainglory",
+    "distraction-in-prayer"
+  ],
+  "day_themes": [
+    "vainglory",
+    "distraction-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole saying 116."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete teaching and image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on prayer, humility: a teaching to take into the day.",
+      "reviewer_why": "Names vainglory and ambition as obstacles to prayer."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "A specific passion's effect on prayer; one theme among many.",
+      "reviewer_why": "Purity of prayer is central for Ilias."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The fettered bird trying to fly.",
+      "reviewer_why": "Fettered bird trying to fly."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Self-contained."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,131 @@
+{
+  "id": "passions-virtues-01",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Many Faces of Vainglory",
+  "theme": "passions-virtues",
+  "day_theme": "vainglory",
+  "sayings": [
+    {
+      "id": "cassian-vices-p0091",
+      "role": "core"
+    },
+    {
+      "id": "isaiah-disc-12-01",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-22-39",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Cassian, the fifth-century monk who brought the teaching of the Egyptian desert to Gaul, wrote On the Eight Vices, found in the Philokalia; the seventh struggle he describes is against self-esteem, the passion more often called vainglory. Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, compares the young monk to new wine in the twelfth of his Ascetic Discourses. St John Climacus, the seventh-century abbot of Sinai, treats vainglory in Step 22 of The Ladder of Divine Ascent.",
+  "meditation": {
+    "meanings": {
+      "cassian-vices-p0091": "Self-esteem is hard to fight because it takes many forms and enters all our activities, even silence, fasting and plain clothing, turning the very signs of virtue into occasions of pride.",
+      "isaiah-disc-12-01": "As wine tasted too often loses its savour, so ascetic labour that is shown to others is spoiled by vainglory.",
+      "climacus-ladder-22-39": "Vainglory is conquered by stages: first guarding the mouth and loving dishonour, then beating back each known act of vainglory, and finally bearing humiliation before others without even feeling it."
+    },
+    "paragraphs": [
+      "St John Cassian warns that vainglory is the most elusive of the passions. The others are obvious and can be recognised, but this one appears in everything we do: in speech and in silence, in work, vigils and fasts, in prayer and reading, in stillness and long-suffering. If it cannot seduce us with fine clothes, it tempts us with shabby ones. Abba Isaiah shows what it costs. Wine that is tasted too often takes in air and loses its savour; so ascetic labour that is displayed loses its worth, for vainglory destroys every achievement. In the same discourse he likens silence and humility to the earth packed around the wine cask to keep it sound. St John Climacus gives a way out, step by step. Begin with custody of the mouth and the love of being dishonoured; then beat back every act of vainglory you recognise; and at the end, if there is an end to such an abyss, learn to be humbled before others without even feeling it.",
+      "The Lord addresses this hidden passion in the Sermon on the Mount: [[s1]]. He does not forbid almsgiving, prayer or fasting, but He moves them out of sight. Of fasting He says: [[s2]]. What is done for the eyes of others is already paid for in their praise, and nothing remains. What is done before the Father in secret is kept, like wine sealed in the cellar. The work of today is small and quiet: to do some good that no one will see, and to say nothing about it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 6:1",
+        "tr": "kjv",
+        "quote": "Take heed that ye do not your alms before men, to be seen of them: otherwise ye have no reward of your Father which is in heaven",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 6:18",
+        "tr": "kjv",
+        "quote": "That thou appear not unto men to fast, but unto thy Father which is in secret: and thy Father, which seeth in secret, shall reward thee openly",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What good can I do today in secret, and keep hidden, without wishing anyone to know of it?",
+  "coherence": {
+    "agreement": "Vainglory feeds on everything, even fasting, silence and shabby clothes; ascetic labour that is displayed loses its savour like wine tasted too often, so we conquer vainglory step by step, guarding the mouth and loving dishonour.",
+    "roles": {
+      "core": "St John Cassian gives the core: self-esteem has many forms and appears in speech and silence, fasts and vigils; if it cannot tempt with fine clothes it tempts with shabby ones.",
+      "deepening": "Abba Isaiah deepens it: wine tasted too often loses its taste; so does ascetic labour revealed to others.",
+      "application": "St John Climacus applies it: begin with custody of the mouth and love of dishonour, then beat back each act of vainglory, and at last be humbled without feeling it."
+    },
+    "no_distortion": "'Silence' appears in Cassian only as one of vainglory's disguises; no ambiguous sense is mixed.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern vainglory.",
+        "agreement": "Fully consistent.",
+        "progression": "Diagnosis, image of loss, stages of cure.",
+        "voices": "Desert and Sinai voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about vainglory.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Its many forms, then how it destroys labour, then stages of victory.",
+        "voices": "Three different Fathers (john-cassian, isaiah-scetis, john-climacus); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Cassian, Eight Vices (self-esteem's many forms), Isaiah Disc. 12 (wine tasted too often) and Climacus 22.39 (stages in conquering vainglory) agree. Mt 6:1 and 6:18 checked. Cassian speaks in his own voice here; no grace question arises.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

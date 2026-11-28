@@ -1,0 +1,97 @@
+{
+  "id": "ward-sisoes-005",
+  "status": "published",
+  "use": "main",
+  "saint": "sisoes",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": "sisoes",
+    "label": "Abba Sisoes 5"
+  },
+  "excerpt": {
+    "text": "Abba Sisoes expressed himself freely one day, saying, 'Have confidence: for thirty years I have not prayed to God about my faults, but I have made this prayer to him: \"Lord Jesus, save me from my tongue,\" and until now every day, I fall because of it, and commit sin.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 213,
+      "printed_end": 213,
+      "pdf": 247,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Even a great elder prays for decades to be saved from his own tongue.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "prayer"
+  ],
+  "subthemes": [
+    "silence",
+    "jesus-prayer"
+  ],
+  "day_themes": [
+    "silence",
+    "jesus-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical prayer against sins of speech.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Characteristic humility of Sisoes.",
+      "reviewer_why": "Guarding the tongue."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Thirty years of one prayer.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

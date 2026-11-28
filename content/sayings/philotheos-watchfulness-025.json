@@ -1,0 +1,103 @@
+{
+  "id": "philotheos-watchfulness-025",
+  "status": "published",
+  "use": "main",
+  "saint": "philotheos-sinai",
+  "speaker": null,
+  "work": "philotheos-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 25,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Philotheos of Sinai, Forty Texts on Watchfulness 25"
+  },
+  "excerpt": {
+    "text": "Combine prayer with inner watchfulness, for watchfulness purifies prayer, while prayer purifies watchfulness. It is through unceasing watchfulness that we can perceive what is entering into us and can to some extent close the door against it, calling upon our Lord Jesus Christ to repel our malevolent adversaries. Attentiveness obstructs the demons by rebutting them; and Jesus, when invoked, disperses them together with all their fantasies.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 26,
+      "printed_end": 26,
+      "pdf": 613,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Watchfulness and prayer purify each other: attention sees the thought coming and the invoked name of Jesus disperses it.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "jesus-prayer",
+    "thoughts-and-provocations",
+    "attentiveness"
+  ],
+  "day_themes": [
+    "watchfulness-and-prayer",
+    "jesus-prayer",
+    "nepsis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Begins after 'listen and act accordingly'; stands alone."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on watchfulness, prayer, spiritual warfare: a teaching to take into the day.",
+      "reviewer_why": "Practical guarding with the name of Jesus."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Joining attentiveness with the invocation of Jesus is the heart of his teaching.",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Crisp reciprocal formula: watchfulness purifies prayer, prayer purifies watchfulness.",
+      "reviewer_why": "Watchfulness and prayer purify each other."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Ends inside a longer sentence or paragraph; the sense is not altered, but some nuance of context is lost.",
+      "reviewer_why": "No breathing technique; context consistent."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

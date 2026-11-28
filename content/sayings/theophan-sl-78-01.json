@@ -1,0 +1,103 @@
+{
+  "id": "theophan-sl-78-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 78,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 78"
+  },
+  "excerpt": {
+    "text": "There is no need to be troubled by injustices and wrongful accusations. He who causes them will be judged by God, and he who suffers them must bear them with good cheer and give thanks to God. Do not forget that there is another life in which everything here will be answered for, in praise or in remorse.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 307,
+      "printed_end": 308,
+      "pdf": 309,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not be troubled by injustice: leave the wrongdoer to God, bear it cheerfully with thanks, and remember the coming judgment.",
+  "senses": {
+    "judging": "judging-last-judgment"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "injustice",
+    "patience",
+    "thanksgiving"
+  ],
+  "day_themes": [
+    "injustice",
+    "patience",
+    "thanksgiving",
+    "bearing-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "self-contained",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "complete counsel",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "bearing wrongs",
+      "reviewer_why": "Bearing injustice."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "letter's theme",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'in praise or in remorse'",
+      "reviewer_why": "Clear."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 78 (PDF 309-310). Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,98 @@
+{
+  "id": "neilos-discourse-p0230",
+  "status": "published",
+  "use": "main",
+  "saint": "neilos-ascetic",
+  "speaker": null,
+  "work": "neilos-discourse",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Ascetic Discourse"
+  },
+  "excerpt": {
+    "text": "Those who have only just renounced the world find stillness hard to practice, for memory now has time to stir up all the filth that is within them, whereas previously it had no chance to do this because of their many preoccupations. But, though hard to practice, stillness will in time free the intellect from being disturbed by impure thoughts.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 230,
+      "printed_end": 230,
+      "pdf": 162,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Stillness is hard at first because memory stirs up what busyness hid, but in time it frees the mind.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "early-difficulty-of-stillness"
+  ],
+  "day_themes": [
+    "hesychia",
+    "solitude"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Difficulty, cause and outcome.",
+      "reviewer_why": "Problem and promise"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Encourages anyone who finds quiet unsettling.",
+      "reviewer_why": "Perseverance in stillness"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Stillness is the Discourse's goal.",
+      "reviewer_why": "Neilos on novices and stillness"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear, honest observation.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to context.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

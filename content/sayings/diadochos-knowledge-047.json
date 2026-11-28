@@ -1,0 +1,96 @@
+{
+  "id": "diadochos-knowledge-047",
+  "status": "published",
+  "use": "main",
+  "saint": "diadochos",
+  "speaker": null,
+  "work": "diadochos-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 47,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Spiritual Knowledge and Discrimination: One Hundred Texts, 47"
+  },
+  "excerpt": {
+    "text": "Fasting, while of value in itself, is not something to boast of in front of God, for it is simply a tool for training those who desire self-restraint. The ascetic should not feel proud because he fasts; but with faith in God he should think only of reaching his goal. For no artist ever boasts that his accomplishment is simply due to his tools; but he waits for the work itself to give proof of his skill.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 267,
+      "printed_end": 267,
+      "pdf": 187,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Fasting is a tool, not an achievement to boast of; the goal is what matters.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "humility"
+  ],
+  "subthemes": [
+    "fasting-as-tool"
+  ],
+  "day_themes": [
+    "fasting"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Claim, counsel and image.",
+      "reviewer_why": "Whole text 47"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Guards fasting from pride.",
+      "reviewer_why": "Fasting without pride"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Diadochos's teaching on measure in ascesis.",
+      "reviewer_why": "Diadochos' balance in ascesis"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The artist and his tools.",
+      "reviewer_why": "Artist and his tools"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

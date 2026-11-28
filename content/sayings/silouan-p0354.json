@@ -1,0 +1,98 @@
+{
+  "id": "silouan-p0354",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VIII 'On the Knowledge of God'"
+  },
+  "excerpt": {
+    "text": "We do not require wealth or learning in order to know the Lord - we must simply be obedient and sober, have a humble spirit and love our fellow-men. The Lord will love such a soul as this, of His own accord make Himself manifest to her and instruct her in love and humility, and give her all things needful for her to find rest in God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 354,
+      "printed_end": 354,
+      "pdf": 364,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Knowing God requires not wealth or learning but obedience, sobriety, humility and love of neighbour; then the Lord reveals Himself.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "knowledge-of-god",
+    "simplicity"
+  ],
+  "day_themes": [
+    "humility-and-knowledge-of-god",
+    "love-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "No outside referents ('such a soul' is inside the excerpt)."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete statement of conditions and result.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Accessible to every reader.",
+      "reviewer_why": "Encouraging and practical."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "His chapter on knowledge of God repeats this.",
+      "reviewer_why": "Knowledge of God through humility is central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Concrete list of four virtues.",
+      "reviewer_why": "Clear."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Unchanged.",
+      "reviewer_why": "Its own paragraph."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Checked on pdf 364 (the image's en-dash is normalised to a hyphen; not a word). | Reviewer: Checked on pdf 364 (the image's en-dash is normalised to a hyphen; not a word).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

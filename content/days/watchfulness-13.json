@@ -1,0 +1,134 @@
+{
+  "id": "watchfulness-13",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Thoughts in God's Sight",
+  "theme": "watchfulness",
+  "day_theme": "guarding-thoughts",
+  "sayings": [
+    {
+      "id": "isaiah-disc-15-01",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-26-38",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-31-03",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Abba Isaiah of Scetis, a fifth-century monk of Egypt who later lived near Gaza, writes in one of his Ascetic Discourses on caring for the soul, since the intellect cannot attend at once to the things of God and of the world. St John Climacus, a seventh-century abbot of Sinai, gives this image in the brief summary that closes the twenty-sixth step of The Ladder of Divine Ascent, on discernment. The Fifty Spiritual Homilies, handed down under the name of St Macarius the Egyptian, date from around 400.",
+  "meditation": {
+    "meanings": {
+      "isaiah-disc-15-01": "Since God sees every thought, we should be as ashamed to think in secret what we would be ashamed to do before others.",
+      "climacus-ladder-26-38": "As a sunbeam through a crack shows the finest dust in a house, so the fear of the Lord entering the heart reveals all one's sins.",
+      "macarius-hom-31-03": "If we do not yield the field to evil thoughts but compel our thoughts toward the Lord, He will come and take us to Himself, for all service to Him lies in the thoughts."
+    },
+    "paragraphs": [
+      "Abba Isaiah begins with God's gaze. God watches us in everything we do and sees through every thought, so what we would be ashamed to do before others we should be ashamed to think in secret. There is no private room hidden from Him. St John Climacus shows what happens when this awareness enters the heart. The fear of the Lord is like a ray of sunlight passing through a crack: it lights up the whole house and shows even the finest dust. Reverent fear does not make sins, but reveals the ones already there, so that they can be cleansed. St Macarius then gives the practical work. We must not grow slothful and hand over the field to unruly thoughts, but compel the mind and draw our thoughts to the Lord. Then the Lord will come and take us to Himself. All that pleases Him, he says, and all service of Him, is in the thoughts, and in the same homily he counsels us to seek the Lord within, in our thoughts.",
+      "The Psalmist stands in the same light and is not afraid of it: [[s1]]. To be known so completely is the beginning of prayer, not of despair. The Epistle to the Hebrews, speaking of the word of God that searches the heart, says the same: [[s2]]. Abba Isaiah's counsel lets this truth shape the hidden life: the thought I would not speak aloud is already spoken before God. The question for the day is whether our thoughts, as well as our deeds, are offered to Him."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 138:2",
+        "tr": "brenton",
+        "quote": "Thou knowest my down-sitting and mine up-rising: thou understandest my thoughts long before",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Heb 4:13",
+        "tr": "kjv",
+        "quote": "Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of him with whom we have to do",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which thought that I entertain in secret would I be ashamed to act out before others, and will I turn it toward the Lord?",
+  "coherence": {
+    "agreement": "God sees every thought, so we should be ashamed to think in secret what we would not do in public; the fear of the Lord, like a sunbeam, shows up the finest dust, and we compel our thoughts toward the Lord.",
+    "roles": {
+      "core": "Abba Isaiah gives the core: God sees through every thought; be ashamed to think in secret what you would be ashamed to do before others.",
+      "deepening": "St John Climacus deepens it: as a sunbeam through a crack shows up the finest dust, so the fear of the Lord reveals all one's sins.",
+      "application": "St Macarius applies it: do not give the field over to evil thoughts but force them to the Lord; all service is in the thoughts."
+    },
+    "no_distortion": "'Fear of the Lord' in Climacus is reverent awe (fear-of-god).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about guarding thoughts before the God who sees.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, revelation of sin, practice.",
+        "voices": "Desert and Sinai voices: two buckets.",
+        "fit": "Balanced in length and tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: thoughts before God's gaze.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "God sees every thought, fear of God reveals sins, force thoughts toward the Lord.",
+        "voices": "Isaiah of Scetis, Climacus, Pseudo-Macarius.",
+        "fit": "Lengths 46/37/58 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Isaiah Disc. 15, Ladder 26 summary 38 and Macarius Hom. 31.3 ('seeking Him in thy thoughts', same paragraph) verified. Ps 138:2 LXX and Heb 4:13 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

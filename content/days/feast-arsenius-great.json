@@ -1,0 +1,146 @@
+{
+  "id": "feast-arsenius-great",
+  "status": "published",
+  "kind": "feast",
+  "title": "Never Regretting Silence",
+  "theme": "stillness",
+  "day_theme": "silence",
+  "sayings": [
+    {
+      "id": "ward-arsenius-040",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-1-25-p0126",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-048-20",
+      "role": "application"
+    }
+  ],
+  "feast_for": "arsenius-great",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Arsenius the Great (†c. 449), a learned man of rank at the imperial court, left the palace for the desert of Scetis, where he became renowned for his silence and austerity; this saying is from the Sayings of the Desert Fathers. Unseen Warfare, the guide to the inner struggle edited by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse, speaks in its chapter on controlling the tongue of what much talking does to the heart. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, promises the fruit of a guarded tongue in his Ascetical Homilies.",
+  "meditation": {
+    "meanings": {
+      "ward-arsenius-040": "Arsenius reminded himself why he had left the world: he had often regretted speaking, never keeping silent.",
+      "unseen-warfare-1-25-p0126": "Much talking opens the door of the soul, lets the warmth of the heart escape and lets the passions creep in.",
+      "isaac-hom-048-20": "God gives compunction and self-knowledge to the one who guards his tongue, while an unbridled tongue keeps the soul in darkness."
+    },
+    "paragraphs": [
+      "St Arsenius speaks to himself, recalling why he left the world, and gives a rule learned by long experience: he often repented of having spoken, but never of having kept silent. Unseen Warfare explains what lies behind this. Much speaking opens the door of the soul, and the warmth that prayer has kindled in the heart escapes at once; attention is drawn away from oneself, and the passions slip in unnoticed, so that by the end of idle talk the heart may have agreed to things it would earlier have refused. St Isaac shows the reward of the opposite path. Guard your tongue, and God gives the gift of compunction, by which a person sees his own soul and enters into spiritual joy; let the tongue defeat you, and the soul cannot escape from darkness.",
+      "The silence of St Arsenius had its root in a call he received after withdrawing to the solitary life, when at prayer he heard a voice telling him to flee, to keep silence and to pray always [[f1]]. His silence was not a withdrawal into himself but room made for prayer. The Psalmist asks God for the same guard: [[s1]]. It is a prayer, because the door of the lips is kept by God's help and not by willpower alone. The question for his feast is about the conversations of this day."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 140:3",
+        "tr": "brenton",
+        "quote": "Set a watch, O Lord, on my mouth, and a strong door about my lips",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": [
+      {
+        "id": "f1",
+        "mode": "paraphrase",
+        "saint": "arsenius-great",
+        "work": "ward",
+        "ref": {
+          "kind": "saying",
+          "volume": null,
+          "part": null,
+          "number": 2,
+          "paragraph": null,
+          "abba": "arsenius",
+          "label": "Abba Arsenius 2"
+        },
+        "page": {
+          "pdf": 43,
+          "printed": 9
+        },
+        "anchor_sha": "8ba6102c07e3891689dfc9fc6e7fa993496c459e235af35c31b0bed89cadec99"
+      }
+    ]
+  },
+  "question": "In which conversation today can I say less, so that the warmth of prayer is kept in my heart?",
+  "coherence": {
+    "agreement": "Silence guards the soul: speech is often regretted because much talking lets the heart's warmth escape, while a guarded tongue opens the way to compunction and self-knowledge.",
+    "roles": {
+      "core": "St Arsenius' maxim gives the plain teaching: silence is never regretted.",
+      "deepening": "Unseen Warfare explains why: verbosity opens the door of the soul and lets warmth and attention escape.",
+      "application": "St Isaac gives the practice and its fruit: guard the tongue and receive compunction."
+    },
+    "no_distortion": "'Silence' is the virtue of a restrained tongue in all three (silence-virtue), never sullen withdrawal; 'warmth' in Unseen Warfare is the pious warmth of the heart in prayer.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about guarding speech as a spiritual discipline.",
+        "agreement": "Each supports the other; none overstates silence against charity.",
+        "progression": "A maxim, then the inner mechanism, then the practice and its reward.",
+        "voices": "Desert, Russian and Syriac traditions.",
+        "fit": "Unseen Warfare is fuller and more analytical than Arsenius' one line, but the tone is consistent."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about guarding the tongue and silence.",
+        "agreement": "Same sense (silence as a virtue) throughout.",
+        "progression": "Arsenius's rule, then why speech empties the heart, then the fruit of a guarded tongue (compunction).",
+        "voices": "Three different Fathers (arsenius-great, nicodemus-hagiorite, isaac-syrian); 3 era buckets (egyptian-desert, russian-athonite, syriac).",
+        "fit": "Similar length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Arsenius 40 (the deathbed saying, Ward PDF 52), Unseen Warfare 1.25 and Isaac Hom. 48 read in context. The life facts agree with Ward's headnote. The paraphrase of Arsenius 2 (the voice telling him to flee, keep silence and pray; Ward PDF 43) is faithful and its locator is correct. Ps 140:3 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

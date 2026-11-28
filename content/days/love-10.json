@@ -1,0 +1,133 @@
+{
+  "id": "love-10",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Love Kindled by Love",
+  "theme": "love",
+  "day_theme": "love-of-god",
+  "sayings": [
+    {
+      "id": "cassian-conf-11-07",
+      "role": "core"
+    },
+    {
+      "id": "theophan-sl-50-01",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-11-15-b",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "Abba Chaeremon, an aged elder of the Egyptian desert, speaks on perfection in the eleventh of St John Cassian's Conferences, describing the passage from fear of punishment and hope of reward to love; Cassian recorded these talks in Latin in Gaul in the fifth century. St Theophan the Recluse (1815-1894), a Russian bishop who lived his last decades in seclusion, writes in his letters on the spiritual life about keeping God in remembrance. The Fifty Spiritual Homilies, traditionally attributed to St Macarius the Egyptian, close Homily 11 with encouragement to keep knocking at God's door.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-11-07": "True perfection is reached when, as God first loved us for nothing but our salvation, we love Him for nothing but His own love.",
+      "theophan-sl-50-01": "Once we have felt the Lord's love for us we cannot remain indifferent to Him, and keeping the heart under that conviction turns its warmth into a flame of love.",
+      "macarius-hom-11-15-b": "The Lord is nearer to us than the body is to the soul, ready to open the locked doors of the heart and give the riches of heaven, if only we keep seeking Him to the end."
+    },
+    "paragraphs": [
+      "Abba Chaeremon describes the summit of the spiritual life. We begin by avoiding sin from fear of punishment or hope of reward, but perfection is reached only when, as God first loved us for nothing but our salvation, we love Him for nothing but His own love. St Theophan shows how such love is born in us. Love ignites love. Once we have felt the Lord's love for us we cannot remain indifferent, and the heart is drawn to Him in gratitude; if we keep it under the conviction of that love, its warmth soon grows into a flame. In the same letter he urges his reader to recall the many hidden mercies of God in her own life, for these warm the heart most of all. The homily of St Macarius assures us that this love is not distant. The Lord is nearer than the body is to the soul, ready to open the locked doors of the heart, if only we continue seeking Him to the end.",
+      "Abba Chaeremon leans on St John's words, which stand at the root of all three sayings: [[s1]]. Our love is always an answer, never the first word. And the Lord who is so near gives His own promise to those who persevere in seeking: [[s2]]. In this Paschal season the Church sings of a love that went down to death and rose again for us, and that love is the conviction St Theophan asks us to keep before the heart. To remember it often, and to keep knocking, is the whole of our part."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 John 4:19",
+        "tr": "kjv",
+        "quote": "We love him, because he first loved us",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 7:7",
+        "tr": "kjv",
+        "quote": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What mercy of God in my own life can I recall today and thank Him for with all my heart?",
+  "coherence": {
+    "agreement": "Perfection is to love God for His own sake, as He first loved us; once we have felt His love the heart is kindled from warmth into flame, and the Lord is nearer than the soul to the body for those who keep seeking Him.",
+    "roles": {
+      "core": "Abba Chaeremon in Cassian gives the core: as He first loved us for nothing but our salvation, so we love Him for nothing but His own love.",
+      "deepening": "St Theophan deepens it: love ignites love; keep the heart under the conviction of the Lord's love, and its warmth will grow into flame.",
+      "application": "St Macarius applies it: nearer than the body to the soul is the Lord, ready to open the heart's locked doors, if only we keep seeking Him."
+    },
+    "no_distortion": "'Love' is love of God in all three; Theophan's 'warmth' is grace-filled fervour, not emotion alone.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about love for God.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, its kindling, perseverance.",
+        "voices": "Desert and Russian voices: two buckets.",
+        "fit": "Balanced in length and tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about love of God answering God's love.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Love Him for His love alone, then love ignites love, then He is near to those who keep seeking.",
+        "voices": "Three different Fathers (chaeremon, theophan-recluse, macarius-homilies); 2 era buckets (egyptian-desert, russian-athonite).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Abba Chaeremon, rightly named as Cassian's speaker (Conf. 11.7, from fear and hope to love), Theophan Letter 50 ('love ignites love') and Macarian Homily 11.15 agree. No semi-Pelagian reading: the saying and meditation ground our love wholly in God's prior love ('Our love is always an answer, never the first word'; 1 John 4:19, which Chaeremon himself cites). Mt 7:7 apt for 'knocking'. Paschal reference fits the season.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

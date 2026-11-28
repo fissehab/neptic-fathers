@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/schedule_state.schema.json",
+  "title": "Schedule state (content/schedule_state.json, generated, append-only), frozen (DESIGN 4.7)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["snapshots"],
+  "properties": {
+    "snapshots": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["effective_date", "content_hash", "G", "roster", "last_shown"],
+      "properties": {
+        "effective_date": {"$ref": "_defs.schema.json#/$defs/date"},
+        "content_hash": {"type": "string", "minLength": 8},
+        "G": {"type": "integer", "minimum": 0},
+        "roster": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["day_id", "seasons", "theme"],
+          "properties": {"day_id": {"type": "string"}, "seasons": {"type": "array", "items": {"type": "string"}}, "theme": {"type": "string"}}}},
+        "last_shown": {"type": "object", "additionalProperties": {"anyOf": [{"$ref": "_defs.schema.json#/$defs/date"}, {"type": "null"}]}},
+        "withdrawn": {"type": "array", "items": {"type": "string"}}
+      }}}
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "maximos-love1-010",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 10,
+    "paragraph": null,
+    "abba": null,
+    "label": "Four Hundred Texts on Love, 1.10"
+  },
+  "excerpt": {
+    "text": "When in the intensity of its love for God the intellect goes out of itself, then it has no sense of itself or of any created thing. For when it is illumined by the infinite light of God, it becomes insensible to everything made by Him, just as the eye becomes insensible to the stars when the sun rises.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 54,
+      "printed_end": 54,
+      "pdf": 281,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Love for God so fills the mind with His light that created things fade, as stars vanish at sunrise.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "ecstasy-of-love"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "pure-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Statement and image.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Lifts the heart to the goal of love.",
+      "reviewer_why": "Love for God"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Love for God is the subject of the whole work.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stars at sunrise.",
+      "reviewer_why": "Stars at sunrise"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

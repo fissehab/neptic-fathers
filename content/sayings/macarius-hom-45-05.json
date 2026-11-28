@@ -1,0 +1,98 @@
+{
+  "id": "macarius-hom-45-05",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 45,
+    "paragraph": 5,
+    "abba": null,
+    "label": "Homily 45, §5"
+  },
+  "excerpt": {
+    "text": "All the creation is governed by Him; and yet He did not fix His throne in them, or establish communion with them, but was well pleased with man alone, entering into communion with him, and resting in him. Seest thou the kinship of God with man, and of man with God? Therefore the sagacious and prudent soul, after going the round of all created things, found no rest for herself, except in the Lord; and the Lord was well pleased in nothing except in man alone.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 284,
+      "printed_end": 284,
+      "pdf": 340,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "God rests in man alone among creatures, and the soul finds rest in nothing but God: such is their kinship.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "kinship-with-god",
+    "rest-in-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "hesychia",
+    "rest-in-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Him' is God, named in the next sentence; otherwise complete.",
+      "reviewer_why": "\"them\" refers to \"all the creation\"; clear"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Statement, question and conclusion.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Points the restless soul to its true rest.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Kinship of God and the soul is the climax of Homily 45.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'Found no rest for herself, except in the Lord.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "macarius-hom-31-03",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 31,
+    "paragraph": 3,
+    "abba": null,
+    "label": "Homily 31, §3"
+  },
+  "excerpt": {
+    "text": "If we do not become slothful and give over the field to the unruly thoughts of evil, but compel our minds to obey our will, forcing our thoughts to the Lord, assuredly the Lord will come to us with His will and take us in unto Himself in truth. All well-pleasing and all service are in the thoughts.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 230,
+      "printed_end": 230,
+      "pdf": 286,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "If we steadily turn our thoughts to the Lord instead of yielding them to evil, he will come and take us to himself; all true service lies in the thoughts.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "gathering-the-mind",
+    "self-compulsion"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained conditional and maxim.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Condition, promise and principle.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical call to direct the thoughts to God.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Thesis of Homily 31 (the service of God consists in gathering the thoughts).",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'All well-pleasing and all service are in the thoughts.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

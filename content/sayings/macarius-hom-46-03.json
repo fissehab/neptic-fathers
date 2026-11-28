@@ -1,0 +1,99 @@
+{
+  "id": "macarius-hom-46-03",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 46,
+    "paragraph": 3,
+    "abba": null,
+    "label": "Homily 46, §3"
+  },
+  "excerpt": {
+    "text": "A babe has no force to accomplish anything, and is unable to go on its own feet to its mother; but yet it rolls itself, and makes a noise, and cries, seeking after its mother. The mother meanwhile pities it, and rejoices that the little one seeks after her with pains and crying; and though the babe cannot come to her, yet because of the child's much seeking the mother comes to it herself, all over-mastered by love for her babe, and takes it up, and cherishes it, and nurses it with great affection. This is what God does, in His kindness towards man, with the soul that comes to Him and longs for Him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 287,
+      "printed_end": 287,
+      "pdf": 343,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Like a helpless infant crying for its mother, the soul that longs and cries for God moves him to come to it in love.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "crying-to-god",
+    "grace-and-effort"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "grace-and-effort",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete parable and application.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and meaning.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Deep consolation for those who feel powerless.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The classic Macarian picture of grace answering our longing.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The infant crying until its mother comes.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. Transcription note: source reads \"over-mastered\"; record has \"overmastered\".",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

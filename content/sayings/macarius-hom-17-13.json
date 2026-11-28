@@ -1,0 +1,97 @@
+{
+  "id": "macarius-hom-17-13",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": 13,
+    "abba": null,
+    "label": "Homily 17, §13"
+  },
+  "excerpt": {
+    "text": "Some imagine that because they abstain from marriage and other visible things, they are already saints. That is not so. Evil still lives and lifts itself up in the mind and in the heart. The saint is one who is cleansed and sanctified in the inner man.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 148,
+      "printed_end": 148,
+      "pdf": 204,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Outward abstinence does not make a saint; holiness is the cleansing of the inner man.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "asceticism"
+  ],
+  "subthemes": [
+    "inner-holiness"
+  ],
+  "day_themes": [
+    "pure-in-heart-see-god",
+    "renunciation",
+    "fasting"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Error, correction, definition.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Warns against outward piety.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Inner cleansing over outward practice is central to the Homilies.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'The saint is one who is cleansed ... in the inner man.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

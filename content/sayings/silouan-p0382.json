@@ -1,0 +1,101 @@
+{
+  "id": "silouan-p0382",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IX 'On Love'"
+  },
+  "excerpt": {
+    "text": "Let us consider how each day we eat bread and drink water, yet on the morrow our bodies need drink and food again. In like manner the recollection of God's bounties never wearies the soul but disposes her still more to think on God. Or again: the more wood you pile on a fire, the more heat you get, and thus it is with God - the more you think on Him, the more are you fired with love and fervour towards Him.",
+    "ocr": true,
+    "ocr_corrections": [
+      {
+        "source": "1s",
+        "excerpt": "is",
+        "pdf_page": 392,
+        "checked": "curator D2, page image work/page_images/silouan-p0392.png, 2026-11-28"
+      }
+    ],
+    "page": {
+      "printed": 382,
+      "printed_end": 382,
+      "pdf": 392,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "As the body needs daily bread, the soul never tires of remembering God's gifts; like wood on a fire, the more we think of God the more we burn with love.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "remembrance-of-god"
+  ],
+  "day_themes": [
+    "remembrance-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Starts at 'Let us consider', after the transitional 'Let us turn back and speak of the same things again'; no outside referents remain."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete pair of images.",
+      "reviewer_why": "Two analogies, both complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Encouraging.",
+      "reviewer_why": "Encourages remembrance of God."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Remembrance of God.",
+      "reviewer_why": "Remembrance of God is central to his teaching on prayer."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Bread and fire images.",
+      "reviewer_why": "Bread and wood-on-the-fire images are vivid."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Unchanged.",
+      "reviewer_why": "Unaltered."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Correction '1s'->'is' confirmed on pdf 392. The transitional opener was correctly left out. | Reviewer: Correction '1s'->'is' confirmed on pdf 392. The transitional opener was correctly left out.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

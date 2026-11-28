@@ -1,0 +1,97 @@
+{
+  "id": "climacus-ladder-27-61",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 27,
+    "paragraph": 61,
+    "abba": null,
+    "label": "Step 27, 61"
+  },
+  "excerpt": {
+    "text": "Let the remembrance of Jesus be present with each breath, and then you will know the value of solitude.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 116,
+      "printed_end": 116,
+      "pdf": 116,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Joining the remembrance of Jesus to every breath reveals the worth of stillness.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "stillness"
+  ],
+  "subthemes": [
+    "jesus-prayer",
+    "hesychia"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "hesychia"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete in itself.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Short, but a whole counsel.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A direct practice of the Jesus Prayer.",
+      "reviewer_why": "Jesus Prayer joined to breath"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The classic Ladder text on the Jesus Prayer, cited throughout the hesychast tradition.",
+      "reviewer_why": "Step 27, a classic hesychast text"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Breath and name: unforgettable.",
+      "reviewer_why": "Very memorable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole paragraph.",
+      "reviewer_why": "Separate saying"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

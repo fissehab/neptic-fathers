@@ -1,0 +1,98 @@
+{
+  "id": "gregorys-commandments-060",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-commandments",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 60,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Gregory of Sinai, On Commandments and Doctrines 60"
+  },
+  "excerpt": {
+    "text": "The source and ground of our distractive thoughts is the fragmented state of our memory. The memory was originally simple and one-pointed, but as a result of the fall its natural powers have been perverted: it has lost its recollectedness in God and has become compound instead of simple, diversified instead of one-pointed.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 222,
+      "printed_end": 222,
+      "pdf": 1032,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Distracting thoughts come from a memory fragmented by the fall; once simple and recollected in God, it has become scattered.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "stillness"
+  ],
+  "subthemes": [
+    "thoughts-and-provocations",
+    "memory"
+  ],
+  "day_themes": [
+    "distraction-in-prayer",
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole text 60; defines its own terms."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete diagnosis; the remedy (mindfulness of God) follows in 61, but the diagnosis is a full teaching."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on watchfulness, stillness: a teaching to take into the day.",
+      "reviewer_why": "Explains why thoughts scatter, a daily experience."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "His diagnosis of distraction, foundation for mindfulness of God (61).",
+      "reviewer_why": "Restoration of the fragmented memory is central to Gregory's hesychasm."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Memory once one-pointed, now diversified.",
+      "reviewer_why": "'Compound instead of simple, diversified instead of one-pointed.'"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "No qualification from 59 or 61 changes the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

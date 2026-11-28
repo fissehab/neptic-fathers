@@ -1,0 +1,100 @@
+{
+  "id": "theophan-sl-19-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 19"
+  },
+  "excerpt": {
+    "text": "Maintain the conviction that our disorderliness is not natural to us, and do not listen to those who say, “It is no use talking about it, because that is just how we are made, and you cannot do anything about it.” That is not how we are made, and if we undertake to cure ourselves, then we will be able to do something about it.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 101,
+      "printed_end": 101,
+      "pdf": 103,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Our inner disorder is not our true nature, so it can be healed if we undertake the cure.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "hope",
+    "healing-of-soul",
+    "fallen-nature"
+  ],
+  "day_themes": [
+    "hope",
+    "healing-of-soul",
+    "fallen-nature",
+    "return-to-the-image"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "clear",
+      "reviewer_why": "'Our disorderliness' is understandable."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "complete",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "against despair",
+      "reviewer_why": "Hope of healing."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "key point of letter 19",
+      "reviewer_why": "Central to his early letters."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "rebuts 'that is just how we are made'",
+      "reviewer_why": "Quoted objection is vivid."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 19. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<!--
+  The app icon (DESIGN §2.4): the oil-lamp flame over an open book, on oxblood.
+  Rendered by the build with Playwright into the PNG icons:
+    icon.html?size=192            any-purpose icons (192, 512) and apple-touch-icon (180)
+    icon.html?size=512&maskable=1 maskable icon: the art sits inside the 80% safe zone
+  The page sizes itself to the requested square; screenshot the #icon element.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Neptic Fathers icon</title>
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; }
+  #icon { display: block; width: var(--s, 512px); height: var(--s, 512px); }
+</style>
+</head>
+<body>
+<svg id="icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Neptic Fathers">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="34%" r="42%">
+      <stop offset="0" stop-color="#F7D98A" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#F7D98A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF1C9"/>
+      <stop offset=".55" stop-color="#F2C35B"/>
+      <stop offset="1" stop-color="#D9862E"/>
+    </linearGradient>
+  </defs>
+  <rect id="bg" width="512" height="512" rx="112" fill="#7A1F2B"/>
+  <g id="art">
+    <circle cx="256" cy="176" r="150" fill="url(#glow)"/>
+    <!-- flame -->
+    <path d="M256 62c42 52 66 92 66 128a66 66 0 0 1-132 0c0-36 24-76 66-128Z" fill="url(#flame)"/>
+    <path d="M256 140c17 23 26 40 26 56a26 26 0 0 1-52 0c0-16 9-33 26-56Z" fill="#FFF8E6"/>
+    <!-- lamp -->
+    <path d="M196 262h120c-6 22-30 36-60 36s-54-14-60-36Z" fill="#E9C46A"/>
+    <rect x="244" y="252" width="24" height="12" rx="4" fill="#C99A3A"/>
+    <!-- open book -->
+    <path d="M78 330c64-22 122-16 178 20 56-36 114-42 178-20v104c-64-22-122-16-178 20-56-36-114-42-178-20Z" fill="#F6EBD9"/>
+    <path d="M256 350v104" stroke="#7A1F2B" stroke-width="8" stroke-linecap="round"/>
+    <path d="M110 362c42-10 82-6 118 12M110 392c42-10 82-6 118 12M284 374c36-18 76-22 118-12M284 404c36-18 76-22 118-12" stroke="#C9B48F" stroke-width="7" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var size = parseInt(q.get("size") || "512", 10);
+    var icon = document.getElementById("icon");
+    icon.style.setProperty("--s", size + "px");
+    if (q.get("maskable") === "1") {
+      // Full-bleed background; art scaled into the central 80% safe zone.
+      document.getElementById("bg").setAttribute("rx", "0");
+      document.getElementById("art").setAttribute("transform", "translate(51.2 51.2) scale(0.8)");
+    }
+    if (q.get("square") === "1") document.getElementById("bg").setAttribute("rx", "0");
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+{
+  "id": "humility-01",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Humility, the Light of Every Virtue",
+  "theme": "humility",
+  "day_theme": "humility-before-god",
+  "sayings": [
+    {
+      "id": "climacus-ladder-25-16",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-057-04",
+      "role": "deepening"
+    },
+    {
+      "id": "maximos-love3-014",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Climacus, the seventh-century abbot of Sinai, writes in Step 25 of The Ladder of Divine Ascent, on humility. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, speaks of the reward of ascetic labour in his Ascetical Homilies. St Maximos the Confessor (†662), monk and defender of the faith, gives this counsel in the Four Hundred Texts on Love, found in the second volume of the Philokalia. All three speak of humility as lowliness before God; Isaac's reward is the taste of grace in the soul, not wages.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-25-16": "As all visible things take their light from the sun, so all that is done rightly takes its strength from humility, without which everything decays.",
+      "isaac-hom-057-04": "Until a man becomes humble he does not taste the help of his virtue, for the reward is given not for labour but for humility.",
+      "maximos-love3-014": "Comparing ourselves with weaker people leads to conceit, while striving to fulfil the commandment of love leads to the height of humility."
+    },
+    "paragraphs": [
+      "St John Climacus begins with the sun. All visible things are lit by it, and all that is done according to right reason draws its strength from humility; where there is no light everything is dark, and where there is no humility all that we have is rotten. Humility is not one virtue among others but the light in which all of them live. St Isaac explains a puzzle that follows from this. One may practise an excellent virtue for a long time and not perceive the taste of its help, and he says not to wonder at it: until a man becomes humble he does not receive the reward of his labour, for the recompense is given not for labour but for humility. St Maximos shows how humility is gained in practice. Do not measure yourself against those weaker than you, which leads into the pit of conceit; apply yourself to the commandment of love, and you will reach the height of humility.",
+      "The Lord teaches the same in His parable of the servant who comes in from the field: [[s1]]. Labour done is not a claim on God; the reward is His gift to the humble. St Paul warns against the very comparison St Maximos forbids: [[s2]]. The only measure that keeps us humble is the one God gives, the commandment of love, before which every one of us is still a beginner. Against that measure, the virtues we are tempted to count lose their weight, and the light of humility can shine on them. The question for today is about how we measure ourselves."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Luke 17:10",
+        "tr": "kjv",
+        "quote": "We are unprofitable servants: we have done that which was our duty to do",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "2 Cor 10:12",
+        "tr": "kjv",
+        "quote": "they measuring themselves by themselves, and comparing themselves among themselves, are not wise",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "With whom do I compare myself, and how would measuring myself by the commandment of love change my day?",
+  "coherence": {
+    "agreement": "Humility gives every virtue its force as the sun gives light; the reward is given not for labour but for humility, so we measure ourselves against the commandment of love, not against weaker men.",
+    "roles": {
+      "core": "St John Climacus gives the core: all that is done rightly gets its force from humility; without it all we have is rotten.",
+      "deepening": "St Isaac deepens it: until a man becomes humble he does not receive the reward of his labour; the recompense is for humility.",
+      "application": "St Maximos applies it: do not compare yourself with weaker men but apply yourself to the commandment of love, and you will reach humility."
+    },
+    "no_distortion": "'Humility' is lowliness before God in all three; Isaac's 'reward' is grace tasted in the soul, not wages.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about humility as the root of virtue.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, consequence, practice.",
+        "voices": "Sinai, Syriac and Byzantine voices.",
+        "fit": "Equal length and tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about humility as the ground of everything.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, then reward given for humility not labour, then a practice (do not compare yourself with the weak).",
+        "voices": "Three different Fathers (john-climacus, isaac-syrian, maximos-confessor); 3 era buckets (byzantine-neptic, sinai-palestine, syriac).",
+        "fit": "Similar length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Ladder 25.16, Isaac Hom. 57 and Maximos Love 3.14 read in context. Luke 17:10 and 2 Cor 10:12 verified. Fixed in place: the meditation put the clause 'which no one fulfils completely' into Maximos's paraphrase, but Maximos does not say it. The clause was removed. The writer's own later line ('every one of us is still a beginner') is kept as our words.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

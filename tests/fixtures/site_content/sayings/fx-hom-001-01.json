@@ -1,0 +1,94 @@
+{
+ "id": "fx-hom-001-01",
+ "status": "published",
+ "use": "main",
+ "saint": "st-gamma",
+ "speaker": null,
+ "work": "fx-homilies",
+ "translation": "fx-homilies-1984",
+ "ref": {
+  "kind": "saying",
+  "volume": null,
+  "part": null,
+  "number": 1,
+  "paragraph": null,
+  "abba": null,
+  "label": "Homily 1"
+ },
+ "excerpt": {
+  "text": "Fixture saying fx-hom-001-01. This is synthetic fixture text standing in for a verified saying of the Fathers. It has no source in any book and exists only so that the build, the pages and the cards can be tested. ",
+  "ocr": false,
+  "ocr_corrections": [],
+  "page": {
+   "printed": 12,
+   "printed_end": 12,
+   "pdf": 22,
+   "scheme": "printed"
+  }
+ },
+ "source_note": null,
+ "teaching": "A synthetic teaching statement.",
+ "senses": {},
+ "roles": [
+  "core",
+  "deepening",
+  "application"
+ ],
+ "themes": [
+  "humility"
+ ],
+ "subthemes": [
+  "not-judging"
+ ],
+ "day_themes": [
+  "not-judging"
+ ],
+ "review_flag": null,
+ "feast_eligible": false,
+ "scores": {
+  "standalone": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  },
+  "complete": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  },
+  "edifying": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  },
+  "central": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  },
+  "memorable": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  },
+  "undistorted": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  }
+ },
+ "review": {
+  "curator": "accept",
+  "reviewer": "accept",
+  "reason": "fixture",
+  "lint_override": null,
+  "date": "2026-11-28"
+ },
+ "audio": null
+}

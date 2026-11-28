@@ -1,0 +1,95 @@
+{
+  "id": "macarius-hom-07-03",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": 3,
+    "abba": null,
+    "label": "Homily 7, §3"
+  },
+  "excerpt": {
+    "text": "The things of grace are attended by joy, peace, love, and truth. Truth itself compels man to seek truth. But the forms of sin are disordered, and have nothing of love or joy towards God. Endive looks like lettuce; but one is sweet, and the other, for all its likeness, is bitter.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 62,
+      "printed_end": 62,
+      "pdf": 118,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Grace is known by joy, peace, love and truth; sin's imitations are disordered and bitter, however alike they look.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "discerning-spirits"
+  ],
+  "day_themes": [
+    "discernment",
+    "enemy-tactics"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Begins the Answer to a question on discerning grace from its counterfeit; clear alone.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Criteria and image.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Gives a usable test for discernment.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Discernment of grace and delusion recurs throughout the Homilies.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Endive and lettuce.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The opening of Macarius's answer.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

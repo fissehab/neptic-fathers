@@ -1,0 +1,98 @@
+{
+  "id": "shenouda-wars-p0077",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_wars",
+  "translation": "shenouda-wars-coepa-1997",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Chapter 3: The intrigues of the devil"
+  },
+  "excerpt": {
+    "text": "If you are going along the spiritual way and you fall, do not think that you cannot walk and get desperate, but rise and proceed on the way. The devil envies your steps and wants to hinder them. Do not let his obstacles lead you to despair. On the contrary, rise more powerful and know that were you not successful in the spiritual work, the devil would not fight you!",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 77,
+      "printed_end": 78,
+      "pdf": 77,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "When you fall on the spiritual way, rise and go on: the very fact that the devil fights you shows that your effort is worth something.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "repentance"
+  ],
+  "subthemes": [
+    "hope-against-despair",
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "courage-and-perseverance",
+    "fervour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own conditional; no outside reference.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel and its reason; the rhetorical question that follows is left out.",
+      "reviewer_why": "Complete counsel"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Directly heals despair after a fall.",
+      "reviewer_why": "Strong encouragement"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The war of despair is one of the book's main sections.",
+      "reviewer_why": "Central to his teaching on despair"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Turns the enemy's attack into a sign of success.",
+      "reviewer_why": "'Were you not successful, the devil would not fight you' is striking"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Heading plus its paragraph, unbroken.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Strong counsel against despair after a fall; 0% quotation, entirely his own voice.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

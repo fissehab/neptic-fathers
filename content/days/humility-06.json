@@ -1,0 +1,133 @@
+{
+  "id": "humility-06",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Humility That Uproots Pride",
+  "theme": "humility",
+  "day_theme": "pride-and-humility",
+  "sayings": [
+    {
+      "id": "theodoros-century-027",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-1-09-p0041",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-25-56",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theodoros the Great Ascetic wrote the Century of Spiritual Texts preserved in the Philokalia; he is usually identified with a bishop of Edessa, though his dates are uncertain. Unseen Warfare is a book on the inner struggle that began in the West with Lorenzo Scupoli and was reworked for Orthodox readers by St Nicodemus the Hagiorite on Mount Athos and later by St Theophan the Recluse in Russia; this chapter warns against pride of the mind. St John Climacus, the seventh-century abbot of Sinai, writes on humility in Step 25 of The Ladder of Divine Ascent.",
+  "meditation": {
+    "meanings": {
+      "theodoros-century-027": "Humility uproots the passions that arrogant thoughts feed, and makes the soul a dwelling of the Lord.",
+      "unseen-warfare-1-09-p0041": "Pride of the mind, trusting its own opinion above everyone else's, is harder to heal than pride of the will, because it refuses the counsel that could cure it.",
+      "climacus-ladder-25-56": "Whoever asks God for less than he deserves receives more, as the publican and the thief did."
+    },
+    "paragraphs": [
+      "St Theodoros sets two dwellings side by side: the Lord makes His home in the humble soul, while shameful passions crowd the heart of the proud. Arrogant thoughts strengthen the passions, and humility roots them out, which is why he calls it their executioner. Unseen Warfare then shows where pride hides most deeply. A proud will can be corrected by accepting a good yoke, but when the mind is convinced that its own opinion is better than everyone else's, it refuses the very counsel that could heal it; the same chapter urges the reader to submit his judgement to others before this pride sinks into the marrow. St John Climacus carries the teaching into prayer. The humble man asks God for less than he deserves and receives more: the publican asked for forgiveness and went home justified, and the thief asked only to be remembered and inherited Paradise.",
+      "Solomon had already spoken the rule that runs through all three: [[s1]]. The Lord ends the parable of the publican, which St John recalls, with the same reversal: [[s2]]. The publican did not defend his own opinion of himself before God; he asked for mercy, and he was lifted up. Pride of mind is the opposite stance, a heart that has already decided it knows best and so leaves no room for the Lord to dwell. The three Fathers therefore point to one road, which begins with laying down our own judgement and asking less than we think we are owed."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Prov 3:34",
+        "tr": "brenton",
+        "quote": "The Lord resists the proud; but he gives grace to the humble",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 18:14",
+        "tr": "kjv",
+        "quote": "every one that exalteth himself shall be abased; and he that humbleth himself shall be exalted",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where today do I insist that my own opinion is best, and can I yield it, asking God only for mercy?",
+  "coherence": {
+    "agreement": "The Lord dwells in the humble and humility is the executioner of the passions; a mind proud of its own opinion is the hardest of all to heal, so we ask God for less than we deserve, like the publican and the thief.",
+    "roles": {
+      "core": "St Theodoros gives the core: nothing uproots the evil herbs of the soul like humility, the executioner of passions.",
+      "deepening": "Unseen Warfare deepens it: a prideful will can be cured by a good yoke, but a mind set on its own opinion as better than all others, who can cure it?",
+      "application": "St John Climacus applies it: ask God for less than you deserve and you will receive more, as the publican and the thief did."
+    },
+    "no_distortion": "'Pride' throughout is self-exaltation before God; Unseen Warfare's 'yoke' is obedience to counsel (obedience-to-elder).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three set humility against pride.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, the most stubborn pride, practice.",
+        "voices": "Palestinian and Russian voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about pride and humility.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Humility uproots passions, then pride of mind is the worst, then ask for less than you deserve.",
+        "voices": "Three different Fathers (theodoros-great-ascetic, nicodemus-hagiorite, john-climacus); 2 era buckets (russian-athonite, sinai-palestine).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theodoros 27 (humility the executioner of passions), Unseen Warfare 1.9 (pride of mind harder to heal than pride of will; the context urges submitting one's judgement to others) and Climacus 25.56 (publican and thief) agree; Unseen Warfare as deepening, not core, with its Western origin and Orthodox reworking stated in the context note. Prov 3:34 and Lk 18:14 checked; Lk 18:14 closes the parable Climacus cites. Theodoros' identification with a bishop of Edessa is correctly given as usual, not certain.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

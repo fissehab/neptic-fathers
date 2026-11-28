@@ -1,0 +1,100 @@
+{
+  "id": "matthew-prayer-p0199",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 10,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 10: Holy Silence"
+  },
+  "excerpt": {
+    "text": "At the beginning of your practice of solitude, do not exhaust your senses trying to feel holy or attempting to see something divine, for in this way, you will wear out your mind and body in vain. God cannot be seen by flesh, nor can he be perceived by the senses. The only work you should do during your retreat is to cease from all work.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 199,
+      "printed_end": 199,
+      "pdf": 197,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "In solitude do not strain to feel holy or see visions; the only work of retreat is to stop working and wait for God.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "stillness",
+    "prayer"
+  ],
+  "subthemes": [
+    "hesychia",
+    "solitude",
+    "silence"
+  ],
+  "day_themes": [
+    "hesychia",
+    "solitude"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct counsel addressed to the reader; self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Warning, reason and rule.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Frees the beginner from forcing experiences.",
+      "reviewer_why": "Practical counsel for retreat"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Practical core of the chapter on holy silence.",
+      "reviewer_why": "Holy silence"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paradox: the only work is to cease from all work.",
+      "reviewer_why": "'Cease from all work'"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Ends before the next sentence; the counsel is complete.",
+      "reviewer_why": "Next paragraph adds contrition as the one work; minor. OCR checked (pdf 197)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Practical counsel for stillness and retreat; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

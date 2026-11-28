@@ -1,0 +1,102 @@
+{
+  "id": "philotheos-watchfulness-038",
+  "status": "published",
+  "use": "main",
+  "saint": "philotheos-sinai",
+  "speaker": null,
+  "work": "philotheos-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 38,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Philotheos of Sinai, Forty Texts on Watchfulness 38"
+  },
+  "excerpt": {
+    "text": "Vivid mindfulness of death embraces many virtues. It begets grief; it promotes the exercise of self-control in all things; it is a reminder of hell; it is the mother of prayer and tears; it induces guarding of the heart and detachment from material things; it is a source of attentiveness and discrimination. These in their turn produce the twofold fear of God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 30,
+      "printed_end": 30,
+      "pdf": 617,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Vivid mindfulness of death is a root virtue that begets grief, self-control, prayer, tears, guarding of the heart and discernment.",
+  "senses": {
+    "fear": "fear-of-god",
+    "tears": "tears-compunction",
+    "hell": "eternal-torment"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "repentance",
+    "asceticism"
+  ],
+  "subthemes": [
+    "remembrance-of-death",
+    "compunction"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole first part of 38."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on watchfulness, repentance, asceticism: a teaching to take into the day.",
+      "reviewer_why": "Remembrance of death."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Mindfulness of death recurs throughout the Forty Texts (cf. 6, 13, 21).",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "A litany of the fruits of remembering death; clear but list-like. (less vivid than his best texts).",
+      "reviewer_why": "Mother of prayer and tears."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Ends inside a longer sentence or paragraph; the sense is not altered, but some nuance of context is lost.",
+      "reviewer_why": "Context consistent."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Text passes all six criteria, but uses the ambiguous term 'hell' without declaring its sense (lint warns; DESIGN 3.3). Declare senses.hell = 'eternal-torment' and resubmit. | Lead: sense tag corrected per the Reviewer (all scores >=4); accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

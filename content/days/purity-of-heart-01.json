@@ -1,0 +1,129 @@
+{
+  "id": "purity-of-heart-01",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The aim behind the deed",
+  "theme": "purity-of-heart",
+  "day_theme": "single-mindedness",
+  "sayings": [
+    {
+      "id": "damaskos-virtues-p0339",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-040-13",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-anthony-035",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "The short treatise On the Virtues and the Vices, found in the second volume of the Philokalia, is attributed to St John of Damaskos (died about 750), a monk of the Lavra of St Sabas near Jerusalem; here he explains that a good act is good only when rightly done. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, writes in his Ascetical Homilies of the purpose behind ascetic labours. St Antony the Great (about 251–356), the father of monks in Egypt, speaks in the Sayings of the Desert Fathers, the collection of brief words and deeds of the early monks. Purpose means the inward aim of an act.",
+  "meditation": {
+    "meanings": {
+      "damaskos-virtues-p0339": "God does not look at what happens to turn out well or what appears good, but at the purpose for which a thing is done.",
+      "isaac-hom-040-13": "Virtue is not a multitude of outward works done by the body, but a heart wise in its hope that joins a right aim to godly works.",
+      "ward-anthony-035": "As a smith decides what he will make before he strikes the iron, so we must decide which virtue we are forging, or we labour in vain."
+    },
+    "paragraphs": [
+      "St John of Damaskos sets down a principle that reaches into every corner of life. God is not interested in what happens to turn out well, nor in what merely looks good; He looks at the purpose for which a thing is done. The surrounding passage explains that acts of kindness done for praise or gain lose their goodness. St Isaac carries this inward. Virtue, he says, is not a display of many and varied works performed by the body, but a heart that is wise in its hope and unites a right aim with godly works. The works are not set aside; they are given their soul. St Antony makes it practical with an image from the forge. Whoever hammers a lump of iron first decides what he will make of it, a scythe, a sword or an axe. So we must make up our minds what virtue we are trying to forge, or our labour is in vain. The three Fathers ask the same question of every fast, every prayer and every kindness: what is it for, and for whom?",
+      "When Samuel came to anoint a king among the sons of Jesse, he admired the eldest for his stature, and the Lord answered him: [[s1]]. The young shepherd David was chosen for what God saw within. The Lord also taught that no one builds a tower without first sitting down to think it through: [[s2]]. Antony's smith and the Gospel's builder both stop before they begin. Their pause is not hesitation but intention, the decision that turns effort into offering."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Kgdms 16:7",
+        "tr": "brenton",
+        "quote": "for man looks at the outward appearance, but God looks at the heart"
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 14:28",
+        "tr": "kjv",
+        "quote": "which of you, intending to build a tower, sitteth not down first, and counteth the cost"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before one good thing you plan to do today, will you stop and ask honestly what you are doing it for, and for whom?",
+  "coherence": {
+    "agreement": "God looks at the purpose for which a thing is done, not at its outcome or appearance; virtue is a heart wise in hope that joins a right aim to godly works, so like a smith we decide what we are forging before we strike.",
+    "roles": {
+      "core": "St John of Damaskos gives the core: God is interested not in what turns out or appears good but in the purpose for which it is done.",
+      "deepening": "St Isaac deepens it: virtue is not many bodily works but a heart wise in hope that unites a right aim to godly works.",
+      "application": "St Antony applies it: whoever hammers iron first decides what to make, scythe, sword or axe; so we must decide which virtue we are forging."
+    },
+    "no_distortion": "'Purpose' and 'aim' mean right intention toward God in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three concern right intention.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, definition of virtue, practice.",
+        "voices": "Palestinian, Syriac and desert voices.",
+        "fit": "Three short sayings."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three concern the purpose behind our acts.",
+        "agreement": "Damaskos, Isaac and Anthony say the same: God weighs the aim.",
+        "progression": "God looks at purpose, virtue is right aim joined to works, decide what you forge.",
+        "voices": "Damaskos, Isaac, Anthony: three eras and traditions.",
+        "fit": "Short, vivid, even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Strong set. Min 5.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Damaskos (purpose; context confirms acts done for praise or gain lose their goodness), Isaac Hom. 40 and Abba Anthony 35 agree. 1 Kgdms 16:7 (Eliab passed over, David chosen) and Lk 14:28 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

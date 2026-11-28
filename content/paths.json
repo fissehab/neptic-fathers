@@ -1,0 +1,108 @@
+{
+  "_note": "Reading paths built from composed days (DESIGN 3.7); introductions written by the reference-content stream. 2026-11-28.",
+  "paths": [
+    {
+      "id": "seven-days-humility",
+      "title": "Seven Days on Humility",
+      "intro": "The Fathers call humility the ground on which every other virtue stands, and the one virtue the demons cannot imitate. Over seven days this path listens to voices from the Egyptian desert, Sinai, Syria, Byzantium, Russia and Egypt today as they describe it from different sides: as light, as the likeness of Christ who made Himself lowly, as the sight of one's own sins, and as a gift of grace rather than an achievement. The last days turn to practice: taking the blame on ourselves and bearing others with patience. Read one day at a time, slowly, and let each saying question you before you hurry on to the next.",
+      "days": [
+        "humility-01",
+        "humility-02",
+        "humility-04",
+        "humility-05",
+        "humility-06",
+        "humility-09",
+        "humility-11"
+      ],
+      "required": true
+    },
+    {
+      "id": "beginning-the-ladder",
+      "title": "Beginning the Ladder",
+      "intro": "St John Climacus wrote The Ladder of Divine Ascent for the monks of Sinai, setting out the spiritual life in thirty steps, from leaving the world behind to love. Orthodox Christians read it every Great Lent. This path climbs the first rungs in order. Each day sets one saying from the Ladder beside two other Fathers who teach the same thing: renunciation and rekindled zeal, detachment, obedience and discernment, repentance, the remembrance of death, mourning, love that refuses to judge, perseverance against despondency, fasting and the subtle danger of vainglory. It is a beginning, not a summary. If it draws you, read the whole Ladder, slowly, with the guidance of a spiritual father.",
+      "days": [
+        "repentance-12",
+        "asceticism-05",
+        "asceticism-01",
+        "repentance-01",
+        "watchfulness-05",
+        "repentance-17",
+        "love-15",
+        "stillness-01",
+        "asceticism-04",
+        "passions-virtues-01"
+      ],
+      "required": true
+    },
+    {
+      "id": "watchfulness-and-thoughts",
+      "title": "Watchfulness and the Thoughts",
+      "intro": "Nepsis, watchfulness, is the inner attention that gives the neptic Fathers their name. They teach that sin rarely begins with a deed. It begins with a thought that knocks at the door of the heart and is let in, entertained and finally obeyed. Over ten days this path follows that teaching: how thoughts arise, how small beginnings grow, how to weed the garden of the heart, how to test what enters it, and how to keep the mind in God's presence. The aim is not anxious self-scrutiny but a calm and humble vigilance, joined to prayer, in which the heart can rest in God.",
+      "days": [
+        "watchfulness-01",
+        "watchfulness-02",
+        "watchfulness-03",
+        "watchfulness-13",
+        "watchfulness-10",
+        "watchfulness-11",
+        "watchfulness-04",
+        "watchfulness-12",
+        "watchfulness-07",
+        "watchfulness-08"
+      ],
+      "required": true
+    },
+    {
+      "id": "lenten-path-repentance",
+      "title": "Lenten Path of Repentance",
+      "intro": "Great Lent is the Church's season of repentance, but the Fathers teach that repentance is not a single act. It is a way of life, renewed every morning, and it is full of hope. This path offers fourteen days for Lent or for any time of return. It begins with repentance as a new foundation laid each day, moves through the honest sight of our sins, confession, mourning and the account we shall give, and ends with the mercy of God: the Father running to embrace the son, the image of God in us that is never lost, and sorrow that turns into joy.",
+      "days": [
+        "repentance-01",
+        "repentance-02",
+        "repentance-06",
+        "repentance-11",
+        "repentance-07",
+        "repentance-09",
+        "repentance-10",
+        "repentance-14",
+        "repentance-03",
+        "repentance-04",
+        "repentance-13",
+        "repentance-05",
+        "repentance-15",
+        "repentance-17"
+      ],
+      "required": true
+    },
+    {
+      "id": "the-jesus-prayer",
+      "title": "The Jesus Prayer",
+      "intro": "\"Lord Jesus Christ, Son of God, have mercy on me, a sinner.\" Over the centuries this short prayer has become the heart of Orthodox inner prayer. This path gathers seven days in which the Fathers speak of calling on the name of Jesus: its warmth, its humility, its union with watchfulness and attention, and the simple cry for mercy from which it grew. The prayer is learned by praying it, not by reading about it. Begin gently, without forcing anything or seeking experiences. Those who wish to pray it often or for long periods should do so with the counsel of a spiritual father.",
+      "days": [
+        "prayer-05",
+        "prayer-06",
+        "feast-macarius-great",
+        "feast-bessarion",
+        "prayer-08",
+        "watchfulness-14",
+        "holyweek-7"
+      ],
+      "required": false
+    },
+    {
+      "id": "stillness-path",
+      "title": "Stillness",
+      "intro": "Hesychia, stillness, is not escape from the world or mere silence. For the Fathers it is the quiet of a heart gathered before God, which outward quiet helps to protect. Over seven days this path listens to St Arsenius, St Isaac the Syrian, Abba Alonius, St Syncletica and others on withdrawal rightly understood, the patience of the cell, the turbid wine that clears when left to settle, and the inner chamber where the Father sees in secret. Few readers live in a desert, but each of us can find some daily stillness, short and simple, in which to stand before God.",
+      "days": [
+        "stillness-04",
+        "stillness-05",
+        "stillness-07",
+        "stillness-01",
+        "feast-arsenius-great",
+        "stillness-06",
+        "stillness-08"
+      ],
+      "required": false
+    }
+  ]
+}

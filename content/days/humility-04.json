@@ -1,0 +1,134 @@
+{
+  "id": "humility-04",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Nearer to God, More a Sinner",
+  "theme": "humility",
+  "day_theme": "self-reproach",
+  "sayings": [
+    {
+      "id": "ward-matoes-002",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-23-19",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-069-07",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Abba Matoes, an Egyptian desert Father of the fourth and fifth centuries, recalls the prophet Isaiah's vision in this saying from the Sayings of the Desert Fathers. Abba Theonas, an Egyptian elder speaking in St John Cassian's twenty-third Conference, on the Apostle's words about the good he wishes to do and does not do, explains why the purest see themselves as unclean. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, speaks of humility as salt in his Ascetical Homilies.",
+  "meditation": {
+    "meanings": {
+      "ward-matoes-002": "The nearer a man comes to God, the more he sees himself a sinner, as Isaiah did when he saw the Lord.",
+      "cassian-conf-23-19": "The purer the mind becomes in contemplation, the more clearly it sees its own uncleanness, as in the mirror of its purity.",
+      "isaac-hom-069-07": "Humility seasons every virtue as salt seasons food and wipes away many sins; it is gained through constant self-belittlement and discerning sorrow."
+    },
+    "paragraphs": [
+      "Abba Matoes gives a law of the spiritual life drawn from Scripture. The nearer a man draws to God, the more he sees himself a sinner; it was when the prophet Isaiah saw God that he confessed his lips unclean. The prophet's cry came not from a sense of failure but from the sight of the Lord's glory. Abba Theonas explains why. However far the mind advances toward a finer purity of contemplation, the more unclean it sees itself, as if in the mirror of its own purity, because as it rises toward a loftier vision it longs for greater things than it performs and counts as worthless the things in which it is still entangled. St Isaac gives the practice that follows. Humility is to every virtue what salt is to food, and it can blot out many sins; it is acquired by belittling oneself unceasingly, with a discerning sorrow that is not despair but truthfulness before God.",
+      "Holy Job came to the same knowledge at the end of his trials, when God spoke to him out of the whirlwind: [[s1]]. The righteous man who had defended his innocence now sees God and counts himself dust and ashes. St Paul, after a lifetime of apostolic labour, writes: [[s2]]. This is not exaggeration but the clear sight that comes from nearness to God. Such sorrow does not sink into despair, for the same light that shows our uncleanness shows the mercy of the One who came to save sinners. In Great Lent, the question is about this truthful knowledge of ourselves."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Job 42:5-6",
+        "tr": "brenton",
+        "quote": "I have heard the report of thee by the ear before; but now mine eye has seen thee. Wherefore I have counted myself vile, and have fainted: and I esteem myself dust and ashes",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Tim 1:15",
+        "tr": "kjv",
+        "quote": "Christ Jesus came into the world to save sinners; of whom I am chief",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Can I see one fault today in the light of God's holiness, and accept it humbly without excusing myself or despairing?",
+  "coherence": {
+    "agreement": "The nearer one draws to God the more he sees himself a sinner; the purer the mind, the more clearly it sees its impurity as in a mirror, and humility, the salt of every virtue, is gained by constant self-belittlement.",
+    "roles": {
+      "core": "Abba Matoes gives the core: the nearer a man draws to God, the more he sees himself a sinner, as Isaiah did.",
+      "deepening": "Abba Theonas deepens it: as the mind advances in purity it sees itself the more unclean in the mirror of that purity.",
+      "application": "St Isaac applies it: humility is to every virtue what salt is to food; acquire it by unceasing self-belittlement and discerning sorrow."
+    },
+    "no_distortion": "'Sinner' and 'unclean' are the saints' self-knowledge before God's holiness, not despair; Isaac's sorrow is 'discerning', not morbid.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about self-knowledge growing with nearness to God.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, explanation, practice.",
+        "voices": "Desert and Syriac voices: two buckets.",
+        "fit": "Balanced in length and tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about seeing oneself a sinner as one draws near God.",
+        "agreement": "Matoes and Theonas say the same thing; Isaac gives the practice.",
+        "progression": "Principle, then why (the mirror of purity), then practice; the first two steps are close.",
+        "voices": "Three different Fathers (matoes, theonas, isaac-syrian); 2 era buckets (egyptian-desert, syriac).",
+        "fit": "Theonas opens in lower case."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Matoes 2, Cassian Conf. 23.19 (Theonas, on Rom 7:19) and Isaac Hom. 69 read in context. Job 42:5-6 (Brenton) and 1 Tim 1:15 verified. Great Lent line matches the season.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

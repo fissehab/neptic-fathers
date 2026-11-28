@@ -1,0 +1,148 @@
+{
+  "id": "prayer-08",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Prayer, Mother of the Virtues",
+  "theme": "prayer",
+  "day_theme": "prayer-and-the-virtues",
+  "sayings": [
+    {
+      "id": "mark-works-035",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-066-07",
+      "role": "deepening"
+    },
+    {
+      "id": "unseen-warfare-1-16-p0077",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Mark the Monk, an ascetic writer of the fifth century, wrote On Those who Think that They are Made Righteous by Works, short texts in the Philokalia on grace, works and prayer. St Isaac the Syrian, the seventh-century Bishop of Nineveh, speaks in his sixty-sixth homily of truth, of love as the fruit of prayer, and of prayer itself. Unseen Warfare, a work of Western origin edited for Orthodox readers by St Nicodemus the Hagiorite and St Theophan the Recluse, counsels in its sixteenth chapter how to begin each day's struggle against the passions.",
+  "meditation": {
+    "meanings": {
+      "mark-works-035": "Prayer is not one virtue among others but their mother, because it gives birth to them through union with Christ.",
+      "isaac-hom-066-07": "True prayer puts to death the will's movements toward the life of the flesh; to deny oneself is to persevere courageously in prayer.",
+      "unseen-warfare-1-16-p0077": "Arm yourself each day with self-distrust, bold hope in God, effort and above all the Jesus Prayer in the heart."
+    },
+    "paragraphs": [
+      "St Mark says that prayer is called a virtue but is in truth the mother of the virtues, for it gives birth to them through union with Christ. St Isaac shows what this union costs. Prayer is the putting to death of the will's movements toward the life of the flesh; the one who prays rightly is the equal of one dead to the world, and to deny oneself means to persevere courageously in prayer. Unseen Warfare brings this into the start of each day. We are to be armed with distrust of ourselves and bold hope in God, to force ourselves to spiritual labour, and above all to carry in the heart the prayer, Lord Jesus Christ, have mercy on me, which cuts down the passions like a two-edged sword.",
+      "The Lord Himself gives the reason why prayer bears the virtues: [[s1]]. In prayer we abide in Him, and the virtues are the fruit of that abiding; they do not grow from our effort alone, apart from Him. St Isaac's word on self-denial is the inner side of this abiding: to persevere in prayer when the will would rather turn elsewhere is already to deny oneself. Unseen Warfare places the Jesus Prayer above all, because the Name carried in the heart drives back the passions when they attack. The Apostle, after describing the whole armour of God, ends with the weapon that holds the rest together: [[s2]]. Self-distrust, hope and the Name are not three separate tasks but one turning of the heart toward Christ, renewed each morning and carried through the day."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jn 15:4",
+        "tr": "kjv",
+        "quote": "As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Eph 6:18",
+        "tr": "kjv",
+        "quote": "Praying always with all prayer and supplication in the Spirit, and watching thereunto with all perseverance",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before my first task today, can I turn to Christ with the Jesus Prayer and bold hope in Him?",
+  "coherence": {
+    "agreement": "Prayer is the mother of the virtues because it unites us to Christ; true prayer is dying to self-will and persevering, so each day we arm ourselves with self-distrust, hope in God and the Jesus Prayer in the heart.",
+    "roles": {
+      "core": "St Mark gives the core: prayer is not one virtue but the mother of virtues, giving birth to them through union with Christ.",
+      "deepening": "St Isaac deepens it: prayer is the mortification of the flesh's will, and to deny oneself is courageously to persevere in prayer.",
+      "application": "Unseen Warfare applies it: be armed with self-mistrust and bold hope in God, force yourself to labour, and above all carry 'Lord Jesus Christ, have mercy on me' in the heart."
+    },
+    "no_distortion": "'Flesh' in Isaac is fallen self-will (world-passions), not the body; Unseen Warfare's 'fearful name' is reverent awe (fear-of-god).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern prayer as the root and weapon of the virtues, the day's retitled theme.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Doctrine, its cost, daily arming.",
+        "voices": "Desert, Syriac and Russian voices.",
+        "fit": "Mark's line is short; Unseen Warfare more exhortatory."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Under the new theme (prayer, mother of the virtues) all three show prayer as the source of the virtues and of victory over the passions.",
+        "agreement": "Consistent; UW's 'fearful name' is reverent fear (fear of God).",
+        "progression": "Prayer gives birth to the virtues, then prayer is self-denial, then arming oneself with the Jesus Prayer; the step from Isaac to UW is direct.",
+        "voices": "Three different Fathers (mark-monk, isaac-syrian, nicodemus-hagiorite); 3 era buckets (egyptian-desert, russian-athonite, syriac).",
+        "fit": "Mark is short; UW is hortatory."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accept. Read Mark, Righteous by Works 16-53 (35 sits beside 36: 'whatever we do without prayer and without hope in God' is defective), Isaac Hom. 66 (love as fruit of prayer; prayer as mortification and self-denial), Unseen Warfare I.16 in full (morning arming), Jn 15:1-10 and Eph 6:10-18. The day's new theme, 'prayer, mother of the virtues' (root of the virtues and chief weapon of the struggle), is genuinely carried by all three: Mark (mother of the virtues), Isaac (prayer as self-denial), Unseen Warfare (the Name as the chief weapon). Unseen Warfare is credited to the book and its editors, never 'St Theophan says', and is the application, not the core: placement sound. Fixed in place (our words): (1) context note claimed Isaac speaks of 'truth, love and prayer as fruits of the soul's purification'; Isaac makes love the fruit of prayer, so now 'speaks of truth, of love as the fruit of prayer, and of prayer itself'; (2) 'Prayer is this abiding... they are not first manufactured by our effort and then offered to God' equated prayer with abiding (Jn 15 also joins abiding to keeping the commandments, 15:10) and risked setting grace against the effort Unseen Warfare demands; now 'In prayer we abide in Him, and the virtues are the fruit of that abiding; they do not grow from our effort alone, apart from Him' (cf. Mark 36).",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "date": "2026-11-28",
+        "by": "composer",
+        "change": "set recomposed after set review",
+        "previous_sayings": [
+          "mark-works-035",
+          "isaac-hom-066-07",
+          "unseen-warfare-1-16-p0077"
+        ],
+        "previous_selection_reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Rejected: set coheres around prayer's primacy, not the day theme 'unceasing prayer'. Repair: swap the application (see half2_proposals.json) or retitle the day. Min 3."
+      },
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-E",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": [
+          "context_note: 'speaks in his sixty-sixth homily of truth, love and prayer as fruits of the soul's purification.' -> 'speaks in his sixty-sixth homily of truth, of love as the fruit of prayer, and of prayer itself.'",
+          "paragraphs[1]: 'Prayer is this abiding, and the virtues are its fruit; they are not first manufactured by our effort and then offered to God.' -> 'In prayer we abide in Him, and the virtues are the fruit of that abiding; they do not grow from our effort alone, apart from Him.'"
+        ]
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

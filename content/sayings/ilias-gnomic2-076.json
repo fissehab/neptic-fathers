@@ -1,0 +1,99 @@
+{
+  "id": "ilias-gnomic2-076",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic2",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 2,
+    "number": 76,
+    "paragraph": null,
+    "abba": null,
+    "label": "Ilias the Presbyter, A Gnomic Anthology III-IV, 76"
+  },
+  "excerpt": {
+    "text": "Those who indulge their passions, being materially-minded, are distracted during prayer by their thoughts as by frogs. Those who restrain their passions are gladdened during prayer by the changing forms of contemplation, which are like nightingales moving from one branch to another. But in the dispassionate there is silence and great quiescence of both thought and intellection during prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 57,
+      "printed_end": 57,
+      "pdf": 637,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Distraction in prayer reflects the state of the passions: frogs for the passionate, nightingales for the self-restrained, silence for the dispassionate.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "distraction-in-prayer",
+    "dispassion"
+  ],
+  "day_themes": [
+    "distraction-in-prayer",
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole saying 76."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Complete in itself, though it opens onto a wider argument in the text.",
+      "reviewer_why": "Three states in one complete teaching."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on prayer, passions and virtues: a teaching to take into the day.",
+      "reviewer_why": "Helps the reader read distraction as a sign of the passions."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Relates prayer to the conquest of passions, a recurring link in Parts III-IV.",
+      "reviewer_why": "Prayer and passions are Ilias's main theme."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Frogs and nightingales: an unforgettable picture of the stages of prayer.",
+      "reviewer_why": "Frogs, nightingales, silence: unforgettable."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Ends inside a longer sentence or paragraph; the sense is not altered, but some nuance of context is lost.",
+      "reviewer_why": "Self-contained gnomic saying."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

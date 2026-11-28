@@ -1,0 +1,95 @@
+{
+  "id": "silouan-p0229",
+  "status": "published",
+  "use": "main",
+  "saint": "sophrony",
+  "speaker": "silouan",
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 13,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part I, Afterword to ch. XIII (the Staretz' own words)"
+  },
+  "excerpt": {
+    "text": "In my opinion only one thing is important — humbling oneself, for pride stops us from loving.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 229,
+      "printed_end": 229,
+      "pdf": 239,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Only one thing is important: humbling oneself, for pride prevents love.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "pride-and-humility"
+  ],
+  "day_themes": [
+    "pride-and-humility",
+    "humility-of-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Very short but complete.",
+      "reviewer_why": "One complete teaching."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifying.",
+      "reviewer_why": "Humility as the condition of love."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Sums up his teaching.",
+      "reviewer_why": "Sophrony's Afterword sums up Silouan as 'humility and love for enemies'."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Aphoristic.",
+      "reviewer_why": "Short, striking 'only one thing'."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Spoken reply in the Afterword; general in form.",
+      "reviewer_why": "Spoken in reply to Sophrony's regret at lacking time for theology; the excerpt does not need that frame."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Direct speech, p. 229; image matches. | Reviewer: Direct speech, p. 229; image matches.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

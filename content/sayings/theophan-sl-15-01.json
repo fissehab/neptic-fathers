@@ -1,0 +1,101 @@
+{
+  "id": "theophan-sl-15-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 15"
+  },
+  "excerpt": {
+    "text": "Prayer comes to someone who labors at it, but it will not come to anyone who does not work at it. We see that the Holy Fathers labored a great deal at prayer, and by these very labors kindled within themselves a prayerful spirit.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 86,
+      "printed_end": 86,
+      "pdf": 88,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Heartfelt prayer is given to those who labor at it, as the Fathers kindled the prayerful spirit through toil.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "asceticism"
+  ],
+  "subthemes": [
+    "labor-of-prayer",
+    "courage-and-perseverance",
+    "holy-fathers"
+  ],
+  "day_themes": [
+    "labor-of-prayer",
+    "courage-and-perseverance",
+    "holy-fathers",
+    "dryness-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "fully clear",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "counsel plus example",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "labor in prayer",
+      "reviewer_why": "Labor in prayer."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "letter concludes 'nothing more important than prayer'",
+      "reviewer_why": "Prayer is his main theme."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "crisp antithesis",
+      "reviewer_why": "Clear maxim."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 15. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

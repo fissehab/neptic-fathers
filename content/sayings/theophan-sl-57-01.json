@@ -1,0 +1,103 @@
+{
+  "id": "theophan-sl-57-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 57,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 57"
+  },
+  "excerpt": {
+    "text": "Drive away the thought, and there will be no feeling or sympathy. Drive away the feeling with the intention, and there will be no desire. Drive away the desire, and there will be no danger of inclination toward the passionate.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 242,
+      "printed_end": 242,
+      "pdf": 244,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Cut off a passion at the thought and the feeling, desire and inclination never follow.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "rejecting-thoughts",
+    "stages-of-sin",
+    "attention"
+  ],
+  "day_themes": [
+    "rejecting-thoughts",
+    "stages-of-sin",
+    "attention",
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "self-contained",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "whole chain in three steps",
+      "reviewer_why": "Complete chain."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "daily practice",
+      "reviewer_why": "Cut off at the thought."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "summary of the letter",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "triple parallel",
+      "reviewer_why": "Terse triple chain."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 57. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,133 @@
+{
+  "id": "passions-virtues-06",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Dispassion and the Struggle for It",
+  "theme": "passions-virtues",
+  "day_theme": "dispassion",
+  "sayings": [
+    {
+      "id": "nikitas-practice-092",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-071-11",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-paraphrase-134",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, wrote On the Practice of the Virtues, found in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, answers the question of what human dispassion is in the seventy-first of his Ascetical Homilies. The Paraphrase of the Homilies by St Symeon Metaphrastis, attributed to St Makarios of Egypt, gives in the Philokalia a tenth-century Byzantine reworking of the Macarian homilies.",
+  "meditation": {
+    "meanings": {
+      "nikitas-practice-092": "A dispassionate intellect has gained control over its passions and stands above both dejection and elation, joyful in affliction, restrained in cheerfulness and temperate in all things.",
+      "isaac-hom-071-11": "Dispassion does not mean feeling no passions but accepting none of them, because the virtues of the saints have so weakened the passions that they cannot easily rise up.",
+      "macarius-paraphrase-134": "We must force ourselves, even against our will, towards love, gentleness, compassion, patience and prayer until we acquire the habit of them."
+    },
+    "paragraphs": [
+      "Nikitas Stithatos describes dispassion, the freedom the Fathers call apatheia. The dispassionate intellect has gained control over its passions and risen above both dejection and joy: it is not subject to bouts of depression nor carried away by high spirits, but is joyful in affliction, restrained when cheerful, and temperate in all things. St Isaac guards against a misunderstanding. Dispassion does not mean that a person feels no passions, but that he accepts none of them. Through the many virtues, seen and hidden, which the saints have acquired, the passions have grown feeble in them and cannot easily rise against the soul. The Paraphrase of St Makarios then shows the road. We must force ourselves, even against our will, towards love when we lack it, towards gentleness, compassion, patience under insult and steadfastness under mockery, and towards prayer, until these become habit; and, as the same text goes on, God, seeing our struggle, gives true prayer and the fruits of the Spirit.",
+      "The Apostle describes the state Nikitas speaks of: [[s1]]. Such evenness is not coldness but a joy rooted in Christ that sorrow cannot take away. The Paraphrase rests its call to struggle on the Lord's own words: [[s2]]. In this Paschal season, when the risen Lord has trampled down death, we are reminded that His victory is shared with those who struggle. Dispassion is His gift, but it is given to those who keep forcing themselves, one small act at a time, towards the good."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "2 Cor 6:10",
+        "tr": "kjv",
+        "quote": "As sorrowful, yet alway rejoicing",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 11:12",
+        "tr": "kjv",
+        "quote": "the kingdom of heaven suffereth violence, and the violent take it by force",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which virtue do I lack most, and how will I force myself towards it today, even against my inclination?",
+  "coherence": {
+    "agreement": "A dispassionate intellect has mastered its passions and is neither depressed nor elated; dispassion does not mean feeling no passion but refusing to accept any, and it grows as we force ourselves toward love, gentleness and prayer until they become habit.",
+    "roles": {
+      "core": "Nikitas Stithatos gives the core: the dispassionate intellect has risen above dejection and elation, joyful in affliction and temperate in all.",
+      "deepening": "St Isaac deepens it: dispassion is not to feel no passions but to accept none of them, as the virtues weaken their hold.",
+      "application": "St Makarios applies it: force yourself, even against your will, toward love, gentleness, patience and prayer, until you acquire the habit."
+    },
+    "no_distortion": "'Dispassion' (apatheia) is freedom from the rule of passions, not insensibility, in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern dispassion.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Description, clarification, means.",
+        "voices": "Byzantine, Syriac and desert voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about dispassion.",
+        "agreement": "Consistent: dispassion is not having no attacks but not accepting them.",
+        "progression": "Definition, then clarification, then the means (forcing oneself toward virtue).",
+        "voices": "Three different Fathers (nikitas-stithatos, isaac-syrian, macarius-homilies); 3 era buckets (byzantine-neptic, egyptian-desert, syriac).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Nikitas, Practice 92 (the dispassionate intellect), Isaac Hom. 71 (dispassion is not feeling no passions but accepting none) and the Metaphrastic Paraphrase 134, credited as 'attributed to St Makarios' as required, agree. Synergy rightly kept: 'Dispassion is His gift, but it is given to those who keep forcing themselves'. 2 Cor 6:10 and Mt 11:12 (cited by the Paraphrase) checked. Paschal reference fits the season.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

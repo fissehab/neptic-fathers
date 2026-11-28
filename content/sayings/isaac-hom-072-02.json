@@ -1,0 +1,99 @@
+{
+  "id": "isaac-hom-072-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 72,
+    "paragraph": 2,
+    "abba": null,
+    "label": "Homily 72, ¶2"
+  },
+  "excerpt": {
+    "text": "When you fall down before God in prayer, become in your thought like an ant, like the creeping things of the earth, like a leech, and like a tiny lisping child. Do not say anything before Him with knowledge, but with a child’s manner of thought draw near God and walk before Him, that you may be counted worthy of that paternal providence which fathers have for their small children.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 351,
+      "printed_end": 351,
+      "pdf": 455,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Pray in childlike lowliness, not with cleverness, that you may receive God's fatherly care.",
+  "senses": {
+    "knowledge": "knowledge-learning"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "humility-before-god",
+    "attention-in-prayer"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "attention-in-prayer",
+    "humility-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct counsel.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel and promise.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical attitude in prayer.",
+      "reviewer_why": "Childlike prayer"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Famous ant-and-child image.",
+      "reviewer_why": "Homily 72 on faith and humility (OCR, image pdf 455 checked)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ant, leech, lisping child.",
+      "reviewer_why": "Ant and leech"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before a Scripture quotation.",
+      "reviewer_why": "Context (simplicity, not knowledge) confirms"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 455 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

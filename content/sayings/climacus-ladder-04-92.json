@@ -1,0 +1,98 @@
+{
+  "id": "climacus-ladder-04-92",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 92,
+    "abba": null,
+    "label": "Step 4, 92"
+  },
+  "excerpt": {
+    "text": "Constantly wrestle with your thought, and whenever it wanders call it back to you. God does not require from those still under obedience prayer completely free of distractions. Do not despond when your thoughts are filched, but remain calm, and unceasingly recall your mind. Unbroken recollection is proper only to an angel.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 24,
+      "printed_end": 24,
+      "pdf": 24,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Keep calling the wandering mind back in prayer without despondency, for undistracted prayer belongs to angels.",
+  "senses": {
+    "obedience": "obedience-to-elder"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "attention-in-prayer",
+    "dryness-in-prayer"
+  ],
+  "day_themes": [
+    "attention-in-prayer",
+    "dryness-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct counsel, no referents outside it.",
+      "reviewer_why": "Clear on its own"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practice, reassurance and reason together.",
+      "reviewer_why": "Full counsel on distraction and calm recall"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Consoles everyone troubled by distraction in prayer.",
+      "reviewer_why": "Very practical and consoling for prayer"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A much-cited Ladder counsel on prayer.",
+      "reviewer_why": "Attention in prayer is central to Climacus"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'Unbroken recollection is proper only to an angel' is memorable.",
+      "reviewer_why": "'Unbroken recollection is proper only to an angel' is memorable"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'Under obedience' addresses monks, but the counsel holds for all who pray.",
+      "reviewer_why": "'Under obedience' is the beginner's state the step addresses; meaning preserved"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

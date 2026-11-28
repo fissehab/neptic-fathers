@@ -1,0 +1,99 @@
+{
+  "id": "shenouda-rep-p0311",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_rep",
+  "translation": "shenouda-rep-copt-1990",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 3,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Three, 12: Wrestle with God and obtain help from Him"
+  },
+  "excerpt": {
+    "text": "Do not blame me because of my weakness O Lord, but rescue me from this weakness. Instead of judging me, for I am defiled, purify me from this defilement. You have given me commandments to carry out, give me strength to carry out these commandments. Give me the resistance with which to resist the devil. Give me Your love which will cast out from my heart the love of sin.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 311,
+      "printed_end": 311,
+      "pdf": 311,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Instead of promising God our own strength, we should beg Him to rescue us from weakness and give us His love to cast out the love of sin.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "repentance"
+  ],
+  "subthemes": [
+    "humility-before-god",
+    "faith-in-battle"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "grace-and-free-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete prayer addressed to the Lord.",
+      "reviewer_why": "A complete prayer addressed to God"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Asks for rescue, purity, strength, resistance and love.",
+      "reviewer_why": "Whole prayer"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Models humble, trusting prayer in the struggle.",
+      "reviewer_why": "Teaches humble prayer for help instead of promises"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Climax of the book's means of repentance.",
+      "reviewer_why": "Part of 'Wrestle with God' chapter"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Rhythmic prayer usable as one's own.",
+      "reviewer_why": "Paired petitions (rescue/purify/strengthen) are memorable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contiguous span, his own words.",
+      "reviewer_why": "Context is the model prayer of the weak sinner"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "A prayer in Shenouda's own words that readers can pray; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

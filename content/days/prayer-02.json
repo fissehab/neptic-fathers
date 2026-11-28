@@ -1,0 +1,131 @@
+{
+  "id": "prayer-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Standing Before the Lord",
+  "theme": "prayer",
+  "day_theme": "attention-in-prayer",
+  "sayings": [
+    {
+      "id": "evagrios-prayer-149",
+      "role": "core"
+    },
+    {
+      "id": "ilias-gnomic2-076",
+      "role": "deepening"
+    },
+    {
+      "id": "theophan-sl-32-01",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Evagrios the Solitary (died 399), a monk of Nitria and Kellia in Egypt, wrote On Prayer: 153 Texts, preserved in the Philokalia, which shaped the Eastern teaching on prayer. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, gathered short sayings in his Gnomic Anthology, also in the Philokalia; just before this text he commends restraining the intellect with the single-phrased Jesus Prayer. St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, writes in The Spiritual Life about wandering thoughts during the services in church.",
+  "meditation": {
+    "meanings": {
+      "evagrios-prayer-149": "Nothing is more essential to prayer than attentiveness, and whoever seeks prayer with attention will find it.",
+      "ilias-gnomic2-076": "Distraction in prayer reflects the state of the passions: the passionate are troubled by thoughts like frogs, the self-restrained gladdened by contemplation like nightingales, and the dispassionate rest in silence.",
+      "theophan-sl-32-01": "The remedy for wandering thoughts is attention to the truth that the Lord is before us and we before Him, held by the fear of God and the desire to please Him, until warmth of heart keeps the mind."
+    },
+    "paragraphs": [
+      "Evagrios goes straight to the heart of the matter. If you seek prayer attentively you will find it, for nothing is more essential to prayer than attentiveness; so do everything you can to acquire it. Ilias the Presbyter shows that attention is bound up with the state of the soul. Those who indulge their passions are distracted in prayer by their thoughts as if by croaking frogs; those who restrain them are gladdened by changing contemplations, like nightingales moving from branch to branch; but in the dispassionate there is silence and deep stillness of thought. Distraction is not only a problem of technique but a sign of passions still to be healed. St Theophan gives the remedy, simple and within reach. Attend to the fact that the Lord is before you and you are before Him, and place the whole mind in this thought. The fear of God and the desire to please Him hold the attention there, and from them comes warmth of heart, which draws the mind to the One Lord and keeps it from straying.",
+      "St Theophan's counsel is the psalmist's own practice: [[s1]]. To set the Lord before us is the root of attention, and it steadies the soul. The Lord asked the same of His disciples in the garden: [[s2]]. Watching and praying belong together, for prayer without attention drifts, and attention without prayer tires. Each time we begin to pray today, we can pause and remember before whom we stand."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 15:8",
+        "tr": "brenton",
+        "quote": "I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 26:41",
+        "tr": "kjv",
+        "quote": "Watch and pray, that ye enter not into temptation",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before I begin my prayers today, will I pause to remember that the Lord stands before me?",
+  "coherence": {
+    "agreement": "Attentiveness is the heart of prayer; distraction reflects the state of the passions, and the remedy is to stand consciously before the Lord with fear of God until the heart is warmed.",
+    "roles": {
+      "core": "Evagrios gives the core: nothing is more essential to prayer than attentiveness.",
+      "deepening": "Ilias the Presbyter shows what distraction reveals: frogs for the passionate, nightingales for the self-restrained, silence for the dispassionate.",
+      "application": "St Theophan gives the remedy: attend to the Lord before you, held by the fear of God and the desire to please Him, until warmth of heart keeps the thought."
+    },
+    "no_distortion": "'Silence' in Ilias is the stillness of the dispassionate mind (silence-virtue); Theophan's 'fear of God' is reverent awe (fear-of-god) and his 'desire' is longing for God (desire-divine-eros).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about attention against distraction in prayer.",
+        "agreement": "Consistent; Theophan's remedy answers the passions Ilias describes.",
+        "progression": "Principle, diagnosis, remedy.",
+        "voices": "Desert, Byzantine and Russian voices.",
+        "fit": "Theophan's passage (91 words) is much longer than Evagrios' line."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about attention in prayer.",
+        "agreement": "Consistent; Ilias's 'silence' is stillness of the intellect (virtue sense).",
+        "progression": "Necessity, then stages from frogs to nightingales to silence, then the method (standing before the Lord).",
+        "voices": "Three different Fathers (evagrios, ilias-presbyter, theophan-recluse); 3 era buckets (byzantine-neptic, egyptian-desert, russian-athonite).",
+        "fit": "Theophan is long (91 words)."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Evagrios, On Prayer 149 (attentiveness), Ilias Gnomic Anthology 76 (frogs, nightingales, silence) and Theophan Letter 32 (attention that the Lord is before us) agree. Evagrios is correctly not styled a saint. Ps 15:8 (16:8 KJV) and Mt 26:41 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "peter-treasury-p0202",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Peter of Damaskos, A Treasury of Divine Knowledge, Spurious Knowledge"
+  },
+  "excerpt": {
+    "text": "When we make specific requests in our prayers, this is not so as to inform God, for He already knows our hearts; we make them so that we may be brought to contrition.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 202,
+      "printed_end": 202,
+      "pdf": 754,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "We bring our requests to God not to inform Him, who knows our hearts, but so that we may be brought to contrition.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "repentance"
+  ],
+  "subthemes": [
+    "petition",
+    "compunction"
+  ],
+  "day_themes": [
+    "why-we-pray",
+    "prayer-as-self-knowledge"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on prayer, repentance: a teaching to take into the day.",
+      "reviewer_why": "Why we petition."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "A passing explanation within his commentary on prayer.",
+      "reviewer_why": "Recurrent."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "A clear answer to why we ask God for things. (less vivid than his best texts).",
+      "reviewer_why": "Short and clear."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Following sentence adds other reasons; no distortion."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

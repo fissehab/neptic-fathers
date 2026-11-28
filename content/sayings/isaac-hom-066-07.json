@@ -1,0 +1,95 @@
+{
+  "id": "isaac-hom-066-07",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 66,
+    "paragraph": 7,
+    "abba": null,
+    "label": "Homily 66, ¶7"
+  },
+  "excerpt": {
+    "text": "Prayer is the mortification of the will’s motions pertaining to the life of the flesh. For a man who prays correctly is the equal of the man who is dead to the world. And the meaning of ‘to deny oneself’ is this: courageously to persevere in prayer.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 325,
+      "printed_end": 325,
+      "pdf": 429,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "True prayer is dying to the will of the flesh; to deny oneself is to persevere in prayer.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "unceasing-prayer"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Defines its subject.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Definition and its meaning.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A bracing view of prayer.",
+      "reviewer_why": "Prayer as self-denial"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Homily 66 on knowledge and prayer.",
+      "reviewer_why": "Homily 66 (OCR, image pdf 429 checked)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'To deny oneself ... persevere in prayer'.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before a bracketed addition.",
+      "reviewer_why": "Context consistent"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 429 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

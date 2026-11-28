@@ -1,0 +1,99 @@
+{
+  "id": "palamas-xenia-042",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-xenia",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 42,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Gregory Palamas, To the Most Reverend Nun Xenia 42"
+  },
+  "excerpt": {
+    "text": "It is in the passion-charged intellect that the carnal passions arise initially, and so healing must begin with the intellect. You cannot extinguish a raging fire by slashing at it from above; but if you pull away the fuel from below, the fire will die down immediately. So it is with the passions of impurity. If you do not cut off the inner flow of evil thoughts by means of prayer and humility, but fight against them merely with the weapons of fasting and bodily hardship, you will labor in vain.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 310,
+      "printed_end": 310,
+      "pdf": 1154,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Healing of carnal passions must begin in the intellect through prayer and humility; fasting alone is like slashing at a fire from above.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "prayer",
+    "asceticism"
+  ],
+  "subthemes": [
+    "purity",
+    "thoughts-and-provocations"
+  ],
+  "day_themes": [
+    "purity-of-heart",
+    "chastity"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Cleft 'It is' (override justified); stands alone."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete teaching with image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on purity of heart, prayer, asceticism: a teaching to take into the day.",
+      "reviewer_why": "Prayer and humility as root remedy."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Central to his teaching on the passions in the letter.",
+      "reviewer_why": "Central Palamite teaching on the passions."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Pull away the fuel from below the fire.",
+      "reviewer_why": "Fire fed from below."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Following lines add that the body still needs moderate fasting; excerpt says 'merely', so not distorted."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": "'It is in the passion-charged intellect that...' is a cleft construction; 'It' has no antecedent outside the excerpt.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

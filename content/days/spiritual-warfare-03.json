@@ -1,0 +1,132 @@
+{
+  "id": "spiritual-warfare-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Drum in the Wind",
+  "theme": "spiritual-warfare",
+  "day_theme": "faith-in-battle",
+  "sayings": [
+    {
+      "id": "cassian-conf-06-03",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-002-16",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-wars-p0153",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Theodore, an Egyptian elder, speaks in the sixth of St John Cassian's Conferences, explaining that all things are good, bad or indifferent, so that faith may stand firm in temptation. St Isaac the Syrian, a seventh-century monk and for a short time bishop of Nineveh, closes the second of his Ascetical Homilies with this word on fear. Pope Shenouda III (1923-2012), 117th Pope of Alexandria, wrote Diabolic Wars; this story comes from his chapter on how to overcome them, where he teaches that God restrains the devil.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-06-03": "Among human things nothing is truly good but virtue, which joins us to God, and nothing truly evil but sin, which separates us from Him.",
+      "isaac-hom-002-16": "Fear for the body can leave a man incapable of any worthy deed, until fear for the soul overshadows it and it melts like wax before a flame.",
+      "shenouda-wars-p0153": "The devil is like a drum blown by the wind: loud and frightening, but empty, and powerless before the one who faces him."
+    },
+    "paragraphs": [
+      "Abba Theodore begins by setting things in their true order. Among all that can happen to us, only virtue is truly good, because it leads us with faith to God, and only sin is truly evil, because it separates us from Him. Riches and poverty, health and sickness, even life and death, he goes on to say, are in themselves neither. St Isaac shows what follows for the heart. Fear for the body can grip a person so strongly that he becomes incapable of anything worthy, yet when concern for the soul's salvation grows greater, the fear for the body wilts before it like wax before a flame. One fear is passion; the other is the care of the soul before God. Pope Shenouda then brings this down to the enemy's noise. A fox was terrified by a drum beating in the wind until he attacked it and found it empty. The devil, he says, is clamour without power, for God allows him only what He permits, as the story of Job shows.",
+      "Christ gives the same teaching to His disciples when He sends them out among dangers: [[s1]]. The one thing to fear is the loss of the soul; everything that touches only the body, and every threat of the enemy, loses its hold. David, often pursued and in danger, sang from this freedom: [[s2]]. Such courage is not boldness of temperament but faith that only sin can truly harm us, and that God is near. With this, each of us can look at the noise that frightens us most."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Matt 10:28",
+        "tr": "kjv",
+        "quote": "And fear not them which kill the body, but are not able to kill the soul",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 26:1",
+        "tr": "brenton",
+        "quote": "The Lord is my light and my Saviour; whom shall I fear? the Lord is the defender of my life; of whom shall I be afraid",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What fear has been making the most noise in my heart, and can I face it today trusting that only sin truly harms?",
+  "coherence": {
+    "agreement": "Nothing is truly evil but sin, which separates us from God; fear for the body paralyses virtue until fear for the soul melts it like wax, and the devil, like a drum in the wind, is all noise and no power to the one who faces him.",
+    "roles": {
+      "core": "Abba Theodore in Cassian gives the core: there is no real good but virtue, which unites us to God, and no evil but sin, which separates us from Him.",
+      "deepening": "St Isaac deepens it: fear for the body makes a man incapable of honourable deeds until fear for the soul overshadows it and it melts like wax.",
+      "application": "Pope Shenouda applies it: the fox feared the drum's noise until it attacked and found it empty; the devil is clamour with no power."
+    },
+    "no_distortion": "'Fear' in Isaac and Shenouda is the passion of fear (fear-passion), which the set opposes; Isaac's 'fear for the soul' is concern for salvation, not anxiety.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern courage grounded in faith.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, inner conversion of fear, practical boldness.",
+        "voices": "Desert, Syriac and modern Coptic voices.",
+        "fit": "Shenouda's fable is longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Faith that only sin is evil frees from fear of the enemy.",
+        "agreement": "'Fear' in Isaac and Shenouda is the passion (fear of bodily harm); Isaac's 'fear for the soul' is the godly counterpart; consistent.",
+        "progression": "True good and evil, greater fear melts lesser, the devil is a hollow drum.",
+        "voices": "Cassian's Theodore, Isaac, Shenouda III.",
+        "fit": "Lengths 68/47/80 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theodore (Conf. 6.3, good/bad/indifferent), Isaac (end of Hom. 2, where 'fear for the body' is listed among the passions, which supports P1) and Shenouda (fox and drum; God restrains the devil, Job) verified. Matt 10:28 and Ps 26:1 LXX verified; Shenouda himself cites Ps 27:1 just before the saying.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

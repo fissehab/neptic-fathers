@@ -1,0 +1,98 @@
+{
+  "id": "isaiah-disc-22-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 22,
+    "paragraph": null,
+    "abba": null,
+    "label": "Discourse 22"
+  },
+  "excerpt": {
+    "text": "In the final reckoning, I do not read in any of the Scriptures that God has any will for us other than we humble ourselves in all things before our neighbor, we remove all our own will, plead without ceasing for his assistance, and guard our eyes against the sleep of oblivion and the error of captivity.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 170,
+      "printed_end": 170,
+      "pdf": 172,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The whole will of God for us in Scripture is humility before our neighbour, cutting off our own will, unceasing prayer for help and watchfulness against forgetfulness.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "will-of-god",
+    "cutting-off-self-will"
+  ],
+  "day_themes": [
+    "obedience",
+    "humility-before-god",
+    "nepsis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A summary sentence complete in itself.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The full four-part summary.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Gathers the ascetic life into four practices.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Explicitly Isaiah's own summation of Scripture's teaching.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Bold claim: 'I do not read in any of the Scriptures...'",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'In the final reckoning' marks it as his own conclusion; nothing omitted.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

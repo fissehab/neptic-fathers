@@ -1,0 +1,6580 @@
+{
+  "_note": "Ten primary themes, the day themes that days are composed on (with the senses of ambiguous terms, canonical ids only), and the subthemes used by published sayings. Synonyms and everyday phrases feed the offline Ask index. Composer, 2026-11-28.",
+  "themes": [
+    {
+      "id": "asceticism",
+      "level": "primary",
+      "parent": null,
+      "label": "Asceticism",
+      "definition": "The labours of fasting, vigil, renunciation and effort, taken up as tools for healing the soul.",
+      "synonyms": [
+        "ascesis",
+        "self-discipline",
+        "spiritual exercise",
+        "struggle",
+        "austerity"
+      ],
+      "phrases": [
+        "how to fast",
+        "giving things up",
+        "spiritual discipline",
+        "being disciplined",
+        "self-control in daily life"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null
+    },
+    {
+      "id": "purity-of-heart",
+      "level": "primary",
+      "parent": null,
+      "label": "Purity of heart",
+      "definition": "A heart cleansed of passions and divided desires, able to see God.",
+      "synonyms": [
+        "pure heart",
+        "inner purity",
+        "cleanness of heart",
+        "integrity"
+      ],
+      "phrases": [
+        "mixed motives",
+        "impure thoughts",
+        "a clean heart",
+        "wanting to see God"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": null
+    },
+    {
+      "id": "humility",
+      "level": "primary",
+      "parent": null,
+      "label": "Humility",
+      "definition": "Lowliness before God and neighbour, the ground of every virtue.",
+      "synonyms": [
+        "lowliness",
+        "meekness",
+        "modesty",
+        "self-abasement"
+      ],
+      "phrases": [
+        "feeling superior",
+        "ego",
+        "wanting recognition",
+        "thinking I am better",
+        "being humble"
+      ],
+      "opposite": "pride-and-humility",
+      "senses": [],
+      "season_affinity": [
+        "great-lent",
+        "nativity-fast"
+      ],
+      "family": null
+    },
+    {
+      "id": "repentance",
+      "level": "primary",
+      "parent": null,
+      "label": "Repentance",
+      "definition": "Metanoia: turning back to God, with sorrow for sin and hope in His mercy.",
+      "synonyms": [
+        "metanoia",
+        "contrition",
+        "conversion",
+        "penitence",
+        "turning back"
+      ],
+      "phrases": [
+        "I keep falling",
+        "starting over",
+        "feeling guilty",
+        "going back to God",
+        "I sinned"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null
+    },
+    {
+      "id": "prayer",
+      "level": "primary",
+      "parent": null,
+      "label": "Prayer",
+      "definition": "Converse of the mind and heart with God, from petition to pure prayer.",
+      "synonyms": [
+        "praying",
+        "supplication",
+        "invocation",
+        "communion with God"
+      ],
+      "phrases": [
+        "can't pray",
+        "how to pray",
+        "my prayer is cold",
+        "praying better",
+        "talking to God"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "watchfulness",
+      "level": "primary",
+      "parent": null,
+      "label": "Watchfulness",
+      "definition": "Nepsis: sober vigilance over the heart and thoughts.",
+      "synonyms": [
+        "nepsis",
+        "vigilance",
+        "sobriety",
+        "attentiveness",
+        "alertness"
+      ],
+      "phrases": [
+        "guarding my mind",
+        "bad thoughts",
+        "being careful",
+        "paying attention",
+        "spiritual vigilance"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [
+        "great-lent",
+        "nativity-fast"
+      ],
+      "family": null
+    },
+    {
+      "id": "passions-virtues",
+      "level": "primary",
+      "parent": null,
+      "label": "Passions and virtues",
+      "definition": "The disordered impulses of the soul and the virtues that heal them.",
+      "synonyms": [
+        "passions",
+        "vices",
+        "virtues",
+        "character",
+        "sins"
+      ],
+      "phrases": [
+        "bad habits",
+        "overcoming a vice",
+        "growing in virtue",
+        "temper",
+        "jealousy"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "spiritual-warfare",
+      "level": "primary",
+      "parent": null,
+      "label": "Spiritual warfare",
+      "definition": "The unseen struggle against sin and the demons, fought with Christ.",
+      "synonyms": [
+        "unseen warfare",
+        "temptation",
+        "struggle",
+        "battle",
+        "demons"
+      ],
+      "phrases": [
+        "being tempted",
+        "fighting temptation",
+        "the devil",
+        "spiritual attack",
+        "keep failing"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null
+    },
+    {
+      "id": "stillness",
+      "level": "primary",
+      "parent": null,
+      "label": "Stillness",
+      "definition": "Hesychia: inner quiet and silence before God.",
+      "synonyms": [
+        "hesychia",
+        "quiet",
+        "silence",
+        "solitude",
+        "tranquillity"
+      ],
+      "phrases": [
+        "too busy",
+        "need peace",
+        "noise",
+        "inner calm",
+        "quiet time"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "love",
+      "level": "primary",
+      "parent": null,
+      "label": "Love",
+      "definition": "Love of God and of neighbour, enemies included, the fulfilment of the commandments.",
+      "synonyms": [
+        "charity",
+        "agape",
+        "compassion",
+        "mercy",
+        "kindness"
+      ],
+      "phrases": [
+        "hard to love",
+        "difficult people",
+        "loving others",
+        "loving God",
+        "kindness to others"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [
+        "paschal",
+        "apostles-fast"
+      ],
+      "family": null
+    },
+    {
+      "id": "almsgiving",
+      "level": "day-theme",
+      "parent": "love",
+      "label": "Almsgiving",
+      "definition": "Mercy to the poor as a way to God.",
+      "synonyms": [
+        "charity",
+        "giving to the poor",
+        "mercy"
+      ],
+      "phrases": [
+        "helping the poor",
+        "giving money",
+        "generosity"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "anger-and-meekness",
+      "level": "day-theme",
+      "parent": "passions-virtues",
+      "label": "Anger and meekness",
+      "definition": "The passion of anger and its healing by meekness and silence.",
+      "synonyms": [
+        "anger",
+        "wrath",
+        "irritation",
+        "meekness",
+        "temper"
+      ],
+      "phrases": [
+        "I get angry",
+        "losing my temper",
+        "rage",
+        "short-tempered"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": [
+        {
+          "term": "anger",
+          "senses": [
+            {
+              "id": "anger-righteous",
+              "label": "righteous anger"
+            },
+            {
+              "id": "anger-passion",
+              "label": "anger as a passion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attention-in-prayer",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "Attention in prayer",
+      "definition": "Keeping the mind gathered in the words of prayer.",
+      "synonyms": [
+        "attentiveness",
+        "concentration",
+        "recollection"
+      ],
+      "phrases": [
+        "mind wanders when I pray",
+        "distracted in prayer",
+        "can't focus in prayer"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "attentiveness",
+      "level": "day-theme",
+      "parent": "watchfulness",
+      "label": "Attentiveness",
+      "definition": "Attention as the sign and safeguard of true repentance.",
+      "synonyms": [
+        "attention",
+        "heedfulness"
+      ],
+      "phrases": [
+        "paying attention to my soul",
+        "careless"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "bearing-wrongs",
+      "level": "day-theme",
+      "parent": "humility",
+      "label": "Bearing wrongs",
+      "definition": "Enduring insult and injustice without retaliation.",
+      "synonyms": [
+        "patience under insult",
+        "forbearance",
+        "injustice"
+      ],
+      "phrases": [
+        "treated unfairly",
+        "insulted",
+        "someone wronged me",
+        "false accusation"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "chastity",
+      "level": "day-theme",
+      "parent": "purity-of-heart",
+      "label": "Chastity",
+      "definition": "Purity of body and mind, healed from within.",
+      "synonyms": [
+        "purity",
+        "continence",
+        "lust"
+      ],
+      "phrases": [
+        "lustful thoughts",
+        "sexual temptation",
+        "impure thoughts"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": [
+        {
+          "term": "body",
+          "senses": [
+            {
+              "id": "body-adversary",
+              "label": "the body as adversary"
+            },
+            {
+              "id": "body-temple",
+              "label": "the body as temple"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "christ-born-in-us",
+      "level": "day-theme",
+      "parent": "purity-of-heart",
+      "label": "Christ formed in us",
+      "definition": "Christ born and formed in the soul by faith and love.",
+      "synonyms": [
+        "indwelling of Christ",
+        "incarnation"
+      ],
+      "phrases": [
+        "Christmas",
+        "preparing for the Nativity",
+        "Christ in my heart"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "confession",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Confession",
+      "definition": "Disclosing sins and thoughts to God and a spiritual father.",
+      "synonyms": [
+        "confession",
+        "disclosure of thoughts",
+        "openness"
+      ],
+      "phrases": [
+        "going to confession",
+        "hiding my sins",
+        "ashamed to confess"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "courage-and-perseverance",
+      "level": "day-theme",
+      "parent": "spiritual-warfare",
+      "label": "Courage and perseverance",
+      "definition": "Persevering in struggle without losing heart.",
+      "synonyms": [
+        "perseverance",
+        "endurance",
+        "courage",
+        "steadfastness"
+      ],
+      "phrases": [
+        "giving up",
+        "keep going",
+        "losing heart",
+        "discouraged"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "daily-new-beginning",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "A new beginning every day",
+      "definition": "Repentance as a constant fresh start.",
+      "synonyms": [
+        "new start",
+        "beginning again",
+        "renewal"
+      ],
+      "phrases": [
+        "start again",
+        "fresh start",
+        "failed again",
+        "begin anew"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "discernment",
+      "level": "day-theme",
+      "parent": "watchfulness",
+      "label": "Discernment",
+      "definition": "Telling what comes from God from what does not, and keeping the royal road.",
+      "synonyms": [
+        "discretion",
+        "discrimination",
+        "judgement"
+      ],
+      "phrases": [
+        "how do I know God's will",
+        "is this from God",
+        "making decisions",
+        "extremes"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "dispassion",
+      "level": "day-theme",
+      "parent": "passions-virtues",
+      "label": "Dispassion",
+      "definition": "Freedom from the rule of the passions.",
+      "synonyms": [
+        "apatheia",
+        "freedom from passion",
+        "inner freedom"
+      ],
+      "phrases": [
+        "free from passions",
+        "calm inside",
+        "not controlled by feelings"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "dryness-in-prayer",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "Dryness in prayer",
+      "definition": "Coldness and aridity in prayer and how to bear it.",
+      "synonyms": [
+        "aridity",
+        "coldness",
+        "dryness",
+        "spiritual desert"
+      ],
+      "phrases": [
+        "prayer feels empty",
+        "God feels far",
+        "no feeling in prayer",
+        "dry prayer"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "enemy-tactics",
+      "level": "day-theme",
+      "parent": "spiritual-warfare",
+      "label": "The enemy's tactics",
+      "definition": "How the demons attack, and how to stand.",
+      "synonyms": [
+        "demons",
+        "the devil",
+        "temptation",
+        "assault"
+      ],
+      "phrases": [
+        "the devil attacks",
+        "bad thoughts that are not mine",
+        "blasphemous thoughts"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "faith",
+      "level": "day-theme",
+      "parent": "passions-virtues",
+      "label": "Faith",
+      "definition": "Living trust in God as the ground of all conduct.",
+      "synonyms": [
+        "trust",
+        "belief",
+        "confidence in God"
+      ],
+      "phrases": [
+        "weak faith",
+        "doubting God",
+        "trusting God"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "apostles-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "faith-in-battle",
+      "level": "day-theme",
+      "parent": "spiritual-warfare",
+      "label": "Faith in battle",
+      "definition": "Courage grounded in faith against fear.",
+      "synonyms": [
+        "courage",
+        "boldness",
+        "fearlessness"
+      ],
+      "phrases": [
+        "afraid",
+        "fear",
+        "anxious about the future",
+        "scared"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "fasting",
+      "level": "day-theme",
+      "parent": "asceticism",
+      "label": "Fasting",
+      "definition": "Fasting rightly understood, as a tool and the mother of prayer.",
+      "synonyms": [
+        "fast",
+        "abstinence",
+        "self-restraint",
+        "temperance"
+      ],
+      "phrases": [
+        "how to fast",
+        "Lent fasting",
+        "eating too much",
+        "gluttony"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent",
+        "apostles-fast",
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "fear-of-god",
+      "level": "day-theme",
+      "parent": "purity-of-heart",
+      "label": "The fear of God",
+      "definition": "Reverent awe before the holy God.",
+      "synonyms": [
+        "awe",
+        "reverence",
+        "holy fear"
+      ],
+      "phrases": [
+        "respect for God",
+        "taking God seriously"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": [
+        {
+          "term": "fear",
+          "senses": [
+            {
+              "id": "fear-of-god",
+              "label": "fear of God"
+            },
+            {
+              "id": "fear-passion",
+              "label": "fear as a passion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fervour",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Fervour",
+      "definition": "Recovering and keeping spiritual fervour.",
+      "synonyms": [
+        "zeal",
+        "warmth",
+        "eagerness"
+      ],
+      "phrases": [
+        "lukewarm",
+        "lost my zeal",
+        "spiritually cold",
+        "half-hearted"
+      ],
+      "opposite": "listlessness",
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "fire-of-prayer",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "The fire of prayer",
+      "definition": "Fervour and flame in prayer.",
+      "synonyms": [
+        "fervent prayer",
+        "zeal in prayer"
+      ],
+      "phrases": [
+        "prayer on fire",
+        "passionate prayer",
+        "routine prayer"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "forgiveness",
+      "level": "day-theme",
+      "parent": "love",
+      "label": "Forgiveness",
+      "definition": "Forgiving others as the condition of being forgiven.",
+      "synonyms": [
+        "pardon",
+        "reconciliation",
+        "mercy"
+      ],
+      "phrases": [
+        "can't forgive",
+        "holding a grudge",
+        "forgiving someone"
+      ],
+      "opposite": "remembrance-of-wrongs",
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "grace-and-effort",
+      "level": "day-theme",
+      "parent": "asceticism",
+      "label": "Grace and effort",
+      "definition": "Our struggle and God's grace working together.",
+      "synonyms": [
+        "synergy",
+        "cooperation with grace"
+      ],
+      "phrases": [
+        "trying hard",
+        "doing it by myself",
+        "God's help"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "grace-and-free-will",
+      "level": "day-theme",
+      "parent": "purity-of-heart",
+      "label": "Grace and free will",
+      "definition": "God waits for our free desire and works in us like leaven.",
+      "synonyms": [
+        "synergy",
+        "freedom",
+        "grace"
+      ],
+      "phrases": [
+        "does God force us",
+        "free will"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "guarding-thoughts",
+      "level": "day-theme",
+      "parent": "watchfulness",
+      "label": "Guarding the thoughts",
+      "definition": "Rejecting evil thoughts before they become consent.",
+      "synonyms": [
+        "custody of the mind",
+        "guarding the heart",
+        "thoughts"
+      ],
+      "phrases": [
+        "intrusive thoughts",
+        "bad thoughts",
+        "can't stop thinking",
+        "dirty thoughts"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent",
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "habit",
+      "level": "day-theme",
+      "parent": "asceticism",
+      "label": "Habit",
+      "definition": "How habits form and how good habits are built.",
+      "synonyms": [
+        "custom",
+        "routine",
+        "second nature"
+      ],
+      "phrases": [
+        "bad habits",
+        "breaking a habit",
+        "addiction",
+        "building good habits"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "hatred-of-sin",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Hatred of sin",
+      "definition": "Hating one's sins as the beginning of leaving them.",
+      "synonyms": [
+        "contrition",
+        "aversion to sin"
+      ],
+      "phrases": [
+        "stop sinning",
+        "hate my sins"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "hesychia",
+      "level": "day-theme",
+      "parent": "stillness",
+      "label": "Hesychia",
+      "definition": "Stillness of the intellect and heart in God.",
+      "synonyms": [
+        "stillness",
+        "quiet",
+        "inner silence"
+      ],
+      "phrases": [
+        "need quiet",
+        "inner stillness",
+        "peace and quiet"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "hope-against-despair",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Hope against despair",
+      "definition": "God's mercy greater than any sin.",
+      "synonyms": [
+        "hope",
+        "mercy",
+        "trust"
+      ],
+      "phrases": [
+        "despair",
+        "hopeless",
+        "can God forgive me",
+        "no way out",
+        "suicidal thoughts"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent",
+        "nineveh"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "humility-before-god",
+      "level": "day-theme",
+      "parent": "humility",
+      "label": "Humility before God",
+      "definition": "Lowliness before God as the root of every virtue.",
+      "synonyms": [
+        "lowliness",
+        "self-abasement"
+      ],
+      "phrases": [
+        "being humble",
+        "pride",
+        "thinking highly of myself"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent",
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "humility-in-prayer",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "Humility in prayer",
+      "definition": "Praying as a child, briefly and trustingly.",
+      "synonyms": [
+        "simple prayer",
+        "childlike prayer"
+      ],
+      "phrases": [
+        "what to say in prayer",
+        "short prayer",
+        "God doesn't answer"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "humility-of-heart",
+      "level": "day-theme",
+      "parent": "humility",
+      "label": "Humility of heart",
+      "definition": "Humility as an inward gift of grace.",
+      "synonyms": [
+        "inner humility",
+        "contrite heart"
+      ],
+      "phrases": [
+        "false humility",
+        "truly humble"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "inner-peace",
+      "level": "day-theme",
+      "parent": "stillness",
+      "label": "Inner peace",
+      "definition": "Peace of heart found in God alone.",
+      "synonyms": [
+        "peace",
+        "tranquillity",
+        "calm"
+      ],
+      "phrases": [
+        "anxiety",
+        "worried",
+        "stress",
+        "restless"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "jesus-prayer",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "The Jesus Prayer",
+      "definition": "'Lord Jesus Christ, Son of God, have mercy on me.'",
+      "synonyms": [
+        "prayer of the heart",
+        "invocation of the name",
+        "Jesus Prayer"
+      ],
+      "phrases": [
+        "Lord Jesus Christ have mercy",
+        "prayer rope",
+        "how to say the Jesus Prayer"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "joyful-sorrow",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Joyful sorrow",
+      "definition": "Mourning for sin that gives birth to joy.",
+      "synonyms": [
+        "charmolype",
+        "joy-making mourning"
+      ],
+      "phrases": [
+        "sad and joyful",
+        "tears and joy"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": "paschal",
+      "senses": []
+    },
+    {
+      "id": "keeping-the-cell",
+      "level": "day-theme",
+      "parent": "stillness",
+      "label": "Staying in one's place",
+      "definition": "Stability and patience in the place God has given.",
+      "synonyms": [
+        "stability",
+        "cell",
+        "staying put"
+      ],
+      "phrases": [
+        "restless",
+        "want to run away",
+        "boredom",
+        "acedia"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "lifelong-repentance",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Lifelong repentance",
+      "definition": "Repentance as the work of a whole life.",
+      "synonyms": [
+        "ongoing repentance",
+        "continual conversion"
+      ],
+      "phrases": [
+        "still a sinner",
+        "repenting again"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "love-of-enemies",
+      "level": "day-theme",
+      "parent": "love",
+      "label": "Love of enemies",
+      "definition": "Loving and praying for those who wrong us.",
+      "synonyms": [
+        "love your enemies",
+        "praying for enemies"
+      ],
+      "phrases": [
+        "someone hates me",
+        "enemies",
+        "people who hurt me",
+        "revenge"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "apostles-fast",
+        "paschal"
+      ],
+      "family": null,
+      "senses": [
+        {
+          "term": "hatred",
+          "senses": [
+            {
+              "id": "hatred-of-own-will",
+              "label": "hatred of one's own will"
+            },
+            {
+              "id": "hatred-of-neighbour",
+              "label": "hatred of a neighbour"
+            },
+            {
+              "id": "hatred-of-sin",
+              "label": "hatred of sin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "love-of-god",
+      "level": "day-theme",
+      "parent": "love",
+      "label": "Love of God",
+      "definition": "Love for God for His own sake.",
+      "synonyms": [
+        "divine love",
+        "longing for God",
+        "eros for God"
+      ],
+      "phrases": [
+        "loving God",
+        "want to love God more",
+        "God's love"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": null,
+      "senses": [
+        {
+          "term": "desire",
+          "senses": [
+            {
+              "id": "desire-divine-eros",
+              "label": "longing for God"
+            },
+            {
+              "id": "desire-lust",
+              "label": "lust"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "love-of-neighbour",
+      "level": "day-theme",
+      "parent": "love",
+      "label": "Love of neighbour",
+      "definition": "Our life and death are with our neighbour.",
+      "synonyms": [
+        "charity",
+        "brotherly love",
+        "neighbour"
+      ],
+      "phrases": [
+        "loving others",
+        "difficult neighbour",
+        "helping people",
+        "family"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "apostles-fast",
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "love-of-sinners",
+      "level": "day-theme",
+      "parent": "love",
+      "label": "Love of sinners",
+      "definition": "Compassion rather than contempt for those who fall.",
+      "synonyms": [
+        "compassion",
+        "mercy to sinners"
+      ],
+      "phrases": [
+        "judging sinners",
+        "people who sin"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "apostles-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "narrow-way",
+      "level": "day-theme",
+      "parent": "asceticism",
+      "label": "The narrow way",
+      "definition": "The hard road that is also the light yoke.",
+      "synonyms": [
+        "narrow gate",
+        "Christ's yoke"
+      ],
+      "phrases": [
+        "Christian life is hard",
+        "why is it so hard"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "nepsis",
+      "level": "day-theme",
+      "parent": "watchfulness",
+      "label": "Nepsis",
+      "definition": "Sober, constant vigilance of the heart.",
+      "synonyms": [
+        "watchfulness",
+        "sobriety",
+        "vigilance"
+      ],
+      "phrases": [
+        "spiritual alertness",
+        "being watchful"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent",
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": [
+        {
+          "term": "watch",
+          "senses": [
+            {
+              "id": "watch-nepsis",
+              "label": "nepsis, inner vigilance"
+            },
+            {
+              "id": "watch-eschatological",
+              "label": "eschatological watching"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "not-judging",
+      "level": "day-theme",
+      "parent": "humility",
+      "label": "Not judging",
+      "definition": "Refusing to condemn others because of our own sins.",
+      "synonyms": [
+        "not condemning",
+        "non-judgement"
+      ],
+      "phrases": [
+        "judging people",
+        "gossip about others",
+        "criticizing others",
+        "condemning"
+      ],
+      "opposite": "self-reproach",
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": [
+        {
+          "term": "judging",
+          "senses": [
+            {
+              "id": "judging-discernment",
+              "label": "discernment"
+            },
+            {
+              "id": "judging-condemning",
+              "label": "condemning"
+            },
+            {
+              "id": "judging-last-judgment",
+              "label": "the Last Judgment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obedience",
+      "level": "day-theme",
+      "parent": "humility",
+      "label": "Obedience",
+      "definition": "Cutting off self-will in obedience to God and one's spiritual father.",
+      "synonyms": [
+        "obedience",
+        "cutting off self-will"
+      ],
+      "phrases": [
+        "doing my own will",
+        "stubborn",
+        "spiritual father"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "apostles-fast"
+      ],
+      "family": null,
+      "senses": [
+        {
+          "term": "obedience",
+          "senses": [
+            {
+              "id": "obedience-to-elder",
+              "label": "obedience to an elder"
+            },
+            {
+              "id": "obedience-to-thoughts",
+              "label": "obedience to one's thoughts"
+            },
+            {
+              "id": "obedience-to-god",
+              "label": "obedience to God"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obedience-to-god",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Obedience to God",
+      "definition": "Union with God through keeping His commandments.",
+      "synonyms": [
+        "keeping the commandments"
+      ],
+      "phrases": [
+        "doing what God asks",
+        "following the commandments"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "one-thing-needful",
+      "level": "day-theme",
+      "parent": "stillness",
+      "label": "The one thing needful",
+      "definition": "Peace found when the spirit's needs are met in God.",
+      "synonyms": [
+        "the one thing needful"
+      ],
+      "phrases": [
+        "what really matters",
+        "busy like Martha"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "patience",
+      "level": "day-theme",
+      "parent": "passions-virtues",
+      "label": "Patience",
+      "definition": "God-given endurance in trials.",
+      "synonyms": [
+        "endurance",
+        "long-suffering",
+        "forbearance"
+      ],
+      "phrases": [
+        "impatient",
+        "waiting on God",
+        "hard times"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "peace",
+      "level": "day-theme",
+      "parent": "love",
+      "label": "Peace",
+      "definition": "Peace with God through peace with all.",
+      "synonyms": [
+        "reconciliation",
+        "concord"
+      ],
+      "phrases": [
+        "making peace",
+        "conflict with someone",
+        "quarrel"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "perseverance-to-the-end",
+      "level": "day-theme",
+      "parent": "spiritual-warfare",
+      "label": "Perseverance to the end",
+      "definition": "The end decides; keeping fervour to the last.",
+      "synonyms": [
+        "perseverance",
+        "constancy"
+      ],
+      "phrases": [
+        "staying faithful",
+        "falling away"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "prayer-as-self-knowledge",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "Prayer as a mirror",
+      "definition": "Prayer revealing the soul's state before God.",
+      "synonyms": [
+        "self-examination",
+        "barometer of the soul"
+      ],
+      "phrases": [
+        "why do I pray",
+        "examining my prayer"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "prayer-of-the-heart",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "Prayer of the heart",
+      "definition": "Words, mind and heart united in prayer.",
+      "synonyms": [
+        "heart prayer",
+        "inner prayer"
+      ],
+      "phrases": [
+        "praying from the heart",
+        "mechanical prayer"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "pride-and-humility",
+      "level": "day-theme",
+      "parent": "humility",
+      "label": "Pride and humility",
+      "definition": "Pride as the root of falls, humility as safety.",
+      "synonyms": [
+        "pride",
+        "arrogance",
+        "vanity",
+        "conceit"
+      ],
+      "phrases": [
+        "proud",
+        "arrogant",
+        "big ego",
+        "self-importance"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": [
+        {
+          "term": "self-love",
+          "senses": [
+            {
+              "id": "philautia",
+              "label": "philautia, disordered self-love"
+            },
+            {
+              "id": "self-love-proper-care",
+              "label": "proper care of oneself"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pure-in-heart",
+      "level": "day-theme",
+      "parent": "purity-of-heart",
+      "label": "The pure in heart",
+      "definition": "Purity of heart as the aim of all renunciation.",
+      "synonyms": [
+        "purity",
+        "clean heart"
+      ],
+      "phrases": [
+        "pure heart",
+        "why give things up"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "pure-in-heart-see-god",
+      "level": "day-theme",
+      "parent": "purity-of-heart",
+      "label": "Seeing God",
+      "definition": "The pure heart as sanctuary and eye for God.",
+      "synonyms": [
+        "vision of God",
+        "illumination"
+      ],
+      "phrases": [
+        "seeing God",
+        "understanding Scripture",
+        "knowing God"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "paschal",
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": [
+        {
+          "term": "knowledge",
+          "senses": [
+            {
+              "id": "knowledge-gnosis",
+              "label": "spiritual knowledge of God"
+            },
+            {
+              "id": "knowledge-learning",
+              "label": "human learning"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pure-prayer",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "Pure prayer",
+      "definition": "Undistracted prayer that unites to God.",
+      "synonyms": [
+        "pure prayer",
+        "contemplation"
+      ],
+      "phrases": [
+        "deeper prayer",
+        "union with God"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "purpose-of-ascesis",
+      "level": "day-theme",
+      "parent": "asceticism",
+      "label": "The purpose of ascesis",
+      "definition": "Ascetic practice as soil and tool, not the goal.",
+      "synonyms": [
+        "aim of asceticism",
+        "means and end"
+      ],
+      "phrases": [
+        "why fast",
+        "overdoing it",
+        "strict for its own sake"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "remembrance-of-death",
+      "level": "day-theme",
+      "parent": "watchfulness",
+      "label": "Remembrance of death",
+      "definition": "Keeping death and judgment in mind.",
+      "synonyms": [
+        "memento mori",
+        "mindfulness of death",
+        "mortality"
+      ],
+      "phrases": [
+        "afraid of dying",
+        "death",
+        "the end of life",
+        "judgment day"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": [
+        {
+          "term": "hell",
+          "senses": [
+            {
+              "id": "hell-silouan",
+              "label": "Silouan's 'keep thy mind in hell'"
+            },
+            {
+              "id": "hell-despair",
+              "label": "hell as despair"
+            },
+            {
+              "id": "hades-judgment",
+              "label": "Hades and judgment"
+            },
+            {
+              "id": "place-of-death",
+              "label": "the realm of death"
+            },
+            {
+              "id": "eternal-torment",
+              "label": "eternal torment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "remembrance-of-god",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "Remembrance of God",
+      "definition": "Constant mindfulness of God's presence.",
+      "synonyms": [
+        "mindfulness of God",
+        "presence of God",
+        "recollection"
+      ],
+      "phrases": [
+        "forgetting God",
+        "thinking of God all day",
+        "God feels absent"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "remembrance-of-wrongs",
+      "level": "day-theme",
+      "parent": "love",
+      "label": "Remembrance of wrongs",
+      "definition": "Rancour and the refusal to keep grudges.",
+      "synonyms": [
+        "rancour",
+        "resentment",
+        "grudge"
+      ],
+      "phrases": [
+        "holding a grudge",
+        "resentment",
+        "can't let it go",
+        "bitter"
+      ],
+      "opposite": "forgiveness",
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "renunciation",
+      "level": "day-theme",
+      "parent": "asceticism",
+      "label": "Renunciation",
+      "definition": "Freedom from attachments, renewed daily.",
+      "synonyms": [
+        "detachment",
+        "non-attachment",
+        "poverty"
+      ],
+      "phrases": [
+        "too attached",
+        "materialism",
+        "letting go",
+        "possessions"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": [
+        {
+          "term": "world",
+          "senses": [
+            {
+              "id": "world-creation",
+              "label": "the world as God's creation"
+            },
+            {
+              "id": "world-passions",
+              "label": "the world as the realm of the passions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repentance-as-sacrifice",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Repentance as sacrifice",
+      "definition": "Repentance as the one sacrifice God accepts.",
+      "synonyms": [
+        "broken heart",
+        "sacrifice of repentance"
+      ],
+      "phrases": [
+        "what does God want from me"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "rest-in-god",
+      "level": "day-theme",
+      "parent": "stillness",
+      "label": "Rest in God",
+      "definition": "The soul finds rest only in God.",
+      "synonyms": [
+        "rest",
+        "repose"
+      ],
+      "phrases": [
+        "restless heart",
+        "nothing satisfies",
+        "empty inside"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "resurrection-joy",
+      "level": "day-theme",
+      "parent": "love",
+      "label": "Resurrection joy",
+      "definition": "The joy of the risen Christ and our resurrection.",
+      "synonyms": [
+        "Pascha",
+        "Easter",
+        "resurrection",
+        "paschal joy"
+      ],
+      "phrases": [
+        "Easter joy",
+        "rising from the dead",
+        "life after death"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": "paschal",
+      "senses": []
+    },
+    {
+      "id": "return-to-the-image",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Restoring the image",
+      "definition": "The image of God, darkened by sin, healed by repentance.",
+      "synonyms": [
+        "image of God",
+        "likeness"
+      ],
+      "phrases": [
+        "can I change",
+        "is it my nature"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "nativity-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "seeing-ones-sins",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Seeing one's sins",
+      "definition": "The sight of our sins as a gift of grace.",
+      "synonyms": [
+        "self-knowledge",
+        "compunction"
+      ],
+      "phrases": [
+        "I don't see my sins",
+        "blind to my faults"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "seeking-god-within",
+      "level": "day-theme",
+      "parent": "purity-of-heart",
+      "label": "Seeking God within",
+      "definition": "Finding the Lord within through humble faith in action.",
+      "synonyms": [
+        "kingdom within",
+        "inner life"
+      ],
+      "phrases": [
+        "where is God",
+        "looking for God"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "self-reproach",
+      "level": "day-theme",
+      "parent": "humility",
+      "label": "Self-reproach",
+      "definition": "Taking the blame before God instead of justifying oneself.",
+      "synonyms": [
+        "self-accusation",
+        "self-blame"
+      ],
+      "phrases": [
+        "blaming others",
+        "making excuses",
+        "self-justification"
+      ],
+      "opposite": "not-judging",
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "silence",
+      "level": "day-theme",
+      "parent": "stillness",
+      "label": "Silence",
+      "definition": "Guarding the tongue and the stillness it brings.",
+      "synonyms": [
+        "silence",
+        "guarding the tongue",
+        "quiet"
+      ],
+      "phrases": [
+        "talk too much",
+        "gossip",
+        "idle talk",
+        "saying the wrong thing"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": [
+        {
+          "term": "silence",
+          "senses": [
+            {
+              "id": "silence-virtue",
+              "label": "the virtue of silence"
+            },
+            {
+              "id": "silence-sullen",
+              "label": "sullen silence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "simplicity",
+      "level": "day-theme",
+      "parent": "humility",
+      "label": "Simplicity",
+      "definition": "Approaching the simple God without guile.",
+      "synonyms": [
+        "guilelessness",
+        "sincerity"
+      ],
+      "phrases": [
+        "complicated faith",
+        "being simple"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "single-mindedness",
+      "level": "day-theme",
+      "parent": "purity-of-heart",
+      "label": "Right intention",
+      "definition": "A single aim toward God in all we do.",
+      "synonyms": [
+        "intention",
+        "purpose",
+        "single eye"
+      ],
+      "phrases": [
+        "why I do things",
+        "mixed motives"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "solitude",
+      "level": "day-theme",
+      "parent": "stillness",
+      "label": "Solitude",
+      "definition": "Withdrawal for God, rightly understood.",
+      "synonyms": [
+        "solitude",
+        "withdrawal",
+        "retreat"
+      ],
+      "phrases": [
+        "being alone",
+        "going on retreat",
+        "lonely"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": [
+        {
+          "term": "flight",
+          "senses": [
+            {
+              "id": "flight-from-people",
+              "label": "flight from people"
+            },
+            {
+              "id": "flight-from-temptation",
+              "label": "flight from temptation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stages-of-a-thought",
+      "level": "day-theme",
+      "parent": "watchfulness",
+      "label": "How sin grows",
+      "definition": "From thought to habit: the stages of temptation.",
+      "synonyms": [
+        "provocation",
+        "consent",
+        "stages of temptation"
+      ],
+      "phrases": [
+        "small sins",
+        "how temptation works"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "surrender-to-gods-will",
+      "level": "day-theme",
+      "parent": "humility",
+      "label": "Surrender to God's will",
+      "definition": "Trusting God's will and accepting it with peace.",
+      "synonyms": [
+        "abandonment to providence",
+        "God's will"
+      ],
+      "phrases": [
+        "God's plan",
+        "accepting what happens",
+        "why did God allow this"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "apostles-fast"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "tears-and-mourning",
+      "level": "day-theme",
+      "parent": "repentance",
+      "label": "Tears and mourning",
+      "definition": "Compunction and the gift of tears.",
+      "synonyms": [
+        "compunction",
+        "penthos",
+        "mourning",
+        "tears"
+      ],
+      "phrases": [
+        "crying for my sins",
+        "sorrow for sin",
+        "tears in prayer"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": [
+        {
+          "term": "tears",
+          "senses": [
+            {
+              "id": "tears-compunction",
+              "label": "compunction"
+            },
+            {
+              "id": "tears-self-pity",
+              "label": "self-pity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-cross",
+      "level": "day-theme",
+      "parent": "spiritual-warfare",
+      "label": "The Cross",
+      "definition": "Christ's Cross and our share in it.",
+      "synonyms": [
+        "cross",
+        "crucifixion",
+        "suffering with Christ"
+      ],
+      "phrases": [
+        "carrying my cross",
+        "suffering",
+        "Good Friday"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "the-heart",
+      "level": "day-theme",
+      "parent": "watchfulness",
+      "label": "The heart",
+      "definition": "The heart as the place of the inner battle.",
+      "synonyms": [
+        "inner man",
+        "heart"
+      ],
+      "phrases": [
+        "what is in my heart",
+        "inner life"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "unceasing-prayer",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "Unceasing prayer",
+      "definition": "Praying without ceasing in work and rest.",
+      "synonyms": [
+        "continual prayer",
+        "pray without ceasing"
+      ],
+      "phrases": [
+        "praying all day",
+        "praying at work",
+        "busy life and prayer"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "use-of-temptations",
+      "level": "day-theme",
+      "parent": "spiritual-warfare",
+      "label": "Trials and their use",
+      "definition": "Trials permitted for our growth.",
+      "synonyms": [
+        "trials",
+        "afflictions",
+        "tribulation"
+      ],
+      "phrases": [
+        "why do I suffer",
+        "hard times",
+        "trials",
+        "bad things happen"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "vainglory",
+      "level": "day-theme",
+      "parent": "passions-virtues",
+      "label": "Vainglory",
+      "definition": "Seeking human praise, even through piety.",
+      "synonyms": [
+        "vanity",
+        "people-pleasing",
+        "self-esteem",
+        "showing off"
+      ],
+      "phrases": [
+        "wanting praise",
+        "what people think",
+        "showing off my piety",
+        "approval"
+      ],
+      "opposite": null,
+      "season_affinity": [],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "vigil",
+      "level": "day-theme",
+      "parent": "asceticism",
+      "label": "Vigil",
+      "definition": "Watching in prayer and attentive psalmody.",
+      "synonyms": [
+        "vigil",
+        "night prayer",
+        "psalmody"
+      ],
+      "phrases": [
+        "praying at night",
+        "staying up to pray"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "vigilance",
+      "level": "day-theme",
+      "parent": "watchfulness",
+      "label": "Vigilance in small things",
+      "definition": "Carelessness in small things leads to carelessness in all.",
+      "synonyms": [
+        "carefulness",
+        "attention to small things"
+      ],
+      "phrases": [
+        "little sins",
+        "small compromises"
+      ],
+      "opposite": null,
+      "season_affinity": [
+        "great-lent"
+      ],
+      "family": null,
+      "senses": []
+    },
+    {
+      "id": "prayer-and-the-virtues",
+      "level": "day-theme",
+      "parent": "prayer",
+      "label": "Prayer, mother of the virtues",
+      "definition": "Prayer as the root of the virtues and the chief weapon of the struggle.",
+      "synonyms": [
+        "mother of the virtues",
+        "primacy of prayer"
+      ],
+      "phrases": [
+        "why pray",
+        "prayer and virtue",
+        "prayer in temptation"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "acedia",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Acedia",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "affliction",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Affliction",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "after-a-fall",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "After a fall",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "against-despair",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Against despair",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "aim-of-the-ascetic-life",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Aim of the ascetic life",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "anger",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Anger",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "anger-blinds",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Anger blinds",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "anxiety",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Anxiety",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "assurance",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Assurance",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "attachment",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Attachment",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "attention",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Attention",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "attentive-psalmody",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Attentive psalmody",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "austerity-without-humility",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Austerity without humility",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "avarice",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Avarice",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "balance",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Balance",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "balance-of-virtues",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Balance of virtues",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "baptismal-grace",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Baptismal grace",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "bearing-affliction",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Bearing affliction",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "bearing-the-cross",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Bearing the cross",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "beginners-mind",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Beginners mind",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "causes-of-temptation",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Causes of temptation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "cell",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Cell",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "chain-of-passions",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Chain of passions",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "chain-of-sin",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Chain of sin",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "christ-born-in-the-heart",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Christ born in the heart",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "christ-in-the-heart",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Christ in the heart",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "christ-in-the-poor",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Christ in the poor",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "christ-within",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Christ within",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "cleansing-the-heart",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Cleansing the heart",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "co-crucifixion",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Co crucifixion",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "coldness-in-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Coldness in prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "commandments",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Commandments",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "community",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Community",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "compassion",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Compassion",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "compassion-for-creation",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Compassion for creation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "compunction",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Compunction",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "confession-of-thoughts",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Confession of thoughts",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "constant-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Constant prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "contrition",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Contrition",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "conversion",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Conversion",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "correction-without-anger",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Correction without anger",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "creation",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Creation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "cross",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Cross",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "cross-bearing",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Cross bearing",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "crying-to-god",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Crying to god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "custody-of-senses",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Custody of senses",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "cutting-off-self-will",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Cutting off self will",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "daily-measure",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Daily measure",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "daily-renunciation",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Daily renunciation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "death-of-the-soul",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Death of the soul",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "definition-of-stillness",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Definition of stillness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "dejection",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Dejection",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "delusion",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Delusion",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "delusion-and-humility",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Delusion and humility",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "depth-of-the-heart",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Depth of the heart",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "descent-into-hades",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Descent into hades",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "desire-for-god",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Desire for god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "despair",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Despair",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "detachment",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Detachment",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "devil-tactics",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Devil tactics",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "discerning-grace",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Discerning grace",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "discerning-spirits",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Discerning spirits",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "discernment-of-thoughts",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Discernment of thoughts",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "discretion",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Discretion",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "dissatisfaction-with-creation",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Dissatisfaction with creation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "distraction",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Distraction",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "distraction-in-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Distraction in prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "divine-love",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Divine love",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "early-difficulty-of-stillness",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Early difficulty of stillness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "easy-yoke",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Easy yoke",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "ecstasy-of-love",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Ecstasy of love",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "effort",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Effort",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "end-of-penitence",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "End of penitence",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "equanimity",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Equanimity",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "eternal-life",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Eternal life",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "eternal-reward",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Eternal reward",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "evening-thanksgiving",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Evening thanksgiving",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "faith-and-trust",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Faith and trust",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "fallen-nature",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Fallen nature",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "false-humility",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "False humility",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "false-zeal",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "False zeal",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "fasting-and-prayer",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Fasting and prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "fasting-as-tool",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Fasting as tool",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "fear-and-love-of-god",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Fear and love of god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "fear-hope-love",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Fear hope love",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "fear-of-demons",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Fear of demons",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "first-thoughts",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "First thoughts",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "forbearance",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Forbearance",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "force-of-habit",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Force of habit",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "forcing-oneself",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Forcing oneself",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "forgetfulness",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Forgetfulness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "forgiveness-and-prayer",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Forgiveness and prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "free-will",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Free will",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "freedom-from-cares",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Freedom from cares",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "fruit-of-suffering",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Fruit of suffering",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "fruits-of-the-spirit",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Fruits of the spirit",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "gathering-the-mind",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Gathering the mind",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "gazing-on-christ",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Gazing on christ",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "gentleness",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Gentleness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "glory-through-suffering",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Glory through suffering",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "gluttony",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Gluttony",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "goal-of-monastic-life",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Goal of monastic life",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "god-sees",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "God sees",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "god-the-physician",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "God the physician",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "god-within",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "God within",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "gods-kindness",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Gods kindness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "good-habits",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Good habits",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "gospel-commandments",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Gospel commandments",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "grace",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Grace",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "grace-in-darkness",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Grace in darkness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "gratitude",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Gratitude",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "growth-reveals-sin",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Growth reveals sin",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "guarding-the-heart",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Guarding the heart",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "guarding-the-tongue",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Guarding the tongue",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "habit-and-small-things",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Habit and small things",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "hardness-of-heart",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Hardness of heart",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "haste",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Haste",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "healing",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Healing",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "healing-of-soul",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Healing of soul",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "healing-rancor",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Healing rancor",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "heart",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Heart",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "heart-examination",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Heart examination",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "hidden-passions",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Hidden passions",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "hidden-virtue",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Hidden virtue",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "hidden-work-of-grace",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Hidden work of grace",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "hiding-virtue",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Hiding virtue",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "holy-communion",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Holy communion",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "holy-fathers",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Holy fathers",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "hope",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Hope",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "humility-and-knowledge-of-god",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Humility and knowledge of god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "humility-over-miracles",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Humility over miracles",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "humility-toward-neighbor",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Humility toward neighbor",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "humility-uproots-passions",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Humility uproots passions",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "hypocrisy",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Hypocrisy",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "idle-talk",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Idle talk",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "image-and-likeness",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Image and likeness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "image-of-god",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Image of god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "imagination",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Imagination",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "incarnation",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Incarnation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "indifference-to-opinion",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Indifference to opinion",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "indwelling-grace",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Indwelling grace",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "injustice",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Injustice",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "inner-chamber",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Inner chamber",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "inner-holiness",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Inner holiness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "inner-man",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Inner man",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "inner-miracle",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Inner miracle",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "inner-renunciation",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Inner renunciation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "inner-stillness",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Inner stillness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "insatiable-longing",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Insatiable longing",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "involuntary-suffering",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Involuntary suffering",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "jesus-prayer-against-thoughts",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Jesus prayer against thoughts",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "joy",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Joy",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "judgment",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Judgment",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "kingdom-drawn-near",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Kingdom drawn near",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "kingdom-of-heaven",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Kingdom of heaven",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "kinship-with-god",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Kinship with god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "knowledge-of-god",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Knowledge of god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "knowledge-through-practice",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Knowledge through practice",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "labor-of-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Labor of prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "leaven-of-grace",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Leaven of grace",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "lent",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Lent",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "life-and-death-of-the-soul",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Life and death of the soul",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "listlessness",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Listlessness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "longing-for-god",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Longing for god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "lords-prayer",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Lords prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "love-before-all",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Love before all",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "lukewarmness",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Lukewarmness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "many-forms-of-vainglory",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Many forms of vainglory",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "memory",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Memory",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "mercy-cleanses",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Mercy cleanses",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "mercy-creation",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Mercy creation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "mercy-of-god",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Mercy of god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "moderation",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Moderation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "monologic-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Monologic prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "morning-offering",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Morning offering",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "morning-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Morning prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "mourning",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Mourning",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "mourning-for-sin",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Mourning for sin",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "name-of-jesus",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Name of jesus",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "name-of-the-lord",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Name of the lord",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "nearness-of-god",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Nearness of god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "need-for-christ",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Need for christ",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "neither-presumption-nor-despair",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Neither presumption nor despair",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "never-giving-up",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Never giving up",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "no-standing-still",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "No standing still",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "non-consent",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Non consent",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "non-retaliation",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Non retaliation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "not-comparing",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Not comparing",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "not-envying",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Not envying",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "not-reviving-old-passions",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Not reviving old passions",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "obedience-to-counsel",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Obedience to counsel",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "oil-of-grace",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Oil of grace",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "omnipresence",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Omnipresence",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "openness-confession",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Openness confession",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "openness-to-elders",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Openness to elders",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "outward-show",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Outward show",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "own-sins",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Own sins",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "partial-warmth-of-grace",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Partial warmth of grace",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "patience-from-humility",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Patience from humility",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "patience-in-trials",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Patience in trials",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "peace-of-soul",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Peace of soul",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "peace-within",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Peace within",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "people-pleasing",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "People pleasing",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "perfect-love",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Perfect love",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "perseverance-after-failure",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Perseverance after failure",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "perseverance-in-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Perseverance in prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "petition",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Petition",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "poverty",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Poverty",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "poverty-of-spirit",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Poverty of spirit",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "praise-of-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Praise of prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "prayer-and-love",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Prayer and love",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "prayer-for-others",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Prayer for others",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "prayer-for-the-world",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Prayer for the world",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "prayer-in-despair",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Prayer in despair",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "prayer-mother-of-virtues",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Prayer mother of virtues",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "prayer-unites",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Prayer unites",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "presence-of-god",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Presence of god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "pride-and-vainglory",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Pride and vainglory",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "pride-of-mind",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Pride of mind",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "prodigal-son",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Prodigal son",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "prosperity-and-adversity",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Prosperity and adversity",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "prostrations",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Prostrations",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "providence",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Providence",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "provocation-and-assent",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Provocation and assent",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "psalmody",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Psalmody",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "pure-eye",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Pure eye",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "purity",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Purity",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "quiet-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Quiet prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "rancor-excludes-love",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Rancor excludes love",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "reading",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Reading",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "reconciliation",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Reconciliation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "rejecting-thoughts",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Rejecting thoughts",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "remembrance-of-sins",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Remembrance of sins",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "repentance-and-hope",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Repentance and hope",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "resentment",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Resentment",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "resisting-thoughts",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Resisting thoughts",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "responsibility",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Responsibility",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "return-of-the-prodigal",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Return of the prodigal",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "return-to-the-father",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Return to the father",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "revealing-thoughts",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Revealing thoughts",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "reverence",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Reverence",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "right-intention",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Right intention",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "rising-after-falls",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Rising after falls",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "royal-road",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Royal road",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "sacrifice",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Sacrifice",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "safety-of-humility",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Safety of humility",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "saints",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Saints",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "second-renunciation",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Second renunciation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "secret-idols",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Secret idols",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "seeking-god",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Seeking god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "self-abasement",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Self abasement",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "self-accusation",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Self accusation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "self-compulsion",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Self compulsion",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "self-distrust",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Self distrust",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "self-examination-in-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Self examination in prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "self-knowledge",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Self knowledge",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "self-observation",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Self observation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "self-opinion",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Self opinion",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "self-renunciation",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Self renunciation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "self-will",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Self will",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "sign-of-forgiveness",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Sign of forgiveness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "signs-of-the-kingdom",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Signs of the kingdom",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "silent-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Silent prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "sin-and-repentance",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Sin and repentance",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "sin-begins-in-thought",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Sin begins in thought",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "single-focus",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Single focus",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "small-things",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Small things",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "sobriety",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Sobriety",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "spiritual-friendship",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Spiritual friendship",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "spiritual-guidance",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Spiritual guidance",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "spiritual-knowledge",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Spiritual knowledge",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "spiritual-needs",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Spiritual needs",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "spiritual-senses",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Spiritual senses",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "stability",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Stability",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "stability-of-heart",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Stability of heart",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "stages-of-sin",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Stages of sin",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "starving-the-passion",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Starving the passion",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "state-of-soul",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "State of soul",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "staying-in-the-cell",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Staying in the cell",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "steadfast-faith",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Steadfast faith",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "steadfastness",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Steadfastness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "sufficiency",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Sufficiency",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "surrender-to-god",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Surrender to god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "synergy",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "Synergy",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "talkativeness",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Talkativeness",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "tears",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Tears",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "temptation",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Temptation",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "thanksgiving",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Thanksgiving",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "thanksgiving-and-praise",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Thanksgiving and praise",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "the-heart-as-heaven",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "The heart as heaven",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "the-heart-as-temple",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "The heart as temple",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "thoughts",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Thoughts",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "thoughts-and-provocations",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Thoughts and provocations",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "three-powers-healed",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Three powers healed",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "three-stages",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Three stages",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "tranquillity",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Tranquillity",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "trials",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Trials",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "trials-not-blaming",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Trials not blaming",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "true-good-and-evil",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "True good and evil",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "trust",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Trust",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "trust-in-god",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Trust in god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "unanswered-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Unanswered prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "undistracted-prayer",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Undistracted prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "union-with-god",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Union with god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "vigilance-to-the-end",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Vigilance to the end",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "virtue",
+      "level": "subtheme",
+      "parent": "passions-virtues",
+      "label": "Virtue",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "virtues-chain",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Virtues chain",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "virtues-together",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Virtues together",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "visions",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Visions",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "voluntary-and-involuntary-suffering",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Voluntary and involuntary suffering",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "wandering-thoughts",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Wandering thoughts",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "warmth-of-heart",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Warmth of heart",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "watchfulness-and-prayer",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Watchfulness and prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "wax-and-clay",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Wax and clay",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "weeding-thoughts",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Weeding thoughts",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "what-dispassion-is",
+      "level": "subtheme",
+      "parent": "purity-of-heart",
+      "label": "What dispassion is",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "wholeness-of-virtue",
+      "level": "subtheme",
+      "parent": "asceticism",
+      "label": "Wholeness of virtue",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "why-we-pray",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Why we pray",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "will-of-god",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Will of god",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "winning-a-brother",
+      "level": "subtheme",
+      "parent": "love",
+      "label": "Winning a brother",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "withdrawal",
+      "level": "subtheme",
+      "parent": "stillness",
+      "label": "Withdrawal",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "withdrawal-of-grace",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Withdrawal of grace",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "work-and-prayer",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Work and prayer",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "yielding-ones-will",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Yielding ones will",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "zeal",
+      "level": "subtheme",
+      "parent": "prayer",
+      "label": "Zeal",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "inward-grief",
+      "level": "subtheme",
+      "parent": "repentance",
+      "label": "Inward grief",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "fresh-beginning",
+      "level": "subtheme",
+      "parent": "humility",
+      "label": "Fresh beginning",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "recalling-the-mind",
+      "level": "subtheme",
+      "parent": "watchfulness",
+      "label": "Recalling the mind",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "falling-and-rising",
+      "level": "subtheme",
+      "parent": "spiritual-warfare",
+      "label": "Falling and rising",
+      "definition": null,
+      "synonyms": [],
+      "phrases": [],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "watchfulness-12",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Keeping the Harvest",
+  "theme": "watchfulness",
+  "day_theme": "nepsis",
+  "sayings": [
+    {
+      "id": "theodoros-century-097",
+      "role": "core"
+    },
+    {
+      "id": "gregorys-prayer-003",
+      "role": "deepening"
+    },
+    {
+      "id": "isaiah-disc-26-01",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "A Century of Spiritual Texts is preserved in the Philokalia under the name of St Theodoros the Great Ascetic, traditionally identified with a ninth-century bishop of Edessa, though the authorship is uncertain. St Gregory of Sinai (died 1346), a monk of Sinai who later taught on Mount Athos, writes seven short texts on prayer, here on mastering the intellect. Abba Isaiah of Scetis, a fifth-century monk of Egypt who settled near Gaza, speaks in a discourse that gathers sayings recorded by his disciples.",
+  "meditation": {
+    "meanings": {
+      "theodoros-century-097": "The spiritual journey has three stages: conquering the passions, acquiring the virtues, and watchfully preserving the fruits of our labours.",
+      "gregorys-prayer-003": "Only one who is mastered by the Spirit can master the intellect, which is unruly not by nature but through our long habit of remissness.",
+      "isaiah-disc-26-01": "As a farmer cannot trust his crop until it is stored, so we must not let go of our heart while we still have breath."
+    },
+    "paragraphs": [
+      "St Theodoros maps the spiritual journey in three stages. First the passions are reduced and conquered; then the virtues are acquired, so that the soul is not left empty and idle; and third, the fruits of virtue and labour are watchfully preserved. Work alone is not enough; what has been gained must also be guarded. St Gregory of Sinai shows why the guard is needed and who keeps it. The intellect is hard to control, not because it is restless by nature, but because through our continual remissness it has been handed over to distraction and grown used to it. No one can master it unless he himself is mastered by the Spirit. Abba Isaiah gives the measure of this guarding: it lasts as long as life. Do not let go of your heart while you are in the body. The farmer does not trust the seed growing in his field until the harvest is locked in his loft, and we may not release the heart while we still have breath.",
+      "St Theodoros recalls the first command given to man in Paradise, which joined work and keeping together: [[s1]]. Adam was set not only to cultivate but to keep, and St Theodoros applies that keeping to the fruits of virtue in the soul. The risen Lord speaks to the Church in the same spirit: [[s2]]. What is held fast is not our own achievement but a gift of the Spirit, guarded in humility and for a whole lifetime. The question of the day turns this keeping toward something already received."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 2:15",
+        "tr": "brenton",
+        "quote": "And the Lord God took the man whom he had formed, and placed him in the garden of Delight, to cultivate and keep it",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rev 3:11",
+        "tr": "kjv",
+        "quote": "hold that fast which thou hast, that no man take thy crown",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What grace or good habit God has already given me most needs to be guarded today, and how will I keep it?",
+  "coherence": {
+    "agreement": "After overcoming the passions and acquiring the virtues we must watchfully guard their fruits; the unruly intellect is mastered only by one mastered by the Spirit, and we never let go of the heart while we have breath.",
+    "roles": {
+      "core": "St Theodoros gives the core: the third stage of the spiritual journey is to preserve vigilantly the fruits of our virtues and labours.",
+      "deepening": "St Gregory of Sinai shows why the guard is needed: the intellect is unruly not by nature but by our habit of remissness, and only one mastered by the Spirit can master it.",
+      "application": "Abba Isaiah applies it: do not let go of your heart while you are in the body; the farmer is not confident of his crop until it is in the loft."
+    },
+    "no_distortion": "'Intellect' in Gregory is the nous; 'vigilantly' in Theodoros and 'do not let go of your heart' in Isaiah are nepsis.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about guarding what has been gained.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Stages, the reason for vigilance, perseverance to the end.",
+        "voices": "Palestinian, Byzantine and desert voices.",
+        "fit": "Comparable length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Watchfulness to preserve, the Spirit's mastery of the intellect, guarding the heart to the end.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Stages, the condition (the Spirit), never let go of the heart.",
+        "voices": "Theodoros, Gregory of Sinai (two Philokalia), Isaiah of Scetis.",
+        "fit": "Lengths 69/45/66 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theodoros Century 97 (who cites Gen 2:15 himself), Gregory of Sinai On Prayer 3 and Isaiah Disc. 26 verified. Gen 2:15 LXX and Rev 3:11 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

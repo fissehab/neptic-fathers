@@ -1,0 +1,95 @@
+{
+  "id": "peter-discourses-p0238",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-discourses",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Peter of Damaskos, Twenty-Four Discourses, IX: The Remembrance of Christ's Sufferings"
+  },
+  "excerpt": {
+    "text": "Ascetic practice is a good thing, but only when done with the right goal in mind. We ought to think of it not as the real task, but as a preparation for the real task; not as the fruit, but as the earth that can, with time, labor and the help of God, bear trees from which the fruit will come-the fruit that is purity of intellect and union with God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 238,
+      "printed_end": 239,
+      "pdf": 782,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Ascetic practice is not the real task but the soil; its fruit is purity of intellect and union with God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "purpose-of-ascesis"
+  ],
+  "day_themes": [
+    "purpose-of-ascesis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on asceticism: a teaching to take into the day.",
+      "reviewer_why": "Right goal of ascesis."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Means and end in ascesis is a constant theme in Peter.",
+      "reviewer_why": "Central to Peter."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ascesis as earth, not fruit.",
+      "reviewer_why": "Earth that bears trees whose fruit is union."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Follows the story of the fasting virgin; consistent."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,96 @@
+{
+  "id": "ward-lucius-001",
+  "status": "published",
+  "use": "main",
+  "saint": "lucius",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "lucius",
+    "label": "Abba Lucius 1"
+  },
+  "excerpt": {
+    "text": "I will show you how, while doing my manual work, I pray without interruption. I sit down with God, soaking my reeds and plaiting my ropes, and I say, \"God, have mercy on me; according to your great goodness and according to the multitude of your mercies, save me from my sins.\"",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 121,
+      "printed_end": 121,
+      "pdf": 155,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Unceasing prayer is joined to daily work by repeating a short prayer for mercy.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "unceasing-prayer",
+    "jesus-prayer"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "jesus-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Opens 'I will show you how'; with the name line it reads as Lucius' own teaching.",
+      "reviewer_why": "'I will show you how' implies listeners but reads clearly."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The method is fully described.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical method of unceasing prayer.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The classic desert answer to the Euchites on unceasing prayer.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Reeds, ropes and the Psalm prayer.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Cut from a dialogue with the Euchites; the method itself is not altered.",
+      "reviewer_why": "Omits the alms-for-the-night ending against the Euchites; the prayer-with-work point is intact."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

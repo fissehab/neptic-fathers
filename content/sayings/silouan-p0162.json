@@ -1,0 +1,97 @@
+{
+  "id": "silouan-p0162",
+  "status": "published",
+  "use": "main",
+  "saint": "sophrony",
+  "speaker": "silouan",
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part I, ch. VII 'The Imagination and the Ascetic Struggle against its Various Aspects' (the Staretz' own words)"
+  },
+  "excerpt": {
+    "text": "The Lord is meek and humble, and loves His creature. Where the Spirit of the Lord is, there is humble love for enemies and prayer for the whole world.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 162,
+      "printed_end": 163,
+      "pdf": 172,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Where the Spirit of the Lord is, there is humble love for enemies and prayer for the whole world.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-enemies",
+    "prayer-for-the-world"
+  ],
+  "day_themes": [
+    "love-of-enemies"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Short but complete criterion.",
+      "reviewer_why": "Complete statement; the following sentence ('ask and it shall be given') adds an application but is not needed."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifying.",
+      "reviewer_why": "Humble love of enemies and prayer for the world."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "His central criterion.",
+      "reviewer_why": "Silouan's criterion of true spiritual life."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Compact.",
+      "reviewer_why": "Clear marks of the Spirit."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Direct speech in Part I ('He said').",
+      "reviewer_why": "Sophrony presents it as the criterion against delusion; the excerpt keeps its sense."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Direct speech spanning pp. 162-163; both images confirm. Teaching similar to p0105. | Reviewer: Direct speech spanning pp. 162-163; both images confirm. Teaching similar to p0105.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

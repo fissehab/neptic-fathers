@@ -1,0 +1,266 @@
+{
+  "_note": "Seeded by infrastructure with the DESIGN 3.2 limits so the ledger can run per batch; owned by the Composer from here on. These limits live only here.",
+  "policy": {
+    "saying_words": {
+      "target_min": 40,
+      "target_max": 80,
+      "warn": 80,
+      "fail": 100,
+      "fail_pd": 120
+    },
+    "day_saying_words": {
+      "min": 90,
+      "max": 210
+    },
+    "book_percent": {
+      "warn": 1.5,
+      "fail": 2.0
+    },
+    "spacing_words": 1500,
+    "max_per_unit": 3,
+    "own_words_ratio": 1.5,
+    "commentary_quote_max_words": 40,
+    "author_caps": {
+      "shenouda-iii": 25,
+      "evagrios": 4,
+      "zosimas": 4,
+      "theophan-recluse": 40,
+      "antony-attributed": 2,
+      "maximos-confessor": 12
+    },
+    "work_caps": {}
+  },
+  "translations": [
+    {
+      "id": "philokalia-pswe",
+      "book": "philokalia",
+      "title": "The Philokalia, vols 1-4",
+      "translator": "G. E. H. Palmer, Philip Sherrard, Kallistos Ware",
+      "publisher": "Faber & Faber",
+      "year": "1979-1995",
+      "status": "copyrighted"
+    },
+    {
+      "id": "isaac-htm-1984",
+      "book": "isaac",
+      "title": "The Ascetical Homilies of Saint Isaac the Syrian",
+      "translator": "Holy Transfiguration Monastery",
+      "publisher": "Holy Transfiguration Monastery, Boston",
+      "year": "1984",
+      "status": "copyrighted",
+      "limits": {
+        "max_ocr_sayings": 22
+      }
+    },
+    {
+      "id": "ladder-moore-1959",
+      "book": "ladder",
+      "title": "The Ladder of Divine Ascent",
+      "translator": "Archimandrite Lazarus Moore",
+      "publisher": "Harper & Brothers",
+      "year": "1959",
+      "status": "copyrighted",
+      "limits": {
+        "max_sayings": 26,
+        "count_min": 22,
+        "avg_words_max": 60,
+        "commentary_quote": false
+      }
+    },
+    {
+      "id": "matthew-svs-2003",
+      "book": "matthew",
+      "title": "Orthodox Prayer Life: The Interior Way",
+      "translator": "Monastery of St Macarius",
+      "publisher": "St Vladimir's Seminary Press",
+      "year": "2003",
+      "status": "copyrighted"
+    },
+    {
+      "id": "ward-1975",
+      "book": "ward",
+      "title": "The Sayings of the Desert Fathers: The Alphabetical Collection",
+      "translator": "Benedicta Ward SLG",
+      "publisher": "Mowbray",
+      "year": "1975",
+      "status": "copyrighted",
+      "limits": {
+        "max_per_abba": 4,
+        "max_per_abba_except": {
+          "anthony": 6,
+          "antony": 6,
+          "antony-great": 6,
+          "poemen": 6
+        },
+        "no_consecutive_numbers": true,
+        "avg_words_max": 43
+      }
+    },
+    {
+      "id": "cassian-gibson-1894",
+      "book": "cassian",
+      "title": "The Conferences",
+      "translator": "Edgar C. S. Gibson",
+      "publisher": "Christian Literature Company (NPNF 2nd ser. 11); CCEL edition",
+      "year": "1894",
+      "status": "public-domain"
+    },
+    {
+      "id": "macarius-mason-1921",
+      "book": "macarius",
+      "title": "Fifty Spiritual Homilies of St Macarius the Egyptian",
+      "translator": "A. J. Mason",
+      "publisher": "SPCK",
+      "year": "1921",
+      "status": "public-domain"
+    },
+    {
+      "id": "silouan-edmonds-1999",
+      "book": "silouan",
+      "title": "Saint Silouan the Athonite",
+      "translator": "Rosemary Edmonds",
+      "publisher": "St Vladimir's Seminary Press",
+      "year": "1999",
+      "status": "copyrighted"
+    },
+    {
+      "id": "chryssavgis-2003",
+      "book": "chryssavgis",
+      "title": "In the Heart of the Desert",
+      "translator": "John Chryssavgis",
+      "publisher": "World Wisdom",
+      "year": "2003",
+      "status": "copyrighted",
+      "limits": {
+        "max_sayings": 8
+      }
+    },
+    {
+      "id": "shenouda-rep-copt-1990",
+      "book": "shen_rep",
+      "title": "The Life of Repentance and Purity",
+      "translator": "C.O.P.T.",
+      "publisher": "Coptic Orthodox Publication and Translation",
+      "year": "1990",
+      "status": "copyrighted",
+      "limits": {
+        "author_quota_group": "shenouda-iii"
+      }
+    },
+    {
+      "id": "shenouda-spirit-copt-1998",
+      "book": "shen_spirit",
+      "title": "The Spiritual Man",
+      "translator": "Emile and Ramza Bassilious",
+      "publisher": "C.O.P.T.",
+      "year": "1998",
+      "status": "copyrighted",
+      "limits": {
+        "author_quota_group": "shenouda-iii"
+      }
+    },
+    {
+      "id": "shenouda-wars-coepa-1997",
+      "book": "shen_wars",
+      "title": "Diabolic Wars",
+      "translator": "Wedad Abbas",
+      "publisher": "COEPA",
+      "year": "1997",
+      "status": "copyrighted",
+      "limits": {
+        "author_quota_group": "shenouda-iii"
+      }
+    },
+    {
+      "id": "shenouda-disc-coepa-1997",
+      "book": "shen_disc",
+      "title": "Discipleship",
+      "translator": "Glynis Younan",
+      "publisher": "COEPA",
+      "year": "1997",
+      "status": "copyrighted",
+      "limits": {
+        "max_sayings": 4,
+        "author_quota_group": "shenouda-iii"
+      }
+    },
+    {
+      "id": "shenouda-thanks-coepa",
+      "book": "shen_thanks",
+      "title": "The Life of Thanksgiving",
+      "translator": null,
+      "publisher": "COEPA",
+      "year": "n.d.",
+      "status": "copyrighted",
+      "limits": {
+        "max_sayings": 4,
+        "author_quota_group": "shenouda-iii"
+      }
+    },
+    {
+      "id": "shenouda-faith-coepa-1997",
+      "book": "shen_faith",
+      "title": "The Life of Faith",
+      "translator": null,
+      "publisher": "COEPA",
+      "year": "1997",
+      "status": "copyrighted",
+      "limits": {
+        "max_sayings": 4,
+        "author_quota_group": "shenouda-iii"
+      }
+    },
+    {
+      "id": "arena-lazarus-2012",
+      "book": "arena",
+      "title": "The Arena: Guidelines for Spiritual and Monastic Life",
+      "translator": "Archimandrite Lazarus (Moore)",
+      "publisher": "Holy Trinity Publications, Jordanville",
+      "year": "2012",
+      "status": "copyrighted"
+    },
+    {
+      "id": "unseen-warfare-op-2020",
+      "book": "unseen_warfare",
+      "title": "Unseen Warfare: The Spiritual Combat and Path to Paradise",
+      "translator": null,
+      "publisher": "Orthodox Publishing",
+      "year": "2020",
+      "status": "copyrighted",
+      "limits": {
+        "max_sayings": 15,
+        "author_quota_group": "theophan-recluse"
+      }
+    },
+    {
+      "id": "theophan-dockham-1995",
+      "book": "theophan_spiritual_life",
+      "title": "The Spiritual Life and How to Be Attuned to It",
+      "translator": "Alexandra Dockham",
+      "publisher": "St Herman of Alaska Brotherhood, Platina",
+      "year": "1995",
+      "status": "copyrighted",
+      "limits": {
+        "author_quota_group": "theophan-recluse"
+      }
+    },
+    {
+      "id": "mark-vivian-casiday-2009",
+      "book": "mark_counsels",
+      "title": "Counsels on the Spiritual Life",
+      "translator": "Tim Vivian and Augustine Casiday",
+      "publisher": "St Vladimir's Seminary Press",
+      "year": "2009",
+      "status": "copyrighted"
+    },
+    {
+      "id": "isaiah-chryssavgis-penkett-2002",
+      "book": "isaiah_scetis",
+      "title": "Abba Isaiah of Scetis: Ascetic Discourses",
+      "translator": "John Chryssavgis and Pachomios (Robert) Penkett",
+      "publisher": "Gorgias Press",
+      "year": "2009 (first published 2002)",
+      "status": "copyrighted"
+    }
+  ]
+}

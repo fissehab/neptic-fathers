@@ -1,0 +1,98 @@
+{
+  "id": "mark-mind-05",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark_counsels",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Mind's Advice to Its Own Soul 5"
+  },
+  "excerpt": {
+    "text": "We have one ally, Christ, who is mysteriously hidden in us through baptism, invincible and infallible. He will fight by our side with us, if we keep his commandments to the best of our ability.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 182,
+      "printed_end": 182,
+      "pdf": 184,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "In the inner war, Christ hidden in us since baptism is our one invincible ally, if we keep his commandments.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "christ-within",
+    "baptismal-grace"
+  ],
+  "day_themes": [
+    "faith-in-battle",
+    "courage-and-perseverance",
+    "grace-and-effort"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The war in question is clear from 'fight by our side'; no dangling referent.",
+      "reviewer_why": "\"ally\" implies the inner war described before; still clear"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names the ally and the condition.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A strong word of hope in spiritual struggle.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Christ hidden in the heart through baptism is Mark's central doctrine (Baptism, Mind's Advice).",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'One ally, Christ ... invincible and infallible.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Mark's own conclusion to the 'civil war' passage.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

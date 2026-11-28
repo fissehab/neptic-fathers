@@ -1,0 +1,293 @@
+{
+ "saints": [
+  {
+   "id": "test-abba",
+   "name_line": "Abba Testfather",
+   "descriptor": "Synthetic desert · 4th c.",
+   "descriptor_short": "4th c."
+  },
+  {
+   "id": "test-host",
+   "name_line": "St Testhost",
+   "descriptor_short": "5th c."
+  },
+  {
+   "id": "test-speaker",
+   "name_line": "Abba Testspeaker",
+   "descriptor_short": "4th c.",
+   "attribution_prefix": "As recounted by St Testhost"
+  },
+  {
+   "id": "test-modern",
+   "name_line": "Fr Testmodern",
+   "descriptor_short": "20th c."
+  }
+ ],
+ "works": [
+  {
+   "id": "synthwork",
+   "title": "Synthetic Sayings"
+  },
+  {
+   "id": "synthconf",
+   "title": "Synthetic Conferences"
+  },
+  {
+   "id": "synthed",
+   "title": "The Synthetic Edition"
+  }
+ ],
+ "translations": [
+  {
+   "id": "synth-tr",
+   "translator": "T. Translator",
+   "publisher": "Test Press",
+   "year": 2000,
+   "short_credit": "T. Translator (2000)"
+  },
+  {
+   "id": "synth-pd",
+   "translator": "P. Domain",
+   "year": 1894
+  }
+ ],
+ "themes": [
+  {
+   "id": "testing",
+   "label": "Testing"
+  },
+  {
+   "id": "fixtures",
+   "label": "Fixtures & <Markup>"
+  }
+ ],
+ "sayings": [
+  {
+   "id": "test-abba-001",
+   "status": "published",
+   "use": "main",
+   "saint": "test-abba",
+   "speaker": null,
+   "work": "synthwork",
+   "translation": "synth-tr",
+   "ref": {
+    "kind": "saying",
+    "volume": null,
+    "label": "Testfather 1"
+   },
+   "excerpt": {
+    "text": "Synthetic words for a test. A second synthetic sentence follows it here.",
+    "page": {
+     "printed": 10,
+     "printed_end": 10,
+     "pdf": 44,
+     "scheme": "printed"
+    }
+   },
+   "themes": [
+    "testing"
+   ]
+  },
+  {
+   "id": "test-conf-01-02",
+   "status": "published",
+   "use": "main",
+   "saint": "test-host",
+   "speaker": "test-speaker",
+   "work": "synthconf",
+   "translation": "synth-pd",
+   "ref": {
+    "kind": "conference",
+    "label": "Conference 1.2"
+   },
+   "excerpt": {
+    "text": "Another synthetic fixture line, with <angle> & ampersand characters.",
+    "page": {
+     "printed": 300,
+     "printed_end": 301,
+     "pdf": 320,
+     "scheme": "ccel"
+    }
+   },
+   "themes": [
+    "testing"
+   ]
+  },
+  {
+   "id": "test-ed-33-p0245",
+   "status": "published",
+   "use": "main",
+   "saint": "test-modern",
+   "speaker": null,
+   "work": "synthed",
+   "translation": "synth-tr",
+   "ref": {
+    "kind": "chapter",
+    "label": "ch. 33"
+   },
+   "excerpt": {
+    "text": "A third synthetic fixture line for practice.",
+    "page": {
+     "printed": null,
+     "printed_end": null,
+     "pdf": 245,
+     "scheme": "pdf-edition"
+    }
+   },
+   "themes": [
+    "testing"
+   ]
+  },
+  {
+   "id": "test-abba-002",
+   "status": "published",
+   "use": "main",
+   "saint": "test-abba",
+   "speaker": null,
+   "work": "synthwork",
+   "translation": "synth-tr",
+   "ref": {
+    "kind": "saying",
+    "volume": 2,
+    "label": "Testfather 2"
+   },
+   "excerpt": {
+    "text": "Synthetic filler words repeat here for a long fixture saying. Synthetic filler words repeat here for a long fixture saying. Synthetic filler words repeat here for a long fixture saying. Synthetic filler words repeat here for a long fixture saying. Synthetic filler words repeat here for a long fixture saying. Synthetic filler words repeat here for a long fixture saying. Synthetic filler words repeat here for a long fixture saying. Synthetic filler words repeat here for a long fixture saying. Synthetic filler words repeat here for a long fixture saying.",
+    "page": {
+     "printed": 12,
+     "printed_end": 12,
+     "pdf": 46,
+     "scheme": "printed"
+    }
+   },
+   "themes": [
+    "fixtures"
+   ]
+  },
+  {
+   "id": "test-abba-003",
+   "status": "withdrawn",
+   "use": "main",
+   "saint": "test-abba",
+   "work": "synthwork",
+   "translation": "synth-tr",
+   "ref": {
+    "kind": "saying",
+    "label": "Testfather 3"
+   },
+   "excerpt": {
+    "text": "WITHDRAWN-MARKER synthetic text.",
+    "page": {
+     "printed": 13,
+     "scheme": "printed"
+    }
+   },
+   "themes": [
+    "testing"
+   ]
+  },
+  {
+   "id": "test-mason-01-01",
+   "status": "published",
+   "use": "main",
+   "saint": "test-host",
+   "work": "synthwork",
+   "translation": "synth-pd",
+   "ref": {
+    "kind": "homily",
+    "label": "Homily 1.1"
+   },
+   "excerpt": {
+    "text": "A short public domain style synthetic line.",
+    "page": {
+     "printed": 7,
+     "printed_end": 8,
+     "scheme": "mason"
+    }
+   },
+   "themes": [
+    "fixtures"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "id": "testing-01",
+   "status": "published",
+   "kind": "ordinary",
+   "title": "A Synthetic Day",
+   "theme": "testing",
+   "day_theme": "testing",
+   "sayings": [
+    {
+     "id": "test-abba-001",
+     "role": "core"
+    },
+    {
+     "id": "test-conf-01-02",
+     "role": "deepening"
+    },
+    {
+     "id": "test-ed-33-p0245",
+     "role": "application"
+    }
+   ],
+   "feast_for": null,
+   "context_note": "CONTEXT-MARKER synthetic context in our words.",
+   "meditation": {
+    "paragraphs": [
+     "MEDITATION-MARKER synthetic reflection [[s1]] and [[f1]]."
+    ],
+    "scripture": [
+     {
+      "id": "s1",
+      "ref": "Ps 1:1",
+      "tr": "kjv",
+      "quote": "SCRIPTURE-MARKER"
+     }
+    ],
+    "fathers": [
+     {
+      "id": "f1",
+      "mode": "paraphrase",
+      "saint": "test-abba",
+      "work": "synthwork",
+      "ref": {
+       "label": "Testfather 9"
+      }
+     }
+    ]
+   },
+   "question": "QUESTION-MARKER synthetic question?"
+  },
+  {
+   "id": "fixtures-01",
+   "status": "published",
+   "kind": "ordinary",
+   "title": "A Long Synthetic Day",
+   "theme": "fixtures",
+   "day_theme": "fixtures",
+   "sayings": [
+    {
+     "id": "test-abba-002",
+     "role": "core"
+    },
+    {
+     "id": "test-mason-01-01",
+     "role": "deepening"
+    },
+    {
+     "id": "test-ed-33-p0245",
+     "role": "application"
+    }
+   ],
+   "context_note": "Synthetic.",
+   "meditation": {
+    "paragraphs": [
+     "Synthetic."
+    ]
+   },
+   "question": "Synthetic?"
+  }
+ ]
+}

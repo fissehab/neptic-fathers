@@ -1,0 +1,98 @@
+{
+  "id": "theophan-sl-18-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 18,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 18"
+  },
+  "excerpt": {
+    "text": "Spiritual needs are above all, and when they are satisfied, then even though the others are not satisfied, peace exists; but when the spiritual needs are not satisfied, then, even though all other needs are richly satisfied, there is no peace. That is why the satisfaction of them is called the one thing needful.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 95,
+      "printed_end": 95,
+      "pdf": 97,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Only the satisfaction of the spirit's needs brings peace, which is why it is called the one thing needful.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "one-thing-needful",
+    "peace",
+    "spiritual-needs"
+  ],
+  "day_themes": [
+    "one-thing-needful",
+    "peace",
+    "spiritual-needs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'the others' clearly other needs",
+      "reviewer_why": "'Them' = spiritual needs, inside the excerpt."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "complete",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "priority of the spiritual",
+      "reviewer_why": "The one thing needful."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "summary thesis of the book's first part",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "balanced antithesis",
+      "reviewer_why": "Clear antithesis."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 18. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

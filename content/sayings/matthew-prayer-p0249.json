@@ -1,0 +1,96 @@
+{
+  "id": "matthew-prayer-p0249",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 3,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 3, ch. 15: Spiritual Languor"
+  },
+  "excerpt": {
+    "text": "Trust may fade from view but is never lost. Faith may sometimes come to a halt but never comes to an end. Feelings of love may sink out of sight, yet they are still preserved in the depths of the soul to spring forth at the end of the trial with an invincible power.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 249,
+      "printed_end": 249,
+      "pdf": 247,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "In the dark trial, trust, faith and love may disappear from view, but they are kept hidden in the soul and will rise again.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "hope-against-despair",
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Three self-contained statements.",
+      "reviewer_why": "'The trial' is generic enough"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete word of hope at the end of trial.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Consoles those who feel faith has died.",
+      "reviewer_why": "Hope in trial"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The conclusion of his chapter on spiritual languor.",
+      "reviewer_why": "Spiritual languor"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Balanced triple antithesis, easy to remember.",
+      "reviewer_why": "Triple antithesis"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A whole paragraph, unchanged.",
+      "reviewer_why": "Faithful. OCR checked (pdf 247)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "The closing word of hope in the chapter on languor; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,96 @@
+{
+  "id": "isaac-hom-005-08",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 8,
+    "abba": null,
+    "label": "Homily 5, ¶8"
+  },
+  "excerpt": {
+    "text": "While the transgression is still small and blossoming, pluck it up, before it spreads and covers the field. Do not be negligent when your fault seems slight to you, for later you will find it an inhuman master, and will be running before it like a shackled slave. But a man who fights against a passion from the start will soon subdue it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 43,
+      "printed_end": 43,
+      "pdf": 159,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Uproot a fault while it is small, for neglected it becomes a tyrant.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "guarding-thoughts",
+    "stages-of-a-thought"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "stages-of-a-thought"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained counsel.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel, warning and promise.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Immediately practicable.",
+      "reviewer_why": "Uprooting faults early"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Homily 5 on fighting the passions.",
+      "reviewer_why": "Homily 5"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Weed in the field; shackled slave.",
+      "reviewer_why": "Field and shackled slave"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Paragraph opens with a quoted saying of Ephrem; this is Isaac's own continuation.",
+      "reviewer_why": "Next paragraph is a new counsel"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

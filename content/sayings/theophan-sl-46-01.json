@@ -1,0 +1,100 @@
+{
+  "id": "theophan-sl-46-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 46,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 46"
+  },
+  "excerpt": {
+    "text": "Trust in God is the foundation of spiritual life. Nothing will happen all of a sudden; everything will come about in its own time. Everything you seek with faith will come. But when? When the Lord is ready to grant it. Be patient, remaining steadfast in the ways you have begun.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 203,
+      "printed_end": 203,
+      "pdf": 205,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Trust in God is the foundation; all we seek in faith will come in the Lord's time, so persevere patiently.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "asceticism"
+  ],
+  "subthemes": [
+    "trust-in-god",
+    "patience",
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "trust-in-god",
+    "patience",
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "clear without context",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "one whole counsel",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "directly applicable",
+      "reviewer_why": "Patient trust."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "core theme of the range",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "clear practical counsel",
+      "reviewer_why": "'But when?'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful to context",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 46. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,98 @@
+{
+  "id": "isaiah-disc-08-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "Discourse 8"
+  },
+  "excerpt": {
+    "text": "We are all as if in surgery. One has a pain in the eye, another in the hand, a third in the veins, and whatever other diseases exist. Among these, some wounds are already healed, but when you eat something harmful, they return once again. This is what occurs to a person who is in repentance and yet judges or shows contempt toward others, because he must again return to repentance.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 92,
+      "printed_end": 92,
+      "pdf": 94,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Like patients in a sickroom we each tend our own wounds; judging others is the harmful food that reopens the healed wounds of the penitent.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "not-judging",
+    "healing"
+  ],
+  "day_themes": [
+    "not-judging",
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own image; no referent outside.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and application both present.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Turns the reader from judging to his own healing.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Not judging and attention to one's own sins is a cardinal theme of the Sayings (Discourse 8).",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Unforgettable hospital image.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Context continues the same image; no distortion.",
+      "reviewer_why": "Following lines extend the image (each minds his own pain) without changing it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,95 @@
+{
+  "id": "ward-theophilus-005",
+  "status": "published",
+  "use": "main",
+  "saint": "theophilus-alexandria",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": "theophilus",
+    "label": "Theophilus the Archbishop 5"
+  },
+  "excerpt": {
+    "text": "The same Abba Theophilus, the archbishop, at the point of death, said, 'You are blessed, Abba Arsenius, because you have always had this hour in mind.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 82,
+      "printed_end": 82,
+      "pdf": 116,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Blessed is the one who keeps the hour of death always before him.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "remembrance-of-death"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'This hour' is fixed by 'at the point of death'.",
+      "reviewer_why": "'The same Abba Theophilus'; 'this hour' is clear from 'at the point of death'."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Teaches remembrance of death.",
+      "reviewer_why": "Remembrance of death, by implication."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "His dying word.",
+      "reviewer_why": "His famous deathbed word."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Memorable deathbed confession.",
+      "reviewer_why": "Short and pointed."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Consecutive with Theophilus the Archbishop 4; at most one of the two may be published. Composer: role \"core\" added so the feast saint's only accepted saying can lead the feast day (DESIGN 3.9); the reviewed text and scores are unchanged.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

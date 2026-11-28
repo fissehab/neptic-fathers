@@ -1,0 +1,97 @@
+{
+  "id": "theognostos-practice-012",
+  "status": "published",
+  "use": "main",
+  "saint": "theognostos",
+  "speaker": null,
+  "work": "theognostos-practice",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Practice of the Virtues, Contemplation and the Priesthood, 12"
+  },
+  "excerpt": {
+    "text": "If you are untroubled by any passion; if your heart yearns more and more for God; if you do not fear death but regard it as a dream and even long for your release - then you have attained the pledge of your salvation and, rejoicing with inexpressible joy, you carry the kingdom of heaven within you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 361,
+      "printed_end": 361,
+      "pdf": 593,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Freedom from passion, growing longing for God and no fear of death are signs of the kingdom within.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "signs-of-the-kingdom"
+  ],
+  "day_themes": [
+    "dispassion",
+    "resurrection-joy"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Signs and conclusion.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "A hopeful measure.",
+      "reviewer_why": "Signs of salvation"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Assurance of salvation is his recurring theme.",
+      "reviewer_why": "Theognostos' theme"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'The kingdom of heaven within you.'",
+      "reviewer_why": "Death as a dream"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

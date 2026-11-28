@@ -1,0 +1,97 @@
+{
+  "id": "isaac-hom-020-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 20,
+    "paragraph": 3,
+    "abba": null,
+    "label": "Homily 20, ¶3"
+  },
+  "excerpt": {
+    "text": "God permits coldness and heaviness to come upon a man in order to train and make trial of him. But if he zealously rouses himself and compels himself a little to shake off these things, then grace will immediately draw nigh to him, as it was formerly, and a different power will come upon him, bearing hidden within it all that is good, and every manner of succour.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 103,
+      "printed_end": 103,
+      "pdf": 219,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "God allows coldness to train us; a little effort to rouse ourselves brings grace back.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "dryness-in-prayer",
+    "listlessness"
+  ],
+  "day_themes": [
+    "dryness-in-prayer",
+    "listlessness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'A man' is generic; 'he' refers to him within the excerpt.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cause, counsel and promise.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Comfort in spiritual dryness.",
+      "reviewer_why": "Coldness as trial, grace returns"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Homily 20 on vigil and its trials.",
+      "reviewer_why": "Homily 20"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear promise.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context confirms"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

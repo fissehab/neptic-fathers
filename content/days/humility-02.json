@@ -1,0 +1,143 @@
+{
+  "id": "humility-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Following the Lowly Lord",
+  "theme": "humility",
+  "day_theme": "humility-before-god",
+  "sayings": [
+    {
+      "id": "cassian-conf-15-07",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0051",
+      "role": "deepening"
+    },
+    {
+      "id": "nikitas-nature-024",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "Abba Nesteros, an Egyptian elder speaking in St John Cassian's fifteenth Conference, on the gifts of God, explains why humility ranks above miracles. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius, writes in Orthodox Prayer Life, in his chapter on the degrees of prayer, about grace hiding our progress. St Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, writes in his texts On the Inner Nature of Things, in the fourth volume of the Philokalia.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-15-07": "Humility is the mistress of all virtues and the surest foundation, for Christ is truly followed in His patience and humility, not in the grandeur of His miracles.",
+      "matthew-prayer-p0051": "Grace hides our progress from us so that we do not fall into pride, and a growing sense of poverty is often the sign of real progress.",
+      "nikitas-nature-024": "Humility does not come from a shabby appearance but from a contrite heart and a spirit of self-abasement."
+    },
+    "paragraphs": [
+      "Abba Nesteros calls humility the mistress of all virtues, the surest foundation of the heavenly building and the Saviour's own special gift. One who follows the gentle Lord not in the grandeur of His miracles but in His patience and humility could even work wonders without danger of being puffed up. Fr Matthew the Poor describes how grace protects this humility in those who pray. The further we progress, the more we feel our poverty, until at a high point we seem to have made no progress at all; grace hides our growth from our eyes so that we do not fall into pride or vanity. St Nikitas then warns against a false copy. Humility is not a scraggy neck, unkempt hair and ragged clothing, to which many people ascribe the whole of this virtue; it comes from a contrite heart and a spirit of self-abasement.",
+      "The Lord gives Himself as the model to whom Abba Nesteros points: [[s1]]. He does not bid us learn from Him how to work wonders, but how to be meek and lowly. The Psalmist names the inward humility of which St Nikitas speaks: [[s2]]. In the Nativity Fast the Church prepares to behold that humility in the Son of God laid in a manger [[s3]], without any outward show of greatness. The question for today is about where our humility lives."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Matt 11:29",
+        "tr": "kjv",
+        "quote": "learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 50:17",
+        "tr": "brenton",
+        "quote": "a broken and humbled heart God will not despise",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
+        "ref": "Luke 2:7",
+        "tr": "kjv",
+        "quote": null,
+        "allusion_keywords": [
+          "manger"
+        ]
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is my humility in my heart or only in my appearance and words, and what would contrition look like today?",
+  "coherence": {
+    "agreement": "Humility, not wonder-working, is the foundation of every virtue; grace hides our progress from us lest we grow proud, and true humility lies in a contrite heart, not in a shabby appearance.",
+    "roles": {
+      "core": "Abba Nesteros in Cassian gives the core: humility is the mistress of all virtues; we follow the gentle Lord not in His miracles but in patience and humility.",
+      "deepening": "Fr Matthew deepens it: grace hides our progress from our eyes so that we do not fall into pride; feeling poorer may mean we have advanced.",
+      "application": "Nikitas Stithatos applies it: humility is not a scraggy neck or ragged clothes but a contrite heart and a spirit of self-abasement."
+    },
+    "no_distortion": "'Humility' is inward lowliness in all three; Matthew's 'deficiency' is the felt poverty of the growing soul, not discouragement.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about true humility as hidden and inward.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Foundation, God's hidden work, the test of genuineness.",
+        "voices": "Desert, modern Coptic and Byzantine voices.",
+        "fit": "Matthew is longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about true, inward humility.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Mistress of virtues, then grace hiding our progress, then humility is not outward squalor.",
+        "voices": "Three different Fathers (nesteros, matthew-poor, nikitas-stithatos); 3 era buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Similar length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Cassian Conf. 15.7 (Nesteros, who himself quotes Matt 11:29), Matthew the Poor ch. 2 and Nikitas Stithatos 24 (who himself quotes Ps 50) read in context. Matt 11:29, Ps 50:17 and Luke 2:7 (allusion) verified. The Nativity Fast line matches the season.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

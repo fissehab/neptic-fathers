@@ -1,0 +1,132 @@
+{
+  "id": "watchfulness-08",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Light That Melts the Heart",
+  "theme": "watchfulness",
+  "day_theme": "discernment",
+  "sayings": [
+    {
+      "id": "gregorys-grace-009",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-2-23-p0359",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0444",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Gregory of Sinai (died 1346), a monk of Sinai and teacher of stillness on Mount Athos, wrote short texts on the signs of grace and delusion for the confessor Longinos; they are preserved in the Philokalia. Unseen Warfare, edited by St Nicodemus the Hagiorite and St Theophan the Recluse, is an Orthodox reworking of an earlier Western book on the inner struggle. St Silouan the Athonite (1866-1938), a Russian monk of the monastery of St Panteleimon on Mount Athos, speaks in writings gathered by his disciple Archimandrite Sophrony, here on intrusive thoughts and delusion.",
+  "meditation": {
+    "meanings": {
+      "gregorys-grace-009": "The energy of grace warms, steadies and purifies the heart with joy, and is known by its fruits: tears, contrition, humility, self-control, silence and patience.",
+      "unseen-warfare-2-23-p0359": "The Holy Spirit always leads the soul towards union with God, sweet love for Him and steadfast trust, and whatever opposes these is the enemy's work.",
+      "silouan-p0444": "No light or vision should be trusted unless it melts the heart to tenderness for God and love for one's neighbour; humble yourself, and the light will disappear."
+    },
+    "paragraphs": [
+      "St Gregory of Sinai describes the energy of grace as a spiritual fire that fills the heart with gladness, steadies and purifies it, and for a time quiets the thoughts and the body's impulses. Yet he does not rest the proof on the feeling of fire. Its sure signs are its fruits: tears, contrition, humility, self-control, silence, patience and self-effacement. Unseen Warfare names the direction in which the Spirit always moves the soul: towards union with God, a sweet love for Him, and steadfast trust; whatever opposes these is the work of the enemy. St Silouan brings this to the most delicate case, the experience of light or vision. Put no trust in it, he says, unless the heart is at the same time melted to tenderness for God and love for one's neighbour; and do not be afraid either. Humble yourself, he says, and the light will disappear; and if a vision is from God, the Lord Himself will make it clear.",
+      "The Apostle Paul warns that the enemy can take on the very appearance the fathers describe: [[s1]]. This is why all three look past the brightness of an experience to what it produces. Humility is the test the false light cannot pass, and the Psalm of repentance names the heart God receives: [[s2]]. Contrition and a humbled heart are among the first fruits St Gregory lists, and St Silouan's counsel to humble oneself is the safest answer to every unusual experience. The question is whether what moves us is making us gentler toward God and our neighbour."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "2 Cor 11:14",
+        "tr": "kjv",
+        "quote": "And no marvel; for Satan himself is transformed into an angel of light",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 50:17",
+        "tr": "brenton",
+        "quote": "Sacrifice to God is a broken spirit: a broken and humbled heart God will not despise",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Does what moves me in prayer and in daily life make me more humble, and more tender toward God and my neighbour?",
+  "coherence": {
+    "agreement": "The energy of grace is known by its fruits, tears, humility and patience; whatever draws us to union, love and trust in God is from the Spirit, so we trust no light or vision that does not melt the heart toward God and neighbour.",
+    "roles": {
+      "core": "St Gregory of Sinai gives the core: grace warms and purifies the heart, and its signs are tears, contrition, humility, self-control, silence and patience.",
+      "deepening": "Unseen Warfare deepens it: the Spirit always leads toward union with God, love and steadfast trust; whatever opposes these is the enemy's.",
+      "application": "St Silouan applies it: put no trust in any light or vision unless your heart melts with tenderness for God and love for your neighbour; humble yourself."
+    },
+    "no_distortion": "Gregory's 'body' (body-adversary) refers to bodily impulses stilled by grace; 'tears' are compunction; 'silence' is the virtue.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about discerning grace by its fruits.",
+        "agreement": "Fully consistent.",
+        "progression": "Signs of grace, the Spirit's direction, a test for visions.",
+        "voices": "Byzantine, Russian and modern Athonite voices.",
+        "fit": "Silouan is longest."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: discerning grace from delusion.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Signs of grace, the Spirit leads to union, trust no light without love.",
+        "voices": "Gregory of Sinai, Unseen Warfare (not core, no Arena or Theophan), Silouan.",
+        "fit": "Lengths 66/47/79 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with small fixes in our words. Fixed: (1) Silouan says 'Humble yourself, and the light will disappear'; our P1 and the meaning said 'a false light' / 'the false light', which adds a qualifier he does not use. Both now follow his wording. (2) 'ed.' in the context note spelled out as 'edited by'. (3) 'are the first fruits St Gregory lists' changed to 'are among the first fruits' (tears come first in his list). Gregory of Sinai Signs of Grace 9 and Unseen Warfare II.23 verified. 2 Cor 11:14 and Ps 50:17 LXX verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

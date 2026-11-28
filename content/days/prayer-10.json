@@ -1,0 +1,123 @@
+{
+  "id": "prayer-10",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The heart as the place of God",
+  "theme": "prayer",
+  "day_theme": "remembrance-of-god",
+  "sayings": [
+    {
+      "id": "macarius-hom-12-12",
+      "role": "core"
+    },
+    {
+      "id": "philotheos-watchfulness-004",
+      "role": "deepening"
+    },
+    {
+      "id": "peter-treasury-p0092",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here recall the Lord's presence with His saints in the Scriptures. St Philotheos of Sinai, a monk of the monastery of the Burning Bush, probably of the ninth or tenth century, wrote Forty Texts on Watchfulness, found in the third volume of the Philokalia. St Peter of Damaskos, a Byzantine monk of the twelfth century, wrote A Treasury of Divine Knowledge; this passage comes from his account of the bodily disciplines. Watchfulness, or nepsis, is the sober attention of the mind that guards the heart.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-12-12": "The Lord who stood with Daniel among the lions, with the Three Children in the fire and with Moses and Elijah on the mountain is everywhere, and within us as well.",
+      "philotheos-watchfulness-004": "Where humility is joined to watchful remembrance of God and persistent prayer, the heart becomes a heaven where God dwells and no demonic army can stand.",
+      "peter-treasury-p0092": "Avoiding both presumption and despair, and rejecting dreams and idle words, we should meditate on God's name at every moment as more precious than breath."
+    },
+    "paragraphs": [
+      "St Macarius walks through the Scriptures to show that there is no place without God. Seek Him in the depths, in the waters, in the lions' den, in the fire or on the mountain, and you find Him there: guarding Daniel, helping His servants in the furnace, speaking with Moses and Elijah. He is beneath the earth and above the heavens, and within us as well. St Philotheos shows how that inward presence becomes a dwelling. Where humility is joined to the remembrance of God, kept by watchfulness and attention, and to prayer that resists the enemy without yielding, there is the place of God, the heaven of the heart, where no demonic army dares to stand. St Peter of Damaskos gives the daily form of this: neither growing too bold nor falling into despair, refusing idle dreams and words, and meditating on God's name at every moment and in every place, as something more precious than breath.",
+      "The Psalmist confessed the same presence: [[s1]]. Macarius does not say that God is everything; he says that God is present everywhere to His creatures, and that He may be found within. Philotheos adds that this presence becomes the soul's heaven only through humility and watchfulness, and Peter that it is kept by returning, again and again, to God's name."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 138:7-8",
+        "tr": "brenton",
+        "quote": "Whither shall I go from thy Spirit? and whither shall I flee from thy presence? If I should go up to heaven, thou art there"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In which place or task today, where you usually forget God, will you deliberately recall His presence and call on His name?",
+  "coherence": {
+    "agreement": "The Lord who stood by Daniel and the Three Children is everywhere and within us; humble, watchful remembrance of Him makes the heart a heaven where no demon stands, so we meditate on His name at every moment.",
+    "roles": {
+      "core": "St Macarius gives the core: seek the Lord in fire, in the den, on the mountain, and you find Him; He is everywhere, and within us as well.",
+      "deepening": "St Philotheos deepens it: humility joined to watchful remembrance of God and persistent prayer makes the heart a heaven where God dwells.",
+      "application": "St Peter of Damaskos applies it: meditate on God's name at every moment, in every place, as more precious than breath."
+    },
+    "no_distortion": "'Watchfulness' in Philotheos is nepsis (watch-nepsis); Macarius speaks of God's presence, not a pantheist view.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about God's presence and the remembrance of Him.",
+        "agreement": "No tension between the three sayings.",
+        "progression": "God present, the heart as His heaven, constant remembrance.",
+        "voices": "Desert, Sinai and Byzantine voices.",
+        "fit": "Macarius' litany is longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "God everywhere (Macarius) is the ground; Philotheos and Peter speak of remembrance directly.",
+        "agreement": "Omnipresence, the heart as God's place through remembrance, and meditation on the Name agree.",
+        "progression": "Where God is, how the heart becomes His place, a practice for every moment.",
+        "voices": "Pseudo-Macarian, Sinaite and Byzantine voices; two Philokalia items, at the limit.",
+        "fit": "Peter carries extra counsel on presumption and dreams; otherwise even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Pantheism check: Macarius Hom. 12.12 says God is found everywhere and 'within us as well', and his context compares this to the soul's own presence, not to identity with creation; the meditation states expressly that he does not say God is everything but that God is present everywhere to His creatures. Philotheos 4 and Peter of Damaskos (bodily disciplines) are faithful. Ps 138:7-8 (139:7-8 KJV) checked. Philotheos ?9th-10th c. and Peter ?12th c. agree with the Philokalia notes.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

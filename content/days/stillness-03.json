@@ -1,0 +1,134 @@
+{
+  "id": "stillness-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Soul's Only Resting Place",
+  "theme": "stillness",
+  "day_theme": "rest-in-god",
+  "sayings": [
+    {
+      "id": "theophan-sl-09-01",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-45-05",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0335",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Theophan the Recluse, a nineteenth-century Russian bishop who spent his last decades in seclusion at Vysha, wrote The Spiritual Life as letters to a young woman; here he speaks of the spirit's longing for God. The Fifty Spiritual Homilies, traditionally attributed to St Macarius the Egyptian, come from the monastic world of the late fourth century. St Silouan, a Russian monk of the monastery of St Panteleimon on Mount Athos who died in 1938, left writings published by his disciple, Archimandrite Sophrony; this passage comes from his reflections on the will of God.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-09-01": "The spirit comes from God and seeks Him, and it has peace only when it rests in living communion with Him; created comforts cannot give it that peace.",
+      "macarius-hom-45-05": "Of all creation God made His rest in man alone, and the wise soul, having gone round all created things, finds rest only in the Lord.",
+      "silouan-p0335": "Distress over anything is a sign that we have not yet fully surrendered to God's will, even when we think we have."
+    },
+    "paragraphs": [
+      "St Theophan explains a restlessness everyone knows. The spirit comes from God and seeks God; it wants to taste Him, and only when it abides in living communion with Him does it rest. Until then, however many comforts a person has, he has very little. St Macarius deepens this by showing that the longing runs both ways. God governs all creation, yet He did not set His throne in sun or stars; He was well pleased to rest in man alone. And the prudent soul, after going the round of all created things, found rest nowhere but in the Lord. This is the kinship of God and man. St Silouan draws out a plain test from it. If we are distressed over anything, he says, we have not yet fully given ourselves to the will of God, though we may think we have. Rest in God is not a feeling to be manufactured but the fruit of surrender.",
+      "The Psalmist asks himself the question St Silouan asks us: [[s1]]. Peace comes where the soul is subjected to God, for salvation is from Him and not from what we hold. Christ Himself promises this rest to all who come to Him and take up His yoke: [[s2]]. The rest He gives is found in His meekness and lowliness, not in the absence of trouble. When distress rises today, it can become a quiet signal to return, to hand the matter over to God, and to seek in Him what no created thing can give."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 61:1",
+        "tr": "brenton",
+        "quote": "Shall not my soul be subjected to God? for of him is my salvation",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Matt 11:29",
+        "tr": "kjv",
+        "quote": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When something distresses me today, will I stop and hand it over to God's will before I act?",
+  "coherence": {
+    "agreement": "The spirit comes from God and rests only in Him; God rested in man alone among creatures, and the soul, after going round all created things, finds rest only in the Lord, so the sign of living by His will is freedom from distress.",
+    "roles": {
+      "core": "St Theophan gives the core: the spirit seeks God and rests only in living communion with Him; no creature comfort can give it peace.",
+      "deepening": "St Macarius deepens it: God made His rest in man alone, and the wise soul found rest nowhere but in the Lord.",
+      "application": "St Silouan applies it: if anything distresses you, you have not yet fully surrendered to the will of God."
+    },
+    "no_distortion": "'Rest' and 'peace' are communion with God in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern rest in God.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, kinship, test.",
+        "voices": "Russian, desert and modern Athonite voices.",
+        "fit": "Macarius is longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: the spirit rests only in God.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Rest only in God, kinship of God and man, the sign of surrender.",
+        "voices": "Theophan, Pseudo-Macarius, Silouan.",
+        "fit": "Lengths 60/86/50 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theophan Letter 9 (longing for God), Macarius Hom. 45.5 (God rests in man alone) and Silouan on the will of God verified. Ps 61:1 LXX and Matt 11:29 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

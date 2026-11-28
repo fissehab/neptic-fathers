@@ -1,0 +1,96 @@
+{
+  "id": "peter-treasury-p0173",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Peter of Damaskos, A Treasury of Divine Knowledge, God's Universal and Particular Gifts"
+  },
+  "excerpt": {
+    "text": "When you see the light, do not forget Him who gave it to you; when you see the sky, the earth, the sea and all that is in them, marvel at these things and glorify their Creator; when you put on clothing, acknowledge whose gift it is and praise Him who in His providence has given you life. In short, if everything you do becomes for you an occasion for glorifying God, you will be praying unceasingly.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 173,
+      "printed_end": 173,
+      "pdf": 731,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "To glorify God in everything one sees and does, light, sky, clothing, is to pray without ceasing.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "unceasing-prayer",
+    "gratitude"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "gratitude"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on prayer: a teaching to take into the day.",
+      "reviewer_why": "Practical unceasing prayer."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Thanksgiving for God's gifts is a frequent theme of Book I.",
+      "reviewer_why": "Central to Peter."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Concrete examples: light, sky, sea, clothing.",
+      "reviewer_why": "Light, sky, clothing."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Context consistent."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

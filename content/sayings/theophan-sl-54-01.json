@@ -1,0 +1,102 @@
+{
+  "id": "theophan-sl-54-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 54,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 54"
+  },
+  "excerpt": {
+    "text": "To watch and be vigilant means not to sleep, not to give yourself over to negligence, but instead to keep the soul and body in a state of alertness. To be sober means not to put your heart in anything else except God. Such attachments make the soul drunk, and it starts not to know what it is doing. To take heed means to watch carefully, so that nothing bad appears in the heart.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 229,
+      "printed_end": 229,
+      "pdf": 231,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Watchfulness means keeping soul and body alert, sobriety means attaching the heart to nothing but God, and heedfulness means letting nothing bad appear in the heart.",
+  "senses": {
+    "watch": "watch-nepsis",
+    "body": "body-temple"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "sobriety",
+    "attention",
+    "guarding-the-heart"
+  ],
+  "day_themes": [
+    "sobriety",
+    "attention",
+    "guarding-the-heart",
+    "nepsis"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "self-contained definitions",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "all three terms defined",
+      "reviewer_why": "Complete definitions."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "core neptic counsel",
+      "reviewer_why": "Watchfulness defined."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "defines watching, sobriety, heed",
+      "reviewer_why": "Nepsis is central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "clear triad, 'makes the soul drunk'",
+      "reviewer_why": "'Make the soul drunk'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 54. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,94 @@
+{
+ "id": "fx-modern-p0010",
+ "status": "published",
+ "use": "main",
+ "saint": "fr-theta",
+ "speaker": null,
+ "work": "fx-modern",
+ "translation": "fx-modern-2003",
+ "ref": {
+  "kind": "saying",
+  "volume": null,
+  "part": null,
+  "number": null,
+  "paragraph": null,
+  "abba": null,
+  "label": "p. 10"
+ },
+ "excerpt": {
+  "text": "Fixture saying fx-modern-p0010. This is synthetic fixture text standing in for a verified saying of the Fathers. It has no source in any book and exists only so that the build, the pages and the cards can be tested. ",
+  "ocr": false,
+  "ocr_corrections": [],
+  "page": {
+   "printed": 10,
+   "printed_end": 10,
+   "pdf": 20,
+   "scheme": "printed"
+  }
+ },
+ "source_note": null,
+ "teaching": "A synthetic teaching statement.",
+ "senses": {},
+ "roles": [
+  "core",
+  "deepening",
+  "application"
+ ],
+ "themes": [
+  "humility"
+ ],
+ "subthemes": [
+  "not-judging"
+ ],
+ "day_themes": [
+  "not-judging"
+ ],
+ "review_flag": null,
+ "feast_eligible": false,
+ "scores": {
+  "standalone": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  },
+  "complete": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  },
+  "edifying": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  },
+  "central": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  },
+  "memorable": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  },
+  "undistorted": {
+   "curator": 5,
+   "reviewer": 5,
+   "curator_why": "fixture",
+   "reviewer_why": "fixture"
+  }
+ },
+ "review": {
+  "curator": "accept",
+  "reviewer": "accept",
+  "reason": "fixture",
+  "lint_override": null,
+  "date": "2026-11-28"
+ },
+ "audio": null
+}

@@ -1,0 +1,100 @@
+{
+  "id": "theophan-sl-42-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 42,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 42"
+  },
+  "excerpt": {
+    "text": "God is everywhere and always with us, by us, and in us. However, we are not always with Him, for we do not remember Him and, because we do not remember, we allow ourselves to do many things that we would not allow ourselves to do if we remembered God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 187,
+      "printed_end": 187,
+      "pdf": 189,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "God is always with us, but we are not with Him because we forget Him, and forgetting Him we sin.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "remembrance-of-god",
+    "presence-of-god",
+    "forgetfulness"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "presence-of-god",
+    "forgetfulness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "clear without context",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "one whole counsel",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "directly applicable",
+      "reviewer_why": "Remembrance of God."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "core theme of the range",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "God with us, we not with Him",
+      "reviewer_why": "Clear."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful to context",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 42. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

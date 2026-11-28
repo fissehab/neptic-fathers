@@ -1,0 +1,100 @@
+{
+  "id": "ward-poemen-027",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 27,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Abba Poemen 27"
+  },
+  "excerpt": {
+    "text": "A man may seem to be silent, but if his heart is condemning others he is babbling ceaselessly. But there may be another who talks from morning till night and yet he is truly silent; that is, he says nothing that is not profitable.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 171,
+      "printed_end": 171,
+      "pdf": 205,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "True silence is a heart that does not condemn and a tongue that speaks only what profits.",
+  "senses": {
+    "silence": "silence-virtue",
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "stillness",
+    "humility"
+  ],
+  "subthemes": [
+    "silence",
+    "not-judging"
+  ],
+  "day_themes": [
+    "silence",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained maxim; the name line supplies the speaker.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paradox stated and explained.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches inner silence.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Characteristic Poemen teaching.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Memorable paradox.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Begins after 'He also said'; unchanged.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,147 @@
+{
+  "id": "holyweek-3",
+  "status": "published",
+  "kind": "holy-week",
+  "title": "Ready for the Unknown Hour",
+  "theme": "watchfulness",
+  "day_theme": "remembrance-of-death",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-02-p0054",
+      "role": "core"
+    },
+    {
+      "id": "peter-treasury-p0077",
+      "role": "deepening"
+    },
+    {
+      "id": "hesychios-watchfulness-155",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": 3,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Ignatius Brianchaninov (1807-1867), a Russian monk who later became a bishop, teaches in an early chapter of The Arena that Christians will be judged by the commandments of the Gospel; this exhortation closes that chapter. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, explains in the introduction to A Treasury of Divine Knowledge, in the Philokalia, why fallen man needs trials and repentance. St Hesychios the Priest, probably a monk of Sinai in the eighth or ninth century, wrote the short texts On Watchfulness and Holiness, also in the Philokalia. This is the Tuesday of Holy Week.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-02-p0054": "Because the hour of death is unknown and judgment may come suddenly, we must become doers of the Gospel commandments now.",
+      "peter-treasury-p0077": "As the sick need surgery and cautery, so we need trials, the toils of repentance and the fear of death to regain the soul's health.",
+      "hesychios-watchfulness-155": "Remembering death displaces cares and vanities and is a source of almost every virtue, to be kept as constantly as our breathing."
+    },
+    "paragraphs": [
+      "St Ignatius gives the core plainly: when death will come is unknown, and we may be called to judgment when we least expect it; therefore we must take all care to become doers of the Gospel commandments, and blessed are those who have prepared for their passage to eternity. St Peter of Damaskos shows why the fear of death is given to us. Just as the sick need surgery and cautery to recover their health, so we need trials, the toils of repentance and the fear of death and punishment, to regain the soul's health that our folly has lost. This fear is the Physician's remedy, not a cause for despair. St Hesychios makes the remedy a constant practice. Remembering death displaces cares and vanities, helps us guard the intellect, and gives unceasing prayer, detachment and hatred of sin; it is a source of almost every virtue, to be kept, if possible, as constantly as our breathing.",
+      "In the days before His Passion the Lord told of the wise and foolish virgins, and ended with the words: [[s1]]. The wise were not those who knew the hour, but those who were ready whenever it came. The psalmist asks for the same sober knowledge: [[s2]]. To remember our end in this week is not gloom. It is to walk beside Christ toward His Cross, knowing that our days are numbered and that each one is given for repentance and for keeping His word."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 25:13",
+        "tr": "kjv",
+        "quote": "Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 38:4",
+        "tr": "brenton",
+        "quote": "O Lord, make me to know mine end, and the number of my days, what it is; that I may know what I lack",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "If the remembrance of death stayed as near to me as my breath today, what would I change first?",
+  "coherence": {
+    "agreement": "Death and judgment come unannounced, so we keep the Gospel commandments now; the fear of death and the toils of repentance are God's surgery that restores the soul's health, so we keep death in mind as constantly as breathing.",
+    "roles": {
+      "core": "St Ignatius gives the core of Holy Tuesday: the hour of death is unknown and we may be called to judgment when least expecting it, so become doers of the Gospel commandments now.",
+      "deepening": "St Peter of Damaskos deepens it: as the sick need surgery and cautery, so we need trials, toils of repentance and the fear of death and punishment to regain the health of soul.",
+      "application": "St Hesychios applies it: remember death always, as you breathe; it displaces cares and vanities and guards the intellect."
+    },
+    "no_distortion": "'Judgment' is the Last Judgment (judging-last-judgment); Peter's 'fear' is the beginner's fear of death and punishment, given as a remedy that leads on to the fear of God, not anxiety; Hesychios' 'hatred of sin' is hatred-of-sin.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern readiness for death and judgment.",
+        "agreement": "Consistent: Peter shows why the remembrance Ignatius urges and Hesychios practises heals rather than terrifies.",
+        "progression": "Warning, the healing purpose, daily practice.",
+        "voices": "Russian, Byzantine and Sinai voices.",
+        "fit": "Similar length and sober tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Remembrance of death: Peter names 'fear of death and punishment' as one of the remedies the soul needs, among trials and toils.",
+        "agreement": "Consistent; Peter's fear is the salutary fear of God, not despair.",
+        "progression": "The hour is unknown, then why the thought of death heals, then keep it as constantly as breathing.",
+        "voices": "Three different Fathers (ignatius-brianchaninov, peter-damaskos, hesychios); 3 era buckets (byzantine-neptic, russian-athonite, sinai-palestine).",
+        "fit": "Comparable length and sober tone."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accept (Tuesday of Holy Week). Read Arena ch. 2 (private and general judgment by the Gospel) in full, Peter of Damaskos, Treasury, Introduction pp. 77-79, Hesychios 149-167, and Mt 25:1-13, Ps 38:4. The fear of death is set out as remedy, not despair, and Peter's context supports this directly: 'the Physician of our souls' sends suffering 'to help us', and we should thank Him for His compassion; elsewhere he insists no one should despair. Note for the record: in Peter's context this is the beginners' fear of punishment, which leads on through gratitude to the fear of God and love (p. 78); the commentary rightly calls it a remedy and does not equate it with perfect fear, so the coherence no_distortion label 'fear-of-god' is loose but does not reach the reader. The parable of the ten virgins fits Great Tuesday, when the Church reads it. Fixed in place (our words): 'shows why the thought of death is given to us' -> 'why the fear of death is given to us', since Peter speaks of the fear of death and punishment.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "date": "2026-11-28",
+        "by": "composer",
+        "change": "set recomposed after set review",
+        "previous_sayings": [
+          "brianchaninov-arena-02-p0054",
+          "macarius-hom-04-06",
+          "hesychios-watchfulness-155"
+        ],
+        "previous_selection_reason": "Set reviewer: reject. Macarius, Hom. 4.6 is not about death or readiness as cut (the readiness clause lies past the cut, and the excerpt ends mid-sentence). Repairable: see half1_proposals.json."
+      },
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-E",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": [
+          "paragraphs[0]: 'St Peter of Damaskos shows why the thought of death is given to us.' -> 'St Peter of Damaskos shows why the fear of death is given to us.'"
+        ]
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "theophan-sl-79-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 79,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 79"
+  },
+  "excerpt": {
+    "text": "The housewife places a pie in the oven and does not take it out until she is certain that it is baked. The Master of the world has placed you in an oven and is keeping you there, waiting until you are baked. Be patient, then, and wait. As soon as you are ready, you will not have to sit another minute in the oven. You will be taken out immediately. If you rush out of there on your own, you will be like a half-baked pie.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 312,
+      "printed_end": 313,
+      "pdf": 314,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "God keeps us in trials like a pie in an oven until we are ready; rushing out on our own leaves us half-baked.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "asceticism"
+  ],
+  "subthemes": [
+    "patience",
+    "trials",
+    "providence"
+  ],
+  "day_themes": [
+    "patience",
+    "trials",
+    "providence"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "self-contained",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "whole parable",
+      "reviewer_why": "Complete image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "patience in trials",
+      "reviewer_why": "Patience in trial."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "letter's counsel on endurance",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "half-baked pie",
+      "reviewer_why": "Half-baked pie."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 79 (PDF 314-315). Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

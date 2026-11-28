@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/day.schema.json",
+  "title": "Day (content/days/<id>.json), frozen (DESIGN 4.3)",
+  "description": "A fixed unit: one theme, three sayings from three Fathers (core, deepening, application), context, meditation and question. The build computes words, own_words, copyrighted_words, theme_card and og_image.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "status", "kind", "title", "theme", "day_theme", "sayings", "feast_for", "holy_week_position",
+               "seasons", "context_note", "meditation", "question", "coherence", "review", "audio"],
+  "properties": {
+    "id": {"$ref": "_defs.schema.json#/$defs/day_id"},
+    "status": {"enum": ["published", "withdrawn", "draft"]},
+    "kind": {"enum": ["ordinary", "feast", "holy-week", "pascha"]},
+    "title": {"type": "string", "minLength": 1, "not": {"pattern": "^[\"'“‘]"}},
+    "theme": {"$ref": "_defs.schema.json#/$defs/slug"},
+    "day_theme": {"$ref": "_defs.schema.json#/$defs/slug"},
+    "sayings": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "prefixItems": [
+        {"$ref": "#/$defs/slot", "properties": {"role": {"const": "core"}}},
+        {"$ref": "#/$defs/slot", "properties": {"role": {"const": "deepening"}}},
+        {"$ref": "#/$defs/slot", "properties": {"role": {"const": "application"}}}
+      ]
+    },
+    "feast_for": {"anyOf": [{"$ref": "_defs.schema.json#/$defs/saint_id"}, {"type": "null"}]},
+    "holy_week_position": {"type": ["integer", "null"], "minimum": 1, "maximum": 7},
+    "seasons": {"type": "array", "items": {"$ref": "_defs.schema.json#/$defs/season"}, "uniqueItems": true},
+    "context_note": {"type": "string"},
+    "meditation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["meanings", "paragraphs", "scripture", "fathers"],
+      "properties": {
+        "meanings": {"type": "object", "additionalProperties": {"type": "string"}},
+        "paragraphs": {"type": "array", "minItems": 0, "maxItems": 2, "items": {"type": "string"}},
+        "scripture": {"type": "array", "items": {
+          "type": "object", "additionalProperties": false, "required": ["id", "ref", "tr"],
+          "properties": {
+            "id": {"type": "string", "pattern": "^s[0-9]+$"},
+            "ref": {"type": "string", "minLength": 3},
+            "tr": {"enum": ["brenton", "kjv"]},
+            "quote": {"type": ["string", "null"]},
+            "allusion_keywords": {"type": ["array", "null"], "items": {"type": "string"}}
+          },
+          "anyOf": [{"required": ["quote"], "properties": {"quote": {"type": "string", "minLength": 1}}},
+                    {"required": ["allusion_keywords"], "properties": {"allusion_keywords": {"type": "array", "minItems": 1}}}]
+        }},
+        "fathers": {"type": "array", "items": {
+          "type": "object", "required": ["id", "mode"],
+          "properties": {
+            "id": {"type": "string", "pattern": "^f[0-9]+$"},
+            "mode": {"enum": ["quote", "paraphrase"]},
+            "saying": {"type": "string"},
+            "saint": {"type": "string"},
+            "work": {"type": "string"},
+            "ref": {"$ref": "_defs.schema.json#/$defs/ref"},
+            "page": {"type": "object", "required": ["pdf"], "properties": {"pdf": {"type": "integer", "minimum": 1}, "printed": {"type": ["integer", "null"]}}},
+            "anchor_sha": {"anyOf": [{"$ref": "_defs.schema.json#/$defs/sha256"}, {"type": "null"}]}
+          },
+          "additionalProperties": false,
+          "allOf": [
+            {"if": {"properties": {"mode": {"const": "quote"}}}, "then": {"required": ["saying"]}},
+            {"if": {"properties": {"mode": {"const": "paraphrase"}}}, "then": {"required": ["saint", "work", "ref", "page", "anchor_sha"]}}
+          ]
+        }}
+      }
+    },
+    "question": {"type": "string"},
+    "coherence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agreement", "roles", "no_distortion", "curator"],
+      "properties": {
+        "agreement": {"type": "string"},
+        "roles": {"type": "object", "additionalProperties": false, "required": ["core", "deepening", "application"],
+                  "properties": {"core": {"type": "string"}, "deepening": {"type": "string"}, "application": {"type": "string"}}},
+        "no_distortion": {"type": "string"},
+        "curator": {"$ref": "#/$defs/judge"},
+        "reviewer": {"anyOf": [{"$ref": "#/$defs/judge"}, {"type": "null"}]}
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["selection"],
+      "properties": {
+        "selection": {"type": "object", "additionalProperties": false, "required": ["curator", "reviewer"],
+          "properties": {"curator": {"$ref": "_defs.schema.json#/$defs/verdict"}, "reviewer": {"$ref": "_defs.schema.json#/$defs/verdict"},
+                         "reason": {"type": ["string", "null"]}, "code": {"type": ["string", "null"]}, "date": {"type": ["string", "null"]}}},
+        "theology": {"type": ["object", "null"], "additionalProperties": false,
+          "properties": {"verdict": {"$ref": "_defs.schema.json#/$defs/verdict"}, "notes": {"type": ["string", "null"]}, "date": {"type": ["string", "null"]}}},
+        "priest": {"enum": ["awaiting", "approved", "changes-requested"]},
+        "log": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "audio": {"type": "object", "additionalProperties": false,
+      "properties": {"intro": {"$ref": "_defs.schema.json#/$defs/audio"}, "notes": {"$ref": "_defs.schema.json#/$defs/audio"}}}
+  },
+  "$defs": {
+    "slot": {"type": "object", "additionalProperties": false, "required": ["id", "role"],
+             "properties": {"id": {"$ref": "_defs.schema.json#/$defs/id"}, "role": {"$ref": "_defs.schema.json#/$defs/role"}}},
+    "judge": {"type": "object", "additionalProperties": false,
+      "required": ["same_teaching", "agreement", "progression", "voices", "fit"],
+      "properties": {
+        "same_teaching": {"$ref": "_defs.schema.json#/$defs/score"}, "agreement": {"$ref": "_defs.schema.json#/$defs/score"},
+        "progression": {"$ref": "_defs.schema.json#/$defs/score"}, "voices": {"$ref": "_defs.schema.json#/$defs/score"},
+        "fit": {"$ref": "_defs.schema.json#/$defs/score"},
+        "why": {"type": "object", "additionalProperties": {"type": "string"}}
+      }}
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "silouan-p0461",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XIX 'Reminiscences and Conversations'"
+  },
+  "excerpt": {
+    "text": "My soul knows the mercy of the Lord towards sinful man, and very truth do I write before the face of God when I tell you that all we sinners shall be saved, and not a single soul perish provided we repent, for the nature of the Lord is goodness that no words can describe. Turn with your soul to God and say, 'Lord, forgive me,' and do not imagine that the Lord will not forgive.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 461,
+      "printed_end": 461,
+      "pdf": 471,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "God's goodness is beyond words; all sinners who repent will be saved, so turn to Him and ask forgiveness without doubting that He forgives.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "mercy-of-god",
+    "despair"
+  ],
+  "day_themes": [
+    "against-despair",
+    "hope-against-despair"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "First-person but self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete teaching and counsel.",
+      "reviewer_why": "Gives the assurance and the practice ('Lord, forgive me')."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Consoling.",
+      "reviewer_why": "A strong remedy against despair."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "God's mercy to the penitent is central.",
+      "reviewer_why": "God's mercy and repentance are central to Silouan."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Direct witness 'before the face of God'.",
+      "reviewer_why": "'Very truth do I write before the face of God'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Unchanged.",
+      "reviewer_why": "Keeps the proviso 'provided we repent', so it is not universalist; Part II ch. XIX is Silouan's own writing."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image. | Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

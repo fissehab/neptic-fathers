@@ -1,0 +1,98 @@
+{
+  "id": "climacus-ladder-07-45",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": 45,
+    "abba": null,
+    "label": "Step 7, 45"
+  },
+  "excerpt": {
+    "text": "My friends, God does not ask or desire that man should mourn from sorrow of heart, but rather that out of love for Him he should rejoice with spiritual laughter. Remove sin, and the tear of sorrow is superfluous for your eyes of sense. What is the use of a bandage when there is no wound?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 41,
+      "printed_end": 41,
+      "pdf": 41,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "God's desire is not our sorrow but our joy; tears of sorrow belong only to the wound of sin.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "tears-and-mourning",
+    "resurrection-joy"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "resurrection-joy",
+    "joyful-sorrow"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Addressed to the reader; nothing missing.",
+      "reviewer_why": "Address 'My friends' is harmless"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaching, reason and image.",
+      "reviewer_why": "Complete argument with bandage image"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Shows that mourning serves joy.",
+      "reviewer_why": "Sets mourning within God's desire for joy"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Step 7's key balance of mourning and joy ('joy-making mourning').",
+      "reviewer_why": "Joyful sorrow is central to Step 7"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'What is the use of a bandage when there is no wound?'",
+      "reviewer_why": "'Bandage when there is no wound' is memorable"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Stops before the Adam example, which only illustrates the same point.",
+      "reviewer_why": "Next sentence (Adam before the fall) confirms it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

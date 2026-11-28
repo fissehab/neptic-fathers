@@ -1,0 +1,100 @@
+{
+  "id": "cassian-conf-16-26",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "joseph-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": 26,
+    "abba": null,
+    "label": "Conference 16, ch. 26 (Abba Joseph)"
+  },
+  "excerpt": {
+    "text": "This then we think should be above all else observed by those who want to keep the affection of their companions unimpaired; viz., that first of all when provoked by any wrongs, a monk should keep not only his lips but even the depth of his breast unmoved: but if he finds that they are even slightly disturbed, let him keep himself in by entire silence",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 470,
+      "printed_end": 470,
+      "pdf": 490,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "When wronged, keep both lips and heart calm; if the heart is stirred, keep complete silence.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "stillness"
+  ],
+  "subthemes": [
+    "anger",
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "silence",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'This' is explained by the following 'viz.' clause.",
+      "reviewer_why": "\"This\" is resolved by \"viz.\""
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Complete counsel; ends before the Psalm citations.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Immediately practicable rule under provocation.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Joseph's chief practical rule for preserving love.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Guard lips and breast; else entire silence.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Joseph's own rule.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": "'This' points forward to the 'viz.' clause in the same sentence.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

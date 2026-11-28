@@ -1,0 +1,132 @@
+{
+  "id": "feast-macarius-great",
+  "status": "published",
+  "kind": "feast",
+  "title": "Lord, as You Will",
+  "theme": "humility",
+  "day_theme": "humility-in-prayer",
+  "sayings": [
+    {
+      "id": "ward-macarius-great-019",
+      "role": "core"
+    },
+    {
+      "id": "evagrios-prayer-034",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-28-10",
+      "role": "application"
+    }
+  ],
+  "feast_for": "macarius-great",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Macarius the Great (†c. 390), the Egyptian founder of monastic life in the desert of Scetis, was a spiritual father to many; his answer on prayer is preserved in the Sayings of the Desert Fathers. Evagrios of Pontus (†399), a learned monk of Kellia who sat at the feet of the Egyptian elders, wrote the treatise On Prayer found in the first volume of the Philokalia. St John Climacus, the seventh-century abbot of Sinai, speaks of brevity in Step 28 of The Ladder of Divine Ascent, on prayer.",
+  "meditation": {
+    "meanings": {
+      "ward-macarius-great-019": "Prayer needs no long speeches; it is enough to entrust oneself to God's will and knowledge and ask mercy, and in fierce conflict to cry for help.",
+      "evagrios-prayer-034": "When we do not at once receive what we ask, God wishes to give us something better: perseverance in prayer and communion with Him.",
+      "climacus-ladder-28-10": "Many words in prayer scatter the mind, while brevity gathers it, as one word saved the publican and one cry of faith the thief."
+    },
+    "paragraphs": [
+      "Asked how one should pray, St Macarius the Great answers that there is no need for long discourses. It is enough to stretch out one's hands and entrust oneself to God's will and knowledge, asking for mercy, and when the conflict grows fiercer, simply to cry to Him for help. God knows very well what we need, and He shows His mercy. Evagrios, who learned from the monks of Scetis and Kellia, carries this trust further. If what we ask does not come at once, we should not be distressed, for God wishes to give us something better: our perseverance in prayer, and with it the enjoyment of His love and communion with Him. St John Climacus applies this to the manner of praying. Do not search for many words, which distract the mind and lead it into fantasy; one word of the publican and one cry of faith from the thief were enough.",
+      "The Lord Himself teaches this simplicity: [[s1]]. Prayer does not inform God; it entrusts us to the One who already knows. The stretched-out hands of St Macarius are the gesture of the Psalmist: [[s2]]. The hands are open and empty, and the soul's thirst does the speaking. What Evagrios calls something better is this very communion with God, which no answered request could replace. On the feast of St Macarius, father of the monks of Scetis, the question is about the length and the trust of our own prayer."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Matt 6:7-8",
+        "tr": "kjv",
+        "quote": "use not vain repetitions, as the heathen do: for they think that they shall be heard for their much speaking. Be not ye therefore like unto them: for your Father knoweth what things ye have need of, before ye ask him",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 142:6",
+        "tr": "brenton",
+        "quote": "I spread forth my hands to thee; my soul thirsts for thee, as a dry land",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Can I pray today in a few words, entrusting my needs to God's will, and simply cry for His help when the struggle grows fierce?",
+  "coherence": {
+    "agreement": "Prayer is simple trust: we need not make long speeches, because God knows what we need and gives what is better, so a short, faithful cry gathers the mind.",
+    "roles": {
+      "core": "St Macarius teaches the core: stretch out your hands and say 'Lord, as you will, have mercy'.",
+      "deepening": "Evagrios deepens the trust behind it: when God delays, He means to give something better, communion with Him.",
+      "application": "St John Climacus applies it: avoid many words; one word saved the publican and the thief."
+    },
+    "no_distortion": "All three speak of personal petition to God; Climacus' 'phantasy' is the mind's distraction by images, not imagination in general.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three teach brief, trusting prayer.",
+        "agreement": "Evagrios' 'better gift' fits Macarius' 'He knows what we need'.",
+        "progression": "Core, the trust beneath it, then a practical rule; the second step is slightly parallel to the first.",
+        "voices": "Desert, Evagrian Egypt and Sinai: two buckets, distinct voices.",
+        "fit": "Similar lengths; Macarius is narrative, the others counsel."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about humble, simple, trusting prayer.",
+        "agreement": "Macarius's 'as you will, as you know' and Evagrios's 'He wishes to give you something better' agree; Climacus confirms brevity.",
+        "progression": "Model prayer, then trust when it is not answered, then the practice of few words.",
+        "voices": "Three different Fathers (macarius-great, evagrios, john-climacus); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Macarius the Great 19, Evagrios On Prayer 34 and Ladder 28.10 read in context. Life facts (founder of Scetis, †c. 390) agree with Ward's headnote and saints.json. Matt 6:7-8 and Ps 142:6 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

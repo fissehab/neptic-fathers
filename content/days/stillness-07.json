@@ -1,0 +1,132 @@
+{
+  "id": "stillness-07",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Wine Left to Settle",
+  "theme": "stillness",
+  "day_theme": "keeping-the-cell",
+  "sayings": [
+    {
+      "id": "evagrios-asceticism-p0035",
+      "role": "core"
+    },
+    {
+      "id": "isaiah-disc-21-01",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-019-02",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Evagrios, a learned monk who lived in the Egyptian deserts of Nitria and Kellia and died in 399, wrote the Outline Teaching on Asceticism and Stillness found in the first volume of the Philokalia; here he warns against continual absence from the cell. Abba Isaiah, a monk of Scetis who later lived near Gaza and died around 490, answers his disciples' questions in the Ascetic Discourses. St Isaac the Syrian, a seventh-century bishop of Nineveh who returned to the hermit's life, wrote the Ascetical Homilies; Homily 19 counsels those who seek prayer without distraction.",
+  "meditation": {
+    "meanings": {
+      "evagrios-asceticism-p0035": "As wine left in one place becomes clear and fragrant while wine moved about grows turbid, so the soul benefits greatly from staying in one place.",
+      "isaiah-disc-21-01": "To be quiet in the cell means to bow down before God, to do His works and to resist every evil thought from the enemy.",
+      "isaac-hom-019-02": "Light, calm and collected senses cannot be expected without freedom from cares, and fewer occupations mean less turmoil in the intellect and in prayer."
+    },
+    "paragraphs": [
+      "Evagrios gives a homely image. A jar of wine left long in one place grows clear, settled and fragrant; shaken about, it turns cloudy, tainted by its own dregs. So the soul that stays in its place settles and clears. Just before this, he warns that continual absence from the cell darkens the mind and withers longing for God. Abba Isaiah shows that this quiet is not idle. When asked what it means to be quiet in the cell, he answers that it is to prostrate oneself before God, to do His works, and to resist every evil thought that comes from the enemy. The stillness Evagrios praises is full of worship and struggle. St Isaac then gives the practical rule. Do not look for light in the soul without freedom from concerns, nor for calm while the senses wander, nor for collected senses amid absorbing affairs. Do not multiply your occupations, and you will not find turmoil in your intellect or in your prayer.",
+      "King David names the one desire that makes such staying sweet: [[s1]]. He does not ask for many things but for one place, the house of the Lord, and a life spent beholding His beauty. In the psalm of the Good Shepherd he sings of the Lord who settles His sheep in one place and feeds them there: [[s2]]. Rest is not found by wandering from pasture to pasture, but is given where the Shepherd makes us dwell. Few of us live in a cell, but each of us can refuse one unnecessary occupation today, and let the soul, like wine left alone, begin to clear."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 26:4",
+        "tr": "brenton",
+        "quote": "One thing have I asked of the Lord, this will I earnestly seek: that I should dwell in the house of the Lord all the days of my life, that I should behold the fair beauty of the Lord",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 22:2",
+        "tr": "brenton",
+        "quote": "In a place of green grass, there he has made me dwell: he has nourished me by the water of rest",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which single unnecessary occupation can I set aside today, so that my prayer may become a little more collected?",
+  "coherence": {
+    "agreement": "Wine left in one place becomes clear and fragrant; to be quiet in the cell is to bow before God and resist every evil thought, and without freedom from many cares we need not look for light or calm in the soul.",
+    "roles": {
+      "core": "Evagrios gives the core: a jar of wine left still becomes clear and settled; stay in the same place and you will see the benefit.",
+      "deepening": "Abba Isaiah deepens it: to be quiet in the cell is to prostrate oneself before God, to do His works and to resist every evil thought.",
+      "application": "St Isaac applies it: do not multiply your occupations, and you will not find turmoil in your intellect or prayer."
+    },
+    "no_distortion": "'Cell' may be read as one's settled place; all three speak of stability and freedom from distraction.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern stability and stillness.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Image, content of stillness, practice.",
+        "voices": "Desert and Syriac voices: two buckets.",
+        "fit": "Short sayings of similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: staying in one's place and freedom from cares.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Image of settled wine, what quiet in the cell means, cut down occupations.",
+        "voices": "Evagrios and Isaiah are both 4th-5th c. Egyptian desert; Isaac adds a Syriac voice.",
+        "fit": "Lengths 59/28/47 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Evagrios (Outline Teaching; warning against absence from the cell just before), Isaiah Disc. 21 and Isaac Hom. 19 verified. Ps 26:4 and Ps 22:2 LXX verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

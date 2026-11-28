@@ -1,0 +1,134 @@
+{
+  "id": "holyweek-7",
+  "status": "published",
+  "kind": "holy-week",
+  "title": "Christ in the Tomb of the Heart",
+  "theme": "prayer",
+  "day_theme": "jesus-prayer",
+  "sayings": [
+    {
+      "id": "macarius-paraphrase-116",
+      "role": "core"
+    },
+    {
+      "id": "hesychios-watchfulness-196",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-27-61",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": 7,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "The Paraphrase of the Spiritual Homilies attributed to St Macarius of Egypt, made by St Symeon Metaphrastis in the tenth century and included in the third volume of the Philokalia, speaks of Christ's descent into Hades. St Hesychios, a priest and monk of Sinai of uncertain date, perhaps of the eighth or ninth century, praises the Jesus Prayer in On Watchfulness and Holiness, in the first volume of the Philokalia. St John Climacus, the seventh-century abbot of Sinai, gives his counsel in Step 27 of The Ladder of Divine Ascent, on stillness.",
+  "meditation": {
+    "meanings": {
+      "macarius-paraphrase-116": "As Christ descended into Hades to free the souls there, so now He descends into the heart, the tomb of our darkened mind, and frees the soul that calls on Him.",
+      "hesychios-watchfulness-196": "Blessed is the one whose heart clings to the Jesus Prayer, for the holy name, shining continually in the mind, fills it with light like the sun.",
+      "climacus-ladder-27-61": "When the remembrance of Jesus is joined to every breath, one learns the value of stillness."
+    },
+    "paragraphs": [
+      "On Holy Saturday the Church keeps vigil at the tomb where the Lord's body lies, while in His soul, united to His divinity, He descends into Hades, tramples down death and frees those held there. The Macarian Paraphrase tells us that this is not far from what happens now. The heart is a tomb in which our thoughts and intellect lie buried in heavy darkness, and Christ comes down into the depths of the heart to the souls that call upon Him, commanding death to release them. St Hesychios describes the light that follows when that calling becomes constant. Blessed is the one whose mind and heart cling to the Jesus Prayer as air to the body or flame to wax; as the rising sun makes the daylight, the holy name of the Lord Jesus, shining continually in the mind, brings forth countless illuminations. St John Climacus gives the practice in a single line: let the remembrance of Jesus be joined to every breath.",
+      "The Psalmist sings of the Lord who freed prisoners sitting in darkness: [[s1]]. The Church hears in such words the Lord's descent into Hades, and the Macarian Paraphrase hears in them the freeing of the heart. The Apostle gives the promise on which the Jesus Prayer rests: [[s2]]. Calling on the name of Jesus is the cry from the tomb that He answers. On this blessed Sabbath, as we wait for the Resurrection, the question concerns that cry."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 106:14",
+        "tr": "brenton",
+        "quote": "And he brought them out of darkness and the shadow of death, and broke their bonds asunder",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 10:13",
+        "tr": "kjv",
+        "quote": "For whosoever shall call upon the name of the Lord shall be saved",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Today, as the Church waits at the tomb, will I join the name of Jesus to my breathing and call on Him from the heart?",
+  "coherence": {
+    "agreement": "Christ descends into the tomb of the heart and frees the soul that calls on Him; His holy name shining in the heart fills it with light, so we join the remembrance of Jesus to every breath.",
+    "roles": {
+      "core": "St Makarios gives the core of Holy Saturday: Christ descends into hell and also into the depths of the heart, and frees the souls that call on Him.",
+      "deepening": "St Hesychios deepens it: the name of Jesus held continually in the heart gives light as the rising sun gives day.",
+      "application": "St John Climacus applies it: let the remembrance of Jesus be present with each breath."
+    },
+    "no_distortion": "'Hell' in Makarios is Hades and the imprisoned soul (hades-judgment); 'remembrance of Jesus' is the invocation of His name.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three concern Christ entering the dark heart and the invocation of His name.",
+        "agreement": "No tension; Hesychios and Climacus continue the 'calling on Him' of Makarios.",
+        "progression": "Mystery, its light in the heart, the practice of invocation.",
+        "voices": "Desert and Sinai voices: two buckets.",
+        "fit": "Balanced; Climacus' line is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Calling on Christ: He descends into the heart of those who call on Him, and the Jesus Prayer is that call.",
+        "agreement": "Consistent; 'hell' is hades (the descent), the only sense on the day.",
+        "progression": "Theological ground, then the blessing of ceaseless invocation, then a one-line practice.",
+        "voices": "Three different Fathers (macarius-homilies, hesychios, john-climacus); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Climacus is very short."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Macarian Paraphrase 116 ('hell' = Hades), Hesychios 196 and Ladder 27.61 read in context. Ps 106:14 (Brenton) and Rom 10:13 verified. Fixed in place, to give the descent in Orthodox terms (Holy Saturday: in the tomb with the body, in Hades with the soul as God): 'while His soul descends into Hades to free those held there' became 'while in His soul, united to His divinity, He descends into Hades, tramples down death and frees those held there'. The Paraphrase is used as its author uses it, of Christ's present descent into the heart, without merging the two.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

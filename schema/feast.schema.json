@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/feast.schema.json",
+  "title": "Feast registry (content/feasts.json), frozen (DESIGN 4.6)",
+  "oneOf": [{"type": "array", "items": {"$ref": "#/$defs/feast"}},
+            {"type": "object", "required": ["feasts"], "properties": {"feasts": {"type": "array", "items": {"$ref": "#/$defs/feast"}}}}],
+  "$defs": {
+    "feast": {
+      "type": "object",
+      "required": ["saint", "status", "coptic", "evidence"],
+      "properties": {
+        "saint": {"$ref": "_defs.schema.json#/$defs/saint_id"},
+        "status": {"enum": ["verified", "not-in-synaxarium", "sources-disagree", "uncertain-identity", "no-qualifying-set"]},
+        "coptic": {"type": ["object", "null"], "required": ["month", "day"], "additionalProperties": false,
+                   "properties": {"month": {"type": "integer", "minimum": 1, "maximum": 13}, "day": {"type": "integer", "minimum": 1, "maximum": 30}}},
+        "evidence": {"type": "array", "items": {"type": "object", "required": ["source"],
+          "properties": {"source": {"type": "string"}, "url": {"type": ["string", "null"]}, "accessed": {"type": ["string", "null"]}, "wording": {"type": ["string", "null"]}}}},
+        "identity": {"type": ["string", "null"]},
+        "feast_day": {"type": ["string", "null"]},
+        "note": {"type": ["string", "null"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"status": {"const": "verified"}}}, "then": {"properties": {"coptic": {"type": "object"}, "evidence": {"minItems": 2}}}},
+        {"if": {"properties": {"status": {"enum": ["not-in-synaxarium", "sources-disagree", "uncertain-identity"]}}}, "then": {"properties": {"coptic": {"type": "null"}}}}
+      ]
+    }
+  }
+}

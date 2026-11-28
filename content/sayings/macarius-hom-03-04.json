@@ -1,0 +1,97 @@
+{
+  "id": "macarius-hom-03-04",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": 4,
+    "abba": null,
+    "label": "Homily 3, §4"
+  },
+  "excerpt": {
+    "text": "It is not possible or within a man's competence to root out sin by his own power. To wrestle against it, to fight against it, to give and receive blows, is thine; to uproot is God's. If thou hadst been able to do it, what need was there of the coming of the Lord?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 18,
+      "printed_end": 18,
+      "pdf": 74,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Our part is to struggle against sin; only God can uproot it, which is why Christ came.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "humility"
+  ],
+  "subthemes": [
+    "grace-and-effort"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "grace-and-effort"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "States its subject (sin) at once; 'It' is impersonal.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Principle, division of labour, and proof.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Keeps the reader fighting without presumption or despair.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The classic Macarian formula of synergy, constantly cited.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'To wrestle ... is thine; to uproot is God's.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences of the homily's argument.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": "'It' is impersonal ('It is not possible ... to root out sin'), not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,131 @@
+{
+  "id": "passions-virtues-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Pleasing God, Not People",
+  "theme": "passions-virtues",
+  "day_theme": "vainglory",
+  "sayings": [
+    {
+      "id": "mark-disputation-09",
+      "role": "core"
+    },
+    {
+      "id": "ilias-gnomic2-116",
+      "role": "deepening"
+    },
+    {
+      "id": "neilos-discourse-p0250",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Mark the Monk, a fifth-century ascetic writer, speaks in his Disputation with an Attorney, a dialogue in which a monk answers a lawyer's objections; here the monk explains why the desire to please people is so dangerous. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, gathered short sayings on prayer and the passions in his Gnomic Anthology, found in the Philokalia. St Neilos the Ascetic, a fifth-century monk of Ancyra in Asia Minor, defends the monastic life against its critics in his Ascetic Discourse, also in the Philokalia.",
+  "meditation": {
+    "meanings": {
+      "mark-disputation-09": "The desire to please people is especially seductive because, unlike the obvious passions, it disguises itself with the words and forms of godliness and so escapes recognition and repentance.",
+      "ilias-gnomic2-116": "No one bound by ostentation and ambition can pray purely, for the thoughts these passions bring twine around the intellect like ropes and drag it down like a fettered bird.",
+      "neilos-discourse-p0250": "Since human judgement is often malicious and can neither reward nor punish, we should seek to give joy to the impartial tribunal of heaven and not worry about people's opinions."
+    },
+    "paragraphs": [
+      "St Mark exposes the subtlety of the desire to please people. Other passions are plain to those caught in them, and so they lead to tears and humility. But this one clothes itself in the words and outward forms of godliness, so that those deceived by it hardly recognise it, and therefore do not repent. Ilias the Presbyter shows how it harms the life of prayer. Whoever is held by ostentation and ambition cannot pray purely, for the attachments and idle thoughts these passions breed twine round him like ropes and drag his intellect down, like a bird that tries to fly while its feet are tied. St Neilos offers the remedy: change the audience. People often speak ill of what is good out of malice, but the tribunal on high judges with impartiality and truth. Let us give joy to that heavenly tribunal, and not be anxious about human opinion, which can neither reward nor punish.",
+      "The Apostle Paul faced the same choice: [[s1]]. To serve Christ is to give up living for the approval of others. Elsewhere he speaks with the freedom of a man who has done so: [[s2]]. This is not indifference to our neighbour, but release from the need to be admired, so that the heart, freed from its ropes, can rise to God in prayer. Through the day we may notice how often we adjust our words and deeds to be seen well, and quietly turn back to the One whose judgement alone is true."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gal 1:10",
+        "tr": "kjv",
+        "quote": "do I seek to please men? for if I yet pleased men, I should not be the servant of Christ",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Cor 4:3-4",
+        "tr": "kjv",
+        "quote": "But with me it is a very small thing that I should be judged of you, or of man’s judgment",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where today am I acting to be seen well by others, and can I do it for God alone?",
+  "coherence": {
+    "agreement": "The desire to please people disguises itself as godliness and so escapes repentance; ostentation binds the intellect like a fettered bird, so we live for the heavenly tribunal and not for human opinion.",
+    "roles": {
+      "core": "St Mark gives the core: the passion to please people hides behind the forms of godliness, so its victims do not recognise it.",
+      "deepening": "Ilias the Presbyter deepens it: ostentation and ambition twine round the intellect like ropes and drag it down in prayer.",
+      "application": "St Neilos applies it: bring joy to the heavenly tribunal; men can neither reward nor punish, so do not worry about their opinions."
+    },
+    "no_distortion": "All three speak of seeking human esteem; Neilos' 'tribunal' is God's judgment.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern people-pleasing and vainglory.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Diagnosis, its effect on prayer, remedy.",
+        "voices": "Desert and Byzantine voices: two buckets.",
+        "fit": "Mark is long; the total stays within limits."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about the desire for human approval.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Its subtlety, then how it fetters prayer, then 'seek the heavenly tribunal'.",
+        "voices": "Three different Fathers (mark-monk, ilias-presbyter, neilos-ascetic); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Mark's excerpt ends without a full stop."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Mark's Disputation 9 (the monk's words on the passion to please people), Ilias Gnomic Anthology 116 and Neilos' Ascetic Discourse (the heavenly tribunal, context citing David's 'my praise shall be from Thee') agree. Gal 1:10 and 1 Cor 4:3-4 checked. Ilias (11th-12th c.) and Neilos (5th c., Ancyra) correct.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

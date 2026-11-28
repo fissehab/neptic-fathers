@@ -1,0 +1,133 @@
+{
+  "id": "passions-virtues-09",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Faith as the Ground of Life",
+  "theme": "passions-virtues",
+  "day_theme": "faith",
+  "sayings": [
+    {
+      "id": "symeon-faith-p0016",
+      "role": "core"
+    },
+    {
+      "id": "gregorys-commandments-024",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0207",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St Symeon the New Theologian (949-1022), abbot of St Mamas in Constantinople, begins his discourse On Faith, found in the Philokalia, by confessing that he did no more than believe and the Lord accepted him. St Gregory of Sinai (died 1346), a monk of Sinai and Mount Athos who taught stillness and prayer of the heart, wrote On Commandments and Doctrines, also in the Philokalia. Fr Matthew the Poor (1919-2006), a Coptic Orthodox monk and spiritual father of the Monastery of St Macarius in the Egyptian desert, sets out the main principles of a life of constant prayer in Orthodox Prayer Life.",
+  "meditation": {
+    "meanings": {
+      "symeon-faith-p0016": "Many things hinder humility, but nothing prevents faith, for it is God's gift and part of our nature, and if we want it with all our heart it becomes active at once.",
+      "gregorys-commandments-024": "The commandments work through faith active in the heart; the fruits of true faith are self-control and love, and its fulfilment is God-given humility.",
+      "matthew-prayer-p0207": "Faith in God should be laid down as the steady basis of all our conduct, neither increased by success nor weakened by failure, loss or illness."
+    },
+    "paragraphs": [
+      "St Symeon offers great encouragement. Many things stand in the way of humility, but nothing prevents us from having faith. If we want it with all our heart it immediately becomes active in us, for it is God's gift and a pre-eminent mark of our nature, though it also rests on our free will. St Gregory of Sinai shows what living faith does. The commandments draw their power from faith working directly in the heart; through faith each commandment kindles the soul's illumination. Its fruits are self-control and love, and its crown is God-given humility, which is the source and support of love. So the humility St Symeon finds hard to reach is reached by way of faith. Fr Matthew turns this into a rule for every day. If we have faith in God, we are to lay it down as the basis of all our behaviour, and face joy and grief alike with it, not letting success inflate it nor failure, loss or illness undermine it.",
+      "St Gregory's teaching is close to the Apostle's description of the faith that matters in Christ: [[s1]]. Faith is not an idea held in the mind but a power at work, and its work is love. The prophet Habakkuk gives the words Fr Matthew lives by: [[s2]]. To live by faith is to let it govern our responses, so that neither good fortune nor bad shifts the ground under us. Faith is God's gift, as St Symeon says; we receive it by desiring it with our whole heart and acting on it in small things."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gal 5:6",
+        "tr": "kjv",
+        "quote": "faith which worketh by love",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Hab 2:4",
+        "tr": "brenton",
+        "quote": "the just shall live by my faith",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In what situation today can I act from trust in God rather than from my feelings about how things are going?",
+  "coherence": {
+    "agreement": "Many things hinder humility, but nothing prevents faith if we want it with all our heart; the commandments work through faith in the heart and bear self-control and love, so we lay faith down as the fixed ground of all conduct.",
+    "roles": {
+      "core": "St Symeon gives the core: nothing prevents us from having faith; if we want it with all our heart it becomes active at once, as God's gift.",
+      "deepening": "St Gregory of Sinai deepens it: the efficacy of the commandments depends on faith working in the heart; its fruits are self-control and love, its consummation humility.",
+      "application": "Fr Matthew applies it: lay faith down as the basis of all behaviour, and do not let success or failure, loss or illness change it."
+    },
+    "no_distortion": "'Faith' is living trust in God in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern faith.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Accessibility of faith, its working, its steadiness.",
+        "voices": "Byzantine and modern Coptic voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about faith.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Faith is God's gift and open to all, then faith works through the commandments, then faith as a constant basis.",
+        "voices": "Three different Fathers (symeon-new-theologian, gregory-sinai, matthew-poor); 2 era buckets (byzantine-neptic, modern).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Symeon, On Faith (nothing prevents faith; God's gift and also of our free will), Gregory of Sinai 24 (the commandments work through faith; its fruits self-control and love, its consummation humility) and Fr Matthew (faith as the unshaken basis of conduct) agree. Gal 5:6 and Hab 2:4 (Brenton 'my faith') checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

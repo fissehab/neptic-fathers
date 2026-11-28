@@ -1,0 +1,98 @@
+{
+  "id": "matthew-prayer-p0175",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 8: Struggle and Constraint"
+  },
+  "excerpt": {
+    "text": "In order to attain a fruitful life of prayer, we should not expect blessings to fall upon us suddenly. Rather, we should make our way through with slow but sure steps. We need a long, disciplined struggle. We need patience and constraint. It is enough to make progress however slow that progress may seem or however pitch-dark the world around us and around our faith may appear.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 175,
+      "printed_end": 175,
+      "pdf": 173,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "A fruitful life of prayer grows slowly by patient struggle; it is enough to keep moving forward, however slow or dark the way seems.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "patience",
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "patience",
+    "courage-and-perseverance",
+    "dryness-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "States its own subject (a fruitful life of prayer).",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Warning, remedy and comfort in one span.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Steadies the impatient beginner.",
+      "reviewer_why": "Patience in prayer"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Opening counsel of the chapter on struggle and constraint.",
+      "reviewer_why": "Struggle and constraint"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Plain, practical, easy to keep: 'slow but sure steps'.",
+      "reviewer_why": "Clear counsel"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole sentences; stops before the next point.",
+      "reviewer_why": "Faithful. OCR checked (pdf 173)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Practical counsel of patience in the life of prayer; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

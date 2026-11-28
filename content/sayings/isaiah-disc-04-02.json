@@ -1,0 +1,100 @@
+{
+  "id": "isaiah-disc-04-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Discourse 4"
+  },
+  "excerpt": {
+    "text": "If you pray to God about a particular struggle, in order for him to remove it from you, and he does not hear you, do not lose heart, for he knows better than you what is of benefit to you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 61,
+      "printed_end": 61,
+      "pdf": 63,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "When God does not remove a struggle we pray about, we should not lose heart, because he knows better than we do what is good for us.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "unanswered-prayer",
+    "trust"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "faith-in-battle",
+    "hope-against-despair",
+    "surrender-to-gods-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete in itself.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One counsel with its ground.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Consoles and steadies anyone whose prayer seems unanswered.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Surrender to God in warfare is central to Discourse 4.",
+      "reviewer_why": "Stands within his teaching on prayer in warfare (Disc. 4)."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Plain, quotable counsel touching a common experience.",
+      "reviewer_why": "Clear, consoling counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Context goes on to teach a prayer of surrender; meaning unchanged.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

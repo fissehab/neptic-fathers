@@ -1,0 +1,129 @@
+{
+  "id": "prayer-14",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Praying as a little child",
+  "theme": "prayer",
+  "day_theme": "humility-in-prayer",
+  "sayings": [
+    {
+      "id": "macarius-paraphrase-022",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0434",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-072-02",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "A Paraphrase of the Homilies of St Macarius, made by St Symeon Metaphrastis in the tenth century and found in the third volume of the Philokalia, distils the Macarian teaching on prayer and the virtues. St Silouan the Athonite (1866–1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his chapter on spiritual warfare. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, gives here, in his Ascetical Homilies, a counsel on how to stand before God. By knowledge Isaac means human cleverness.",
+  "meditation": {
+    "meanings": {
+      "macarius-paraphrase-022": "Unless humility, love, simplicity and goodness rule our prayer, it is a pretence that profits nothing, and the same holds for every ascetic labour.",
+      "silouan-p0434": "The Lord often seems not to hear because we are proud or ask for what would harm us; when the soul humbles herself, the enemy is defeated and she finds deep quiet in God.",
+      "isaac-hom-072-02": "At prayer we should become small in our own thought, like an ant or a lisping child, drawing near God without cleverness, so as to receive His fatherly care."
+    },
+    "paragraphs": [
+      "The Macarian Paraphrase sets the measure for all prayer. Unless humility and love, simplicity and goodness regulate it, prayer becomes a pretence of prayer and profits us nothing; and the same is true of fasting, vigil, psalmody and every labour undertaken for virtue. St Silouan, writing from bitter experience, names the obstacle. The Lord often seems not to hear us, because we are proud, or because what we ask would not be for our good. Pride is hard to see in oneself, and the Lord lets the proud feel their helplessness until they humble themselves. Then the enemy is defeated, and the soul finds deep quiet in God. St Isaac shows the posture in which such prayer is offered. When you fall down before God, become in your own thought like an ant, like a creeping thing, like a small child who cannot yet speak clearly. Say nothing before Him with cleverness, but draw near with a child's mind, so that you may be counted worthy of the care a father gives his little children.",
+      "The Psalmist describes this smallness: [[s1]]. In the Gospel the publican stood afar off and said only [[s2]], and the Lord said that he went home justified. What the Paraphrase requires, Silouan's experience confirms, and Isaac's image makes simple enough to bring into prayer today."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 130:1",
+        "tr": "brenton",
+        "quote": "O Lord, my heart is not exalted, neither have mine eyes been haughtily raised"
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 18:13-14",
+        "tr": "kjv",
+        "quote": "God be merciful to me a sinner"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In your prayer today, can you lay aside fine words and explanations and speak to God as simply as a small child?",
+  "coherence": {
+    "agreement": "Without humility, love and simplicity prayer profits nothing; the Lord seems not to hear because we are proud or ask amiss, so we fall before Him like a little child, without cleverness.",
+    "roles": {
+      "core": "St Makarios gives the core: unless humility, love, simplicity and goodness regulate prayer, it is only a pretence of prayer.",
+      "deepening": "St Silouan deepens it: the Lord seems not to hear because we are proud or ask what would harm us; when the soul humbles herself she finds quiet in God.",
+      "application": "St Isaac applies it: become in your thought like an ant, like a lisping child, and draw near God without cleverness."
+    },
+    "no_distortion": "'Knowledge' in Isaac is human cleverness (knowledge-learning), which he sets aside in prayer, not the knowledge of God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about humility in prayer.",
+        "agreement": "No tension between the three sayings.",
+        "progression": "Principle, reason for unanswered prayer, practice.",
+        "voices": "Desert, modern Athonite and Syriac voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three tie prayer to humility.",
+        "agreement": "Humility regulates prayer, pride blocks it, childlike lowliness is the posture: fully agreed.",
+        "progression": "Principle, why prayer seems unheard, how to stand before God.",
+        "voices": "Pseudo-Macarius (Metaphrastis), Silouan, Isaac: three eras.",
+        "fit": "Even lengths and tone."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Strong set. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. The Paraphrase (Symeon Metaphrastis, 10th c., Philokalia vol. 3), Silouan ('Spiritual Warfare', written from his own experience of pride, as the context shows) and Isaac Hom. 72 (simplicity, not 'knowledge') agree. Ps 130:1 (131:1 KJV) and Lk 18:13-14 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "mark-law-136",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-law",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 136,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Spiritual Law: 200 Texts, 136"
+  },
+  "excerpt": {
+    "text": "Sin is a blazing fire. The less fuel you give it, the faster it dies down; the more you feed it, the more it burns.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 119,
+      "printed_end": 119,
+      "pdf": 78,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Sin grows by being indulged and dies down when starved.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "starving-the-passion"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "courage-and-perseverance",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and lesson.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Simple counsel for any habit.",
+      "reviewer_why": "Starving sin"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Typical of Mark's teaching on feeding the passions.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The blazing fire and its fuel.",
+      "reviewer_why": "Blazing fire"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

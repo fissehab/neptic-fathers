@@ -1,0 +1,98 @@
+{
+  "id": "isaac-hom-062-26",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 62,
+    "paragraph": 26,
+    "abba": null,
+    "label": "Homily 62, ¶26"
+  },
+  "excerpt": {
+    "text": "Life in the world is like a manuscript of writings that is still in rough draft. When a man wishes or desires to do so, he can add something or subtract from it, and make changes in the writings. But the life in the world to come is like documents written on clean scrolls and sealed with the royal seal, where no addition or deletion is possible.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 301,
+      "printed_end": 301,
+      "pdf": 405,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Life on earth is a draft we can still correct; the life to come is a sealed document.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "daily-new-beginning",
+    "remembrance-of-death"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "remembrance-of-death"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained comparison.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Both halves of the image.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Urges repentance while there is time.",
+      "reviewer_why": "Life as a draft"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A well-known image from Isaac.",
+      "reviewer_why": "Homily 62 (OCR, image pdf 405 checked)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Rough draft and royal seal.",
+      "reviewer_why": "Manuscript image"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before 'Therefore' application.",
+      "reviewer_why": "Next sentence applies it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 405 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

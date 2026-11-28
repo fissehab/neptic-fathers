@@ -1,0 +1,129 @@
+{
+  "id": "purity-of-heart-08",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Living before the holy God",
+  "theme": "purity-of-heart",
+  "day_theme": "fear-of-god",
+  "sayings": [
+    {
+      "id": "isaac-hom-001-10",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-faith-p0074",
+      "role": "deepening"
+    },
+    {
+      "id": "brianchaninov-arena-21-p0166",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, gives this saying in the first of his Ascetical Homilies. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, wrote The Life of Faith; this passage comes from a chapter on faith and purity of heart. St Ignatius Brianchaninov (1807–1867), a Russian bishop and ascetic writer, gave guidance on prayer in The Arena. The fear of God is reverent awe before Him, not the fear of a slave; imagination in prayer, which Ignatius warns against, can lead to spiritual delusion, called prelest.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-001-10": "True life begins with the fear of God, and that fear will not dwell in a soul scattered among outward things.",
+      "shenouda-faith-p0074": "Faith in God's holiness makes us ashamed to show our uncleanness before Him, so that each time we say holy, holy, holy we grieve over the past and dare not sin again.",
+      "brianchaninov-arena-21-p0166": "At prayer we should not picture the Lord in our imagination, but hold the firm conviction that He is present and looking at our mind and heart."
+    },
+    "paragraphs": [
+      "St Isaac places the fear of God at the very beginning of true life. But this fear, he adds, will not consent to dwell in a soul that is distracted by outward things; it needs a gathered heart. Pope Shenouda shows how this fear grows from faith. If you truly believe that God is holy, you will be ashamed to show your uncleanness before His boundless holiness. Every time you sing the angels' hymn of holy, holy, holy in your prayers, you will feel in your heart the disgrace of your past, and you will not dare to sin in the future. St Ignatius gives the practice that keeps this awe sober. At prayer, do not picture the form of the Lord in your imagination; that leads to self-deception. Instead hold a conviction of His presence, that He is looking at you, at your mind and your heart. This is not a refusal of the holy icons, but a warning against inventing images in the mind. Isaac's beginning, Shenouda's shame and Ignatius' conviction are one fear: the awe of standing before the living God.",
+      "The Psalm states the principle Isaac begins with: [[s1]]. The prophet Isaiah, whose vision of the seraphim lies behind Pope Shenouda's words, cried out when he heard their hymn: [[s2]]. The fear of God begins where Isaiah stood, aware both of God's holiness and of our need."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 110:10",
+        "tr": "brenton",
+        "quote": "The fear of the Lord is the beginning of wisdom"
+      },
+      {
+        "id": "s2",
+        "ref": "Isa 6:5",
+        "tr": "brenton",
+        "quote": "Woe is me, for I am pricked to the heart; for being a man, and having unclean lips"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When you next pray, can you begin by recalling simply and soberly that God is present and looking at your heart?",
+  "coherence": {
+    "agreement": "True life begins with the fear of God, which will not dwell in a soul scattered among outward things; faith in God's holiness makes us ashamed of impurity, and at prayer we hold the conviction that He is present and looking at us.",
+    "roles": {
+      "core": "St Isaac gives the core: the beginning of a man's true life is the fear of God, which will not dwell in a soul distracted by outward things.",
+      "deepening": "Pope Shenouda deepens it: if you believe God is holy, each 'holy, holy, holy' in prayer will make you ashamed of your past and keep you from sin.",
+      "application": "St Ignatius applies it: at prayer do not picture the Lord in imagination, but hold the conviction that He is present and looking at your heart."
+    },
+    "no_distortion": "'Fear' in Isaac is the fear of God (fear-of-god); Ignatius' warning against imagination is Orthodox sobriety, not a denial of icons.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern reverent awe before the holy God.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, its effect, practice at prayer.",
+        "voices": "Syriac, modern Coptic and Russian voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Fear of God, awe before God's holiness, living under His gaze: one teaching.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Beginning of life, faith in holiness that restrains sin, the practice of His presence.",
+        "voices": "Isaac, Shenouda III, Brianchaninov.",
+        "fit": "Lengths 31/54/72 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Imagination and icons: the meditation keeps Brianchaninov's warning (ch. 21) to its sense, a ban on picturing the Lord in the imagination at prayer, which leads to self-deception (prelest), and states expressly that this is not a refusal of the holy icons. Isaac Hom. 1.10 and Shenouda (Life of Faith ch. 5, whose context itself cites Isaiah 6) agree. Ps 110:10 (111:10 KJV) and Isa 6:5 (Brenton) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

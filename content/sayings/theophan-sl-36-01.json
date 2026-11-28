@@ -1,0 +1,105 @@
+{
+  "id": "theophan-sl-36-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 36,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 36"
+  },
+  "excerpt": {
+    "text": "Do not just be a passionless seeker of your shortcomings; mourn them, and sincerely regret that they were committed. Mourning begets the humble resolution to flee shortcomings; while knowledge alone, although it is accompanied by the intention to be cautious, leads to pride, from which deliver us, O Lord!",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 165,
+      "printed_end": 165,
+      "pdf": 167,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Self-knowledge must become mourning over sin; mere knowledge of faults without grief breeds pride.",
+  "senses": {
+    "flight": "flight-from-temptation",
+    "knowledge": "knowledge-learning"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "mourning",
+    "self-knowledge",
+    "contrition",
+    "pride-and-humility"
+  ],
+  "day_themes": [
+    "mourning",
+    "self-knowledge",
+    "contrition",
+    "tears-and-mourning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "clear without context",
+      "reviewer_why": "'Passionless' means unfeeling here; understandable."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "one whole counsel",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "directly applicable",
+      "reviewer_why": "Mourning not mere knowledge."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "core theme of the range",
+      "reviewer_why": "Central to repentance letters."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "knowledge without mourning breeds pride",
+      "reviewer_why": "Clear."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful to context",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 36. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

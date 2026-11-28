@@ -1,0 +1,97 @@
+{
+  "id": "shenouda-rep-p0230",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_rep",
+  "translation": "shenouda-rep-copt-1990",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 3,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Three, 5: Avoid the first step, and beware of the small foxes"
+  },
+  "excerpt": {
+    "text": "The devil is smart. He does not attack you with a horrific sin all at once. He does not ask you to open a wide door to enter into your life. He only wants to gain your permission to enter through the eye of a needle. You may not notice and permit him. This is sufficient for him. He then keeps widening it until he destroys all of your life. Therefore, circumspection is better.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 230,
+      "printed_end": 231,
+      "pdf": 230,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The devil never asks for a wide door; he asks only for the eye of a needle and widens it until a whole life is ruined.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "enemy-tactics",
+    "stages-of-a-thought"
+  ],
+  "day_themes": [
+    "enemy-tactics",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names its subject (the devil) at the start.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Tactic, mechanism and counsel (circumspection).",
+      "reviewer_why": "Complete image and counsel"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches vigilance over small concessions.",
+      "reviewer_why": "Clear warning about first steps"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The section's thesis on the first step.",
+      "reviewer_why": "Heart of the 'small foxes' chapter"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Eye of a needle widened into a door.",
+      "reviewer_why": "Eye of a needle widened is vivid"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contiguous span across a page break.",
+      "reviewer_why": "Context gives exactly this point"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "The book's sharpest image of the enemy's gradual tactics; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

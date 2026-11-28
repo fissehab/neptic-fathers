@@ -1,0 +1,100 @@
+{
+  "id": "peter-treasury-p0119",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Peter of Damaskos, A Treasury of Divine Knowledge, The Third Stage of Contemplation"
+  },
+  "excerpt": {
+    "text": "Every bodily activity - by which I mean fasting, vigils, psalmody, spiritual reading, stillness and so on - is directed towards the purification of the intellect; but without inward grief the intellect cannot be purified, and so be united to God through the pure prayer that transports it beyond all conceptual thought, and sets it free from all form and figure.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 119,
+      "printed_end": 119,
+      "pdf": 686,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "All bodily ascesis aims at purifying the intellect, but without inward grief there is no purification and no union with God in pure prayer.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "asceticism",
+    "prayer"
+  ],
+  "subthemes": [
+    "compunction",
+    "pure-prayer"
+  ],
+  "day_themes": [
+    "inward-grief",
+    "purpose-of-ascesis",
+    "vigil"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on repentance, asceticism, prayer: a teaching to take into the day.",
+      "reviewer_why": "Purpose of bodily ascesis; need for grief."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Inward grief is the axis of the first stages of contemplation in Book I.",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Places inward grief above all bodily disciplines.",
+      "reviewer_why": "Clear."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Context consistent."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

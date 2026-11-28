@@ -1,0 +1,129 @@
+{
+  "id": "prayer-07",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "A whole life become prayer",
+  "theme": "prayer",
+  "day_theme": "unceasing-prayer",
+  "sayings": [
+    {
+      "id": "cassian-conf-10-07",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0023",
+      "role": "deepening"
+    },
+    {
+      "id": "peter-treasury-p0173",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Cassian (died about 435) visited the monks of Egypt with his friend Germanus and later wrote down their Conferences in Gaul; in the tenth, Abba Isaac of Scetis teaches the way to unceasing prayer. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, opens his book Orthodox Prayer Life with a chapter on what prayer is. St Peter of Damaskos, a Byzantine monk of the twelfth century, wrote A Treasury of Divine Knowledge, found in the third volume of the Philokalia; this passage comes from his discussion of God's gifts to every person.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-10-07": "The goal of perfection is a mind purified from carnal desire and lifted daily to God, until the whole of life becomes one continuous prayer.",
+      "matthew-prayer-p0023": "Prayer is our bond with God, in which we discover His image in us; to lose prayer is to lose the glory of that image.",
+      "peter-treasury-p0173": "To glorify God in everything we see and do, in the light, the sky, the sea and our clothing, is to pray without ceasing."
+    },
+    "paragraphs": [
+      "Abba Isaac names the goal plainly: a mind cleansed of carnal desires, lifted day by day towards spiritual things, until the whole life and every thought of the heart become one continuous prayer. Fr Matthew shows why so much is at stake. Prayer, he writes, is the bond that links us to God, and in it we discover our own divine image, stamped with the likeness of the Holy Trinity. Without prayer that image loses its glory. Unceasing prayer, then, is not an extra devotion for a few; it is the life for which we were made. St Peter of Damaskos shows how an ordinary day can be turned towards that goal. When we see the light, we remember who gave it; when we look at the sky, the earth and the sea, we marvel and glorify their Creator; when we dress, we thank the One who provides. If everything we do becomes an occasion for glorifying God, he says, we are praying without ceasing.",
+      "The Psalmist sings this resolve: [[s1]]. St Paul's command [[s2]] is the very word St Peter is explaining in this passage, and he does not read it as an impossible ideal but as an invitation to let every moment be turned towards God. Abba Isaac's continuous prayer and St Peter's daily thanksgiving are not two paths. The first is the end; the second is a way of beginning, one gift at a time, in the light of morning, in a meal, in the clothes we put on."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 33:1",
+        "tr": "brenton",
+        "quote": "I will bless the Lord at all times: his praise shall be continually in my mouth"
+      },
+      {
+        "id": "s2",
+        "ref": "1 Thess 5:17",
+        "tr": "kjv",
+        "quote": "Pray without ceasing"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which three ordinary things you will see or use today can become reminders to give glory to God?",
+  "coherence": {
+    "agreement": "The goal is a life that becomes one continuous prayer, because prayer is the bond in which we find again God's image in us; it is practised by turning all we see and do into an occasion to glorify God.",
+    "roles": {
+      "core": "Abba Isaac in Cassian gives the core: the end of perfection is that the whole life and every thought of the heart become one continuous prayer.",
+      "deepening": "Fr Matthew shows why it matters: prayer is the bond with God in which we discover our divine image; losing prayer we lose that likeness.",
+      "application": "St Peter of Damaskos gives the practice: glorify God for the light, the sky and your clothing, and you will pray without ceasing."
+    },
+    "no_distortion": "'Image' in Matthew is the image of God restored in communion; Peter's creation is God's gift, received with praise.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about unceasing prayer.",
+        "agreement": "They agree without strain.",
+        "progression": "Goal, its meaning, its daily practice.",
+        "voices": "Desert, modern Coptic and Byzantine voices.",
+        "fit": "Peter is longer and more concrete."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Cassian and Peter speak of unceasing prayer directly; Matthew speaks of prayer as our bond to God, which is the reason for it rather than the theme itself.",
+        "agreement": "No tension: the whole of life as prayer, prayer as the divine image, glorifying God in all things.",
+        "progression": "Goal, why it matters, a concrete daily practice; the deepening is broader than the theme.",
+        "voices": "Desert (Cassian's Isaac), modern Coptic and Byzantine: three eras.",
+        "fit": "Similar length and tone."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Acceptable; the deepening is general but supports the theme. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Abba Isaac (Conf. 10.7), Matthew (prayer as the bond and the image; context: 'we were created for prayer') and Peter of Damaskos, who is expressly expounding 1 Thess 5:17 in this passage, agree. Ps 33:1 (34:1 KJV) checked. Unseen Warfare/Arena rules not engaged.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

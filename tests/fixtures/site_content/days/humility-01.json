@@ -1,0 +1,110 @@
+{
+ "id": "humility-01",
+ "status": "published",
+ "kind": "ordinary",
+ "title": "Not Judging Your Brother",
+ "theme": "humility",
+ "day_theme": "not-judging",
+ "sayings": [
+  {
+   "id": "fx-desert-alpha-001",
+   "role": "core"
+  },
+  {
+   "id": "fx-hom-001-01",
+   "role": "deepening"
+  },
+  {
+   "id": "fx-ladder-01-01",
+   "role": "application"
+  }
+ ],
+ "feast_for": null,
+ "holy_week_position": null,
+ "seasons": [],
+ "context_note": "Fixture context note. Fixture context note. Fixture context note. Fixture context note. Fixture context note. Fixture context note. Fixture context note. Fixture context note. ",
+ "meditation": {
+  "meanings": {
+   "fx-desert-alpha-001": "Fixture meaning.",
+   "fx-hom-001-01": "Fixture meaning.",
+   "fx-ladder-01-01": "Fixture meaning."
+  },
+  "paragraphs": [
+   "Fixture meditation, first paragraph, written for the build tests. It draws a line through the three synthetic voices and names each of them, as the real meditation will do. The Psalm is quoted from the Brenton Septuagint: [[s1]]. Fixture meditation, first paragraph, written for the build tests. It draws a line through the three synthetic voices and names each of them, as the real meditation will do. The Psalm is quoted from the Brenton Septuagint: [[s1]]. ",
+   "Second fixture paragraph. It makes one connection to the Gospel, quoted from the King James Version: [[s2]]. It closes the meditation and leads to the question below. Second fixture paragraph. It makes one connection to the Gospel, quoted from the King James Version: [[s2]]. It closes the meditation and leads to the question below. "
+  ],
+  "scripture": [
+   {
+    "id": "s1",
+    "ref": "Ps 50:17",
+    "tr": "brenton",
+    "quote": "a broken and humbled heart God will not despise",
+    "allusion_keywords": null
+   },
+   {
+    "id": "s2",
+    "ref": "Mt 5:8",
+    "tr": "kjv",
+    "quote": "Blessed are the pure in heart: for they shall see God",
+    "allusion_keywords": null
+   }
+  ],
+  "fathers": []
+ },
+ "question": "Fixture question: where today can you practise this in one small, concrete act?",
+ "coherence": {
+  "agreement": "The three synthetic voices agree on a fixture teaching.",
+  "roles": {
+   "core": "c",
+   "deepening": "d",
+   "application": "a"
+  },
+  "no_distortion": "No shared term changes meaning in the fixture.",
+  "curator": {
+   "same_teaching": 5,
+   "agreement": 5,
+   "progression": 5,
+   "voices": 5,
+   "fit": 5,
+   "why": {
+    "same_teaching": "a synthetic reason for the fixture",
+    "agreement": "a synthetic reason for the fixture",
+    "progression": "a synthetic reason for the fixture",
+    "voices": "a synthetic reason for the fixture",
+    "fit": "a synthetic reason for the fixture"
+   }
+  },
+  "reviewer": {
+   "same_teaching": 5,
+   "agreement": 5,
+   "progression": 5,
+   "voices": 5,
+   "fit": 5,
+   "why": {
+    "same_teaching": "a synthetic reason for the fixture",
+    "agreement": "a synthetic reason for the fixture",
+    "progression": "a synthetic reason for the fixture",
+    "voices": "a synthetic reason for the fixture",
+    "fit": "a synthetic reason for the fixture"
+   }
+  }
+ },
+ "review": {
+  "selection": {
+   "curator": "accept",
+   "reviewer": "accept",
+   "reason": "fixture",
+   "date": "2026-11-28"
+  },
+  "theology": {
+   "verdict": "accept",
+   "notes": "fixture",
+   "date": "2026-11-28"
+  },
+  "priest": "awaiting"
+ },
+ "audio": {
+  "intro": null,
+  "notes": null
+ }
+}

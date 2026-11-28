@@ -1,0 +1,101 @@
+{
+  "id": "isaiah-disc-24-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 24,
+    "paragraph": null,
+    "abba": null,
+    "label": "Discourse 24"
+  },
+  "excerpt": {
+    "text": "Tranquillity lacks nothing because it dwells in God and God in it. It no longer knows enmity, nor fall, nor unbelief, nor the effort to guard oneself, nor fear of the passions, nor any desire, nor pain caused through enmity. Its glories are great and innumerable. As long as a person has fear of some passion, he is far from tranquillity. As long as a person has a heartfelt accusation against another, he is a stranger to tranquillity.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 181,
+      "printed_end": 181,
+      "pdf": 183,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "True tranquillity dwells in God and lacks nothing; whoever still fears a passion or holds a grievance against another is far from it.",
+  "senses": {
+    "fear": "fear-passion",
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "tranquillity",
+    "dispassion"
+  ],
+  "day_themes": [
+    "hesychia",
+    "dispassion",
+    "inner-peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names its subject in the first word.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Description of tranquillity and its two tests.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Holds out the goal and tests the reader's heart.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The core of Discourse 24 'On Tranquillity'.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Anaphora of 'As long as...'.",
+      "reviewer_why": "Strong but somewhat abstract list."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The discourse's opening list of stages is left out without changing this description.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

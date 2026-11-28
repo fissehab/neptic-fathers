@@ -1,0 +1,131 @@
+{
+  "id": "repentance-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Repentance as daily bread",
+  "theme": "repentance",
+  "day_theme": "daily-new-beginning",
+  "sayings": [
+    {
+      "id": "isaac-hom-046-02",
+      "role": "core"
+    },
+    {
+      "id": "mark-repentance-12",
+      "role": "deepening"
+    },
+    {
+      "id": "theognostos-practice-048",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, writes in his Ascetical Homilies of repentance as a second grace. St Mark the Monk, an ascetic teacher of the fifth century, wrote a short treatise On Repentance, translated in Counsels on the Spiritual Life. St Theognostos, a Byzantine monk and priest perhaps of the fourteenth century, wrote On the Practice of the Virtues, Contemplation and the Priesthood, found in the second volume of the Philokalia. Compunction is the heart's being pierced with sorrow for sin and longing for God.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-046-02": "Repentance is a second regeneration and grace upon grace, giving as a gift what baptism gave as a pledge, and it is the door of mercy for those who seek it.",
+      "mark-repentance-12": "No struggle of repentance earns the kingdom as a payment; rather, repentance belongs to our life by nature, like eating, drinking, speaking and hearing.",
+      "theognostos-practice-048": "When we fall from a better state, we should not panic but return quickly through remorse, self-reproach and tears of a contrite spirit."
+    },
+    "paragraphs": [
+      "St Isaac speaks of repentance as grace upon grace. It is a second regeneration by God: what we received as a pledge in baptism, we receive as a gift through repentance. It is the door of mercy, opened to all who seek it. St Mark the Monk guards this gift from being misunderstood. Even if we struggle in repentance to the point of death, he says, we have not thereby paid what we owe, for such struggle does not purchase the kingdom of heaven. Repentance is not a fee but a way of living: as we eat and drink and speak and hear, so by nature we ought to repent. It belongs to every day. Mark does not belittle the struggle; he removes from it any thought of bargaining with God. St Theognostos shows what this means in the moment after a fall. Do not become panic-stricken. Through remorse, grief and honest self-reproach, and above all through tears shed in a contrite spirit, correct yourself and return quickly to where you were. Isaac's open door, Mark's daily bread and Theognostos' quick return describe one life lived close to God's mercy.",
+      "The wisdom of the Old Testament knows this rhythm of falling and rising: [[s1]]. The Lord began His preaching with the same call that Isaac and Mark hear as the shape of every day: [[s2]]. Repentance is not the exception in the Christian life but its ordinary breath. The righteous man of Proverbs is not one who never falls, but one who keeps rising, as Theognostos urges."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Prov 24:16",
+        "tr": "brenton",
+        "quote": "For a righteous man will fall seven times, and rise again"
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 4:17",
+        "tr": "kjv",
+        "quote": "Repent: for the kingdom of heaven is at hand"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "The next time you fall today, can you turn back to God at once, without panic and without delaying until evening?",
+  "coherence": {
+    "agreement": "Repentance is a second regeneration and the door of mercy; it is not a debt paid off once but as natural as eating, so after a fall we do not panic but return quickly with remorse and tears.",
+    "roles": {
+      "core": "St Isaac gives the core: repentance is grace upon grace, a second regeneration, the door of mercy opened to those who seek it.",
+      "deepening": "St Mark deepens it: repentance does not earn the kingdom; we ought to repent by nature, as we eat and speak.",
+      "application": "St Theognostos applies it: when you fall, do not be panic-stricken, but through remorse, self-reproach and tears return quickly."
+    },
+    "no_distortion": "'Tears' in Theognostos are compunction (tears-compunction).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about repentance as continual return.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Gift, constancy, practice after a fall.",
+        "voices": "Syriac, desert and Byzantine voices.",
+        "fit": "Short sayings of similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: repentance as renewed grace and continual return.",
+        "agreement": "No tension; Mark's 'not a debt' fits Isaac's 'gift'.",
+        "progression": "Repentance as second grace, as natural as breathing, return quickly after a fall.",
+        "voices": "Isaac, Mark the Monk, Theognostos.",
+        "fit": "Lengths 48/50/37 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one factual fix. Isaac Hom. 46 (second grace), Mark On Repentance 12 (struggle does not purchase the kingdom; no juridical framing) and Theognostos 48 agree. Fixed in place: context note dated Theognostos 'probably of the thirteenth century'; the Philokalia note (vol. 2) says '(? 14th century)', 'perhaps he lived in the fourteenth', so now 'perhaps of the fourteenth century'. Prov 24:16 and Mt 4:17 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted with fixes in our words, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

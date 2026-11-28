@@ -1,0 +1,95 @@
+{
+  "id": "theodoros-century-060",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 60,
+    "paragraph": null,
+    "abba": null,
+    "label": "A Century of Spiritual Texts, 60"
+  },
+  "excerpt": {
+    "text": "Especially important is pure prayer - prayer which is unceasing and uninterrupted. Such prayer is a safe fortress, a sheltered harbor, a protector of virtues, a destroyer of passions. It brings vigor to the soul, purifies the intellect, gives rest to those who suffer, consoles those who mourn.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 25,
+      "printed_end": 25,
+      "pdf": 259,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Unceasing pure prayer is a fortress and harbour, guarding virtue and consoling the suffering.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "praise-of-prayer"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "pure-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Especially important' follows a list of ascetic practices; stands as praise of prayer.",
+      "reviewer_why": "'Especially' links lightly to the ascetic list before it"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "A complete litany.",
+      "reviewer_why": "Complete praise of prayer"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Inspires love of prayer.",
+      "reviewer_why": "Prayer"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Prayer as 'queen of the virtues' crowns this text.",
+      "reviewer_why": "Theodoros' theme"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Fortress and harbour.",
+      "reviewer_why": "Fortress, harbour"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Middle of text 60, contiguous.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

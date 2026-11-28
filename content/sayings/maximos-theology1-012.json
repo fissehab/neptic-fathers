@@ -1,0 +1,96 @@
+{
+  "id": "maximos-theology1-012",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-theology",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "Two Hundred Texts on Theology and the Incarnate Dispensation of the Son of God, 1.12"
+  },
+  "excerpt": {
+    "text": "God, it is said, is the Sun of righteousness (cf. Mal. 4:2), and the rays of His supernal goodness shine down on all men alike. The soul is wax if it cleaves to God, but clay if it cleaves to matter. Which it does depends upon its own will and purpose. Clay hardens in the sun, while wax grows soft.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 116,
+      "printed_end": 116,
+      "pdf": 347,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The same divine light softens the soul that cleaves to God and hardens the soul that cleaves to matter; the choice is ours.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "wax-and-clay"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "pure-in-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'it is said' only marks the Scripture title; self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Image and principle.",
+      "reviewer_why": "Image complete; its expansion follows"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Places responsibility on our will.",
+      "reviewer_why": "Free choice towards God"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Free will and grace is a key Maximian theme.",
+      "reviewer_why": "Maximos on free choice"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Wax and clay in the sun.",
+      "reviewer_why": "Wax and clay in the sun"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Text 1.12 before its Pharaoh example.",
+      "reviewer_why": "Continuation confirms it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

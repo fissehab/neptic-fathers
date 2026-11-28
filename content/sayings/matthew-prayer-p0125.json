@@ -1,0 +1,99 @@
+{
+  "id": "matthew-prayer-p0125",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 4: The Freeing of the Soul"
+  },
+  "excerpt": {
+    "text": "If we tie a bird with a string he will not be able to fly. If he tries to fly while he is tied, his wing will certainly be broken and his body will be bruised. If we afterwards untie him, he will not be able to fly. How great the number of souls that could fly toward God were they not fastened to the things of this world!",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 125,
+      "printed_end": 125,
+      "pdf": 123,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "One attachment to the world is enough to keep the soul from rising to God, as a string holds a bird and can break its wing.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "prayer"
+  ],
+  "subthemes": [
+    "renunciation",
+    "freedom-from-cares"
+  ],
+  "day_themes": [
+    "renunciation",
+    "freedom-from-cares"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A self-contained parable with its own application.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and application in one span.",
+      "reviewer_why": "Complete image and point"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Moves the reader to cut what holds him back.",
+      "reviewer_why": "Calls to detachment"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The chapter's theme of freeing the soul for prayer.",
+      "reviewer_why": "Freeing of the soul"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The tied bird is a vivid, memorable image.",
+      "reviewer_why": "Tied bird is vivid"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Stops before the next sentence on ascending to God; the image and its point are complete.",
+      "reviewer_why": "Following text develops it. OCR checked (pdf 123)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Memorable parable of the tied bird for freedom from attachments; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

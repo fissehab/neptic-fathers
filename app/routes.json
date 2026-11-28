@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "base": "/neptic-fathers/",
+  "notes": "The single route list (DESIGN §2.1). The build writes one real index.html per enumerable route; the router in js/ui/router.js matches location.pathname against these patterns. Every path ends in '/'. 'enumerate' names the content collection whose IDs fill ':id' or ':book' (days and main sayings that are published, themes, saints, works, paths, and the Scripture books cited in meditations, by slug). 'prerender' marks pages whose content and OG tags the build pre-renders. 'tab' is the tab highlighted; null means the page opens from the gear button.",
+  "routes": [
+    { "name": "today", "path": "/", "view": "today", "tab": "today", "title": "Today" },
+    { "name": "today-alias", "path": "/today/", "view": "today", "tab": "today", "title": "Today", "noindex": true, "shareable": false },
+    { "name": "day", "path": "/d/:id/", "view": "day", "tab": "today", "enumerate": "days", "prerender": "day", "og": true },
+    { "name": "saying", "path": "/s/:id/", "view": "saying", "tab": "today", "enumerate": "sayings", "prerender": "saying", "og": true },
+
+    { "name": "explore", "path": "/explore/", "view": "explore", "tab": "explore", "title": "Explore" },
+    { "name": "theme", "path": "/theme/:id/", "view": "theme", "tab": "explore", "enumerate": "themes" },
+    { "name": "saint", "path": "/saint/:id/", "view": "saint", "tab": "explore", "enumerate": "saints" },
+    { "name": "work", "path": "/work/:id/", "view": "work", "tab": "explore", "enumerate": "works" },
+    { "name": "scripture", "path": "/scripture/:book/", "view": "scripture", "tab": "explore", "enumerate": "scripture_books" },
+    { "name": "path", "path": "/path/:id/", "view": "path", "tab": "explore", "enumerate": "paths" },
+
+    { "name": "ask", "path": "/ask/", "view": "ask", "tab": "ask", "title": "Ask the Fathers", "query": ["q"] },
+    { "name": "prayer", "path": "/prayer/", "view": "prayer", "tab": "prayer", "title": "The Jesus Prayer" },
+    { "name": "notebook", "path": "/notebook/", "view": "notebook", "tab": "notebook", "title": "Notebook" },
+
+    { "name": "favorites", "path": "/favorites/", "view": "favorites", "tab": "notebook", "title": "Favorites" },
+    { "name": "journal", "path": "/journal/", "view": "journal", "tab": "notebook", "title": "Journal" },
+    { "name": "history", "path": "/history/", "view": "history", "tab": "notebook", "title": "History" },
+    { "name": "glossary", "path": "/glossary/", "view": "glossary", "tab": "explore", "title": "Glossary" },
+    { "name": "lives", "path": "/lives/", "view": "lives", "tab": "explore", "title": "Lives of the Fathers" },
+    { "name": "paths", "path": "/paths/", "view": "paths", "tab": "explore", "title": "Reading paths" },
+    { "name": "search", "path": "/search/", "view": "search", "tab": "explore", "title": "Search", "query": ["q"] },
+    { "name": "settings", "path": "/settings/", "view": "settings", "tab": null, "title": "Settings" },
+    { "name": "about", "path": "/about/", "view": "about", "tab": null, "title": "About" },
+    { "name": "credits", "path": "/credits/", "view": "credits", "tab": null, "title": "Credits" }
+  ],
+  "fallback": { "file": "404.html", "view": "notfound", "title": "This page isn't here" },
+  "shortcuts": [
+    { "name": "Today", "url": "./today/" },
+    { "name": "Prayer", "url": "./prayer/" },
+    { "name": "Journal", "url": "./journal/" }
+  ]
+}

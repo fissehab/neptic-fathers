@@ -1,0 +1,96 @@
+{
+  "id": "climacus-ladder-25-56",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": 56,
+    "abba": null,
+    "label": "Step 25, 56"
+  },
+  "excerpt": {
+    "text": "He who asks God for less than his desert will certainly receive more than he deserves. This is demonstrated by the publican who asked for forgiveness but received justification. And the robber only asked to be remembered in His Kingdom, but he inherited all Paradise.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 88,
+      "printed_end": 88,
+      "pdf": 88,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever humbly asks less than he deserves receives more, like the publican and the thief.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "prayer"
+  ],
+  "subthemes": [
+    "humility-before-god"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Generic subject; the Gospel examples are named.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Principle and two proofs.",
+      "reviewer_why": "Claim with two Gospel proofs"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Encourages humble prayer.",
+      "reviewer_why": "Humble petition"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Step 25 on humility.",
+      "reviewer_why": "Step 25 on humility"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Publican and robber are vivid.",
+      "reviewer_why": "Publican and thief"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole paragraph.",
+      "reviewer_why": "Separate saying"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

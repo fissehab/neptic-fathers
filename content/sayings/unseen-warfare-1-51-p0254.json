@@ -1,0 +1,96 @@
+{
+  "id": "unseen-warfare-1-51-p0254",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 51,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 51"
+  },
+  "excerpt": {
+    "text": "The chief position is given to the Jesus prayer for it joins the soul to our Lord Jesus Christ, and the Lord Jesus is the only door to being in union with God, which is the goal of prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 254,
+      "printed_end": 254,
+      "pdf": 254,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "The Jesus Prayer holds first place because it joins the soul to Christ, the only door to union with God.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "jesus-prayer",
+    "union-with-god"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "union-with-god"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Names the Jesus Prayer explicitly.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "One complete reason, briefly given.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Grounds the practice of the Jesus Prayer.",
+      "reviewer_why": "Jesus Prayer."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The chapter's main claim about the Jesus Prayer.",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The 'only door' image.",
+      "reviewer_why": "'Only door'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to the chapter.",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Part 1 ch. 51. Orthodox check: the primacy of the Jesus Prayer as union with Christ is Orthodox hesychast teaching; no Catholic content.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

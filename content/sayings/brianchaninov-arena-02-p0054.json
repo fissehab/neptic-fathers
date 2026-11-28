@@ -1,0 +1,101 @@
+{
+  "id": "brianchaninov-arena-02-p0054",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 2"
+  },
+  "excerpt": {
+    "text": "Let us take all care, brothers, to become doers of the commandments of the Gospel. When death will come is unknown. We may be suddenly called to judgment when we are least expecting it. Blessed are those who have prepared themselves for their passage to eternity by a life in accordance with the Gospel!",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 54,
+      "printed_end": 54,
+      "pdf": 54,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Since death may come unexpectedly, we must live by the Gospel commandments now and so be ready for judgment.",
+  "senses": {
+    "judging": "judging-last-judgment"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "remembrance-of-death",
+    "judgment",
+    "gospel-commandments"
+  ],
+  "day_themes": [
+    "remembrance-of-death",
+    "judgment",
+    "gospel-commandments"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear address and subject",
+      "reviewer_why": "Self-contained exhortation."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel plus reason plus beatitude",
+      "reviewer_why": "Exhortation, its reason (death unknown) and a beatitude."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Daily readiness for death",
+      "reviewer_why": "A call to live by the Gospel now."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The Gospel as the law of judgment is ch. 2's thesis",
+      "reviewer_why": "Life by the Gospel commandments is the Arena's thesis."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Ends on a ringing beatitude",
+      "reviewer_why": "The closing beatitude is memorable."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opening of the chapter's closing exhortation",
+      "reviewer_why": "It follows his point that we are judged by the Gospel, and states it faithfully."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 2, his own words. A complete exhortation to keep the Gospel in view of death and judgment.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

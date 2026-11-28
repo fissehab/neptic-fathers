@@ -1,0 +1,100 @@
+{
+  "id": "zosimas-refl-02",
+  "status": "published",
+  "use": "main",
+  "saint": "zosimas",
+  "speaker": null,
+  "work": "zosimas-reflections",
+  "translation": "chryssavgis-2003",
+  "ref": {
+    "kind": "reflection",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": 1,
+    "abba": null,
+    "label": "Reflection 2"
+  },
+  "excerpt": {
+    "text": "There are different levels in people's desires. One person may desire something fervently, and that desire will be capable of leading that person to God at one moment; whereas another person will not reach that point in fifty years on account of a lukewarm desire.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 124,
+      "printed_end": 124,
+      "pdf": 164,
+      "scheme": "printed"
+    }
+  },
+  "source_note": "Abba Zosimas, Reflections 2 (section II, paragraph a), tr. J. Chryssavgis",
+  "teaching": "Fervent desire for God can bring a person to him in a moment, while lukewarm desire fails to arrive in fifty years.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "asceticism"
+  ],
+  "subthemes": [
+    "fervour",
+    "desire-for-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete in itself; opens with its thesis.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Thesis and contrasting example.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Rouses zeal; warns against lukewarmness.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Desire (prothymia) attracting grace is Zosimas' recurring theme (Reflections 7, 9, 10).",
+      "reviewer_why": "Fervour of desire; set off as his quoted word."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'A moment' versus 'fifty years' is striking.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Quoted whole; the following paragraph begins a new thought.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

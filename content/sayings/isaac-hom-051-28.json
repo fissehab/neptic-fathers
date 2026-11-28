@@ -1,0 +1,99 @@
+{
+  "id": "isaac-hom-051-28",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 28,
+    "abba": null,
+    "label": "Homily 51, ¶28"
+  },
+  "excerpt": {
+    "text": "Do not hate the sinner. We are, indeed, all laden with guilt. If for the sake of God you are moved to oppose him, weep over him. Why do you hate him? Hate his sins and pray for him, that you may imitate Christ Who was not wroth with sinners, but interceded for them.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 250,
+      "printed_end": 250,
+      "pdf": 354,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Hate the sin but not the sinner; weep and pray for him as Christ interceded for sinners.",
+  "senses": {
+    "hatred": "hatred-of-neighbour",
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-enemies",
+    "not-judging"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Command, reason and example.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Directly practicable.",
+      "reviewer_why": "Love the sinner"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One of Isaac's best-known teachings.",
+      "reviewer_why": "Homily 51 (OCR, image pdf 354 checked)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'Do not hate the sinner' is quotable.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stops before further rhetorical questions.",
+      "reviewer_why": "Next sentences (Christ wept over Jerusalem) confirm"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 354 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

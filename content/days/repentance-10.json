@@ -1,0 +1,131 @@
+{
+  "id": "repentance-10",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The one sacrifice God accepts",
+  "theme": "repentance",
+  "day_theme": "repentance-as-sacrifice",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-50-p0378",
+      "role": "core"
+    },
+    {
+      "id": "thalassios-love2-075",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0398",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Ignatius Brianchaninov (1807–1867), a Russian bishop and ascetic writer, gave guidance to monks in The Arena; this passage comes from his long chapter on repentance. St Thalassios the Libyan, a seventh-century abbot in Libya and a friend of St Maximos the Confessor, wrote short chapters On Love, Self-control and Life in Accordance with the Intellect, found in the second volume of the Philokalia. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his chapter on the saints. Providence is God's wise care for each person.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-50-p0378": "From fallen man God accepts only one sacrifice, repentance; all other offerings, even the strictest asceticism, need first to be purified by it.",
+      "thalassios-love2-075": "If we will not repent by freely choosing hardship, unsought sufferings will be sent to us by providence.",
+      "silouan-p0398": "The saints were people like us, many of whom began in grievous sin, and everyone who reaches the Kingdom does so through repentance, which the Lord gave us by His sufferings."
+    },
+    "paragraphs": [
+      "St Ignatius Brianchaninov puts repentance at the centre of all offering. From the fallen human spirit God accepts only one sacrifice. Other sacrifices, even the strictest asceticism, are defiled by sin and must first be purified by repentance. This is the one offering of fallen man that God never refuses. Fasting, vigils and labours are not rejected; they become acceptable when a repentant heart offers them. St Thalassios shows that repentance involves a willing acceptance of hardship. If you are not willing to repent by freely choosing to suffer, he says, unsought sufferings will be sent to you by providence. Such trials are not vengeance; they are God's care, calling back those who would not turn on their own. St Silouan turns from warning to encouragement. The saints were people just like us. Many of them began with grievous sins, but through repentance they reached the Kingdom of Heaven. And everyone who reaches the Kingdom does so through repentance, which the merciful Lord granted us by His own sufferings. The door through which the saints entered is open to us.",
+      "St Ignatius has in mind the great penitential Psalm: [[s1]]. The Epistle to the Hebrews speaks of the hardship Thalassios describes: [[s2]]. The chastening of Hebrews and the unsought sufferings of Thalassios are the same providence at work. The broken heart offered freely, and the trials received with patience, both become the way into the Kingdom the saints have reached. Silouan's saints, many of whom began in grievous sin, offered that sacrifice, and it was not despised."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 50:17",
+        "tr": "brenton",
+        "quote": "Sacrifice to God is a broken spirit: a broken and humbled heart God will not despise"
+      },
+      {
+        "id": "s2",
+        "ref": "Heb 12:11",
+        "tr": "kjv",
+        "quote": "nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which of your religious efforts most needs to be offered to God with a humbled heart rather than with quiet satisfaction in yourself?",
+  "coherence": {
+    "agreement": "Repentance is the one sacrifice God accepts from fallen man; if we will not repent by freely chosen hardship, providence sends hardship unsought, and the saints themselves, many beginning in grievous sin, reached the Kingdom by repentance.",
+    "roles": {
+      "core": "St Ignatius gives the core: from the fallen spirit God accepts only one sacrifice, repentance; even the strictest asceticism needs purifying by it.",
+      "deepening": "St Thalassios deepens it: if you are not willing to repent through freely chosen suffering, unsought sufferings will be imposed by providence.",
+      "application": "St Silouan applies it: the saints were people like us; many began in grievous sin, and through repentance, granted by Christ's sufferings, attained the Kingdom."
+    },
+    "no_distortion": "'Suffering' in Thalassios is providential correction, not punishment for its own sake.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about repentance as the offering God accepts.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Doctrine, its necessity, encouragement.",
+        "voices": "Russian, Byzantine and modern Athonite voices.",
+        "fit": "Thalassios' line is very short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Repentance as the one sacrifice and freely chosen suffering; Silouan shows its fruit in the saints.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Doctrine, free choice of suffering, encouragement from the saints (more hope than method).",
+        "voices": "Brianchaninov, Thalassios, Silouan.",
+        "fit": "Thalassios is 20 words; acceptable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Brianchaninov ch. 50 (context continues with Ps 50:18-19, so Ps 50:17 is his own), Thalassios 2.75 (providential, not vindictive, suffering) and Silouan ('On the Saints') agree. Ps 50:17 (51:17 KJV) and Heb 12:11 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

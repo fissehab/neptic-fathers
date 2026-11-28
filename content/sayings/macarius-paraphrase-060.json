@@ -1,0 +1,97 @@
+{
+  "id": "macarius-paraphrase-060",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 60,
+    "paragraph": null,
+    "abba": null,
+    "label": "Attributed to St Makarios of Egypt, Paraphrase of the Homilies by St Symeon Metaphrastis, 60"
+  },
+  "excerpt": {
+    "text": "In afflictions and sufferings, endurance and faith, are concealed the promised glory and the recovery of celestial blessings. Even the grain of corn sown in the earth, or the graft on a tree, has to go through a kind of putrefaction and, so to say, humiliation before it clothes itself in its full glory and produces a rich crop.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 311,
+      "printed_end": 311,
+      "pdf": 843,
+      "scheme": "printed"
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "Glory is hidden in afflictions endured with faith, as a seed must rot before it bears a rich crop.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "patience-in-trials",
+    "glory-through-suffering"
+  ],
+  "day_themes": [
+    "patience-in-trials",
+    "use-of-temptations"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole first part of 60."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete teaching and image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on passions and virtues: a teaching to take into the day.",
+      "reviewer_why": "Hope in affliction."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Endurance of affliction as the way to glory is central to the paraphrase.",
+      "reviewer_why": "Glory through suffering is a central Makarian theme."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Seed and graft that must go through humiliation.",
+      "reviewer_why": "Grain rotting before harvest."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Following lines confirm with Acts 14:22."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,98 @@
+{
+  "id": "matthew-prayer-p0207",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 11,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 11: Pray at All Times"
+  },
+  "excerpt": {
+    "text": "Do you have faith in God? If you do, lay it down then as a basis for all your behavior. With it face everything that comes your way in this life— be it joy or grief. Do not allow your faith to change every day according to the vicissitudes of this life. Do not let success increase your faith in God; neither let failure, loss, or illness weaken or undermine it.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 207,
+      "printed_end": 207,
+      "pdf": 205,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Make faith in God the fixed ground of all conduct, unchanged by success or by failure, loss and illness.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "steadfast-faith",
+    "constant-prayer"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "faith-in-battle",
+    "faith"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with a direct question to the reader; self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One complete principle with its practical consequences.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Concrete counsel for steadiness in joy and grief.",
+      "reviewer_why": "Steadfast faith"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "First of his main principles for a life of constant prayer, ch. 11.",
+      "reviewer_why": "Principles of constant prayer"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Clear practical rule; the success/failure balance sticks.",
+      "reviewer_why": "Paradox: do not let success increase faith"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole of the principle; nothing cut.",
+      "reviewer_why": "Faithful. OCR checked (pdf 205)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "First 'main principle' of constant prayer in ch. 11 (opened by the narrowed rule); 0% quotation; page image PDF 205 checked (the text layer's '— ' matches the printed em dash).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "nikitas-nature-024",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-nature",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 2,
+    "number": 24,
+    "paragraph": null,
+    "abba": null,
+    "label": "Nikitas Stithatos, On the Inner Nature of Things and on the Purification of the Intellect: One Hundred Texts 24"
+  },
+  "excerpt": {
+    "text": "Humility is not achieved by means of a scraggy neck, squalid hair, or filthy, ragged and unkempt clothing, to which the generality of men ascribe the sum total of this virtue. It comes from a contrite heart and a spirit of self-abasement.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 114,
+      "printed_end": 114,
+      "pdf": 951,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility is not in shabby looks or dress but in a contrite heart and a spirit of self-abasement.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-of-heart",
+    "outward-show"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "humility-before-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole first part of 24."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete teaching."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on humility: a teaching to take into the day.",
+      "reviewer_why": "Directly practical about true humility."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens his series on humility (II, 24-35).",
+      "reviewer_why": "Inner humility is central to Nikitas."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Scraggy neck and squalid hair.",
+      "reviewer_why": "'Scraggy neck, squalid hair.'"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Ps 51 follows as support."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": "mark-works-185",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark_counsels",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 185,
+    "paragraph": null,
+    "abba": null,
+    "label": "Concerning Those Who Imagine That They Are Justified by Works 185"
+  },
+  "excerpt": {
+    "text": "When some trial or temptation comes upon you, do not ask why or through whom it has come, but rather how you can patiently endure it with thanksgiving and an attitude of forgiveness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 135,
+      "printed_end": 135,
+      "pdf": 137,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "In trials, ask not why or through whom they came but how to bear them with thanksgiving and forgiveness.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "trials",
+    "thanksgiving",
+    "patience"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "patience",
+    "thanksgiving"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct counsel, needs no context.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names the wrong question and the right one.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Immediately usable counsel for any trial of the day.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Patient, thankful endurance of afflictions is Mark's constant refrain in this work.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear reversal of 'why' into 'how'.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Quoted whole.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

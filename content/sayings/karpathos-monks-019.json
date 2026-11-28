@@ -1,0 +1,95 @@
+{
+  "id": "karpathos-monks-019",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-monks",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "For the Encouragement of the Monks in India who had Written to Him: One Hundred Texts, 19"
+  },
+  "excerpt": {
+    "text": "The demons try to undermine your inward resolution by buffeting your souls with an untold variety of temptations. Yet out of these many tribulations a garland is woven for you; Christ's power 'comes to its fullness in us in our weakness' (2 Cor. 12:9). It is usually when our situation is most gloomy that the grace of the Spirit flowers within us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 302,
+      "printed_end": 302,
+      "pdf": 209,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Temptations weave a crown, and grace flowers most when things look darkest.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "grace-in-darkness"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Trial, crown and grace.",
+      "reviewer_why": "Whole text but the closing verse"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Encouraging in hard times.",
+      "reviewer_why": "Grace in trials"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "His recurring theme of grace in trials.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A garland woven from tribulations.",
+      "reviewer_why": "Garland woven from tribulations"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Text 19 save its final Scripture.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

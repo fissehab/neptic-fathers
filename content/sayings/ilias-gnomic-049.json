@@ -1,0 +1,98 @@
+{
+  "id": "ilias-gnomic-049",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 49,
+    "paragraph": null,
+    "abba": null,
+    "label": "Ilias the Presbyter, A Gnomic Anthology I-II, 49"
+  },
+  "excerpt": {
+    "text": "In addition to voluntary suffering, you must also accept that which comes against your will - I mean slander, material losses and sickness. For if you do not accept these but rebel against them, you are like someone who wants to eat his bread only with honey, never with salt. Such a man does not always have pleasure as his companion, but always has nausea as his neighbor.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 39,
+      "printed_end": 39,
+      "pdf": 623,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Suffering that comes unchosen (slander, loss, sickness) must be accepted along with chosen ascesis, or we want bread with honey but never salt.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "patience-in-trials",
+    "involuntary-suffering"
+  ],
+  "day_themes": [
+    "patience-in-trials",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole saying 49."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete counsel with illustration."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on asceticism, passions and virtues: a teaching to take into the day.",
+      "reviewer_why": "Accepting slander, loss and sickness: practical."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Voluntary and involuntary suffering is a theme of Part I (cf. 9-10); not the anthology's centre.",
+      "reviewer_why": "Involuntary suffering recurs in Ilias's anthology."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Homely image of bread with honey and never with salt.",
+      "reviewer_why": "Bread with honey but never salt; nausea as neighbour."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Independent gnomic saying."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

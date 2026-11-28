@@ -1,0 +1,98 @@
+{
+  "id": "mark-law-63",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark_counsels",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 63,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Spiritual Law 63"
+  },
+  "excerpt": {
+    "text": "Concern yourself with your own evils and not with those of your neighbor, and there is no way that your spiritual workshop will be ransacked.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 98,
+      "printed_end": 98,
+      "pdf": 100,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Attending to one's own sins rather than one's neighbour's keeps the inner life safe from loss.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "own-sins",
+    "not-judging"
+  ],
+  "day_themes": [
+    "not-judging",
+    "self-reproach",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete aphorism addressed directly to the reader.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel and its fruit in one sentence.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Plain daily counsel against judging others.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Self-attention over judging neighbours is a constant in On the Spiritual Law.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Striking image of a 'spiritual workshop' that cannot be ransacked.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A numbered stand-alone chapter quoted whole.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

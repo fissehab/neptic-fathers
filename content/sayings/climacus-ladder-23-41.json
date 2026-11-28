@@ -1,0 +1,96 @@
+{
+  "id": "climacus-ladder-23-41",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 23,
+    "paragraph": 41,
+    "abba": null,
+    "label": "Step 23, 41"
+  },
+  "excerpt": {
+    "text": "No one in the face of blasphemous thoughts need think that the guilt lies within him, for the Lord is the Knower of hearts and He is aware that such words and thoughts do not come from us but from our foes.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 79,
+      "printed_end": 79,
+      "pdf": 79,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Unwanted blasphemous thoughts are not our guilt; God knows they come from the enemy.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "enemy-tactics",
+    "guarding-thoughts"
+  ],
+  "day_themes": [
+    "enemy-tactics",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Names blasphemous thoughts itself"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Reassurance with reason.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Deeply consoling for troubled consciences.",
+      "reviewer_why": "Deeply consoling pastoral teaching"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Step 23's pastoral teaching on blasphemous thoughts.",
+      "reviewer_why": "Step 23 on blasphemous thoughts"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Plain but unforgettable relief.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole paragraph.",
+      "reviewer_why": "Context (39-40) confirms these thoughts come from the enemy"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

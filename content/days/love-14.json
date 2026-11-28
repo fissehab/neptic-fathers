@@ -1,0 +1,131 @@
+{
+  "id": "love-14",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Finding the Lord in His Commandments",
+  "theme": "love",
+  "day_theme": "love-of-god",
+  "sayings": [
+    {
+      "id": "mark-law-191",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-028-10",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0500",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Mark the Monk, a fifth-century ascetic writer, gathered short sayings in On the Spiritual Law; this one stands among texts on keeping the commandments and finding peace. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the twenty-eighth of his Ascetical Homilies on the love of God in the age to come, which is joy to some and torment to others. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, offers this among his short thoughts and observations on the ascetic life.",
+  "meditation": {
+    "meanings": {
+      "mark-law-191": "The Lord is hidden in His own commandments and is found by those who seek Him there, in the measure of their effort.",
+      "isaac-hom-028-10": "The power of love works in two ways: it torments sinners, and this torment of Gehenna is bitter regret, but it is a source of joy to those who have observed its duties.",
+      "silouan-p0500": "We may know that the Lord loves us if we fight firmly against sin, more if we love our enemies, and greatly if we lay down our lives for others as He did for us."
+    },
+    "paragraphs": [
+      "St Mark tells us where to look for the Lord. He is hidden within His own commandments, and those who seek Him there find Him in proportion to their efforts. Keeping a commandment is not a dry duty but an encounter. St Isaac then speaks of the power of this love, which works in two ways: it torments sinners, as here one friend suffers from another, but it becomes a source of joy for those who have observed its duties. This, he says, is the torment of Gehenna: bitter regret; but love inebriates the souls of the sons of Heaven by its sweetness. St Silouan then gives simple signs of being loved by the Lord. If you struggle firmly against sin, the Lord loves you; if you love your enemies, you are even more beloved; and if you lay down your life for others, you are greatly beloved of Him who laid down His life for us.",
+      "The Lord Himself joined the commandments and His presence in a single promise: [[s1]]. This is what St Mark means by finding Him hidden in what He commands. And St Silouan's highest sign recalls the Lord's words on the night before His Passion: [[s2]]. To keep His word, to love even enemies, and to give ourselves for others is to walk the way Christ walked, and on that way He makes Himself known. We need not wait for great occasions; each commandment kept today is a door through which He comes."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "John 14:21",
+        "tr": "kjv",
+        "quote": "He that hath my commandments, and keepeth them, he it is that loveth me: and he that loveth me shall be loved of my Father, and I will love him, and will manifest myself to him",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "John 15:13",
+        "tr": "kjv",
+        "quote": "Greater love hath no man than this, that a man lay down his life for his friends",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which one commandment of Christ will I keep carefully today, seeking Him within it?",
+  "coherence": {
+    "agreement": "The Lord is hidden in His commandments and found in proportion to our effort; the same love of God is torment to those who sin against it and joy to those who keep it, and we know He loves us when we fight sin, love our enemies and lay down our lives for others.",
+    "roles": {
+      "core": "St Mark gives the core: the Lord is hidden in His own commandments and found by those who seek Him in proportion to their efforts.",
+      "deepening": "St Isaac deepens it: the power of love torments sinners with bitter regret and inebriates the sons of heaven with joy.",
+      "application": "St Silouan applies it: if you battle against sin, love your enemies and lay down your life for others, you are beloved of the Lord."
+    },
+    "no_distortion": "'Gehenna' is given only in Isaac's own terms: the torment of bitter regret that love brings upon sinners.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern love of God and keeping His commandments.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, the two effects of love, signs.",
+        "voices": "Desert, Syriac and modern Athonite voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about love of God, though Isaac's love-as-torment-or-joy is a different facet.",
+        "agreement": "Consistent; Isaac's Gehenna is judgment (no other hell sense on the day).",
+        "progression": "Seek Him in the commandments, then love is joy to those who keep its duties and regret to those who do not, then signs that the Lord loves you.",
+        "voices": "Three different Fathers (mark-monk, isaac-syrian, silouan); 3 era buckets (egyptian-desert, modern, syriac).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with fixes in our words (Isaac on Gehenna). Mark Spiritual Law 191, Isaac Hom. 28 and Silouan agree on love of God shown in keeping His commandments. Isaac checked in full context (p. 141: those in Gehenna are scourged by the scourge of love; they are not deprived of the love of God; love works in two ways). Fixed in place so that Isaac speaks only in his own terms and no universalist inference can be drawn: paragraph 1 had 'how decisive our response to this love is', 'a wronged friend', 'bitter regret before the love that was refused' and 'God's love is the same; we differ in how we stand before it' (none in Isaac's saying); now it says only that the power of love works in two ways, tormenting sinners as one friend suffers from another and becoming joy to those who observed its duties, that this torment of Gehenna is bitter regret, and that love inebriates the sons of Heaven. The Isaac meaning and coherence.no_distortion (which said 'not a separate wrath') were reworded to the same effect. Day now 500 words (lint passes); leak guard clean. John 14:21 and John 15:13 (Last Supper discourse) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

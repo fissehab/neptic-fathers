@@ -1,0 +1,135 @@
+{
+  "id": "asceticism-04",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Fasting Without Boasting",
+  "theme": "asceticism",
+  "day_theme": "fasting",
+  "sayings": [
+    {
+      "id": "diadochos-knowledge-047",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-17-13",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-14-31",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "nativity-fast"
+  ],
+  "context_note": "St Diadochos, bishop of Photiki in northern Greece in the fifth century, wrote the hundred texts On Spiritual Knowledge and Discrimination found in the first volume of the Philokalia. The Spiritual Homilies attributed to St Macarius of Egypt, a classic of early Eastern monastic teaching, warn here against mistaking outward abstinence for holiness. St John Climacus, the seventh-century abbot of Sinai, writes in Step 14 of The Ladder of Divine Ascent, on gluttony, where he gives practical counsel for the table.",
+  "meditation": {
+    "meanings": {
+      "diadochos-knowledge-047": "Fasting is a valuable tool for training self-restraint, but not an achievement to boast of before God.",
+      "macarius-hom-17-13": "Abstaining from outward things does not make a saint; holiness is the cleansing and sanctifying of the inner man.",
+      "climacus-ladder-14-31": "At a full table, remembering death, judgment and the Lord's vinegar and gall brings either temperance or humble sighing."
+    },
+    "paragraphs": [
+      "St Diadochos calls fasting a tool. It has real value, but no craftsman boasts of his tools; he lets the finished work show his skill. So the one who fasts should not be proud of it, but with faith in God should think only of reaching the goal. The Macarian homily goes further. Some believe they are already holy because they abstain from marriage and from visible things, yet evil can still live and lift itself up in the mind and heart. The saint is the one cleansed and sanctified in the inner man, and outward abstinence serves that cleansing. St John Climacus then brings the teaching to the table itself. When food is plentiful, remember death and judgment; when drinking, think of the vinegar and gall given to the Lord. Then either we will eat with temperance, or we will sigh and be humbled, and both are fruits of that remembrance.",
+      "The Gospel shows a man who fasted and boasted. The Pharisee in the temple tells God, [[s1]], yet it is the publican, with nothing to offer but his sins, who goes home justified. His fast was a tool held up as a trophy. The remembrance Climacus asks for points to the Cross itself: [[s2]]. To recall at a full table what the Lord accepted to taste for us turns eating into thanksgiving and humility. In the fasts of the Church, the question is how we are using the tool we have been given."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Luke 18:12",
+        "tr": "kjv",
+        "quote": "I fast twice in the week, I give tithes of all that I possess",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Matt 27:34",
+        "tr": "kjv",
+        "quote": "They gave him vinegar to drink mingled with gall",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I fast or eat today, will I remember the Lord's vinegar and gall, and keep my fasting free from boasting?",
+  "coherence": {
+    "agreement": "Fasting is a tool for training self-restraint, not an achievement to boast of; outward abstinence does not make a saint, who is one cleansed in the inner man, so at a full table we remember death and the Lord's gall and vinegar.",
+    "roles": {
+      "core": "St Diadochos gives the core: fasting is valuable but only a tool; no artist boasts of his tools.",
+      "deepening": "St Macarius deepens it: some think abstaining from visible things makes them saints, but evil still lives in the heart; the saint is cleansed in the inner man.",
+      "application": "St John Climacus applies it: at a laden table remember death and judgment, and in drinking imagine the vinegar and gall of your Lord."
+    },
+    "no_distortion": "'Abstinence' is fasting and continence; none of the three disparages fasting itself.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern fasting rightly understood.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, inner aim, practice at table.",
+        "voices": "Byzantine, desert and Sinai voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Fasting is the subject; Macarius widens it to outward abstinence in general.",
+        "agreement": "All three put outward fasting beneath the inner work; none is bent by the others.",
+        "progression": "A tool not to boast of, then the inner man, then a table-side practice; Climacus's goal (temperance or humility) links back only loosely.",
+        "voices": "Three different Fathers (diadochos, macarius-homilies, john-climacus); 3 era buckets (byzantine-neptic, egyptian-desert, sinai-palestine).",
+        "fit": "Similar length; Climacus is plainer."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Diadochos 47, Macarius Hom. 17.13 and Ladder 14.31 read in context. Luke 18:12 and Matt 27:34 verified. Fixed in place: Climacus speaks of remembrance at a laden table, not of fasting, so 'both are fruits of the fast' became 'both are fruits of that remembrance'.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

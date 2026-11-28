@@ -1,0 +1,103 @@
+{
+  "id": "brianchaninov-arena-34-p0249",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 34,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 34"
+  },
+  "excerpt": {
+    "text": "Vigilance is obtained gradually. It is acquired by long continued practice. It is born preeminently of attentive reading and prayer, from the habit of keeping watch over oneself, from being alert, from considering every prospective word and action, from being attentive to all our thoughts and feelings, from keeping watch over ourselves so as not to become prey to sin in any way.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 249,
+      "printed_end": 249,
+      "pdf": 249,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Vigilance is acquired gradually by long practice: attentive reading and prayer, weighing each word and deed, and watching every thought and feeling.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "attention",
+    "vigilance",
+    "reading",
+    "prayer"
+  ],
+  "day_themes": [
+    "attention",
+    "vigilance",
+    "reading",
+    "nepsis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear subject",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole list",
+      "reviewer_why": "Complete account of how vigilance is acquired."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical",
+      "reviewer_why": "Practical."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Defines how sobriety is gained",
+      "reviewer_why": "Vigilance is a chapter theme."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear practical list",
+      "reviewer_why": "Clear list of practices."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 34, his own words; complete.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": "cassian-vices-p0091",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": null,
+  "work": "cassian-vices",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Eight Vices: On Self-Esteem"
+  },
+  "excerpt": {
+    "text": "The vice of self-esteem, however, is difficult to fight against, because it has many forms and appears in all our activities - in our way of speaking, in what we say and in our silences, at work, in vigils and fasts, in prayer and reading, in stillness and long-suffering. Through all these it seeks to strike down the soldier of Christ. When it cannot seduce a man with extravagant clothes, it tries to tempt him by means of shabby ones.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 91,
+      "printed_end": 91,
+      "pdf": 55,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Vainglory feeds on everything, even on our fasting, silence and plain clothes.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "many-forms-of-vainglory"
+  ],
+  "day_themes": [
+    "vainglory",
+    "hidden-virtue"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'however' points back to the other passions, but the sentence stands.",
+      "reviewer_why": "'however' is a light connective; subject named"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Statement and illustration.",
+      "reviewer_why": "Thesis and examples; the list continues after but the point is whole"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Unmasks subtle vanity in religious life.",
+      "reviewer_why": "Vainglory's subtlety"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cassian's classic analysis of self-esteem.",
+      "reviewer_why": "Core of Cassian on self-esteem"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Shabby clothes as vanity is striking.",
+      "reviewer_why": "Extravagant or shabby clothes"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to the section.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

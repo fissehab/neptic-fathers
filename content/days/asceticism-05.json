@@ -1,0 +1,134 @@
+{
+  "id": "asceticism-05",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Bird and the String",
+  "theme": "asceticism",
+  "day_theme": "renunciation",
+  "sayings": [
+    {
+      "id": "climacus-ladder-02-07",
+      "role": "core"
+    },
+    {
+      "id": "isaiah-disc-25-01",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0125",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Climacus, abbot of Sinai in the seventh century, writes in Step 2 of The Ladder of Divine Ascent, on detachment. Abba Isaiah of Scetis, a fifth-century Egyptian monk who later lived as a recluse near Gaza, offers the images of the bird and the boat in one of his Ascetic Discourses. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius, writes in Orthodox Prayer Life, in his chapter on the freeing of the soul. In all three, the world means the passions and attachments that bind us, not God's good creation.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-02-07": "Whoever is still attached to any visible thing cannot be free of grief, since we must grieve at losing what we love.",
+      "isaiah-disc-25-01": "A single worldly bond keeps the soul from progressing toward God, as one wing cannot carry a bird.",
+      "matthew-prayer-p0125": "A bird tied by a string cannot fly and is hurt if it tries; so attachment holds many souls back from God."
+    },
+    "paragraphs": [
+      "St John Climacus begins with something anyone can test. We grieve at losing what we love, so whoever is still attached to something visible is not yet free from sorrow, while the one who has turned from the world's grip has escaped it. Abba Isaiah shows how little it takes to hold us back. A bird with one wing cannot fly, and a boat missing part of its rigging cannot sail. One worldly bond is enough to keep the soul from advancing toward God, and one missing virtue leaves it at the mercy of the passions. Fr Matthew the Poor carries the image further. A bird tied by a string not only stays on the ground; if it struggles while tied, it breaks its wing and bruises its body, and even when it is untied it cannot fly at once. Attachment wounds as well as holds.",
+      "The Gospel gives a face to this teaching. The rich young man had kept the commandments from his youth, but when the Lord called him to sell all and follow, [[s1]]. One attachment held him, and its fruit was grief, just as Climacus says. The Psalmist sings of the other outcome: [[s2]]. The breaking of the snare is God's work; our part is to stop clinging to the string. The question for today is a searching one."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Matt 19:22",
+        "tr": "kjv",
+        "quote": "he went away sorrowful: for he had great possessions",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 123:7",
+        "tr": "brenton",
+        "quote": "Our soul has been delivered as a sparrow from the snare of the fowlers: the snare is broken, and we are delivered",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which one thing, small or great, am I unwilling to lose, and how could I loosen my hold on it today?",
+  "coherence": {
+    "agreement": "He who is attached to anything visible is not delivered from grief; a soul bound to one worldly thing cannot rise to God, as a bird cannot fly with one wing, and a single string can hold the bird down.",
+    "roles": {
+      "core": "St John Climacus gives the core: whoever hates the world has escaped sorrow, but attachment to anything visible keeps one in grief.",
+      "deepening": "Abba Isaiah deepens it: as a bird cannot fly with one wing, the soul bound to a worldly thing cannot progress toward God.",
+      "application": "Fr Matthew applies it: a bird tied by a string cannot fly; how many souls could fly to God were they not fastened to the things of this world!"
+    },
+    "no_distortion": "'World' in Climacus is the realm of attachment (world-passions), not God's creation.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern attachment and freedom.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, image, application.",
+        "voices": "Sinai, desert and modern Coptic voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about attachment to worldly things holding the soul back.",
+        "agreement": "Same sense of 'world' (the passions) in all three.",
+        "progression": "Grief from attachment, then the one-winged bird, then the tied bird; the application is another image, not a practice.",
+        "voices": "Three different Fathers (john-climacus, isaiah-scetis, matthew-poor); 3 era buckets (egyptian-desert, modern, sinai-palestine).",
+        "fit": "The two bird images echo each other closely."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Ladder 2.7 (Climacus cites the rich young man in the same step, 2.4), Isaiah Disc. 25 and Matthew the Poor ch. 4 read in context. Matt 19:22 and Ps 123:7 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

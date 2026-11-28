@@ -1,0 +1,132 @@
+{
+  "id": "feast-poemen",
+  "status": "published",
+  "kind": "feast",
+  "title": "Covering a Brother's Fault",
+  "theme": "love",
+  "day_theme": "not-judging",
+  "sayings": [
+    {
+      "id": "ward-poemen-064",
+      "role": "core"
+    },
+    {
+      "id": "ward-macarius-great-032",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-051-14",
+      "role": "application"
+    }
+  ],
+  "feast_for": "poemen",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Poemen, the fifth-century elder of Scetis and later of Terenuthis, is the Father most often quoted in the Sayings of the Desert Fathers; here a brother asks him whether to conceal another's sin. St Macarius the Great (†c. 390), founder of monastic life in Scetis, is remembered in another saying of the same collection for covering what he saw and heard. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, gives his counsel in the Ascetical Homilies.",
+  "meditation": {
+    "meanings": {
+      "ward-poemen-064": "When we hide a brother's fault, God hides ours, and when we expose his, God exposes ours.",
+      "ward-macarius-great-032": "Macarius became like God on earth, for as God shelters the world, he covered the faults he saw and heard as though he had not.",
+      "isaac-hom-051-14": "Rebuke and revile no one; cover the falling man with your cloak and, if you cannot bear his sins, at least bear his shame without disgracing him."
+    },
+    "paragraphs": [
+      "Asked whether a brother's sin should be concealed, Abba Poemen answers with a law of the spiritual life. In the very moment we hide our brother's fault, God hides ours; in the moment we reveal it, God reveals ours too. St Macarius the Great shows what this looks like in a whole life. The Fathers said he became a god upon earth, because, just as God protects the world, he covered the faults he saw as though he had not seen them, and those he heard as though he had not heard. St Isaac gives the full counsel. Rebuke and revile no one, not even those who live very wickedly; spread your cloak over the one who is falling. If you cannot take his sins upon yourself and receive his punishment, at least bear his shame patiently and do not disgrace him. This is not indifference to sin, nor a denial of the correction owed by those responsible for others; it is a refusal to expose.",
+      "The Scriptures give an early picture of St Isaac's cloak. When Noah lay uncovered in his tent, two of his sons acted thus: [[s1]]. They would not even look upon their father's shame. The Apostle Peter gives the reason that runs through all three sayings: [[s2]]. Love covers, and the God who is love covers our sins in return. On the feast of Abba Poemen, the question is about what we say of others."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 9:23",
+        "tr": "brenton",
+        "quote": "Sem and Japheth having taken a garment, put it on both their backs and went backwards, and covered the nakedness of their father",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Pet 4:8",
+        "tr": "kjv",
+        "quote": "for charity shall cover the multitude of sins",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I learn of another's fault today, will I cover it with silence and prayer instead of speaking of it?",
+  "coherence": {
+    "agreement": "Covering a brother's fault is godlike mercy: as we hide his fault God hides ours, as God covers the world so the saint covers what he sees, and so we spread our cloak over the one who falls.",
+    "roles": {
+      "core": "St Poemen gives the teaching: when we hide our brother's fault, God hides ours.",
+      "deepening": "St Macarius the Great shows its height: covering faults made him 'a god upon earth', like God who protects the world.",
+      "application": "St Isaac gives the practice: rebuke no one, spread your cloak over the falling man and bear his shame."
+    },
+    "no_distortion": "None of the three forbids correction by those responsible; 'conceal' and 'cover' mean refusing to expose or disgrace a brother.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about covering a brother's sin out of love.",
+        "agreement": "They agree without strain; Isaac's 'cover him' is the very image of the other two.",
+        "progression": "Principle, divine likeness, concrete conduct.",
+        "voices": "Two desert Fathers and St Isaac.",
+        "fit": "Equal length and gentle tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about covering a brother's fault.",
+        "agreement": "Poemen, Macarius and Isaac say the same thing in three images.",
+        "progression": "Principle with its reward, then a saint's example, then a full counsel ('spread your cloak').",
+        "voices": "Three different Fathers (poemen, macarius-great, isaac-syrian); 2 era buckets (egyptian-desert, syriac).",
+        "fit": "Balanced length and tone."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Poemen 64, Macarius the Great 32 and Isaac Hom. 51 read in context. Life facts (Scetis, then Terenuthis) agree with Ward's headnote and saints.json. Gen 9:23 (Brenton) and 1 Pet 4:8 verified. The day notes that covering is not denial of the correction owed by those responsible.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

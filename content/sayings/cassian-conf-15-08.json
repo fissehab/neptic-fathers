@@ -1,0 +1,100 @@
+{
+  "id": "cassian-conf-15-08",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "nesteros",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 8,
+    "abba": null,
+    "label": "Conference 15, ch. 8 (Abba Nesteros)"
+  },
+  "excerpt": {
+    "text": "in truth it is a greater miracle to root out from one's own flesh the incentives to wantonness than to cast out unclean spirits from the bodies of others, and it is a grander sign to restrain the fierce passions of anger by the virtue of patience than to command the powers of the air, and it is a greater thing to have shut out the devouring pangs of gloominess from one's own heart than to have expelled the sickness of another and the fever of his body.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 436,
+      "printed_end": 436,
+      "pdf": 456,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Overcoming one's own lust, anger and dejection is a greater miracle than casting out demons or healing others.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "inner-miracle"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "dejection",
+    "chastity"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Begins in lower case after the omitted opening 'AND'; fully intelligible.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Threefold comparison complete.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Revalues the hidden struggle with one's passions.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Chapter title thesis of Conference 15.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Striking paradox of the greater miracle.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Nesteros' own words.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": "Begins after the chapter's opening words 'AND' (printed drop-cap connective), hence lower case; the comparison is complete.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

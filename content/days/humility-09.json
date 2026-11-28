@@ -1,0 +1,133 @@
+{
+  "id": "humility-09",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Taking the Blame Before God",
+  "theme": "humility",
+  "day_theme": "self-reproach",
+  "sayings": [
+    {
+      "id": "ward-anthony-004",
+      "role": "core"
+    },
+    {
+      "id": "peter-discourses-p0217",
+      "role": "deepening"
+    },
+    {
+      "id": "mark-baptism-17",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Antony the Great (died 356), the father of Egyptian monasticism, speaks here to Abba Poemen, one of the most beloved of the desert elders, in the alphabetical collection of the Sayings of the Desert Fathers. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses in the Philokalia on the two kinds of fear of God, the fear of a beginner and the perfect fear that grows from it. St Mark the Monk, a fifth-century ascetic writer, answers questions on holy baptism; here he replies to someone who blamed Adam for the evils we ourselves commit.",
+  "meditation": {
+    "meanings": {
+      "ward-anthony-004": "The great work of a person is always to take the blame for his own sins before God and to expect temptation until his last breath.",
+      "peter-discourses-p0217": "The more a person struggles to do good, the more the fear of God grows in him, until it shows him even the slightest faults he once thought nothing.",
+      "mark-baptism-17": "Since we ourselves have broken the commandments and condemned and wronged our neighbour, we cannot blame Adam for the evils we do."
+    },
+    "paragraphs": [
+      "St Antony calls it the great work: always to take the blame for our own sins before God, and to expect temptation until the last breath. This is not a single act of contrition but a lifelong stance. St Peter of Damaskos explains why it never ends. The fear of God is not static; the more a person struggles to do good, the more it grows, until it reveals faults so slight that, while still in the darkness of ignorance, he counted them as nothing. Progress in the spiritual life does not make us feel more righteous; it makes us see ourselves more clearly, and so we have ever less reason to excuse ourselves. St Mark then turns the teaching on our habit of excuse. We have trampled the commandments, condemned our neighbour without pity and mistreated those who did us no harm; why, he asks, do we still blame Adam for the evils we do?",
+      "The first excuse in Scripture came from Adam himself, who answered God's question by pointing elsewhere: [[s1]]. St Mark's question undoes that ancient reflex in us. The opposite voice is David's after his fall, when he stopped defending himself and spoke as St Antony teaches: [[s2]]. To keep our sin before us is not despair, for the same psalm is from beginning to end a plea for mercy; it is the honesty in which mercy can be received. The holy fear St Peter describes is the same light, growing gently brighter as we struggle, until even our slightest faults are no longer hidden from us. The day asks us to notice the moment when we reach for someone else to blame, and to stop there."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 3:12",
+        "tr": "brenton",
+        "quote": "The woman whom thou gavest to be with me—she gave me of the tree and I ate",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 50:3",
+        "tr": "brenton",
+        "quote": "For I am conscious of mine iniquity; and my sin is continually before me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When something goes wrong today, will I look first at my own part before God instead of blaming another?",
+  "coherence": {
+    "agreement": "The great work is to take the blame for one's own sins before God; holy fear grows with every effort and reveals faults once thought nothing, so instead of blaming Adam we own our failures toward God and neighbour.",
+    "roles": {
+      "core": "St Antony gives the core: the great work of a man is always to take the blame for his sins before God and to expect temptation to his last breath.",
+      "deepening": "St Peter of Damaskos deepens it: the more a man struggles to do good, the more fear grows in him, showing him faults he once thought nothing.",
+      "application": "St Mark applies it: we have condemned our neighbour and broken the commandments; why do we still blame Adam?"
+    },
+    "no_distortion": "'Fear' in Peter is the fear of God (fear-of-god); 'blame' is self-accusation before God, not despair.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about taking responsibility for one's own sins.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, growth of self-knowledge, concrete self-examination.",
+        "voices": "Desert and Byzantine voices: two buckets.",
+        "fit": "Short sayings of similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about self-accusation.",
+        "agreement": "Consistent; Peter's 'fear' is fear of God.",
+        "progression": "Antony's 'great work', then growth in fear reveals small faults, then Mark's self-examination.",
+        "voices": "Three different Fathers (antony-great, peter-damaskos, mark-monk); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Antony 4 (taking the blame before God), Peter of Damaskos on the growth of fear revealing slight faults, and Mark (Baptism Q.17: we cannot blame Adam for our own transgressions) agree; Mark's context (we inherit death, not Adam's guilt, through our own free transgression) is faithfully reflected and not stretched. Gen 3:12 and Ps 50:3 (51:3 KJV) checked. Peter ?12th c. agrees with the Philokalia note.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

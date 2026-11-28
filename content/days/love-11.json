@@ -1,0 +1,147 @@
+{
+  "id": "love-11",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Love That Casts Out Fear",
+  "theme": "love",
+  "day_theme": "love-of-god",
+  "sayings": [
+    {
+      "id": "ward-anthony-032",
+      "role": "core"
+    },
+    {
+      "id": "zosimas-refl-02",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-46-03",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Antony the Great (c. 251-356), father of Egyptian monasticism, speaks in a short saying preserved in the Sayings of the Desert Fathers. Abba Zosimas, abbot of a monastery near Caesarea in Palestine around the turn of the sixth century, taught in conversations his disciples recorded as his Reflections, translated in John Chryssavgis's In the Heart of the Desert. The Fifty Spiritual Homilies attributed to St Macarius of Egypt answer, in the forty-sixth homily, those who claim that fallen man can do nothing good at all, by describing the soul that seeks the Lord.",
+  "meditation": {
+    "meanings": {
+      "ward-anthony-032": "St Antony no longer fears God with the fear of a slave but loves Him, because love casts out fear.",
+      "zosimas-refl-02": "Desires differ in strength: a fervent desire can bring a person to God in a moment, while a lukewarm one fails in fifty years.",
+      "macarius-hom-46-03": "As a mother runs to her crying babe, God in His love comes to the soul that seeks and longs for Him."
+    },
+    "paragraphs": [
+      "St Antony testifies that he no longer fears God but loves Him, because love casts out fear. The same Antony urges the brethren elsewhere to keep the fear of God before their eyes; the fear that love casts out is the dread of a slave, which gives way to the trust and reverence of a son. Abba Zosimas shows how such love is reached. People's desires differ in strength: a fervent desire can bring a person to God in a moment, while a lukewarm one will not arrive there in fifty years. St Macarius shows that even the weakest longing is not in vain. A babe cannot walk to its mother, yet it rolls and cries, seeking her; and the mother, overcome by love, comes to it herself, takes it up and nurses it. So God does with the soul that comes to Him and longs for Him.",
+      "St Antony draws his words from the Apostle John: [[s1]]. Through the prophet God speaks of a love stronger even than a mother's, the love St Macarius sees running to the crying child: [[s2]]. In this Paschal season of joy, the Fathers do not ask us first to be strong, but to desire God with our whole heart and to cry out to Him. The soul that longs for Him, however helpless, is not left alone; He comes to it Himself."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 John 4:18",
+        "tr": "kjv",
+        "quote": "There is no fear in love; but perfect love casteth out fear",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Isa 49:15",
+        "tr": "brenton",
+        "quote": "Will a woman forget her child, so as not to have compassion upon the offspring of her womb? but if a woman should even forget these, yet I will not forget thee, saith the Lord",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where has my desire for God grown lukewarm, and how can I cry out to Him today like a child?",
+  "coherence": {
+    "agreement": "Perfect love casts out fear: the saint no longer fears God but loves Him; fervent desire for God can bring a soul to Him in a moment, and God comes to the soul that longs for Him as a mother runs to her crying child.",
+    "roles": {
+      "core": "St Antony gives the core: 'I no longer fear God, but I love Him. For love casts out fear.'",
+      "deepening": "Abba Zosimas deepens it: fervent desire can lead a person to God in a moment, while lukewarm desire does not arrive in fifty years.",
+      "application": "St Macarius applies it: the babe cannot walk to its mother but cries and seeks her, and she comes to it; so God comes to the soul that longs for Him."
+    },
+    "no_distortion": "Antony's 'fear' is servile fear, cast out by love; no saying on the day praises the fear of God, so the term is not set against itself. 'Desire' in Zosimas is longing for God (desire-divine-eros).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern love and longing for God.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Love above fear, the fervour of desire, God's answering love.",
+        "voices": "Desert and Palestinian voices: two buckets.",
+        "fit": "Antony is very short beside Macarius' parable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about love and longing for God.",
+        "agreement": "Consistent: ward-anthony-032 sits beside no saying praising fear of God; Zosimas's and Macarius's desire is divine eros.",
+        "progression": "Love casts out fear, then the strength of desire, then God comes to the soul that longs for Him. The added 'core' role on ward-anthony-032 is confirmed.",
+        "voices": "Three different Fathers (antony-great, zosimas, macarius-homilies); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Antony is very short and Macarius long (115 words, PD)."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accept. Read Ward, Antony 26-38, Zosimas, Reflections I-II, Macarius Hom. 46.1-4, 1 John 4:18 and Isa 49:15 in full. Antony's 'I no longer fear God, but I love Him' is read in harmony with the fear of God: the commentary cites his very next saying (Antony 33, 'Always have the fear of God before your eyes') and limits the fear that love casts out to the dread of a slave, as 1 John 4:18 ('fear hath torment') and the Fathers do. Ward prints '(John 4.18)'; the commentary correctly cites 1 John. Macarius' babe and mother is synergy, not Pelagian: God comes 'of His own accord' (46.3). Fixed in place (our words): 'gives way to the trust of a son' -> 'the trust and reverence of a son', so that the pure, filial fear that remains in love (Ps 18:10 LXX) is not read as abolished.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "date": "2026-11-28",
+        "by": "composer",
+        "change": "set recomposed after set review",
+        "previous_sayings": [
+          "cassian-conf-11-06",
+          "zosimas-refl-02",
+          "macarius-hom-46-03"
+        ],
+        "previous_selection_reason": "Set reviewer: reject. The core (Cassian 11.6) does not state the love of God; as cut it is a neutral list of motives. Repairable: see half1_proposals.json."
+      },
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-E",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": [
+          "paragraphs[0]: 'the fear that love casts out is the dread of a slave, which gives way to the trust of a son.' -> 'the fear that love casts out is the dread of a slave, which gives way to the trust and reverence of a son.'"
+        ]
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "unseen-warfare-1-25-p0126",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 25,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 25"
+  },
+  "excerpt": {
+    "text": "Generally, verbosity opens up the door to the soul, and the pious warmth in the heart immediately escapes. Idle chatter does the same thing, but all the more so. Verbosity takes attention away from oneself, exposing the heart. Then the normal passions and lusts creep in, at times with such success that by the end of the idle chatter the heart has not only agreed to, but has settled to do various passionate works.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 126,
+      "printed_end": 127,
+      "pdf": 126,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Much talking opens the door of the soul, lets out the warmth of the heart and lets the passions creep in.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "stillness"
+  ],
+  "subthemes": [
+    "guarding-the-tongue",
+    "idle-talk",
+    "warmth-of-heart"
+  ],
+  "day_themes": [
+    "guarding-the-tongue",
+    "idle-talk",
+    "warmth-of-heart",
+    "silence"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "clear",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "whole progression",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "practical",
+      "reviewer_why": "Guarding the tongue."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "chapter's core",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "door of the soul, warmth escaping",
+      "reviewer_why": "Door of the soul, warmth escaping."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Part 1 ch. 25. Orthodox check: guarding the warmth of the heart against idle talk is classic Orthodox (Theophan) teaching; no Catholic content.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

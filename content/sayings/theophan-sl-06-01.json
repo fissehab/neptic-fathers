@@ -1,0 +1,99 @@
+{
+  "id": "theophan-sl-06-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 6"
+  },
+  "excerpt": {
+    "text": "Thoughts rise up one after the other, they form into a line, then they intersect each other, race a few steps forward, then go backward, then run sideways, never stopping for anything. This is not reasoning; it is the wandering and scattering of thoughts; therefore, this state is the complete opposite of what our intellectual faculty is supposed to be.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 51,
+      "printed_end": 52,
+      "pdf": 53,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The restless, aimless wandering of thoughts is not real thinking but an illness of the mind.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "wandering-thoughts",
+    "attention",
+    "distraction"
+  ],
+  "day_themes": [
+    "wandering-thoughts",
+    "attention",
+    "distraction",
+    "attention-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "self-explanatory description",
+      "reviewer_why": "'This state' refers inside the excerpt."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "image plus diagnosis",
+      "reviewer_why": "Complete description and judgement."
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "diagnoses distraction, starting point for attention",
+      "reviewer_why": "Diagnosis of wandering thoughts."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "recurring theme: the scattering of thoughts returns in Letters 9, 12, 27",
+      "reviewer_why": "Scattering of thoughts is a constant theme."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "thoughts racing forward, backward, sideways",
+      "reviewer_why": "Vivid picture of thoughts running about."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "faithful",
+      "reviewer_why": "He speaks of the intellect generally; faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 6 (PDF 53-54). Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

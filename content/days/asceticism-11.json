@@ -1,0 +1,147 @@
+{
+  "id": "asceticism-11",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Keeping Vigil for God",
+  "theme": "asceticism",
+  "day_theme": "vigil",
+  "sayings": [
+    {
+      "id": "cassian-conf-10-14",
+      "role": "core"
+    },
+    {
+      "id": "peter-treasury-p0119",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-spirit-p0027",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Cassian (c. 360-c. 435) records in his tenth Conference the teaching of Abba Isaac, an elder of Scetis, on keeping the mind fixed on God; asked how a wandering heart can be made firm, he answers here. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, sets out in A Treasury of Divine Knowledge, in the Philokalia, a rule of psalmody and prayer, and explains what bodily labours are for. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church, writes in The Spiritual Man that the spiritual person puts God first in all his concerns.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-10-14": "Vigils, meditation and prayer, kept with diligence and constant attention, make a shifting heart steadfast.",
+      "peter-treasury-p0119": "All bodily labours, vigils among them, serve the purification of the intellect, but without inward grief it is not purified or united to God in pure prayer.",
+      "shenouda-spirit-p0027": "Let God come before bodily comfort: do not give way to sleep or slackness, but sacrifice rest for God and say that He is first."
+    },
+    "paragraphs": [
+      "Abba Isaac names three things that make a shifting heart steadfast: vigils, meditation and prayer, kept with diligence and constant attention. St Peter of Damaskos places vigils among all the bodily labours, with fasting, psalmody, spiritual reading and stillness, and shows their purpose: they are directed to the purification of the intellect. Yet he adds that without inward grief the intellect cannot be purified, nor united to God in the pure prayer that carries it beyond all thought. The night watch is therefore not an achievement in itself; it serves a heart made tender before God. Pope Shenouda brings this into the ordinary day. In our leisure we are not to prefer bodily relaxation to our work with God, nor give way to sleep or slackness, but to offer our rest to Him, saying in everything that God is first.",
+      "The psalmist kept such a watch: [[s1]]. He rose to give thanks, and his vigil was filled with praise of God's righteous judgments. The Lord asked the same of His disciples in the garden on the night of His betrayal: [[s2]]. He knew the weakness of their flesh and still called them to watch with Him. Abba Isaac's watchings, St Peter's inward grief and Pope Shenouda's offered rest are one movement of the heart, refusing to let sleep or comfort come before God. What the Fathers ask is not a feat but a heart found awake to God, willing to give Him something of its rest, and humble enough to grieve for its sins while it watches."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 118:62",
+        "tr": "brenton",
+        "quote": "At midnight I arose, to give thanks to thee for the judgments of thy righteousness",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 26:41",
+        "tr": "kjv",
+        "quote": "Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What part of my rest or leisure can I give to God in prayer tonight or tomorrow morning?",
+  "coherence": {
+    "agreement": "Vigils, meditation and prayer make a wavering heart firm; every bodily labour, vigils and psalmody included, is directed to purifying the intellect and needs inward grief to reach pure prayer, so we put God before bodily comfort and give up rest and sleep for prayer.",
+    "roles": {
+      "core": "Abba Isaac in Cassian gives the core: three things make a shifting heart steadfast: watchings, meditation and prayer.",
+      "deepening": "St Peter of Damaskos deepens it: fasting, vigils, psalmody and stillness are directed to the purification of the intellect, but without inward grief it is not purified or united to God in pure prayer.",
+      "application": "Pope Shenouda applies it: do not prefer bodily relaxation to your work with God; sacrifice your rest and sleep for prayer, for God is first."
+    },
+    "no_distortion": "'Watchings' in Cassian are vigils kept in prayer; Peter's 'bodily activity' is ascetic labour, not the body set against the soul.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern vigil and its purpose.",
+        "agreement": "Consistent: Peter gives the aim of the watchings Cassian commends, and Shenouda the practical choice.",
+        "progression": "Principle, aim and inner condition, practice.",
+        "voices": "Desert, Byzantine and modern Coptic voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Vigil is named in all three, but Peter puts it among bodily labours in general (fasting, vigils, psalmody), all aimed at purifying the intellect.",
+        "agreement": "Consistent: Peter's 'without inward grief' gives the inner purpose of Cassian's watchings, and Shenouda's sacrifice of rest is its practice.",
+        "progression": "Vigil steadies the heart, then why (purification through compunction), then giving up sleep and comfort for God.",
+        "voices": "Three different Fathers (isaac-cassian, peter-damaskos, shenouda-iii); 3 era buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Shenouda's 'proteins and amino acids' is homely but acceptable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accept. Read Cassian Conf. 10.13-14 (Abba Isaac on stability of heart), Peter of Damaskos, Third Stage of Contemplation (the rule of psalmody; inward grief needed for purification), Shenouda, The Spiritual Man ch. 2 (pp. 26-28), Ps 118:62 and Mt 26:38-41. Sound and coherent: vigil as a means serving a contrite heart, not a feat. Fixed in place (our words): 'his vigil was filled with God's words rather than with his own strength' (a contrast the verse does not make) -> 'his vigil was filled with praise of God's righteous judgments'.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "date": "2026-11-28",
+        "by": "composer",
+        "change": "set recomposed after set review",
+        "previous_sayings": [
+          "cassian-conf-10-14",
+          "theoliptos-texts-006",
+          "shenouda-spirit-p0027"
+        ],
+        "previous_selection_reason": "Set reviewer: reject. Theoliptos, Texts 6 is about understanding the psalms, not vigil; the set holds together only through 'chant/prayer'. Repairable: see half1_proposals.json."
+      },
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-E",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": [
+          "paragraphs[1]: 'He rose to give thanks, and his vigil was filled with God's words rather than with his own strength.' -> 'He rose to give thanks, and his vigil was filled with praise of God's righteous judgments.'"
+        ]
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

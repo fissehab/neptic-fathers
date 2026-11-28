@@ -1,0 +1,21 @@
+{
+  "id": "/neptic-fathers/",
+  "name": "The Neptic Fathers",
+  "short_name": "Neptic Fathers",
+  "description": "Daily Wisdom on Watchfulness and Purity of Heart: one theme and three sayings of the Fathers each day.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8F4EC",
+  "theme_color": "#7A1F2B",
+  "categories": ["books", "education", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": "__SHORTCUTS__"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "stillness-04",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Withdrawal Rightly Understood",
+  "theme": "stillness",
+  "day_theme": "solitude",
+  "sayings": [
+    {
+      "id": "ward-arsenius-001",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-19-12",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0199",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Arsenius the Great, a learned Roman who served at the imperial court before fleeing to the desert of Scetis in the late fourth century, died around 449; his sayings stand at the head of the Sayings of the Desert Fathers. Abba John, in St John Cassian's nineteenth Conference, had lived as a hermit and returned to a community, and speaks of what solitude can and cannot do. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius in Egypt, wrote Orthodox Prayer Life; this passage comes from its chapter on holy silence.",
+  "meditation": {
+    "meanings": {
+      "ward-arsenius-001": "When Arsenius asked God to lead him in the way of salvation, the answer was a call to flee from men.",
+      "cassian-conf-19-12": "Retiring to solitude before our faults are healed only represses them, for their root still lives hidden within us.",
+      "matthew-prayer-p0199": "At the start of solitude one should not strain to feel holy or see something divine; the only work of a retreat is to cease from work."
+    },
+    "paragraphs": [
+      "St Arsenius, still living in the palace, asks God for the way of salvation, and the answer is a call: flee from men and you will be saved. It is a call to withdraw for God, not a contempt for people. Abba John in Cassian then adds a sober caution. Going away from others does not by itself heal our faults; if we retire before they are cured, their working is only held down, while the root of sin lies hidden and alive within us. Solitude reveals the soul; it does not replace repentance. Fr Matthew speaks to the one who has begun to seek quiet. Do not exhaust yourself trying to feel holy or to see something divine, he says, for God is not perceived by the senses. The only work of a retreat is to cease from all work, and in the same chapter he adds that we should simply wait for God in silence.",
+      "The Psalmist, surrounded by trouble in the city, longs for the same flight that Arsenius was given: [[s1]]. The Lord Himself made room for such withdrawal among His apostles, when crowds left them no leisure even to eat: [[s2]]. He calls them apart to rest with Him, not to escape their calling. Most of us cannot leave the world as Arsenius did, but each of us can set aside some still time, and come to it not seeking experiences, but bringing our faults to God and waiting for Him."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 54:7",
+        "tr": "brenton",
+        "quote": "Lo! I have fled afar off, and lodged in the wilderness",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mark 6:31",
+        "tr": "kjv",
+        "quote": "Come ye yourselves apart into a desert place, and rest a while",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Can I set aside a short time of quiet today, asking nothing of it except to wait for God?",
+  "coherence": {
+    "agreement": "God answered Arsenius' prayer with 'Flee from men and you will be saved'; yet withdrawal does not cure faults but only hides them, so in solitude we do not strain to feel holy but cease from our own work and wait for God.",
+    "roles": {
+      "core": "St Arsenius gives the core: praying 'Lord, lead me in the way of salvation', he heard, 'Arsenius, flee from men and you will be saved.'",
+      "deepening": "Abba John in Cassian deepens it: if we retire to solitude without our faults being cured, they are only repressed, for their root still lies hidden.",
+      "application": "Fr Matthew applies it: in retreat do not exhaust yourself trying to feel holy or see something divine; the only work is to cease from work."
+    },
+    "no_distortion": "'Flee from men' is withdrawal for God (flight-from-people), not contempt; 'silence' in Matthew is the virtue.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern solitude rightly understood.",
+        "agreement": "Consistent; John's caution keeps Arsenius' call from being misread.",
+        "progression": "Call, caution, practice.",
+        "voices": "Desert and modern Coptic voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: solitude rightly understood.",
+        "agreement": "John's caution balances Arsenius' call; no saying is bent.",
+        "progression": "Call to flee, solitude does not cure faults by itself, how to keep a retreat.",
+        "voices": "Arsenius, Cassian's John, Matthew the Poor.",
+        "fit": "Lengths 38/55/66 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Arsenius 1, Abba John (Conf. 19.12, a former hermit who went back to the coenobium) and Matthew the Poor (Holy Silence; 'simply wait for God in silence' and the work of contrition follow on the same page) verified. 'Flee from men' is presented as withdrawal for God, not contempt. Ps 54:7 LXX and Mark 6:31 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

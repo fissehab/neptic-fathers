@@ -1,0 +1,99 @@
+{
+  "id": "ward-macarius-alex-002",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-alexandria",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": null,
+    "abba": "macarius-alexandria",
+    "label": "Abba Macarius of Alexandria 2"
+  },
+  "excerpt": {
+    "text": "Abba Macarius went one day to Abba Pachomius of Tabennisi. Pachomius asked him, 'When brothers do not submit to the rule, is it right to correct them?' Abba Macarius said to him, 'Correct and judge justly those who are subject to you, but judge no-one else. For truly it is written: \"Is it not those inside the church whom you are to judge? God judges those outside.\"'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 152,
+      "printed_end": 152,
+      "pdf": 186,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Correct with justice those in your care, but judge no one else.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "not-judging",
+    "discernment"
+  ],
+  "day_themes": [
+    "not-judging",
+    "discernment"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete exchange.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Answer with its scriptural ground.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Balances responsibility and not judging.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "His main teaching saying in Ward.",
+      "reviewer_why": "Judging only those in one's charge."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear rule.",
+      "reviewer_why": "Clear counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Consecutive with Macarius of Alexandria 3; at most one of the two may be published. Composer: role \"core\" added so the feast saint's only accepted saying can lead the feast day (DESIGN 3.9); the reviewed text and scores are unchanged.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

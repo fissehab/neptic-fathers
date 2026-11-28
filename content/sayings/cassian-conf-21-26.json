@@ -1,0 +1,98 @@
+{
+  "id": "cassian-conf-21-26",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "theonas",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 21,
+    "paragraph": 26,
+    "abba": null,
+    "label": "Conference 21, ch. 26 (Abba Theonas)"
+  },
+  "excerpt": {
+    "text": "when men waking from sleep and arising with renewed activity after their rest, before they take in any impulse or thought in their heart, or admit any recollection or consideration of business consecrate their first and earliest thoughts as divine offerings, what are they doing indeed but rendering the firstfruits of their produce through the High Priest Jesus Christ for the enjoyment of this life and a figure of the daily resurrection?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 608,
+      "printed_end": 608,
+      "pdf": 628,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Offering our first waking thoughts to God, before any business enters the heart, is the daily firstfruits we give through Christ.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "morning-offering",
+    "first-thoughts"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "guarding-thoughts",
+    "christ-born-in-us"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Begins after the opening 'For' (dropped); the clause is a complete question.",
+      "reviewer_why": "Begins after the heading word \"For\"; complete question"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The whole image of first thoughts as firstfruits.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A concrete morning practice.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Theonas's spiritual reading of the firstfruits, which crowns his discourse on tithes.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "First thoughts as firstfruits; waking as a figure of daily resurrection.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole sentence of Theonas.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. Lower-case start is the CCEL heading word.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

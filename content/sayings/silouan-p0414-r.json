@@ -1,0 +1,113 @@
+{
+  "id": "silouan-p0414-r",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 14,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XIV 'Concerning Monks'"
+  },
+  "excerpt": {
+    "text": "At all costs we must strive after obedience, humility and love: otherwise all our spiritual feats and vigils will count for nothing. A certain staretz had this vision: he saw a man pouring water into a trough, the bottom of which was all holes. The man laboured and laboured but the water always ran out and the trough did not fill. So it is with us: we may live in a state of constant endeavour but if we neglect this or that virtue our souls remain a desert.",
+    "ocr": true,
+    "ocr_corrections": [
+      {
+        "source": "1t",
+        "excerpt": "it",
+        "pdf_page": 424,
+        "checked": "curator D2, page image work/page_images/silouan-p0424.png, 2026-11-28"
+      },
+      {
+        "source": "1s",
+        "excerpt": "is",
+        "pdf_page": 424,
+        "checked": "curator D2, page image work/page_images/silouan-p0424.png, 2026-11-28"
+      }
+    ],
+    "page": {
+      "printed": 414,
+      "printed_end": 414,
+      "pdf": 424,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "We must strive above all for obedience, humility and love; without them all our feats are like water poured into a trough full of holes.",
+  "senses": {
+    "obedience": "obedience-to-elder"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "humility"
+  ],
+  "subthemes": [
+    "obedience",
+    "love",
+    "virtue"
+  ],
+  "day_themes": [
+    "virtues-together",
+    "seeking-god-within"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with the thesis 'At all costs we must strive after obedience, humility and love'.",
+      "reviewer_why": "Opens with its own thesis."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Thesis, parable and application together.",
+      "reviewer_why": "Thesis, parable and application."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A practical warning against one-sided striving.",
+      "reviewer_why": "Obedience, humility and love as the vessel without holes."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Obedience, humility and love as the measure of all feats recur in his chapter on monks.",
+      "reviewer_why": "Ch. XIV's core counsel."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The leaking trough.",
+      "reviewer_why": "The trough full of holes."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Now includes the thesis the parable illustrates.",
+      "reviewer_why": "Ends at the paragraph end."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Re-cut fixes p0414-b. Words and both corrections (1t->it, 1s->is in 'So it is with us') confirmed against the image of pdf 424. Same paragraph as the published silouan-p0414 (spacing).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

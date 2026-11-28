@@ -1,0 +1,131 @@
+{
+  "id": "repentance-11",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The gift of seeing our sins",
+  "theme": "repentance",
+  "day_theme": "seeing-ones-sins",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-50-p0390",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-rep-p0023",
+      "role": "deepening"
+    },
+    {
+      "id": "theoliptos-innerwork-p0185",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Ignatius Brianchaninov (1807–1867), a Russian bishop and ascetic writer, gave guidance to monks in The Arena; this passage comes from his chapter on repentance. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, wrote The Life of Repentance and Purity; this passage comes from a chapter on how repentance grows. St Theoliptos (about 1250–1322), Metropolitan of Philadelphia in Asia Minor, wrote On Inner Work in Christ and the Monastic Profession, found in the fourth volume of the Philokalia. A prostration is a bow to the ground in prayer, a bodily act of repentance.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-50-p0390": "The mind, darkened by the fall, can see its sins only when God's grace touches it, and the Church teaches us to ask for this gift with fasting and prostrations, especially in Lent.",
+      "shenouda-rep-p0023": "In His compassion God does not reveal all our sins at once, lest we feel worthless, but shows them gradually as we read and listen, so that cleansing continues throughout life.",
+      "theoliptos-innerwork-p0185": "Each prostration images our fall and confesses our sinfulness, and rising from it signifies repentance; joined to the invocation of Christ, it brings grace to soul and body."
+    },
+    "paragraphs": [
+      "St Ignatius begins with a humbling truth. The mind can see its sins only when the grace of God touches it; darkened by the fall, it cannot see them by itself. The sight of our sins is therefore a gift of God, and the Orthodox Church teaches her children to ask for it with fasting and prostrations, especially in the days of Lent. Pope Shenouda adds a word about the gentleness with which this gift is given. In His compassion, God does not show us all our sins and weaknesses at once, so that we are not crushed. Each time we hear spiritual teaching, read His book or other spiritual books, more of what needs healing is revealed, and so begins a cleansing that continues all our lives. St Theoliptos takes up the practice Ignatius names. Do not neglect prostration. Falling down is an image of our fall into sin and a confession of our sinfulness; rising up signifies repentance and the promise of a life of virtue. Let each prostration be joined to an inward calling on Christ.",
+      "The Psalmist asks for exactly this gift: [[s1]]. And another Psalm gives Theoliptos' practice its words: [[s2]]. The body bows, the heart asks to see, and God shows only as much as we can bear."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 18:12",
+        "tr": "brenton",
+        "quote": "Who will understand his transgressions? purge thou me from my secret sins"
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 94:6",
+        "tr": "brenton",
+        "quote": "Come, let us worship and fall down before him; and weep before the Lord that made us"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Can you make a few slow prostrations today, each with the name of Christ, asking Him to show you a sin not yet seen?",
+  "coherence": {
+    "agreement": "The sight of our sins is a gift of grace that the Church teaches us to ask for with fasting and prostrations in Lent; God shows us our sins gradually so that we are not crushed, and each prostration enacts our fall and our rising.",
+    "roles": {
+      "core": "St Ignatius gives the core: the mind sees its sins only when God's grace touches it; the Church teaches us to ask for this gift with fasting and prostrations, especially in Lent.",
+      "deepening": "Pope Shenouda deepens it: in compassion God does not reveal all our sins at once, and repentance becomes a lifelong cleansing.",
+      "application": "St Theoliptos applies it: let each prostration confess our fall and its rising express repentance, joined to the invocation of Christ."
+    },
+    "no_distortion": "'Body' in Theoliptos is offered in worship (body-temple).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern seeing one's sins and the Lenten practice of repentance.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Gift, God's gentleness, bodily practice.",
+        "voices": "Russian, modern Coptic and Byzantine voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: seeing one's sins as a gift and its practice.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Gift of grace, God reveals sins gradually, prostration as practice.",
+        "voices": "Brianchaninov, Shenouda III, Theoliptos.",
+        "fit": "Lengths 62/66/71 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Brianchaninov ch. 50 (sight of sins a gift of grace), Shenouda (repentance's progression) and Theoliptos (prostration with the invocation of Christ) agree. Ps 18:12 (19:12 KJV) and Ps 94:6 (95:6 KJV) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

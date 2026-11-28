@@ -1,0 +1,95 @@
+{
+  "id": "theodoros-century-027",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 27,
+    "paragraph": null,
+    "abba": null,
+    "label": "A Century of Spiritual Texts, 27"
+  },
+  "excerpt": {
+    "text": "The Lord dwells in the souls of the humble; but shameful passions fill the hearts of the proud. Nothing so strengthens these passions against us as arrogant thoughts, and nothing uproots the evil herbs of the soul so effectively as blessed humility. Hence humility is rightly called the executioner of passions.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 19,
+      "printed_end": 19,
+      "pdf": 254,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Pride feeds the passions, while humility uproots them and makes room for the Lord.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-uproots-passions"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contrast and conclusion.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear motive for humility.",
+      "reviewer_why": "Humility"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Humility is a key theme of the Century.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'The executioner of passions.'",
+      "reviewer_why": "Executioner of passions"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

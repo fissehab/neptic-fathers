@@ -1,0 +1,96 @@
+{
+  "id": "neilos-discourse-p0236",
+  "status": "published",
+  "use": "main",
+  "saint": "neilos-ascetic",
+  "speaker": null,
+  "work": "neilos-discourse",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Ascetic Discourse"
+  },
+  "excerpt": {
+    "text": "It is a terrible thing when the force of habit holds us fast, not allowing us to rise to the state of virtue which we possessed initially. For habit leads to a set disposition, and this in turn becomes what may be called 'second nature'; and it is hard to shift and alter nature. For though it may yield a little to pressure, it quickly reasserts itself.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 236,
+      "printed_end": 237,
+      "pdf": 166,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Habit hardens into second nature, so old ways must be resisted early and persistently.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "force-of-habit"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "daily-new-beginning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Expletive 'It is'; the thought is self-contained.",
+      "reviewer_why": "Expletive 'It'; self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete reasoning.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Realistic about habits.",
+      "reviewer_why": "Power of habit"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Habit and renunciation run through this section.",
+      "reviewer_why": "Neilos' theme"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'Second nature.'",
+      "reviewer_why": "Second nature"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to context.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": "Expletive 'It is a terrible thing': no outside referent.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,38 @@
+{
+ "themes": [
+  {
+   "id": "humility",
+   "level": "primary",
+   "label": "Humility",
+   "synonyms": [
+    "lowliness"
+   ],
+   "phrases": [
+    "feeling proud"
+   ]
+  },
+  {
+   "id": "watchfulness",
+   "level": "primary",
+   "label": "Watchfulness",
+   "synonyms": [
+    "nepsis"
+   ],
+   "phrases": [
+    "distracted thoughts"
+   ]
+  },
+  {
+   "id": "not-judging",
+   "level": "day-theme",
+   "parent": "humility",
+   "label": "Not judging",
+   "synonyms": [
+    "condemning"
+   ],
+   "phrases": [
+    "judging people"
+   ]
+  }
+ ]
+}

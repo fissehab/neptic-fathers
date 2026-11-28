@@ -1,0 +1,132 @@
+{
+  "id": "asceticism-06",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Cloak That Is Too Long",
+  "theme": "asceticism",
+  "day_theme": "renunciation",
+  "sayings": [
+    {
+      "id": "neilos-discourse-p0245",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-05-06-b",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-003-21",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Neilos of Ankyra, a monastic teacher in Asia Minor in the early fifth century, wrote the Ascetic Discourse found in the first volume of the Philokalia. The Spiritual Homilies attributed to St Macarius of Egypt speak, in the fifth homily, of whatever ties a person to the world. St Isaac the Syrian, the seventh-century bishop of Nineveh who became a solitary, urges this renunciation in one of the early homilies of his Ascetical Homilies. Here the world means attachment and passion, not God's creation.",
+  "meditation": {
+    "meanings": {
+      "neilos-discourse-p0245": "Possessions beyond bodily need hinder virtue as an over-long cloak trips the feet.",
+      "macarius-hom-05-06-b": "Any worldly thing, small or great, and any passion not fought against, becomes a fetter keeping the mind from God.",
+      "isaac-hom-003-21": "Let go of the small and superfluous to find what is great, and die to self in struggle rather than live in heedlessness."
+    },
+    "paragraphs": [
+      "St Neilos uses a homely picture. A cloak cut to fit the body is useful and seemly; one too long tangles the feet and hinders every task. So are possessions beyond our real needs: an obstacle to the work of virtue. The Macarian homily moves inward. It matters little whether the thing that ties a person is small or great; he is held down by it all the same. Whatever passion we do not resist bravely becomes the object of our love and so a fetter, keeping the mind from rising to God and serving Him alone. St Isaac turns this into a resolve. Abandon the small to find the great; spurn what is worthless to discover what is truly precious; become as one dead in this life, giving yourself to the struggle rather than drifting in heedlessness.",
+      "The Apostle gives the measure of the well-fitting cloak: [[s1]]. Need, not desire, decides how much is enough. The Lord's parable shows St Isaac's exchange of the small for the great in the merchant [[s2]]. He does not lose by selling; he gains the one thing worth having. The long cloak and the Macarian fetter are loosened in the same way, by a love for God that makes lesser things easier to leave. The question for today asks what is superfluous for us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Tim 6:8",
+        "tr": "kjv",
+        "quote": "And having food and raiment let us be therewith content",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Matt 13:46",
+        "tr": "kjv",
+        "quote": "Who, when he had found one pearl of great price, went and sold all that he had, and bought it",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What do I keep beyond my real need that hinders my prayer or service, and could I part with it today?",
+  "coherence": {
+    "agreement": "Possessions beyond our needs hinder virtue like an over-long cloak; any attachment we do not war against becomes a fetter keeping the mind from God, so we abandon the small to find the great.",
+    "roles": {
+      "core": "St Neilos gives the core: a cloak cut to fit is useful; one too long trips us; so possessions superfluous to our needs obstruct virtue.",
+      "deepening": "St Macarius deepens it: whatever passion a man does not bravely fight, small or great, holds him fast and keeps his mind from rising to God.",
+      "application": "St Isaac applies it: abandon what is small to find what is great; spurn the superfluous to discover what is truly valuable."
+    },
+    "no_distortion": "'World' in Macarius is worldly attachment (world-passions).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern renouncing what is superfluous.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Image, principle, counsel.",
+        "voices": "Byzantine, desert and Syriac voices.",
+        "fit": "The set is at the word limit."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about cutting away what is superfluous or binding.",
+        "agreement": "Neilos's cloak, Macarius's 'little or great' fetter and Isaac's 'abandon the small' agree.",
+        "progression": "Measure of possessions, then the inner fetter of any passion, then a resolve to die to the superfluous.",
+        "voices": "Three different Fathers (neilos-ascetic, macarius-homilies, isaac-syrian); 3 era buckets (byzantine-neptic, egyptian-desert, syriac).",
+        "fit": "Similar length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Neilos (Ascetic Discourse, PDF 173), Macarius Hom. 5.6 and Isaac Hom. 3 read in context. 1 Tim 6:8 and Matt 13:46 verified. Fixed in place: Neilos says superfluous possessions 'are an obstacle to virtue, and are strongly condemned'; our softening 'not evil in themselves' was removed.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

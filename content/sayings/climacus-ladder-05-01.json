@@ -1,0 +1,95 @@
+{
+  "id": "climacus-ladder-05-01",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 1,
+    "abba": null,
+    "label": "Step 5, 1"
+  },
+  "excerpt": {
+    "text": "Repentance is the renewal of baptism. Repentance is a contract with God for a second life. A penitent is a buyer of humility. Repentance is constant distrust of bodily comfort. Repentance is self-condemning reflection, and carefree self-care. Repentance is the daughter of hope and the renunciation of despair.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 29,
+      "printed_end": 29,
+      "pdf": 29,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Repentance is a renewal of baptism and a second life, born of hope and refusing despair.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "daily-new-beginning",
+    "hope-against-despair"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Definitions of a named subject.",
+      "reviewer_why": "Definitions stand alone"
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "A coherent run of the definitions, ending on hope against despair.",
+      "reviewer_why": "A complete run of definitions closing on hope and despair"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A rich, hopeful picture of repentance.",
+      "reviewer_why": "Core teaching on repentance"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The famous opening definitions of Step 5.",
+      "reviewer_why": "Opening definition of Step 5"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'The renewal of baptism' and 'daughter of hope' are classic.",
+      "reviewer_why": "'Renewal of baptism', 'daughter of hope' are classic"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "The paragraph continues with further definitions; the selection keeps their sense.",
+      "reviewer_why": "Cut inside para 1 at a sentence boundary; nothing omitted changes it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

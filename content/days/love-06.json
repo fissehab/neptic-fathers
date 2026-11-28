@@ -1,0 +1,133 @@
+{
+  "id": "love-06",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Our Life Is with Our Neighbour",
+  "theme": "love",
+  "day_theme": "love-of-neighbour",
+  "sayings": [
+    {
+      "id": "ward-anthony-009",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-26-69",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-03-02",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St Antony the Great (died 356), the father of Egyptian monasticism, speaks in the alphabetical collection of the Sayings of the Desert Fathers. St John Climacus, the seventh-century abbot of Sinai, discusses in Step 26 of The Ladder of Divine Ascent, on discernment, how to choose between two duties. The Fifty Spiritual Homilies, which tradition attributes to St Macarius the Egyptian and which come from fourth- or fifth-century monastic circles, describe in Homily 3 how brothers living together should rejoice in one another's labours, whether prayer, reading or work.",
+  "meditation": {
+    "meanings": {
+      "ward-anthony-009": "Our salvation is bound up with our neighbour: to win a brother is to win God, and to cause him to stumble is to sin against Christ.",
+      "climacus-ladder-26-69": "When a brother comes while we are praying, love takes precedence, because prayer is one virtue while love embraces them all.",
+      "macarius-hom-03-02": "In a community each brother's prayer, reading and work belong to all, so each should rejoice in another's labour as his own."
+    },
+    "paragraphs": [
+      "St Antony, who spent years alone in the desert, still says that our life and our death are with our neighbour. If we gain our brother we have gained God; if we cause him to stumble, we have sinned against Christ. St John Climacus shows how seriously this is meant. Sometimes we are standing at prayer when a brother comes, and we must either break off our prayer or grieve him by leaving him unanswered. Love, he says, is greater than prayer, for prayer is one particular virtue, while love embraces all the virtues. This is not a contempt for prayer but discernment about what God asks in the moment. The homilies of St Macarius apply the same love to common life. The one at work should say of the one at prayer that his brother's treasure is common and therefore his own; the one who prays should count the reader's profit as his own; and the worker should know that his service is for all.",
+      "St Antony's words closely echo the Apostle Paul, who warns those careless of a weaker brother's conscience: [[s1]]. Christ so identifies Himself with our neighbour that a wound given to a brother is given to Him. The homily continues with St Paul's image of the body, whose members serve one another: [[s2]]. In such a body there is no room for envy or for judging the brother whose gift differs from ours, for his gain is ours. Our salvation is not worked out in isolation but among the people God has placed beside us, and our love for them is the measure of our love for Him."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Cor 8:12",
+        "tr": "kjv",
+        "quote": "But when ye sin so against the brethren, and wound their weak conscience, ye sin against Christ",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Cor 12:26",
+        "tr": "kjv",
+        "quote": "And whether one member suffer, all the members suffer with it; or one member be honoured, all the members rejoice with it",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When someone interrupts my plans today, can I receive the person as a gift from God rather than a hindrance?",
+  "coherence": {
+    "agreement": "Our life and our death are with our neighbour, for to win a brother is to win God; when prayer and a brother's need conflict love comes first, and in a community each one's labour belongs to all.",
+    "roles": {
+      "core": "St Antony gives the core: our life and our death is with our neighbour; if we gain our brother we have gained God, if we scandalise him we sin against Christ.",
+      "deepening": "St John Climacus deepens it: if a brother comes while we pray, love is greater than prayer, for it embraces all the virtues.",
+      "application": "St Macarius applies it: let the one at work say of the one at prayer, 'His treasure is common, and therefore mine.'"
+    },
+    "no_distortion": "'Love is greater than prayer' in Climacus concerns a concrete choice, not a devaluing of prayer.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about love of neighbour.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, priority, communion of labours.",
+        "voices": "Desert and Sinai voices: two buckets.",
+        "fit": "Antony's saying is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about love of neighbour as the way to God.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Antony's principle, then love above prayer, then shared gifts in community.",
+        "voices": "Three different Fathers (antony-great, john-climacus, macarius-homilies); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Antony 9, Climacus 26.69 (love greater than prayer, in a concrete choice; the meditation says expressly this is not contempt for prayer) and Macarian Homily 3 (credited to the tradition, as is proper) agree. 1 Cor 8:12 apt; 1 Cor 12:26 is the image Homily 3 itself develops.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

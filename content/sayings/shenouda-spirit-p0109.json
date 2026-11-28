@@ -1,0 +1,96 @@
+{
+  "id": "shenouda-spirit-p0109",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_spirit",
+  "translation": "shenouda-spirit-copt-1998",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Chapter 7: In the Concept of Rest and Labour"
+  },
+  "excerpt": {
+    "text": "The spiritual man finds his rest in God, no matter how problems surround him. He places God between himself and the problems. So he does not think about the problem but about God who will solve it. In every problem that faces him, he says: “The Lord exists”. His faith that God will interfere to solve the problem gives him inner comfort and peace in the heart, based on faith in God and in His work.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 109,
+      "printed_end": 109,
+      "pdf": 111,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "In trouble, put God between yourself and the problem and think of Him rather than of it; this faith brings inner peace.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "freedom-from-cares",
+    "faith-in-battle"
+  ],
+  "day_themes": [
+    "freedom-from-cares",
+    "inner-peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practice and its fruit (peace) in one paragraph.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel against anxiety by trust in God.",
+      "reviewer_why": "Practical trust in trouble"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "His recurring teaching on rest and submission to God.",
+      "reviewer_why": "Theme of rest in God"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'Places God between himself and the problems' and 'The Lord exists' are memorable.",
+      "reviewer_why": "'Places God between himself and the problems' is vivid"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stops before a personal anecdote; nothing lost.",
+      "reviewer_why": "Faithful"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Rest in God amid problems; quoted words only his own short motto 'The Lord exists' (3 words, not Scripture).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

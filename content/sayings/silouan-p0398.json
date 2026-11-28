@@ -1,0 +1,96 @@
+{
+  "id": "silouan-p0398",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XII 'On the Saints'"
+  },
+  "excerpt": {
+    "text": "The Saints were people just like all of us. Many of them started with grievous sins but through repentance they attained to the Kingdom of Heaven. And everyone who reaches the Kingdom of Heaven does so through repentance, which the Merciful Lord granted us by His sufferings.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 398,
+      "printed_end": 398,
+      "pdf": 408,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The saints were people like us, many beginning in grievous sin; everyone reaches the Kingdom through repentance, which Christ's sufferings gave us.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "saints",
+    "hope"
+  ],
+  "day_themes": [
+    "repentance-and-hope",
+    "repentance-as-sacrifice"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "No outside referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One complete thought.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Encouraging.",
+      "reviewer_why": "Hope through repentance."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Repentance as the universal way recurs throughout.",
+      "reviewer_why": "Repentance is central, though this is a plainer statement."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'People just like all of us' is plain and memorable.",
+      "reviewer_why": "Clear, plain but quotable ('people just like all of us')."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Unchanged.",
+      "reviewer_why": "Its own paragraph."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Checked on pdf 408. | Reviewer: Checked on pdf 408.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "peter-discourses-p0224",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-discourses",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Peter of Damaskos, Twenty-Four Discourses, V: Patient Endurance"
+  },
+  "excerpt": {
+    "text": "Endurance is like an unshakeable rock in the winds and waves of life. However the tempest batters him, the patient man remains steadfast and does not turn back; and when he finds relief and joy, he is not carried away by self-glory: he is always the same, whether things are hard or easy, and for this reason he is proof against the snares of the enemy.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 224,
+      "printed_end": 224,
+      "pdf": 770,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Endurance is an unshakeable rock: the patient man is the same in hardship and in ease, and so is proof against the enemy.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "patience-in-trials",
+    "steadfastness"
+  ],
+  "day_themes": [
+    "patience-in-trials",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on passions and virtues: a teaching to take into the day.",
+      "reviewer_why": "Steadfastness in trials."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The climax of the discourse on patient endurance.",
+      "reviewer_why": "Central in the discourse on endurance."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Rock in the winds and waves of life.",
+      "reviewer_why": "Unshakeable rock in wind and waves."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Context confirms."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

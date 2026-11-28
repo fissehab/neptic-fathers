@@ -1,0 +1,97 @@
+{
+  "id": "macarius-hom-12-12",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 12,
+    "paragraph": 12,
+    "abba": null,
+    "label": "Homily 12, §12"
+  },
+  "excerpt": {
+    "text": "If then, you seek the Lord in the depth, there you find Him. If you seek in the water, you find Him there, doing wonders. If you seek Him in the den, there you find Him between two lions, guarding the righteous Daniel. If you seek Him in fire, there you find Him, succouring His servants. If you seek Him in the mountain, there you find Him with Elias and Moses. He is everywhere—beneath the earth, and above the heavens, and within us as well.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 95,
+      "printed_end": 95,
+      "pdf": 151,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "The Lord who was with Daniel, the Three Children and the prophets is everywhere, and within us as well.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "omnipresence",
+    "god-within"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "faith-in-battle"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'If then' opens a fresh series; the subject is named at once.",
+      "reviewer_why": "\"If then\" follows the babe image, but the litany stands alone"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Litany and conclusion.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Comforts with God's presence in every trial.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "God's presence within the soul is a constant Macarian theme.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Rhythmic litany of biblical scenes.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. OCR: page image (PDF 151) reads \"He is everywhere—beneath the earth\"; the dash is lost in the record and should be restored.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

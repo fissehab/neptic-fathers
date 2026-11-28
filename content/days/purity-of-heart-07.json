@@ -1,0 +1,145 @@
+{
+  "id": "purity-of-heart-07",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Pure Shall See God",
+  "theme": "purity-of-heart",
+  "day_theme": "pure-in-heart-see-god",
+  "sayings": [
+    {
+      "id": "macarius-hom-17-10",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-14-09-b",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0282",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "The Fifty Spiritual Homilies attributed to St Macarius of Egypt contrast, in the seventeenth homily, those who only speak of spiritual things with those who have tasted them. St John Cassian (c. 360-c. 435) records in his fourteenth Conference the teaching of Abba Nesteros, an elder of the Egyptian desert, on spiritual knowledge and the understanding of Scripture. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, wrote of his yearning for God in notes published by his disciple, Archimandrite Sophrony.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-17-10": "As a fish cannot live out of water, no one can know the mysteries and wisdom of God without the Lord Jesus and the working of divine power.",
+      "cassian-conf-14-09-b": "Eloquence is not insight: the hidden mysteries open only to a pure soul illumined by the Holy Spirit, not to human learning.",
+      "silouan-p0282": "God gives Himself freely to anyone who humbles himself; knowing God needs no money or possessions, only humility."
+    },
+    "paragraphs": [
+      "St Macarius teaches that as a fish cannot live out of the water, nor anyone see light without eyes, so no one can know the mysteries and wisdom of God without the Lord Jesus and the working of divine power. Abba Nesteros deepens this. A ready tongue and elegant speech are one thing; to gaze with the pure eye of the soul into the hidden mysteries of the heavenly words is quite another, and it is gained by no human learning, but only by purity of soul through the illumination of the Holy Spirit. St Silouan rejoices that this way is open to everyone. The Lord not only forgives our sins but lets the soul know Him as soon as she humbles herself; the poorest can humble himself and know God in the Holy Spirit, for this needs no money or possessions, only humility.",
+      "This is the promise of the Beatitude: [[s1]]. The Fathers do not make this vision a reward for cleverness; it is the gift of grace to a heart made pure and humble. Through the prophet God says on whom His regard rests: [[s2]]. The seeing goes both ways. God looks upon the humble, and the humble, purified by His grace, come to know Him. For all three Fathers, the knowledge of God begins not with more learning but with a lowly and cleansed heart."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 5:8",
+        "tr": "kjv",
+        "quote": "Blessed are the pure in heart: for they shall see God",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Isa 66:2",
+        "tr": "brenton",
+        "quote": "to whom will I have respect, but to the humble and meek, and the man that trembles at my words",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where do I lean on my own cleverness today, instead of humbling myself before God?",
+  "coherence": {
+    "agreement": "Without the Lord Jesus no one knows the mysteries of God; they open not to eloquence or learning but to a pure soul enlightened by the Spirit, and the poorest may come to know God, needing no money or learning, only humility.",
+    "roles": {
+      "core": "St Macarius gives the core: as a fish cannot live out of water, so without the Lord Jesus no one can know the mysteries and wisdom of God.",
+      "deepening": "Abba Nesteros in Cassian deepens it: a ready tongue is one thing; to gaze into heavenly mysteries is given by no human learning, only by purity of soul and the illumination of the Holy Spirit.",
+      "application": "St Silouan applies it: the poorest wretch can humble himself and know God in the Holy Spirit; there is no need of money or possessions, only of humility."
+    },
+    "no_distortion": "'Knowledge' in Macarius and Nesteros is knowledge of God (knowledge-gnosis); Silouan's 'know God' is the same, and human learning is set aside by all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern knowing God through grace and purity rather than learning.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, condition, the humble way open to all.",
+        "voices": "Desert and modern Athonite voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about knowing God by grace and purity or humility, not by learning.",
+        "agreement": "Consistent: 'knowledge' is gnosis in all three.",
+        "progression": "Without Christ no one knows God's mysteries, then purity of soul and the Spirit's illumination, then humility as the open way for anyone.",
+        "voices": "Three different Fathers (macarius-homilies, nesteros, silouan); 2 era buckets (egyptian-desert, modern).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accept. Read Macarius Hom. 17.8-14, Cassian Conf. 14.9-10 (Nesteros himself opens ch. 9 with Mt 5:8 and requires practical purification before spiritual knowledge), Silouan, Yearning for God pp. 281-283, and Isa 66:2. The commentary does not set grace against ascetic labour: it speaks of 'a heart made pure and humble' and sets aside only cleverness and human learning, as all three do. No changes.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "date": "2026-11-28",
+        "by": "composer",
+        "change": "set recomposed after set review",
+        "previous_sayings": [
+          "macarius-hom-17-10",
+          "cassian-conf-14-09-b",
+          "ward-epiphanius-011"
+        ],
+        "previous_selection_reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Rejected: theme drift and two senses of knowledge. Repair: swap ward-epiphanius-011 (see half2_proposals.json). Min 3."
+      },
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-E",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": []
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

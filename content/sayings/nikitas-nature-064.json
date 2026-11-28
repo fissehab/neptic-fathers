@@ -1,0 +1,100 @@
+{
+  "id": "nikitas-nature-064",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-nature",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 2,
+    "number": 64,
+    "paragraph": null,
+    "abba": null,
+    "label": "Nikitas Stithatos, On the Inner Nature of Things and on the Purification of the Intellect: One Hundred Texts 64"
+  },
+  "excerpt": {
+    "text": "Stillness is an undisturbed state of the intellect, the calm of a free and joyful soul, the tranquil unwavering stability of the heart in God, the contemplation of light, the knowledge of the mysteries of God, consciousness of wisdom by virtue of a pure mind, the abyss of divine intellections, the rapture of the intellect, intercourse with God, an unsleeping watchfulness, spiritual prayer, untroubled repose in the midst of great hardship and, finally, solidarity and union with God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 125,
+      "printed_end": 125,
+      "pdf": 960,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Stillness is the undisturbed intellect, the heart's stability in God, unsleeping watchfulness, spiritual prayer and union with God.",
+  "senses": {
+    "watch": "watch-nepsis",
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "stillness",
+    "watchfulness",
+    "prayer"
+  ],
+  "subthemes": [
+    "inner-stillness"
+  ],
+  "day_themes": [
+    "stillness",
+    "hesychia"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole text 64."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete definition."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on stillness, watchfulness, prayer: a teaching to take into the day.",
+      "reviewer_why": "Shows the goal of stillness."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stillness is his chief theme in II, 63-67.",
+      "reviewer_why": "Stillness is a key Nikitas theme."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "A rich litany defining stillness.",
+      "reviewer_why": "A rich litany; less concrete image."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "65 adds that beginners need silence; does not alter."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

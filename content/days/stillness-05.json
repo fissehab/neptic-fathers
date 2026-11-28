@@ -1,0 +1,132 @@
+{
+  "id": "stillness-05",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Stillness of Hesychia",
+  "theme": "stillness",
+  "day_theme": "hesychia",
+  "sayings": [
+    {
+      "id": "nikitas-nature-064",
+      "role": "core"
+    },
+    {
+      "id": "ward-arsenius-013",
+      "role": "deepening"
+    },
+    {
+      "id": "neilos-discourse-p0230",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and a disciple of St Symeon the New Theologian, wrote the hundred texts On the Inner Nature of Things found in the fourth volume of the Philokalia. St Arsenius the Great left the imperial court for the desert of Scetis and died around 449; his saying comes from the Sayings of the Desert Fathers. St Neilos the Ascetic, a monk of the early fifth century, wrote the Ascetic Discourse in the Philokalia's first volume, counselling those newly withdrawn from the world.",
+  "meditation": {
+    "meanings": {
+      "nikitas-nature-064": "Stillness is the undisturbed intellect and the heart stable in God, unsleeping watchfulness, spiritual prayer and, at last, union with God.",
+      "ward-arsenius-013": "Arsenius kept apart from the brethren not for lack of love but because he could not divide himself between the one will of heaven and the many wills of men.",
+      "neilos-discourse-p0230": "Stillness is hard at first because memory stirs up the impurity that busyness had hidden, but in time it frees the intellect from impure thoughts."
+    },
+    "paragraphs": [
+      "Nikitas Stithatos gathers into one long sentence what the Fathers mean by hesychia: an undisturbed intellect, the calm of a free and joyful soul, the heart standing firm in God, unsleeping watchfulness, spiritual prayer, untroubled repose even in great hardship, and finally union with God. Stillness is not emptiness; it is fullness in God. St Arsenius shows what it can cost. When Abba Mark asks why he avoids the brethren, he answers that God knows he loves them, but he cannot live with God and with men, for the heavenly hosts have one will and men have many. His withdrawal is not coldness but undivided attention. St Neilos then speaks honestly to beginners. Those newly come to stillness find it hard, because memory, no longer drowned by many occupations, stirs up the impurity within. Yet he promises that, though hard, stillness will in time free the intellect from such disturbance.",
+      "The Psalmist hears God Himself command what Nikitas describes: [[s1]]. Knowledge of God is joined to ceasing from agitation. The prophet Elijah learned the same on Horeb. The Lord was not in the wind, nor in the earthquake, nor in the fire: [[s2]]. God came in quietness to the one who had withdrawn to the mountain. When the first silence feels uncomfortable, Neilos' counsel helps: the turmoil that rises is not a sign that stillness is failing, but that it has begun its slow work."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 45:10",
+        "tr": "brenton",
+        "quote": "Be still, and know that I am God",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "3 Kgdms 19:12",
+        "tr": "brenton",
+        "quote": "and after the fire the voice of a gentle breeze",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I keep a few minutes of silence today and old thoughts rise up, will I stay quietly before God?",
+  "coherence": {
+    "agreement": "Stillness is the intellect undisturbed and the heart stable in God; Arsenius avoided men not from lack of love but because one cannot live with God and men divided, and stillness, though hard at first, in time frees the mind.",
+    "roles": {
+      "core": "Nikitas Stithatos gives the core: stillness is an undisturbed intellect, the heart's stability in God, unsleeping watchfulness and union with God.",
+      "deepening": "St Arsenius deepens it: 'God knows that I love you, but I cannot live with God and with men.'",
+      "application": "St Neilos applies it: stillness is hard at first, for memory stirs up the filth within, but in time it frees the intellect."
+    },
+    "no_distortion": "'Watchfulness' in Nikitas is nepsis (watch-nepsis); 'knowledge' is knowledge of God; Arsenius' withdrawal is a vocation, not contempt.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern hesychia.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Definition, motive, practical warning.",
+        "voices": "Byzantine and desert voices: two buckets.",
+        "fit": "Nikitas is long."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: hesychia, its nature and cost.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Definition, why one withdraws, why it is hard at first.",
+        "voices": "Nikitas, Arsenius, Neilos (two Philokalia).",
+        "fit": "Lengths 78/58/60 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Nikitas Stithatos (Inner Nature 64), Arsenius 13 and Neilos (newly withdrawn, stillness hard at first) verified. Ps 45:10 LXX and 3 Kgdms 19:12 verified. Ps 15:8 is not used here.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

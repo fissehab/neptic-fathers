@@ -1,0 +1,99 @@
+{
+  "id": "cassian-discrimination-p0095",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "moses-cassian",
+  "work": "cassian-discrimination",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Holy Fathers of Sketis and on Discrimination"
+  },
+  "excerpt": {
+    "text": "We give up country, family, possessions and everything worldly in order to acquire purity of heart. If we forget this purpose we cannot avoid frequently stumbling and losing our way, for we will be walking in the dark and straying from the proper path. This has happened to many men who at the start of their ascetic life gave up all wealth, possessions and everything worldly, but who later flew into a rage over a fork, a needle, a rush or a book.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 95,
+      "printed_end": 95,
+      "pdf": 58,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Renunciation is for purity of heart; forget that aim and a man who gave up everything may rage over a needle.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "asceticism"
+  ],
+  "subthemes": [
+    "aim-of-the-ascetic-life"
+  ],
+  "day_themes": [
+    "pure-in-heart",
+    "renunciation"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear on its own.",
+      "reviewer_why": "'this purpose' is purity of heart, named in sentence one"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Aim, danger and example.",
+      "reviewer_why": "Aim, consequence and example in one unit"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Recalls the purpose behind every discipline.",
+      "reviewer_why": "Remember why we renounce"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Purity of heart as the monk's aim is Cassian's (Abba Moses's) central teaching.",
+      "reviewer_why": "Abba Moses' central teaching on the skopos of purity of heart"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The fork and the needle.",
+      "reviewer_why": "Raging over a needle after giving up everything"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Abba Moses's own point here.",
+      "reviewer_why": "The following text (love of neighbour) only extends it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Abba Moses' famous goal/purpose teaching; speaker moses-cassian correct.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

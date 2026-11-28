@@ -1,0 +1,98 @@
+{
+  "id": "matthew-prayer-p0051",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 2: Degrees of Prayer"
+  },
+  "excerpt": {
+    "text": "The more we progress, the more we feel our deficiency and disability. So much so that when we reach a high point we look around as though we have not made any progress. Such is the action of grace; it hides our progress from our eyes that we might not fall into pride or vanity. Paradoxically, inasmuch as we become more dominated by a feeling of deficiency, we have good reason to believe that we have covered a good distance.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 51,
+      "printed_end": 52,
+      "pdf": 49,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Grace hides our progress from us so that we do not become proud; feeling poorer is often the sign that we have grown.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "prayer"
+  ],
+  "subthemes": [
+    "humility-before-god",
+    "vainglory",
+    "hope-against-despair"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "vainglory"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Begins with its own subject ('we'); no backward reference.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Gives the experience, its cause in grace, and the paradox.",
+      "reviewer_why": "Complete paradox"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Comforts those who feel they make no progress.",
+      "reviewer_why": "Comforts and humbles"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Part of his teaching on growth in meditation and prayer.",
+      "reviewer_why": "Progress in meditation"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paradox: the sense of deficiency is the measure of distance covered.",
+      "reviewer_why": "Grace hides progress: striking paradox"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole sentences across the page turn; meaning intact.",
+      "reviewer_why": "Faithful. OCR checked (pdf 49-50)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Paradox of hidden progress in prayer, a classic patristic insight in his own voice; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

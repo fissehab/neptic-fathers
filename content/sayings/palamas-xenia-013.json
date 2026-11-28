@@ -1,0 +1,98 @@
+{
+  "id": "palamas-xenia-013",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-xenia",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 13,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Gregory Palamas, To the Most Reverend Nun Xenia 13"
+  },
+  "excerpt": {
+    "text": "As the death of the soul is authentic death, so the life of the soul is authentic life. Life of the soul is union with God, as life of the body is its union with the soul. As the soul was separated from God and died in consequence of the violation of the commandment, so by obedience to the commandment it is again united to God and is quickened.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 297,
+      "printed_end": 297,
+      "pdf": 1144,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "As separation from God is the soul's true death, union with God through obedience is its true life.",
+  "senses": {
+    "body": "body-temple",
+    "obedience": "obedience-to-god"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "life-and-death-of-the-soul"
+  ],
+  "day_themes": [
+    "death-of-the-soul",
+    "obedience-to-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole text 13."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete teaching."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on repentance: a teaching to take into the day.",
+      "reviewer_why": "Life and death of the soul."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Death and life of the soul frame the opening of the letter.",
+      "reviewer_why": "Central to the letter to Xenia."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Parallel of soul-body and God-soul.",
+      "reviewer_why": "Clear parallels."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Context consistent."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Text passes all six criteria, but senses.obedience = 'obedience-to-elder' is wrong: the text speaks of obedience to God's commandment. Use 'obedience-to-god' and resubmit. | Lead: sense tag corrected per the Reviewer (all scores >=4); accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

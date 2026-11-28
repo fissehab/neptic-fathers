@@ -1,0 +1,102 @@
+{
+  "id": "macarius-hom-15-08",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 8,
+    "abba": null,
+    "label": "Homily 15, §8"
+  },
+  "excerpt": {
+    "text": "If you see a man with one eye, be not divided in your heart, but look upon him as if he were whole. If a man is maimed of one hand, see him as not maimed, the lame as straight, the palsied as whole. This is purity of heart, when you see sinners or sick people, to have compassion on them and be tender-hearted towards them.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 109,
+      "printed_end": 109,
+      "pdf": 165,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Purity of heart is to look on the sinful and the sick without division or contempt, with compassion and tenderness.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "love"
+  ],
+  "subthemes": [
+    "pure-eye",
+    "compassion"
+  ],
+  "day_themes": [
+    "not-judging",
+    "pure-in-heart-see-god",
+    "love-of-neighbour",
+    "love-of-sinners"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained counsel with its own definition.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Images and the definition they illustrate.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A searching, practical definition of purity of heart.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One of the best-known Macarian definitions; the core of Homily 15 §8 on not judging.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'See him as not maimed, the lame as straight.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "The preceding sentence (never judge anyone) frames it; the excerpt carries that sense itself.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

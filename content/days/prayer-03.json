@@ -1,0 +1,131 @@
+{
+  "id": "prayer-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Praying Through Dryness",
+  "theme": "prayer",
+  "day_theme": "dryness-in-prayer",
+  "sayings": [
+    {
+      "id": "cassian-conf-04-03",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-020-03",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0236",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Daniel, a priest of Scetis and disciple of Abba Paphnutius, answers Cassian and his companion Germanus in the fourth of St John Cassian's Conferences; they had asked why a mind full of fervour should suddenly become dry and heavy. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes on heaviness at the night vigil in the twentieth of his Ascetical Homilies. Fr Matthew the Poor (1919-2006), a Coptic Orthodox monk of the Monastery of St Macarius in the Egyptian desert, writes on spiritual aridity in Orthodox Prayer Life.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-04-03": "The Elders give three causes of spiritual dryness: our own carelessness, the assaults of the devil, or the permission of the Lord.",
+      "isaac-hom-020-03": "God permits coldness and heaviness to train and test us, and if we rouse ourselves and make a little effort, grace returns at once with a new strength.",
+      "matthew-prayer-p0236": "Dryness takes away the comfort of prayer, not the power to pray; the real danger begins when we stop praying because of it and start murmuring against God."
+    },
+    "paragraphs": [
+      "Abba Daniel begins with discernment. The Elders taught that dryness of mind has three possible causes: our own carelessness, the assaults of the devil, or the permission of the Lord. Not every dryness is a punishment, and not every dryness is innocent; we look honestly at our lives, without either panic or excuse. St Isaac speaks of the third cause. God permits coldness and heaviness to come upon us in order to train and test us. If we zealously rouse ourselves and compel ourselves a little to shake them off, grace draws near again as before, bringing a new strength that hides within it every good thing. In the same homily he counsels that if we cannot keep our usual labours, we should at least stay wakeful and pray in the heart. Fr Matthew applies this with clarity. Aridity does not remove the power to pray or to persist in prayer; it only removes the consolation we had come to lean on. The danger comes when prayer stops on the pretext of dryness, for then the spiritual life ebbs and murmuring against God begins.",
+      "The psalmist prays from exactly such a place: [[s1]]. His thirst is itself a prayer, and the dry land does not silence him. The Lord told the parable of the persistent widow for this purpose: [[s2]]. Dryness is a time to keep the rule of prayer simply and faithfully, without demanding feelings. When consolation returns, as St Isaac promises it will, we will have learned to pray for God's sake and not for our own comfort."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 62:1",
+        "tr": "brenton",
+        "quote": "my soul has thirsted for thee: how often has my flesh longed after thee, in a barren and trackless and dry land",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 18:1",
+        "tr": "kjv",
+        "quote": "men ought always to pray, and not to faint",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "If my prayer feels dry today, will I still keep my rule faithfully, without complaint?",
+  "coherence": {
+    "agreement": "Dryness in prayer may come from our carelessness, the enemy, or God's permission; when God allows it He trains us, and a little effort brings grace back, so we never stop praying because comfort is gone.",
+    "roles": {
+      "core": "Abba Daniel in Cassian gives the core: dryness has three causes, our carelessness, the devil's assault, or the Lord's permission.",
+      "deepening": "St Isaac deepens the third cause: God permits coldness to train us, and a little effort to rouse ourselves brings grace near again.",
+      "application": "Fr Matthew applies it: dryness removes the comfort of prayer, not the power to pray; the danger is to stop praying and begin murmuring."
+    },
+    "no_distortion": "'Dryness', 'coldness' and 'aridity' are the same loss of felt consolation in prayer; none of the three treats it as sin in itself.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three concern dryness in prayer.",
+        "agreement": "Fully consistent; Matthew's warning against murmuring matches Isaac's call to rouse oneself.",
+        "progression": "Causes, God's purpose, what to do.",
+        "voices": "Desert, Syriac and modern Coptic voices.",
+        "fit": "Similar length and calm tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about dryness in prayer.",
+        "agreement": "Consistent; Isaac's God-permitted coldness is Daniel's third cause.",
+        "progression": "Three causes, then God's purpose and our response, then do not stop praying.",
+        "voices": "Three different Fathers (daniel-cassian, isaac-syrian, matthew-poor); 3 era buckets (egyptian-desert, modern, syriac).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Abba Daniel, rightly named as Cassian's speaker (Conf. 4.3, the three causes of dryness, answering Cassian and Germanus), Isaac Hom. 20 (God permits coldness to train us; if we rouse ourselves a little, grace returns) and Fr Matthew on aridity agree. Isaac's synergy is stated as he states it, with grace as the giver; no semi-Pelagian reading. Ps 62:1 (63:1 KJV) and Lk 18:1 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

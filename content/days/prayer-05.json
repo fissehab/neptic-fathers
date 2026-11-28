@@ -1,0 +1,131 @@
+{
+  "id": "prayer-05",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Calling on the name of Jesus",
+  "theme": "prayer",
+  "day_theme": "jesus-prayer",
+  "sayings": [
+    {
+      "id": "hesychios-watchfulness-005",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-1-51-p0254",
+      "role": "deepening"
+    },
+    {
+      "id": "philimon-discourse-p0347",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Hesychios the Priest, associated with Sinai and probably of the eighth or ninth century, wrote On Watchfulness and Holiness, a series of short chapters found in the first volume of the Philokalia; attentiveness, for him, is the inner watch over the heart. Unseen Warfare is a Western book on spiritual combat that St Nicodemus of the Holy Mountain reworked in the eighteenth century and St Theophan the Recluse revised in the nineteenth; its later chapters teach the Jesus Prayer. Abba Philimon was an Egyptian anchorite whose counsels to a troubled brother are preserved in A Discourse on Abba Philimon, also in the Philokalia. The Jesus Prayer is the short invocation of the Lord's name, repeated with attention.",
+  "meditation": {
+    "meanings": {
+      "hesychios-watchfulness-005": "Attentiveness is a stillness of heart in which the heart unceasingly calls on Jesus Christ, confesses Him who forgives sins and with His help faces its enemies.",
+      "unseen-warfare-1-51-p0254": "The Jesus Prayer holds first place because it joins the soul to Christ, the only door to union with God.",
+      "philimon-discourse-p0347": "Abba Philimon counsels a distracted brother to keep watch in his heart and to say the Jesus Prayer inwardly with awe and trembling."
+    },
+    "paragraphs": [
+      "St Hesychios begins with the heart. Attentiveness, he says, is a stillness that no thought breaks, and in that stillness the heart breathes the name of Jesus Christ, the Son of God, without ceasing. It confesses the One who alone forgives sins, and with His help it faces its enemies with courage. Unseen Warfare explains why this invocation is given the chief place: it joins the soul to the Lord Jesus, and He is the only door to union with God, which is the goal of all prayer. Abba Philimon then makes it a simple counsel for a brother whose mind kept wandering: keep watch in your heart, and with that watchfulness say inwardly, with awe and trembling, the words of the prayer. The stillness of Hesychios, the reason given in Unseen Warfare and the practice of Philimon describe one road into the presence of Christ.",
+      "The words of the prayer are the cry of the Gospel itself. The blind man by the road at Jericho called out [[s1]], and the Lord stopped and gave him sight. The Apostle Peter, standing before the council after a lame man was healed, declared of Christ [[s2]]. To call on that name with attention is to stand where the blind man stood, asking for mercy from the only One who can give it. Abba Philimon asks for awe as well as words, and his counsel can be carried into any ordinary day: a few quiet moments, the heart watched, the holy name said with reverence, and mercy asked for as the blind man asked for it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 18:38",
+        "tr": "kjv",
+        "quote": "Jesus, thou Son of David, have mercy on me"
+      },
+      {
+        "id": "s2",
+        "ref": "Acts 4:12",
+        "tr": "kjv",
+        "quote": "there is none other name under heaven given among men, whereby we must be saved"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "At what moment today could you stop, gather your attention into your heart, and say the Jesus Prayer slowly with awe?",
+  "coherence": {
+    "agreement": "Attentiveness is a still heart that unceasingly calls on Jesus Christ; His prayer holds first place because it joins the soul to Him, the only door to God; so keep watch in the heart and say it with awe.",
+    "roles": {
+      "core": "St Hesychios gives the core: attentiveness is the heart's stillness in which it invokes Jesus Christ without ceasing.",
+      "deepening": "Unseen Warfare explains its primacy: the Jesus Prayer joins the soul to Christ, the only door to union with God.",
+      "application": "Abba Philimon gives the practice: keep watch in your heart and say in your mind with awe, 'Lord Jesus Christ, have mercy upon me.'"
+    },
+    "no_distortion": "'Watchfulness' and 'attentiveness' are nepsis in all three; Unseen Warfare's 'union with God' is communion through Christ, stated in Orthodox terms.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about the Jesus Prayer.",
+        "agreement": "No tension; each confirms the others.",
+        "progression": "Definition, reason, practice.",
+        "voices": "Sinai, Russian and desert voices.",
+        "fit": "Short sayings of matching tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Each saying is about the invocation of Jesus held in the heart.",
+        "agreement": "Hesychios' attentive invocation, Unseen Warfare's reason for its primacy and Philimon's counsel agree exactly.",
+        "progression": "Definition, why it holds first place (union with Christ), then a one-line practice: clean build.",
+        "voices": "Hesychios, Unseen Warfare, Philimon: three voices; two Philokalia items, within the limit.",
+        "fit": "Philimon is only 23 words, but the short counsel suits the application slot."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Clear core-why-practice set on the Jesus Prayer. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Hesychios 5, Unseen Warfare 1.51 (the Jesus Prayer joins the soul to Christ, the only door; context cites Jn 14:6) and Philimon's counsel (Philokalia vol. 2, to the brother John) are faithfully paraphrased. Lk 18:38 and Acts 4:12 checked; Peter before the council after the healing of the lame man is accurate. Context note accurate (Hesychios ?8th-9th c. per Philokalia).",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

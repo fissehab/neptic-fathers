@@ -1,0 +1,98 @@
+{
+  "id": "macarius-hom-15-44",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 44,
+    "abba": null,
+    "label": "Homily 15, §44"
+  },
+  "excerpt": {
+    "text": "God and His angels came for thy salvation. The King, the King's Son, held council with His Father, and the Word was sent, and put on the garment of flesh, and concealed His own Godhead, that like might be saved by like, and laid down His life upon the cross. So great is the love of God towards man. The Immortal chose to be crucified for thee.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 128,
+      "printed_end": 128,
+      "pdf": 184,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "The Word took flesh and died on the cross for each of us; the Immortal chose to be crucified out of love.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "incarnation",
+    "cross"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "thanksgiving",
+    "the-cross"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained proclamation.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Incarnation, cross and their meaning.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Moves to gratitude and love.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The dignity of man shown in God's coming crowns Homily 15.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'The Immortal chose to be crucified for thee.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

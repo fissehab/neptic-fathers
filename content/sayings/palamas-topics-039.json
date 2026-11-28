@@ -1,0 +1,95 @@
+{
+  "id": "palamas-topics-039",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-topics",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 39,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Gregory Palamas, One Hundred and Fifty Texts 39"
+  },
+  "excerpt": {
+    "text": "After our forefather's transgression in paradise through the tree, we suffered the death of our soul - which is the separation of the soul from God - prior to our bodily death; yet although we cast away our divine likeness, we did not lose our divine image.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 363,
+      "printed_end": 363,
+      "pdf": 1193,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Through the fall we lost God's likeness and suffered the soul's death, yet we did not lose His image.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "image-and-likeness"
+  ],
+  "day_themes": [
+    "image-and-likeness",
+    "return-to-the-image"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Clear on its own."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Complete in itself, though it opens onto a wider argument in the text.",
+      "reviewer_why": "Complete teaching on image and likeness."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on repentance: a teaching to take into the day.",
+      "reviewer_why": "Hope: the image is never lost."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Image and likeness is the anthropology of texts 24-40.",
+      "reviewer_why": "Classic Palamite anthropology."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Image kept, likeness cast away. (less vivid than his best texts).",
+      "reviewer_why": "Likeness lost, image kept."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Context confirms."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,96 @@
+{
+  "id": "hesychios-watchfulness-098",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 98,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Watchfulness and Holiness, 98"
+  },
+  "excerpt": {
+    "text": "Whenever we are filled with evil thoughts, we should throw the invocation of our Lord Jesus Christ into their midst. Then, as experience has taught us, we shall see them instantly dispersed like smoke in the air.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 179,
+      "printed_end": 179,
+      "pdf": 124,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "When evil thoughts crowd in, call on the name of Jesus and they scatter like smoke.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "jesus-prayer-against-thoughts"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practice and its result.",
+      "reviewer_why": "Counsel and result"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Immediately usable.",
+      "reviewer_why": "Jesus Prayer against thoughts"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The Jesus Prayer as weapon is Hesychios's main teaching.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Smoke in the air.",
+      "reviewer_why": "Smoke in the air"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "First half of text 98; the rest only says to repeat it.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

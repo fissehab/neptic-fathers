@@ -1,0 +1,97 @@
+{
+  "id": "mark-baptism-03",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark_counsels",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Concerning Holy Baptism, Third Question"
+  },
+  "excerpt": {
+    "text": "An evil thought, for those who defeat it in themselves, is a sign of God's love, not a sin. The assault of the thought is not a sin; rather, the friendly association of the mind with the thought is a sin.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 295,
+      "printed_end": 295,
+      "pdf": 297,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The attack of a thought is not sin; sin lies in the mind's befriending it, and a thought resisted becomes a sign of God's love.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "provocation-and-assent"
+  ],
+  "day_themes": [
+    "stages-of-a-thought",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Defines all its terms.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "States what is and is not sin.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Frees the anxious from guilt over mere temptations while urging vigilance.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The distinction between assault and assent is foundational in Mark and the neptic tradition.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'The friendly association of the mind with the thought is a sin.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Mark's own definition.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

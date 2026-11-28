@@ -1,0 +1,15 @@
+source_books/
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
+/work/
+site/
+.cache/
+*.pdf
+*.epub
+test-results/
+playwright-report/
+/instructions
+/tutorial_instruction
+.claude/settings.local.json

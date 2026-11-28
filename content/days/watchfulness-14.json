@@ -1,0 +1,134 @@
+{
+  "id": "watchfulness-14",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Attentiveness and the Cry for Help",
+  "theme": "watchfulness",
+  "day_theme": "attentiveness",
+  "sayings": [
+    {
+      "id": "nikiphoros-watchfulness-p0204",
+      "role": "core"
+    },
+    {
+      "id": "nikitas-knowledge-084",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-10-10",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Nikiphoros the Monk, a thirteenth-century hesychast of Mount Athos, writes On Watchfulness and the Guarding of the Heart, preserved in the Philokalia, explaining that attentiveness, watchfulness and guarding of the heart name one thing. Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, wrote one hundred texts on spiritual knowledge. Abba Isaac speaks in the tenth of St John Cassian's Conferences, the second on prayer, teaching a short verse of the Psalms for continual use.",
+  "meditation": {
+    "meanings": {
+      "nikiphoros-watchfulness-p0204": "Attentiveness is the sign of true repentance, the soul's return to God, the rejection of sin and recovery of virtue, and the threshold of contemplation.",
+      "nikitas-knowledge-084": "Even diligent ascetic labour yields no harvest of the knowledge of God unless God waters it with the compunction-born rain of the Holy Spirit.",
+      "cassian-conf-10-10": "When a passion rises, even against our will, we should at once cry to God with the verse asking Him to make haste to help us."
+    },
+    "paragraphs": [
+      "St Nikiphoros gathers into one word what other Fathers call watchfulness or guarding of the heart. Attentiveness, he says, is the sign of true repentance: the soul's restoration and return to God, the rejection of sin and recovery of virtue, and the threshold of contemplation, where God reveals Himself to the intellect. Nikitas Stithatos adds what attentiveness alone cannot do. Many have cultivated their fields diligently, sown pure seed, and burned the thistles in the fire of repentance, yet their fields yielded nothing, because God did not water them with the compunction-born rain of the Holy Spirit. Our labour is needed, but the harvest is a gift. Abba Isaac then shows how attentiveness and dependence on God meet in practice. When a passion stirs, even against our will, as gluttony stirs in the desert when the scent of royal dainties seems to reach the monk, we are at once to cry out to God for help with a single verse, repeated in every circumstance.",
+      "Abba Isaac's verse opens a short psalm. Cassian's translator gives it in his own wording, and Brenton's Septuagint words the same verse differently: [[s1]]. It is a prayer of attention, because it is said at the first movement of the passion, and a prayer of humility, because it asks for help instead of trusting our own strength. St Paul gives the same order of labour and grace that Nikitas describes: [[s2]]. Watchfulness tills the field; God gives the rain and the growth. The day's question is where we will turn to Him at once."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 69:1",
+        "tr": "brenton",
+        "quote": "Draw nigh, O God, to my help",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Cor 3:7",
+        "tr": "kjv",
+        "quote": "So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When a passion or temptation stirs in me today, will I cry at once to God for help instead of relying on my own strength?",
+  "coherence": {
+    "agreement": "Attentiveness is the sign of true repentance and the soul's return to God; yet without the rain of compunction from the Spirit even diligent labour yields nothing, so when a passion rises we answer it at once with the short cry for God's help.",
+    "roles": {
+      "core": "St Nikiphoros gives the core: attentiveness is the sign of true repentance, the soul's restoration, rejection of sin and the threshold of contemplation.",
+      "deepening": "Nikitas Stithatos deepens it: many cultivate their fields diligently, but unless God waters them with the rain of compunction they yield nothing.",
+      "application": "Abba Isaac in Cassian applies it: when a passion rises, say at once, 'O God, make speed to save me: O Lord, make haste to help me.'"
+    },
+    "no_distortion": "'Hatred of the world' in Nikiphoros is hatred of sin and the passions (hatred-of-sin, world-passions).",
+    "curator": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern attentive repentance and prayer, though from different sides.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, dependence on grace, practice; the steps are related rather than tightly built.",
+        "voices": "Byzantine and desert voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Attentiveness as repentance; Nikitas adds the need of grace; Cassian's arrow prayer is attentiveness in practice.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "What attentiveness is, why labour needs grace, cry for help at once.",
+        "voices": "Nikiphoros, Nikitas (two Philokalia), Cassian's Isaac.",
+        "fit": "Lengths 63/50/66 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with fixes in our words. Writer's flag checked: Cassian's version of the verse ('O God, make speed to save me: O Lord, make haste to help me') and Brenton's Ps 69:1 ('Draw nigh, O God, to my help') are two different translations, and P2 presented the Brenton wording as 'Abba Isaac's verse'. Now: 'Abba Isaac's verse opens a short psalm. Cassian's translator gives it in his own wording, and Brenton's Septuagint words the same verse differently: [[s1]].' Also fixed: 'at the memory of rich food' changed to 'when the scent of royal dainties seems to reach the monk', which is what Cassian describes. Nikiphoros (attentiveness), Nikitas Knowledge 84 and Isaac (Conf. 10.10) verified; 1 Cor 3:7 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

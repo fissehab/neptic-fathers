@@ -1,0 +1,95 @@
+{
+  "id": "damaskos-virtues-p0339",
+  "status": "published",
+  "use": "main",
+  "saint": "john-damaskos",
+  "speaker": null,
+  "work": "damaskos-virtues",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 2,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Virtues and the Vices"
+  },
+  "excerpt": {
+    "text": "God is not interested in what happens to turn out to be good or in what appears to be good. He is interested in the purpose for which a thing is done.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 339,
+      "printed_end": 340,
+      "pdf": 578,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "God looks at the purpose behind our actions, not at outcomes or appearances.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "right-intention"
+  ],
+  "day_themes": [
+    "single-mindedness",
+    "hidden-virtue"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Contrast complete.",
+      "reviewer_why": "One complete point"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Purifies motives.",
+      "reviewer_why": "Purity of intention"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Right purpose is the theme of this section.",
+      "reviewer_why": "The treatise's teaching on purpose in virtue"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Plain and striking.",
+      "reviewer_why": "Short clear antithesis"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to context.",
+      "reviewer_why": "Context (good not good if not rightly done) agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

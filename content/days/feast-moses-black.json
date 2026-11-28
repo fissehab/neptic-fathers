@@ -1,0 +1,132 @@
+{
+  "id": "feast-moses-black",
+  "status": "published",
+  "kind": "feast",
+  "title": "The Leaking Jug",
+  "theme": "humility",
+  "day_theme": "not-judging",
+  "sayings": [
+    {
+      "id": "ward-moses-002",
+      "role": "core"
+    },
+    {
+      "id": "isaiah-disc-08-02",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-005-26",
+      "role": "application"
+    }
+  ],
+  "feast_for": "moses-black",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Moses the Black (†c. 407), also called the Ethiopian, a former slave who had led a band of robbers, became a monk and priest of Scetis and died a martyr when raiders attacked the desert; this story is from the Sayings of the Desert Fathers. Abba Isaiah of Scetis, a fifth-century Egyptian monk who later lived as a recluse near Gaza, speaks of the sickroom in his Ascetic Discourses. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, counsels love for sinners in his Ascetical Homilies.",
+  "meditation": {
+    "meanings": {
+      "ward-moses-002": "Carrying a leaking jug, Moses showed that one whose own sins run out behind him unseen cannot sit in judgment on another.",
+      "isaiah-disc-08-02": "We are all like patients under treatment, and judging or despising others is the harmful food that reopens the penitent's healed wounds.",
+      "isaac-hom-005-26": "Love sinners and hate only their works, despising no one, for we share Adam's nature and weakness."
+    },
+    "paragraphs": [
+      "Called to a council that was to judge a brother, St Moses at first refused to go; when pressed, he came carrying a leaking jug filled with water. Asked what it meant, he said that his sins were running out behind him unseen, and yet he was coming to judge the errors of another. Abba Isaiah explains why judgment is so dangerous for the one who judges. We are all like patients in a sickroom, each with his own affliction, and some wounds have begun to heal; but harmful food makes them break out again, and judging or despising others is that food, sending the penitent back to the beginning of repentance. St Isaac then gives the positive command. Love sinners while hating their works; do not despise anyone for his faults, lest you be tempted by the same, remembering that you share the earthly nature of Adam and are clothed with his weakness.",
+      "The Lord's question is the jug of St Moses put into words: [[s1]]. The one who looks honestly at his own sins has no time left to measure a brother's. St Paul adds the reason St Isaac gives: [[s2]]. Restoration, not condemnation, is the work of the spiritual, and it is done in meekness by one who knows his own frailty. On the feast of St Moses, the robber who became a saint through repentance, the question is about the jug each of us carries."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Matt 7:3",
+        "tr": "kjv",
+        "quote": "And why beholdest thou the mote that is in thy brother's eye, but considerest not the beam that is in thine own eye?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Gal 6:1",
+        "tr": "kjv",
+        "quote": "restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before I judge anyone today, will I first remember one of my own sins and pray for us both?",
+  "coherence": {
+    "agreement": "One who sees his own sins cannot judge another; judging reopens our own wounds, so we love sinners and hate only sin, remembering our shared weakness.",
+    "roles": {
+      "core": "St Moses' leaking jug is the classic statement: my sins run behind me, and I come to judge another?",
+      "deepening": "Abba Isaiah explains the cost: judging is harmful food that reopens the penitent's healed wounds.",
+      "application": "St Isaac gives the rule of conduct: love sinners, do not despise them, remember you share Adam's infirmity."
+    },
+    "no_distortion": "'Judge' means condemning (judging-condemning) in all three, not discernment or a superior's duty to correct.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern refusing to condemn others because of one's own sins.",
+        "agreement": "Fully consistent; Isaac's 'hate their works' keeps the moral line Moses and Isaiah assume.",
+        "progression": "Story, inner consequence, rule of life.",
+        "voices": "Two desert voices and one Syriac: two buckets.",
+        "fit": "Moses' story is long (97 words); the set stays within 210."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about not judging, out of awareness of one's own sins.",
+        "agreement": "Fully consistent.",
+        "progression": "The leaking jug, then judging reopens our own healed wounds, then love sinners and remember our shared weakness.",
+        "voices": "Three different Fathers (moses-black, isaiah-scetis, isaac-syrian); 2 era buckets (egyptian-desert, syriac).",
+        "fit": "Moses's story is near the 100-word limit; fine."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Moses 2 (Ward PDF 172), Isaiah Disc. 8 and Isaac Hom. 5 read in context. Life checked: Ward's headnote calls him 'Moses, called the Robber or the Negro', 'a released slave who lived as a robber in Nitria', trained by Isidore, ordained priest, one of the great fathers of Scetis, martyred with seven others by barbarians. The Coptic Synaxarium (Paona 24, copticchurch.net, read 2026-11-28) says he was 'a slave to people who worshiped the sun', was baptized by St Macarius, ordained priest, and killed by the barbarians 'with seven other brothers'; it calls him 'the Black'. Neither source uses 'Ethiopian', but the tradition does: Palladius (Lausiac History 19) calls him an Ethiopian by race, Zosimas Reflection 4 in this app's own Chryssavgis book has the priests say 'Get out, you Ethiopian', and saints.json lists the alias 'Moses the Ethiopian' (in late antique usage 'Ethiopian' means a black African from beyond Egypt's southern border, Kush). Fixed in place: 'a freed slave' became 'also called the Ethiopian, a former slave'. 'Former' fits all the sources (Ward 'released', saints.json 'dismissed for theft', the Synaxarium 'slave'). Matt 7:3 and Gal 6:1 verified. Note: saints.json's life of Moses says he carried 'a leaking basket of sand'. Ward's Moses 2, the saying used here, says a leaking jug filled with water. That is flagged in C_returns.json for the saints.json owner; this day follows Ward correctly.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

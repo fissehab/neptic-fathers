@@ -1,0 +1,99 @@
+{
+  "id": "brianchaninov-arena-07-p0075",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 7"
+  },
+  "excerpt": {
+    "text": "Has some good thought come to you? Stop! Whatever you do, do not rush to implement it or carry it out overhastily, without thinking. Have you felt some good impulse or inclination in your heart? Stop! Do not dare to be drawn by it. Check it with the Gospel. See whether your good thought and your heart’s good impulse tally with the Lord’s holy teaching.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 75,
+      "printed_end": 75,
+      "pdf": 75,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Even seemingly good thoughts and impulses must be stopped and tested against the Gospel before acting on them.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "discernment-of-thoughts",
+    "attention",
+    "gospel-commandments"
+  ],
+  "day_themes": [
+    "discernment-of-thoughts",
+    "attention",
+    "gospel-commandments",
+    "discernment"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Chapter opening, no antecedents",
+      "reviewer_why": "Opens the chapter; no outside referent."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Full counsel: stop, check, compare",
+      "reviewer_why": "Counsel complete: stop, test by the Gospel; the next paragraph explains why."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical guard over thoughts",
+      "reviewer_why": "Practical discernment of good impulses."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Core of ch. 7 and of his teaching on fallen good",
+      "reviewer_why": "His signature teaching on the 'good of fallen nature'."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Repeated 'Stop!'",
+      "reviewer_why": "Repeated 'Stop!' is vivid."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Exactly the chapter's opening paragraph",
+      "reviewer_why": "Faithful: the chapter goes on to say fallen good must be tested by the Gospel."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Opening of ch. 7 in his own words; a complete practical counsel.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

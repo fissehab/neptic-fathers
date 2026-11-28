@@ -1,0 +1,131 @@
+{
+  "id": "love-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Overcoming Evil with Good",
+  "theme": "love",
+  "day_theme": "love-of-enemies",
+  "sayings": [
+    {
+      "id": "isaiah-disc-07-01",
+      "role": "core"
+    },
+    {
+      "id": "zosimas-refl-11",
+      "role": "deepening"
+    },
+    {
+      "id": "palamas-decalogue-007",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, lists in the seventh of his Ascetic Discourses the virtues that enlighten the intellect and those born from them. Abba Zosimas, a sixth-century abbot in Palestine near Caesarea, speaks in the Reflections his disciples recorded, translated in John Chryssavgis's In the Heart of the Desert. St Gregory Palamas (1296-1359), the Athonite monk who became Archbishop of Thessalonica, sets out the commandments as fulfilled in Christ in A New Testament Decalogue, found in the Philokalia; here he expounds the commandment not to kill.",
+  "meditation": {
+    "meanings": {
+      "isaiah-disc-07-01": "Bearing no malice, doing good to those who wrong us and calmly enduring what comes enlighten the intellect, and give birth in turn to love, peace and meekness.",
+      "zosimas-refl-11": "Whoever bears with an angry or afflicted brother even a little wins him so completely that, when he comes to his senses, he would give his life for the one who endured him.",
+      "palamas-decalogue-007": "Because murder grows from a blow, a blow from insult and insult from anger, Christ commands us not to strike back or revile, cutting the chain at its root."
+    },
+    "paragraphs": [
+      "Abba Isaiah names three virtues that keep the intellect in light: to know no evil against anyone, to do good to those who wrong us, and to endure calmly whatever comes. Each bears greater fruit, for the first gives rise to love, the second to peace and the third to meekness. Abba Zosimas shows what such endurance does to the one who wrongs us. If we bear with a brother even a little while he is angry or afflicted, then when he comes to his senses and sees how he was borne with, he would give his own life for us. St Gregory Palamas explains why this matters so much. Murder comes from a blow, a blow from an insult and an insult from anger; therefore Christ forbids us to strike back or to revile in return, so that the whole chain is broken where it begins.",
+      "The Apostle sums up this teaching in a single line: [[s1]]. Evil returned for evil only lengthens the chain St Gregory describes, while good returned for evil breaks it, and, as Abba Zosimas saw, can turn an enemy into a brother. The psalmist prays in the same spirit: [[s2]]. To remain peaceable when others make war is the calm endurance which, Abba Isaiah says, brings meekness. It is not weakness but the strength of Christ, who did not answer violence with violence. The day may offer only a small occasion, a sharp word or an unfair look, but that is where the chain is broken."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Rom 12:21",
+        "tr": "kjv",
+        "quote": "Be not overcome of evil, but overcome evil with good",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 119:7",
+        "tr": "brenton",
+        "quote": "I was peaceable among them that hated peace",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When someone provokes me today, what good can I do in return instead of answering in kind?",
+  "coherence": {
+    "agreement": "Bearing no malice, doing good to those who wrong us and enduring calmly give birth to love, peace and meekness; patiently bearing an angry brother wins his heart, so we do not strike back but cut the chain of anger at its root.",
+    "roles": {
+      "core": "Abba Isaiah gives the core: knowing no evil against anyone, doing good to those who wrong you and enduring calmly give rise to love, peace and meekness.",
+      "deepening": "Abba Zosimas deepens it: endure an angry brother even a little, and when he comes to his senses he would give his life for you.",
+      "application": "St Gregory Palamas applies it: murder grows from a blow, a blow from insult, insult from anger; so Christ bids us not strike back or revile."
+    },
+    "no_distortion": "'Anger' in Palamas is the passion (anger-passion); none of the three speaks of righteous anger.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern bearing wrongs with love.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Virtues and their fruit, the effect on the other, Christ's command.",
+        "voices": "Desert, Palestinian and Byzantine voices.",
+        "fit": "Isaiah and Palamas are fuller than Zosimas."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about returning good for evil.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Three virtues, then the power of enduring a brother, then not striking back.",
+        "voices": "Three different Fathers (isaiah-scetis, zosimas, gregory-palamas); 3 era buckets (byzantine-neptic, egyptian-desert, sinai-palestine).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in our words. Isaiah Disc. 7 (three virtues and their fruits), Zosimas Refl. 11 and Palamas Decalogue 7 (the chain from anger to murder) agree. Fixed in place: paragraph 2 said Isaiah calls calm endurance 'the mother of meekness', which is not his phrase; now 'the calm endurance which, Abba Isaiah says, brings meekness'. Rom 12:21 and Ps 119:7 (120:7 KJV) checked. Zosimas (6th c., near Caesarea) and Palamas dates correct.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

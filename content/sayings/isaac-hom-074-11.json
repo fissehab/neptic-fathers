@@ -1,0 +1,96 @@
+{
+  "id": "isaac-hom-074-11",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 74,
+    "paragraph": 11,
+    "abba": null,
+    "label": "Homily 74, ¶11"
+  },
+  "excerpt": {
+    "text": "The cross is the door to mysteries. Through this door the intellect makes entrance into the knowledge of heavenly mysteries. The knowledge of the cross is concealed in the sufferings of the cross.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 364,
+      "printed_end": 364,
+      "pdf": 468,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The cross is the door to the mysteries; its knowledge is hidden in its sufferings.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "the-cross"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Three linked sentences.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Gives meaning to suffering.",
+      "reviewer_why": "Cross as door to mysteries"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Famous saying.",
+      "reviewer_why": "Homily 74 (OCR, image pdf 468 checked)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'The cross is the door to mysteries'.",
+      "reviewer_why": "Memorable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paragraph opening.",
+      "reviewer_why": "Next sentences develop it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 468 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

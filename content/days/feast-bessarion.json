@@ -1,0 +1,125 @@
+{
+  "id": "feast-bessarion",
+  "status": "published",
+  "kind": "feast",
+  "title": "All Eye",
+  "theme": "watchfulness",
+  "day_theme": "nepsis",
+  "sayings": [
+    {
+      "id": "ward-bessarion-011",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-01-22",
+      "role": "deepening"
+    },
+    {
+      "id": "philotheos-watchfulness-025",
+      "role": "application"
+    }
+  ],
+  "feast_for": "bessarion",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Bessarion, an Egyptian desert Father of the fourth and fifth centuries remembered for his wandering life, his poverty and his wonders, spoke this saying at the point of death; it is preserved in the Sayings of the Desert Fathers. Abba Moses of Scetis teaches on guarding the heart in the first of St John Cassian's Conferences, written down for the monks of Gaul. St Philotheos of Sinai, a monk of uncertain date, perhaps of the ninth or tenth century, wrote the Forty Texts on Watchfulness found in the third volume of the Philokalia. Nepsis is the Greek word for this watchfulness.",
+  "meditation": {
+    "meanings": {
+      "ward-bessarion-011": "The monk should be like the Cherubim and Seraphim, all eye, wholly watchful.",
+      "cassian-conf-01-22": "We must search every chamber of the heart and trace whatever enters, lest a passion leave its track there through carelessness about our thoughts.",
+      "philotheos-watchfulness-025": "Watchfulness and prayer purify one another: attention sees what enters, and the invoked name of Jesus disperses the enemies."
+    },
+    "paragraphs": [
+      "Dying, St Bessarion left his disciples a single image: the monk should be like the Cherubim and the Seraphim, all eye. This is nepsis, the watchfulness of the heart, held up as the angels' own way of being. Abba Moses shows what such watching involves. We are to search every inner chamber of the heart and trace the footprints of whatever comes in, lest some beast of the mind, a lion or a dragon, pass through and leave a track that shows others the way in, because we were careless about our thoughts. St Philotheos then joins this watching to prayer. Attention perceives what is entering and in some measure closes the door against it; calling on the Lord Jesus Christ disperses the enemies together with their fantasies. Watchfulness purifies prayer, and prayer purifies watchfulness.",
+      "The Scriptures show the living creatures before the throne of God as St Bessarion pictured the monk: [[s1]]. They are full of eyes within, and they never cease to glorify God; their watching and their praise are one act. This is what St Philotheos asks of us: attention that turns at once into the invocation of Christ, so that seeing the thought and calling on the Lord become a single movement of the heart. On the feast of St Bessarion, who lived as a pilgrim owning nothing, we are invited to a small but real share in his vigilance."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Rev 4:8",
+        "tr": "kjv",
+        "quote": "they were full of eyes within: and they rest not day and night, saying, Holy, holy, holy, Lord God Almighty",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When a thought enters my heart today, will I notice it at once and answer it by calling on the name of Jesus?",
+  "coherence": {
+    "agreement": "The monk must be all eye: we must search every chamber of the heart for the tracks of whatever enters, and watchfulness must be joined to the invocation of Jesus that drives them off.",
+    "roles": {
+      "core": "St Bessarion's dying word gives the core: be like the Cherubim, all eye.",
+      "deepening": "Abba Moses in Cassian shows what the eye must do: search every inner chamber of the heart and trace the footprints of whatever enters, lest some beast slip in.",
+      "application": "St Philotheos gives the practice: join watchfulness and prayer, calling on Jesus to repel what attention detects."
+    },
+    "no_distortion": "'Watch' is nepsis, inner vigilance (watch-nepsis), in all three, not waiting for the end times.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about inner vigilance of the heart.",
+        "agreement": "Moses and Philotheos unfold Bessarion's image without adding anything foreign.",
+        "progression": "Image, what the watchful eye does, how to repel what it finds.",
+        "voices": "Desert and Sinai voices: two buckets.",
+        "fit": "Bessarion's line is very short beside two fuller texts."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about nepsis, the inner watch.",
+        "agreement": "Bessarion's 'all eye', Moses's searching of the heart and Philotheos's watchfulness joined to prayer agree.",
+        "progression": "Ideal, then method (track whatever enters), then practice (watchfulness with the Jesus Prayer).",
+        "voices": "Three different Fathers (bessarion, moses-cassian, philotheos-sinai); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Bessarion is very short; Cassian is long and wordy."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Bessarion 11, Cassian Conf. 1.22 and Philotheos 25 read in context. Life facts (wanderer, poverty, wonders) agree with Ward (Bessarion 12, wonders in 1-5) and saints.json. Rev 4:8 verified; joining Bessarion's Cherubim and Seraphim to the living creatures 'full of eyes' is sound.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

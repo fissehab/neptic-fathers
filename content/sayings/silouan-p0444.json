@@ -1,0 +1,98 @@
+{
+  "id": "silouan-p0444",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XVII 'Concerning Intrusive Thoughts and Delusions'"
+  },
+  "excerpt": {
+    "text": "If you see a light within yourself, or outside, put no trust in it unless at the same time as you see the light, your heart within you is melted to tenderness for God and love for your neighbour; but have no fear either. Humble yourself, and the light will disappear. If you see some vision or image, or dream a dream, put not your trust in it, for if it be from God the Lord will enlighten you.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 444,
+      "printed_end": 444,
+      "pdf": 454,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Trust no light or vision unless it brings tenderness toward God and love of neighbour; humble yourself and false light vanishes.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "delusion",
+    "discernment"
+  ],
+  "day_themes": [
+    "delusion-and-humility",
+    "discernment"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Conditional counsel; no outside referent."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete rule.",
+      "reviewer_why": "Gives the test and the remedy, for both lights and visions."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical discernment.",
+      "reviewer_why": "Sound discernment."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Delusion chapter.",
+      "reviewer_why": "Discernment of delusion is a sustained Silouan theme."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear criteria.",
+      "reviewer_why": "The test, a heart 'melted to tenderness', is memorable."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Unchanged.",
+      "reviewer_why": "Matches the chapter's teaching."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image. | Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

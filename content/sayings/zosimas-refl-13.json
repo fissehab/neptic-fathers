@@ -1,0 +1,101 @@
+{
+  "id": "zosimas-refl-13",
+  "status": "published",
+  "use": "main",
+  "saint": "zosimas",
+  "speaker": null,
+  "work": "zosimas-reflections",
+  "translation": "chryssavgis-2003",
+  "ref": {
+    "kind": "reflection",
+    "volume": null,
+    "part": null,
+    "number": 13,
+    "paragraph": 5,
+    "abba": null,
+    "label": "Reflection 13"
+  },
+  "excerpt": {
+    "text": "We require great vigilance and much prudence in order to face the variety of the devil's evil. For, there are times when the devil will cause someone to be troubled out of nothing; and there are other times when the devil will propose a reasonable excuse, in order that one may suppose that one was justly angered for a good reason.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 144,
+      "printed_end": 144,
+      "pdf": 184,
+      "scheme": "printed"
+    }
+  },
+  "source_note": "Abba Zosimas, Reflections 13 (section XIII, paragraph e), tr. J. Chryssavgis",
+  "teaching": "Vigilance is needed because the devil stirs anger either from nothing or by offering a plausible reason that makes it seem just.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "anger",
+    "devil-tactics"
+  ],
+  "day_themes": [
+    "enemy-tactics",
+    "anger-and-meekness",
+    "discernment"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete in itself.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Diagnosis complete; the paragraph closes with a Macarius quotation, not included.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Warns against 'justified' anger.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Anger and its excuses are a main theme of Reflections XII-XIII.",
+      "reviewer_why": "Discernment of anger."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Sharp insight into rationalised anger.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stops before the quotation; meaning intact.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

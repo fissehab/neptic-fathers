@@ -1,0 +1,131 @@
+{
+  "id": "passions-virtues-08",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Bread with Salt",
+  "theme": "passions-virtues",
+  "day_theme": "patience",
+  "sayings": [
+    {
+      "id": "theophan-sl-79-01",
+      "role": "core"
+    },
+    {
+      "id": "ilias-gnomic-049",
+      "role": "deepening"
+    },
+    {
+      "id": "maximos-love2-042",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, writes in The Spiritual Life to a young woman troubled by a situation she found hard to bear. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, gathered short sayings on the ascetic life in his Gnomic Anthology, found in the Philokalia. St Maximos the Confessor (580-662), monk and theologian, wrote the Four Hundred Texts on Love, also in the Philokalia; this text stands among others on the purpose of trials in God's providence.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-79-01": "God keeps us in a trial as a cook keeps a pie in the oven until it is baked, so we should wait patiently, for leaving it by our own will leaves us half-baked.",
+      "ilias-gnomic-049": "We must accept not only the hardships we choose but also slander, loss and sickness that come against our will, or we are like someone who wants bread only with honey and never with salt.",
+      "maximos-love2-042": "When a trial comes we should not blame the person through whom it came but seek the reason for it in God's judgement, and so learn how to bear it."
+    },
+    "paragraphs": [
+      "St Theophan uses a homely image. A cook puts a pie in the oven and does not take it out until it is baked. The Master of the world has placed us in an oven and is keeping us there until we are ready; the moment we are, we will be taken out, but if we rush out by ourselves we will be half-baked. In the same letter he reminds his reader that one who endures troubles with good cheer, as from the Lord's hand, shares in martyrdom. Ilias the Presbyter widens the field. Besides the hardships we choose, we must also accept those that come against our will: slander, material losses and sickness. To refuse them is to want our bread always with honey and never with salt, and such a person finds not pleasure but nausea. St Maximos shows where to look when the trial arrives. Do not blame the person through whom it came, but seek the reason why it came, and you will find how to bear it; through this person or another, the cup had to be drunk.",
+      "The patriarch Joseph, sold by his brothers, saw exactly as St Maximos counsels when, after their father's death, they feared his revenge: [[s1]]. He looked past the hands that had wronged him to the providence that had used them. The Apostle describes the baking St Theophan speaks of: [[s2]]. Trials accepted from God's hand form in us what comfort never could. Our part is to stay in the oven, to take our bread with salt, and to look past those who trouble us to the One who allows it for our salvation."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 50:20",
+        "tr": "brenton",
+        "quote": "Ye took counsel against me for evil, but God took counsel for me for good",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 5:3-4",
+        "tr": "kjv",
+        "quote": "knowing that tribulation worketh patience; And patience, experience; and experience, hope",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whom am I blaming for a trial I face, and can I look instead for God's purpose in it today?",
+  "coherence": {
+    "agreement": "God keeps us in trials as a pie in the oven until we are ready; we must accept the sufferings that come against our will as well as those we choose, so we look past the person who brings a trial to God's purpose in it.",
+    "roles": {
+      "core": "St Theophan gives the core: the Master of the world has placed you in the oven and waits until you are baked; rush out and you will be half-baked.",
+      "deepening": "Ilias the Presbyter deepens it: accept also involuntary suffering, slander, loss and sickness; otherwise you want bread with honey and never with salt.",
+      "application": "St Maximos applies it: when a trial comes, do not blame its instrument; seek the reason, and you will find how to bear it."
+    },
+    "no_distortion": "'Creation' is not at issue; Theophan's 'world' is God's governance (world-creation sense).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern bearing trials patiently.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Image, principle, practice.",
+        "voices": "Russian and Byzantine voices: two buckets.",
+        "fit": "The set is at the word limit."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about patient acceptance of trials.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Wait until 'baked', then accept involuntary suffering, then do not blame the instrument.",
+        "voices": "Three different Fathers (theophan-recluse, ilias-presbyter, maximos-confessor); 2 era buckets (byzantine-neptic, russian-athonite).",
+        "fit": "Theophan's homely image is lighter but fits."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theophan Letter 79 (the pie in the oven; context: enduring with good cheer as from the Lord's hand shares in martyrdom), Ilias Gnomic Anthology 49 (bread with salt) and Maximos Love 2.42 (look for the reason, not the person) agree. Gen 50:20 (after Jacob's death) and Rom 5:3-4 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

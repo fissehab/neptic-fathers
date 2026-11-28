@@ -1,0 +1,96 @@
+{
+  "id": "diadochos-knowledge-015",
+  "status": "published",
+  "use": "main",
+  "saint": "diadochos",
+  "speaker": null,
+  "work": "diadochos-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Spiritual Knowledge and Discrimination: One Hundred Texts, 15"
+  },
+  "excerpt": {
+    "text": "Friendship after the flesh is very easily destroyed on some slight pretext, since it is not held firm by spiritual perception. But when a person is spiritually awakened, even if something irritates him, the bond of love is not dissolved; rekindling himself with the warmth of the love of God, he quickly recovers himself and with great joy seeks his neighbor's love, even though he has been gravely wronged or insulted by him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 256,
+      "printed_end": 257,
+      "pdf": 180,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Merely natural friendship breaks easily, but love rooted in God's love quickly seeks reconciliation even after injury.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "spiritual-friendship"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contrast complete.",
+      "reviewer_why": "Contrast complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical for quarrels.",
+      "reviewer_why": "Reconciliation rooted in God's love"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Love of God overflowing into love of neighbour is central to Diadochos.",
+      "reviewer_why": "Love of neighbour flowing from love of God is Diadochos' theme"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear contrast.",
+      "reviewer_why": "Clear contrast of fleshly and spiritual friendship"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to text 15.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

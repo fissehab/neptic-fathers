@@ -1,0 +1,100 @@
+{
+  "id": "gregorys-commandments-104",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-commandments",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 104,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Gregory of Sinai, On Commandments and Doctrines 104"
+  },
+  "excerpt": {
+    "text": "Nothing so fills the heart with contrition and humbles the soul as solitude embraced with self-awareness, and utter silence. And nothing so destroys the state of inner stillness and takes away the divine power that comes from it as the following six universal passions: insolence, gluttony, talkativeness, distraction, pretentiousness and the mistress of the passions, self-conceit.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 235,
+      "printed_end": 235,
+      "pdf": 1041,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Solitude with self-awareness and silence humble the soul most; six passions above all destroy inner stillness.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "stillness",
+    "humility"
+  ],
+  "subthemes": [
+    "silence",
+    "inner-stillness"
+  ],
+  "day_themes": [
+    "stillness",
+    "silence"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole first half of 104; the list of six passions is inside the excerpt (lint override justified)."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Positive and negative halves form one teaching."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on stillness, humility: a teaching to take into the day.",
+      "reviewer_why": "Names concrete passions to watch for."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Stillness is a governing theme of the later texts.",
+      "reviewer_why": "Solitude, silence and their enemies are central to Gregory on stillness."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "A list of the six enemies of stillness. (less vivid than his best texts).",
+      "reviewer_why": "Clear list ending in 'mistress of the passions, self-conceit'."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Ends inside a longer sentence or paragraph; the sense is not altered, but some nuance of context is lost.",
+      "reviewer_why": "What follows elaborates consequences; no change in meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": "'the following' introduces the list of six passions inside the same sentence; it is not a transitional reference to text outside the excerpt.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

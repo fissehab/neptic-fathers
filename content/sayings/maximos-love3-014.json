@@ -1,0 +1,95 @@
+{
+  "id": "maximos-love3-014",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 3,
+    "number": 14,
+    "paragraph": null,
+    "abba": null,
+    "label": "Four Hundred Texts on Love, 3.14"
+  },
+  "excerpt": {
+    "text": "Do not compare yourself with weaker men but rather apply yourself to fulfilling the commandment of love. For by comparing yourself with the weak you will fall into the pit of conceit, but by applying yourself to the commandment of love you will reach the height of humility.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 85,
+      "printed_end": 85,
+      "pdf": 313,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Measure yourself not against weaker people but against the commandment of love, and you will grow humble.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "not-comparing"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contrast complete.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical remedy for conceit.",
+      "reviewer_why": "Humility"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Joins his two themes, love and humility.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Pit of conceit, height of humility.",
+      "reviewer_why": "Pit of conceit, height of humility"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

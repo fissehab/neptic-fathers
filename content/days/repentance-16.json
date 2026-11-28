@@ -1,0 +1,145 @@
+{
+  "id": "repentance-16",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Life in Obedience to God's Word",
+  "theme": "repentance",
+  "day_theme": "obedience-to-god",
+  "sayings": [
+    {
+      "id": "palamas-xenia-013",
+      "role": "core"
+    },
+    {
+      "id": "mark-law-084",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-disc-p0013",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Gregory Palamas (1296-1359), the Athonite monk who became Archbishop of Thessalonica, wrote To the Most Reverend Nun Xenia, in the Philokalia, on the passions, the virtues and the death and life of the soul. St Mark the Monk, a fifth-century ascetic writer, gathered his teaching in On the Spiritual Law, short texts also found in the Philokalia. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church, sets out in Discipleship the conditions for following Christ; here he speaks of turning what we have heard into life.",
+  "meditation": {
+    "meanings": {
+      "palamas-xenia-013": "As separation from God through disobedience is the soul's true death, so union with God through obedience to His commandment is its true life.",
+      "mark-law-084": "If we do the good we already know, the next step becomes clear, as one passes from room to room in a house.",
+      "shenouda-disc-p0013": "A disciple takes what he has heard as a duty and carries it out, turning teaching into his way of life."
+    },
+    "paragraphs": [
+      "St Gregory Palamas teaches that as the death of the soul is real death, so its life is real life, and that life is union with God. The soul was separated from God and died through breaking the commandment; by obeying the commandment it is united to God again and brought back to life. St Mark shows how this obedience proceeds. We may not excuse ourselves by saying that we do not know what is right; if we did all the good we already know, what we should do next would become clear, as one passes through a house from room to room. Pope Shenouda draws the consequence for every disciple. What we have heard and been taught must be taken up as a duty and carried out, so that knowledge becomes a way of life; words heard and forgotten, or kept only as information, profit nothing.",
+      "The psalmist shows how God's word leads us one step at a time: [[s1]]. A lamp lights the next step rather than the whole road, and St Mark's rooms open in the same way. The Apostle James warns against a hearing that stays in the ear: [[s2]]. St Gregory calls obedience to the commandment the soul's return to life. Repentance, then, is not words alone but a step: doing today the good we already know, and trusting God to show the next."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 118:105",
+        "tr": "brenton",
+        "quote": "Thy law is a lamp to my feet, and a light to my paths",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jas 1:22",
+        "tr": "kjv",
+        "quote": "But be ye doers of the word, and not hearers only, deceiving your own selves",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What good do I already know I should do, which I have put off, and can begin today?",
+  "coherence": {
+    "agreement": "Separation from God is the soul's true death and union with Him through obedience its true life; if we do the good we already know, the next step becomes clear, so what we hear we take up as duty and turn into a way of life.",
+    "roles": {
+      "core": "St Gregory Palamas gives the core: as the soul died by violating the commandment, so by obedience to it the soul is united to God and quickened.",
+      "deepening": "St Mark deepens it: do not plead ignorance; do all the good you know, and what to do next will become clear, as one passes from room to room.",
+      "application": "Pope Shenouda applies it: hearing a teaching makes no one a disciple; carry it out and turn it into practical life."
+    },
+    "no_distortion": "'Obedience' is to God's commandment (obedience-to-god) in Palamas and Shenouda; Palamas' 'body' is the body's life from the soul (body-temple).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern obedience to God's commandments as the way of life.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Doctrine, how obedience opens the way, practice.",
+        "voices": "Byzantine, desert and modern Coptic voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about obedience to God's commandments as life.",
+        "agreement": "Consistent: obedience is to God in all three, and Mark's 'do the good you know' is obedience in practice.",
+        "progression": "Union with God through obedience, then step-by-step doing of what is known, then turning teaching into life. The last two steps are close.",
+        "voices": "Three different Fathers (gregory-palamas, mark-monk, shenouda-iii); 3 era buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accept. Read Palamas, To Xenia 6-16 (death and life of the soul; [quotation omitted; see the cited page]), Mark, Spiritual Law 60-107 (84 continues: [quotation omitted; see the cited page]), Shenouda, Discipleship pp. 12-14, Ps 118:105 and Jas 1:22. The lamp lighting the next step is supported by Mark[quotation omitted; see the cited page]Repentance, then, is not first a feeling but a step[quotation omitted; see the cited page]is not words alone but a step', which is what Shenouda and James say.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "date": "2026-11-28",
+        "by": "composer",
+        "change": "set recomposed after set review",
+        "previous_sayings": [
+          "palamas-xenia-013",
+          "peter-treasury-p0077",
+          "shenouda-disc-p0013"
+        ],
+        "previous_selection_reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Rejected: the deepening is off theme. Repair: swap peter-treasury-p0077 (see half2_proposals.json). Min 3."
+      },
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-E",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": [
+          "paragraphs[1]: 'Repentance, then, is not first a feeling but a step:' -> 'Repentance, then, is not words alone but a step:'"
+        ]
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "theophan-sl-04-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 4"
+  },
+  "excerpt": {
+    "text": "Let what you see pass by your eyes, and what you hear pass by your ears. Outwardly behave like everyone else, be straightforward and sincere; but guard your heart from sympathies and attractions.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 44,
+      "printed_end": 44,
+      "pdf": 46,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Amid unavoidable worldly company, let impressions pass through the senses without letting the heart attach to them.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "guarding-the-heart",
+    "custody-of-senses",
+    "detachment"
+  ],
+  "day_themes": [
+    "guarding-the-heart",
+    "custody-of-senses",
+    "detachment",
+    "the-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "clear counsel; 'everyone else' implies worldly company but needs no context",
+      "reviewer_why": "Self-contained counsel."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "one counsel, whole",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "guarding the heart, core neptic practice",
+      "reviewer_why": "Practical for life in the world."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "the letter's culminating counsel ('the main thing is to guard the heart' follows)",
+      "reviewer_why": "Guarding the heart is central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "look but let it pass by your eyes and ears",
+      "reviewer_why": "Clear paired images."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "original context is attending social gatherings; teaching is general",
+      "reviewer_why": "Faithful; context is unavoidable worldly company."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 4. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

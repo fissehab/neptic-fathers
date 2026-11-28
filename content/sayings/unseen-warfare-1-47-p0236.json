@@ -1,0 +1,96 @@
+{
+  "id": "unseen-warfare-1-47-p0236",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 47,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 47"
+  },
+  "excerpt": {
+    "text": "One should not only pray with words, but in the mind as well. And not just in the mind but in the heart also, so that the mind perceives what is said with words, and so that the heart feels what the mind is thinking. When all these things are yoked together they constitute real prayer, and if there be anything lacking in prayer, it is either a defective prayer or it is not a prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 236,
+      "printed_end": 236,
+      "pdf": 236,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Real prayer unites the words, the mind that understands them and the heart that feels them.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "prayer-of-the-heart",
+    "attention-in-prayer"
+  ],
+  "day_themes": [
+    "prayer-of-the-heart",
+    "attention-in-prayer"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained definition.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The full definition of true prayer.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Directly shapes how one prays.",
+      "reviewer_why": "Real prayer."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Central to the Orthodox (Theophan) chapters on prayer.",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Clear threefold ladder and its blunt conclusion.",
+      "reviewer_why": "Words, mind, heart."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The chapter's definition, unaltered.",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Part 1 ch. 47. Orthodox check: prayer of words, mind and heart is Orthodox hesychast teaching (St Theophan); 'mental prayer' here means prayer of the heart, not Western discursive meditation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

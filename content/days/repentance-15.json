@@ -1,0 +1,134 @@
+{
+  "id": "repentance-15",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "A Repentance That Lasts a Lifetime",
+  "theme": "repentance",
+  "day_theme": "lifelong-repentance",
+  "sayings": [
+    {
+      "id": "cassian-conf-20-05",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-rep-p0349",
+      "role": "deepening"
+    },
+    {
+      "id": "hesychios-watchfulness-135",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Abba Pinufius, an Egyptian abbot and priest, speaks in the twentieth of St John Cassian's Conferences, a talk on the end of penitence and the marks of pardon, written down in Gaul in the 420s. Pope Shenouda III (1923-2012), 117th Pope of Alexandria, wrote The Life of Repentance and Purity; this passage warns against speaking of one's sins as wholly past. St Hesychios the Priest, a monk of Sinai of uncertain date, wrote On Watchfulness and Holiness, found in the first volume of the Philokalia.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-20-05": "Perfect penitence is never again to yield to the sins repented of, and the sign of pardon is that the love of them has left the heart.",
+      "shenouda-rep-p0349": "The penitent is still a sinner; what has changed is that he now knows it and struggles, by the grace of the Lord, to repent.",
+      "hesychios-watchfulness-135": "In trouble and dejection we should pour out our hearts to God plainly, as David did, for He can lighten what we carry and save us from destructive dejection."
+    },
+    "paragraphs": [
+      "Abba Pinufius sets the goal of repentance high. Its full description is never again to yield to the sins for which we repent, and its proof is that their very love has been driven out of the heart. Pope Shenouda shows where most of us stand on the way to that goal. You were a sinner, he says, and you are still a sinner; the difference is that once you sinned without noticing, and now you know what you are and struggle, with the grace of the Lord, to repent. In the same passage he adds that repentance remains with a person all his life. The two teachers do not contradict each other: one names the end, the other the long road. St Hesychios then speaks to the moment when that road seems too long, in trouble, despair or lost hope. We should do as David did, pouring out our hearts to God and telling Him our needs just as they are, because He can make the burden light and save us from the dejection that corrupts.",
+      "David's prayer in the cave is the model St Hesychios has in mind: [[s1]]. Nothing is arranged or improved before it is brought to God. Christ praises the same plainness in the publican, whom Pope Shenouda recalls in this very chapter: [[s2]]. The publican does not claim that his sins are behind him, and that is why he goes home justified. Lifelong repentance, then, is not a weight of gloom but a steady honesty before God, which leaves no room for despair because it never stops speaking to Him. With that, each of us can ask what we are still carrying alone."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 141:2",
+        "tr": "brenton",
+        "quote": "I will pour out before him my supplication: I will declare before him mine affliction",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Luke 18:13",
+        "tr": "kjv",
+        "quote": "And the publican, standing afar off, would not lift up so much as his eyes unto heaven, but smote upon his breast, saying, God be merciful to me a sinner",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What trouble or old sin am I still carrying alone, and will I pour it out plainly before God today?",
+  "coherence": {
+    "agreement": "Repentance is complete when we no longer yield to the sin and its very love has left the heart; until then the penitent is still a sinner who knows it and struggles by grace, and in trouble we pour out our hearts to God plainly as David did.",
+    "roles": {
+      "core": "Abba Pinufius in Cassian gives the core: perfect penitence is never again to yield to the sins repented of; pardon is shown when their love has left our hearts.",
+      "deepening": "Pope Shenouda deepens it: you were a sinner and are still a sinner; the difference is that now you know it and struggle with the Lord's grace.",
+      "application": "St Hesychios applies it: in trouble or despair, do what David did: pour out your heart to God just as it is."
+    },
+    "no_distortion": "'Despair' in Hesychios is dejection, which he counsels against.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern the long work of repentance.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Goal, present condition, practice.",
+        "voices": "Desert, modern Coptic and Sinai voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "The long work of repentance: its goal, the present state of the penitent, prayer in dejection.",
+        "agreement": "Pinufius' 'never again to yield' is the goal, Shenouda's 'still a sinner' the way; complementary, not opposed.",
+        "progression": "Goal, present condition, practice in discouragement.",
+        "voices": "Cassian's Pinufius, Shenouda III, Hesychios.",
+        "fit": "Lengths 47/63/77 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Writer's flag checked: the Philokalia translation uses Hebrew/KJV psalm numbering (e.g. it cites Ps. 51:10 for 'Create in me a pure heart'), so Hesychios's 'cf. Ps. 142:2' is KJV 142:2 = Ps 141:2 LXX in our numbering, 'I will pour out before him my supplication: I will declare before him mine affliction'. The verse is correct and the LXX superscription (David in the cave) supports 'prayer in the cave'. LXX Ps 142:2 ('enter not into judgment') would have been wrong. Pinufius (Conf. 20.5) and Shenouda (Part Four, publican and lifelong repentance on the same page) verified; the difference between end and road is stated, not smoothed.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

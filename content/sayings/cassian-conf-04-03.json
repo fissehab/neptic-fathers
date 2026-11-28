@@ -1,0 +1,96 @@
+{
+  "id": "cassian-conf-04-03",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "daniel-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 3,
+    "abba": null,
+    "label": "Conference 4, ch. 3 (Abba Daniel)"
+  },
+  "excerpt": {
+    "text": "A THREEFOLD account of this mental dryness of which you speak has been given by the Elders. For it comes either from carelessness on our part, or from the assaults of the devil, or from the permission and allowance of the Lord.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 110,
+      "printed_end": 110,
+      "pdf": 130,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Spiritual dryness has three possible causes: our own carelessness, the devil's attack, or God's permission for our good.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "dryness-in-prayer"
+  ],
+  "day_themes": [
+    "dryness-in-prayer",
+    "listlessness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Of which you speak' addresses the questioners, but 'mental dryness' names the subject.",
+      "reviewer_why": "\"of which you speak\" answers the question, but \"mental dryness\" is named"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Names all three causes.",
+      "reviewer_why": "States the threefold cause; each is explained after, but the teaching that dryness can be God's permission is complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Helps a reader discern the source of dryness instead of despairing.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The thesis of Daniel's answer, developed through the whole conference.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear threefold diagnosis.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opening of Daniel's answer, two whole sentences. The source prints the first word in capitals.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,95 @@
+{
+  "id": "nikitas-practice-092",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-practice",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 1,
+    "number": 92,
+    "paragraph": null,
+    "abba": null,
+    "label": "Nikitas Stithatos, On the Practice of the Virtues: One Hundred Texts 92"
+  },
+  "excerpt": {
+    "text": "A dispassionate intellect is one that has gained control over its own passions and risen above both dejection and joy. It is neither subject to bouts of depression nor ebullient with high spirits, but is joyful in affliction, restrained when cheerful, and temperate in all things.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 104,
+      "printed_end": 104,
+      "pdf": 943,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "A dispassionate intellect rules its passions, is neither depressed nor elated, joyful in affliction and temperate in all.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "dispassion",
+    "equanimity"
+  ],
+  "day_themes": [
+    "dispassion"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole text 92."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete definition."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on passions and virtues: a teaching to take into the day.",
+      "reviewer_why": "Equanimity in joy and affliction."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "A definition within his account of the two kinds of dispassion.",
+      "reviewer_why": "Dispassion is central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Balanced paradoxes: joyful in affliction, restrained when cheerful. (less vivid than his best texts).",
+      "reviewer_why": "Clear antitheses."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Self-contained."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,154 @@
+{
+  "id": "holyweek-1",
+  "status": "published",
+  "kind": "holy-week",
+  "title": "The Meek King and the Simple Heart",
+  "theme": "humility",
+  "day_theme": "simplicity",
+  "sayings": [
+    {
+      "id": "climacus-ladder-24-26",
+      "role": "core"
+    },
+    {
+      "id": "mark-baptism-11",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-joseph-panephysis-002",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": 1,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Climacus, the seventh-century abbot of the monastery at Mount Sinai, writes in Step 24 of The Ladder of Divine Ascent on meekness, simplicity and guilelessness. St Mark the Monk, an ascetic writer of the fifth century, answers questions on the grace of baptism and the struggle with thoughts in his work Concerning Holy Baptism, and here describes the inner chambers of the heart. Abba Joseph of Panephysis, a Desert Father of fourth- or fifth-century Egypt, lived with his disciples in the Nile Delta; in the Sayings of the Desert Fathers he answers Abba Poemen. This is Palm Sunday, when Christ enters Jerusalem.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-24-26": "We draw near to the simple Lord simply, as disciples to their Master, without hypocrisy, duplicity or curiosity, for simplicity is never separated from humility.",
+      "mark-baptism-11": "The inner chambers of the soul, the home of Christ, admit no thought brought in from this age, but only faith, hope and love.",
+      "ward-joseph-panephysis-002": "Rest in this life and the next comes from asking in all circumstances, Who am I? and judging no one."
+    },
+    "paragraphs": [
+      "St John Climacus calls all who wish to draw the Lord to themselves to come to Him as disciples to their Master: simply, without hypocrisy, duplicity or guile, and not out of idle curiosity. The Lord Himself is simple, and He seeks souls that are simple and innocent; and simplicity, St John adds, is never found apart from humility. St Mark shows where the Lord is received. The pure inner chambers of the soul, the home of Christ, admit no thought carried in from this age, but only faith, hope and love. Abba Joseph gives Abba Poemen a rule for keeping that home simple: in every circumstance to ask, Who am I? and to judge no one. The first keeps us lowly before God; the second keeps the heart from filling with the faults of others. To the one who keeps this rule he promises rest, here and hereafter.",
+      "Today the King comes to His city, as the Evangelist recalls the words of the prophet: [[s1]]. He comes without display, and the simple welcome Him best. The crowds spread their garments in the way [[s3]]; the Fathers ask us to lay down our duplicity, our curiosity and our judgments of others, so that nothing in us stands between the King and His home. When the children cried out in the Temple and the chief priests and scribes took offence, the Lord answered them from the psalm: [[s2]]. As Christ enters Jerusalem, He asks to enter the inner chambers of each heart, and He looks there for the simplicity and humility that make room for Him."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 21:5",
+        "tr": "kjv",
+        "quote": "Behold, thy King cometh unto thee, meek, and sitting upon an ass",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 8:2",
+        "tr": "brenton",
+        "quote": "Out of the mouth of babes and sucklings hast thou perfected praise",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
+        "ref": "Mt 21:8",
+        "tr": "kjv",
+        "quote": null,
+        "allusion_keywords": [
+          "spread their garments in the way"
+        ]
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whom am I tempted to judge today, and can I ask myself instead, Who am I?",
+  "coherence": {
+    "agreement": "We draw near to the simple Lord simply, without duplicity or curiosity, for simplicity is never apart from humility; His home in the soul admits only faith, hope and love, and we keep it so by saying in all things 'Who am I?' and judging no one.",
+    "roles": {
+      "core": "St John Climacus gives the core: let us draw near to Him as disciples to the Master, simply, without hypocrisy or guile; He is simple, and simplicity is never separated from humility.",
+      "deepening": "St Mark deepens it: the pure inner chambers of the soul, the home of Christ, admit no thought imported from this age, only faith, hope and love.",
+      "application": "Abba Joseph of Panephysis applies it: if you want rest here and hereafter, in all circumstances say, 'Who am I?' and do not judge anyone."
+    },
+    "no_distortion": "'Simplicity' in Climacus is guilelessness, not lack of understanding; Joseph's 'judge' is condemning (judging-condemning).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern the simple, humble heart that receives the Lord, fitting Palm Sunday's King who comes meek and humble.",
+        "agreement": "Consistent: Mark's guarded inner home and Joseph's 'Who am I?' both protect Climacus' simplicity.",
+        "progression": "Approach, the dwelling it prepares, the daily practice.",
+        "voices": "Sinai and desert voices: two buckets.",
+        "fit": "Comparable length; Joseph's saying is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Simplicity and humility before Christ; Mark's 'inner chambers admit only faith, hope and love' is single-heartedness rather than simplicity by name.",
+        "agreement": "Consistent: Climacus says simplicity is never separated from humility, and Joseph's 'Who am I?' is that humble simplicity.",
+        "progression": "Approach Him simply, then the undivided heart where Christ dwells, then a daily rule (say 'Who am I?' and judge no one).",
+        "voices": "Three different Fathers (john-climacus, mark-monk, joseph-panephysis); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Mark's excerpt is dense and ends without a full stop."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accept (Palm Sunday). Read Ladder Step 24 in full (24.26: the Lord simple, simplicity never apart from humility), Mark, Baptism Q. 11-12 (the heart's inner chambers, faith-hope-love from 1 Cor 13:13), Ward, Joseph of Panephysis 1-9, and Mt 21:1-16 with Ps 8:2. Mt 21:5 is the Evangelist citing the prophet; Ps 8:2 is quoted by the Lord in the Temple (Mt 21:16) after the chief priests and scribes took offence: both accurate. Joseph's 'judge' is condemnation, Climacus' 'simplicity' is guilelessness: no distortion. Laying down duplicity, curiosity and judging under the image of the garments spread in the way is a homiletic image in the Church's own manner for this feast, and it names only what the three sayings ask. No changes.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "date": "2026-11-28",
+        "by": "composer",
+        "change": "set recomposed after set review",
+        "previous_sayings": [
+          "palamas-topics-056",
+          "mark-baptism-11",
+          "climacus-ladder-24-26"
+        ],
+        "previous_selection_reason": "Set reviewer: reject. Only the application addresses the day theme (simplicity); Palamas, Topics 56 is about the Incarnation. Either re-theme the day (e.g. 'The King draws near') or swap: see half1_proposals.json."
+      },
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-E",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": []
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

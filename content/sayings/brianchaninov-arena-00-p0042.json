@@ -1,0 +1,98 @@
+{
+  "id": "brianchaninov-arena-00-p0042",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 0,
+    "paragraph": null,
+    "abba": null,
+    "label": "Introduction"
+  },
+  "excerpt": {
+    "text": "The narrow way has a most profound meaning. It rises from the earth, leads out of the darkness of vanity, leads to heaven, leads to Paradise, leads to God, and places one before His face in unending light for eternal happiness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 42,
+      "printed_end": 42,
+      "pdf": 42,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "The narrow way of the Gospel leads out of the darkness of vanity up to God and eternal light.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "narrow-way",
+    "eternal-life",
+    "renunciation"
+  ],
+  "day_themes": [
+    "narrow-way",
+    "eternal-life",
+    "renunciation"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Defines its subject in the first sentence",
+      "reviewer_why": "Opens on the noun phrase 'The narrow way'; clear without the preceding autobiographical lines."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "One whole image",
+      "reviewer_why": "One image of the narrow way's goal, complete in two sentences."
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Encourages perseverance on the hard road",
+      "reviewer_why": "Sets the whole ascetic path toward God and eternal light."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Frames the whole book as the narrow way",
+      "reviewer_why": "The narrow way is the frame of his Introduction and of the whole book."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Rising chain of 'leads to'",
+      "reviewer_why": "Ascending anaphora 'leads to heaven, leads to Paradise, leads to God'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Self-contained in the Introduction",
+      "reviewer_why": "He applies it to monasticism, but the Gospel image holds for every Christian."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Brianchaninov's own Introduction (PDF 42, within 40-436). The image of the narrow way stands alone; verified word for word.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "hesychios-watchfulness-005",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Watchfulness and Holiness, 5"
+  },
+  "excerpt": {
+    "text": "Attentiveness is the heart's stillness, unbroken by any thought. In this stillness the heart breathes and invokes, endlessly and without ceasing, only Jesus Christ who is the Son of God and Himself God. It confesses Him who alone has power to forgive our sins, and with His aid it courageously faces its enemies.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 163,
+      "printed_end": 163,
+      "pdf": 111,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Attentiveness is a stillness of heart in which the heart unceasingly calls on Jesus Christ and with Him faces its enemies.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "attentiveness",
+    "jesus-prayer"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "nepsis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Defines its own term.",
+      "reviewer_why": "Self-contained definition"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Definition and its fruit.",
+      "reviewer_why": "Definition and the heart's work"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches the heart of the Jesus Prayer.",
+      "reviewer_why": "Attentiveness and invocation"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Hesychios's classic definition of attentiveness.",
+      "reviewer_why": "Central to Hesychios"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'The heart breathes and invokes.'",
+      "reviewer_why": "Heart breathes and invokes"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The opening of text 5; the rest adds hiddenness from men.",
+      "reviewer_why": "The rest of text 5 continues the same thought"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

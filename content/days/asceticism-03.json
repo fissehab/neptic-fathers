@@ -1,0 +1,135 @@
+{
+  "id": "asceticism-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Fasting, the Mother of Prayer",
+  "theme": "asceticism",
+  "day_theme": "fasting",
+  "sayings": [
+    {
+      "id": "isaac-hom-037-39",
+      "role": "core"
+    },
+    {
+      "id": "mark-fasting-03",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0229",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "apostles-fast"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, praises fasting in one of his Ascetical Homilies, written in Syriac for monks. St Mark the Monk, a fifth-century ascetic writer, gives the parable of the farmer in his short work Concerning Fasting. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life, in his chapter on fasting, of how fasting and prayer belong together.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-037-39": "Fasting begins the struggle and supports every virtue; above all it is the mother of prayer.",
+      "mark-fasting-03": "As unprepared ground yields thorns, prayer without the fasting that disciplines the flesh yields sin instead of righteousness.",
+      "matthew-prayer-p0229": "Fasting and prayer need each other like coal and incense: fasting calms the flesh and the tongue and so prepares the spirit for prayer."
+    },
+    "paragraphs": [
+      "St Isaac heaps title upon title in praise of fasting: the beginning of the struggle, the well-spring of sobriety, the teacher of stillness, the precursor of all good works, and, at the centre of them all, the mother of prayer. St Mark shows why fasting stands at the beginning. A farmer who sows on dry, unprepared earth reaps thorns instead of wheat; so prayer laid on a flesh that has not been disciplined by fasting yields sin rather than righteousness. Fasting is the work done on the ground before the seed. Fr Matthew the Poor then joins the two in one image. Fasting is the burning coal and prayer the frankincense: the coal alone gives no fragrance, and incense without fire gives none either. Fasting quiets the flesh, quenches the fire of passion and curbs the chattering tongue, and in that quiet prayer rises freely.",
+      "Fr Matthew's image echoes the evening psalm of the Church: [[s1]]. Prayer is offered like incense, and it needs the fire beneath it. The Lord Himself joins the two when the disciples cannot heal the afflicted boy: [[s2]]. In the Gospel, as in the Fathers, fasting is never set apart from prayer; St Isaac calls it the mother of prayer, and St Mark calls it the preparing of the field. Whether in the Great Fast or the Apostles' Fast, the question is whether our fasting is being given to prayer."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 140:2",
+        "tr": "brenton",
+        "quote": "Let my prayer be set forth before thee as incense",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Matt 17:21",
+        "tr": "kjv",
+        "quote": "Howbeit this kind goeth not out but by prayer and fasting",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "How can I join today's fasting to prayer, so that what I deny the body becomes time and attention given to God?",
+  "coherence": {
+    "agreement": "Fasting is the beginning of the struggle and the mother of prayer; without it prayer reaps thorns, for fasting prepares the ground, and fasting and prayer belong together like a burning coal and incense.",
+    "roles": {
+      "core": "St Isaac gives the core: fasting is the champion of every virtue, the beginning of the struggle, the mother of prayer, the teacher of stillness.",
+      "deepening": "St Mark deepens it: if we do not compost the flesh with fasting before laying a foundation of prayer, we reap sin instead of righteousness.",
+      "application": "Fr Matthew applies it: fasting is the coal and prayer the frankincense; fasting quiets the flesh and tongue and frees the spirit for prayer."
+    },
+    "no_distortion": "'Flesh' in Mark is the fallen impulses, not the body as evil.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three concern fasting and prayer.",
+        "agreement": "Fully consistent.",
+        "progression": "Praise of fasting, its purpose, practice.",
+        "voices": "Syriac, desert and modern Coptic voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about fasting as the ground of prayer and virtue.",
+        "agreement": "Isaac's 'mother of prayer', Mark's 'fast before laying the foundation of prayer' and Matthew's coal and incense say the same thing.",
+        "progression": "Praise, the reason (soil before seed), then fasting and prayer joined in practice.",
+        "voices": "Three different Fathers (isaac-syrian, mark-monk, matthew-poor); 3 era buckets (egyptian-desert, modern, syriac).",
+        "fit": "Comparable length and warmth."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Isaac Hom. 37 (On Fasting and Vigil), Mark 'Concerning Fasting' 3 and Matthew the Poor ch. 13 read in context. Ps 140:2 (Vespers psalm, correctly described) and Matt 17:21 (KJV/Byzantine text) verified. Seasonal line names both of the day's fasts (Great Lent, Apostles' Fast).",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ward-anthony-032",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 32,
+    "paragraph": null,
+    "abba": "anthony",
+    "label": "Abba Anthony 32"
+  },
+  "excerpt": {
+    "text": "Abba Anthony said, 'I no longer fear God, but I love Him. For love casts out fear.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 8,
+      "printed_end": 8,
+      "pdf": 42,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Perfect love of God casts out servile fear.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-god"
+  ],
+  "day_themes": [
+    "love-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole saying with speaker.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Statement with its scriptural reason.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches the movement from fear to love of God.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Expresses the summit Antony points to, though brief.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Striking paradox.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Self-contained; the Johannine reference is part of the saying.",
+      "reviewer_why": "Fine in context, but next saying (33) urges 'fear of God'; composers must not set it beside a fear-of-God-as-virtue saying."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": " Composer: role \"core\" added at the Set Reviewer's proposal so the saying can stand in that slot of love-11; the reviewed text and scores are unchanged.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

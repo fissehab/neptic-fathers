@@ -1,0 +1,133 @@
+{
+  "id": "love-09",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Compassion for Those Who Fall",
+  "theme": "love",
+  "day_theme": "love-of-sinners",
+  "sayings": [
+    {
+      "id": "macarius-hom-15-08",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-064-24",
+      "role": "deepening"
+    },
+    {
+      "id": "symeon-practical-061",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "The Fifty Spiritual Homilies, which tradition attributes to St Macarius the Egyptian and which come from fourth- or fifth-century monastic circles, urge in Homily 15 that Christians judge no one, not even open sinners. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes on mercy in the sixty-fourth of his Ascetical Homilies. St Symeon the New Theologian (949-1022), abbot of St Mamas in Constantinople, teaches in his Practical and Theological Texts in the Philokalia that the faithful should see Christ dwelling in each of their brethren.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-15-08": "Purity of heart is to look on the sinful and the sick without division in the heart, seeing them as whole, with compassion and tenderness.",
+      "isaac-hom-064-24": "The merciful man heals his own soul, for his mercy drives the darkness of the passions out of him like a violent wind.",
+      "symeon-practical-061": "When we see someone overcome by a passion we should hate the passion and not the person, and have all the more compassion, since we too can be tempted."
+    },
+    "paragraphs": [
+      "St Macarius teaches us to look at others with an undivided eye. If you see a man with one eye, the maimed, the lame or the palsied, do not be divided in your heart, but look on each as though he were whole. This, he says, is purity of heart: to see sinners or sick people and to have compassion on them and be tender towards them. St Isaac shows that such mercy also heals the one who shows it. The merciful man is the physician of his own soul, for with a violent wind he drives the darkness of the passions out of himself; mercy is not only a gift to others but a cleansing of our own heart. St Symeon applies this to the moment we see someone fall. Hate not the person but the passions that war against him, and if he is mastered by them, have greater compassion still, for we are subject to the same weakness and may be tempted too.",
+      "St Isaac draws his teaching from the Beatitude he cites in the same homily: [[s1]]. The mercy we show returns to us, here as well as in the age to come. St Symeon's counsel is almost the Apostle's own: [[s2]]. The one who remembers his own frailty cannot look down on a fallen brother; he can only grieve with him and help him up. Purity of heart, in the Fathers' sense, is not a cold distance from sinners but a gaze cleansed of contempt, able to see the image of God beneath every wound."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 5:7",
+        "tr": "kjv",
+        "quote": "Blessed are the merciful: for they shall obtain mercy",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Gal 6:1",
+        "tr": "kjv",
+        "quote": "restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I see someone fall today, can I hate the sin, pity the person and remember my own weakness?",
+  "coherence": {
+    "agreement": "Purity of heart is to look on sinners and the sick with compassion, without division; such mercy heals the merciful man himself, driving out the darkness of his passions, so we execrate the passion, never the person, knowing we can be tempted too.",
+    "roles": {
+      "core": "St Macarius gives the core: when you see sinners or sick people, have compassion on them and be tender-hearted; this is purity of heart.",
+      "deepening": "St Isaac deepens it: a merciful man is the physician of his own soul, driving the darkness of the passions out of himself as with a violent wind.",
+      "application": "St Symeon applies it: if you see someone overwhelmed by a passion, hate the passion, not him, and have greater compassion, since you too may be tempted."
+    },
+    "no_distortion": "'Judging' in Macarius is condemning (judging-condemning); 'desires' in Symeon are passions (desire-lust).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three concern compassion for sinners.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, its fruit in the merciful, practice.",
+        "voices": "Desert, Syriac and Byzantine voices.",
+        "fit": "Isaac's line is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about compassion for sinners.",
+        "agreement": "Consistent; Symeon's 'desires' are lust, the only sense of the term on the day.",
+        "progression": "Seeing sinners as whole, then mercy heals the merciful, then execrate the passion, not the person.",
+        "voices": "Three different Fathers (macarius-homilies, isaac-syrian, symeon-new-theologian); 3 era buckets (byzantine-neptic, egyptian-desert, syriac).",
+        "fit": "Isaac is brief."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Macarian Homily 15.8 (purity of heart as compassion for sinners and the sick), Isaac Hom. 64 (the merciful man physician of his own soul) and Symeon Practical Texts 61 agree. Mt 5:7 is the Beatitude Isaac cites immediately after the excerpt; Gal 6:1 apt for Symeon. No distortion.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

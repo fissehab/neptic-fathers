@@ -1,0 +1,134 @@
+{
+  "id": "spiritual-warfare-05",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Door of the Cross",
+  "theme": "spiritual-warfare",
+  "day_theme": "the-cross",
+  "sayings": [
+    {
+      "id": "isaac-hom-074-11",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-12-05",
+      "role": "deepening"
+    },
+    {
+      "id": "philimon-discourse-p0354",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century monk and for a short time bishop of Nineveh, wrote his Ascetical Homilies in Syriac; this saying comes from one of the later homilies. The Fifty Spiritual Homilies, handed down under the name of St Macarius the Egyptian, were probably written by a monastic teacher in Syria or Mesopotamia in the late fourth century; here he speaks of imitating Christ's sufferings. A Discourse on Abba Philimon, in the second volume of the Philokalia, records the teaching of an Egyptian anchorite of uncertain date, answering a brother who asked how to gain a pure intellect.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-074-11": "The cross is the door through which the intellect enters the knowledge of heavenly mysteries, and that knowledge is hidden in the sufferings of the cross.",
+      "macarius-hom-12-05": "To be glorified with Christ we must be crucified and suffer with Him, as the bride shares the Bridegroom's lot, for there is no entry into the city of the saints except by the narrow way.",
+      "philimon-discourse-p0354": "Purity of heart requires struggle and suffering, for nothing worth having comes to the one who sleeps, just as even earthly blessings need effort."
+    },
+    "paragraphs": [
+      "St Isaac calls the cross a door. Through it the intellect enters into the knowledge of heavenly mysteries, and that knowledge is hidden within the sufferings of the cross, not beside them. In the lines that follow he adds that the more we share in those sufferings, the more we perceive through them. St Macarius deepens this by turning to Christ Himself. Since the Lord accepted the crown of thorns and the cross, we are to be crucified with the Crucified and to suffer with Him who suffered, so that we may be glorified with Him who is glorified. The bride shares the Bridegroom's way, and there is no other road into the city of the saints than the rough and narrow one. Abba Philimon then brings the cross into the ordinary day. Asked how to gain a pure intellect, he answered that one must struggle, that the heart must strive and suffer, for what is worth having does not come to the one who sleeps; even the harvest of the earth needs labour. The suffering these Fathers mean is the bearing of the cross in ascetic struggle, never harm sought for its own sake.",
+      "St Isaac himself goes on to quote the Apostle: [[s1]]. Suffering and consolation grow together, because both are found in Christ. The Apostle says the same in his letter to the Romans, in words very close to St Macarius: [[s2]]. In Great Lent the Church walks toward the Cross with Christ in order to come to His Resurrection, and each small effort of the heart belongs to that journey. So we may ask where today's door of the cross stands."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "2 Cor 1:5",
+        "tr": "kjv",
+        "quote": "For as the sufferings of Christ abound in us, so our consolation also aboundeth by Christ",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 8:17",
+        "tr": "kjv",
+        "quote": "joint-heirs with Christ; if so be that we suffer with him, that we may be also glorified together",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What small labour or hardship will I accept today, without complaint, as a share in the cross of Christ?",
+  "coherence": {
+    "agreement": "The cross is the door to the mysteries, its knowledge hidden in its sufferings; we must be crucified with the Crucified to be glorified with Him, so the heart must strive and suffer, for nothing worth having comes to the sleeper.",
+    "roles": {
+      "core": "St Isaac gives the core: the cross is the door to mysteries; the knowledge of the cross is concealed in its sufferings.",
+      "deepening": "St Macarius deepens it: be crucified with the Crucified and suffer with Him who suffered, that you may be glorified with Him; the bride suffers with the Bridegroom.",
+      "application": "Abba Philimon applies it: you have to struggle; the heart has to strive and to suffer; even earth's blessings do not come without effort."
+    },
+    "no_distortion": "'Suffering' is ascetic struggle and the bearing of the cross, not self-inflicted harm.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern the way of the cross.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, union with Christ, practice.",
+        "voices": "Syriac and desert voices: two buckets.",
+        "fit": "Isaac's saying is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: the cross and the necessary suffering of the way.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Cross as door, co-crucifixion with the Bridegroom, struggle and suffer.",
+        "voices": "Isaac, Pseudo-Macarius, Philimon.",
+        "fit": "Lengths 33/76/42 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Isaac Hom. 74 (the cross the door to mysteries; Isaac himself quotes 2 Cor 1:5 next), Macarius Hom. 12.5 and the Discourse on Philimon verified. 'Suffering' is ascetic struggle, stated explicitly. 2 Cor 1:5 and Rom 8:17 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

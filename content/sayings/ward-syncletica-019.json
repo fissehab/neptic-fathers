@@ -1,0 +1,97 @@
+{
+  "id": "ward-syncletica-019",
+  "status": "published",
+  "use": "main",
+  "saint": "syncletica",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 19,
+    "paragraph": null,
+    "abba": "syncletica",
+    "label": "Amma Syncletica 19"
+  },
+  "excerpt": {
+    "text": "Amma Syncletica said, 'There are many who live in the mountains and behave as if they were in the town, and they are wasting their time. It is possible to be a solitary in one's mind while living in a crowd, and it is possible for one who is a solitary to live in the crowd of his own thoughts.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 234,
+      "printed_end": 234,
+      "pdf": 268,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Solitude is a matter of the mind: one may be solitary in a crowd, or crowded in solitude.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "stillness",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "solitude",
+    "guarding-thoughts"
+  ],
+  "day_themes": [
+    "solitude",
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Interiorises solitude for every reader.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Often quoted.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Memorable paradox.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

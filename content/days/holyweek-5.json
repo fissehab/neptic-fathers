@@ -1,0 +1,143 @@
+{
+  "id": "holyweek-5",
+  "status": "published",
+  "kind": "holy-week",
+  "title": "Coming as Sinners to the Supper",
+  "theme": "humility",
+  "day_theme": "humility-before-god",
+  "sayings": [
+    {
+      "id": "ward-bessarion-007",
+      "role": "core"
+    },
+    {
+      "id": "brianchaninov-arena-16-p0146",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-23-21",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": 5,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Bessarion, an Egyptian desert Father of the fourth and fifth centuries, appears in this story from the Sayings of the Desert Fathers. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, writes in The Arena, his guide for those beginning the monastic life, of how humility toward others softens the heart. Abba Theonas, an Egyptian elder speaking in St John Cassian's twenty-third Conference, teaches how those who know themselves sinners should approach the Lord's Communion, the Holy Mysteries of His Body and Blood, which He gave at the Mystical Supper on this day.",
+  "meditation": {
+    "meanings": {
+      "ward-bessarion-007": "When a sinning brother was put out of the church, Bessarion went out with him, confessing that he too was a sinner.",
+      "brianchaninov-arena-16-p0146": "Humility and love toward our neighbour roll away the heart's hardness like a stone from a tomb, so that it comes alive to God.",
+      "cassian-conf-23-21": "Confessing ourselves sinners should not keep us from Communion but send us to it eagerly and humbly for the healing of our souls."
+    },
+    "paragraphs": [
+      "When a brother who had sinned was turned out of the church by the priest, St Bessarion rose and went out with him, saying that he too was a sinner. He did not stand above the fallen man but beside him. St Ignatius shows what such humility does in the heart. Through humility and love in our dealings with our neighbour, hardness and callousness are rolled away like a heavy stone from the entrance of a tomb, and the heart revives for communion with God, toward whom it had been dead. Abba Theonas then brings us to the chalice. Knowing ourselves sinners is no reason to keep away from the Lord's Communion; it is a reason to hasten to it more eagerly, seeking a remedy for our wounds with humility of mind and faith, as those who count themselves unworthy of so great a grace.",
+      "On this Thursday the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said: [[s1]]. St Bessarion going out with the excluded brother is a washing of feet. St Peter at first refused to let the Lord wash him, until he learned that without it he would have no part with Christ [[s3]]; we too come to be washed, not because we are clean. The Lord also said why He came: [[s2]]. Abba Theonas teaches us to come to the Mysteries as the sick come to the physician, not as the healthy who need nothing. The question for this holy day is how we will approach."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "John 13:14",
+        "tr": "kjv",
+        "quote": "If I then, your Lord and Master, have washed your feet; ye also ought to wash one another's feet",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Luke 5:31",
+        "tr": "kjv",
+        "quote": "They that are whole need not a physician; but they that are sick",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
+        "ref": "John 13:8",
+        "tr": "kjv",
+        "quote": null,
+        "allusion_keywords": [
+          "no part with me"
+        ]
+      }
+    ],
+    "fathers": []
+  },
+  "question": "How can I approach Holy Communion humbly, as a sinner seeking healing, and stand beside others who have fallen?",
+  "coherence": {
+    "agreement": "Knowing ourselves sinners, we stand beside the fallen rather than above them; humility and love toward a neighbour roll the stone from the hardened heart, and so we come humbly to the Mysteries as sinners seeking healing.",
+    "roles": {
+      "core": "Abba Bessarion gives the core of Covenant Thursday's humility: when a sinning brother was put out, he went with him, saying, 'I, too, am a sinner.'",
+      "deepening": "St Ignatius shows its fruit: humility and love toward one's neighbour roll hardness away from the heart like the stone from a tomb.",
+      "application": "Abba Theonas applies it to the Lord's table: we do not keep away from Communion because we are sinners, but hasten to it humbly for healing."
+    },
+    "no_distortion": "'Sinner' is humble self-knowledge in all three; Theonas' 'unworthy' is not a reason to abstain; Bessarion's 'judging' is implied condemnation (judging-condemning).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about the humility of the foot-washing and the Supper.",
+        "agreement": "Consistent; Theonas forbids the false humility that would keep one away.",
+        "progression": "Disposition, its effect on the heart, its expression at Communion.",
+        "voices": "Two desert voices and one Russian: two buckets.",
+        "fit": "Bessarion is brief; the others fuller."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about humility as recognising oneself a sinner, which unites rather than excludes.",
+        "agreement": "Bessarion goes out with the sinner and Theonas tells sinners not to keep away from Communion; they agree.",
+        "progression": "Example, then humility softening the heart toward God, then approaching the Mysteries humbly; well suited to Holy Thursday.",
+        "voices": "Three different Fathers (bessarion, ignatius-brianchaninov, theonas); 2 era buckets (egyptian-desert, russian-athonite).",
+        "fit": "Theonas opens in lower case."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Bessarion 7, Arena ch. 16 and Cassian Conf. 23.21 (Theonas) read in context. Holy Thursday claims (the Mystical Supper, the washing of the feet) are correct, and Theonas's teaching on frequent Communion with humility is Orthodox. John 13:14, John 13:8 (allusion) and Luke 5:31 verified. Fixed in place: John 13:14 follows the washing (John 13:12), so the order was corrected to 'the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said'.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

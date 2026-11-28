@@ -1,0 +1,100 @@
+{
+  "id": "theophan-sl-75-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 75,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 75"
+  },
+  "excerpt": {
+    "text": "We are not guilty because our enemies attack; we are also not guilty of the disturbance of our inner state that they cause; we are also not guilty of those thoughts and feelings that are stirred up because of this. God, too, does not blame us. Just do not consent to anything that is not necessary. Suffer along, and all will pass.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 299,
+      "printed_end": 299,
+      "pdf": 301,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "We are not guilty for the enemy's attacks or the turmoil they stir; only do not consent, endure, and it will pass.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "temptation",
+    "non-consent",
+    "patience"
+  ],
+  "day_themes": [
+    "temptation",
+    "non-consent",
+    "patience",
+    "enemy-tactics"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'our enemies' = demons, clear in context of the saying",
+      "reviewer_why": "'Our enemies' = demons, implied by the inner disturbance described."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "complete",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "consoling and practical",
+      "reviewer_why": "Consolation in temptation."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "letter's teaching",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "rhetorical triple 'not guilty'",
+      "reviewer_why": "'Suffer along, and all will pass'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 75. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

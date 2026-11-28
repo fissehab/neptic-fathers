@@ -1,0 +1,100 @@
+{
+  "id": "macarius-hom-09-13",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 13,
+    "abba": null,
+    "label": "Homily 9, §13"
+  },
+  "excerpt": {
+    "text": "Let us sever ourselves altogether from the love of the world, and attach our souls to Him only, and keep in mind Him only as our business and care and quest. If we have to be somewhat busied also in body, with the business laid upon us, and with obedience for God's sake, let not the mind be parted from its love and quest and longing after the Lord",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 74,
+      "printed_end": 74,
+      "pdf": 130,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Even when the body is busy with duties, the mind should never be parted from its love and longing for the Lord.",
+  "senses": {
+    "world": "world-passions",
+    "obedience": "obedience-to-elder"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "prayer"
+  ],
+  "subthemes": [
+    "work-and-prayer"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "unceasing-prayer",
+    "keeping-the-cell"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'Him' is the Lord, named at the end.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Ends at the clause's close, before the purpose clause.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical for anyone at work.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Undivided seeking of the Lord concludes Homily 9.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Body busied, mind not parted.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The omitted purpose clause only adds the reward.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

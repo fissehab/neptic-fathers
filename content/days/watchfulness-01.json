@@ -1,0 +1,134 @@
+{
+  "id": "watchfulness-01",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Thought at the Door",
+  "theme": "watchfulness",
+  "day_theme": "guarding-thoughts",
+  "sayings": [
+    {
+      "id": "cassian-conf-01-17",
+      "role": "core"
+    },
+    {
+      "id": "mark-baptism-03",
+      "role": "deepening"
+    },
+    {
+      "id": "theophan-sl-57-01",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "Abba Moses of Scetis speaks in the first of St John Cassian's Conferences, the talks Cassian heard from the Egyptian desert Fathers in the late fourth century and wrote down in Latin, in Gaul, in the 420s. St Mark the Monk, a fifth-century ascetic writer, answers questions on holy baptism, explaining why evil thoughts still trouble those who have been baptised. St Theophan the Recluse, a nineteenth-century Russian bishop, writes to a young woman under his direction about the inner struggle with passionate thoughts, feelings and desires.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-01-17": "Thoughts will approach the mind whether we wish it or not, but admitting or rejecting them is in our power.",
+      "mark-baptism-03": "The assault of an evil thought is not sin; the mind's friendly association with it is, and a thought defeated is a sign of God's love.",
+      "theophan-sl-57-01": "A passion grows from thought to feeling, desire and inclination, so driving away the thought at once prevents all that follows."
+    },
+    "paragraphs": [
+      "Abba Moses begins with a plain fact of the inner life: no one can stop thoughts from approaching the mind, yet every earnest person can admit or refuse them. Their coming is not ours; their welcome is. St Mark deepens this by showing exactly where sin lies. The assault of a thought is not sin; sin is the mind's friendly association with it. A thought that is defeated is, he says, a sign of God's love rather than a sin. St Theophan then shows how the door is kept. A passion grows by stages, from thought to feeling, from feeling to desire, from desire to inclination, and in the same letter he explains that our guilt grows with our delay in driving them away. Refuse the thought at once, and what would have followed it never comes.",
+      "In this same answer St Mark appeals to the Apostle Paul, who speaks of the power given to Christians over every proud thought: [[s1]]. To take a thought captive is the opposite of befriending it; it is not entertained as a guest but led away to Christ. Solomon gives the same counsel in the Old Testament: [[s2]]. The heart is kept not by never being approached, which Abba Moses says is impossible, but by watching at the door and refusing what comes before it is made welcome. So the work of this day is near at hand: to notice the first approach of a thought and to turn from it at once, without fearing that its coming is already a sin."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "2 Cor 10:5",
+        "tr": "kjv",
+        "quote": "Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Prov 4:23",
+        "tr": "brenton",
+        "quote": "Keep thine heart with the utmost care; for out of these are the issues of life",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When a thought approaches me today, will I turn from it at its first appearance, before I begin to dwell on it?",
+  "coherence": {
+    "agreement": "We cannot stop thoughts from coming, but we choose whether to admit them; the assault is not sin, consent is, so we drive the thought away before it becomes feeling, desire and inclination.",
+    "roles": {
+      "core": "Abba Moses in Cassian gives the core: the mind cannot help being approached by thoughts, but admitting or rejecting them is in our power.",
+      "deepening": "St Mark deepens it: the assault of a thought is not sin; the mind's friendly association with it is, and a thought defeated is a sign of God's love.",
+      "application": "St Theophan applies it: drive away the thought and there will be no feeling; drive away the feeling and there will be no desire."
+    },
+    "no_distortion": "'Thought' is a suggestion presented to the mind in all three; Theophan's 'desire' is passionate desire (desire-lust), which the set treats as the later stage, not the first suggestion.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three teach the distinction between the coming of a thought and consent to it.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, moral distinction, practice.",
+        "voices": "Desert and Russian voices: two buckets.",
+        "fit": "Three short sayings of the same tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: guarding against thoughts at their entry.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Thoughts come but consent is ours, assault is not sin, cut it at the thought.",
+        "voices": "Cassian's Moses, Mark the Monk, Theophan.",
+        "fit": "Lengths 53/41/40 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Moses (Conf. 1.17), Mark (On Baptism, where Mark himself cites 2 Cor 10:5 just before the saying) and Theophan Letter 57 (guilt grows with delay, same page) verified. 2 Cor 10:5 and Prov 4:23 LXX verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

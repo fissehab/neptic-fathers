@@ -1,0 +1,38 @@
+{
+  "_note": "Text for the About page (DESIGN 2.3), written for this app. app/js/ui/views/info.js renders about.sections as {title, paragraphs}.",
+  "about": {
+    "sections": [
+      {
+        "title": "Nepsis",
+        "paragraphs": [
+          "“Neptic” comes from the Greek word nepsis (NEP-sis), which means watchfulness or sobriety. In the Fathers it names the clear, wakeful attention of the heart: keeping watch over the thoughts as they come, refusing what would lead away from God, and turning again and again to Him in prayer."
+        ]
+      },
+      {
+        "title": "The neptic Fathers",
+        "paragraphs": [
+          "The neptic Fathers are the monks, nuns and bishops who taught this way of watchfulness, prayer and purity of heart. Their line begins with the desert fathers and mothers of fourth-century Egypt and runs through Sinai, Gaza and Syria to Byzantium and Mount Athos. In 1782 St Nicodemus the Hagiorite and St Makarios of Corinth gathered many of their writings into the Philokalia, “the Philokalia of the holy neptic Fathers.”",
+          "The same teaching was carried on by later elders in Russia and on Athos, and by monks and teachers of the Coptic Church in our own time. Each day this app sets three of their sayings side by side on one theme, so that one teaching is heard in several voices."
+        ]
+      },
+      {
+        "title": "The meditations",
+        "paragraphs": [
+          "The meditation notes are written for this app as aids to reflection; only the quoted sayings are the words of the Fathers."
+        ]
+      },
+      {
+        "title": "A word of care",
+        "paragraphs": [
+          "This app is a companion for daily reading. It does not take the place of a spiritual father, of confession, or of the life of the Church. If a saying troubles you, or you wish to take up a practice such as the Jesus Prayer in earnest, speak with your priest or spiritual father."
+        ]
+      },
+      {
+        "title": "Privacy",
+        "paragraphs": [
+          "There is no account and no tracking. Your favorites, journal and reading history stay on this device."
+        ]
+      }
+    ]
+  }
+}

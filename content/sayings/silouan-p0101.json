@@ -1,0 +1,97 @@
+{
+  "id": "silouan-p0101",
+  "status": "published",
+  "use": "main",
+  "saint": "sophrony",
+  "speaker": "silouan",
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part I, ch. V 'The Staretz' Doctrinal Teaching' (the Staretz' own words)"
+  },
+  "excerpt": {
+    "text": "If a man sees the presence of the Holy Spirit in his brother, it means that he possesses a great measure of grace himself, whereas if he hates his brother - it signifies that he himself is in thrall to an evil spirit.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 101,
+      "printed_end": 101,
+      "pdf": 111,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Seeing the Holy Spirit in a brother shows great grace in oneself; hating a brother shows bondage to an evil spirit.",
+  "senses": {
+    "hatred": "hatred-of-neighbour"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-neighbour"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained conditional."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete test.",
+      "reviewer_why": "Whole criterion in one sentence."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Searching.",
+      "reviewer_why": "A searching test of one's own state."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Brotherly love as the measure of grace.",
+      "reviewer_why": "Seeing grace in others / judging none is core Silouan."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Sharp antithesis.",
+      "reviewer_why": "Symmetric antithesis is memorable."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Direct speech in Part I ('He would say').",
+      "reviewer_why": "Sophrony confirms it as Silouan's firm conviction in the next paragraph."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Direct speech in quotation marks, p. 101; image matches including the dash. hatred sense 'of-neighbour' correct. | Reviewer: Direct speech in quotation marks, p. 101; image matches including the dash. hatred sense 'of-neighbour' correct.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

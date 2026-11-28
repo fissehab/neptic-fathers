@@ -1,0 +1,134 @@
+{
+  "id": "watchfulness-10",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Eye of a Needle",
+  "theme": "watchfulness",
+  "day_theme": "vigilance",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-26-p0417",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-rep-p0230",
+      "role": "deepening"
+    },
+    {
+      "id": "mark-law-136",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Ignatius Brianchaninov, a nineteenth-century Russian bishop, gives this counsel in the second part of The Arena, among practical rules for novices, in a passage on keeping reverence and order in church. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church of Alexandria, writes in The Life of Repentance and Purity, in a chapter titled Avoid the first step, and beware of the small foxes. St Mark the Monk, a fifth-century ascetic writer, gives this image in On the Spiritual Law, a collection of short texts preserved in the Philokalia.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-26-p0417": "Carelessness in small things soon leads to carelessness in everything, so one must watch over oneself even in the smallest actions.",
+      "shenouda-rep-p0230": "The devil does not ask for a wide door but only for the eye of a needle, and then widens the opening until a whole life is ruined.",
+      "mark-law-136": "Sin is like a fire that dies down when it is given less fuel and burns more fiercely the more it is fed."
+    },
+    "paragraphs": [
+      "St Ignatius writes about something as ordinary as behaviour in church, and from it draws a general law: from carelessness in small and insignificant things we soon pass to carelessness in what matters most, and then in everything. To be attentive to the great duties, we must keep watch over ourselves even in the smallest actions. Pope Shenouda shows why the small things matter so much to the enemy. The devil does not attack with a terrible sin all at once, nor ask for a wide door. He asks only to enter through the eye of a needle, and once permitted, he widens it until the whole life is laid waste. In the same chapter he gives an example: the enemy does not first ask us to abandon prayer, only to delay it a little. St Mark gives the practical answer in one image. Sin is a blazing fire: the less fuel it receives, the faster it dies down; the more it is fed, the more it burns. Small refusals starve it.",
+      "The chapter title that Pope Shenouda chose comes from the Song of Songs, where the vineyard is to be guarded at its tender beginning: [[s1]]. The foxes are small, and so is the harm they do at first, but the grapes are tender. The Lord Himself gives the same law in the Gospel, speaking of faithfulness: [[s2]]. St Ignatius's rule for novices echoes this word of the Lord, applied to the hours of an ordinary day. Watchfulness does not begin with great struggles but with the small permissions we give without noticing, which is where the question of this day leads."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Song 2:15",
+        "tr": "brenton",
+        "quote": "Take us the little foxes that spoil the vines: for our vines put forth tender grapes",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Luke 16:10",
+        "tr": "kjv",
+        "quote": "He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What small permission, a delay, a careless word, a little indulgence, do I give the enemy without noticing, and can I refuse it today?",
+  "coherence": {
+    "agreement": "Carelessness in small things soon becomes carelessness in everything; the devil asks only for the eye of a needle and widens it, so we starve sin early, for the less fuel it has, the faster it dies.",
+    "roles": {
+      "core": "St Ignatius gives the core: from carelessness in small things we soon pass to carelessness in everything; keep watch even over the smallest actions.",
+      "deepening": "Pope Shenouda shows the enemy's method: he asks only for the eye of a needle and widens it until a whole life is ruined.",
+      "application": "St Mark applies it: sin is a blazing fire; the less fuel you give it, the faster it dies down."
+    },
+    "no_distortion": "'Watch' in Ignatius is nepsis (watch-nepsis); all three speak of small beginnings of sin.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about vigilance in small things.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, the enemy's method, practice.",
+        "voices": "Russian, modern Coptic and desert voices.",
+        "fit": "Short sayings of similar tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: vigilance in small things.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Principle, the needle's eye, starve the fire.",
+        "voices": "Brianchaninov, Shenouda III, Mark the Monk.",
+        "fit": "Lengths 46/74/25 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in our words. Fixed: P2 said 'the bride asks' that the vineyard be guarded; in Brenton the verse falls within the speech the bride reports from her kinsman (Song 2:10-15), and the speaker of 2:15 is disputed among interpreters, so the speaker is now not named. Arena II rule 26, Shenouda (Avoid the first step; the delayed-prayer example on the next page) and Mark Spiritual Law 136 verified. Song 2:15 LXX and Luke 16:10 verified. Song 2:15 should stay here; it is the source of Shenouda's chapter title.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

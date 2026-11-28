@@ -1,0 +1,265 @@
+// The Neptic Fathers: application entry (DESIGN §2, §5.15).
+// Loads the readings and the other streams' modules, starts the router over
+// app/routes.json, renders each view into <main>, keeps Today in step with
+// the local date, and registers the service worker.
+
+import { h, clear, toast, listenForAnnouncements } from "./dom.js";
+import { createRouter, History } from "./router.js";
+import { loadData, DataMissingError } from "./data.js";
+import { loadServices, services, setupAudio, audio } from "./services.js";
+import { ctx } from "./blocks.js";
+import { initTheme } from "./theme.js";
+import { closeCalm } from "./calm.js";
+import { renderDay } from "./views/day.js";
+import { resolveToday } from "./views/today.js";
+import { renderSaying } from "./views/saying.js";
+import { renderExplore, renderTheme, renderSaint, renderWork, renderScripture, renderPaths, renderPath, renderLives, renderGlossary } from "./views/browse.js";
+import { renderSearch, renderAsk } from "./views/find.js";
+import { renderNotebook, renderFavorites, renderJournal, renderHistory } from "./views/notebook.js";
+import { renderSettings } from "./views/settings.js";
+import { renderAbout, renderCredits, renderNotFound, renderWithdrawn } from "./views/info.js";
+import { renderPrayer } from "./prayer.js";
+import { localDate } from "../store/db.js";
+import { nextMidnightLocal } from "./time.js";
+
+const main = document.getElementById("main");
+const side = document.getElementById("side");
+const shell = document.getElementById("app");
+const APP_NAME = "The Neptic Fathers";
+
+let current = { cleanup: null, detachAudio: null, view: null, date: null, match: null };
+let firstLaunch = false;
+let midnightTimer = null;
+
+// ------------------------------------------------------------ views
+
+const VIEWS = {
+  async today(m) {
+    const now = new Date();
+    const { day } = await resolveToday(now);
+    if (!day) return { el: h("div", { class: "offline-screen" }, h("h1", { tabindex: "-1" }, "No readings yet"), h("p", null, "The readings have not been published yet.")), title: "Today" };
+    current.date = localDate(now);
+    return renderDay(day, { today: true, now, preparing: firstLaunch, pathId: m.query.path || null });
+  },
+  day(m) {
+    const store = ctx.store;
+    if (store.withdrawn.has(m.params.id)) return renderWithdrawn("day");
+    const day = store.day(m.params.id);
+    if (!day || !store.isLive(day)) return null;
+    return renderDay(day, { today: false, pathId: m.query.path || null });
+  },
+  saying(m) {
+    const store = ctx.store;
+    if (store.withdrawn.has(m.params.id)) return renderWithdrawn("saying");
+    const s = store.saying(m.params.id);
+    if (!s || !store.isLive(s) || (s.use && s.use !== "main")) return null;
+    return renderSaying(s);
+  },
+  explore: (m) => renderExplore(m.query),
+  theme: (m) => renderTheme(m.params.id),
+  saint: (m) => renderSaint(m.params.id),
+  work: (m) => renderWork(m.params.id),
+  scripture: (m) => renderScripture(m.params.book),
+  path: (m) => renderPath(m.params.id),
+  paths: () => renderPaths(),
+  lives: () => renderLives(),
+  glossary: () => renderGlossary(),
+  search: (m) => renderSearch(m.query),
+  ask: (m) => renderAsk(m.query),
+  prayer: () => renderPrayer(),
+  notebook: () => renderNotebook(),
+  favorites: (m) => renderFavorites(m.query),
+  journal: (m) => renderJournal(m.query),
+  history: () => renderHistory(),
+  settings: () => renderSettings(),
+  about: () => renderAbout(),
+  credits: () => renderCredits(),
+  notfound: () => renderNotFound(),
+};
+
+function setHead(m, result) {
+  document.title = result.title && m.view !== "today" ? `${result.title} · ${APP_NAME}` : APP_NAME;
+  const robots = document.querySelector('meta[name="robots"]');
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (m.route && m.route.noindex) {
+    if (robots) robots.setAttribute("content", "noindex");
+  }
+  // /today/ is never shared: its canonical becomes the day it resolved to.
+  if (canonical && m.view === "today" && result.target) {
+    canonical.setAttribute("href", new URL(ctx.router.href("day", { id: result.target.id }), document.baseURI).href);
+  }
+}
+
+function setTabs(tab) {
+  for (const a of document.querySelectorAll(".tab")) {
+    if (a.dataset.tab === tab) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  }
+}
+
+async function onRoute(m, opts = {}) {
+  window.dispatchEvent(new CustomEvent("neptic:navigate", { detail: { view: m.view } }));
+  closeCalm();
+  if (current.detachAudio) { current.detachAudio(); current.detachAudio = null; }
+  if (current.cleanup) { try { current.cleanup(); } catch { /* ignore */ } current.cleanup = null; }
+  const render = VIEWS[m.view] || VIEWS.notfound;
+  let result;
+  try {
+    result = (await render(m)) || VIEWS.notfound(m);
+  } catch (err) {
+    console.error(err);
+    result = VIEWS.notfound(m);
+  }
+  if (!result.el) result = VIEWS.notfound(m);
+  clear(main);
+  main.append(result.el);
+  main.removeAttribute("data-prerendered");
+  clear(side);
+  if (result.side) { side.append(result.side); shell.classList.add("with-side"); }
+  else shell.classList.remove("with-side");
+  setTabs(m.tab);
+  setHead(m, result);
+  current = { ...current, cleanup: result.cleanup || null, view: m.view, match: m };
+  if (m.view !== "today") current.date = null;
+  if (result.target && audio.listen) current.detachAudio = audio.listen.attach(main, result.target);
+
+  if (opts.scrollTo) {
+    const target = document.getElementById(opts.scrollTo.slice(1));
+    if (target) target.scrollIntoView();
+  } else if (!opts.pop) {
+    window.scrollTo(0, 0);
+  }
+  if (!opts.initial) {
+    const h1 = main.querySelector("h1");
+    if (h1) { if (!h1.hasAttribute("tabindex")) h1.setAttribute("tabindex", "-1"); h1.focus({ preventScroll: true }); }
+  }
+  maybeActivateUpdate();
+}
+
+// ------------------------------------------------------------ the local date
+
+function scheduleMidnight() {
+  clearTimeout(midnightTimer);
+  const ms = nextMidnightLocal(new Date()).getTime() - Date.now() + 1000;
+  midnightTimer = setTimeout(() => { recheckDate(); scheduleMidnight(); }, Math.min(ms, 2 ** 31 - 1));
+}
+
+function recheckDate() {
+  if (current.view === "today" && current.date && current.date !== localDate(new Date())) {
+    const typing = document.activeElement && document.activeElement.tagName === "TEXTAREA";
+    if (!typing && !(audio.player && audio.player.state === "playing")) onRoute(current.match, { initial: true });
+  }
+}
+
+// ------------------------------------------------------------ service worker
+
+let registration = null;
+let coldStart = true;
+
+function calmMoment() {
+  const busy = (audio.player && audio.player.state !== "idle") || current.view === "prayer" ||
+    (document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName)) || document.querySelector("dialog[open], .calm");
+  return !busy && ["today", "explore", "notebook", "settings", "about", "credits"].includes(current.view);
+}
+
+// A new worker waits; SKIP_WAITING is sent only at a cold start or on a calm screen.
+function maybeActivateUpdate() {
+  if (!registration || !registration.waiting) { coldStart = false; return; }
+  if (coldStart || calmMoment()) registration.waiting.postMessage("SKIP_WAITING");
+  coldStart = false;
+}
+
+async function registerWorker() {
+  if (!("serviceWorker" in navigator)) return;
+  firstLaunch = !navigator.serviceWorker.controller;
+  try {
+    registration = await navigator.serviceWorker.register("sw.js", { scope: "./" });
+    if (!registration) throw new Error("service worker unavailable");
+  } catch {
+    registration = null;
+    firstLaunch = false;
+    for (const n of document.querySelectorAll(".preparing")) n.remove();
+    return;
+  }
+  registration.addEventListener("updatefound", () => {
+    const w = registration.installing;
+    if (w) w.addEventListener("statechange", () => { if (w.state === "installed") maybeActivateUpdate(); });
+  });
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (firstLaunch) {
+      firstLaunch = false;
+      for (const n of document.querySelectorAll(".preparing")) n.remove();
+      toast("Ready to read offline");
+    }
+  });
+  navigator.serviceWorker.ready.then(() => {
+    if (firstLaunch && navigator.serviceWorker.controller) {
+      firstLaunch = false;
+      for (const n of document.querySelectorAll(".preparing")) n.remove();
+      toast("Ready to read offline");
+    }
+  });
+}
+
+// ------------------------------------------------------------ boot
+
+function offlineScreen(retry) {
+  clear(main);
+  const btn = h("button", { type: "button", class: "btn btn-primary", on: { click: retry } }, "Try again");
+  main.append(h("div", { class: "offline-screen" },
+    h("h1", { tabindex: "-1" }, "Connect once to download the readings"),
+    h("p", null, "The app needs an internet connection the first time, to keep the readings for offline use. After that it works without one."),
+    btn));
+  const onOnline = () => { removeEventListener("online", onOnline); retry(); };
+  addEventListener("online", onOnline);
+}
+
+async function boot() {
+  initTheme();
+  listenForAnnouncements();
+  registerWorker();
+  let routesDoc;
+  try {
+    const [r] = await Promise.all([fetch(new URL("routes.json", document.baseURI)).then((x) => x.json()), loadServices()]);
+    routesDoc = r;
+  } catch {
+    return offlineScreen(boot);
+  }
+  let store;
+  try {
+    store = await loadData();
+  } catch (err) {
+    if (err instanceof DataMissingError || !navigator.onLine) return offlineScreen(boot);
+    throw err;
+  }
+  const router = createRouter(routesDoc);
+  ctx.store = store;
+  ctx.router = router;
+  const content = store.raw;
+  if (services.share) {
+    try {
+      services.share.configure({ saints: content.saints, works: content.works, translations: content.translations, themes: content.themes, sayings: content.sayings, days: content.days });
+    } catch (err) { console.warn("[neptic-fathers] share.configure failed:", err); }
+  }
+  setupAudio(content, document.getElementById("dock"));
+  const hist = History(router, onRoute);
+  ctx.history = hist;
+  hist.start();
+
+  scheduleMidnight();
+  const onReturn = () => {
+    recheckDate();
+    if (registration) registration.update().catch(() => {});
+  };
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) onReturn(); });
+  addEventListener("focus", recheckDate);
+  addEventListener("pageshow", (e) => { if (e.persisted) onReturn(); });
+  document.addEventListener("nf:data-changed", () => { if (["favorites", "journal", "history", "notebook"].includes(current.view)) onRoute(current.match, { initial: true }); });
+}
+
+boot().catch((err) => {
+  console.error(err);
+  clear(main);
+  main.append(h("div", { class: "offline-screen" }, h("h1", null, "Something went wrong"), h("p", null, "Please reload the page."),
+    h("button", { type: "button", class: "btn", on: { click: () => location.reload() } }, "Reload")));
+});

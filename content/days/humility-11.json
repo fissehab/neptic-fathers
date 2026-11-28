@@ -1,0 +1,131 @@
+{
+  "id": "humility-11",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Patience Rooted in Humility",
+  "theme": "humility",
+  "day_theme": "bearing-wrongs",
+  "sayings": [
+    {
+      "id": "cassian-conf-18-13",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-004-02",
+      "role": "deepening"
+    },
+    {
+      "id": "mark-law-63",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Piamun, an elder of the Egyptian desert near Diolcos, answers his visitors in the eighteenth of St John Cassian's Conferences, recorded in Latin in Gaul in the fifth century; asked how gentleness can be kept, he answers that it does not depend on solitude. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the fourth of his Ascetical Homilies on bearing hardship for God. St Mark the Monk, a fifth-century ascetic writer, gives the short counsel of On the Spiritual Law.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-18-13": "True patience grows only from deep humility of heart and needs no shelter of cell or desert; if we are shaken when attacked, humility has not yet been firmly laid in us.",
+      "isaac-hom-004-02": "Whoever willingly bears harsh words he did not deserve places a crown of thorns on his head and will be crowned with an imperishable crown.",
+      "mark-law-63": "Whoever attends to his own evils and not to his neighbour's keeps his inner work safe from being plundered."
+    },
+    "paragraphs": [
+      "Abba Piamun's visitors supposed that gentleness could be kept only in a remote cell. He answers that true patience is neither gained nor kept without deep humility of heart, which is its mother and its guardian; where humility is present, no outward refuge is needed, and where we are disturbed by every attack, its foundations have not yet been laid. St Isaac shows what this humility does when wronged. The person who endures harsh words without having first wronged the one who chides him places a crown of thorns on his head, and in a time he does not know he will be crowned with a crown that does not perish. St Mark gives the practice that keeps such a heart. Concern yourself with your own evils and not your neighbour's, and your spiritual workshop will not be plundered.",
+      "St Isaac's crown of thorns points to the Lord Himself, whom the Apostle Peter sets before us as the pattern for all who suffer unjustly: [[s1]]. Christ bore reviling without returning it, not from weakness but from perfect meekness, and those who are united to Him share both His thorns and His crown. St Mark's counsel echoes the Lord's own question to those quick to correct others: [[s2]]. The eye fixed on our own faults has no time to collect the faults of others, and the heart that knows its own weakness is not easily shaken when it is accused. In this way humility becomes the guardian of patience, as Abba Piamun teaches, not in the desert alone but in any house, workplace or street."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Pet 2:21-23",
+        "tr": "kjv",
+        "quote": "Who, when he was reviled, reviled not again; when he suffered, he threatened not; but committed himself to him that judgeth righteously",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 7:3",
+        "tr": "kjv",
+        "quote": "why beholdest thou the mote that is in thy brother’s eye, but considerest not the beam that is in thine own eye",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I am spoken to harshly today, can I bear it in silence and turn my eyes to my own faults?",
+  "coherence": {
+    "agreement": "True patience grows only from deep humility, not from the shelter of the desert; bearing undeserved harsh words willingly is a crown of thorns that wins an imperishable crown, so we attend to our own evils and not our neighbour's.",
+    "roles": {
+      "core": "Abba Piamun in Cassian gives the core: patience is neither gained nor kept without humility of heart; if we are disturbed when attacked, humility's foundation is weak.",
+      "deepening": "St Isaac deepens it: whoever endures harsh words without having wronged his chider places a crown of thorns on his head and will be crowned.",
+      "application": "St Mark applies it: concern yourself with your own evils, not your neighbour's, and your spiritual workshop will not be ransacked."
+    },
+    "no_distortion": "'Crown of thorns' in Isaac is participation in Christ's sufferings, not a claim to merit.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern humility under wrongs.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Root, reward, practice.",
+        "voices": "Desert and Syriac voices: two buckets.",
+        "fit": "Piamun is long."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about bearing wrongs from a humble heart.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Patience is born of humility, then the crown for bearing reproach, then look to your own evils; the last links less tightly.",
+        "voices": "Three different Fathers (piamun, isaac-syrian, mark-monk); 2 era buckets (egyptian-desert, syriac).",
+        "fit": "Piamun is 109 words (within the PD limit of 120). It overlaps closely with Piamun 18.11 on feast-john-dwarf."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Abba Piamun, rightly named as Cassian's speaker (Conf. 18.13, answering Germanus' question on keeping gentleness), Isaac Hom. 4 (enduring undeserved harsh words, a crown of thorns) and Mark Spiritual Law 63 agree. 1 Pet 2:21-23 and Mt 7:3 checked. 'Near Diolcos' is correct (Conf. 18.1). No grace/free-will question arises.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

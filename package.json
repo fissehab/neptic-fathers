@@ -1,0 +1,16 @@
+{
+  "name": "neptic-fathers",
+  "private": true,
+  "type": "module",
+  "description": "The Neptic Fathers: Daily Wisdom on Watchfulness and Purity of Heart (static PWA; no runtime dependencies)",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"tests/js/**/*.test.mjs\"",
+    "check:js": "make check-js",
+    "e2e": "make e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "axe-core": "4.10.3"
+  }
+}

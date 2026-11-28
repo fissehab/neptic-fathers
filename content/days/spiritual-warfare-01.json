@@ -1,0 +1,132 @@
+{
+  "id": "spiritual-warfare-01",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Our Struggle, God's Victory",
+  "theme": "spiritual-warfare",
+  "day_theme": "grace-and-effort",
+  "sayings": [
+    {
+      "id": "macarius-hom-03-04",
+      "role": "core"
+    },
+    {
+      "id": "mark-mind-05",
+      "role": "deepening"
+    },
+    {
+      "id": "peter-treasury-p0148",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "The Fifty Spiritual Homilies have come down under the name of St Macarius the Egyptian; they were probably written by a monastic teacher in Syria or Mesopotamia in the late fourth century. St Mark the Monk, a fifth-century ascetic writer, gives here the mind's counsel to its own soul on the inner war. St Peter of Damaskos, a twelfth-century Byzantine monk, wrote A Treasury of Divine Knowledge, found in the third volume of the Philokalia; this passage comes from his section on dispassion.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-03-04": "No one can root out sin by his own power: wrestling against it is our part, uprooting it is God's, which is why the Lord came.",
+      "mark-mind-05": "In the inner war we have one invincible ally, Christ, hidden in us through baptism, who fights beside us if we keep His commandments as best we can.",
+      "peter-treasury-p0148": "Knowing our conceit and our neglect of turning to God, we should cast ourselves on Him and say to every thought that God knows what it is, for we have thrown ourselves into His hands."
+    },
+    "paragraphs": [
+      "St Macarius divides the work plainly. To wrestle with sin, to fight it, to give and take blows, is ours; to uproot it is God's alone. If we could do it ourselves, he asks, why did the Lord need to come? St Mark deepens this by showing where the Lord is in the battle. The war is inward, and no other person can fight it for us, yet we are not alone: Christ, mysteriously hidden in us through baptism, invincible and unfailing, fights at our side if we keep His commandments as well as we are able. St Peter of Damaskos then turns this into a way of meeting each thought. Because of our conceit and our failure to run to God, we should cast ourselves down before Him and say to whatever thought comes: I do not know who you are; God knows; I have thrown myself into His hands, and He cares for me. Our effort is real and necessary, but it is the effort of one who leans on Christ.",
+      "The Psalmist speaks as one who has known both halves of this truth: [[s1]]. He was truly pushed and shaken, and he truly stood, but the standing was the Lord's help. Christ Himself says the same of all fruit in the spiritual life: [[s2]]. The branch does not stop growing because the life comes from the vine; it grows because it abides. So the struggle against sin is not given up, but it is carried out in dependence, with each temptation handed over to the One who fights within us. From this comes a simple question for the day."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 117:13",
+        "tr": "brenton",
+        "quote": "I was thrust, and sorely shaken, that I might fall: but the Lord helped me",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "John 15:5",
+        "tr": "kjv",
+        "quote": "He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When a troubling thought comes today, will I neither argue with it nor give in, but hand it over to Christ?",
+  "coherence": {
+    "agreement": "To wrestle against sin is ours, to uproot it is God's; Christ hidden in us since baptism fights at our side if we keep His commandments, so we throw ourselves into His hands and say to every thought, 'God knows who you are'.",
+    "roles": {
+      "core": "St Macarius gives the core: it is not in our power to root out sin; to fight it is ours, to uproot it is God's, else why did the Lord come?",
+      "deepening": "St Mark deepens it: we have one ally, Christ, mysteriously hidden in us through baptism, invincible, who fights with us if we keep His commandments.",
+      "application": "St Peter of Damaskos applies it: cast yourself down before God and say to every thought, 'I do not know who you are; God knows; I have thrown myself into His hands.'"
+    },
+    "no_distortion": "All three hold together grace and effort: our struggle is real, the victory is Christ's.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern the inner war fought with Christ.",
+        "agreement": "Fully consistent on synergy.",
+        "progression": "Principle, the ally within, practice.",
+        "voices": "Desert and Byzantine voices: two buckets.",
+        "fit": "Peter is longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: our struggle and God's grace in the war against sin.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Our part and God's, Christ the ally within, cast every thought on God.",
+        "voices": "Pseudo-Macarius, Mark the Monk, Peter of Damaskos.",
+        "fit": "Lengths 54/35/78 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Macarius Hom. 3.4, Mark (Mind's Advice 5) and Peter of Damaskos (Dispassion) verified in context; grace and effort held together without Pelagian or quietist slant. Ps 117:13 LXX and John 15:5 verified. Note only: the question's 'neither argue with it' follows Peter's method; Macarius's 'strike back' in the same homily is a different emphasis, which P2 keeps by saying the struggle is not given up. Acceptable.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

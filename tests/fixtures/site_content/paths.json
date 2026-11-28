@@ -1,0 +1,14 @@
+{
+ "paths": [
+  {
+   "id": "fixture-path",
+   "title": "A Fixture Path",
+   "intro": "A synthetic path introduction.",
+   "days": [
+    "humility-01",
+    "watchfulness-01"
+   ],
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/rejected.schema.json",
+  "title": "Rejected candidates (content/rejected.json), locator only: never any text of the books (DESIGN 3.8)",
+  "type": "object",
+  "required": ["sayings", "sets"],
+  "properties": {
+    "sayings": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["candidate", "book", "reference", "pdf_page", "printed_page", "span_sha256", "words", "code", "reasons"],
+      "properties": {
+        "candidate": {"type": "string", "description": "the candidate ID the curator gave it"},
+        "book": {"type": "string"},
+        "reference": {"type": "string", "description": "a locator such as 'Abba Poemen 21' or 'Homily 64'"},
+        "pdf_page": {"type": "integer"}, "printed_page": {"type": ["integer", "null"]},
+        "span_sha256": {"$ref": "_defs.schema.json#/$defs/sha256"},
+        "words": {"type": "integer"},
+        "code": {"enum": ["fragmentary", "transitional", "dangling-referent", "out-of-context", "not-central", "over-budget",
+                          "ocr-doubt", "attribution", "secondary-quotation", "catholic-usage", "typo-in-source"]},
+        "scores": {"type": "object", "properties": {"curator": {"type": "object"}, "reviewer": {"type": "object"}}},
+        "reasons": {"type": "object", "properties": {"curator": {"type": "string"}, "reviewer": {"type": "string"}}},
+        "date": {"type": "string"}
+      }}},
+    "sets": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false, "required": ["sayings", "code", "reason"],
+      "properties": {
+        "sayings": {"type": "array", "items": {"type": "string"}, "minItems": 2},
+        "theme": {"type": "string"},
+        "code": {"enum": ["keyword-only", "meaning-changed", "weak-progression", "voices", "mixed-senses"]},
+        "reason": {"type": "string"}, "date": {"type": "string"}
+      }}}
+  }
+}

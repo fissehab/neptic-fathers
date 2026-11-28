@@ -1,0 +1,22 @@
+{
+  "_note": "Shared by tools/scripture.py (tests/py/test_scripture.py) and app/js/core/refs.js. parse -> {book, c, v, c2, v2}; display is the on-screen form.",
+  "parse": [
+    ["Ps 50:17", {"book": "PSA", "c": 50, "v": 17, "c2": 50, "v2": 17}],
+    ["Psalm 33:14-15", {"book": "PSA", "c": 33, "v": 14, "c2": 33, "v2": 15}],
+    ["Mt 5:8", {"book": "MAT", "c": 5, "v": 8, "c2": 5, "v2": 8}],
+    ["1 Cor 13:4-7", {"book": "1CO", "c": 13, "v": 4, "c2": 13, "v2": 7}],
+    ["1Cor 13:4", {"book": "1CO", "c": 13, "v": 4, "c2": 13, "v2": 4}],
+    ["1 Kgdms 3:10", {"book": "1SA", "c": 3, "v": 10, "c2": 3, "v2": 10}],
+    ["3 Kingdoms 19:12", {"book": "1KI", "c": 19, "v": 12, "c2": 19, "v2": 12}],
+    ["Lk 18:13", {"book": "LUK", "c": 18, "v": 13, "c2": 18, "v2": 13}],
+    ["Jn 1:5-2:1", {"book": "JOH", "c": 1, "v": 5, "c2": 2, "v2": 1}],
+    ["Sir 2:1", {"book": "SIR", "c": 2, "v": 1, "c2": 2, "v2": 1}]
+  ],
+  "display": [
+    ["Ps 50:17", "Ps 50:17 (51:17 KJV)"],
+    ["Ps 33:14", "Ps 33:14 (34:14 KJV)"],
+    ["1 Kgdms 3:10", "1 Kingdoms (1 Samuel) 3:10"],
+    ["Mt 5:8", "Matthew 5:8"]
+  ],
+  "invalid": ["Hezekiah 1:1", "Ps", "Mt 5:8-3"]
+}

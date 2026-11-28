@@ -1,0 +1,131 @@
+{
+  "id": "passions-virtues-05",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Greater Miracle of Patience",
+  "theme": "passions-virtues",
+  "day_theme": "anger-and-meekness",
+  "sayings": [
+    {
+      "id": "maximos-love4-080",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-15-08",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-theodora-004",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Maximos the Confessor (580-662), monk and theologian who suffered for confessing Christ's two wills, wrote the Four Hundred Texts on Love, found in the Philokalia; this text comes near their end. Abba Nesteros, an elder of the Egyptian desert, speaks on the gifts of God in the fifteenth of St John Cassian's Conferences, warning against admiring miracles more than holiness of life. Amma Theodora, one of the desert mothers of fourth- and fifth-century Egypt, tells of a devout man's answer to an insult in the Sayings of the Desert Fathers.",
+  "meditation": {
+    "meanings": {
+      "maximos-love4-080": "If love bridles the incensive power, self-control quenches desire and prayer gives wings to the intelligence, the light of the intellect will never be darkened.",
+      "cassian-conf-15-08": "It is a greater miracle to restrain one's own fierce anger by patience, and to master one's own passions, than to cast demons out of others or to heal their bodies.",
+      "ward-theodora-004": "A devout man, insulted, answered that he could say as much in return, but God's commandment kept his mouth shut."
+    },
+    "paragraphs": [
+      "St Maximos gives each power of the soul its proper healing. Bridle the incensive power with love, quench desire with self-control, give wings to the intelligence with prayer, and the light of the intellect will never be darkened. Anger is not simply suppressed; it is tamed by love. Abba Nesteros shows how great this victory is. It is a greater miracle to root out the incitements of the flesh than to cast unclean spirits out of others, a grander sign to restrain the fierce passion of anger by patience than to command the powers of the air, and a greater thing to drive gloom from one's own heart than to cure another's fever. Amma Theodora shows this hidden miracle in a single scene. A devout man was insulted, and he replied that he could say as much in return, but the commandment of God kept his mouth shut. His silence was not weakness but obedience.",
+      "Solomon had long since given the measure of true strength: [[s1]]. The one who governs his temper does what no conqueror can, and it is this conquest Abba Nesteros calls the greater sign. The psalmist describes the devout man's restraint in Amma Theodora's story: [[s2]]. The guard on the mouth is kept for the sake of God, not out of fear or calculation. In this light our small, unseen victories over irritation are not trivial: they are the miracles God most desires to work in us, as love takes the place of anger."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Prov 16:32",
+        "tr": "brenton",
+        "quote": "A man slow to anger is better than a strong man; and he that governs his temper better than he that takes a city",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 38:1",
+        "tr": "brenton",
+        "quote": "I said, I will take heed to my ways, that I sin not with my tongue: I set a guard on my mouth, while the sinner stood in my presence",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I am insulted or provoked today, can I keep my mouth shut for the sake of God's commandment?",
+  "coherence": {
+    "agreement": "Love bridles anger, self-control quenches desire and prayer gives the intellect wings; it is a greater miracle to calm our own anger by patience than to command demons, so the devout keep silent under insult because God's commandment shuts their mouth.",
+    "roles": {
+      "core": "St Maximos gives the core: bridle the incensive power with love, quench desire with self-control, give wings to the intellect with prayer.",
+      "deepening": "Abba Nesteros in Cassian deepens it: it is a grander sign to restrain fierce anger by patience than to command the powers of the air.",
+      "application": "Amma Theodora applies it: insulted, a devout man said, 'I could say as much to you, but the commandment of God keeps my mouth shut.'"
+    },
+    "no_distortion": "'Anger' and 'incensive power' refer to the passion in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern overcoming anger.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Remedies, the greatness of the victory, conduct under insult.",
+        "voices": "Byzantine and desert voices: two buckets.",
+        "fit": "Nesteros is longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about mastering anger by love and patience.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, then mastering anger is a greater miracle, then an example of restraint.",
+        "voices": "Three different Fathers (maximos-confessor, nesteros, theodora); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Nesteros opens in lower case."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Maximos Love 4.80, Abba Nesteros, rightly named as Cassian's speaker (Conf. 15.8, the greater miracle of mastering one's own passions; ch. 9 adds that wonders are wrought by the name invoked, not one's own power) and Theodora 4 agree. Prov 16:32 and Ps 38:1 (39:1 KJV) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

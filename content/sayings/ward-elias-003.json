@@ -1,0 +1,98 @@
+{
+  "id": "ward-elias-003",
+  "status": "published",
+  "use": "main",
+  "saint": "elias",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "elias",
+    "label": "Abba Elias 3"
+  },
+  "excerpt": {
+    "text": "Abba Elias, the minister, said, 'What can sin do where there is penitence? And of what use is love where there is pride?'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 71,
+      "printed_end": 71,
+      "pdf": 105,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Repentance disarms sin, and pride empties love.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "hope-against-despair",
+    "pride-and-humility"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "pride-and-humility",
+    "hatred-of-sin"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paired questions complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Hope in repentance, warning against pride.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "His best-known saying.",
+      "reviewer_why": "Short paradox; Elias has few sayings."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Memorable pair of questions.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

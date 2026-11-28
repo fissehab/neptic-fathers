@@ -1,0 +1,98 @@
+{
+  "id": "ward-isaac-cells-009",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-kellia",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": null,
+    "abba": "isaac-cells",
+    "label": "Abba Isaac, Priest of the Cells 9"
+  },
+  "excerpt": {
+    "text": "Abba Isaac said, 'I have never allowed a thought against my brother who has grieved me to enter my cell; I have seen to it that no brother should return to his cell with a thought against me.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 100,
+      "printed_end": 100,
+      "pdf": 134,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not let a grievance against a brother take root, and see that no one keeps one against you.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "remembrance-of-wrongs",
+    "forgiveness"
+  ],
+  "day_themes": [
+    "remembrance-of-wrongs",
+    "forgiveness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Two-sided rule.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical counsel on reconciliation.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Characteristic of his concern for peace.",
+      "reviewer_why": "Note: nearly the same teaching as Agathon 4; never pair them."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Clear and balanced.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": " Composer: role \"core\" added so the feast saint's only accepted saying can lead the feast day (DESIGN 3.9); the reviewed text and scores are unchanged.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

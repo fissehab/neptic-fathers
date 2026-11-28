@@ -1,0 +1,96 @@
+{
+  "id": "shenouda-thanks-p0049",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_thanks",
+  "translation": "shenouda-thanks-coepa",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Chapter 3: Virtues Relating to Thanksgiving"
+  },
+  "excerpt": {
+    "text": "The humble person feels he does not deserve anything. Therefore he gives thanks for everything. Whatever he is given from God - no matter how little - he thanks for it and rejoices in it, feeling in his depth that he does not deserve it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 49,
+      "printed_end": 49,
+      "pdf": 49,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The humble person feels he deserves nothing, so he gives thanks and rejoices for everything, however little.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-before-god",
+    "thanksgiving"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "thanksgiving"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'The humble person' names the subject.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cause and effect fully stated.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Humility as the root of thanksgiving.",
+      "reviewer_why": "Links humility and gratitude"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Opening of the section on humility.",
+      "reviewer_why": "Humility as root of thanksgiving"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear paradox: deserving nothing, thankful for everything.",
+      "reviewer_why": "Simple, clear and memorable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before the contrast with the proud.",
+      "reviewer_why": "Faithful"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Own teaching linking humility and gratitude; 0% quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

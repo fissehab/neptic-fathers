@@ -1,0 +1,27 @@
+#!/bin/sh
+# Pre-push guard (DESIGN 5.8), installed by `make hooks`. It refuses the push when:
+#   - the leak guard finds book text in the tracked files or the outgoing commits;
+#   - git history contains source_books/, work/, a PDF or an EPUB;
+#   - user.email is not a users.noreply.github.com address;
+#   - the gh login (through tools/gh_owner.sh) is not fissehab.
+set -eu
+cd "$(git rev-parse --show-toplevel)"
+PY=${PY:-.venv/bin/python}
+zero=0000000000000000000000000000000000000000
+
+if git log --all --oneline -- source_books work '*.pdf' '*.epub' | grep -q .; then
+  echo "pre-push: history contains source_books/, work/, a PDF or an EPUB; push refused" >&2; exit 1
+fi
+case "$(git config user.email || true)" in
+  *@users.noreply.github.com) ;;
+  *) echo "pre-push: user.email must be a users.noreply.github.com address; push refused" >&2; exit 1 ;;
+esac
+. tools/gh_owner.sh || { echo "pre-push: not pushing as fissehab; push refused" >&2; exit 1; }
+
+"$PY" tools/leak_guard.py --tracked
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue
+  case "$remote_ref" in refs/heads/gh-pages) continue ;; esac   # the built site, checked by deploy.sh
+  if [ "$remote_sha" = "$zero" ]; then range="$local_sha"; else range="$remote_sha..$local_sha"; fi
+  "$PY" tools/leak_guard.py --commits "$range"
+done

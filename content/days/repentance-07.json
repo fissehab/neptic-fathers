@@ -1,0 +1,131 @@
+{
+  "id": "repentance-07",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The account God will ask of us",
+  "theme": "repentance",
+  "day_theme": "tears-and-mourning",
+  "sayings": [
+    {
+      "id": "climacus-ladder-07-70",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-014-02",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-macarius-great-027",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent; this saying closes Step 7, on joy-making mourning. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, speaks in his Ascetical Homilies of the gift of tears. St Macarius the Great (about 300–390), one of the first monks of Scetis in the Egyptian desert, answers Abba Isaiah in the Sayings of the Desert Fathers, the collection of brief words of the early monks. Mourning, or penthos, is the sorrow of a heart pierced for its sins, which the Fathers call blessed because it leads to comfort.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-07-70": "At our departure God will not blame us for working no miracles or for not being theologians or contemplatives, but will ask why we did not mourn unceasingly.",
+      "isaac-hom-014-02": "When we reach the region of tears, the mind has left the prison of this world and set foot on the road of the age to come.",
+      "ward-macarius-great-027": "To flee from men means to sit in one's cell and weep for one's sins."
+    },
+    "paragraphs": [
+      "St John Climacus clears away what God will not ask of us. When our soul leaves this world, we will not be blamed for not working miracles, or for not being theologians or contemplatives. But we will have to give an account of why we did not mourn without ceasing. What is required of all is not extraordinary gifts but a broken heart. St Isaac shows what this mourning opens. When you reach the region of tears, know that your mind has left the prison of this world and set its foot on the road of the new age; it has begun to breathe that other air, new and wonderful. Tears are not only sorrow; they are the first breath of the life to come. Isaac's image is of a passage, a crossing from one world into another. St Macarius the Great gives the plainest form of this to Abba Isaiah. Asked for a word, he says, flee from men. Asked what that means, he answers: sit in your cell and weep for your sins. For a monk the cell is his place before God; Macarius' answer turns flight not into escape but into staying still before God and weeping for one's own sins rather than another's.",
+      "The Lord gave mourning a beatitude: [[s1]]. The Psalmist shows what such mourning looked like in a king's life: [[s2]]. Both speak of tears that God receives, the tears Climacus says He will ask of us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 5:4",
+        "tr": "kjv",
+        "quote": "Blessed are they that mourn: for they shall be comforted"
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 6:6",
+        "tr": "brenton",
+        "quote": "I shall wash my bed every night; I shall water my couch with my tears"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Tonight, before sleep, can you spend a few quiet minutes before God sorrowing for your own sins, not anyone else's?",
+  "coherence": {
+    "agreement": "God will ask not why we worked no miracles but why we did not mourn; the gift of tears is the mind's passage from the prison of this world into the new age, so we stay in our place and weep for our sins.",
+    "roles": {
+      "core": "St John Climacus gives the core: we shall not be blamed for not being wonderworkers or theologians, but we shall give account for not mourning.",
+      "deepening": "St Isaac deepens it: when you reach the region of tears, your mind has left the prison of this world and set foot on the road of the new age.",
+      "application": "St Macarius the Great applies it: to flee from men means to sit in your cell and weep for your sins."
+    },
+    "no_distortion": "'Tears' are compunction (tears-compunction); 'world' in Isaac is the realm of the passions (world-passions); Macarius' 'flee from men' is withdrawal for repentance (flight-from-people).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about mourning for sin.",
+        "agreement": "Fully consistent.",
+        "progression": "Obligation, fruit, practice.",
+        "voices": "Sinai, Syriac and desert voices.",
+        "fit": "Short sayings of similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about mourning for sin.",
+        "agreement": "Fully agreed; no saying shifts meaning beside the others.",
+        "progression": "What God will ask of us, what tears mean, sit and weep.",
+        "voices": "Climacus, Isaac, Macarius the Great.",
+        "fit": "Lengths 42/43/48 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Strong set. Min 5.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Climacus 7.70 (the closing saying of Step 7), Isaac Hom. 14 and Abba Macarius 27 agree. Mt 5:4 and Ps 6:6 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

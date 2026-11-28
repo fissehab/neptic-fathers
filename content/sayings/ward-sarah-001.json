@@ -1,0 +1,98 @@
+{
+  "id": "ward-sarah-001",
+  "status": "published",
+  "use": "main",
+  "saint": "sarah",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "sarah",
+    "label": "Amma Sarah 1"
+  },
+  "excerpt": {
+    "text": "It was related of Amma Sarah that for thirteen years she waged warfare against the demon of fornication. She never prayed that the warfare should cease but she said, 'O God, give me strength.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 229,
+      "printed_end": 229,
+      "pdf": 263,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "In long temptation we ask not for the battle to end but for strength to fight it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "courage-and-perseverance",
+    "chastity"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "chastity"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete report naming Sarah.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches perseverance and prayer in temptation.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The saying the Synaxarium recalls for her.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Thirteen years and a four-word prayer.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": "Opens 'It was related of Amma Sarah': the standard narrative formula of the Apophthegmata, naming its subject; no dangling referent.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,134 @@
+{
+  "id": "stillness-09",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The One Thing Needful",
+  "theme": "stillness",
+  "day_theme": "one-thing-needful",
+  "sayings": [
+    {
+      "id": "theophan-sl-18-01",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0191",
+      "role": "deepening"
+    },
+    {
+      "id": "diadochos-knowledge-070",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Theophan the Recluse, a nineteenth-century Russian bishop, wrote The Spiritual Life as letters to a young woman; in this letter he recalls that the needs of spirit, soul and body are not of equal worth. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius in Egypt, wrote Orthodox Prayer Life; this passage comes from its chapter on bridling the mind. St Diadochos, fifth-century bishop of Photiki in Epirus, wrote the hundred texts On Spiritual Knowledge and Discrimination in the Philokalia's first volume.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-18-01": "When the needs of the spirit are satisfied there is peace even if other needs are not, and without them there is no peace, which is why their satisfaction is called the one thing needful.",
+      "matthew-prayer-p0191": "When the love of God warms the heart it takes hold of the whole person and brings a repose and quietude that are paradise, the security of living in God's presence.",
+      "diadochos-knowledge-070": "As heat escapes from a bath-house whose door is left open, so the soul's remembrance of God escapes through much speaking, even when what is said is good."
+    },
+    "paragraphs": [
+      "St Theophan sets the needs of the spirit above all others. When they are met, there is peace even if other needs go unmet; when they are not, there is no peace however richly everything else is supplied. That is why, he says, their satisfaction is called the one thing needful. Fr Matthew describes what it is like when this need is met. When the love of God warms the heart, it holds not only the mind or the senses but the whole person, and brings a repose and quietude that are nothing other than paradise, the security of living in the presence of almighty God. St Diadochos then shows how this warmth is kept. When the door of a steam bath is left open, the heat quickly escapes; so the soul that wants to say many things lets its remembrance of God escape through the door of speech, even when all it says is good. What has been warmed by love is guarded by restraint.",
+      "Theophan's phrase comes from the Lord's words in the house of Martha and Mary: [[s1]]. Martha's service was not evil, yet she was troubled about many things, while Mary sat at the Lord's feet and listened. Solomon gives the warning that Diadochos makes vivid: [[s2]]. Even good words, multiplied, can scatter the heart's warmth. The practice for today is to guard one warm moment of prayer by keeping silence afterward, rather than spending it at once in talk."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Luke 10:41-42",
+        "tr": "kjv",
+        "quote": "Martha, Martha, thou art careful and troubled about many things: But one thing is needful: and Mary hath chosen that good part, which shall not be taken away from her",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Prov 10:19",
+        "tr": "brenton",
+        "quote": "By a multitude of words thou shalt not escape sin; but if thou refrain thy lips thou wilt be prudent",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "After a moment of prayer today, can I keep a little silence so that its warmth is not spent at once in talk?",
+  "coherence": {
+    "agreement": "Only the satisfaction of the spirit's needs brings peace, the one thing needful; when the love of God warms the heart it gathers the whole person into a repose like paradise, so we guard that warmth by not dissipating it in many words.",
+    "roles": {
+      "core": "St Theophan gives the core: when spiritual needs are satisfied there is peace even if others are not; that is why it is called the one thing needful.",
+      "deepening": "Fr Matthew deepens it: when the love of God warms the heart it holds sway over the whole person, and we enter a repose that is paradise.",
+      "application": "St Diadochos applies it: as heat escapes an open bath-house door, so the soul dissipates its remembrance of God through much speech, even good speech."
+    },
+    "no_distortion": "'Silence' in Diadochos is the virtue (silence-virtue).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern the peace of the spirit in God.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, experience, safeguard.",
+        "voices": "Russian, modern Coptic and Byzantine voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Spiritual need as the one thing needful, the rest of love, guarding remembrance from talk.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Principle, its experience, a practical guard.",
+        "voices": "Theophan, Matthew the Poor, Diadochos.",
+        "fit": "Lengths 54/61/46 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theophan Letter 18 ('the one thing needful'), Matthew the Poor (Bridling the Mind) and Diadochos 70 verified. Luke 10:41-42 and Prov 10:19 LXX verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

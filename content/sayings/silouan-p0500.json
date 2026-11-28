@@ -1,0 +1,96 @@
+{
+  "id": "silouan-p0500",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 20,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XX 'Thoughts, Advice and Observations on Asceticism'"
+  },
+  "excerpt": {
+    "text": "How can I know whether the Lord loves me or not? Here are some signs: If you battle firmly against sin, the Lord loves you. If you love your enemies you are even more beloved of God. And if you lay down your life for others, you are greatly beloved of the Lord, Who Himself laid down His life for us.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 500,
+      "printed_end": 500,
+      "pdf": 510,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "We know the Lord loves us if we fight sin, love our enemies, and still more if we lay down our lives for others.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-enemies",
+    "assurance"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "love-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Question and answer.",
+      "reviewer_why": "A question and its answer."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete three-step sign.",
+      "reviewer_why": "The three signs are complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical.",
+      "reviewer_why": "Encouraging and searching."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Love of enemies is central.",
+      "reviewer_why": "Love of enemies as the sign of God's love."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ascending series.",
+      "reviewer_why": "Graded signs ending in Christ's self-offering."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Unchanged.",
+      "reviewer_why": "Stands as its own paragraph."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image. | Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

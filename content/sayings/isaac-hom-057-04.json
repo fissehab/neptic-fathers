@@ -1,0 +1,93 @@
+{
+  "id": "isaac-hom-057-04",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 57,
+    "paragraph": 4,
+    "abba": null,
+    "label": "Homily 57, ¶4"
+  },
+  "excerpt": {
+    "text": "If you practise an excellent virtue without perceiving the taste of its aid, do not marvel; for until a man becomes humble, he will not receive the reward of his labour. The recompense is not given for labour but for humility.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 282,
+      "printed_end": 282,
+      "pdf": 386,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The reward is given not for labour but for humility.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-before-god"
+  ],
+  "day_themes": [
+    "humility-before-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Generic, self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Observation and its reason.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Consoles those who feel no fruit of their efforts.",
+      "reviewer_why": "Reward for humility"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A key Isaac teaching on humility.",
+      "reviewer_why": "Homily 57 (OCR, image pdf 386 checked)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Last sentence is quotable.",
+      "reviewer_why": "Memorable final line"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Paragraph opening.",
+      "reviewer_why": "Context confirms"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 386 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

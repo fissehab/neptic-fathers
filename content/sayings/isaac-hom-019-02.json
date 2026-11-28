@@ -1,0 +1,96 @@
+{
+  "id": "isaac-hom-019-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 19,
+    "paragraph": 2,
+    "abba": null,
+    "label": "Homily 19, ¶2"
+  },
+  "excerpt": {
+    "text": "Without freedom from concerns do not seek for light within your soul, nor for calm and stillness when your senses are lax, nor for collected senses amid engaging affairs. Do not multiply your occupations, and you will not find turmoil in your intellect, or in your prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 98,
+      "printed_end": 98,
+      "pdf": 214,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Inner light and calm need freedom from many cares.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "freedom-from-cares",
+    "hesychia"
+  ],
+  "day_themes": [
+    "freedom-from-cares",
+    "hesychia",
+    "keeping-the-cell"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel complete.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical for a busy life.",
+      "reviewer_why": "Freedom from cares for stillness"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Homily 19's theme.",
+      "reviewer_why": "Homily 19"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Balanced counsel.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stops before a new point on prayer.",
+      "reviewer_why": "Context on many concerns confirms"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

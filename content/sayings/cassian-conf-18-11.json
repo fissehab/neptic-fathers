@@ -1,0 +1,97 @@
+{
+  "id": "cassian-conf-18-11",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "piamun",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 18,
+    "paragraph": 11,
+    "abba": null,
+    "label": "Conference 18, ch. 11 (Abba Piamun)"
+  },
+  "excerpt": {
+    "text": "Further, true humility of heart must be preserved, which comes not from an affected humbling of body and in word, but from an inward humbling of the soul: and this will only then shine forth with clear evidences of patience when a man does not boast about sins, which nobody will believe, but, when another insolently accuses him of them, thinks nothing of it, and when with gentle equanimity of spirit he puts up with wrongs offered to him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 529,
+      "printed_end": 530,
+      "pdf": 549,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Real humility is inward, and is proved not by self-accusing words but by calmly bearing the accusations and wrongs of others.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "false-humility"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "anger-and-meekness",
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Further' links to the Serapion story, but the sentence states its whole teaching.",
+      "reviewer_why": "\"Further\" and \"sins, which nobody will believe\" allude to the story, but the contrast is clear"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Defines true humility and its test.",
+      "reviewer_why": "Complete, though the context develops it further."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Exposes theatrical self-abasement and points to the real test.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Piamun's moral of the story of Abba Serapion and the sham-humble monk.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Contrast of boasting of sins nobody believes with bearing real accusation.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The conclusion as Piamun draws it.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. Spans CCEL pp. 529-530; within Piamun's conference.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

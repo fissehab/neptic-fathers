@@ -1,0 +1,98 @@
+{
+  "id": "ward-john-dwarf-027",
+  "status": "published",
+  "use": "main",
+  "saint": "john-dwarf",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 27,
+    "paragraph": null,
+    "abba": "john-dwarf",
+    "label": "Abba John the Dwarf 27"
+  },
+  "excerpt": {
+    "text": "Abba John gave this advice, 'Watching means to sit in the cell and be always mindful of God. This is what is meant by, \"I was on the watch and God came to me.\" '",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 91,
+      "printed_end": 91,
+      "pdf": 125,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Watchfulness is constant remembrance of God in the place where one is set.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "nepsis",
+    "remembrance-of-god"
+  ],
+  "day_themes": [
+    "nepsis",
+    "remembrance-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete definition.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Definition with its scriptural warrant.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Defines watchfulness simply.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct statement of nepsis.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Short and clear rather than vivid.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

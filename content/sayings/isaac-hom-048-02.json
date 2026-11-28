@@ -1,0 +1,97 @@
+{
+  "id": "isaac-hom-048-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 48,
+    "paragraph": 2,
+    "abba": null,
+    "label": "Homily 48, ¶2"
+  },
+  "excerpt": {
+    "text": "The man who administers chastisement with a view to healing, chastises with love; but he who seeks vengeance is devoid of love. God chastises with love, not for the sake of revenge—far be it!—but seeking to make whole His image.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 230,
+      "printed_end": 230,
+      "pdf": 334,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "God chastises in love to heal and restore His image, never out of vengeance.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "repentance"
+  ],
+  "subthemes": [
+    "forgiveness",
+    "humility-before-god"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "humility-before-god",
+    "return-to-the-image"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Generic subject, then God; nothing missing.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "The contrast and its application to God; ends before a further sentence.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Corrects a vengeful image of God.",
+      "reviewer_why": "God's healing chastisement"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Isaac's well-known teaching that God's chastisement is medicinal.",
+      "reviewer_why": "Homily 48 (OCR, image pdf 334 checked)"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Seeking to make whole His image' is striking.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends at a full stop before the footnote callout.",
+      "reviewer_why": "Next sentences confirm"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 334 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

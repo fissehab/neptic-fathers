@@ -1,0 +1,132 @@
+{
+  "id": "feast-isaac-kellia",
+  "status": "published",
+  "kind": "feast",
+  "title": "No Grievance in the Cell",
+  "theme": "love",
+  "day_theme": "remembrance-of-wrongs",
+  "sayings": [
+    {
+      "id": "ward-isaac-cells-009",
+      "role": "core"
+    },
+    {
+      "id": "diadochos-knowledge-015",
+      "role": "deepening"
+    },
+    {
+      "id": "maximos-love3-090",
+      "role": "application"
+    }
+  ],
+  "feast_for": "isaac-kellia",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac, priest of Kellia, the settlement of monks' cells in the Egyptian desert, lived in the late fourth and early fifth centuries; his saying is preserved in the Sayings of the Desert Fathers. St Diadochos, bishop of Photiki in northern Greece in the fifth century, wrote the hundred texts On Spiritual Knowledge and Discrimination in the first volume of the Philokalia. St Maximos the Confessor (†662), monk and defender of the faith, offers his remedy in the Four Hundred Texts on Love, in the second volume of the Philokalia.",
+  "meditation": {
+    "meanings": {
+      "ward-isaac-cells-009": "Isaac never let a thought against a brother who grieved him into his cell, and saw to it that no brother left him with a thought against him.",
+      "diadochos-knowledge-015": "Natural friendship breaks easily, but one spiritually awakened, warmed by God's love, quickly seeks reconciliation even after a grave wrong.",
+      "maximos-love3-090": "Praying for the one we resent separates the hurt from the memory of the wrong and turns rancour into compassion, while gentleness frees another from his rancour."
+    },
+    "paragraphs": [
+      "St Isaac guarded two doors. He never let a thought against a brother who had hurt him enter his cell, and he took care that no brother went home with a thought against him. Remembrance of wrongs had no place on either side. St Diadochos shows where such a heart comes from. Friendship that rests only on natural liking breaks over small things, because it is not held firm by spiritual perception; but one awakened by the Spirit, even if irritated, is not cut off from love, and rekindled by the warmth of God's love he quickly seeks his neighbour's love again with joy, even after being gravely wronged. St Maximos gives the remedy for both of St Isaac's doors. If you hold rancour, pray for the one you resent, and prayer will separate the hurt from the memory of the wrong until you become compassionate; if someone holds rancour against you, be gentle and humble with him, and you will free him from his passion.",
+      "St Isaac's care for both sides follows the Lord's command: [[s1]]. Reconciliation comes before the offering, whether the wrong is ours or another's. The remedy of St Maximos is the Lord's own word as well: [[s2]]. Prayer for the one who has wronged us is not a feeling we must first produce; it is the means by which God heals the feeling. On the feast of St Isaac of the Cells, the question is about one name."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Matt 5:24",
+        "tr": "kjv",
+        "quote": "Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Matt 5:44",
+        "tr": "kjv",
+        "quote": "pray for them which despitefully use you, and persecute you",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whom do I remember with resentment, and will I pray for that person by name today?",
+  "coherence": {
+    "agreement": "No grievance may be allowed to take root: love rooted in God quickly seeks reconciliation even after injury, and the remedy for rancour is to pray for the one we resent.",
+    "roles": {
+      "core": "Abba Isaac's rule of life gives the core: no thought against a brother enters my cell, and none leaves with a thought against me.",
+      "deepening": "St Diadochos explains what makes this possible: spiritual love, rekindled by God's love, quickly seeks reconciliation.",
+      "application": "St Maximos gives the remedy: pray for the one you resent, and be gentle with the one who resents you."
+    },
+    "no_distortion": "'Rancour', 'grievance' and 'hatred' here are remembrance of wrongs between brothers; none uses righteous anger.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern refusing to keep grievances.",
+        "agreement": "Fully consistent; Maximos' second clause mirrors Isaac's 'no brother should return with a thought against me'.",
+        "progression": "Rule, its source in divine love, practice.",
+        "voices": "Desert and Byzantine voices.",
+        "fit": "The two Philokalia texts are longer than Isaac's saying."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about refusing to keep grievances.",
+        "agreement": "Fully consistent.",
+        "progression": "Isaac's rule, then its source (spiritual love), then Maximos's remedy (pray for the one you resent).",
+        "voices": "Three different Fathers (isaac-kellia, diadochos, maximos-confessor); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Isaac is brief; the two Philokalia texts are fuller."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Isaac of the Cells 9, Diadochos 15 and Maximos Love 3.90 read in context. Life facts (priest of the Cells, late 4th-early 5th c.) agree with Ward and saints.json. Matt 5:24 and 5:44 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

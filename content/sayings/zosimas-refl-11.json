@@ -1,0 +1,100 @@
+{
+  "id": "zosimas-refl-11",
+  "status": "published",
+  "use": "main",
+  "saint": "zosimas",
+  "speaker": null,
+  "work": "zosimas-reflections",
+  "translation": "chryssavgis-2003",
+  "ref": {
+    "kind": "reflection",
+    "volume": null,
+    "part": null,
+    "number": 11,
+    "paragraph": 5,
+    "abba": null,
+    "label": "Reflection 11"
+  },
+  "excerpt": {
+    "text": "We human beings do not know how to be loved or how to be honored. We have lost our sense of balance. For, if someone endures one's brother even a little, when the latter is angry or afflicted, then when that brother comes to his senses and recognizes how the other has endured him, he would give his own life for that person.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 141,
+      "printed_end": 141,
+      "pdf": 181,
+      "scheme": "printed"
+    }
+  },
+  "source_note": "Abba Zosimas, Reflections 11 (section XI, paragraph e), tr. J. Chryssavgis",
+  "teaching": "Patiently bearing an angry brother wins his love, so deeply that he would give his life for the one who endured him.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "forbearance",
+    "winning-a-brother"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "patience",
+    "anger-and-meekness",
+    "love-of-enemies"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Complete paragraph; no outside referent.",
+      "reviewer_why": "Opening sentence is cryptic until the example explains it."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Diagnosis and illustration.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Shows the fruit of forbearance.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Closes Zosimas' account of his own patience in Reflection XI.",
+      "reviewer_why": "Endurance of a brother."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Arresting claim that he 'would give his own life'.",
+      "reviewer_why": "The final turn is strong."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Quoted whole.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

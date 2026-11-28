@@ -1,0 +1,101 @@
+{
+  "id": "unseen-warfare-1-09-p0041",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 9"
+  },
+  "excerpt": {
+    "text": "A prideful mind is much worse than a prideful will. Because a prideful will, which is unseen to the mind, can often be fixed by making it submit to a good yoke. However when the mind is steadfastly set on the self-dependent idea that its own opinion is better than everyone else, who is able to cure it?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 41,
+      "printed_end": 41,
+      "pdf": 41,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Pride of the mind, trusting its own opinion above all others, is harder to heal than pride of the will.",
+  "senses": {
+    "obedience": "obedience-to-elder"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "pride-of-mind",
+    "self-opinion",
+    "obedience-to-counsel"
+  ],
+  "day_themes": [
+    "pride-of-mind",
+    "self-opinion",
+    "obedience-to-counsel",
+    "pride-and-humility"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Opens with its full thesis.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Thesis, reason and closing question form a whole.",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Warns against intellectual self-opinion.",
+      "reviewer_why": "Pride of mind."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Pride of mind and refusal of counsel recur through Part One.",
+      "reviewer_why": "Central: self-distrust."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Sharp contrast and rhetorical question.",
+      "reviewer_why": "Rhetorical question."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to the chapter's argument.",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Part 1 ch. 9. Orthodox check: sound Orthodox teaching on pride of opinion and the need to submit one's judgement (cf. Ladder, Dorotheos); no Catholic content.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

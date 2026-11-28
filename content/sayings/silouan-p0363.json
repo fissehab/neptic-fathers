@@ -1,0 +1,99 @@
+{
+  "id": "silouan-p0363",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IX 'On Love'"
+  },
+  "excerpt": {
+    "text": "The sinful soul which does not know the Lord fears death, thinking that the Lord will not forgive her her sins. But this is because the soul does not know the Lord and how greatly He loves us. But if people knew this, then no man would despair, for the Lord not only forgives but rejoices exceedingly at the return of a sinner. Though you be at death's door, believe firmly that the moment you ask, you will receive forgiveness.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 363,
+      "printed_end": 363,
+      "pdf": 373,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The sinner fears death because he does not know how God loves; the Lord rejoices at the sinner's return, so even at death's door one who asks receives forgiveness.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "despair",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "against-despair",
+    "hope-against-despair"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "'The sinful soul' is a clear subject."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cause of fear and its remedy, complete.",
+      "reviewer_why": "Complete: the cause of fear, God's love, and the assurance."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Strong word against despair.",
+      "reviewer_why": "Strong against despair."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "God's mercy to sinners is central to Silouan.",
+      "reviewer_why": "God's mercy and no despair are central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Though you be at death's door' is vivid.",
+      "reviewer_why": "'Though you be at death's door...' is memorable."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Unchanged.",
+      "reviewer_why": "Context ('The Lord is not like us') agrees."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Checked on pdf 373. | Reviewer: Checked on pdf 373.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,27 @@
+{
+ "snapshots": [
+  {
+   "effective_date": "2026-01-01",
+   "content_hash": "fixture-0000",
+   "G": 0,
+   "roster": [
+    {
+     "day_id": "humility-01",
+     "seasons": [],
+     "theme": "humility"
+    },
+    {
+     "day_id": "watchfulness-01",
+     "seasons": [
+      "great-lent"
+     ],
+     "theme": "watchfulness"
+    }
+   ],
+   "last_shown": {
+    "humility-01": null,
+    "watchfulness-01": null
+   }
+  }
+ ]
+}

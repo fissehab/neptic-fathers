@@ -1,0 +1,95 @@
+{
+  "id": "maximos-love1-053",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 53,
+    "paragraph": null,
+    "abba": null,
+    "label": "Four Hundred Texts on Love, 1.53"
+  },
+  "excerpt": {
+    "text": "If you wish not to fall away from the love of God, do not let your brother go to bed feeling irritated with you, and do not go to bed yourself feeling irritated with him. Reconcile yourself with your brother, and then come to Christ with a clear conscience and offer Him your gift of love in earnest prayer (cf. Matt. 5:24).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 58,
+      "printed_end": 58,
+      "pdf": 286,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Never let a day end in resentment; be reconciled first, then pray.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "reconciliation"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel and its purpose.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A daily practice.",
+      "reviewer_why": "Reconciliation"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Love of neighbour as the test of love of God runs through the work.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Clear and concrete.",
+      "reviewer_why": "Do not go to bed irritated"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

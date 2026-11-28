@@ -1,0 +1,99 @@
+{
+  "id": "ward-sarah-005",
+  "status": "published",
+  "use": "main",
+  "saint": "sarah",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": "sarah",
+    "label": "Amma Sarah 5"
+  },
+  "excerpt": {
+    "text": "Amma Sarah said, 'If I prayed God that all men should approve of my conduct, I should find myself a penitent at the door of each one, but I shall rather pray that my heart may be pure towards all.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 230,
+      "printed_end": 230,
+      "pdf": 264,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Seek not the approval of all, but a heart pure towards all.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "humility"
+  ],
+  "subthemes": [
+    "pure-in-heart",
+    "hidden-virtue"
+  ],
+  "day_themes": [
+    "pure-in-heart",
+    "hidden-virtue",
+    "pure-in-heart-see-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole saying with speaker.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete contrast.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches purity of heart over human approval.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Characteristic of Sarah.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image of a penitent at every door.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

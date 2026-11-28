@@ -1,0 +1,123 @@
+{
+  "id": "prayer-13",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Prayer without distraction",
+  "theme": "prayer",
+  "day_theme": "pure-prayer",
+  "sayings": [
+    {
+      "id": "maximos-love2-001",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-27-21",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-15-13",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Maximos the Confessor (about 580–662), a Byzantine monk and theologian who suffered for the faith, wrote Four Hundred Texts on Love, found in the second volume of the Philokalia. St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent in thirty steps; this saying comes from Step 27, on stillness, where he compares those living in quiet with those in the busy world. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here teach how to examine the heart at prayer. Distraction means the mind wandering from God during prayer.",
+  "meditation": {
+    "meanings": {
+      "maximos-love2-001": "Undistracted prayer and true love for God belong together, while a mind fixed on any worldly thing cannot pray without distraction.",
+      "climacus-ladder-27-21": "St John compares degrees of prayer: those who have learned true prayer speak with God as into the ear of the Emperor, while those busy in the world petition Him amid the noise of the crowds.",
+      "macarius-hom-15-13": "At prayer we should look into our heart to see whether the mind is wholly occupied with the Lord, or whether other thoughts are pulling it apart."
+    },
+    "paragraphs": [
+      "St Maximos joins two things that we often keep apart. Whoever truly loves God prays without distraction, and whoever prays without distraction truly loves God; but a mind fixed on some worldly thing cannot pray undistracted. Distraction, then, shows where the heart's love has gone. St John Climacus describes degrees in prayer with the image of an imperial court. Those whose mind has learned true prayer speak with the Lord as if into the Emperor's ear; those who pray aloud fall before Him as before the whole senate; and those who live amid the business of the world make their petition in the clamour of the crowds. Writing on stillness, he is describing the noise that surrounds the mind, not dismissing the prayer of people living in the world: they too bring their petition before the Emperor. St Macarius gives the practice. Go to prayer, he says, and watch your heart: is the mind wholly occupied with the Lord, as a farmer with his field or a husband with his wife, or are other thoughts tearing it apart while you kneel?",
+      "In the house of Martha the Lord said to her, as she was busy serving Him, [[s1]]. He did not reject Martha's service; He called her from anxious scattering to the one thing needful, which Mary had chosen at His feet. St Maximos' undistracted love, the quiet of Climacus and the self-examination of Macarius all lead into that one thing, whatever our state of life."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 10:41-42",
+        "tr": "kjv",
+        "quote": "Martha, Martha, thou art careful and troubled about many things: But one thing is needful"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When your mind wanders at prayer today, what does it run towards, and what does that show you about where your love is?",
+  "coherence": {
+    "agreement": "Undistracted prayer and love for God go together; prayer deepens from distracted petition to converse face to face, so at prayer we examine whether the mind is wholly occupied with the Lord.",
+    "roles": {
+      "core": "St Maximos gives the core: he who truly loves God prays without distraction, and the mind fixed on worldly things neither prays purely nor loves.",
+      "deepening": "St John Climacus shows the degrees: the crowd's petition, the courtier's vocal prayer, and face-to-face converse with the Emperor.",
+      "application": "St Macarius gives the practice: at prayer watch your heart, whether your mind is wholly with the Lord or plucked apart by thoughts."
+    },
+    "no_distortion": "'The world' in Climacus is distracted worldly life (world-passions), matching Maximos' 'worldly thing'.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about pure, undistracted prayer.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, degrees, self-examination.",
+        "voices": "Byzantine, Sinai and desert voices.",
+        "fit": "Similar length; Macarius is a long single sentence."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about undistracted prayer and the mind wholly given to God.",
+        "agreement": "Climacus' 'those who live in the world' means lay life, which beside Maximos could be misread as condemning the laity; the meditation should frame it.",
+        "progression": "Principle, degrees of prayer, self-examination at prayer.",
+        "voices": "Maximos, Climacus, Pseudo-Macarius: three voices.",
+        "fit": "Lengths 41/58/75 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted; commentary should note Climacus' 'world' means secular busyness. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in our words. Lay life is not condemned: the meditation reads Climacus 27.21 within Step 27 on stillness as describing the noise surrounding the mind, not dismissing the prayer of those in the world, and closes with 'whatever our state of life'; Martha's service is not rejected (Lk 10:41-42 checked in full). Fixed in place: 'the Emperor still hears their petition' asserted more than Climacus says; now 'they too bring their petition before the Emperor', which is what the saying states. Maximos 2.1 (Love) and Macarius Hom. 15.13 faithful; dates accurate.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted with fixes in our words, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

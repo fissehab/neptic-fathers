@@ -1,0 +1,100 @@
+{
+  "id": "theophan-sl-25-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 25"
+  },
+  "excerpt": {
+    "text": "Grace acts secretly, but often it bursts out in the open, in holy outbursts and deeds. If you would chafe yourself a little more often as you go along in your Christian life, you would experience the action of grace more often. There is fire inside wood, but it is hidden. Rub a piece of wood against another piece, and you get smoke; then fire appears.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 123,
+      "printed_end": 123,
+      "pdf": 125,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Baptismal grace is hidden within like fire in wood, and breaks forth when we stir ourselves by effort in the Christian life.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "baptismal-grace",
+    "effort",
+    "synergy"
+  ],
+  "day_themes": [
+    "baptismal-grace",
+    "effort",
+    "synergy",
+    "grace-and-effort"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "self-contained",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "teaching plus image",
+      "reviewer_why": "Complete image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "effort awakens grace",
+      "reviewer_why": "Stir up grace by effort."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "core of letters 25-26",
+      "reviewer_why": "Hidden grace is central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "fire in wood",
+      "reviewer_why": "Fire in wood."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 25. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

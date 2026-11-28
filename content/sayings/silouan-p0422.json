@@ -1,0 +1,97 @@
+{
+  "id": "silouan-p0422",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XV 'Concerning Obedience'"
+  },
+  "excerpt": {
+    "text": "Why did the holy Fathers set obedience above fasting and prayer? Because feats of spiritual endeavour without obedience foster vainglory, whereas the obedient novice is simply doing as he is told and has no occasion to pride himself on what he does.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 422,
+      "printed_end": 422,
+      "pdf": 432,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The Fathers set obedience above fasting and prayer because ascetic feats without obedience feed vainglory, while the obedient have nothing to boast of.",
+  "senses": {
+    "obedience": "obedience-to-elder"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "obedience",
+    "vainglory"
+  ],
+  "day_themes": [
+    "obedience"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Question and answer.",
+      "reviewer_why": "A question with its answer."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Complete.",
+      "reviewer_why": "A complete answer; the source goes on to further reasons."
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Edifying.",
+      "reviewer_why": "Shows how ascetic feats feed vainglory."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Obedience has its own chapter.",
+      "reviewer_why": "Obedience is a chapter-level theme in Part II."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear.",
+      "reviewer_why": "The question-and-answer form is memorable."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Unchanged.",
+      "reviewer_why": "Faithful to the section."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image. | Reviewer: All criteria at least 4; text, OCR and attribution confirmed against the page image.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

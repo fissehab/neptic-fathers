@@ -1,0 +1,129 @@
+{
+  "id": "repentance-12",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Rekindling lost fervour",
+  "theme": "repentance",
+  "day_theme": "fervour",
+  "sayings": [
+    {
+      "id": "climacus-ladder-01-12",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-04-19",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-wars-p0077",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent; this saying comes from Step 1, on renouncing the world. St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the fourth, Abba Daniel speaks of the conflict between flesh and spirit. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, wrote Diabolic Wars on the tactics of the enemy and how to resist them. Fervour is the warm zeal of a soul eager for God; lukewarmness is a settled half-heartedness.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-01-12": "When the soul loses its fervour, it should find the reason and arm itself against it, for fervour returns only through the door by which it left.",
+      "cassian-conf-04-19": "Those who were cold, worldly men and heathen, have often come to spiritual warmth, but the lukewarm and natural men never.",
+      "shenouda-wars-p0077": "If you fall on the spiritual way, do not despair but rise and go on, knowing that the devil would not fight you if your effort were worthless."
+    },
+    "paragraphs": [
+      "St John Climacus speaks to the soul that has lost its first fervour. Let it investigate carefully why it was lost, and arm itself with all its longing and zeal against whatever caused the loss. For the former fervour can return only through the same door by which it went out. If carelessness let it go, attentiveness brings it back; if a habit drove it out, that habit must be faced. Abba Daniel names the state that is hardest to heal. Those who were cold, worldly people and even pagans, have often come to spiritual warmth; but the lukewarm, content with half-measures, he has never seen kindled. Openly cold hearts know their need; lukewarm ones do not. Pope Shenouda then speaks to the one who has fallen and is tempted to give up. Do not think you cannot walk; rise and go on. The devil envies your steps and wants to hinder them. Do not let his obstacles lead you to despair. If you were not making progress, he would not trouble to fight you.",
+      "The risen Lord spoke Abba Daniel's warning to the church at Laodicea: [[s1]]. And the prophet Micah gives the words of one who rises as Shenouda counsels: [[s2]]. Fervour lost is not fervour gone forever, if we look for the door and refuse to settle into lukewarmness. Climacus' door, Daniel's warning and Shenouda's rising all keep the soul from making peace with where it is."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Rev 3:15-16",
+        "tr": "kjv",
+        "quote": "I would thou wert cold or hot. So then because thou art lukewarm, and neither cold nor hot, I will spue thee out of my mouth"
+      },
+      {
+        "id": "s2",
+        "ref": "Mic 7:8",
+        "tr": "brenton",
+        "quote": "Rejoice not against me, mine enemy; for I have fallen yet shall arise"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When did your zeal for God last cool, and what door, such as a habit or a neglect, did it leave by?",
+  "coherence": {
+    "agreement": "Lost fervour returns only through the door by which it left; the lukewarm are harder to kindle than the openly cold, so when we fall we rise and go on, knowing the enemy fights only an effort worth hindering.",
+    "roles": {
+      "core": "St John Climacus gives the core: when fervour is lost, find its cause and arm yourself against it, for fervour returns only through the same door.",
+      "deepening": "Abba Daniel in Cassian deepens it: the cold and worldly often become fervent, but the lukewarm hardly ever.",
+      "application": "Pope Shenouda applies it: if you fall, rise and proceed; the devil would not fight you if your work were worthless."
+    },
+    "no_distortion": "'Lukewarm' is spiritual half-heartedness, not a temperament.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about recovering and keeping fervour.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Remedy, danger, encouragement; the application shifts from fervour to rising after falls.",
+        "voices": "Sinai, desert and modern Coptic voices.",
+        "fit": "Daniel's line is very short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Lost fervour and lukewarmness; Shenouda's rising after a fall applies it.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Find the door it left by, the danger of lukewarmness, rise and go on.",
+        "voices": "Climacus, Cassian's Daniel, Shenouda III.",
+        "fit": "Lengths 54/24/70 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Climacus 1.12, Cassian's Daniel (Conf. 4.19, whose context cites Rev 3:17) and Shenouda (Diabolic Wars ch. 3) agree. Rev 3:15-16 and Mic 7:8 (Brenton) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

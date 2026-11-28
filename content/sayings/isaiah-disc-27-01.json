@@ -1,0 +1,96 @@
+{
+  "id": "isaiah-disc-27-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 27,
+    "paragraph": null,
+    "abba": null,
+    "label": "Discourse 27"
+  },
+  "excerpt": {
+    "text": "If it is necessary for you to reprimand your brother, but you perceive yourself to be angry and deeply distressed, say absolutely nothing to him, in order not to increase your sorrow.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 223,
+      "printed_end": 223,
+      "pdf": 225,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "When we must correct a brother but are angry, we should say nothing at all until we are calm.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "love"
+  ],
+  "subthemes": [
+    "correction-without-anger"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "silence"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete conditional counsel.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Situation, counsel and reason.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Immediately applicable.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Silence and humility in dealing with a brother are themes of Discourse 27 'Attend diligently'.",
+      "reviewer_why": "Part of the 'Attend diligently' rule on correction without anger."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Plain, practical counsel.",
+      "reviewer_why": "Clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Sense unchanged by the surrounding counsels.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

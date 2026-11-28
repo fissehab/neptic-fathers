@@ -1,0 +1,97 @@
+{
+  "id": "isaac-hom-064-24",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 64,
+    "paragraph": 24,
+    "abba": null,
+    "label": "Homily 64, ¶24"
+  },
+  "excerpt": {
+    "text": "A merciful man is the physician of his own soul, for as with a violent wind he drives the darkness of the passions out of his inner self.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 312,
+      "printed_end": 312,
+      "pdf": 416,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Mercy heals the merciful man himself, driving the darkness of the passions out of his soul.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "mercy-creation",
+    "pure-in-heart"
+  ],
+  "day_themes": [
+    "mercy-creation",
+    "pure-in-heart",
+    "love-of-sinners"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "One complete image; the preceding sentence (fused with a footnote callout in the text layer) is omitted.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Links mercy to purity.",
+      "reviewer_why": "Mercy heals the merciful"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Mercy is central to Isaac.",
+      "reviewer_why": "Homily 64 (OCR, image pdf 416 checked)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'Physician of his own soul' with a violent wind.",
+      "reviewer_why": "Wind image"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends at a full stop.",
+      "reviewer_why": "Context confirms"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 416 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

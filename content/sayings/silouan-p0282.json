@@ -1,0 +1,97 @@
+{
+  "id": "silouan-p0282",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. I 'Yearning for God'"
+  },
+  "excerpt": {
+    "text": "What joy is ours that the Lord not only forgives our sins but allows the soul to know Him, so soon as she humbles herself. The poorest wretch can humble himself and know God in the Holy Spirit. There is no need of money or possessions in order to know God, only of humility. The Lord gives Himself freely, for His mercy's sake alone.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 282,
+      "printed_end": 282,
+      "pdf": 292,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "God gives Himself freely to anyone who humbles himself; knowing God needs neither money nor possessions, only humility.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "knowledge-of-god",
+    "grace"
+  ],
+  "day_themes": [
+    "humility-and-knowledge-of-god",
+    "pure-in-heart-see-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained exclamation and explanation.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One teaching: humility alone opens the knowledge of God.",
+      "reviewer_why": "Complete thought."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Encouraging and practical: anyone, however poor, can humble himself.",
+      "reviewer_why": "Joyful, hopeful teaching on humility."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Humility as the way to know God in the Spirit is Silouan's constant refrain.",
+      "reviewer_why": "Knowing God through humility is central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'The poorest wretch can humble himself' is a vivid, quotable line.",
+      "reviewer_why": "'The poorest wretch can humble himself and know God'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Context is a meditation on humility and grace; meaning unchanged.",
+      "reviewer_why": "Faithful; the following sentences are personal testimony."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: p. 282; image matches. | Reviewer: p. 282; image matches.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

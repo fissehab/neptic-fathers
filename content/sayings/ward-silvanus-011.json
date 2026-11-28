@@ -1,0 +1,95 @@
+{
+  "id": "ward-silvanus-011",
+  "status": "published",
+  "use": "main",
+  "saint": "silvanus",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 11,
+    "paragraph": null,
+    "abba": "silvanus",
+    "label": "Abba Silvanus 11"
+  },
+  "excerpt": {
+    "text": "Abba Moses asked Abba Silvanus, 'Can a man lay a new foundation every day?' The old man said, 'If he works hard, he can lay a new foundation at every moment.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 224,
+      "printed_end": 224,
+      "pdf": 258,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "With effort one can begin anew not only each day but at every moment.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "daily-new-beginning"
+  ],
+  "day_themes": [
+    "daily-new-beginning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Encourages constant renewal.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Often cited on new beginnings.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Memorable 'every moment'.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

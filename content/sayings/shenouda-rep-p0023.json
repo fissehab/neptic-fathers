@@ -1,0 +1,98 @@
+{
+  "id": "shenouda-rep-p0023",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_rep",
+  "translation": "shenouda-rep-copt-1990",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part One, ch. 2: Repentance: its progression and perfection"
+  },
+  "excerpt": {
+    "text": "Through God's compassion for us, He does not reveal to us all of our sins and weaknesses at once so that we don't feel worthless. Every time we have spiritual sermons, read God's book and other spiritual books, our weaknesses and shortcomings which need treatment, struggle and repentance, are revealed to us. Here we enter into an operation of cleansing and purifying which continues throughout life.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 23,
+      "printed_end": 23,
+      "pdf": 23,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "God in His compassion shows us our sins only gradually, so that we are not crushed, and repentance becomes a lifelong cleansing.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "humility-before-god",
+    "daily-new-beginning",
+    "hope-against-despair"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "seeing-ones-sins"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Names its subject (God, our sins) and needs no context.",
+      "reviewer_why": "Self-contained; slightly rough English but readable"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Gives the mercy, its means (sermons, reading) and its fruit (lifelong cleansing).",
+      "reviewer_why": "Whole teaching: gradual revelation of sins, lifelong cleansing"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Turns the discovery of new faults into a sign of mercy, not despair.",
+      "reviewer_why": "Hopeful, practical view of ongoing repentance"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The book's thesis that repentance is daily and lifelong.",
+      "reviewer_why": "Core of Part One on the progress of repentance"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Gentle paradox: God hides our sins from us out of love.",
+      "reviewer_why": "Compassion of God in showing sins gradually is a striking thought"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contiguous whole paragraph; sense unchanged.",
+      "reviewer_why": "Matches the section on sins revealed through spiritual progress"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "A fresh, consoling insight into why new faults keep appearing; 0% quotation, his own voice.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

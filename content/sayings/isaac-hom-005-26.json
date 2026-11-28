@@ -1,0 +1,99 @@
+{
+  "id": "isaac-hom-005-26",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 26,
+    "abba": null,
+    "label": "Homily 5, ¶26"
+  },
+  "excerpt": {
+    "text": "Love sinners, but hate their works; and do not despise them for their faults, lest you be tempted by the same. Remember that you share the earthly nature of Adam and that you are clothed with his infirmity.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 51,
+      "printed_end": 51,
+      "pdf": 167,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Love sinners and hate only their sins, remembering that we share Adam's weakness.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "love-of-neighbour",
+    "not-judging"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel and reason.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Mercy towards sinners grounded in humility.",
+      "reviewer_why": "Love sinners, hate sins"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A classic line of Isaac's.",
+      "reviewer_why": "Homily 5"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Love sinners, hate their works.",
+      "reviewer_why": "Memorable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete pair from a run of counsels.",
+      "reviewer_why": "Separate counsel in a run of counsels"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

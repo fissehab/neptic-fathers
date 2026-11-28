@@ -1,0 +1,100 @@
+{
+  "id": "brianchaninov-arena-41-p0300",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 41,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 41"
+  },
+  "excerpt": {
+    "text": "Do not expect and do not seek praise and approval from human society. Do not hanker after fame and glory. Do not expect and do not seek an untroubled life with plenty of latitude and scope, replete with every convenience. That is not your lot. Do not seek and do not expect love from people. Seek earnestly and demand from yourself love and compassion for others.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 300,
+      "printed_end": 301,
+      "pdf": 300,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not seek praise, fame, an easy life or love from people; instead demand from yourself love and compassion for others.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "vainglory",
+    "detachment",
+    "compassion"
+  ],
+  "day_themes": [
+    "vainglory",
+    "detachment",
+    "compassion",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Imperatives addressed to the reader; clear without context",
+      "reviewer_why": "Self-contained address."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Whole sequence",
+      "reviewer_why": "Complete counsel."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Practical and freeing",
+      "reviewer_why": "Turns from seeking love to giving it."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Address to 'true servants of God' in chapter",
+      "reviewer_why": "His teaching on the Christian's lot in the world."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Reversal: seek to give love, not receive it",
+      "reviewer_why": "Clear antithesis at the end."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Faithful",
+      "reviewer_why": "Context (few true servants of God) supports it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 41, his own words; complete counsel.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

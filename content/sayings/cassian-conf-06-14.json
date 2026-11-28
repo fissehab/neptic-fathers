@@ -1,0 +1,97 @@
+{
+  "id": "cassian-conf-06-14",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "theodore-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": 14,
+    "abba": null,
+    "label": "Conference 6, ch. 14 (Abba Theodore)"
+  },
+  "excerpt": {
+    "text": "And therefore the mind cannot possibly remain in one and the same state. Just as when a man, by pulling hard, is trying to force a boat against the stream of a strong current he must either stem the rush of the torrent by the force of his arms, and so mount to what is higher up, or letting his hands slacken be whirled headlong down stream.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 191,
+      "printed_end": 191,
+      "pdf": 211,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "In the spiritual life there is no standing still: whoever does not go forward goes back, like a rower against the current.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "asceticism"
+  ],
+  "subthemes": [
+    "no-standing-still"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "daily-new-beginning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Opens with 'And therefore', but the thesis and image are complete.",
+      "reviewer_why": "Opens \"And therefore\" (lint flag); the boat image carries the claim without the previous sentence"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Thesis and image.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Spurs daily effort.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Theodore's answer on whether the mind can stay unchanged; a classic patristic teaching.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The rower against the strong current.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opening of Theodore's answer, three continuous sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted; opens \"And therefore\" (lint) but the boat image carries the claim.",
+    "code": null,
+    "lint_override": "'And therefore' links to Theodore's preceding sentence, but the excerpt states its own thesis (the mind cannot stay in one state) and illustrates it fully. Footnote callouts in the preceding sentence prevent starting earlier.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

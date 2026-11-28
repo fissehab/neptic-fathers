@@ -1,0 +1,99 @@
+{
+  "id": "isaiah-guarding-027",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah-guarding",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 27,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Guarding the Intellect: 27 Texts, 27"
+  },
+  "excerpt": {
+    "text": "If some shameful thought is sown in your heart as you are sitting in your cell, watch out. Resist the evil, so that it does not gain control over you. Make every effort to call God to mind, for He is looking at you, and whatever you are thinking in your heart is plainly visible to Him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 28,
+      "printed_end": 28,
+      "pdf": 11,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "When an evil thought arises, resist it at once by remembering that God sees every thought of the heart.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "resisting-thoughts",
+    "god-sees"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained instruction.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Thought, resistance and remedy in one span.",
+      "reviewer_why": "Counsel complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Concrete practice for a common struggle.",
+      "reviewer_why": "Resisting thoughts"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Remembrance of God against thoughts is central to Isaiah.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear, practical counsel.",
+      "reviewer_why": "God sees the heart"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opening of text 27; the continuation only develops the same point.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,95 @@
+{
+  "id": "isaac-hom-046-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 46,
+    "paragraph": 2,
+    "abba": null,
+    "label": "Homily 46, ¶2"
+  },
+  "excerpt": {
+    "text": "Repentance is given to man as grace after grace, for repentance is a second regeneration by God. That of which we have received an earnest by baptism, we receive as a gift by means of repentance. Repentance is the door of mercy, opened to those who seek it.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 223,
+      "printed_end": 223,
+      "pdf": 327,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Repentance is a second grace and regeneration, renewing what baptism gave and opening the door of mercy.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "daily-new-beginning",
+    "return-of-the-prodigal"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "return-of-the-prodigal"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names repentance in every sentence.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete definition.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Gives hope to every sinner.",
+      "reviewer_why": "Repentance as second grace"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One of Isaac's most quoted teachings on repentance.",
+      "reviewer_why": "Homily 46 (OCR, image pdf 327 checked)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'Door of mercy' and 'grace after grace' are memorable.",
+      "reviewer_why": "Door of mercy"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stops before a Scripture citation; meaning intact.",
+      "reviewer_why": "Context confirms"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 327 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,134 @@
+{
+  "id": "holyweek-2",
+  "status": "published",
+  "kind": "holy-week",
+  "title": "Keeping Awake in Holy Week",
+  "theme": "watchfulness",
+  "day_theme": "nepsis",
+  "sayings": [
+    {
+      "id": "theophan-sl-54-01",
+      "role": "core"
+    },
+    {
+      "id": "isaiah-disc-08-01",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-paraphrase-046",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": 2,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theophan the Recluse, a nineteenth-century Russian bishop who spent his last decades in seclusion, explains the words used for the inner watch in one of the letters of The Spiritual Life, written to a young woman under his guidance. Abba Isaiah of Scetis, a fifth-century Egyptian monk who later lived near Gaza, speaks of himself in his Ascetic Discourses. The Paraphrase of the Spiritual Homilies attributed to St Macarius of Egypt, made by St Symeon Metaphrastis in the tenth century and included in the third volume of the Philokalia, speaks of the soul's need to watch.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-54-01": "To watch is to keep soul and body alert, to be sober is to set the heart on nothing but God, and to take heed is to let nothing bad appear in the heart.",
+      "isaiah-disc-08-01": "Like a sparrow held by the leg, the soul that seems free can be pulled down at any moment, so no one should be carefree until his last breath.",
+      "macarius-paraphrase-046": "The soul must watch so that not even for the twinkling of an eye is it taken captive, for as an animal caught by one limb is wholly held, so is the soul."
+    },
+    "paragraphs": [
+      "On this first weekday of Holy Week, St Theophan explains the words of the inner watch. To be vigilant is not to sleep or yield to negligence but to keep soul and body alert; to be sober is to put the heart into nothing except God, since every other attachment makes the soul drunk; to take heed is to watch carefully so that nothing evil appears in the heart. Abba Isaiah shows why this watch never ends in this life. He likens himself to a little sparrow held by the leg by a child: when the grip loosens it flies upward, thinking itself free, and then it is pulled down again. So no one should be carefree until his last breath. The Macarian Paraphrase then asks for watchfulness at every instant. Not even for the twinkling of an eye should the soul be taken captive, for an animal caught in a trap by one part is held entirely.",
+      "Later this week, on the night of His betrayal, in the garden of Gethsemane, the Lord will find His disciples sleeping and will say to them: [[s1]]. Their failure that night was not a lack of love but drowsiness, and the Fathers hear the Lord's word as spoken to every soul. The Song of Songs gives the image of the watchful soul: [[s2]]. The body may rest, but the heart stays awake to the One who knocks. In these holy days, the question is about one daily moment of watchfulness."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Matt 26:41",
+        "tr": "kjv",
+        "quote": "Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Song 5:2",
+        "tr": "brenton",
+        "quote": "I sleep, but my heart is awake: the voice of my kinsman knocks at the door",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "During these holy days, when will I pause each day to watch over my heart and keep it awake for Christ?",
+  "coherence": {
+    "agreement": "Watchfulness means keeping soul and body awake and the heart attached to God alone; no one is ever safe from the passions in this life, so the soul must watch at every moment.",
+    "roles": {
+      "core": "St Theophan defines the core: to watch and be sober is to keep soul and body alert and give the heart to nothing but God.",
+      "deepening": "Abba Isaiah gives the reason: like a sparrow held by the leg, we are never free until our last breath.",
+      "application": "St Makarios applies it: watch every moment, for an animal caught by one limb is wholly taken."
+    },
+    "no_distortion": "'Watch' is inner vigilance (watch-nepsis) in all three; Theophan's 'body' is to be kept alert, not treated as an enemy.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three teach constant inner vigilance, fitting the Bridegroom services.",
+        "agreement": "They agree; Isaiah and Makarios both stress that the danger lasts all life.",
+        "progression": "Definition, reason, practice.",
+        "voices": "Russian and desert voices: two buckets.",
+        "fit": "Theophan is a definition, the other two images; similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about nepsis.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Definitions, then 'never carefree until the last breath', then 'not even for the twinkling of an eye'.",
+        "voices": "Three different Fathers (theophan-recluse, isaiah-scetis, macarius-homilies); 2 era buckets (egyptian-desert, russian-athonite).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theophan Letter 54, Isaiah Disc. 8 and Macarian Paraphrase 46 read in context. Position 2 is Holy Monday, so 'this first weekday of Holy Week' is correct. Matt 26:41 and Song 5:2 (Brenton) verified. Fixed in place: Gethsemane is on Thursday night, so 'At the end of this week' became 'Later this week, on the night of His betrayal'.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

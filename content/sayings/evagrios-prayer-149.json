@@ -1,0 +1,96 @@
+{
+  "id": "evagrios-prayer-149",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 149,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Prayer: 153 Texts, 149"
+  },
+  "excerpt": {
+    "text": "If you seek prayer attentively you will find it; for nothing is more essential to prayer than attentiveness. So do all you can to acquire it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 71,
+      "printed_end": 71,
+      "pdf": 41,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Attentiveness is the heart of prayer, and whoever seeks prayer with attention finds it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "attention"
+  ],
+  "day_themes": [
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Promise, reason and counsel.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct practical counsel.",
+      "reviewer_why": "Attentiveness"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Attention as the essence of prayer runs through On Prayer.",
+      "reviewer_why": "Central to On Prayer"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Short and clear.",
+      "reviewer_why": "Clear counsel"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

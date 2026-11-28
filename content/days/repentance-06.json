@@ -1,0 +1,131 @@
+{
+  "id": "repentance-06",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Bringing the hidden into the light",
+  "theme": "repentance",
+  "day_theme": "confession",
+  "sayings": [
+    {
+      "id": "isaac-hom-002-01",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-02-10-b",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0347",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, gives this counsel in a homily of short lessons in his Ascetical Homilies. St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the second, Abba Moses speaks of discretion and of opening one's thoughts to the elders. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his chapter on repentance. Confession, for these Fathers, is the disclosure of sins and thoughts to God and to a spiritual father.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-002-01": "One who recognises and confesses the sickness of his soul draws near its cure, and there is no unpardonable sin except the unrepented one.",
+      "cassian-conf-02-10-b": "A wrong thought loses its strength the moment it is disclosed, for evil thoughts hold sway in us only as long as they are hidden in the heart.",
+      "silouan-p0347": "A soul that has lost peace should repent; the Spirit Himself testifies that our sins are forgiven, and a token of forgiveness is that we now detest the sin."
+    },
+    "paragraphs": [
+      "St Isaac speaks as a physician of souls. If a sick man recognises his illness, his healing is easy; if he confesses his pain, he draws near its cure. The patient who resists his physician only increases his torment. And there is no unpardonable sin, he says, except the unrepented one. Abba Moses, in Cassian's Conferences, shows why disclosure heals. A wrong thought is weakened at the very moment it is brought to light. Even before the elder has given judgement, confession drags the serpent out of its dark cave and sends it away in disgrace, for evil thoughts rule us only as long as they are hidden in the heart. St Silouan then speaks of what follows repentance. A soul that has lost her peace should repent, and the Lord will forgive her, and joy and peace will return. We need no other witnesses, he says, because the Spirit Himself testifies that our sins are forgiven. Silouan is speaking of the inner assurance of forgiveness, not setting aside the confession Isaac and Moses commend. His token is simple: if you now detest the sin, the Lord has forgiven you.",
+      "David describes the same release: [[s1]]. And St James gives the apostolic counsel behind Abba Moses' practice: [[s2]]. What is confessed is healed, and the Spirit gives the peace that confirms it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 31:5",
+        "tr": "brenton",
+        "quote": "I acknowledged my sin, and hid not mine iniquity"
+      },
+      {
+        "id": "s2",
+        "ref": "Jas 5:16",
+        "tr": "kjv",
+        "quote": "Confess your faults one to another, and pray one for another, that ye may be healed"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is there a thought or sin you keep hidden, and will you bring it to God, and to your spiritual father, at your next opportunity?",
+  "coherence": {
+    "agreement": "The sick soul that confesses its pain draws near its cure, for only unrepented sin is unpardonable; a hidden thought loses its power when it is brought to light, and the token of forgiveness is that we now detest the sin.",
+    "roles": {
+      "core": "St Isaac gives the core: if a man confesses his pain he draws near its cure; there is no unpardonable sin save the unrepented one.",
+      "deepening": "Abba Moses in Cassian deepens it: a wrong thought is enfeebled the moment it is discovered; evil thoughts rule only while hidden.",
+      "application": "St Silouan applies it: a soul that has lost peace should repent; if you now detest the sin, the Lord has forgiven you."
+    },
+    "no_distortion": "'Confession' is disclosure to God and to a spiritual father; none of the three speaks of confession as a mere technique.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern confession and healing.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, its working, assurance.",
+        "voices": "Syriac, desert and modern Athonite voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Isaac and Cassian are on confession directly; Silouan is on repentance and the token of forgiveness.",
+        "agreement": "Silouan's 'no need of other witnesses' concerns assurance of forgiveness, not the confessor; read beside Cassian it should be framed so.",
+        "progression": "Confess the sickness, confession disarms the thought, the sign of forgiveness.",
+        "voices": "Isaac, Cassian's Moses, Silouan.",
+        "fit": "Cassian ends without a full stop; acceptable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Silouan and confession: the meditation states that Silouan's 'no need of other witnesses' is the Spirit's inner assurance of forgiveness and does not set aside the confession commended by Isaac (Hom. 2) and Abba Moses (Conf. 2.10, disclosure to the elders); the question directs the reader to God and to the spiritual father. Ps 31:5 (32:5 KJV) and Jas 5:16 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

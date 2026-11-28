@@ -1,0 +1,95 @@
+{
+  "id": "macarius-hom-16-07",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": 7,
+    "abba": null,
+    "label": "Homily 16, §7"
+  },
+  "excerpt": {
+    "text": "Like a bee secretly forming her comb in the hive, grace secretly forms in hearts the love of herself, and changes them from bitterness to sweetness, from roughness to smoothness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 137,
+      "printed_end": 137,
+      "pdf": 193,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Grace works hiddenly in the heart like a bee in the hive, turning bitterness into sweetness.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "hidden-work-of-grace"
+  ],
+  "day_themes": [
+    "indwelling-grace",
+    "grace-and-effort"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete simile.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "One sentence, a whole image.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Encourages trust in grace's hidden work.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Grace's secret growth is a recurring Macarian theme.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Bee and honeycomb.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

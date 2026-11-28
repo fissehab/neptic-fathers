@@ -1,0 +1,129 @@
+{
+  "id": "repentance-08",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Tears that water the soul",
+  "theme": "repentance",
+  "day_theme": "tears-and-mourning",
+  "sayings": [
+    {
+      "id": "nikitas-practice-070",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-054-14",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-20-10",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and a disciple of St Symeon the New Theologian, wrote On the Practice of the Virtues, found in the fourth volume of the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, speaks in his Ascetical Homilies of tears in prayer. St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the twentieth, Abba Pinufius, an abbot who had sought obscurity as a novice in another monastery, teaches on the end of penitence.",
+  "meditation": {
+    "meanings": {
+      "nikitas-practice-070": "Tears of repentance sweep away the bastions of sin like a flood, while tears of divine compunction water the soul like rain and make it yield spiritual knowledge.",
+      "isaac-hom-054-14": "Tears during prayer are a sign that the soul's repentance has been accepted and that she has begun to enter the plain of purity.",
+      "cassian-conf-20-10": "We should stir ourselves to contrition by longing for virtue and the kingdom of heaven rather than by dwelling on past sins, which only defiles the mind again."
+    },
+    "paragraphs": [
+      "Nikitas Stithatos distinguishes two kinds of tears. Tears of repentance are like a river in flood, sweeping away the strongholds of sin. Tears of divine compunction are like rain or snow on a field, making the soul yield a rich harvest of spiritual knowledge. The first cleanse; the second make fruitful. St Isaac adds that tears in prayer are a sign. They show that the soul has been counted worthy of God's mercy in her repentance, that her repentance has been accepted, and that through her tears she has begun to enter the plain of limpid purity. Abba Pinufius then gives a caution about how such contrition is stirred. We are to rouse it by aiming at virtue and by longing for the kingdom of heaven, rather than by dangerous recollections of particular sins. A man who stands over a sewer and stirs its filth is sure to be overcome by the stench. Pinufius does not forbid sorrow for sin; he forbids feeding on its memory.",
+      "The Psalm speaks, as Nikitas does, of the harvest that tears bring: [[s1]]. In the Gospel a woman known as a sinner washed the Lord's feet with her tears, and He said of her [[s2]]. Her tears flowed not from staring at her past but from love for the One before her, which is the contrition Pinufius commends. Her weeping was a sowing, and the Lord's word of forgiveness was the harvest."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 125:5",
+        "tr": "brenton",
+        "quote": "They that sow in tears shall reap in joy"
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 7:47",
+        "tr": "kjv",
+        "quote": "Her sins, which are many, are forgiven; for she loved much"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When you seek compunction today, can you turn your mind towards Christ and His kingdom rather than replaying the details of past sins?",
+  "coherence": {
+    "agreement": "Tears of repentance sweep away sin and tears of compunction water the soul; tears in prayer show that repentance is accepted, and compunction is best stirred by longing for virtue and the kingdom, not by dwelling on past sins.",
+    "roles": {
+      "core": "Nikitas Stithatos gives the core: tears of repentance are a flood against sin; tears of divine compunction are rain that makes the soul fruitful.",
+      "deepening": "St Isaac deepens it: tears in prayer show that God has accepted the soul's repentance and that she is entering purity.",
+      "application": "Abba Pinufius in Cassian applies it: rouse contrition by desire for the kingdom rather than by stirring the sewer of old sins."
+    },
+    "no_distortion": "'Tears' are compunction in all three (tears-compunction); 'knowledge' in Nikitas is spiritual knowledge (knowledge-gnosis).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern tears of compunction.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Kinds of tears, their sign, how to seek them.",
+        "voices": "Byzantine, Syriac and desert voices.",
+        "fit": "Comparable length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about tears of repentance and compunction.",
+        "agreement": "Pinufius' warning against dwelling on past sins is balanced by Nikitas' distinction of two kinds of tears; no saying is bent.",
+        "progression": "Two kinds of tears, tears as sign of acceptance, how to rouse compunction rightly.",
+        "voices": "Nikitas, Isaac, Cassian's Pinufius.",
+        "fit": "Pinufius opens in lower case; lengths fine."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with two fixes in our words. Nikitas 70, Isaac Hom. 54 and Cassian's Pinufius (Conf. 20.10) agree; Pinufius is rightly framed as forbidding dwelling on particular sins, not sorrow for sin. Fixed in place: Isaac's 'plain of limpid purity' had been paraphrased as 'plain of pure stillness', restored to his words; 'The Psalm joins the two kinds of tears that Nikitas distinguishes' stretched Ps 125:5, now 'The Psalm speaks, as Nikitas does, of the harvest that tears bring'. Lk 7:47 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted with fixes in our words, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

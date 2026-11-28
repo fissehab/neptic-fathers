@@ -1,0 +1,132 @@
+{
+  "id": "repentance-04",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Running to the Father's embrace",
+  "theme": "repentance",
+  "day_theme": "hope-against-despair",
+  "sayings": [
+    {
+      "id": "peter-treasury-p0160",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0363",
+      "role": "deepening"
+    },
+    {
+      "id": "palamas-xenia-070",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nineveh",
+    "great-lent"
+  ],
+  "context_note": "St Peter of Damaskos, a Byzantine monk of the twelfth century, wrote A Treasury of Divine Knowledge, found in the third volume of the Philokalia; this passage comes from a section on not despairing even after many sins. St Silouan the Athonite (1866–1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage belongs to his chapter on love. St Gregory Palamas (1296–1359), Archbishop of Thessalonica, wrote To the Most Reverend Nun Xenia, also in the Philokalia. Grief, or mourning, is sorrow for sin that leads to God.",
+  "meditation": {
+    "meanings": {
+      "peter-treasury-p0160": "Despair after sin wrongs God by treating Him as powerless; He who created the universe for our sake is able to save our soul.",
+      "silouan-p0363": "The sinful soul fears death because she does not know how greatly the Lord loves; He not only forgives but rejoices at the sinner's return, and whoever asks receives forgiveness.",
+      "palamas-xenia-070": "Grief begins like the prodigal's return in shame and unworthiness, and is fulfilled when the Father runs to meet him and embraces him."
+    },
+    "paragraphs": [
+      "St Peter of Damaskos speaks plainly to the one tempted to despair. Even if you are not what you should be, do not despair. It is bad enough to have sinned; why add to it by wronging God, imagining Him powerless? Is He who made this great universe for your sake unable to save your soul? St Silouan uncovers the root of such despair: the soul does not know the Lord. The sinful soul fears death because she thinks He will not forgive. But if people knew how greatly He loves us, no one would despair, for the Lord not only forgives but rejoices exceedingly at a sinner's return. Silouan's words about death's door are not an invitation to delay; they are an assurance that no one who asks is turned away. St Gregory Palamas traces the path of repentant grief through the parable. Its first stage is like the prodigal's return, full of dejection: I am no longer worthy to be called your son. Its fulfilment is the moment when the Father runs out to meet him and embraces him.",
+      "The Gospel itself describes that moment: [[s1]]. And the Lord tells what heaven feels at such a return: [[s2]]. Peter's rebuke of despair, Silouan's joy of God and Palamas' embrace all rest on this parable."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 15:20",
+        "tr": "kjv",
+        "quote": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him"
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 15:7",
+        "tr": "kjv",
+        "quote": "joy shall be in heaven over one sinner that repenteth"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When you feel unworthy to approach God, can you remember the Father running towards the prodigal, and take one step towards Him?",
+  "coherence": {
+    "agreement": "Despair after sin wrongs God by treating Him as powerless; the Lord not only forgives but rejoices at the sinner's return, so we return like the prodigal, in shame at first, until the Father runs to embrace us.",
+    "roles": {
+      "core": "St Peter of Damaskos gives the core: why add to sin by regarding God as powerless? He who made the universe can save your soul.",
+      "deepening": "St Silouan deepens it: the sinner fears because he does not know how greatly the Lord loves; He rejoices at a sinner's return, even at death's door.",
+      "application": "St Gregory Palamas applies it: grief begins like the prodigal's return, 'I am no more worthy', and ends when the Father runs out and embraces him."
+    },
+    "no_distortion": "'Fear' here is the despairing fear of rejection, which all three oppose; Silouan's 'death's door' is not an invitation to delay.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about hope in God's mercy.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Rebuke of despair, God's love, the path of return.",
+        "voices": "Byzantine and modern Athonite voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three oppose despair with God's love for the returning sinner.",
+        "agreement": "No tension; Silouan's fear of death is the passion, declared as such.",
+        "progression": "Despair wrongs God, God rejoices at return, grief ends in the Father's embrace (an image more than a practice).",
+        "voices": "Peter of Damaskos, Silouan, Palamas (two Philokalia).",
+        "fit": "Lengths 54/80/70 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Peter of Damaskos ('That We Should Not Despair'), Silouan ('On Love'; context: the father receives the prodigal without reproach) and Palamas Xenia 70 agree; the meditation guards Silouan's 'death's door' against being read as licence to delay. Lk 15:20 and 15:7 checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

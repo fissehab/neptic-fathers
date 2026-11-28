@@ -1,0 +1,143 @@
+{
+  "id": "asceticism-10",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Renouncing the World Every Day",
+  "theme": "asceticism",
+  "day_theme": "renunciation",
+  "sayings": [
+    {
+      "id": "cassian-conf-24-02",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0119",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-paraphrase-100",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Cassian (c. 360-c. 435) records in his twenty-fourth Conference the teaching of Abba Abraham, an elder of the Egyptian desert, who rebukes visiting monks for longing to return home and reminds them of the true method of renunciation. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius, gives in Orthodox Prayer Life a list of guidelines for the practice of asceticism. St Symeon Metaphrastis, a tenth-century Byzantine writer, recast the homilies attributed to St Macarius of Egypt as a Paraphrase, found in the Philokalia; here he describes the soul that is poor in spirit.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-24-02": "Renunciation made once at the start of conversion is little unless it is renewed every day until the end of life.",
+      "matthew-prayer-p0119": "Severe austerities without humble surrender to God's grace lead astray; freedom from the world must become freedom from oneself, so that God may shape us.",
+      "macarius-paraphrase-100": "The soul poor in spirit knows its wounds, calls on the Lord, delights in nothing of this world and entrusts itself to the good Physician."
+    },
+    "paragraphs": [
+      "Abba Abraham warns that it is little to have renounced the world once, in the early days of conversion, unless that renunciation is renewed daily to the very end of life. Fr Matthew shows what such daily renunciation must reach. Many have freed themselves from the world by the most severe austerities and still gone astray, because they did not hand themselves over in lowliness and humility to the hand of God and the work of grace. Freedom from the world must become freedom from ourselves, so that God may take us and shape us freely. The Paraphrase of St Macarius describes the soul in which this has begun. Poor in spirit, it is aware of its wounds and of the darkness of the passions around it, calls on the Lord continually, takes no delight in the good things of this world, and seeks only the good Physician, entrusting itself to His treatment.",
+      "Abba Abraham supports his words at once with the Lord's own: [[s1]]. The cross is taken up daily, not once, and the self that is denied is the very self from which Fr Matthew says we must be freed. The Paraphrase, in the same passage, recalls another saying of Christ: [[s2]]. A renunciation that ended in pride at our own austerities would place us among the whole, who feel no need of a physician. Daily renunciation keeps us among the sick who know their need, and so within reach of the One who heals."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 9:23",
+        "tr": "kjv",
+        "quote": "If any man will come after me, let him deny himself, and take up his cross daily, and follow me",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 9:12",
+        "tr": "kjv",
+        "quote": "They that be whole need not a physician, but they that are sick",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What attachment, outward or inward, can I renounce again today and entrust to Christ the Physician?",
+  "coherence": {
+    "agreement": "Renunciation made once is not enough; it must be renewed daily, and freedom from the world must become freedom from oneself under the humble work of grace, so we become poor in spirit, delighting in none of this world's goods and seeking only the good Physician.",
+    "roles": {
+      "core": "Abba Abraham in Cassian gives the core: it is little to have renounced the world once unless one continues to renounce it daily to the end.",
+      "deepening": "Fr Matthew deepens it: austerities without humble submission to grace lead astray; freed from the world we must be freed from ourselves.",
+      "application": "St Makarios applies it: the soul poor in spirit knows its wounds, calls on the Lord, takes no delight in this world's goods and entrusts itself to the good doctor."
+    },
+    "no_distortion": "'World' is worldly attachment (world-passions) in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern continuing, inward renunciation.",
+        "agreement": "Consistent: Makarios' poverty of spirit is the inward renunciation Matthew requires.",
+        "progression": "Daily renewal, renunciation of self, the disposition of the poor in spirit; the application is a disposition more than a method.",
+        "voices": "Desert and modern Coptic voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about renunciation as an inner, continuing state, not a single act.",
+        "agreement": "Consistent: 'world' means the passions in all three.",
+        "progression": "Daily renunciation, then freedom from oneself under grace, then the poor in spirit who delight in nothing of this world and entrust themselves to the Physician. The application describes a disposition more than it gives a practice.",
+        "voices": "Three different Fathers (abraham-cassian, matthew-poor, macarius-homilies); 2 era buckets (egyptian-desert, modern).",
+        "fit": "Comparable length; Cassian opens in lower case."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accept. Read Cassian Conf. 24.2-3 (Abba Abraham; Lk 9:23 is cited by Abraham himself), Matthew the Poor's ten guidelines (p. 118-119), and Paraphrase 95-102 (text 100 itself cites Mt 9:12). Context, meanings and both Scripture links are taken from the sayings' own contexts. The lint keyword-overlap warning is a false alarm: all three treat renunciation of the world as daily, humble self-surrender to God the Physician. No changes.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "date": "2026-11-28",
+        "by": "composer",
+        "change": "set recomposed after set review",
+        "previous_sayings": [
+          "cassian-conf-24-02",
+          "matthew-prayer-p0119",
+          "mark-law-084"
+        ],
+        "previous_selection_reason": "Set reviewer: reject. Mark, Law 84 is off theme (knowledge through action, not renunciation); keyword-free mismatch. Repairable: see half1_proposals.json."
+      },
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-E",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": []
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

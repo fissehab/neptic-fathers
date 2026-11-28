@@ -1,0 +1,96 @@
+{
+  "id": "macarius-hom-04-24",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 24,
+    "abba": null,
+    "label": "Homily 4, §24"
+  },
+  "excerpt": {
+    "text": "Let us earnestly endeavour to come to Him with a truly converted heart, not despairing of salvation; for that of itself is a wrong thing and an iniquity, when the remembrance of sins takes such possession that it leads a man to despair, and to slackness and recklessness and sloth, that he may not be converted and come to the Lord and find salvation, when the great kindness of the Lord is over all the race of men.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 34,
+      "printed_end": 35,
+      "pdf": 90,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "Despair over past sins is itself a sin that breeds sloth; God's kindness is over all, so we must turn to him in hope.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "despair",
+    "gods-kindness"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'Him' is the Lord, named later in the sentence.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel with its reason.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A clear word against despair.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "God's longsuffering is the long closing theme of Homily 4.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Despair called 'a wrong thing and an iniquity'.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One complete sentence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

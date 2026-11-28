@@ -1,0 +1,96 @@
+{
+  "id": "macarius-hom-03-02",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": 2,
+    "abba": null,
+    "label": "Homily 3, §2"
+  },
+  "excerpt": {
+    "text": "Let him who is at work say of him who is at prayer, \" The treasure that my brother gets is common, and therefore mine.\" Let him who prays say of the reader, \" The profit which he gets by reading is to my advantage.\" Let him who is at work say, \"The service which I am doing is for the benefit of all.\"",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 16,
+      "printed_end": 17,
+      "pdf": 72,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "In a community each one's prayer, reading and work belong to all, so brothers should rejoice in one another's labours without judging.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "community",
+    "not-envying"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Three direct counsels, clear alone.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "A complete set of three parallel sayings.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Practical charity toward those whose work differs from ours.",
+      "reviewer_why": "Edifying, with something to carry into the day."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Mutual love among the brethren is the first theme of Homily 3.",
+      "reviewer_why": "Homily 3's theme of charity among brethren"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'The treasure that my brother gets is common, and therefore mine.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Mason's own sequence; the source prints a space after the opening quotation marks.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

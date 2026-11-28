@@ -1,0 +1,95 @@
+{
+  "id": "cassian-conf-13-07",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "chaeremon",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 13,
+    "paragraph": 7,
+    "abba": null,
+    "label": "Conference 13, ch. 7 (Abba Chaeremon)"
+  },
+  "excerpt": {
+    "text": "And when His goodness sees in us even the very smallest spark of good will shining forth, which He Himself has struck as it were out of the hard flints of our hearts, He fans and fosters it and nurses it with His breath",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 371,
+      "printed_end": 371,
+      "pdf": 391,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "God tends the smallest spark of good will in us, which he himself struck from our hard hearts, and fans it into flame.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "love"
+  ],
+  "subthemes": [
+    "grace-and-free-will"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'His goodness' clearly refers to God; opening 'And' is light.",
+      "reviewer_why": "Opens \"And\"; \"His goodness\" is clearly God"
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Ends at the main clause before a string of Scripture proofs.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Great encouragement for the weak beginner.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Expresses Conf 13's synergy of grace and will in its most beloved image.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Spark struck from flint, fanned by God's breath.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Conf 13 is debated; this image affirms both God's initiative and our will, which is the Conference's own balance.",
+      "reviewer_why": "The spark is God's own work; context (God wills all to be saved) agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. Checked for Conference 13 balance: the spark of good will is said to be struck by God Himself, so the excerpt is not semi-Pelagian.",
+    "code": null,
+    "lint_override": "Opening 'And' is a light connective; the clause is self-contained ('His goodness' = God's).",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

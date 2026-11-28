@@ -1,0 +1,97 @@
+{
+  "id": "silouan-p0329",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. V 'On Grace'"
+  },
+  "excerpt": {
+    "text": "Be obedient and sober, do not find fault, and keep mind and heart from evil thoughts. Think that all men are good and beloved of the Lord. For such humility the grace of the Holy Spirit will dwell in you, and cause you to exclaim, 'How merciful is the Lord!'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 329,
+      "printed_end": 329,
+      "pdf": 339,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Obedience, sobriety, not finding fault, guarding the heart from evil thoughts and thinking all men good is the short way in which the Spirit's grace comes to dwell.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "not-judging",
+    "obedience"
+  ],
+  "day_themes": [
+    "not-judging",
+    "chastity"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Begins after his introductory phrase 'the shortest and easiest way to salvation:'; the counsels stand alone as imperatives.",
+      "reviewer_why": "'such humility' points inside the excerpt; its heading 'Here now is the shortest and easiest way to salvation:' is left out without loss."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete rule with its fruit.",
+      "reviewer_why": "Complete rule of life with its fruit."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Directly practicable.",
+      "reviewer_why": "Very practical counsel."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Sophrony calls this his 'shortest way'; it sums up his ascetic teaching.",
+      "reviewer_why": "Obedience, not finding fault and thinking well of all are typical of Silouan."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'Think that all men are good and beloved of the Lord' is a classic line.",
+      "reviewer_why": "Clear, with a memorable cry."
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "The lead-in phrase is omitted only because of a misprinted word; the imperatives are its full content.",
+      "reviewer_why": "Introduced as 'the shortest and easiest way to salvation'; nothing is changed."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Complete. The teaching's 'short way' comes from the heading just before the excerpt, which is a fair description. Checked on pdf 339. | Reviewer: Complete. The teaching's 'short way' comes from the heading just before the excerpt, which is a fair description. Checked on pdf 339.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

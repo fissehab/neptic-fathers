@@ -1,0 +1,97 @@
+{
+  "id": "silouan-p0318",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IV 'On Peace'"
+  },
+  "excerpt": {
+    "text": "Peace in our souls is impossible unless we beg the Lord with all our hearts to give us love for all men. The Lord knew that if we did not love our enemies, we should have no peace of soul, and so He gave us the commandment, 'Love your enemies.' Unless we love our enemies, we shall only now and then be easy, as it were, in our souls; but if we love our enemies, peace will dwell in us day and night.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 318,
+      "printed_end": 318,
+      "pdf": 328,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Peace of soul is impossible without love for all; Christ commanded love of enemies because only then does peace dwell in us day and night.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-enemies",
+    "peace"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "peace-of-soul",
+    "peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete statement with its own subject.",
+      "reviewer_why": "No outside referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One teaching: love of enemies is the condition of lasting peace.",
+      "reviewer_why": "Whole argument: peace needs love for all, which is why Christ commanded love of enemies."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical: links one's restlessness to unloved enemies.",
+      "reviewer_why": "Strong practical teaching on peace and enemies."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The chapter 'On Peace' turns on this point.",
+      "reviewer_why": "Love of enemies is the heart of Silouan's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Contrast 'now and then' versus 'day and night'.",
+      "reviewer_why": "'Now and then easy... day and night' is a clear contrast."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to the chapter.",
+      "reviewer_why": "Its own paragraph; context agrees."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Strong, self-contained paragraph; checked on pdf 328. Note it sits immediately before silouan-p0318-b (spacing rule). | Reviewer: Strong, self-contained paragraph; checked on pdf 328. Note it sits immediately before silouan-p0318-b (spacing rule).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

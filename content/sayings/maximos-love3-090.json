@@ -1,0 +1,96 @@
+{
+  "id": "maximos-love3-090",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 3,
+    "number": 90,
+    "paragraph": null,
+    "abba": null,
+    "label": "Four Hundred Texts on Love, 3.90"
+  },
+  "excerpt": {
+    "text": "If you harbor rancor against anybody, pray for him and you will prevent the passion from being aroused; for by means of prayer you will separate your resentment from the thought of the wrong he has done you. When you have become loving and compassionate towards him, you will wipe the passion completely from your soul. If somebody regards you with rancor, be pleasant to him, be humble and agreeable in his company, and you will deliver him from his passion.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 97,
+      "printed_end": 97,
+      "pdf": 327,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Pray for the one you resent until compassion replaces rancor; meet another's rancor with gentleness.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "healing-rancor"
+  ],
+  "day_themes": [
+    "remembrance-of-wrongs",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Both cases treated.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Directly practicable.",
+      "reviewer_why": "Healing rancour"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Overcoming rancor through prayer is a constant theme.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear steps.",
+      "reviewer_why": "Clear practice"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

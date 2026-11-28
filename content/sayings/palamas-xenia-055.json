@@ -1,0 +1,99 @@
+{
+  "id": "palamas-xenia-055",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-xenia",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 55,
+    "paragraph": null,
+    "abba": null,
+    "label": "St Gregory Palamas, To the Most Reverend Nun Xenia 55"
+  },
+  "excerpt": {
+    "text": "The shedding of possessions gives birth to freedom from anxiety, this freedom to attentiveness and prayer, while attentiveness and prayer induce grief and tears. Grief and tears expunge passion-imbued predispositions. When these are expunged the path of virtue is made smooth, since the obstacles are removed, and the conscience is no longer full of reproach. As a consequence joy and the soul's blessed laughter break through.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 315,
+      "printed_end": 315,
+      "pdf": 1158,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Shedding possessions frees from anxiety, then attention and prayer, then grief and tears, until joy breaks through.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "prayer"
+  ],
+  "subthemes": [
+    "tears",
+    "poverty-of-spirit"
+  ],
+  "day_themes": [
+    "joyful-sorrow"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Self-contained chain."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete ladder."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on repentance, prayer: a teaching to take into the day.",
+      "reviewer_why": "Practical progression."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Grief and its consolation is the letter's main subject.",
+      "reviewer_why": "Central to Xenia."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Chain ending in the soul's blessed laughter.",
+      "reviewer_why": "Clear chain ending in blessed laughter."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Context consistent."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

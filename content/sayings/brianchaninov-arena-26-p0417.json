@@ -1,0 +1,102 @@
+{
+  "id": "brianchaninov-arena-26-p0417",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 26,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, rule 26"
+  },
+  "excerpt": {
+    "text": "From carelessness in small and insignificant things, we soon pass to carelessness in what is most important and in everything. In order to be attentive to one’s important duties, one must constantly keep watch over oneself and be attentive in everything, even in one’s smallest actions.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 417,
+      "printed_end": 417,
+      "pdf": 417,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Carelessness in small things soon leads to carelessness in everything, so keep watch even over the smallest actions.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "attention",
+    "small-things",
+    "reverence"
+  ],
+  "day_themes": [
+    "attention",
+    "small-things",
+    "reverence",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained",
+      "reviewer_why": "Self-contained maxim."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Whole",
+      "reviewer_why": "Complete maxim with its consequence."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Universal",
+      "reviewer_why": "Attention in small things."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Principle behind the rules",
+      "reviewer_why": "Watchfulness in small things runs through his rules."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Crisp maxim",
+      "reviewer_why": "Clear practical maxim."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Faithful",
+      "reviewer_why": "Set among rules on reverence in church, but stated by him as a general principle."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Part II rule 26 (PDF 417, within 40-436; his own rules for outward conduct). A general maxim stated as such.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

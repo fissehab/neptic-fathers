@@ -1,0 +1,98 @@
+{
+  "id": "climacus-ladder-01-12",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": 12,
+    "abba": null,
+    "label": "Step 1, 12"
+  },
+  "excerpt": {
+    "text": "When the soul betrays itself and loses the blessed and longed for fervour, let it carefully investigate the reason for losing this. And let it arm itself with all its longing and zeal against whatever has caused this. For the former fervour can return only through the same door through which it was lost.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 3,
+      "printed_end": 3,
+      "pdf": 3,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Lost fervour is recovered by finding the cause of its loss and returning by the same door.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "daily-new-beginning",
+    "discernment"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "discernment",
+    "fervour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names its subject (the soul's lost fervour) and needs no context.",
+      "reviewer_why": "Clear subject (lost fervour); 'this' points inside the excerpt"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Diagnosis, remedy and reason in one counsel.",
+      "reviewer_why": "Whole counsel: find the cause, arm against it, return by the same door"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A practical counsel for anyone grown cold.",
+      "reviewer_why": "Practical self-examination for lukewarmness"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Step 1's teaching on perseverance from a firm beginning.",
+      "reviewer_why": "Step 1 on zeal at the outset of the struggle; recovering first fervour is a key theme"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The image of the same door is vivid and easy to keep.",
+      "reviewer_why": "'Same door' image is vivid and portable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained paragraph; nothing omitted.",
+      "reviewer_why": "Para 12 is a self-contained saying between 11 (firm beginning) and 13 (motives for renunciation)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

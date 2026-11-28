@@ -1,0 +1,100 @@
+{
+  "id": "unseen-warfare-1-40-p0202",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 40,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 40"
+  },
+  "excerpt": {
+    "text": "Can you trust that the words of your Lord, \"Take up your cross,\" can be applied to you personally? If you believe this, then you should take it up. The Lord has, at present, put it upon your shoulders. Do not state, \"this is too heavy a burden.\" God understands better your ability.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 202,
+      "printed_end": 202,
+      "pdf": 202,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "The cross the Lord asks you to take up is the one He has laid on you now, and He knows your strength better than you do.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "cross-bearing",
+    "patience",
+    "will-of-god"
+  ],
+  "day_themes": [
+    "cross-bearing",
+    "patience",
+    "will-of-god",
+    "the-cross"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "clear",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "complete",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "edifying",
+      "reviewer_why": "Taking up one's cross."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "chapter on accepting trials",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "direct address",
+      "reviewer_why": "Direct address."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful",
+      "reviewer_why": "Faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Part 1 ch. 40. Orthodox check: bearing the cross God lays on us, trusting His knowledge of our strength, is Orthodox; quoted Scripture well under 30%.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

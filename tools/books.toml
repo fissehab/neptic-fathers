@@ -1,0 +1,567 @@
+# The owner's books: page maps, editorial ranges and cleaning rules (DESIGN 3.1, 5.4).
+#
+# Read by tools/ingest.py (local only; the PDFs never leave source_books/).
+# Keys are the book keys used everywhere else (works.json "book", verification.json).
+#
+# page_map.method
+#   markers  inline "[Vn] p" printed markers (Philokalia)
+#   detect   numbers detected in running heads / footers; they must equal the declared
+#            ranges (printed = pdf + offset) and keep rising. `tolerate` lists the pages
+#            whose detected number is an OCR misread, each with the misread.
+#   pdf      no print pagination: the page of this edition is the PDF page
+# exclude          PDF pages that are editorial (front matter, notes, indexes, plates, filler)
+# editorial_spans  editorial stretches found by start/end lines (introductory notes, quoted
+#                  "Sayings of the Fathers" items in Matthew the Poor)
+# barrier_after_pdf  pages after which the text is not contiguous (Isaac's missing pages)
+# callouts   attached-digits ("search.'1"), spaced-digits ("therein 1 the"), lone-digits
+#            (a callout alone on a line), degree ("°"), asterisk
+# footnotes  numbered-bottom: from the first note line in the lower part of the page;
+#            bottom-lines: trailing short lines matching `line`
+
+[[book]]
+key = "philokalia"
+title = "The Philokalia, vols 1-4 (Palmer, Sherrard, Ware)"
+file = "source_books/Philokalia.pdf"
+pages = 1246
+status = "copyrighted"
+scheme = "printed"
+extract = "layout"
+drop_lines = ['holybooks\.com', 'Visit the site for more books', '^\s*Philokalia\s*$',
+              'Blank or non-referenced pages', 'VOLUME \d: Page \d+', '^\s*Volume [1-4]\s*$']
+[book.page_map]
+method = "markers"
+marker = '^\s*\[V([1-4])\]\s+(\d+)\b(?!\s*,)'
+head_indent = 12
+# A printed page whose centred running head names one of these is editorial
+# (the translators' general introduction, their introductory notes, contents pages).
+head_editorial = ['^Introduction to the Philokalia$', 'ductory Note$', '^Contents$']
+[[book.drop]]
+pdf = "1079-1135"
+why = "the owner's PDF repeats St Gregory of Sinai ([V4] 207-286, PDF 1020-1078) a second time at PDF 1082-1135; the repeat (and the blank PDF 1079-1081) is left out so every passage has one location"
+[[book.drop_spans]]
+pdf = "1136"
+start = '^\s*\[V4\]\s+285\b'
+end = '^\s*\[V4\]\s+287\b'
+why = "the end of the repeated St Gregory of Sinai ([V4] 285-286 again) before [V4] 287 resumes"
+[[book.editorial_spans]]
+why = "an introductory note that begins in the middle of a printed page (later pages are caught by their running head)"
+start = '^\s{12,}\S*ductory Note\s*$'
+end = '^\s*\[V[1-4]\]\s+\d+\b(?!\s*,)'
+[[book.editorial_spans]]
+why = "glossary and end matter"
+start = '^\s*\[V1\]\s+\d+,\s*\[V2\]'
+
+[[book]]
+key = "isaac"
+title = "St Isaac the Syrian, The Ascetical Homilies (Holy Transfiguration Monastery, 1984)"
+file = "source_books/St. Isaac the Syrian _ The Ascetical Homilies.pdf"
+pages = 489
+status = "copyrighted"
+scheme = "printed"
+extract = "layout"
+ocr_pdf = "301-488"
+missing_printed = "185-196"
+barrier_after_pdf = [300]
+header_regex = ['^\s*THE ASCETICAL HOMILIES OF ST[.,]?\s*ISAAC THE SYRIAN\s*$', '^\s*HOMILY\s+[A-Z][A-Z\- ]+\s*$']
+callouts = ["spaced-digits"]
+# Homily headings and running heads, with OCR damage ("HOMIL Y ELEVEN", "TWENTY -TWO*", "TIVENTY-EIGHT");
+# numbers only rise, so a garbled running head never relabels a page
+sections = [{ regex = '''^\s*H\s?O\s?M\s?I\s?L\s?Y\s+([A-Z][A-Z\u00b7\-* "'\u201d ]*?)\s*$''', label = "Homily {}", value = "words", forward = true }]
+[[book.override]]
+pages = "301-489"
+file = "work/ocr/isaac_ocr.pdf"
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "119-300", offset = -116 }, { pdf = "301-488", offset = -104 }]
+[book.page_map.tolerate]
+375 = "OCR misread '201' (p. 271); Tesseract flagged this page as poor"
+[book.footnotes]
+style = "numbered-bottom"
+[[book.exclude]]
+pdf = "1-118"
+why = "front matter, translators' introduction, table of equivalences, plate"
+[[book.exclude]]
+pdf = "489"
+why = "blank end page"
+
+[[book]]
+key = "ladder"
+title = "St John Climacus, The Ladder of Divine Ascent (tr. Lazarus Moore, 1959)"
+file = "source_books/TheLadderofDivineAscent.pdf"
+pages = 129
+status = "copyrighted"
+scheme = "pdf-edition"
+extract = "layout"
+callouts = ["attached-digits"]
+# "Step 15" and "STEP 16" alike
+sections = [{ regex = '^\s*(?i:step)\s+(\d+)\s*$', label = "Step {}", forward = true }]
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "1-129", offset = 0 }]
+[book.footnotes]
+style = "numbered-bottom"
+
+[[book]]
+key = "matthew"
+title = "Matthew the Poor, Orthodox Prayer Life (SVS Press, 2003)"
+file = "source_books/Matthew the Poor (Fr. Matta ElMeskeen) - Orthodox Prayer Life (2003).pdf"
+pages = 290
+status = "copyrighted"
+scheme = "printed"
+ocr_all = true
+extract = "layout"
+header_regex = ['^\s*[\dIOlj]{1,2}\s?[\dIOlj ]{0,3}\s{2,}O\s*R\s*T\s*H\s*O\s*D\s*O\s*X']
+[book.page_map]
+method = "detect"
+detect = ["header", "footer"]
+detect_regex = ['^\s*(\d(?: ?\d){0,2})\s{2,}O\s*R\s*T\s*H']
+ranges = [{ pdf = "5-290", offset = 2 }]
+[book.page_map.tolerate]
+148 = "OCR misread '1 5°' (p. 150)"
+[book.footnotes]
+style = "numbered-bottom"
+start = '^\s*\d{1,2}\s?[A-Z][a-z]'
+[[book.item_spans]]
+why = "the numbered items of the \"Sayings of the Fathers\" subsections (secondary quotations, never main sayings). The scope runs from the subsection heading to the next heading, capitals or title case; inside it only the items (\"N. ... (citation)\") are editorial, so Matthew's own connecting prose and his own numbered lists stay quotable"
+start = '^\s*S\s?A\s?Y\s?I\s?N\s?G\s?S\s+O\s?F\s+T\s?H\s?E\s+F'
+end = '^(?!.*O\s?R\s?T\s?H\s?O\s?D\s?O\s?X)\s*(?:[A-Z]\s{0,12}){4,}\s*$'
+end_title_head = true
+# the heading may run to a second line; a heading ends the scope from the next line on
+min_lines = 2
+item_start = '^\s*\d(?: ?\d){0,2}\s?\.\s+\S'
+item_end = '\)\s*$'
+[[book.exclude]]
+pdf = "1-4"
+why = "title, copyright, contents"
+[[book.exclude]]
+pdf = "289-290"
+why = "bibliography"
+
+[[book]]
+key = "ward"
+title = "The Sayings of the Desert Fathers: The Alphabetical Collection (tr. Benedicta Ward, 1975)"
+file = "source_books/the sayings of the desert fathers.pdf"
+pages = 302
+status = "copyrighted"
+scheme = "printed"
+ocr_all = true
+extract = "layout"
+header_regex = ['^\s*[\dlIO][\dlIO ]*\s*\]?\s*The\s+Sayings\s+of\s+the\s+Desert', '^\s*\S[^\[\]]{1,70}?\s\[\s*[\dlIO][\dlIO ]*\]?\s*$']
+# Ward's notes ("*3 is from J.-C. Guy's text (p. 22).") sit at the foot of the page, and the "*" callouts
+# inside the sayings; both are left out of the matching text.
+callouts = ["asterisk"]
+[book.page_map]
+method = "detect"
+detect = ["header", "footer"]
+ranges = [{ pdf = "35-291", offset = -34 }, { pdf = "292-302", offset = -33 }]
+[book.page_map.tolerate]
+257 = "OCR misread '233' (p. 223)"
+[book.footnotes]
+style = "numbered-bottom"
+start = '^\s*\*'
+allow_para = true
+region = 0.3
+[[book.exclude]]
+pdf = "1-34"
+why = "front matter, preface, foreword, translator's note, prologue"
+[[book.exclude]]
+pdf = "283-302"
+why = "glossary, chronological table, bibliography, indexes"
+
+[[book]]
+key = "cassian"
+title = "St John Cassian, The Conferences (tr. E. C. S. Gibson, NPNF 1894, CCEL edition)"
+file = "source_books/conferences.pdf"
+pages = 720
+status = "public-domain"
+scheme = "ccel"
+extract = "layout"
+header_regex = ['^\s*CHAPTER\s+[IVXLC]+\.\s*$', '^\s*CONFERENCE\s+\d+\.?\s*$', '^\s*PREFACE\.?\s*$',
+                '^\s*Part I+\.\s*$']
+header_max = 3
+sections = [{ regex = '^\s*CONFERENCE\s+(\d+)\.?\s*$', label = "Conference {}", level = 0 },
+            { regex = '^\s*CHAPTER\s+([IVXLC]+)\.\s*$', label = "ch. {}", value = "roman", level = 1 }]
+# CCEL note numbers glued to words ('ceasing."22') are left out of the matching text, and each
+# chapter's first word is printed in capitals ("FOR", "WHEREFORE"): verify_quotes matches that word in
+# any case.
+callouts = ["attached-digits"]
+caps_first_word = true
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "21-720", offset = -20 }]
+[book.footnotes]
+style = "numbered-bottom"
+[[book.exclude]]
+pdf = "1-22"
+why = "CCEL title pages and contents"
+[[book.exclude]]
+pdf = "711-720"
+why = "indexes and CCEL advertisements"
+
+[[book]]
+key = "macarius"
+title = "Fifty Spiritual Homilies of St Macarius the Egyptian (tr. A. J. Mason, 1921)"
+file = "source_books/fifty-spiritual-homilies-st-macarius-the-great.pdf"
+pages = 392
+status = "public-domain"
+scheme = "mason"
+extract = "raw"
+header_regex = ['^\s*\d+\s+FIFTY SPIRITUAL HOMILIES\s*$', '^\s*HOMILY\s+[IVXLC]+\s+\d+\s*$']
+callouts = ["attached-digits", "lone-digits"]
+sections = [{ regex = '^\s*HOMILY\s+([IVXLC]+)\s*$', label = "Homily {}", value = "roman" }]
+[book.page_map]
+method = "detect"
+detect = []
+detect_regex = ['^\s*(\d+)\s+FIFTY SPIRITUAL HOMILIES', '^\s*HOMILY\s+[IVXLC]+\s+(\d+)\s*$', '^\s*(\d+)\s+INDEX\b']
+ranges = [{ pdf = "57-372", offset = -56 }]
+[book.footnotes]
+style = "bottom-lines"
+line = '^\s*\d{1,2}\s*$|\b[ivxlc]+\.\s*\d|\bcp\.|\bHomily\s+[IVXLC]+'
+region = 0.4
+[[book.exclude]]
+pdf = "1-56"
+why = "title pages, Mason's introduction, contents"
+[[book.exclude]]
+pdf = "368-392"
+why = "index and publisher's lists"
+
+[[book]]
+key = "silouan"
+title = "Archimandrite Sophrony, Saint Silouan the Athonite (tr. Rosemary Edmonds, SVS 1999)"
+file = "source_books/st_silouan_the_athonite.pdf"
+pages = 514
+status = "copyrighted"
+scheme = "printed"
+# the text layer has OCR errors ("1s", "1n", "Spinit"): every page is an OCR page, so declared
+# single-token corrections (checked against the page image) are allowed
+ocr_pdf = "11-514"
+extract = "layout"
+part_one_printed = "1-262"
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "11-514", offset = -10 }]
+[book.footnotes]
+style = "bottom-lines"
+line = '[ivxlcIVX1]+\s?[:.]\s?\d|\b(Matt|John|Luke|Mark|Rom|Cor|Ps|Gal|Eph|Phil|Col|Heb|Rev|Acts|Isa|Gen|Thess|Tim|Pet|Jas)\b'
+max_len = 45
+[[book.exclude]]
+pdf = "1-10"
+why = "title pages, contents, foreword"
+[[book.exclude]]
+pdf = "273-278"
+why = "Part II foreword by Archimandrite Sophrony"
+
+[[book]]
+key = "chryssavgis"
+title = "John Chryssavgis, In the Heart of the Desert (World Wisdom, 2003)"
+file = "source_books/In the heart of the desert.pdf"
+pages = 206
+status = "copyrighted"
+scheme = "printed"
+ocr_all = true
+extract = "layout"
+callouts = ["degree"]
+header_regex = ['^\s*In the Heart of the Desert\s*$']
+title_head = true
+report_sections = [{ name = "zosimas-reflections", pdf = "155-201", why = "Chryssavgis's translation of Abba Zosimas' Reflections (introduction from PDF 155); Zosimas is reported as a share of it" }]
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "26-67", offset = -24 }, { pdf = "85-203", offset = -40 }]
+footer_lines = 1
+# Internet Archive OCR: these footers are misread (the neighbouring pages confirm the sequence).
+[book.page_map.tolerate]
+29 = "OCR misread '2' (p. 5)"
+39 = "OCR misread '163' (p. 15)"
+49 = "OCR misread '99' (p. 25)"
+59 = "OCR misread '50' (p. 35)"
+93 = "OCR misread '28' (p. 53)"
+124 = "OCR misread '54' (p. 84)"
+139 = "OCR misread '90' (p. 99)"
+153 = "OCR misread '173' (p. 113)"
+169 = "OCR misread '142' (p. 129)"
+175 = "OCR misread '2' (p. 135)"
+184 = "OCR misread '4' (p. 144)"
+185 = "OCR misread '14' (p. 145)"
+198 = "OCR misread '198' (p. 158)"
+[book.footnotes]
+style = "numbered-bottom"
+start = '^\s*\d{1,2}[.,]\s+[A-Z]'
+allow_para = true
+region = 0.4
+[[book.exclude]]
+pdf = "1-25"
+why = "title pages, contents, preface, foreword"
+[[book.exclude]]
+pdf = "68-84"
+why = "picture plates"
+[[book.exclude]]
+pdf = "202-206"
+why = "biographical notes and cover"
+
+[[book]]
+key = "shen_rep"
+title = "H.H. Pope Shenouda III, The Life of Repentance and Purity (C.O.P.T., 1990)"
+file = "source_books/Life of Repentance & Purity.pdf"
+pages = 449
+status = "copyrighted"
+scheme = "printed"
+extract = "layout"
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "2-449", offset = 0 }]
+[[book.exclude]]
+pdf = "1-8"
+why = "title, copyright, dedication, contents"
+
+[[book]]
+key = "shen_spirit"
+title = "H.H. Pope Shenouda III, The Spiritual Man (C.O.P.T., 1998)"
+file = "source_books/Spiritual Man.pdf"
+pages = 211
+status = "copyrighted"
+scheme = "printed"
+extract = "layout"
+ornaments = "✥"
+header_regex = ['^\s*The Spiritual Man\s*$', '^\s*Pope Shenouda III\s*$']
+title_head = true
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "6-210", offset = -2 }]
+[[book.exclude]]
+pdf = "1-7"
+why = "title pages, dedication, contents"
+
+[[book]]
+key = "shen_wars"
+title = "H.H. Pope Shenouda III, Diabolic Wars (COEPA, 1997)"
+file = "source_books/Diabolic Wars.pdf"
+pages = 190
+status = "copyrighted"
+scheme = "printed"
+extract = "layout"
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "2-190", offset = 0 }]
+[[book.exclude]]
+pdf = "1-6"
+why = "title pages, contents"
+
+[[book]]
+key = "shen_disc"
+title = "H.H. Pope Shenouda III, Discipleship (COEPA, 1997)"
+file = "source_books/Discipleship.pdf"
+pages = 74
+status = "copyrighted"
+scheme = "printed"
+extract = "layout"
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "2-74", offset = 0 }]
+[[book.exclude]]
+pdf = "1-6"
+why = "title pages, contents"
+
+[[book]]
+key = "shen_thanks"
+title = "H.H. Pope Shenouda III, The Life of Thanksgiving (COEPA)"
+file = "source_books/Life of Thanksgiving.pdf"
+pages = 76
+status = "copyrighted"
+scheme = "printed"
+extract = "layout"
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "2-76", offset = 0 }]
+[[book.exclude]]
+pdf = "1-3"
+why = "title pages"
+[[book.exclude]]
+pdf = "74-76"
+why = "blank end pages"
+
+[[book]]
+key = "shen_faith"
+title = "H.H. Pope Shenouda III, The Life of Faith (COEPA, 1997)"
+file = "source_books/Life of Faith.pdf"
+pages = 151
+status = "copyrighted"
+scheme = "printed"
+extract = "layout"
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "2-151", offset = 0 }]
+[[book.exclude]]
+pdf = "1-7"
+why = "title pages, contents"
+
+[[book]]
+key = "arena"
+title = "St Ignatius Brianchaninov, The Arena (tr. Archimandrite Lazarus, Holy Trinity Publications, 2012)"
+file = "source_books/St Ignatius Brianchaninov - The Arena - Guidelines for spiritual and monastic- ife.pdf"
+pages = 619
+status = "copyrighted"
+scheme = "pdf-edition"
+extract = "layout"
+strip_superscripts = true
+sections = [{ regex = '^\s*CHAPTER\s+(\d+)\s*$', label = "ch. {}" }]
+[book.page_map]
+method = "pdf"
+[[book.exclude]]
+pdf = "1-39"
+why = "front matter, contents, foreword by Kallistos Ware"
+[[book.exclude]]
+pdf = "437-619"
+why = "glossary, biography, notes, indexes"
+
+[[book]]
+key = "unseen_warfare"
+title = "Unseen Warfare, ed. St Nicodemus the Hagiorite and St Theophan the Recluse (Orthodox Publishing, 2020)"
+file = "source_books/unseen-warfare-the-spiritual-combat-and-path-to-paradise-of-lorenzo-scupoli-theophan-the-recluse-etc.-z-lib.org_.pdf"
+pages = 720
+status = "copyrighted"
+scheme = "pdf-edition"
+extract = "layout"
+ornaments = "❦"
+sections = [{ regex = '^\s*CHAPTER\s+(\d+)\s*:', label = "ch. {}" }]
+parts = [{ pdf = "8-266", label = "Part 1" }, { pdf = "267-376", label = "Part 2" }]
+[book.page_map]
+method = "pdf"
+[[book.exclude]]
+pdf = "1-7"
+why = "title page and contents"
+[[book.exclude]]
+pdf = "377-720"
+why = "unrelated filler (chapters of a modern Bible translation)"
+
+[[book]]
+key = "theophan_spiritual_life"
+title = "St Theophan the Recluse, The Spiritual Life and How to Be Attuned to It (tr. Alexandra Dockham, St Herman of Alaska Brotherhood, 1995)"
+file = "source_books/St-Theophan-the-Recluse-The-Spiritual-Life-and-How-to-Be-Attuned-to-It-1.pdf"
+pages = 324
+status = "copyrighted"
+scheme = "printed"
+# scanned and recoded text layer with dropped or garbled words: every excerpt is an OCR excerpt
+ocr_all = true
+extract = "layout"
+header_regex = ['^\s*THE SPIRITUAL LIFE\s*$', '''^\s*[A-Z][A-Z ,'’:;\-]{3,60}$''']
+# Letters are found from the book's own contents (PDF 7-9: number, title, printed page) and their
+# capitalised headings in the text; the OCR'd roman numerals over each letter are not reliable.
+toc = { pdf = "7-9", label = "Letter {}" }
+[book.page_map]
+method = "detect"
+detect = ["footer"]
+ranges = [{ pdf = "7-322", offset = -2 }]
+[[book.exclude]]
+pdf = "1-34"
+why = "title pages, contents, plates, Preface by Abbot Herman, Introduction by Fr Philip Tolbert"
+[[book.exclude]]
+pdf = "319-324"
+why = "portrait, St Theophan Society pages, cover"
+
+[[book]]
+key = "mark_counsels"
+title = "St Mark the Monk, Counsels on the Spiritual Life (tr. Tim Vivian and Augustine Casiday, SVS Press, 2009)"
+file = "source_books/Counsels-on-the-Spiritual-Life-St-Mark-the-Monk.pdf"
+pages = 342
+status = "copyrighted"
+scheme = "printed"
+extract = "layout"
+callouts = ["attached-digits"]
+header_regex = ['^\s*\d[\d ]*\s+M\s*A\s*R\s*K\s+T\s*H\s*E\s+M\s*O\s*N\s*K']
+join_spaced_lower = true
+title_head = true
+# One running-head line per page: a numbered chapter at the top of a page ("102    The source of all
+# evil ...") looks like "number + title" and must not be taken for a second head line.
+header_max = 1
+[book.page_map]
+method = "detect"
+detect = ["header", "footer"]
+ranges = [{ pdf = "11-342", offset = -2 }]
+header_lines = 1
+[book.footnotes]
+style = "numbered-bottom"
+# A note starts with its number glued to the first word ("2Energemata", "1 2Some manuscripts");
+# the text's own numbered chapters have a space ("11 Do not ..."), so they are never taken for notes.
+start = '^\s*\d(?: ?\d)?[A-Z\u201c"]'
+# The translators' introductions to each work, the bibliography and the appendix
+# (Jerome the Greek, not Mark) are editorial; PDF = printed + 2.
+[[book.exclude]]
+pdf = "1-59"
+why = "front matter, foreword, general introduction (printed to p. 57)"
+[[book.exclude]]
+pdf = "81-82"
+why = "introduction to Nicholas' Response (pp. 79-80)"
+[[book.exclude]]
+pdf = "87-93"
+why = "introduction to chapters three and four (pp. 85-91)"
+[[book.exclude]]
+pdf = "143-146"
+why = "introduction to On Repentance (pp. 141-144)"
+[[book.exclude]]
+pdf = "167-168"
+why = "introduction to Concerning Fasting (pp. 165-166)"
+[[book.exclude]]
+pdf = "175-177"
+why = "introduction to The Mind's Advice (pp. 173-175)"
+[[book.exclude]]
+pdf = "185-198"
+why = "bibliography of volume one; introduction to On Melchizedek (pp. 183-196)"
+[[book.exclude]]
+pdf = "219-222"
+why = "introduction to the Disputation (pp. 217-220)"
+[[book.exclude]]
+pdf = "253-255"
+why = "introduction to On the Incarnation (pp. 251-253)"
+[[book.exclude]]
+pdf = "289-291"
+why = "introduction to Concerning Holy Baptism (pp. 287-289)"
+[[book.exclude]]
+pdf = "331-342"
+why = "appendix (Jerome the Greek, not Mark), bibliography, series list"
+
+[[book]]
+key = "isaiah_scetis"
+title = "Abba Isaiah of Scetis, Ascetic Discourses (tr. John Chryssavgis and Pachomios Penkett, Gorgias Press, 2009)"
+file = "source_books/Ascetic-Discourses-of-Isaiah-of-Scetis.pdf"
+pages = 284
+status = "copyrighted"
+scheme = "printed"
+extract = "layout"
+callouts = ["attached-digits", "spaced-digits"]
+join_spaced_lower = true
+small_caps_openings = true
+sections = [{ regex = '^\s{20,}(\d{1,2})\s*$', label = "Discourse {}" }]
+[book.page_map]
+method = "detect"
+detect = ["header", "footer"]
+ranges = [{ pdf = "9-284", offset = -2 }]
+[book.footnotes]
+style = "numbered-bottom"
+start = '^\s*\d{1,3}\.\s+\S'
+allow_para = true
+[[book.exclude]]
+pdf = "1-40"
+why = "front matter, contents, abbreviations, preface, introduction (printed to p. 38)"
+[[book.exclude]]
+pdf = "249-284"
+why = "bibliography and indexes"
+
+[[book]]
+key = "barsanuphius_letters_sample"
+title = "The Letters of Barsanuphius and John (ebook-shop sample)"
+file = "source_books/The-Letters-of-Barsanuphius-and-John-Desert-Wisdom-for-Everyday-Life-John-Chryssavgis-sample.pdf"
+status = "excluded"
+scheme = "none"
+refuse = true
+refuse_reason = "an ebook-shop sample with no letters in it (title pages, two foreword pages, then advertising and gibberish)"

@@ -1,0 +1,131 @@
+{
+  "id": "prayer-01",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Gathering the Scattered Mind",
+  "theme": "prayer",
+  "day_theme": "attention-in-prayer",
+  "sayings": [
+    {
+      "id": "theophan-sl-06-01",
+      "role": "core"
+    },
+    {
+      "id": "gregorys-commandments-060",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-04-92",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, describes in an early letter of The Spiritual Life the restless state of our thinking. St Gregory of Sinai (died 1346), a monk of Sinai and Mount Athos who taught stillness and the prayer of the heart, explains the origin of distraction in On Commandments and Doctrines, found in the Philokalia. St John Climacus, the seventh-century abbot of Sinai, writes on obedience in Step 4 of The Ladder of Divine Ascent, counselling monks who live in community under a spiritual father.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-06-01": "The constant, aimless racing of thoughts in every direction is not real reasoning but the wandering and scattering of the mind, the opposite of what it was made to be.",
+      "gregorys-commandments-060": "Our distracting thoughts spring from a memory fragmented by the fall: once simple and recollected in God, it has become divided and dispersed.",
+      "climacus-ladder-04-92": "We should keep calling the wandering mind back without despondency, for God does not ask perfectly undistracted prayer of beginners, and unbroken recollection belongs only to angels."
+    },
+    "paragraphs": [
+      "St Theophan describes the restless state of our thinking, which anyone who tries to pray soon discovers. Thoughts rise one after another, line up, cross each other, rush forward, fall back, run sideways, never stopping. This, he says, is not thinking at all but the wandering and scattering of thoughts, an illness so common that no one is free of it. St Gregory of Sinai explains where it comes from. The source of our distractions is a fragmented memory. In the beginning it was simple and one-pointed, recollected in God; through the fall its powers were perverted, and it became compound and dispersed. Distraction is therefore a wound of our fallen nature, and, as he goes on to say, it is healed above all by the constant remembrance of God, made firm in prayer. St John Climacus gives gentle, practical counsel. Wrestle with your thought, and whenever it wanders, call it back. God does not demand prayer wholly free of distraction from those still learning obedience. Do not lose heart when your thoughts are stolen; stay calm and recall your mind again and again, for unbroken recollection belongs only to angels.",
+      "The Lord's word to Martha describes the scattered mind and its healing: [[s1]]. To gather the mind is to choose that one thing again and again. The psalmist prays with the same simplicity: [[s2]]. Each time we notice that the mind has wandered and quietly bring it back, without anger at ourselves, we take a small step towards that one-pointed memory of God."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 10:41-42",
+        "tr": "kjv",
+        "quote": "thou art careful and troubled about many things: But one thing is needful",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 26:4",
+        "tr": "brenton",
+        "quote": "One thing have I asked of the Lord, this will I earnestly seek",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When my mind wanders in prayer today, will I calmly bring it back each time, without discouragement?",
+  "coherence": {
+    "agreement": "The restless wandering of thoughts is an illness of the mind, caused by a memory scattered in the fall; so in prayer we patiently call the mind back again and again without despondency.",
+    "roles": {
+      "core": "St Theophan names the condition: thoughts racing forwards, backwards and sideways are not reasoning but the scattering of the mind.",
+      "deepening": "St Gregory of Sinai explains its cause: the fall fragmented a memory once simple and recollected in God.",
+      "application": "St John Climacus gives the practice: wrestle with the thought, call it back whenever it wanders, and do not despond; unbroken recollection belongs to angels."
+    },
+    "no_distortion": "'Thoughts' are the mind's wandering images, not reasoning as such; Gregory's 'memory' is the soul's recollection of God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about the wandering mind and attention in prayer.",
+        "agreement": "They agree; Climacus' gentleness fits Gregory's account of a wounded memory.",
+        "progression": "Symptom, cause, remedy.",
+        "voices": "Russian, Byzantine and Sinai voices.",
+        "fit": "Three sayings of nearly equal length and sober tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about distraction and attention in prayer.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Symptom, then cause (fragmented memory), then remedy (call the mind back calmly).",
+        "voices": "Three different Fathers (theophan-recluse, gregory-sinai, john-climacus); 3 era buckets (byzantine-neptic, russian-athonite, sinai-palestine).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with fixes in our words. Theophan Letter 6 (scattering of thoughts), Gregory of Sinai 60 (memory fragmented by the fall) and Climacus 4.92 (call the mind back without despondency) agree. Fixed in place: (1) Theophan's passage is about the restless state of our thinking generally, not prayer as such; the opening now says 'describes the restless state of our thinking, which anyone who tries to pray soon discovers'; (2) 'Distraction is therefore not a personal failure to be ashamed of' was a psychological framing that also lifted responsibility; it now says distraction is a wound of our fallen nature and, as Gregory goes on to say (§61), is healed above all by constant remembrance of God made firm in prayer (our words; leak guard clean). Lk 10:41-42 and Ps 26:4 (27:4 KJV) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "purity-of-heart-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "A heart that is a sanctuary",
+  "theme": "purity-of-heart",
+  "day_theme": "pure-in-heart-see-god",
+  "sayings": [
+    {
+      "id": "gregorys-commandments-007",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-28-05",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-sarah-005",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Gregory of Sinai (died 1346), a monk of Sinai who taught stillness and prayer on Mount Athos and in the Balkans, wrote On Commandments and Doctrines, a set of short chapters in the fourth volume of the Philokalia. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here speak of the soul's inner senses. Amma Sarah, a desert mother of the fourth or fifth century who lived for many years as a solitary in Egypt, speaks in the Sayings of the Desert Fathers. Amma, mother, is the title the desert monks gave a spiritual elder among the women.",
+  "meditation": {
+    "meanings": {
+      "gregorys-commandments-007": "A heart free of distracting thoughts and moved by the Spirit is a true sanctuary already in this life; without it we may be a stone in God's temple but not ourselves a temple.",
+      "macarius-hom-28-05": "The soul has inner eyes deeper than the bodily eyes, which, enlightened by God, recognise the Lord as the true Friend and longed-for Bridegroom.",
+      "ward-sarah-005": "Rather than praying that all should approve of her, Amma Sarah prays that her heart may be pure towards all."
+    },
+    "paragraphs": [
+      "St Gregory of Sinai speaks of the heart as a sanctuary. Even before the life to come, a heart free of distracting thoughts and moved by the Spirit is a true sanctuary, where everything is done and said spiritually. Without this, he says, our other virtues may make us a stone fit for God's temple, but we will not ourselves be a temple or a celebrant of the Spirit. St Macarius describes what such a heart is able to see. There are eyes deeper than these eyes and a hearing deeper than this hearing. As the bodily eyes recognise the face of a friend, so the eyes of the faithful soul, enlightened by God's light, recognise the true Friend, the longed-for Bridegroom, the Lord. Amma Sarah brings this vision down into our dealings with others. If she prayed that everyone should approve of her conduct, she says, she would end up a penitent at every door; instead she prays that her heart may be pure towards all. Purity before God and purity towards our neighbour are one gift.",
+      "The Lord promised [[s1]]. The Fathers do not treat this as a reward reserved for heaven alone; St Gregory and St Macarius speak of a sanctuary and a sight already begun here. The Psalm gives the prayer by which we ask for it, the prayer Amma Sarah chose over the approval of others: [[s2]]. A clean heart is not achieved by our effort alone; it is created by God in those who ask."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 5:8",
+        "tr": "kjv",
+        "quote": "Blessed are the pure in heart: for they shall see God"
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 50:10",
+        "tr": "brenton",
+        "quote": "Create in me a clean heart, O God; and renew a right spirit in my inward parts"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whose approval are you most anxious to win, and can you pray today instead for a heart that is pure towards that person?",
+  "coherence": {
+    "agreement": "A true sanctuary is a heart free from distracting thoughts and moved by the Spirit; the soul has inner eyes that, enlightened by God, recognise the Lord as Friend and Bridegroom, and so we pray not for the approval of all but for a heart pure toward all.",
+    "roles": {
+      "core": "St Gregory of Sinai gives the core: a heart free from distractive thoughts and energized by the Spirit is a true sanctuary even before the life to come.",
+      "deepening": "St Macarius deepens it: there are eyes deeper within than these eyes, which, enlightened, recognise the true Friend and Bridegroom.",
+      "application": "Amma Sarah applies it: I will not pray that all approve of me, but that my heart may be pure towards all."
+    },
+    "no_distortion": "'Heart' is the inner person; 'pure' in Sarah is purity toward others, consonant with purity before God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern the pure heart.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "The heart as temple, its vision, its purity toward others.",
+        "voices": "Byzantine and desert voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Gregory's sanctuary-heart and Macarius' inner eyes are the pure heart seeing God; Sarah gives purity towards others.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "The heart as sanctuary, its inner sight of the Bridegroom, a concrete prayer for purity.",
+        "voices": "Gregory of Sinai, Pseudo-Macarius, Amma Sarah.",
+        "fit": "Lengths 72/74/40 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Gregory of Sinai (heart as sanctuary in this life), Macarius Hom. 28.5 (inner eyes recognise the Bridegroom) and Amma Sarah 5 agree; synergy correctly stated ('not achieved by our effort alone'). Mt 5:8 and Ps 50:10 (51:10 KJV) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

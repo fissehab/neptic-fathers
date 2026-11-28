@@ -1,0 +1,99 @@
+{
+  "id": "cassian-conf-24-02",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "abraham-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 24,
+    "paragraph": 2,
+    "abba": null,
+    "label": "Conference 24, ch. 2 (Abba Abraham)"
+  },
+  "excerpt": {
+    "text": "it is but little for a monk to have once made his renunciation, i.e., in the early days of his conversion to have disregarded the present world, unless he continues to renounce it daily. For to the very end of this life we must with the prophet say this: \"And I have not desired the day of man, Thou knowest.\"",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 657,
+      "printed_end": 657,
+      "pdf": 677,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Renunciation made once is not enough; it must be renewed every day until the end of life.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "repentance"
+  ],
+  "subthemes": [
+    "daily-renunciation"
+  ],
+  "day_themes": [
+    "renunciation",
+    "daily-new-beginning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Begins after 'For' (dropped); 'it' is impersonal, the subject stated at once.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Principle with its scriptural seal.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Applies to every Christian's daily recommitment.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Abraham's answer to the monks' longing to go home: renunciation must be daily.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Unless he continues to renounce it daily.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Consecutive sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,100 @@
+{
+  "id": "ward-macarius-great-032",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 32,
+    "paragraph": null,
+    "abba": "macarius-great",
+    "label": "Abba Macarius the Great 32"
+  },
+  "excerpt": {
+    "text": "They said of Abba Macarius the Great that he became, as it is written, a god upon earth, because, just as God protects the world, so Abba Macarius would cover the faults which he saw, as though he did not see them; and those which he heard, as though he did not hear them.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 134,
+      "printed_end": 134,
+      "pdf": 168,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Covering a brother's faults as God covers the world makes a man like God.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "not-judging",
+    "love-of-neighbour"
+  ],
+  "day_themes": [
+    "not-judging",
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names Macarius and gives the whole report.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Teaches covering others' faults.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The saying that defines Macarius in the tradition.",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'A god upon earth' is memorable.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Good saying, but marked feast_eligible while it is the narrator's words about Macarius ('They said of Abba Macarius...'), not the saint's own. Set feast_eligible false and it can be accepted. | Lead: metadata corrected per the Reviewer's note (scores all >=4); accepted.",
+    "code": null,
+    "lint_override": "Opens 'They said of Abba Macarius': the standard narrative formula of the Apophthegmata, naming its subject; not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,96 @@
+{
+  "id": "cassian-discrimination-p0107",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "moses-cassian",
+  "work": "cassian-discrimination",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Holy Fathers of Sketis and on Discrimination"
+  },
+  "excerpt": {
+    "text": "We should therefore make every effort to acquire for ourselves that gift of discrimination which is able to keep us from excess in either direction. For, as the fathers have said, all extremes are equally harmful. It is as dangerous to fast too much as it is to overfill the stomach; to stay awake too long as to sleep too much; and so on.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 107,
+      "printed_end": 108,
+      "pdf": 67,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Discernment keeps us on the royal road between excess and laxity, for both extremes harm the soul.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "asceticism"
+  ],
+  "subthemes": [
+    "royal-road"
+  ],
+  "day_themes": [
+    "discernment"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'therefore' is a light link; the counsel is self-explaining.",
+      "reviewer_why": "'therefore' is light; the gift is named in full"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Counsel and examples.",
+      "reviewer_why": "One complete counsel on the royal road"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical balance for any discipline.",
+      "reviewer_why": "Moderation in ascesis"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Discrimination is the subject of the whole text.",
+      "reviewer_why": "Central: discrimination as avoidance of extremes"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'All extremes are equally harmful.'",
+      "reviewer_why": "'All extremes are equally harmful' with concrete pairs, though it ends 'and so on'"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Moses's closing counsel.",
+      "reviewer_why": "Following anecdote of excessive fasting confirms it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept; the closing 'and so on' slightly weakens it.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

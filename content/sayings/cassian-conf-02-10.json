@@ -1,0 +1,100 @@
+{
+  "id": "cassian-conf-02-10",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "moses-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": 10,
+    "abba": null,
+    "label": "Conference 2, ch. 10 (Abba Moses)"
+  },
+  "excerpt": {
+    "text": "True discretion, said he, is only secured by true humility. And of this humility the first proof is given by reserving everything (not only what you do but also what you think), for the scrutiny of the elders, so as not to trust at all in your own judgment but to acquiesce in their decisions in all points, and to acknowledge what ought to be considered good or bad by their traditions.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 52,
+      "printed_end": 52,
+      "pdf": 72,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Discretion comes only through humility, whose first proof is to lay all one's deeds and thoughts before experienced elders rather than trust oneself.",
+  "senses": {
+    "obedience": "obedience-to-elder"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "discretion",
+    "openness-to-elders"
+  ],
+  "day_themes": [
+    "discernment",
+    "confession-of-thoughts",
+    "obedience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "The narrative tag 'said he' is the only trace of the setting; the teaching is complete.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Source of discretion and its first practice.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical path to discernment through humble openness.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The answer to the central question of the Conference on Discretion.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'True discretion is only secured by true humility.'",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Moses' opening answer, to sentence end.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. Moses' answer to Germanus' question on discretion; speaker correct.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,132 @@
+{
+  "id": "watchfulness-11",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The House of the Heart",
+  "theme": "watchfulness",
+  "day_theme": "the-heart",
+  "sayings": [
+    {
+      "id": "macarius-hom-15-32",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-18-16",
+      "role": "deepening"
+    },
+    {
+      "id": "theophan-sl-04-01",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "The Fifty Spiritual Homilies, handed down under the name of St Macarius the Egyptian and dating from around 400, speak often of the heart as the place where grace and sin meet. Abba Piamun, an elder of the Egyptian desert, speaks in the eighteenth of St John Cassian's Conferences, here on patience, teaching that peace is not found in outward circumstances. St Theophan the Recluse, a nineteenth-century Russian bishop, writes to a young woman who cannot avoid the social life around her, advising her how to remain inwardly free within it.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-15-32": "The heart is an unfathomable house with many rooms, in which both righteousness and unrighteousness, death and life, are at work.",
+      "cassian-conf-18-16": "No enemy is closer to us than our own heart, and if it is guarded, no foe of our own household can harm us and the kingdom of God rests in peace of heart.",
+      "theophan-sl-04-01": "Among others, we may let what is seen and heard pass by and behave simply and sincerely, while guarding the heart from attachments."
+    },
+    "paragraphs": [
+      "St Macarius opens the heart to us as a great house of unfathomable depth, with reception-rooms and bedchambers, doors, porches and passages. In it is the workshop of righteousness or of unrighteousness; in it are death and life. Nothing decisive happens outside it. Abba Piamun draws the consequence. Since everything is decided within, no one is more my enemy than my own heart, the member of my household closest to me. In the same chapter he recalls St Paphnutius, who stood unmoved under a false accusation because his hope was fixed within, and the envious brother who accused him, whom neither solitude nor holy company could protect. If the heart is guarded, outward enemies cannot truly harm us, and the kingdom of God is kept in peace. St Theophan turns this into counsel for one who must live among many people. Let what you see pass by your eyes and what you hear pass by your ears; behave simply and sincerely like everyone else; but guard the heart from sympathies and attractions.",
+      "The prophet Jeremiah speaks of the same depth that St Macarius describes: [[s1]]. Only God knows the heart fully, which is why it must be watched with care and offered to Him. Abba Piamun himself recalls the Lord's word about where the kingdom is found: [[s2]]. If the kingdom is within, then so is the battle, and the peace we look for in better surroundings is first sought in the guarded heart. This is the practical question of the day, wherever we find ourselves."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jer 17:9",
+        "tr": "brenton",
+        "quote": "The heart is deep beyond all things, and it is the man, and who can know him?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Luke 17:21",
+        "tr": "kjv",
+        "quote": "behold, the kingdom of God is within you",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In the company and circumstances I cannot avoid today, how can I let things pass by while guarding my heart?",
+  "coherence": {
+    "agreement": "The heart is an unfathomable house where righteousness and unrighteousness both work; our own heart is our nearest enemy, so amid the world we let impressions pass and guard the heart from attachment.",
+    "roles": {
+      "core": "St Macarius gives the core: the heart has an unfathomable depth, with rooms and passages, where both death and life are at work.",
+      "deepening": "Abba Piamun deepens it: no one is more my enemy than my own heart; if it is guarded, no outside foe can harm us.",
+      "application": "St Theophan applies it: let what you see and hear pass by; outwardly be like everyone, but guard your heart from attractions."
+    },
+    "no_distortion": "'Heart' is the inner person in all three; Piamun's 'enemy' is the unguarded heart, not hatred of self.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about guarding the heart.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Nature of the heart, its danger, practice.",
+        "voices": "Desert and Russian voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: the heart as the place of the battle.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Depth of the heart, it is our closest foe, guard it amid company.",
+        "voices": "Pseudo-Macarius, Cassian's Piamun, Theophan.",
+        "fit": "Cassian opens in lower case; lengths fine."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in our words. Fixed: the context note said Theophan's correspondent cannot avoid 'the social life of her family'; Letter 4 speaks only of worldly social life she cannot wholly shun, so it now reads 'the social life around her'. Macarius Hom. 15.32, Piamun (Conf. 18.16, with Paphnutius from 18.15) and Theophan Letter 4 verified. Jer 17:9 LXX and Luke 17:21 verified (Piamun himself cites Luke 17:21).",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

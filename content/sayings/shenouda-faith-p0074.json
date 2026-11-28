@@ -1,0 +1,97 @@
+{
+  "id": "shenouda-faith-p0074",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_faith",
+  "translation": "shenouda-faith-coepa-1997",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Chapter 5: The Relationship of Faith with Purity of the Heart"
+  },
+  "excerpt": {
+    "text": "If you believe that God is holy, you will be apprehensive to show your uncleanliness in front of this unlimited holiness. Every time you say 'holy, holy, holy' in your prayers you will feel disgrace in your heart due to your past, and you will not venture to commit any sin in the future.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 74,
+      "printed_end": 75,
+      "pdf": 74,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Real faith in God's holiness makes us ashamed of our impurity, so that each 'holy, holy, holy' in prayer recalls our past and holds us back from sin.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "pure-in-heart",
+    "remembrance-of-god",
+    "tears-and-mourning"
+  ],
+  "day_themes": [
+    "pure-in-heart",
+    "fear-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Conditional names its subject.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Belief, feeling and resolve in one unit.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Purity of heart born of God's holiness.",
+      "reviewer_why": "Links worship with purity"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Chapter 5's thesis that faith purifies.",
+      "reviewer_why": "Faith and purity chapter"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Ties the Trisagion said in prayer to compunction.",
+      "reviewer_why": "'Holy, holy, holy' hook is memorable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends before the Isaiah example.",
+      "reviewer_why": "Context (Isaiah 6) confirms"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Own words; only 'holy, holy, holy' (3 words, ~6%) is liturgical quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

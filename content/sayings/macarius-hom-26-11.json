@@ -1,0 +1,97 @@
+{
+  "id": "macarius-hom-26-11",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 11,
+    "abba": null,
+    "label": "Homily 26, §11"
+  },
+  "excerpt": {
+    "text": "This is the mark of Christianity—however much a man toils, and however many righteousnesses he performs, to feel that he has done nothing, and in fasting to say, \" This is not fasting,\" and in praying, \" This is not prayer,\" and in perseverance at prayer, \" I have shown no perseverance; I am only just beginning to practise and to take pains \"; and even if he is righteous before God, he should say, \" I am not righteous, not I; I do not take pains, but only make a beginning every day.\"",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 190,
+      "printed_end": 190,
+      "pdf": 246,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "The Christian, however much he does, feels he has done nothing and makes a fresh beginning every day.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "fresh-beginning"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "humility-before-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'This' points forward to the definition that follows.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The full description of the 'mark'.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Daily counsel against complacency.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A celebrated Macarian definition of Christian humility.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'This is not fasting ... This is not prayer'; 'only make a beginning every day'.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentence; source spacing inside quotation marks kept.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. OCR: page image (PDF 246) reads \"the mark of Christianity—however much\"; the dash is lost in the record and should be restored.",
+    "code": null,
+    "lint_override": "'This' is cataphoric, pointing to the definition that immediately follows ('This is the mark of Christianity ... to feel that he has done nothing').",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

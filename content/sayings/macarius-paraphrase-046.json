@@ -1,0 +1,99 @@
+{
+  "id": "macarius-paraphrase-046",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 46,
+    "paragraph": null,
+    "abba": null,
+    "label": "Attributed to St Makarios of Egypt, Paraphrase of the Homilies by St Symeon Metaphrastis, 46"
+  },
+  "excerpt": {
+    "text": "The soul must watch and anticipate carefully so that it is not even for the twinkling of an eye taken captive by the devil's power. Even if only one part of an animal is caught in a trap, the whole animal is held fast and falls into the hands of the hunters; and the same thing is liable to happen to the soul at the hands of its enemies.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 304,
+      "printed_end": 305,
+      "pdf": 837,
+      "scheme": "printed"
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "The soul must watch at every moment, for as an animal caught by one limb is wholly taken, so is the soul.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "guarding-the-heart"
+  ],
+  "day_themes": [
+    "watchfulness",
+    "nepsis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opens with its own subject; no pronoun or reference pointing outside the excerpt.",
+      "reviewer_why": "Whole text 46 minus the psalm citation."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole teaching, stated with its ground or image, ending at a natural close.",
+      "reviewer_why": "Complete counsel with image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Edifies on watchfulness, spiritual warfare: a teaching to take into the day.",
+      "reviewer_why": "Calls for constant watchfulness."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Watchfulness against the enemy runs through the work.",
+      "reviewer_why": "Watchfulness against the devil is central."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The animal caught by one foot in the trap.",
+      "reviewer_why": "Animal caught by one limb."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a text or paragraph boundary; the meaning is the same as in context.",
+      "reviewer_why": "Ps 57:6 that follows only confirms."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

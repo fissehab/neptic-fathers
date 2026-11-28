@@ -1,0 +1,98 @@
+{
+  "id": "theodoros-century-097",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 97,
+    "paragraph": null,
+    "abba": null,
+    "label": "A Century of Spiritual Texts, 97"
+  },
+  "excerpt": {
+    "text": "Our first struggle is this: to reduce the passions and to conquer them entirely. Our second task is to acquire the virtues, and not allow our soul to be empty and idle. The third stage of the spiritual journey is watchfully to preserve the fruits of our virtues and our labors. For we have been commanded not only to work diligently, but also to preserve vigilantly (cf. Gen. 2:15).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 35,
+      "printed_end": 35,
+      "pdf": 267,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The spiritual life has three stages: overcoming the passions, gaining the virtues, and guarding their fruits.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "three-stages"
+  ],
+  "day_themes": [
+    "nepsis",
+    "courage-and-perseverance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Three stages complete.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A clear map.",
+      "reviewer_why": "Stages of the spiritual life"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Summarises the Century's teaching.",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Work diligently, preserve vigilantly.",
+      "reviewer_why": "Three stages"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

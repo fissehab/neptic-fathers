@@ -1,0 +1,101 @@
+{
+  "id": "cassian-conf-09-35",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "isaac-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 35,
+    "abba": null,
+    "label": "Conference 9, ch. 35 (Abba Isaac)"
+  },
+  "excerpt": {
+    "text": "We pray within our chamber, when removing our hearts inwardly from the din of all thoughts and anxieties, we disclose our prayers in secret and in closest intercourse to the Lord. We pray with closed doors when with closed lips and complete silence we pray to the searcher not of words but of hearts. We pray in secret when from the heart and fervent mind we disclose our petitions to God alone, so that no hostile powers are even able to discover the character of our petition.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 315,
+      "printed_end": 315,
+      "pdf": 335,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Praying in the inner chamber means withdrawing the heart from thoughts and cares and speaking to God in silence and secret.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "stillness"
+  ],
+  "subthemes": [
+    "inner-chamber",
+    "silent-prayer"
+  ],
+  "day_themes": [
+    "attention-in-prayer",
+    "silence",
+    "solitude"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Each clause defines its own terms.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Threefold interpretation of the Gospel precept, complete.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Clear practice of inward, silent prayer.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Isaac's closing counsel on prayer in Conf 9.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Chamber, closed doors, secret: a memorable triad.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Quoted in sequence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

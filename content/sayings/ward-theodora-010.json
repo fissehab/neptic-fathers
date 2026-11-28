@@ -1,0 +1,94 @@
+{
+  "id": "ward-theodora-010",
+  "status": "published",
+  "use": "main",
+  "saint": "theodora",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": null,
+    "abba": "theodora",
+    "label": "Amma Theodora 10"
+  },
+  "excerpt": {
+    "text": "Another of the old men questioned Amma Theodora saying, 'At the resurrection of the dead, how shall we rise?' She said, 'As pledge, example, and as prototype we have him who died for us and is risen, Christ our God.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 84,
+      "printed_end": 84,
+      "pdf": 118,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The risen Christ is the pledge, example and prototype of our resurrection.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "resurrection-joy"
+  ],
+  "day_themes": [
+    "resurrection-joy"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Question and answer.",
+      "reviewer_why": "'Another of the old men' is a slight back-reference."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "A paschal confession of faith.",
+      "reviewer_why": "Doctrinal rather than practical."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Brief, but her clearest word on the resurrection.",
+      "reviewer_why": "Short addition from Guy's text."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Triple formula.",
+      "reviewer_why": "Pledge/example/prototype triad."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

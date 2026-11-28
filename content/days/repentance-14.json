@@ -1,0 +1,132 @@
+{
+  "id": "repentance-14",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Hating the Sin, Confessing It",
+  "theme": "repentance",
+  "day_theme": "hatred-of-sin",
+  "sayings": [
+    {
+      "id": "isaac-hom-032-06",
+      "role": "core"
+    },
+    {
+      "id": "ward-elias-003",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0179",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh and then lived as a solitary, wrote his Ascetical Homilies in Syriac; this passage comes from a homily on the causes of the passions. Abba Elias, called the minister, was a monk of the Egyptian desert whose few sayings are kept in the alphabetical collection of the Sayings of the Desert Fathers. Fr Matthew the Poor (1919-2006) was a Coptic monk and spiritual father at the Monastery of St Macarius in Egypt; his counsel comes from a chapter of Orthodox Prayer Life on struggle and constraint.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-032-06": "No one leaves the habit of sin without first coming to hate it, and no one receives forgiveness without confessing it.",
+      "ward-elias-003": "Where there is penitence, sin has no power left to do anything.",
+      "matthew-prayer-p0179": "However often we fail, we must never give up the struggle to keep God's commandments, for Christ holds the crown and asks of us our effort, not our success."
+    },
+    "paragraphs": [
+      "St Isaac joins two things that belong together. A man cannot forsake the habit of sin until he has begun to hate his sins, and he cannot receive forgiveness until he has confessed them. The hatred he means is turned against sin, not against oneself or anyone else; it is the beginning of seeing sin as it is. Abba Elias deepens this with a short question: what can sin do where there is penitence? Sin may have held a man for years, yet once he repents it has nothing left to work with. Fr Matthew then speaks to the one who has begun and keeps falling. In keeping God's commandments, he says, never give up the struggle, whatever the failures or temptations, for behind the defeated soul stands Christ holding the crown. We answer for our effort, not for our success. His words do not make light of the falls; they forbid despair over them. The hatred of sin that St Isaac describes is therefore not a single act but a struggle that continues through many falls.",
+      "David shows the whole path in one verse of the Psalms: [[s1]]. Acknowledging the sin and refusing to hide it are the hatred and confession of which St Isaac speaks, and the forgiveness follows at once. To confess against himself is to take God's side against his own sin. The Apostle John gives the same promise to every Christian: [[s2]]. Confession here is not a report of failure to a judge, but the turning of a wounded person to the One who heals. So the question for today is not whether we have fallen, but whether we will name our sins honestly before God and take up the struggle again."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 31:5",
+        "tr": "brenton",
+        "quote": "I acknowledged my sin, and hid not mine iniquity: I said, I will confess mine iniquity to the Lord against myself; and thou forgavest the ungodliness of my heart",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 John 1:9",
+        "tr": "kjv",
+        "quote": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which sin do I keep returning to, and will I name it honestly before God today and begin the struggle again?",
+  "coherence": {
+    "agreement": "He who hates his sins ceases to sin and he who confesses them is forgiven; where there is penitence sin is powerless, so we never give up the struggle, however often we fail.",
+    "roles": {
+      "core": "St Isaac gives the core: no one forsakes sin without first hating it, and no one is forgiven without confessing.",
+      "deepening": "Abba Elias deepens it: what can sin do where there is penitence?",
+      "application": "Fr Matthew applies it: never give up your struggle however you fail; Christ holds the crown, and you answer for your effort, not your success."
+    },
+    "no_distortion": "'Hatred' is hatred of one's sins, not of oneself or others.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about repentance overcoming sin.",
+        "agreement": "Consistent; Elias' second clause on pride is consonant.",
+        "progression": "Principle, its power, perseverance; the last step is encouragement rather than method.",
+        "voices": "Syriac, desert and modern Coptic voices.",
+        "fit": "Elias is very short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Hatred of sin and penitence; Matthew's perseverance applies it. Elias' second clause (pride and love) drifts.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Principle, power of penitence, never give up (encouragement more than method).",
+        "voices": "Isaac, Abba Elias, Matthew the Poor.",
+        "fit": "Elias is very short."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Isaac (Hom. 32, 'On the Passions'), Elias 3 and Matthew the Poor (Struggle and Constraint, counsel 6) read in context; meanings faithful. 'Hatred' is rightly limited to hatred of sin. Ps 31:5 LXX (32:5 KJV) and 1 John 1:9 verified in full and apt. The non-juridical gloss on confession is in line with DESIGN 3.6.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

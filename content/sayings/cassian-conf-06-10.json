@@ -1,0 +1,99 @@
+{
+  "id": "cassian-conf-06-10",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "theodore-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": 10,
+    "abba": null,
+    "label": "Conference 6, ch. 10 (Abba Theodore)"
+  },
+  "excerpt": {
+    "text": "We shall then be ambidextrous, when neither abundance nor want affects us, and when the former does not entice us to the luxury of a dangerous carelessness, while the latter does not draw us to despair, and complaining; but when, giving thanks to God in either case alike, we gain one and the same advantage out of good and bad fortune.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 184,
+      "printed_end": 184,
+      "pdf": 204,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "The perfect make both prosperity and adversity serve them, giving thanks in each and being neither slackened by one nor crushed by the other.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "love"
+  ],
+  "subthemes": [
+    "prosperity-and-adversity",
+    "equanimity"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "use-of-temptations",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Ambidextrous' is explained within the sentence by what follows.",
+      "reviewer_why": "\"ambidextrous\" was introduced earlier, but the excerpt defines it itself"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Defines the state and how it is reached.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Practical: give thanks in every fortune.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The 'ambidextrous' man is Theodore's celebrated image.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Using both hands as right hands.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One whole sentence.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

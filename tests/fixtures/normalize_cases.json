@@ -1,0 +1,85 @@
+{
+ "_note": "Shared by tests/py/test_normalize.py and the JS mirror (app/js/core/normalize.js). Synthetic strings only. Dashes (em, en, '--', a hyphen with space on a side) are removable joints: dropped with their surrounding spaces.",
+ "cases": [
+  [
+   "curly “double” and ‘single’",
+   "curly \"double\" and 'single'"
+  ],
+  [
+   "self-control",
+   "selfcontrol"
+  ],
+  [
+   "line-end hyph-\nenation joins",
+   "lineend hyphenation joins"
+  ],
+  [
+   "soft­hy­\nphen",
+   "softhyphen"
+  ],
+  [
+   "zero​width",
+   "zerowidth"
+  ],
+  [
+   "non breaking   spaces\n\nand  lines",
+   "non breaking spaces and lines"
+  ],
+  [
+   "mason spacing ? yes ; no : so !",
+   "mason spacing? yes; no: so!"
+  ],
+  [
+   "ﬁre and ﬂame",
+   "fire and flame"
+  ],
+  [
+   "Case and, punctuation.",
+   "Case and, punctuation."
+  ],
+  [
+   "ranges 345-399 stay",
+   "ranges 345-399 stay"
+  ],
+  [
+   "  trimmed  ",
+   "trimmed"
+  ],
+  [
+   "em—dash and en–dash",
+   "emdash and endash"
+  ],
+  [
+   "spaced -dash and spaced - dash",
+   "spaceddash and spaceddash"
+  ],
+  [
+   "double -- dash",
+   "doubledash"
+  ],
+  [
+   "contrite—I mean",
+   "contriteI mean"
+  ],
+  [
+   "contriteI mean",
+   "contriteI mean"
+  ],
+  [
+   "parts,—or",
+   "parts,or"
+  ],
+  [
+   "parts, — or",
+   "parts,or"
+  ],
+  [
+   "children – and",
+   "childrenand"
+  ],
+  [
+   "self-denial stays",
+   "selfdenial stays"
+  ]
+ ]
+}

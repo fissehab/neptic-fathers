@@ -1,0 +1,133 @@
+{
+  "id": "love-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Hating the Sickness, Not the Sick",
+  "theme": "love",
+  "day_theme": "love-of-enemies",
+  "sayings": [
+    {
+      "id": "isaac-hom-051-28",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0162",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-syncletica-013",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the fifty-first of his Ascetical Homilies on discernment and love for sinners. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, is quoted by his disciple St Sophrony, who records the staretz naming love for enemies as the sure sign of true communion with God. Amma Syncletica, a fourth-century ascetic of Alexandria and one of the desert mothers, speaks in the Sayings of the Desert Fathers about anger: it must not outlast the day, and it must never turn against the person who has grieved us.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-051-28": "We must never hate the sinner, since we are all laden with guilt, but hate his sins and weep and pray for him, imitating Christ who interceded for sinners.",
+      "silouan-p0162": "The Lord is meek and humble and loves His creature, so wherever His Spirit is, there is humble love for enemies and prayer for the whole world.",
+      "ward-syncletica-013": "We should not hate the one who has grieved us, for the wrong comes from the devil; we hate the sickness but not the sick person."
+    },
+    "paragraphs": [
+      "St Isaac forbids the one hatred that can disguise itself as zeal: do not hate the sinner. We are all laden with guilt, and if for God's sake you must oppose someone, weep over him, hate his sins and pray for him, so imitating Christ, who was not angry with sinners but interceded for them. St Silouan shows that such love is not a human achievement but a sign of the Holy Spirit. The Lord is meek and humble and loves what He has made; where His Spirit is, there is humble love for enemies and prayer for the whole world. Amma Syncletica, speaking from long experience of the ascetic struggle, makes this simple enough to carry through any quarrel. The person who grieved you is not the real source of the wrong; the devil is. So hate the sickness, never the sick person.",
+      "St Isaac's words point to the Gospel itself, where the Lord, approaching the city that would reject Him, did not condemn it in anger: [[s1]]. And on the cross, as the soldiers did their work, He prayed for them: [[s2]]. This is the intercession St Isaac asks us to imitate, and the humble love that St Silouan recognised as the mark of the Spirit. Such love does not call evil good or pretend that no wrong was done; it sees in the one who does wrong a person wounded by the same enemy who wounds us. Then the anger we feel can be turned against sin itself, and towards the sinner there remains only pity, tears and prayer, which is how the saints have always looked upon those who wronged them."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 19:41",
+        "tr": "kjv",
+        "quote": "And when he was come near, he beheld the city, and wept over it",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 23:34",
+        "tr": "kjv",
+        "quote": "Father, forgive them; for they know not what they do",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whose faults am I tempted to hate today, and can I turn that feeling into a prayer for him?",
+  "coherence": {
+    "agreement": "Hate the sin but never the sinner, weeping and praying for him as Christ interceded for sinners; where the Spirit of the Lord is, there is humble love for enemies, and we hate the sickness, not the sick.",
+    "roles": {
+      "core": "St Isaac gives the core: do not hate the sinner; hate his sins and pray for him, imitating Christ who interceded for sinners.",
+      "deepening": "St Silouan deepens it: the Lord is meek and humble, and where His Spirit is there is humble love for enemies and prayer for the whole world.",
+      "application": "Amma Syncletica applies it: why hate the man who grieved you? Hate the sickness, not the sick person."
+    },
+    "no_distortion": "'Hatred' in Isaac and Syncletica is hatred of a neighbour (hatred-of-neighbour), which both forbid; 'judging' in Isaac is condemning.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about loving those who sin against us.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, its source in the Spirit, a short rule.",
+        "voices": "Syriac, modern Athonite and desert voices.",
+        "fit": "Short sayings of similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about hating sin, not the sinner.",
+        "agreement": "Consistent; 'hatred' is of a neighbour (forbidden) throughout.",
+        "progression": "Principle, then its source in the Spirit, then Syncletica's rule.",
+        "voices": "Three different Fathers (isaac-syrian, silouan, syncletica); 3 era buckets (egyptian-desert, modern, syriac).",
+        "fit": "Silouan and Syncletica are brief."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Isaac Hom. 51 (hate the sin, not the sinner; Christ interceded), Silouan's words as recorded by St Sophrony (credited as Sophrony quoting the staretz; the context note says so and matches Sophrony's frame: love for enemies as the criterion of true communion with God) and Syncletica 13 agree. Lk 19:41 is the very instance Isaac cites next ('He wept over Jerusalem'); Lk 23:34 apt. Syncletica's date and place given conventionally.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

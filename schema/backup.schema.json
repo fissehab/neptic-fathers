@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fissehab.github.io/neptic-fathers/schema/backup.schema.json",
+  "title": "The Neptic Fathers backup",
+  "description": "A reader's private data exported from the app: journal, favorites, path positions and, optionally, history. Snapshots name an item; they never hold saying text.",
+  "type": "object",
+  "required": ["format", "version", "exported_at", "journal", "favorites", "paths"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": "neptic-fathers-backup" },
+    "version": { "const": 1 },
+    "app_version": { "type": ["string", "null"], "maxLength": 64 },
+    "exported_at": { "type": "string", "format": "date-time" },
+    "journal": { "type": "array", "items": { "$ref": "#/$defs/journalEntry" } },
+    "favorites": { "type": "array", "items": { "$ref": "#/$defs/favorite" } },
+    "paths": { "type": "array", "items": { "$ref": "#/$defs/pathPosition" } },
+    "history": { "type": "array", "items": { "$ref": "#/$defs/historyRow" } }
+  },
+  "$defs": {
+    "recordId": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 40 },
+    "uuid": { "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" },
+    "localDate": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "label": { "type": "string", "maxLength": 200 },
+    "snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "title": { "$ref": "#/$defs/label" },
+        "theme": { "$ref": "#/$defs/label" },
+        "saint": { "$ref": "#/$defs/label" },
+        "reference": { "$ref": "#/$defs/label" },
+        "saints": { "type": "array", "maxItems": 3, "items": { "$ref": "#/$defs/label" } }
+      }
+    },
+    "journalEntry": {
+      "type": "object",
+      "required": ["id", "day_id", "local_date", "text", "created", "updated"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/uuid" },
+        "day_id": { "$ref": "#/$defs/recordId" },
+        "local_date": { "$ref": "#/$defs/localDate" },
+        "text": { "type": "string", "maxLength": 100000 },
+        "created": { "$ref": "#/$defs/timestamp" },
+        "updated": { "$ref": "#/$defs/timestamp" },
+        "from_backup": { "type": "boolean" },
+        "snapshot": { "$ref": "#/$defs/snapshot" }
+      }
+    },
+    "favorite": {
+      "type": "object",
+      "required": ["kind", "id", "saved_at"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "enum": ["day", "saying"] },
+        "id": { "$ref": "#/$defs/recordId" },
+        "saved_at": { "$ref": "#/$defs/timestamp" },
+        "snapshot": { "$ref": "#/$defs/snapshot" }
+      }
+    },
+    "pathPosition": {
+      "type": "object",
+      "required": ["path_id", "position", "updated"],
+      "additionalProperties": false,
+      "properties": {
+        "path_id": { "$ref": "#/$defs/recordId" },
+        "position": { "type": "integer", "minimum": 0 },
+        "updated": { "$ref": "#/$defs/timestamp" }
+      }
+    },
+    "historyRow": {
+      "type": "object",
+      "required": ["date", "day_id"],
+      "additionalProperties": false,
+      "properties": {
+        "date": { "$ref": "#/$defs/localDate" },
+        "day_id": { "$ref": "#/$defs/recordId" },
+        "ts": { "$ref": "#/$defs/timestamp" },
+        "snapshot": { "$ref": "#/$defs/snapshot" }
+      }
+    }
+  }
+}

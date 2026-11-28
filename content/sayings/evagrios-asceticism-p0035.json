@@ -1,0 +1,98 @@
+{
+  "id": "evagrios-asceticism-p0035",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-asceticism",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Outline Teaching on Asceticism and Stillness in the Solitary Life"
+  },
+  "excerpt": {
+    "text": "If a jar of wine is left in the same place for a long time, the wine in it becomes clear, settled and fragrant. But if it is moved about, the wine becomes turbid and dull, tainted throughout by the lees. So you, too, should stay in the same place and you will find how greatly this benefits you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 35,
+      "printed_end": 35,
+      "pdf": 16,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Staying in one place lets the soul settle and clear, as wine clears when left still.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "stillness",
+    "asceticism"
+  ],
+  "subthemes": [
+    "stability",
+    "staying-in-the-cell"
+  ],
+  "day_themes": [
+    "keeping-the-cell",
+    "hesychia"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The image carries its own explanation.",
+      "reviewer_why": "'So you, too' addresses the reader directly; clear"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and application together.",
+      "reviewer_why": "Image plus counsel"
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Counsel on stability that a lay reader can apply to restlessness.",
+      "reviewer_why": "Stability"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stability in stillness is the theme of the whole Outline.",
+      "reviewer_why": "Core of the Outline Teaching (stay in your cell)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The settling wine is a memorable image.",
+      "reviewer_why": "Wine settling in a still jar"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The surrounding text urges exactly this: stay in the cell.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept; no Origenist content.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

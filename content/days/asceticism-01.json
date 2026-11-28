@@ -1,0 +1,153 @@
+{
+  "id": "asceticism-01",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Royal Road of Discernment",
+  "theme": "asceticism",
+  "day_theme": "discernment",
+  "sayings": [
+    {
+      "id": "cassian-discrimination-p0107",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-16-09",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-04-42",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Moses of Scetis, a fourth-century Egyptian elder, speaks through St John Cassian, who recorded the teaching of the desert Fathers for the monks of Gaul; this passage is from Cassian's discourse on discrimination preserved in the first volume of the Philokalia. The Spiritual Homilies attributed to St Macarius of Egypt, a classic of early Eastern monastic teaching, speak of the sobriety that guards even our good qualities. St John Climacus, abbot of Sinai in the seventh century, gives his counsel in Step 4 of The Ladder of Divine Ascent, on obedience. Discrimination here means discernment.",
+  "meditation": {
+    "meanings": {
+      "cassian-discrimination-p0107": "The gift of discernment keeps us from excess in either direction, since every extreme, in fasting or in eating, in vigil or in sleep, does harm.",
+      "macarius-hom-16-09": "Without sobriety even our good qualities mislead us, so a person must be balanced in every direction and trust in the Lord rather than in himself.",
+      "climacus-ladder-04-42": "To admire and emulate the labours of the saints is good and saving, but to try to imitate their whole life at once is unreasonable."
+    },
+    "paragraphs": [
+      "Abba Moses names the gift the Fathers prized above every labour: discrimination, the discernment that keeps the soul from excess in either direction. He sets fasting beside overeating and long vigils beside much sleep, for each extreme harms in its own way. St Macarius goes deeper. It is not only our faults that need watching but our good things: kindness left unguarded draws a person aside, and wisdom deceives the wise. So he asks for sobriety in all things, a soul tempered in every direction, kindness with severity and word with deed, and above all a trust placed in the Lord rather than in ourselves. St John Climacus brings this to the reader's own path. To admire the labours of the saints is good, and to emulate them is saving, but to try to copy a whole holy life at a stroke is beyond our measure, and so is itself a lack of discernment.",
+      "In the same discourse Abba Moses recalls St Antony teaching that discernment leads a man along the royal road, turning aside neither to immoderate severity nor to laxity [[f1]]. The image is already found in the Law given through Moses: [[s1]]. Excess on the right and carelessness on the left both leave the way that leads to God. The Apostle gives the measure for following the saints when he bids us remember those who have spoken the word of God to us, [[s2]]. We follow their faith and keep their end in view, and we walk their path step by step, as our strength and calling allow. The question for today asks where this measured way touches our own life."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Deut 5:32",
+        "tr": "brenton",
+        "quote": "ye shall not turn aside to the right hand or to the left",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Heb 13:7",
+        "tr": "kjv",
+        "quote": "whose faith follow, considering the end of their conversation",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": [
+      {
+        "id": "f1",
+        "mode": "paraphrase",
+        "saint": "john-cassian",
+        "work": "cassian-discrimination",
+        "ref": {
+          "kind": "text",
+          "volume": 1,
+          "part": null,
+          "number": null,
+          "paragraph": null,
+          "abba": null,
+          "label": "On the Holy Fathers of Sketis and on Discrimination"
+        },
+        "page": {
+          "pdf": 61,
+          "printed": 99
+        },
+        "anchor_sha": "2d7df6c9f40d0919461b8a1fd386ea31fa8ea8fbf5931d474a048497ad26d100"
+      }
+    ]
+  },
+  "question": "Where am I tempted today toward either excess or laxity, and what would the measured, royal way look like?",
+  "coherence": {
+    "agreement": "Discrimination keeps us from excess in either direction, since all extremes are harmful; even good qualities mislead without sobriety, so we admire and emulate the saints without trying to copy their whole life at once.",
+    "roles": {
+      "core": "Abba Moses in Cassian gives the core: acquire discrimination, for all extremes are equally harmful, too much fasting as too much eating.",
+      "deepening": "St Macarius deepens it: without sobriety the kind are misled by kindness and the wise by wisdom; a man must be well tempered in all directions.",
+      "application": "St John Climacus applies it: to admire the labours of the saints is good, to emulate them saving, but to imitate their whole life suddenly is unreasonable."
+    },
+    "no_distortion": "'Sobriety' in Macarius is watchful balance, not mere moderation.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern discernment and measure.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Principle, hidden danger, practical counsel.",
+        "voices": "Desert and Sinai voices: two buckets.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about discretion and measure in ascesis, not just the word 'discretion'.",
+        "agreement": "Moses's royal road, Macarius's balance of virtues and Climacus's warning against copying the saints' whole life agree.",
+        "progression": "Principle, the hidden danger in good qualities, then a counsel; the last step is a narrower case.",
+        "voices": "Three different Fathers (moses-cassian, macarius-homilies, john-climacus); 2 era buckets (egyptian-desert, sinai-palestine).",
+        "fit": "Similar length; the Cassian-Philokalia saying ends 'and so on'."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Cassian/Abba Moses (Philokalia I, PDF 67, 'all extremes are equally harmful'), Macarius Hom. 16.9 (Mason) and Ladder 4.42 read in context. Paraphrase anchor f1 verified: anchor_sha matches Philokalia PDF 61, printed [V1] 99: Antony (recalled by Abba Moses) says discrimination [quotation omitted; see the cited page]; the paraphrase ([quotation omitted; see the cited page]) is faithful and the locator is correct. Deut 5:32 (Brenton) and Heb 13:7 (KJV) verified. Fixed in place: Macarius says the kind [quotation omitted; see the cited page] and the wise 'deceived by their wisdom'; our [quotation omitted; see the cited page] added a claim, now [quotation omitted; see the cited page].",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

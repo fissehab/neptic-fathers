@@ -1,0 +1,132 @@
+{
+  "id": "stillness-01",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "What the Cell Teaches",
+  "theme": "stillness",
+  "day_theme": "keeping-the-cell",
+  "sayings": [
+    {
+      "id": "ward-moses-006",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-24-05",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-13-12",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Moses the Black, once a robber and later a monk and priest of Scetis in Egypt, died around 407; his word comes from the Sayings of the Desert Fathers. Abba Abraham speaks in the last of St John Cassian's Conferences, answering Cassian and his friend Germanus when they were tempted to leave the desert and return home. St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent; Step 13 treats despondency, the listlessness the Fathers call accidie.",
+  "meditation": {
+    "meanings": {
+      "ward-moses-006": "Perseverance in one's cell before God is itself the teacher of the whole spiritual life.",
+      "cassian-conf-24-05": "Going out of the cell to relieve accidie seems a remedy but makes the sickness worse, as cold water inflames a fever after brief relief.",
+      "climacus-ladder-13-12": "The battle with despondency is the place where spiritual strength is revealed and the most crowns are won."
+    },
+    "paragraphs": [
+      "A brother asks Abba Moses for a word, and the old man sends him back to the very place he has just left: sit in your cell, and it will teach you everything. The cell is not a lesson to be explained but a school to be endured. Abba Abraham shows why this is hard. When accidie presses on the heart, going out seems a cure, yet it is like cold water given to a fever: a moment of relief, then a fiercer burning. The restlessness is not healed by obeying it. St John Climacus then turns the struggle around. The hour of despondency is not a sign of failure but the very time when spiritual heroes come to light, for no battle gains a monk so many crowns. What Abba Moses commands, and Abba Abraham defends, St John crowns with hope.",
+      "The prophet Jeremiah, mourning over Jerusalem, speaks of the man who has learned to bear the yoke: [[s1]]. Sitting alone and silent is not idleness but patient waiting for the salvation of the Lord, which the same passage praises. Our Lord gives the same counsel to His disciples when He warns them of coming trials: [[s2]]. Every Christian has a cell of some kind, the place and duty God has given, and the temptation to escape it in the hour of weariness is common to all. The work of today is to remain there a little longer than restlessness would like."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lam 3:28",
+        "tr": "brenton",
+        "quote": "He will sit alone, and be silent, because he has borne it upon him",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Luke 21:19",
+        "tr": "kjv",
+        "quote": "In your patience possess ye your souls",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When restlessness urges me today to leave my place or my task, can I stay with it a little longer in prayer?",
+  "coherence": {
+    "agreement": "Stay in your cell and it will teach you everything; to escape the cell to relieve acedia only inflames it, as cold water a fever, and the battle with despondency is where the greatest crowns are won.",
+    "roles": {
+      "core": "St Moses gives the core: 'Go, sit in your cell, and your cell will teach you everything.'",
+      "deepening": "Abba Abraham in Cassian deepens it: those who leave the cell more often to relieve acedia arouse a worse plague, as cold water inflames a fever.",
+      "application": "St John Climacus applies it: nothing gains a monk so many crowns as the battle with despondency."
+    },
+    "no_distortion": "'Cell' may be read as the place God gives us; 'acedia' and 'despondency' are the same listlessness.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern perseverance in one's place against acedia.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Rule, danger of flight, encouragement.",
+        "voices": "Desert and Sinai voices: two buckets.",
+        "fit": "Abraham's passage is long."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: staying in the cell and the battle with acedia.",
+        "agreement": "No tension; each saying keeps its own meaning beside the others.",
+        "progression": "Stay, why leaving makes it worse, crowns won in the battle.",
+        "voices": "Moses the Black (not with moses-cassian), Cassian's Abraham, Climacus.",
+        "fit": "Cassian is 111 words (public domain, within 120)."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Moses 6, Abraham (Conf. 24.5) and Ladder 13.12 verified. Applying 'the cell' to the place and duty God gives each Christian is marked as application in our words and is a common patristic extension. Lam 3:28 LXX (with 3:26-27 in view) and Luke 21:19 verified.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-B",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-B",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

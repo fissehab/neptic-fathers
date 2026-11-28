@@ -1,0 +1,97 @@
+{
+  "id": "maximos-theology2-035",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-theology",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 2,
+    "number": 35,
+    "paragraph": null,
+    "abba": null,
+    "label": "Two Hundred Texts on Theology and the Incarnate Dispensation of the Son of God, 2.35"
+  },
+  "excerpt": {
+    "text": "Those who seek the Lord should not look for Him outside themselves; on the contrary, they must seek Him within themselves through faith made manifest in action.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 146,
+      "printed_end": 146,
+      "pdf": 380,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Seek the Lord within, through a faith that shows itself in deeds.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "seeking-god-within"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "pure-in-heart",
+    "seeking-god-within"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "One counsel.",
+      "reviewer_why": "Complete statement"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Turns the seeker inward and to action.",
+      "reviewer_why": "Seek God within"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Christ dwelling within is a recurrent theme.",
+      "reviewer_why": "Maximos on the indwelling Word"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear and quotable.",
+      "reviewer_why": "Clear"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Opening sentence of 2.35; the rest adds Rom. 10:8.",
+      "reviewer_why": "Rom 10:8 continuation confirms it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

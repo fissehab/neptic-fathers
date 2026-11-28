@@ -1,0 +1,133 @@
+{
+  "id": "humility-07",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Yielding One's Own Will",
+  "theme": "humility",
+  "day_theme": "obedience",
+  "sayings": [
+    {
+      "id": "isaiah-disc-22-01",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0422",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-16-23",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "Abba Isaiah was a fifth-century monk of Scetis in Egypt who later lived as a recluse near Gaza; his Ascetic Discourses gather his teaching for his disciples, and this one sums up what God asks of us. St Silouan the Athonite (1866-1938) was a Russian monk of the monastery of St Panteleimon on Mount Athos, whose writings were gathered by his disciple Archimandrite Sophrony; this passage comes from his pages on obedience to a staretz. St John Cassian records Abba Joseph of Egypt speaking on friendship in the sixteenth of his Conferences.",
+  "meditation": {
+    "meanings": {
+      "isaiah-disc-22-01": "Scripture shows no other will of God for us than humility before our neighbour, the removal of our own will, unceasing prayer for His help and watchfulness against forgetfulness.",
+      "silouan-p0422": "The Fathers set obedience above fasting and prayer because ascetic labours done by one's own will feed vainglory, while the obedient have nothing of their own to boast of.",
+      "cassian-conf-16-23": "The one who yields his will to his brother is the strong one, while the one who clings to his own decisions shows that he is weak."
+    },
+    "paragraphs": [
+      "Abba Isaiah gathers the whole of Scripture into a few plain demands: that we humble ourselves before our neighbour in all things, remove our own will, ask God for help without ceasing, and keep our eyes from the sleep of forgetfulness. St Silouan shows why the removal of self-will matters so much. The holy Fathers, he says, set obedience above fasting and prayer, because even great labours undertaken by our own will become food for vainglory, while the novice who simply does as he is told has nothing to boast of. Abba Joseph, speaking in Cassian, brings this into the ordinary friction of life with others. The one who gives way to his brother's will is the strong one; the one who must always defend his own decisions is the weak one, who has to be humoured for the sake of peace.",
+      "When King Saul kept back the best of the spoil to offer in sacrifice instead of doing what the Lord had commanded, the prophet Samuel answered: [[s1]]. Saul's offerings were outwardly pious, but they were his own will dressed as devotion, which is exactly the danger St Silouan names. Abba Joseph, in the same chapter, goes on to cite the Apostle: [[s2]]. Strength in Christ is measured not by how firmly we hold our ground but by how much of our neighbour's weakness we are willing to carry. The day therefore turns on small things, the many moments when we might give way to another and lay down our own will without anyone noticing."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Kgdms 15:22",
+        "tr": "brenton",
+        "quote": "behold, obedience is better than a good sacrifice, and hearkening than the fat of rams",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 15:1",
+        "tr": "kjv",
+        "quote": "We then that are strong ought to bear the infirmities of the weak, and not to please ourselves",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In what matter today can I give way to another person's wish instead of defending my own way?",
+  "coherence": {
+    "agreement": "God's whole will for us is humility before our neighbour and the cutting off of our own will; obedience stands above fasting and prayer because it leaves no room for vainglory, and the strong one is he who yields his will to his brother.",
+    "roles": {
+      "core": "Abba Isaiah gives the core: Scripture shows no other will of God for us than that we humble ourselves before our neighbour, remove our own will, pray and keep watch.",
+      "deepening": "St Silouan explains why: the Fathers set obedience above fasting and prayer, for feats without obedience foster vainglory.",
+      "application": "Abba Joseph in Cassian applies it: he who subjects his will to his brother's is the strong one; the one who clings to his own way is weak."
+    },
+    "no_distortion": "Silouan's 'obedience' is to a spiritual father (obedience-to-elder); Isaiah's and Joseph's is yielding one's will to a neighbour; both are the cutting off of self-will.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about cutting off self-will in obedience.",
+        "agreement": "Consistent; the forms of obedience differ but the teaching is one.",
+        "progression": "Principle, reason, practice among brothers.",
+        "voices": "Desert and modern Athonite voices: two buckets.",
+        "fit": "Joseph's passage is long."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about cutting off one's own will.",
+        "agreement": "Consistent; Silouan's obedience is to an elder, Joseph's is yielding to a brother. Both are proper senses and neither is obedience to one's thoughts.",
+        "progression": "Principle, then why obedience protects from vainglory, then yielding in daily life.",
+        "voices": "Three different Fathers (isaiah-scetis, silouan, joseph-cassian); 2 era buckets (egyptian-desert, modern).",
+        "fit": "Cassian opens in lower case and is long (96 words, PD limit)."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Isaiah Disc. 22 (removing our own will before our neighbour), Silouan on obedience above fasting and prayer (to a spiritual father, as stated) and Abba Joseph, rightly named as Cassian's speaker in Conf. 16.23, agree on the cutting off of self-will. 1 Kgdms (1 Sam) 15:22 apt (Saul's spoil kept for sacrifice); Rom 15:1 is the verse Joseph himself cites in the same chapter. Silouan's writings correctly said to be gathered by Archimandrite Sophrony.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-D",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-D",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "isaac-hom-067-07",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 67,
+    "paragraph": 7,
+    "abba": null,
+    "label": "Homily 67, ¶7"
+  },
+  "excerpt": {
+    "text": "The passions are like dogs accustomed to lick blood in butchers’ shops. When these are barred from what their habit feeds on, they stand in front of the doors and howl until the force of their previous custom is spent.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 329,
+      "printed_end": 329,
+      "pdf": 433,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Passions denied their food howl for a while like dogs at a butcher's door until habit fades.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "habit"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names its subject.",
+      "reviewer_why": "'These' refers inside the excerpt to the passions"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete image.",
+      "reviewer_why": "Complete simile"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Encourages patience with lingering passions.",
+      "reviewer_why": "Habit fades when passions are starved"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Homily 67 on signs in stillness.",
+      "reviewer_why": "Homily 67 (OCR, image pdf 433 checked)"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Vivid butcher-shop image.",
+      "reviewer_why": "Vivid"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ends the paragraph.",
+      "reviewer_why": "Context consistent. Note: same image as isaac-hom-032-12; do not use both"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "OCR page; checked against page image: pdf 433 rendered at 130 dpi and read line by line; every word of the excerpt confirmed | Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source and the page image. Composer: role \"deepening\" added at the Set Reviewer's proposal so the saying can stand in that slot of asceticism-09; the reviewed text and scores are unchanged.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

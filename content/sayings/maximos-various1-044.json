@@ -1,0 +1,96 @@
+{
+  "id": "maximos-various1-044",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-various",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 44,
+    "paragraph": null,
+    "abba": null,
+    "label": "Various Texts on Theology, the Divine Economy, and Virtue and Vice, 1.44"
+  },
+  "excerpt": {
+    "text": "The outcome of every affliction endured for the sake of virtue is joy, of every labor rest, and of every shameful treatment glory; in short, the outcome of all sufferings for the sake of virtue is to be with God, to remain with Him for ever and to enjoy eternal rest.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 173,
+      "printed_end": 173,
+      "pdf": 409,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Every suffering borne for virtue ends in joy, rest and glory with God.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "fruit-of-suffering"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "resurrection-joy",
+    "use-of-temptations"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Hope in hardship.",
+      "reviewer_why": "Suffering ends in joy"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "From his Letters (Various i.26-47).",
+      "reviewer_why": "Maximos' teaching"
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Balanced triad.",
+      "reviewer_why": "Clear parallelism"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "shenouda-rep-p0073",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_rep",
+  "translation": "shenouda-rep-copt-1990",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 2: If you know what is sin, you will escape from sin"
+  },
+  "excerpt": {
+    "text": "Our lives are measured only by the days in which we spent with God, confirmed in His love. For the periods of sin in our lives, are periods of death. Do not say then: ‘I am forty years old!’ For all of your life may not be more than ten years with God. My brother ask yourself. Are you alive or dead?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 73,
+      "printed_end": 73,
+      "pdf": 73,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Our true age is counted only in the days lived with God, since days spent in sin are days of death.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "daily-new-beginning",
+    "remembrance-of-death"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "remembrance-of-death"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Self-contained statement addressed to the reader.",
+      "reviewer_why": "Clear on its own; 'in which we spent' is a minor slip"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Principle, example (forty vs ten years) and self-examination question.",
+      "reviewer_why": "Whole thought with its challenge"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Calls the reader to make each day a day with God.",
+      "reviewer_why": "Calls the reader to examine his life"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Develops the chapter's theme 'sin is death'.",
+      "reviewer_why": "Part of his teaching that sin is death"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Striking arithmetic of a life: forty years, ten with God.",
+      "reviewer_why": "'Do not say: I am forty years old' is memorable"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Contiguous span; the closing question is in the source.",
+      "reviewer_why": "Context says exactly this"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "A striking self-examination image on how to count one's life; only a 4-word hypothetical quote, no Scripture.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

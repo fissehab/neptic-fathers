@@ -1,0 +1,96 @@
+{
+  "id": "macarius-hom-15-32",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 32,
+    "abba": null,
+    "label": "Homily 15, §32"
+  },
+  "excerpt": {
+    "text": "The heart contains an unfathomable depth. In it are reception-rooms, and bedchambers, doors, and porches, and many offices and passages. In it is the workshop of righteousness or of unrighteousness. In it is death; in it is life. In it is the good traffic, and the contrary.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 122,
+      "printed_end": 122,
+      "pdf": 178,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "The heart is an unfathomable house where both righteousness and unrighteousness, death and life, are at work.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "depth-of-the-heart"
+  ],
+  "day_themes": [
+    "the-heart",
+    "nepsis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names its subject and describes it fully.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete image.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Calls the reader to inner attention.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The heart's depth is the signature theme of the Homilies.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Rooms, porches, workshop; 'In it is death; in it is life.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted. OCR: page image (PDF 178) checked.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

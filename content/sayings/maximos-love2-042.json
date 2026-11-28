@@ -1,0 +1,95 @@
+{
+  "id": "maximos-love2-042",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 2,
+    "number": 42,
+    "paragraph": null,
+    "abba": null,
+    "label": "Four Hundred Texts on Love, 2.42"
+  },
+  "excerpt": {
+    "text": "When a trial comes upon you unexpectedly, do not blame the person through whom it came but try to discover the reason why it came, and then you will find a way of dealing with it. For whether through this person or through someone else you had in any case to drink the wormwood of God's judgments.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 72,
+      "printed_end": 73,
+      "pdf": 301,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "In trials, look past the human instrument to God's purpose, and you will know how to bear it.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "trials-not-blaming"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Counsel and reason.",
+      "reviewer_why": "Whole text"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Stops blaming others.",
+      "reviewer_why": "Trials"
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "His teaching on providential trials (2.41-46).",
+      "reviewer_why": "Central"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'The wormwood of God's judgments.'",
+      "reviewer_why": "Wormwood of God's judgments"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Full text.",
+      "reviewer_why": "Context agrees"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accept.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

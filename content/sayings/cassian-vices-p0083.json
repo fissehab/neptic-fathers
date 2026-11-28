@@ -1,0 +1,97 @@
+{
+  "id": "cassian-vices-p0083",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": null,
+  "work": "cassian-vices",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Eight Vices: On Anger"
+  },
+  "excerpt": {
+    "text": "No matter what provokes it, anger blinds the soul's eyes, preventing it from seeing the Sun of righteousness. Leaves, whether of gold or lead, placed over the eyes, obstruct the sight equally, for the value of the gold does not affect the blindness it produces. Similarly, anger, whether reasonable or unreasonable, obstructs our spiritual vision.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 83,
+      "printed_end": 83,
+      "pdf": 50,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Even anger that seems justified blinds the soul to God, as gold leaf blinds as surely as lead.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "anger-blinds"
+  ],
+  "day_themes": [
+    "anger-and-meekness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Self-contained.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Claim, image and application.",
+      "reviewer_why": "Thesis, image, application"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Removes the excuse of 'justified' anger.",
+      "reviewer_why": "Anger blinds"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cassian's signature teaching that no anger is justified.",
+      "reviewer_why": "Central to Cassian on anger"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Gold and lead leaves over the eyes.",
+      "reviewer_why": "Gold leaf or lead leaf both blind"
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The section argues exactly this.",
+      "reviewer_why": "Next text allows anger against one's own thoughts; this concerns anger at others and does not contradict it"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Vivid and central.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

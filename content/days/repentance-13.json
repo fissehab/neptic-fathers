@@ -1,0 +1,132 @@
+{
+  "id": "repentance-13",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "God fans the smallest spark",
+  "theme": "repentance",
+  "day_theme": "hope-against-despair",
+  "sayings": [
+    {
+      "id": "macarius-hom-04-17",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-13-07",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0461",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nineveh",
+    "great-lent"
+  ],
+  "context_note": "The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here call the reader to conversion without delay. St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the thirteenth, Abba Chaeremon, an aged elder, speaks of God's protection and grace. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his reminiscences and conversations. Conversion means turning the whole self back towards God.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-04-17": "God looks only for our will to turn to Him with fervent desire, faith and good purpose; the whole success of the work is His own in us.",
+      "cassian-conf-13-07": "When God sees in us even the smallest spark of good will, which He Himself struck from our hard hearts, He fans it and nourishes it with His breath.",
+      "silouan-p0461": "God's goodness is beyond words, and all who repent will be saved; so turn to Him and ask forgiveness without imagining that He will refuse."
+    },
+    "paragraphs": [
+      "St Macarius tells us what God is waiting for. Let us only keep watch, holding to a good intention, and turn to Him honestly, asking His help, and He is ready to save us. He looks for our will to turn to Him with a fervent impulse, as far as we are able, and for faith and zeal springing from a good purpose; the whole success of the work is His own in us. Abba Chaeremon shows how even that turning begins with God. When His goodness sees in us the very smallest spark of good will, which He Himself has struck from the hard flint of our hearts, He fans it, fosters it and nurses it with His breath. Nothing good in us is ours alone, yet nothing is forced. St Silouan speaks from his own experience of mercy. All sinners will be saved and not one soul perish, he writes, provided we repent, for the Lord's nature is goodness beyond words. Turn to God, then, and say, Lord, forgive me, and do not imagine that He will not forgive.",
+      "Isaiah's prophecy of the Messiah, fulfilled in Christ, describes Chaeremon's spark: [[s1]]. St Peter gives the reason Silouan can speak so boldly, and the condition on which he insists: [[s2]]. God's longing to save meets our turning, however small."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 12:20",
+        "tr": "kjv",
+        "quote": "A bruised reed shall he not break, and smoking flax shall he not quench"
+      },
+      {
+        "id": "s2",
+        "ref": "2 Pet 3:9",
+        "tr": "kjv",
+        "quote": "not willing that any should perish, but that all should come to repentance"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What small spark of good desire is in you today, and how will you offer it to God rather than doubting His mercy?",
+  "coherence": {
+    "agreement": "God looks only for our will to turn to Him with a fervent impulse, and the whole success is His work; He fans the smallest spark of good will into flame, so we turn and ask forgiveness without doubting.",
+    "roles": {
+      "core": "St Macarius gives the core: He looks for our will to turn to Him with fervour; the whole success of the endeavour is His own work in us.",
+      "deepening": "Abba Chaeremon in Cassian deepens it: when God sees even the smallest spark of good will, which He Himself struck from our hard hearts, He fans it into flame.",
+      "application": "St Silouan applies it: turn to God and say, 'Lord, forgive me,' and do not imagine that He will not forgive."
+    },
+    "no_distortion": "'Watch' in Macarius is nepsis (watch-nepsis); none of the three makes repentance our achievement alone.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern God's readiness to receive the penitent.",
+        "agreement": "Fully consistent on grace and effort.",
+        "progression": "Principle, God's tending, practice.",
+        "voices": "Desert and modern Athonite voices: two buckets.",
+        "fit": "Comparable length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three: hope in God's readiness to save the one who turns.",
+        "agreement": "Chaeremon's excerpt says God Himself strikes the spark, so no semi-Pelagian reading; agrees with Macarius.",
+        "progression": "God asks only our turning, He fans the spark, ask without doubting.",
+        "voices": "Pseudo-Macarius, Cassian's Chaeremon, Silouan.",
+        "fit": "Lengths 75/44/76 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Accepted. Min 4.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Grace and will: Chaeremon's excerpt (Conf. 13.7) says the spark of good will is one God 'Himself has struck' from our hearts, and the meditation says so ('even that turning begins with God... nothing good in us is ours alone, yet nothing is forced'), with Macarius Hom. 4.17 ('the whole success... is His own work in us'): Orthodox synergy, no semi-Pelagian reading. Silouan's 'all shall be saved' is kept with his condition 'provided we repent', and 2 Pet 3:9 is introduced as 'the condition on which he insists', so no universalist reading. Mt 12:20 (Isa 42:3) checked.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "repentance-01",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "A new foundation at every moment",
+  "theme": "repentance",
+  "day_theme": "daily-new-beginning",
+  "sayings": [
+    {
+      "id": "climacus-ladder-05-01",
+      "role": "core"
+    },
+    {
+      "id": "karpathos-monks-057",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-silvanus-011",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent in thirty steps; Step 5 is on repentance, and this saying is its opening. St John of Karpathos, probably a seventh-century bishop of the island of Karpathos, wrote One Hundred Texts to encourage monks in India who had written to him; they are in the first volume of the Philokalia. Abba Silvanus, a fourth- or fifth-century desert father who lived in Scetis and later at Sinai and in Palestine, answers Abba Moses in the Sayings of the Desert Fathers. Repentance, metanoia in Greek, means a change of mind, a turning back to God.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-05-01": "Repentance is the renewal of baptism and a covenant with God for a second life, born of hope and renouncing despair.",
+      "karpathos-monks-057": "Once we repent and feel the weight and folly of sin, sin itself drives us towards God; unrepented, it binds us ever more tightly.",
+      "ward-silvanus-011": "With effort a person can lay a new foundation not only every day but at every moment."
+    },
+    "paragraphs": [
+      "St John Climacus gathers the meaning of repentance into a series of short definitions. It is the renewal of baptism, a covenant with God for a second life. The penitent is a buyer of humility. Repentance distrusts bodily comfort, examines itself without excuse, and is the daughter of hope and the renunciation of despair. St John of Karpathos adds something surprising. Once we repent and see sin for what it is, its burden, its stench and its madness, sin itself drives us towards God. But if we refuse to repent, it does not; it holds us fast with bonds we cannot break, and makes the desires that destroy us still fiercer. Sin is not praised here; repentance turns even its weight into a push towards home. Abba Silvanus then answers a simple question from Abba Moses. Can a man lay a new foundation every day? If he works hard, the old man says, he can lay a new foundation at every moment. Repentance is not a single event in the past; it is always available, now.",
+      "The Psalmist, after a long night of doubt, turns with a fresh beginning: [[s1]]. Abba Silvanus' answer has the same shape: a new beginning is always within reach of the one who labours, and the Psalm shows that the change is the work of God's right hand. St Paul describes the same posture: [[s2]]. Climacus' hope, Karpathos' turning and Silvanus' new foundation do not wait for tomorrow. Each turning may be small, but Abba Silvanus promises that it is never out of reach."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 76:10",
+        "tr": "brenton",
+        "quote": "And I said, Now I have begun; this is the change of the right hand of the Most High"
+      },
+      {
+        "id": "s2",
+        "ref": "Phil 3:13",
+        "tr": "kjv",
+        "quote": "forgetting those things which are behind, and reaching forth unto those things which are before"
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where have you been waiting for a better day to begin again, and could you lay that new foundation in this very hour?",
+  "coherence": {
+    "agreement": "Repentance is the renewal of baptism and the daughter of hope; once repented, even the burden of sin drives us toward God, and with effort we may lay a new foundation at every moment.",
+    "roles": {
+      "core": "St John Climacus gives the core: repentance is the renewal of baptism, a contract with God for a second life, the daughter of hope and renunciation of despair.",
+      "deepening": "St John of Karpathos deepens it: once we repent and feel its burden, sin itself drives us toward God; unrepented, it binds us ever tighter.",
+      "application": "Abba Silvanus applies it: a man who works hard can lay a new foundation every day, indeed at every moment."
+    },
+    "no_distortion": "'Repentance' is metanoia, turning to God, in all three; Karpathos does not praise sin but shows how repentance turns its weight toward God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about repentance as a constant new beginning.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Definition, dynamic, practice.",
+        "voices": "Sinai, Byzantine and desert voices.",
+        "fit": "Short sayings of similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three are about repentance as a new beginning.",
+        "agreement": "Fully agreed; no saying shifts meaning beside the others.",
+        "progression": "What repentance is, how sin itself drives the penitent to God, begin again every moment.",
+        "voices": "Climacus, John of Karpathos, Abba Silvanus.",
+        "fit": "Lengths 48/61/31 words, one calm register, within the window."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Strong set. Min 5.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with one fix in our words. Climacus 5.1, John of Karpathos 57 and Abba Silvanus 11 agree. Fixed in place: paragraph 2 attributed to Silvanus the idea that the new start is 'God's gift', whereas his saying stresses labour ('if he works hard'); now 'a new beginning is always within reach of the one who labours, and the Psalm shows that the change is the work of God's right hand' (Ps 76:10, 77:10 KJV). Phil 3:13 checked. Karpathos c. 7th c. per Philokalia.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-A",
+        "state": "written, awaiting theology",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology",
+        "by": "theology-reviewer-A",
+        "state": "accepted with fixes in our words, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

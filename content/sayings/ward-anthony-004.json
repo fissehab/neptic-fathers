@@ -1,0 +1,97 @@
+{
+  "id": "ward-anthony-004",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": "anthony",
+    "label": "Abba Anthony 4"
+  },
+  "excerpt": {
+    "text": "Abba Anthony said to Abba Poemen, 'This is the great work of a man: always to take the blame for his own sins before God and to expect temptation to his last breath.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 2,
+      "printed_end": 2,
+      "pdf": 36,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The great work of a Christian is to take the blame for his own sins before God and to expect temptation until death.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "self-reproach",
+    "use-of-temptations"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "use-of-temptations"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Names both speakers and gives a whole maxim.",
+      "reviewer_why": "Understood without context; no dangling referents."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Two-part rule, fully stated.",
+      "reviewer_why": "One whole teaching or story with its point."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct counsel on self-reproach and vigilance in temptation.",
+      "reviewer_why": "Carries a clear spiritual lesson for the day."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cited throughout the tradition (Poemen repeats it as Poemen 125).",
+      "reviewer_why": "Core desert/Isaiah teaching, not a passing remark."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Crisp 'great work' formula.",
+      "reviewer_why": "Vivid image or clear practical counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A self-contained maxim; no context needed.",
+      "reviewer_why": "Read in context (page image checked for OCR); the cut keeps the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": null,
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

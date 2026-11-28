@@ -1,0 +1,132 @@
+{
+  "id": "feast-theodora",
+  "status": "published",
+  "kind": "feast",
+  "title": "Fruit After the Storm",
+  "theme": "spiritual-warfare",
+  "day_theme": "use-of-temptations",
+  "sayings": [
+    {
+      "id": "ward-theodora-002",
+      "role": "core"
+    },
+    {
+      "id": "karpathos-monks-019",
+      "role": "deepening"
+    },
+    {
+      "id": "mark-works-185",
+      "role": "application"
+    }
+  ],
+  "feast_for": "theodora",
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Amma Theodora, a desert mother of Egypt in the fourth or fifth century who was consulted by Archbishop Theophilus of Alexandria, is quoted in the Sayings of the Desert Fathers. St John of Karpathos, an ascetic writer probably of the seventh century, wrote his hundred texts to encourage monks in India who had written to him; they are in the first volume of the Philokalia. St Mark the Monk, a fifth-century ascetic writer, gives this counsel in his work on those who think they are justified by works.",
+  "meditation": {
+    "meanings": {
+      "ward-theodora-002": "As trees that have not stood through winter storms bear no fruit, so we inherit the kingdom only through many trials.",
+      "karpathos-monks-019": "Out of the many temptations of the demons a crown is woven, and grace flowers most when things seem darkest.",
+      "mark-works-185": "In any trial, do not ask why or through whom it came, but how to endure it patiently with thanksgiving and forgiveness."
+    },
+    "paragraphs": [
+      "Amma Theodora begins with the Lord's call to strive to enter by the narrow gate and explains it by the trees. A tree that has not stood through the winter's storms cannot bear fruit; this present age is a storm, and only through many trials and temptations do we come to the inheritance of the kingdom of heaven. St John of Karpathos shows what is happening inside the storm. The demons buffet the soul with temptations to undermine its resolve, yet out of those very tribulations a garland is woven, and it is often when our situation is darkest that the grace of the Spirit flowers within us. St Mark gives the practice for the hour of trial. Do not ask why it came or through whom, but how you may endure it patiently, with thanksgiving and with forgiveness.",
+      "The apostles confirmed the new disciples with the same truth Amma Theodora teaches: [[s1]]. The righteous Job shows St Mark's way of bearing trial. Having lost his children and possessions in a single day, he did not ask why or through whom, but said: [[s2]]. His thanksgiving did not deny his grief; it placed his grief in God's hands. St John of Karpathos, writing to monks far away in India, recalls in the same text the Apostle's experience that Christ's power comes to its fullness in our weakness, and this is why grace flowers in the darkest hour. On the feast of Amma Theodora, the question is about a present trial."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Acts 14:22",
+        "tr": "kjv",
+        "quote": "we must through much tribulation enter into the kingdom of God",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Job 1:21",
+        "tr": "brenton",
+        "quote": "the Lord gave, the Lord has taken away: as it seemed good to the Lord, so has it come to pass; blessed be the name of the Lord",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In the difficulty I face now, can I stop asking why and through whom, and ask how to bear it with thanks?",
+  "coherence": {
+    "agreement": "Trials are the winter storms that make us fruitful: from them a crown is woven and grace flowers in darkness, so we ask not why they came but how to bear them with thanks.",
+    "roles": {
+      "core": "Amma Theodora gives the image: trees that have not stood the winter storms bear no fruit.",
+      "deepening": "St John of Karpathos deepens it: temptations weave a garland, and grace flowers when things are darkest.",
+      "application": "St Mark applies it: ask not why or through whom a trial came, but how to bear it with thanksgiving and forgiveness."
+    },
+    "no_distortion": "'Temptation' means trials and assaults permitted by God for our good, not enticement to sin; Mark's 'through whom' refers to people who cause us trouble.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three treat trials as the path to the kingdom.",
+        "agreement": "Complete agreement; Karpathos' St Paul quotation fits Theodora's narrow gate.",
+        "progression": "Image, grace hidden in trial, practical response.",
+        "voices": "Desert and Byzantine voices (two buckets).",
+        "fit": "Comparable length and calm tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about the use of trials.",
+        "agreement": "Consistent: none of the three is bent by its neighbours.",
+        "progression": "Trials are necessary (the trees in winter), then grace flowers in them, then how to bear them.",
+        "voices": "Three different Fathers (theodora, john-karpathos, mark-monk); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Mark is short and plain."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. Theodora 2, John of Karpathos 19 and Mark, Works 185 read in context. Life facts (consulted by Theophilus) agree with Ward and saints.json; Karpathos's date agrees with the Philokalia note ('c. 7th century'). Acts 14:22 and Job 1:21 (Brenton) verified. Karpathos himself cites 2 Cor 12:9 in the saying, so the closing link is grounded.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-C",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": false
+      },
+      {
+        "stage": "publish",
+        "by": "lead",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

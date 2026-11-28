@@ -1,0 +1,96 @@
+{
+  "id": "macarius-hom-28-05",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": 5,
+    "abba": null,
+    "label": "Homily 28, §5"
+  },
+  "excerpt": {
+    "text": "This is a thing which every one ought to know, that there are eyes deeper within than these eyes, and a hearing deeper within than this hearing. As these eyes sensibly behold and recognise the face of a friend or beloved one, so the eyes of the worthy and faithful soul, being spiritually enlightened with the light of God, behold and recognise the true Friend, the sweetest and greatly longed for Bridegroom, the Lord",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 216,
+      "printed_end": 216,
+      "pdf": 272,
+      "scheme": "mason"
+    }
+  },
+  "source_note": null,
+  "teaching": "The soul has inner eyes which, enlightened by God, recognise the Lord as the beloved Friend and Bridegroom.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "love"
+  ],
+  "subthemes": [
+    "spiritual-senses"
+  ],
+  "day_themes": [
+    "pure-in-heart-see-god",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'This' points to what follows; complete.",
+      "reviewer_why": "Self-contained; nothing points outside the excerpt."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Ends at 'the Lord', before the subordinate clause continues.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Awakens desire for spiritual sight.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The spiritual senses are a hallmark of Macarian teaching.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "'Eyes deeper within than these eyes.'",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The rest of the sentence only elaborates the vision.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": "'This' is cataphoric ('This is a thing which every one ought to know, that ...'), not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

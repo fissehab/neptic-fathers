@@ -1,0 +1,96 @@
+{
+  "id": "isaac-hom-028-10",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": 10,
+    "abba": null,
+    "label": "Homily 28, ¶10"
+  },
+  "excerpt": {
+    "text": "The power of love works in two ways: it torments sinners, even as happens here when a friend suffers from a friend; but it becomes a source of joy for those who have observed its duties. Thus I say that this is the torment of Gehenna: bitter regret. But love inebriates the souls of the sons of Heaven by its delectability.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 141,
+      "printed_end": 141,
+      "pdf": 257,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "The same love of God is torment to those who sinned against it and joy to those who kept it.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "repentance"
+  ],
+  "subthemes": [
+    "love-of-god",
+    "remembrance-of-death"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "remembrance-of-death"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Self-contained statement of the 'two ways' of love.",
+      "reviewer_why": "Self-contained"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete teaching.",
+      "reviewer_why": "Complete"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Moves to repentance through love.",
+      "reviewer_why": "Love as joy and torment"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Isaac's celebrated teaching on Gehenna and love.",
+      "reviewer_why": "Homily 28, Isaac's famous teaching on Gehenna"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Torment of love; bitter regret.",
+      "reviewer_why": "Memorable"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Omits the opening 'scourge of love' sentence (text-layer misprints) but keeps its meaning.",
+      "reviewer_why": "Preceding lines say the same (scourge of love)"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: All six criteria at 4 or above; read in context; excerpt verified against the source.",
+    "code": null,
+    "lint_override": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

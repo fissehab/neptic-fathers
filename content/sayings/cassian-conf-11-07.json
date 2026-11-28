@@ -1,0 +1,95 @@
+{
+  "id": "cassian-conf-11-07",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "chaeremon",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 11,
+    "paragraph": 7,
+    "abba": null,
+    "label": "Conference 11, ch. 7 (Abba Chaeremon)"
+  },
+  "excerpt": {
+    "text": "We can then only ascend to that true perfection when, as He first loved us for the grace of nothing but our salvation, we also have loved Him for the sake of nothing but His own love alone.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 349,
+      "printed_end": 349,
+      "pdf": 369,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "True perfection is to love God for his own sake alone, as he first loved us for nothing but our salvation.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "perfect-love"
+  ],
+  "day_themes": [
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Self-explanatory; 'then' is a light connective.",
+      "reviewer_why": "\"then\" connective only"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Whole teaching in one sentence.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Calls to pure, disinterested love.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Culmination of Chaeremon's teaching on love.",
+      "reviewer_why": "A signature teaching of this author and work."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Balanced symmetry of God's love and ours.",
+      "reviewer_why": "Vivid image or striking phrase."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Faithful to the chapter.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

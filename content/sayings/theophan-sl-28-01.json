@@ -1,0 +1,102 @@
+{
+  "id": "theophan-sl-28-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 28"
+  },
+  "excerpt": {
+    "text": "God gave man freedom, and He does not want to violate this; He does not want to enter into a person against his will and act within him. When a person of his own accord wants to be subject to Divine action, only then does God begin to act within him through grace. If God were to have His own way, everyone would become holy in a single instant. One Divine instant, and everyone would change.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 134,
+      "printed_end": 134,
+      "pdf": 136,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "God does not force grace upon anyone; He waits for our free desire, and only then acts in us.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "asceticism"
+  ],
+  "subthemes": [
+    "grace",
+    "free-will",
+    "synergy",
+    "desire-for-god"
+  ],
+  "day_themes": [
+    "grace",
+    "free-will",
+    "synergy",
+    "grace-and-free-will"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "clear without context",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "one whole counsel",
+      "reviewer_why": "Complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "directly applicable",
+      "reviewer_why": "Freedom and grace."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "core theme of the range",
+      "reviewer_why": "Central."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "clear practical counsel",
+      "reviewer_why": "'One Divine instant'."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "faithful to context",
+      "reviewer_why": "Orthodox synergy, faithful."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Curator: page image checked 2026-11-28 (rendered at 300 dpi with tools/page_image.py; independent tesseract re-OCR matched every word; excerpt crop viewed). No OCR corrections needed. | Reviewer: Letter 28. Page image checked word by word: matches, no OCR corrections needed.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}
