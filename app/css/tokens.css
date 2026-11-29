@@ -8,7 +8,7 @@
 :root {
   --bg: #F8F4EC;             /* warm paper */
   --surface: #FFFDF8;        /* bars, sheets, controls */
-  --leaf: #FCF8F0;           /* the subtle leaf behind the Fathers' words: 1.04 x the paper */
+  --leaf: #EEE2C8;           /* warm parchment leaf behind the Fathers' words: 1.17 x the paper */
   --panel: #EFE6D3;          /* the tinted meditation panel */
   --ink: #2A221C;
   --ink-2: #453A31;
@@ -58,7 +58,7 @@
 :root[data-theme="sepia"] {
   --bg: #F2E8D2;
   --surface: #F8F0DF;
-  --leaf: #F6EDDA;           /* a touch warmer: 1.05 x */
+  --leaf: #E7D7B4;           /* deeper parchment: 1.17 x */
   --panel: #E7D8B8;
   --ink: #33281B;
   --ink-2: #4A3C2B;
@@ -82,7 +82,7 @@
 :root[data-theme="dark"] {
   --bg: #1B1714;             /* deep warm dark */
   --surface: #24201B;
-  --leaf: #211C18;           /* very slightly lighter than the night page: 1.06 x */
+  --leaf: #2D2620;           /* warm lifted leaf on the night page: 1.20 x */
   --panel: #2C2A21;
   --ink: #EAE2D4;
   --ink-2: #D1C6B4;
@@ -107,7 +107,7 @@
 /* Without JavaScript (a pre-rendered share page), follow the system. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
-    --bg: #1B1714; --surface: #24201B; --leaf: #211C18; --panel: #2C2A21; --ink: #EAE2D4; --ink-2: #D1C6B4;
+    --bg: #1B1714; --surface: #24201B; --leaf: #2D2620; --panel: #2C2A21; --ink: #EAE2D4; --ink-2: #D1C6B4;
     --muted: #AFA391; --rule: #3B332B; --control: #857766; --accent: #D8968A; --accent-soft: #3D2628;
     --gilt: #D8B565; --hl: #423411; --accent-fill: #7E2A33; --on-fill: #FFF6F2; --focus: #D8968A;
     --saying-rule: #B39654; --theme-word: #9FB6DC; --gilt-rule: rgba(216, 181, 101, .34);

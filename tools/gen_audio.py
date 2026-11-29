@@ -151,7 +151,11 @@ def render(unit: dict, chunking: str = "sentence", threads: int = 0):
     for i, it in enumerate(items):
         if it["type"] != "speech":
             continue
-        a = _synth(it.get("tts") or tts_text(it["spoken"]), chunking, threads)
+        text = it.get("tts") or tts_text(it["spoken"])
+        if re.search(r"[^\W_]", text):
+            a = _synth(text, chunking, threads)
+        else:   # a segment with no words (a stray closing quote): keep its cue, 50 ms of silence
+            a = np.zeros(int(0.05 * sr), dtype=np.float32)
         cues.append({"block": it["block"], "seg": it["seg"], "t": round(n / sr, 3)})
         parts.append(a)
         n += len(a)
