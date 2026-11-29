@@ -79,7 +79,7 @@ site: ## Build the static site into site/ (OG=0 skips OG images)
 serve: ## Serve site/ at http://localhost:$(PORT)/neptic-fathers/
 	$(PY) tools/build_site.py --serve --port $(PORT)
 
-guide: ## Install guide: deck -> slide PNGs (work/guide/slides) -> guide/*.pdf, guide/*.pptx, guide/index.html (needs site/icons)
+guide: ## Install guide: deck -> slide PNGs (work/guide/slides) -> guide/*.pdf, guide/index.html (needs site/icons)
 	$(PY) tools/guide/build_guide.py
 
 guide-shots: ## Retake the live-app screenshots for the install guide, then rebuild it

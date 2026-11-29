@@ -108,3 +108,13 @@ for (const theme of ["light", "sepia", "dark"]) {
     expect(found).toEqual([]);
   });
 }
+
+test("the Install guide buttons open the static guide page, not the app's 404", async ({ page }) => {
+  for (const from of ["settings/"]) {   // the fixture About has no buttons; the real one uses the same link
+    await page.goto(from);
+    await ready(page);
+    await page.locator('main a.btn[href="guide/"]').first().click();
+    await expect(page).toHaveURL(/\/guide\/$/);
+    await expect(page.locator("h1")).toHaveText("Install The Neptic Fathers");
+  }
+});

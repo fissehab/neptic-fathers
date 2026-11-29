@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Build the install guide: an HTML deck of 1920x1080 slides, shot to PNG and printed to PDF, a
-PowerPoint of the slide images, and the guide page (guide/index.html) with its QR code.
+"""Build the install guide: an HTML deck of 1920x1080 slides, shot to PNG and printed to PDF,
+and the guide page (guide/index.html) with its QR code.
 
-    .venv/bin/python tools/guide/build_guide.py            # deck, PNGs, PDF, PPTX, guide/index.html
+    .venv/bin/python tools/guide/build_guide.py            # deck, PNGs, PDF, guide/index.html
     .venv/bin/python tools/guide/build_guide.py --shots    # first retake the screenshots of the live app
 
 Inputs: work/guide/shots/*.png (tools/guide/shots.py), app/fonts, site/icons (make site).
 Work files: work/guide/deck/ (the deck), work/guide/slides/slide-NN.png.
-Outputs: guide/Neptic-Fathers-Install-Guide.pdf, guide/Neptic-Fathers-Install-Guide.pptx, guide/index.html.
+Outputs: guide/Neptic-Fathers-Install-Guide.pdf, guide/index.html.
 """
 from __future__ import annotations
 
@@ -833,11 +833,11 @@ def main() -> int:
         subprocess.run([sys.executable, str(HERE / "shots.py")], check=True)
     ids = build_deck()
     slides = render(ids)
-    build_pptx(slides)
+    # The PowerPoint was dropped (owner: the PDF is enough); build_pptx() stays for a one-off use.
     write_index()
     (WORK / "notes.txt").write_text("\n\n".join(f"--- {i}\n{s['text']}" for i, s in enumerate(slides, 1)), encoding="utf-8")
     ok = True
-    for f in (PDF, PPTX):
+    for f in (PDF,):
         size = f.stat().st_size
         print(f"{f.relative_to(ROOT)}: {size / 1048576:.2f} MB")
         if size >= MAX_BYTES:

@@ -27,7 +27,10 @@ export function startServer(port = 0) {
     if (!p.startsWith(BASE)) { res.writeHead(404); return res.end("not found"); }
     const rel = normalize(p.slice(BASE.length)).replace(/^(\.\.(\/|$))+/, "");
     let body = null, type = null;
-    if (rel.startsWith("data/")) { body = await file(join(DATA, rel.slice(5))); type = TYPES[extname(rel)]; }
+    if (rel === "guide" || rel.startsWith("guide/")) {   // the static install guide (repo guide/, copied by the build)
+      const g = rel.replace(/^guide\/?/, "");
+      body = await file(join(root, "guide", g || "index.html")); type = TYPES[extname(g || "x.html")] || "application/octet-stream";
+    } else if (rel.startsWith("data/")) { body = await file(join(DATA, rel.slice(5))); type = TYPES[extname(rel)]; }
     else if (extname(rel)) { body = await file(join(APP, rel)); type = TYPES[extname(rel)] || "application/octet-stream"; }
     if (!body && !extname(rel)) { body = await file(join(APP, "index.html")); type = TYPES[".html"]; }
     if (!body) { res.writeHead(404); return res.end("not found"); }

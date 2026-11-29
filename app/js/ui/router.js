@@ -120,6 +120,7 @@ export function History(router, onRoute) {
       const url = new URL(a.getAttribute("href"), document.baseURI);
       if (url.origin !== location.origin || !url.pathname.startsWith(base)) return;
       if (/\.(json|png|pdf|txt|xml|webmanifest)$/.test(url.pathname)) return;
+      if (url.pathname.startsWith(base + "guide/")) return;   // the install guide is a static page, not an app view
       if (url.pathname === location.pathname && url.search === location.search && url.hash) return; // in-page jump
       e.preventDefault();
       go(url.href);
