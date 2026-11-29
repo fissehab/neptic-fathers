@@ -87,11 +87,8 @@ def test_scripture_rules():
     assert verify_scripture.check_entry(dict(ok, tr="kjv"))                     # OT must be Brenton
     assert verify_scripture.check_entry(dict(ok, quote="a contrite heart"))     # not in Brenton
     nt = {"id": "s2", "ref": "Mt 5:8", "tr": "kjv", "quote": "Blessed are the pure in heart"}
-    assert verify_scripture.check_entry(nt) == []
-    allus = {"id": "s3", "ref": "Mt 5:8", "tr": "kjv", "allusion_keywords": ["pure in heart"]}
-    assert verify_scripture.check_entry(allus) == []
-    assert verify_scripture.check_entry(dict(allus, allusion_keywords=["meek"]))
-    assert verify_scripture.check_entry({"id": "s4", "ref": "Mt 5:99", "tr": "kjv", "quote": "x"})
+    assert any("use tr 'rsv'" in e for e in verify_scripture.check_entry(nt))   # NT must be RSV (Addendum D)
+    # (the RSV checks themselves, synthetic and real, are in test_rsv.py)
     assert verify_scripture.check_paragraphs(day_with(paragraphs=["He said “hello” to us."]))
     assert verify_scripture.check_paragraphs(day_with(paragraphs=["As in Ps 50:17 we read."]))
     assert verify_scripture.check_paragraphs(day_with(paragraphs=["Our own words, and the Father's [[s1]]."])) == []
@@ -116,6 +113,11 @@ def test_schedule_snapshot_appends_once(tmp_path, monkeypatch):
     import schedule_snapshot
     shutil.copytree(ROOT / "tests" / "fixtures" / "site_content", tmp_path / "c")
     monkeypatch.setenv("NF_CONTENT", str(tmp_path / "c"))
+    # A snapshot is due only when the roster changes (here: a day is re-tagged).
+    day = tmp_path / "c" / "days" / "humility-01.json"
+    d = json.loads(day.read_text())
+    d["seasons"] = ["great-lent"]
+    day.write_text(json.dumps(d))
     assert schedule_snapshot.main(["--date", "2026-12-01"]) == 0
     st = json.loads((tmp_path / "c" / "schedule_state.json").read_text())
     assert len(st["snapshots"]) == 2 and st["snapshots"][-1]["effective_date"] == "2026-12-01"

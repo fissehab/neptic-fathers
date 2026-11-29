@@ -37,15 +37,15 @@
       {
         "id": "s1",
         "ref": "Mt 6:1",
-        "tr": "kjv",
-        "quote": "Take heed that ye do not your alms before men, to be seen of them: otherwise ye have no reward of your Father which is in heaven",
+        "tr": "rsv",
+        "quote": "Beware of practicing your piety before men in order to be seen by them; for then you will have no reward from your Father who is in heaven",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Mt 6:18",
-        "tr": "kjv",
-        "quote": "That thou appear not unto men to fast, but unto thy Father which is in secret: and thy Father, which seeth in secret, shall reward thee openly",
+        "tr": "rsv",
+        "quote": "that your fasting may not be seen by men but by your Father who is in secret; and your Father who sees in secret will reward you",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Cassian, Eight Vices (self-esteem's many forms), Isaiah Disc. 12 (wine tasted too often) and Climacus 22.39 (stages in conquering vainglory) agree. Mt 6:1 and 6:18 checked. Cassian speaks in his own voice here; no grace question arises.",
+      "notes": "Accepted. Cassian, Eight Vices (self-esteem's many forms), Isaiah Disc. 12 (wine tasted too often) and Climacus 22.39 (stages in conquering vainglory) agree. Mt 6:1 and 6:18 checked. Cassian speaks in his own voice here; no grace question arises. fix round 1 re-check (2026-11-28): Mt 6:1 and Mt 6:18 RSV checked; RSV 'piety' covers almsgiving, prayer and fasting, which the next sentence names. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -120,6 +120,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

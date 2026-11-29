@@ -51,16 +51,15 @@ export const DAY = {
 
 beforeEach(() => share.configure({ ...REG, sayings: [S1, S2, S3], days: [DAY] }));
 
-test("citations follow each page scheme", () => {
-  assert.equal(share.citation(S1), "Synthetic Sayings, Testfather 1, p. 10");
-  assert.equal(share.citation(S2), "Synthetic Conferences, Conference 1.2, pp. 300–301 (CCEL edition)");
-  assert.equal(share.citation(S3), "The Synthetic Edition, ch. 33 · p. 245 of this edition");
-  const vol = { ...S1, ref: { ...S1.ref, volume: 2 } };
-  assert.equal(share.citation(vol), "Synthetic Sayings, Testfather 1, vol. 2, p. 10");
+test("citations follow the binding format: no saint, the page only for printed copies", () => {
+  assert.equal(share.citation(S1), "Synthetic Sayings 1, p. 10");
+  assert.equal(share.citation(S2), "Synthetic Conferences, Conference 1.2");
+  assert.equal(share.citation(S3), "The Synthetic Edition, ch. 33");
   const mason = { ...S1, excerpt: { ...S1.excerpt, page: { printed: 7, scheme: "mason" } } };
-  assert.equal(share.citation(mason), "Synthetic Sayings, Testfather 1, p. 7 (Mason)");
+  assert.equal(share.citation(mason), "Synthetic Sayings 1");
   assert.equal(share.citation({ ...S1, citation: "Prebuilt" }), "Prebuilt");
-  assert.equal(share.citation(S3).includes("PDF"), false);
+  assert.equal(share.translationCredit(S1), "tr. Translator");
+  for (const s of [S1, S2, S3]) assert.equal(/\b(?:19|20)\d\d\b|Press/.test(share.citation(s) + share.translationCredit(s)), false);
 });
 
 test("prefixes: lead-ins precede the name, complete phrases follow it", () => {
@@ -78,8 +77,8 @@ test("speaker is named, with the host's prefix", () => {
 test("saying payload carries saying, saint, work, reference, page, translation and link", () => {
   const p = share.sayingPayload(S1);
   assert.equal(p.url, "https://fissehab.github.io/neptic-fathers/s/test-abba-001/");
-  for (const piece of [S1.excerpt.text, "Abba Testfather", "Synthetic Sayings", "Testfather 1", "p. 10",
-    "Translation: T. Translator (Test Press, 2000)", "The Neptic Fathers", p.url]) {
+  for (const piece of [S1.excerpt.text, "Abba Testfather", "Synthetic Sayings 1, p. 10", "\ntr. Translator\n",
+    "The Neptic Fathers", p.url]) {
     assert.ok(p.text.includes(piece), `missing ${piece}`);
   }
   assert.equal(p.title, "Abba Testfather on testing");
@@ -93,7 +92,7 @@ test("day payload: theme, title, three sayings with citations, the /d/ link, nev
     assert.ok(p.text.includes(s.excerpt.text));
     assert.ok(p.text.includes(share.citation(s)));
   }
-  assert.ok(p.text.includes("(tr. T. Translator (2000))"));
+  assert.ok(p.text.includes("(tr. Translator)"));
   assert.ok(p.text.includes("\u2014 Abba Testspeaker, as recounted by St Testhost, Synthetic Conferences"));
   for (const marker of ["CONTEXT-MARKER", "MEDITATION-MARKER", "QUESTION-MARKER"]) assert.equal(p.text.includes(marker), false);
   assert.ok(p.text.trim().endsWith(p.url));
@@ -128,8 +127,10 @@ test("card inputs carry only the Fathers' words and attribution", () => {
   assert.equal(c.link, "fissehab.github.io/neptic-fathers/s/test-abba-001/");
   const t = share.themeCardInput(DAY);
   assert.equal(t.sayings.length, 3);
-  assert.equal(t.pages, "Pages: I p. 10 · II pp. 300–301 (CCEL edition) · III p. 245 of this edition");
-  assert.equal(t.credits, "Translations: T. Translator (2000); P. Domain (1894)");
+  assert.equal(t.pages, "Pages: I p. 10");
+  assert.equal(t.credits, "Translations: Translator; Domain");
+  assert.equal(c.citation, "Synthetic Sayings 1, p. 10");
+  assert.equal(c.credit, "tr. Translator");
   assert.equal(JSON.stringify(t).includes("MARKER"), false);
   assert.deepEqual(share.ogDayInput(DAY).names, ["Abba Testfather", "Abba Testspeaker", "Fr Testmodern"]);
 });

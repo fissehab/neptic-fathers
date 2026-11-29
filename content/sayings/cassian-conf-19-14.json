@@ -1,0 +1,99 @@
+{
+  "id": "cassian-conf-19-14",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "john-abbot-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 19,
+    "paragraph": 14,
+    "abba": null,
+    "label": "19.14 (Abba John)"
+  },
+  "excerpt": {
+    "text": "This at any rate we must firmly and resolutely hold to in order to secure a lasting and unbroken patience; viz., that for us, to whom by the Divine law not merely vengeance for, but even the recollection of injuries is forbidden, it is not permissible to be roused to anger because of some loss or annoyance. For what greater injury can happen to the soul than for it, owing to some sudden blindness from rage, to lose the brightness of the true and eternal light and to fail of the sight of Him \"Who is meek and lowly of heart\"?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 558,
+      "printed_end": 558,
+      "pdf": 578,
+      "scheme": "ccel"
+    }
+  },
+  "source_note": null,
+  "teaching": "Since even remembering wrongs is forbidden us, no loss justifies anger, which blinds the soul to Christ the meek.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "anger-blinds"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "remembrance-of-wrongs",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'This' looks forward and is explained in the same sentence.",
+      "reviewer_why": "\"This\" is resolved by \"viz.\""
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Rule plus its reason.",
+      "reviewer_why": "One whole teaching or image."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Sets anger against the vision of Christ.",
+      "reviewer_why": "Directly forms prayer, repentance or the inner life."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Freedom from anger for the sake of purity of heart runs through Cassian.",
+      "reviewer_why": "On the main line of the author's teaching."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Rage as sudden blindness to the eternal light.",
+      "reviewer_why": "Clear, quotable counsel."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Two consecutive sentences.",
+      "reviewer_why": "Context read before and after; the cut does not change the meaning."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Accepted.",
+    "code": null,
+    "lint_override": "'This' is cataphoric, explained immediately by 'viz.'; it does not point outside the excerpt.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

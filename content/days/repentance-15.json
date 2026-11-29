@@ -33,7 +33,7 @@
     },
     "paragraphs": [
       "Abba Pinufius sets the goal of repentance high. Its full description is never again to yield to the sins for which we repent, and its proof is that their very love has been driven out of the heart. Pope Shenouda shows where most of us stand on the way to that goal. You were a sinner, he says, and you are still a sinner; the difference is that once you sinned without noticing, and now you know what you are and struggle, with the grace of the Lord, to repent. In the same passage he adds that repentance remains with a person all his life. The two teachers do not contradict each other: one names the end, the other the long road. St Hesychios then speaks to the moment when that road seems too long, in trouble, despair or lost hope. We should do as David did, pouring out our hearts to God and telling Him our needs just as they are, because He can make the burden light and save us from the dejection that corrupts.",
-      "David's prayer in the cave is the model St Hesychios has in mind: [[s1]]. Nothing is arranged or improved before it is brought to God. Christ praises the same plainness in the publican, whom Pope Shenouda recalls in this very chapter: [[s2]]. The publican does not claim that his sins are behind him, and that is why he goes home justified. Lifelong repentance, then, is not a weight of gloom but a steady honesty before God, which leaves no room for despair because it never stops speaking to Him. With that, each of us can ask what we are still carrying alone."
+      "David's prayer in the cave is the model St Hesychios has in mind: [[s1]]. Nothing is arranged or improved before it is brought to God. Christ praises the same plainness in the tax collector, whom Pope Shenouda recalls in this very chapter: [[s2]]. The tax collector does not claim that his sins are behind him, and that is why he goes home justified. Lifelong repentance, then, is not a weight of gloom but a steady honesty before God, which leaves no room for despair because it never stops speaking to Him. With that, each of us can ask what we are still carrying alone."
     ],
     "scripture": [
       {
@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "Luke 18:13",
-        "tr": "kjv",
-        "quote": "And the publican, standing afar off, would not lift up so much as his eyes unto heaven, but smote upon his breast, saying, God be merciful to me a sinner",
+        "tr": "rsv",
+        "quote": "But the tax collector, standing far off, would not even lift up his eyes to heaven, but beat his breast, saying, ‘God, be merciful to me a sinner!’",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Writer's flag checked: the Philokalia translation uses Hebrew/KJV psalm numbering (e.g. it cites Ps. 51:10 for 'Create in me a pure heart'), so Hesychios's 'cf. Ps. 142:2' is KJV 142:2 = Ps 141:2 LXX in our numbering, 'I will pour out before him my supplication: I will declare before him mine affliction'. The verse is correct and the LXX superscription (David in the cave) supports 'prayer in the cave'. LXX Ps 142:2 ('enter not into judgment') would have been wrong. Pinufius (Conf. 20.5) and Shenouda (Part Four, publican and lifelong repentance on the same page) verified; the difference between end and road is stated, not smoothed.",
+      "notes": "Accepted. Writer's flag checked: the Philokalia translation uses Hebrew/KJV psalm numbering (e.g. it cites Ps. 51:10 for 'Create in me a pure heart'), so Hesychios's 'cf. Ps. 142:2' is KJV 142:2 = Ps 141:2 LXX in our numbering, 'I will pour out before him my supplication: I will declare before him mine affliction'. The verse is correct and the LXX superscription (David in the cave) supports 'prayer in the cave'. LXX Ps 142:2 ('enter not into judgment') would have been wrong. Pinufius (Conf. 20.5) and Shenouda (Part Four, publican and lifelong repentance on the same page) verified; the difference between end and road is stated, not smoothed. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 18:13 RSV; publican -> tax collector throughout. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

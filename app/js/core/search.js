@@ -15,11 +15,14 @@
 //   browser on first use from the content bundle (no extra download).
 //
 // ask() returns at most 3 days, then at most 6 sayings with at most 2 per
-// Father. Nothing here generates text: results are IDs of reviewed records.
+// Father and 2 per work, ranked by the index weight, then by what the passage
+// says (query words in the text), ordinary days before feasts. A query that
+// names a crisis sets `crisis` so the view can show a safety card first.
+// Nothing here generates text: results are IDs of reviewed records.
 
 import { fold, tokens, stem, editDistance } from "./normalize.js";
 
-export const ASK_LIMITS = Object.freeze({ days: 3, sayings: 6, perFather: 2 });
+export const ASK_LIMITS = Object.freeze({ days: 3, sayings: 6, perFather: 2, perWork: 2 });
 
 // Accept either an array of records or an {id: record} map.
 export function asList(x) {
@@ -95,8 +98,82 @@ export function buildAskIndex(content) {
     const sortPairs = (m) => [...m.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
     ask[key] = { themes: [...e.themes].sort(), days: sortPairs(e.days), sayings: sortPairs(e.sayings) };
   }
-  return { version: 1, ask };
+  const out = { version: 1, ask };
+  // The crisis list travels with the index when the content carries it.
+  if (Array.isArray(content.crisis_terms) && content.crisis_terms.length) out.crisis_terms = [...content.crisis_terms];
+  if (typeof content.crisis_theme === "string") out.crisis_theme = content.crisis_theme;
+  return out;
 }
+
+// ---------------------------------------------------------------- crisis safety
+
+// Used when the content carries no `crisis_terms` (content/themes.json). Matched
+// on the folded query by whole-word phrase containment.
+export const BUILTIN_CRISIS_TERMS = Object.freeze([
+  "suicide", "suicidal", "kill myself", "killing myself", "want to die", "wanna die", "wish i was dead",
+  "wish i were dead", "end my life", "ending my life", "end it all", "take my life", "self harm", "selfharm",
+  "harm myself", "hurt myself", "cut myself", "cutting myself", "no reason to live", "better off dead",
+  "dont want to live", "do not want to live", "dont want to be alive",
+]);
+export const DEFAULT_CRISIS_THEME = "hope-against-despair";
+
+/** {terms, theme} from the search index, the content bundle or the built-in list. */
+export function crisisConfig(askIndex, content) {
+  const src = [askIndex, content, content && content.themes_meta, content && !Array.isArray(content.themes) && content.themes];
+  let terms = null, theme = null;
+  for (const o of src) {
+    if (!o || typeof o !== "object") continue;
+    if (!terms && Array.isArray(o.crisis_terms) && o.crisis_terms.length) terms = o.crisis_terms;
+    if (!theme && typeof o.crisis_theme === "string") theme = o.crisis_theme;
+  }
+  // A theme record may carry them too.
+  for (const t of asList(content && content.themes)) {
+    if (!terms && t && Array.isArray(t.crisis_terms) && t.crisis_terms.length) { terms = t.crisis_terms; theme = theme || t.id; }
+  }
+  const list = [...new Set([...(terms || []), ...BUILTIN_CRISIS_TERMS].map((x) => fold(x)).filter(Boolean))];
+  return { terms: list, theme: theme || DEFAULT_CRISIS_THEME };
+}
+
+export function isCrisis(query, config) {
+  const q = ` ${fold(query)} `;
+  if (q.trim() === "") return false;
+  return config.terms.some((t) => q.includes(` ${t} `));
+}
+
+// ---------------------------------------------------------------- query matching
+
+// Everyday words that the theme registry may not list; each is tried as an
+// extra index term only when the word itself matches nothing. Content
+// synonyms always win: these only fill gaps.
+const QUERY_ALIASES = Object.freeze({
+  angry: ["anger"], mad: ["anger"], rage: ["anger"], furious: ["anger"], temper: ["anger"],
+  envy: ["envy", "jealousy", "not envying"], envious: ["envy", "jealousy"], jealous: ["jealousy", "envy"],
+  depression: ["despair", "dejection", "hope"], depressed: ["despair", "dejection"], hopeless: ["despair", "hope"],
+  suicide: ["despair", "hope"], suicidal: ["despair", "hope"], die: ["despair", "remembrance of death"],
+  sad: ["sadness", "dejection", "grief"], sadness: ["dejection", "grief"], unhappy: ["dejection"],
+  grief: ["grief", "mourning", "inward grief"], grieving: ["grief", "mourning"], mourning: ["mourning", "grief"],
+  lonely: ["loneliness", "solitude", "stillness"], alone: ["solitude"], loneliness: ["solitude"],
+  tired: ["acedia", "weariness", "sloth"], weary: ["acedia", "weariness"], exhausted: ["acedia"],
+  lazy: ["acedia", "sloth", "laziness"], laziness: ["acedia", "sloth"], bored: ["acedia"], boredom: ["acedia"],
+  money: ["avarice", "greed", "possessions", "almsgiving", "poverty"], rich: ["avarice", "possessions"],
+  greed: ["avarice"], greedy: ["avarice"],
+  lust: ["chastity", "lust"], porn: ["chastity", "lust"], pornography: ["chastity"], sex: ["chastity"],
+  sleep: ["vigil", "sleep"], sleepy: ["vigil"],
+  logismoi: ["thoughts", "guarding the thoughts", "logismoi"], thoughts: ["thoughts"],
+  god: ["love of god", "god"], afraid: ["fear"], scared: ["fear"], anxious: ["anxiety", "fear", "worry"],
+  anxiety: ["fear", "worry"], worried: ["worry", "anxiety", "fear"],
+  death: ["remembrance of death", "death"], dying: ["remembrance of death"],
+  judging: ["not judging", "judging others"], judge: ["not judging"], judgmental: ["not judging"],
+  distracted: ["attention in prayer", "distraction"], distraction: ["attention in prayer"],
+  proud: ["pride"], vain: ["vainglory"], arrogant: ["pride"],
+  forgive: ["forgiveness"], resentment: ["forgiveness", "remembrance of wrongs"], grudge: ["forgiveness"],
+  humble: ["humility"], fear: ["fear"],
+});
+
+const STOP = new Set(["the", "and", "can", "cant", "dont", "how", "why", "feel", "get", "keep", "about", "when",
+  "what", "with", "for", "too", "much", "very", "really", "always", "never", "im", "ive", "just", "want", "help",
+  "others", "other", "someone", "people", "myself", "during", "while", "from", "into", "your", "this", "that"]);
+const PHRASE_STOP = new Set(["a", "an", "the", "of", "to", "my", "i", "in", "on", "at", "during", "while", "with", "is", "am", "be"]);
 
 // Precomputed lookup structures for a given ask index (cached per object).
 const prepared = new WeakMap();
@@ -104,25 +181,41 @@ function prepare(askIndex) {
   if (prepared.has(askIndex)) return prepared.get(askIndex);
   const single = [];
   const phrases = [];
+  const byStem = new Map();
   for (const key of Object.keys(askIndex.ask || {})) {
     const words = key.split(" ");
-    if (words.length === 1) single.push({ key, stem: stem(key) });
-    else {
-      const sig = words.filter((w) => !["a", "an", "the", "of", "to", "my", "i"].includes(w));
+    if (words.length === 1) {
+      const st = stem(key);
+      single.push({ key, stem: st });
+      if (!byStem.has(st)) byStem.set(st, []);
+      byStem.get(st).push(key);
+    } else {
+      const sig = words.filter((w) => !PHRASE_STOP.has(w));
       phrases.push({ key, stems: (sig.length ? sig : words).map(stem) });
     }
   }
-  const p = { single, phrases };
+  const p = { single, phrases, byStem };
   prepared.set(askIndex, p);
   return p;
 }
 
-function containsSequence(hay, needle) {
-  outer: for (let i = 0; i + needle.length <= hay.length; i++) {
-    for (let j = 0; j < needle.length; j++) if (hay[i + j] !== needle[j]) continue outer;
-    return true;
+// The phrase's stems appear in the query in order, with at most `gap` other
+// words between two of them ("distracted during prayer" ~ "distracted in prayer").
+function inOrder(hay, needle, gap = 2) {
+  for (let start = 0; start < hay.length; start++) {
+    if (hay[start] !== needle[0]) continue;
+    let pos = start, ok = true;
+    const used = [start];
+    for (let j = 1; j < needle.length; j++) {
+      let found = -1;
+      for (let k = pos + 1; k <= Math.min(hay.length - 1, pos + 1 + gap); k++) if (hay[k] === needle[j]) { found = k; break; }
+      if (found < 0) { ok = false; break; }
+      used.push(found);
+      pos = found;
+    }
+    if (ok) return used;
   }
-  return false;
+  return null;
 }
 
 // Which index terms a query matches, with a confidence multiplier.
@@ -130,7 +223,7 @@ export function matchTerms(query, askIndex) {
   const out = new Map();
   const q = fold(query);
   if (!q || !askIndex || !askIndex.ask) return out;
-  const { single, phrases } = prepare(askIndex);
+  const { single, phrases, byStem } = prepare(askIndex);
   const all = q.split(" ");
   const qStems = all.map(stem);
   const set = (key, m) => { if ((out.get(key) || 0) < m) out.set(key, m); };
@@ -138,46 +231,89 @@ export function matchTerms(query, askIndex) {
   // Words inside a matched phrase are not matched again on their own, so
   // "can't pray" means dryness in prayer rather than prayer in general.
   const consumed = new Set();
-  const consume = (st) => { for (let i = 0; i < qStems.length; i++) if (st.includes(qStems[i])) consumed.add(i); };
-  if (askIndex.ask[q]) { set(q, 1); consume(qStems); }
+  if (askIndex.ask[q]) { set(q, 1); all.forEach((_, i) => consumed.add(i)); }
   for (const p of phrases) {
-    if (containsSequence(qStems, p.stems)) {
-      set(p.key, q.includes(p.key) ? 1 : 0.9);
-      consume(p.stems);
+    const used = inOrder(qStems, p.stems);
+    if (used) {
+      const exact = used.length === p.stems.length && used[used.length - 1] - used[0] === used.length - 1;
+      set(p.key, q.includes(p.key) ? 1 : exact ? 0.95 : 0.85);
+      for (const i of used) consumed.add(i);
     }
   }
-  const sig = all.filter((t, i) => !consumed.has(i) && t.length >= 3 &&
-    !["the", "and", "can", "cant", "dont", "how", "why", "feel", "get", "keep", "about"].includes(t));
-  for (const tok of sig) {
+  const sig = all.map((t, i) => [t, i]).filter(([t, i]) => !consumed.has(i) && t.length >= 3 && !STOP.has(t));
+  for (const [tok] of sig) {
     const st = stem(tok);
-    for (const s of single) {
-      if (s.key === tok) set(s.key, 1);
-      else if (s.stem === st) set(s.key, 0.9);
-      else if (tok.length >= 5 && s.key.length >= 5) {
+    let hit = false;
+    if (askIndex.ask[tok]) { set(tok, 1); hit = true; }
+    for (const key of byStem.get(st) || []) { set(key, 0.9); hit = true; }
+    if (!hit && tok.length >= 5) {
+      for (const s of single) {
+        if (s.key.length < 5) continue;
         const max = tok.length >= 8 ? 2 : 1;
-        if (editDistance(tok, s.key, max) <= max) set(s.key, 0.6);
+        if (editDistance(tok, s.key, max) <= max) { set(s.key, 0.6); hit = true; }
       }
+    }
+    // Fill gaps with everyday aliases, never overriding the content's own terms.
+    const aliases = QUERY_ALIASES[tok] || QUERY_ALIASES[st] || [];
+    for (const al of aliases) {
+      const k = fold(al);
+      if (askIndex.ask[k]) set(k, hit ? 0.5 : 0.8);
+      else if (!k.includes(" ")) for (const key of byStem.get(stem(k)) || []) set(key, hit ? 0.45 : 0.75);
     }
   }
   return out;
 }
 
+// ---------------------------------------------------------------- ranking helpers
+
+// Deterministic, query-dependent jitter so that no book or ID range always wins a tie.
+function jitter(q, id) {
+  let h = 2166136261;
+  const str = `${q}|${id}`;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return ((h >>> 0) % 10007) / 10007;
+}
+
+const stemCache = new WeakMap();
+function stemsOf(rec, fields) {
+  let c = stemCache.get(rec);
+  if (c) return c;
+  const text = fields(rec).filter(Boolean).join(" ");
+  c = new Set(tokens(text).map(stem));
+  stemCache.set(rec, c);
+  return c;
+}
+const sayingText = (s) => [s.excerpt && s.excerpt.text, s.teaching];
+const dayText = (d) => [d.title, d.title, d.context_note, d.question, ...((d.meditation && d.meditation.paragraphs) || [])];
+const DAY_KIND_FACTOR = { ordinary: 1, feast: 0.7, "holy-week": 0.7, pascha: 0.7 };
+
 // Ask the Fathers. `content` is the content bundle (arrays or maps), used to
-// drop unpublished or withdrawn records and to group sayings by Father.
+// drop unpublished or withdrawn records, to group sayings by Father and work,
+// and to break ties by what the passage actually says.
 export function ask(query, { askIndex, content, withdrawn = new Set(), limits = ASK_LIMITS } = {}) {
-  const result = { query: String(query || ""), matched: [], days: [], sayings: [] };
+  const result = { query: String(query || ""), matched: [], days: [], sayings: [], crisis: false };
   const idx = askIndex && askIndex.ask ? askIndex : buildAskIndex(content || {});
+  const crisis = crisisConfig(idx, content);
   const terms = matchTerms(query, idx);
-  if (!terms.size) return result;
+  const themeMap = new Map(asList(content && content.themes).map((t) => [t.id, t]));
+  if (isCrisis(query, crisis)) {
+    result.crisis = true;
+    // Passages of hope still follow the safety card.
+    const t = themeMap.get(crisis.theme);
+    for (const key of [t && t.label, crisis.theme.replace(/-/g, " "), "hope"]) {
+      const k = fold(key);
+      if (k && idx.ask[k]) { terms.set(k, Math.max(terms.get(k) || 0, 1.2)); break; }
+    }
+  }
 
   const dayMap = new Map(asList(content && content.days).map((d) => [d.id, d]));
   const sayMap = new Map(asList(content && content.sayings).map((s) => [s.id, s]));
-  const themeMap = new Map(asList(content && content.themes).map((t) => [t.id, t]));
   const dayScore = new Map(), sayScore = new Map(), themeScore = new Map();
   // Several matched words for the same theme ("prayer", "praying") count once.
   const best = new Map();
   for (const [key, m] of terms) {
     const e = idx.ask[key];
+    if (!e) continue;
     const sig = e.themes && e.themes.length ? e.themes.join(",") : `#${key}`;
     if (!best.has(sig) || best.get(sig)[1] < m) best.set(sig, [key, m]);
   }
@@ -187,26 +323,70 @@ export function ask(query, { askIndex, content, withdrawn = new Set(), limits = 
     for (const [id, w] of e.days || []) dayScore.set(id, (dayScore.get(id) || 0) + w * m);
     for (const [id, w] of e.sayings || []) sayScore.set(id, (sayScore.get(id) || 0) + w * m);
   }
-  const rank = (m) => [...m.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
 
-  for (const [id, score] of rank(dayScore)) {
+  // Content relevance: the query's words and the matched terms' words in the text.
+  const q = fold(query);
+  const want = new Set();
+  for (const t of tokens(query)) if (t.length >= 3 && !STOP.has(t)) want.add(stem(t));
+  for (const key of best.keys()) for (const t of tokens(key.startsWith("#") ? key.slice(1) : "")) want.add(stem(t));
+  for (const [key] of best.values()) for (const t of tokens(key)) if (t.length >= 3) want.add(stem(t));
+  const matchedThemes = new Set(themeScore.keys());
+  const relevance = (set) => { let n = 0; for (const w of want) if (set.has(w)) n++; return Math.min(n, 4); };
+
+  const dayRank = [...dayScore.entries()].map(([id, sc]) => {
+    const d = dayMap.get(id);
+    const f = d ? (DAY_KIND_FACTOR[d.kind || "ordinary"] ?? 0.8) : 1;
+    const rel = d ? relevance(stemsOf(d, dayText)) : 0;
+    return [id, sc * f + 0.25 * rel + 0.05 * jitter(q, id)];
+  }).sort((a, b) => b[1] - a[1]);
+  for (const [id, score] of dayRank) {
     if (result.days.length >= limits.days) break;
     const d = dayMap.get(id);
     if (dayMap.size && !isLive(d, withdrawn)) continue;
     result.days.push({ id, score });
   }
-  const perFather = new Map();
-  for (const [id, score] of rank(sayScore)) {
+
+  const sayRank = [...sayScore.entries()].map(([id, sc]) => {
+    const s = sayMap.get(id);
+    let rel = 0;
+    if (s) {
+      rel = relevance(stemsOf(s, sayingText));
+      const tagged = [...(s.subthemes || []), ...(s.day_themes || [])].filter((t) => matchedThemes.has(t)).length;
+      rel += Math.min(tagged, 2) * 0.5;
+    }
+    return [id, sc + 0.3 * rel + 0.05 * jitter(q, id)];
+  }).sort((a, b) => b[1] - a[1]);
+  const perFather = new Map(), perWork = new Map();
+  const perWorkLimit = limits.perWork ?? 2;
+  for (const [id, score] of sayRank) {
     if (result.sayings.length >= limits.sayings) break;
     const s = sayMap.get(id);
     if (sayMap.size && (!isLive(s, withdrawn) || (s.use && s.use !== "main"))) continue;
     const father = s ? s.speaker || s.saint : id;
-    const n = perFather.get(father) || 0;
-    if (n >= limits.perFather) continue;
-    perFather.set(father, n + 1);
-    result.sayings.push({ id, score, father });
+    const work = s ? s.work : id;
+    if ((perFather.get(father) || 0) >= limits.perFather) continue;
+    if ((perWork.get(work) || 0) >= perWorkLimit) continue;
+    perFather.set(father, (perFather.get(father) || 0) + 1);
+    perWork.set(work, (perWork.get(work) || 0) + 1);
+    result.sayings.push({ id, score, father, work });
   }
-  result.matched = rank(themeScore).map(([id]) => ({ id, label: (themeMap.get(id) || {}).label || id }));
+  result.matched = [...themeScore.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1))
+    .map(([id]) => ({ id, label: (themeMap.get(id) || {}).label || id }));
+
+  // Nothing in the theme index: fall back to the Fathers' own words.
+  if (!result.days.length && !result.sayings.length && content && want.size) {
+    const hits = createSearcher(content, { withdrawn }).search(query, { limit: 40 }).fathers;
+    for (const hit of hits) {
+      if (result.sayings.length >= limits.sayings) break;
+      const s = sayMap.get(hit.id);
+      if (!s) continue;
+      const father = s.speaker || s.saint;
+      if ((perFather.get(father) || 0) >= limits.perFather || (perWork.get(s.work) || 0) >= perWorkLimit) continue;
+      perFather.set(father, (perFather.get(father) || 0) + 1);
+      perWork.set(s.work, (perWork.get(s.work) || 0) + 1);
+      result.sayings.push({ id: s.id, score: hit.score, father, work: s.work, fulltext: true });
+    }
+  }
   return result;
 }
 
@@ -274,6 +454,12 @@ export function createSearcher(content, { withdrawn = new Set() } = {}) {
     const hits = new Map();
     const merge = (m, f) => { if (m) for (const [d, w] of m) hits.set(d, Math.max(hits.get(d) || 0, w * f)); };
     merge(index.post.get(st), 1);
+    if (!hits.size && tok.length >= 5 && st.length >= 4) {
+      // A typo ("angre"): the nearest stems in the vocabulary, at lower weight.
+      for (const v of index.vocab) {
+        if (Math.abs(v.length - st.length) <= 1 && editDistance(st, v, 1) <= 1) merge(index.post.get(v), 0.6);
+      }
+    }
     if (isLast && tok.length >= 2) {
       // Prefix match on the word being typed.
       let lo = 0, hi = index.vocab.length;

@@ -39,15 +39,15 @@
       {
         "id": "s1",
         "ref": "Mt 5:44",
-        "tr": "kjv",
-        "quote": "Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you",
+        "tr": "rsv",
+        "quote": "Love your enemies and pray for those who persecute you",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Eph 4:26",
-        "tr": "kjv",
-        "quote": "Be ye angry, and sin not: let not the sun go down upon your wrath",
+        "tr": "rsv",
+        "quote": "Be angry but do not sin; do not let the sun go down on your anger",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one fix in our words. Symeon Practical Texts 20, Silouan (the Holy Spirit teaches love of enemies; no wish for their torment; his 'hell' kept as eternal torment, no universalist reading) and Isaiah Disc. 3 agree. Fixed in place: 'not from our own effort but from the Holy Spirit' became 'not from our own resources but from the Holy Spirit', so the sentence does not set Silouan against Symeon's struggle (synergy). Mt 5:44 and Eph 4:26 checked.",
+      "notes": "Accepted with one fix in our words. Symeon Practical Texts 20, Silouan (the Holy Spirit teaches love of enemies; no wish for their torment; his 'hell' kept as eternal torment, no universalist reading) and Isaiah Disc. 3 agree. Fixed in place: 'not from our own effort but from the Holy Spirit' became 'not from our own resources but from the Holy Spirit', so the sentence does not set Silouan against Symeon's struggle (synergy). Mt 5:44 and Eph 4:26 checked. fix round 1 re-check (2026-11-28): Mt 5:44 and Eph 4:26 RSV checked; fit. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

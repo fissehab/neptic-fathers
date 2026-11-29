@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "Lk 18:1",
-        "tr": "kjv",
-        "quote": "men ought always to pray, and not to faint",
+        "tr": "rsv",
+        "quote": "they ought always to pray and not lose heart",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Abba Daniel, rightly named as Cassian's speaker (Conf. 4.3, the three causes of dryness, answering Cassian and Germanus), Isaac Hom. 20 (God permits coldness to train us; if we rouse ourselves a little, grace returns) and Fr Matthew on aridity agree. Isaac's synergy is stated as he states it, with grace as the giver; no semi-Pelagian reading. Ps 62:1 (63:1 KJV) and Lk 18:1 checked.",
+      "notes": "Accepted. Abba Daniel, rightly named as Cassian's speaker (Conf. 4.3, the three causes of dryness, answering Cassian and Germanus), Isaac Hom. 20 (God permits coldness to train us; if we rouse ourselves a little, grace returns) and Fr Matthew on aridity agree. Isaac's synergy is stated as he states it, with grace as the giver; no semi-Pelagian reading. Ps 62:1 (63:1 KJV) and Lk 18:1 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 18:1 RSV (not lose heart). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

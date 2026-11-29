@@ -31,21 +31,21 @@
     },
     "paragraphs": [
       "Called to a council that was to judge a brother, St Moses at first refused to go; when pressed, he came carrying a leaking jug filled with water. Asked what it meant, he said that his sins were running out behind him unseen, and yet he was coming to judge the errors of another. Abba Isaiah explains why judgment is so dangerous for the one who judges. We are all like patients in a sickroom, each with his own affliction, and some wounds have begun to heal; but harmful food makes them break out again, and judging or despising others is that food, sending the penitent back to the beginning of repentance. St Isaac then gives the positive command. Love sinners while hating their works; do not despise anyone for his faults, lest you be tempted by the same, remembering that you share the earthly nature of Adam and are clothed with his weakness.",
-      "The Lord's question is the jug of St Moses put into words: [[s1]]. The one who looks honestly at his own sins has no time left to measure a brother's. St Paul adds the reason St Isaac gives: [[s2]]. Restoration, not condemnation, is the work of the spiritual, and it is done in meekness by one who knows his own frailty. On the feast of St Moses, the robber who became a saint through repentance, the question is about the jug each of us carries."
+      "The Lord's question is the jug of St Moses put into words: [[s1]]. The log we fail to notice is what St Moses carried in his jug, our own sins running out behind us unseen. The one who looks honestly at his own sins has no time left to measure a brother's. St Paul adds the reason St Isaac gives: [[s2]]. Whoever knows that he too may fall will not condemn, but will help a brother up gently, aware of his own frailty. On the feast of St Moses, the robber who became a saint through repentance, the question is about the jug each of us carries."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Matt 7:3",
-        "tr": "kjv",
-        "quote": "And why beholdest thou the mote that is in thy brother's eye, but considerest not the beam that is in thine own eye?",
+        "tr": "rsv",
+        "quote": "Why do you see the speck that is in your brother’s eye, but do not notice the log that is in your own eye?",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Gal 6:1",
-        "tr": "kjv",
-        "quote": "restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted",
+        "ref": "1 Cor 10:12",
+        "tr": "rsv",
+        "quote": "let any one who thinks that he stands take heed lest he fall",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Moses 2 (Ward PDF 172), Isaiah Disc. 8 and Isaac Hom. 5 read in context. Life checked: Ward's headnote calls him 'Moses, called the Robber or the Negro', 'a released slave who lived as a robber in Nitria', trained by Isidore, ordained priest, one of the great fathers of Scetis, martyred with seven others by barbarians. The Coptic Synaxarium (Paona 24, copticchurch.net, read 2026-11-28) says he was 'a slave to people who worshiped the sun', was baptized by St Macarius, ordained priest, and killed by the barbarians 'with seven other brothers'; it calls him 'the Black'. Neither source uses 'Ethiopian', but the tradition does: Palladius (Lausiac History 19) calls him an Ethiopian by race, Zosimas Reflection 4 in this app's own Chryssavgis book has the priests say 'Get out, you Ethiopian', and saints.json lists the alias 'Moses the Ethiopian' (in late antique usage 'Ethiopian' means a black African from beyond Egypt's southern border, Kush). Fixed in place: 'a freed slave' became 'also called the Ethiopian, a former slave'. 'Former' fits all the sources (Ward 'released', saints.json 'dismissed for theft', the Synaxarium 'slave'). Matt 7:3 and Gal 6:1 verified. Note: saints.json's life of Moses says he carried 'a leaking basket of sand'. Ward's Moses 2, the saying used here, says a leaking jug filled with water. That is flagged in C_returns.json for the saints.json owner; this day follows Ward correctly.",
+      "notes": "Accepted. Moses 2 (Ward PDF 172), Isaiah Disc. 8 and Isaac Hom. 5 read in context. Life checked: Ward's headnote calls him 'Moses, called the Robber or the Negro', 'a released slave who lived as a robber in Nitria', trained by Isidore, ordained priest, one of the great fathers of Scetis, martyred with seven others by barbarians. The Coptic Synaxarium (Paona 24, copticchurch.net, read 2026-11-28) says he was 'a slave to people who worshiped the sun', was baptized by St Macarius, ordained priest, and killed by the barbarians 'with seven other brothers'; it calls him 'the Black'. Neither source uses 'Ethiopian', but the tradition does: Palladius (Lausiac History 19) calls him an Ethiopian by race, Zosimas Reflection 4 in this app's own Chryssavgis book has the priests say 'Get out, you Ethiopian', and saints.json lists the alias 'Moses the Ethiopian' (in late antique usage 'Ethiopian' means a black African from beyond Egypt's southern border, Kush). Fixed in place: 'a freed slave' became 'also called the Ethiopian, a former slave'. 'Former' fits all the sources (Ward 'released', saints.json 'dismissed for theft', the Synaxarium 'slave'). Matt 7:3 and Gal 6:1 verified. Note: saints.json's life of Moses says he carried 'a leaking basket of sand'. Ward's Moses 2, the saying used here, says a leaking jug filled with water. That is flagged in C_returns.json for the saints.json owner; this day follows Ward correctly. fix round 1 re-check (2026-11-28, theological-reviewer-A): Matt 7:3 RSV (speck/log); new own-words sentence linking the log to St Moses' jug is faithful to Ward Moses 2 (sins running out behind him unseen). s2 changed from Gal 6:1 to 1 Cor 10:12 RSV (take heed lest he fall); it carries St Isaac's stated reason (lest you be tempted by the same), so St Paul adds the reason St Isaac gives holds. The following sentence (will not condemn, but help a brother up gently) is now our application rather than the verse's words, but it is sound and not moralising. Accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

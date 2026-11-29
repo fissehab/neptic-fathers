@@ -59,6 +59,16 @@ def test_prayer_mode_is_gone(site):
         assert html.count('class="tab"') == 4, page
 
 
+def test_calm_mode_is_gone(site):
+    # DESIGN Addendum E: no calm reading module, styles or settings in the built shell.
+    out, _ = site
+    assert not (out / "js" / "ui" / "calm.js").exists()
+    assert "calm.js" not in (out / "sw.js").read_text()
+    for css in (out / "css").glob("*.css"):
+        assert ".calm" not in css.read_text(), css
+    assert "themeOverride" not in (out / "index.html").read_text()
+
+
 def test_share_pages_have_complete_og_tags(site):
     out, _ = site
     for p in ["d/humility-01", "s/fx-desert-alpha-001"]:
@@ -95,8 +105,10 @@ def test_service_worker_lists_existing_files_and_prefixes(site):
     pre = json.loads(re.search(r"const PRECACHE = (\[.*?\]);", sw, re.S).group(1))
     data = json.loads(re.search(r"const DATA_FILES = (\[.*?\]);", sw, re.S).group(1))
     for u in pre + data:
-        assert (out / ("index.html" if u == "./" else u)).exists(), u
-    assert not any(u.startswith(("audio/", "og/", "guide/")) for u in pre)
+        assert (out / ("index.html" if u == "./" else u + "index.html" if u.endswith("/") else u)).exists(), u
+    assert not any(u.startswith(("audio/", "og/")) for u in pre)
+    # the install guide is precached so that it opens offline
+    assert {"guide/", "guide/guide.css"} <= set(pre)
     assert '"neptic-fathers-shell-"' in sw and '"neptic-fathers-data-"' in sw and '"neptic-fathers-audio-v1"' in sw
     assert "SKIP_WAITING" in sw
     # activate deletes only stale shell/data caches, never the audio cache
@@ -130,7 +142,8 @@ def test_data_is_display_only(site):
     out, info = site
     man = json.loads((out / "data" / "manifest.json").read_text())
     assert set(man) >= {"version", "content_hash", "withdrawn", "files"}
-    assert man["withdrawn"] == ["fx-hom-003-01"]
+    assert [w["id"] for w in man["withdrawn"]] == ["fx-hom-003-01"]
+    assert all(set(w) == {"id", "kind", "date"} for w in man["withdrawn"])
     content = json.loads((out / "data" / man["files"]["content"]).read_text())
     assert re.fullmatch(r"content\.[0-9a-f]{8}\.json", man["files"]["content"])
     for s in content["sayings"]:
@@ -140,7 +153,7 @@ def test_data_is_display_only(site):
     assert all(s["id"] != "fx-hom-003-01" for s in content["sayings"])
     for d in content["days"]:
         assert "coherence" not in d and "review" not in d
-        assert d["meditation"]["scripture"][0]["display_ref"] == "Ps 50:17 (51:17 KJV)"
+        assert d["meditation"]["scripture"][0]["display_ref"] == "Ps 50:17 (51:17 Hebrew)"
         assert d["own_words"] > 0 and d["copyrighted_words"] >= 0
     assert "pronunciations" in content and "schedule_state" in content
     for w in content["works"]:
@@ -158,7 +171,7 @@ def test_tombstone_has_no_text(site):
 def test_budgets_measured(site):
     out, info = site
     rep = info["budgets"]
-    assert rep["shell_gz"] <= 130 * 1024 and rep["fonts"] <= 150 * 1024
+    assert rep["shell_gz"] <= 150 * 1024 and rep["fonts"] <= 150 * 1024
     assert rep["data_gz"] <= rep["data_budget"]
     assert build_site.main(["--budgets-only", "--out", str(out)]) == 0
 

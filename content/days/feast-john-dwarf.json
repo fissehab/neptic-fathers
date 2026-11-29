@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "Luke 23:41",
-        "tr": "kjv",
-        "quote": "And we indeed justly; for we receive the due reward of our deeds",
+        "tr": "rsv",
+        "quote": "And we indeed justly; for we are receiving the due reward of our deeds",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. John the Dwarf 21, Zosimas Reflection 4 and Cassian Conf. 18.11 (Piamun) read in context. Life facts (Scetis, obedience, the dry stick) agree with Ward, the Synaxarium entry in feasts.json and saints.json. Ps 140:4 (the Fathers' verse against self-justification) and Luke 23:41 verified. The Piamun passage (Conf. 18.11, humility proved by bearing accusation calmly) is distinct from humility-11's (Conf. 18.13, patience needs humility, not the desert): different chapters, different points, and each context note describes its own. Fixed in place: Luke 23:39 says only that the other thief 'railed on him, saying, If thou be Christ, save thyself and us'; 'blaming everyone but himself' went beyond the text, now 'only railed at Christ, demanding to be saved'.",
+      "notes": "Accepted. John the Dwarf 21, Zosimas Reflection 4 and Cassian Conf. 18.11 (Piamun) read in context. Life facts (Scetis, obedience, the dry stick) agree with Ward, the Synaxarium entry in feasts.json and saints.json. Ps 140:4 (the Fathers' verse against self-justification) and Luke 23:41 verified. The Piamun passage (Conf. 18.11, humility proved by bearing accusation calmly) is distinct from humility-11's (Conf. 18.13, patience needs humility, not the desert): different chapters, different points, and each context note describes its own. Fixed in place: Luke 23:39 says only that the other thief 'railed on him, saying, If thou be Christ, save thyself and us'; 'blaming everyone but himself' went beyond the text, now 'only railed at Christ, demanding to be saved'. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 23:41 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

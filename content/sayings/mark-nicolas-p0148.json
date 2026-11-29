@@ -1,0 +1,99 @@
+{
+  "id": "mark-nicolas-p0148",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-nicolas",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter to Nicolas the Solitary"
+  },
+  "excerpt": {
+    "text": "You should continually and unceasingly call to mind all the blessings which God in His love has bestowed upon you in the past, and still bestows for the salvation of your soul. You must not let forgetfulness of evil or laziness make you grow unmindful of these many and great blessings, and so pass the rest of your life uselessly and ungratefully.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 148,
+      "printed_end": 148,
+      "pdf": 100,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Begin the life according to God by constantly recalling His past and present blessings, lest forgetfulness and laziness make the whole of life ungrateful.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "memory",
+    "forgetfulness"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "remembrance-of-god",
+    "thankful-remembrance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Direct counsel with its own subject.",
+      "reviewer_why": "Direct second-person counsel, nothing dangling."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "One counsel; the next sentence (what the recollection produces) is left out but not needed.",
+      "reviewer_why": "Positive and negative halves of one counsel; the fruit (thanksgiving) follows just after."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A daily practice: recall God's blessings.",
+      "reviewer_why": "Practical daily remembrance of God's blessings."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "The opening counsel of the Letter, on which Mark builds the whole method.",
+      "reviewer_why": "Remembrance of blessings against ingratitude is the first counsel of the letter."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Uselessly and ungratefully'.",
+      "reviewer_why": "'Uselessly and ungratefully' is a striking close."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a sentence end; Mark's meaning is unchanged.",
+      "reviewer_why": "Context supports it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Letter to Nicolas, opening counsel (p. 148): 'This, my son, is how you should begin...'; the excerpt drops that framing and gives the counsel itself. The next sentence says this recollection moves the heart to thanksgiving, confirming the reading.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

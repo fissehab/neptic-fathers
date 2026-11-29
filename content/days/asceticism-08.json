@@ -33,20 +33,20 @@
     },
     "paragraphs": [
       "St Ignatius Brianchaninov lifts our eyes to where the narrow way goes. It rises from the earth, leads out of the darkness of vanity, and ends before the face of God in unending light. Abba Abraham then answers the objection every struggler feels: if the way is so blessed, why does it feel so hard? The way of the Lord, he says, has its own refreshment when it is kept according to His law. What wearies us is the effort we spend trying at the same time to follow the crooked and perverse ways of this world, and the troubles our distractions bring upon us. The Macarian homily then weighs the labour against the hope. One who longs to reign with Christ through endless ages will welcome the conflicts, labours and temptations of so short a life, even to death.",
-      "The Lord speaks of both truths, and the Fathers hold them together. He says the way is hard to find: [[s1]]. And He says that those who come to Him find rest: [[s2]]. Abba Abraham, in the conference from which today's saying comes, takes up this second promise: the narrowness belongs to the way, but the heaviness comes from a divided heart. The Macarian homily keeps the end in view, for a road is measured by where it leads, and this one leads to life. Labour is real on this road, but it is the labour of love walking toward the light, not the weariness of a heart pulled two ways. The question for today is about one crooked path we still try to walk alongside the narrow one."
+      "The Lord speaks of both truths, and the Fathers hold them together. He says the way is hard and few find it: [[s1]]. And He says that those who come to Him find rest: [[s2]]. Abba Abraham, in the conference from which today's saying comes, takes up this second promise: the narrowness belongs to the way, but the heaviness comes from a divided heart. The Macarian homily keeps the end in view, for a road is measured by where it leads, and this one leads to life. Labour is real on this road, but it is the labour of love walking toward the light, not the weariness of a heart pulled two ways. The question for today is about one crooked path we still try to walk alongside the narrow one."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Matt 7:14",
-        "tr": "kjv",
-        "quote": "Because strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it",
+        "tr": "rsv",
+        "quote": "For the gate is narrow and the way is hard, that leads to life, and those who find it are few",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Matt 11:30",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": "For my yoke is easy, and my burden is light",
         "allusion_keywords": null
       }
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Brianchaninov, Arena intro, Cassian Conf. 24.25 (Abraham, who himself quotes Matt 11:30) and Macarius Hom. 5.6 read in context. Matt 7:14 and Matt 11:30 verified.",
+      "notes": "Accepted. Brianchaninov, Arena intro, Cassian Conf. 24.25 (Abraham, who himself quotes Matt 11:30) and Macarius Hom. 5.6 read in context. Matt 7:14 and Matt 11:30 verified. fix round 1 re-check (2026-11-28): Mt 7:14 and Mt 11:30 RSV checked; 'the way is hard and few find it' now matches the RSV wording. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

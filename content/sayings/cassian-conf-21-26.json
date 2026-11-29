@@ -13,10 +13,10 @@
     "number": 21,
     "paragraph": 26,
     "abba": null,
-    "label": "Conference 21, ch. 26 (Abba Theonas)"
+    "label": "21.26 (Abba Theonas)"
   },
   "excerpt": {
-    "text": "when men waking from sleep and arising with renewed activity after their rest, before they take in any impulse or thought in their heart, or admit any recollection or consideration of business consecrate their first and earliest thoughts as divine offerings, what are they doing indeed but rendering the firstfruits of their produce through the High Priest Jesus Christ for the enjoyment of this life and a figure of the daily resurrection?",
+    "text": "For when men waking from sleep and arising with renewed activity after their rest, before they take in any impulse or thought in their heart, or admit any recollection or consideration of business consecrate their first and earliest thoughts as divine offerings, what are they doing indeed but rendering the firstfruits of their produce through the High Priest Jesus Christ for the enjoyment of this life and a figure of the daily resurrection?",
     "ocr": false,
     "ocr_corrections": [],
     "page": {
@@ -90,7 +90,7 @@
     "reviewer": "accept",
     "reason": "Reviewer: Accepted. Lower-case start is the CCEL heading word.",
     "code": null,
-    "lint_override": null,
+    "lint_override": "'For' opens a full sentence that names its own subject (the first thoughts offered on waking) and ends at its own question mark.",
     "theology": null,
     "date": "2026-11-28"
   },

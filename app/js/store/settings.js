@@ -2,15 +2,16 @@
 //
 // Keys (all prefixed "neptic-fathers:"):
 //   theme          "auto" | "light" | "sepia" | "dark"
-//   eveningTheme   "sepia" | "dark" | "off"   (Auto only; 19:00-06:00)
+//   eveningTheme   "sepia" | "dark" | "off"   (Auto only; about sunset to sunrise)
 //   textSize       87.5 | 100 | 112.5 | 125 | 150
 // Voice, speed and the default Listen mode belong to the audio module
 // (app/js/audio/voices.js, keys "neptic-fathers:audio.*"); Settings calls it.
 //   reminder       {enabled, time: "HH:MM"}
-//   themeOverride  {theme, until}  a manual choice from calm mode, held until
-//                  the next evening boundary
-// The inline boot script in index.html reads theme, eveningTheme,
-// themeOverride and textSize before first paint, using the same rules.
+//   highlightTheme true (default): the day's theme words are highlighted in the sayings
+//   introDismissed true once the first-run note on Today is closed
+//   offlineReadyShown true once "Ready to read offline" has been shown
+// The inline boot script in index.html reads theme, eveningTheme and
+// textSize before first paint, using the same rules.
 
 export const PREFIX = "neptic-fathers:";
 export const TEXT_SIZES = Object.freeze([87.5, 100, 112.5, 125, 150]);
@@ -23,7 +24,9 @@ export const DEFAULTS = Object.freeze({
   eveningTheme: "sepia",
   textSize: 100,
   reminder: Object.freeze({ enabled: false, time: "07:00" }),
-  themeOverride: null,
+  introDismissed: false,
+  offlineReadyShown: false,
+  highlightTheme: true,
 });
 
 const VALID = {
@@ -31,7 +34,9 @@ const VALID = {
   eveningTheme: (v) => ["sepia", "dark", "off"].includes(v),
   textSize: (v) => TEXT_SIZES.includes(v),
   reminder: (v) => v && typeof v.enabled === "boolean" && /^([01]\d|2[0-3]):[0-5]\d$/.test(v.time),
-  themeOverride: (v) => v === null || (v && ["light", "sepia", "dark"].includes(v.theme) && typeof v.until === "number"),
+  introDismissed: (v) => typeof v === "boolean",
+  highlightTheme: (v) => typeof v === "boolean",
+  offlineReadyShown: (v) => typeof v === "boolean",
 };
 
 let storage = (() => {
@@ -97,30 +102,49 @@ export function onChange(fn) {
   return () => listeners.delete(fn);
 }
 
-export function isEvening(now = new Date()) {
-  const h = now.getHours();
-  return h >= EVENING_START || h < EVENING_END;
+// The evening window in minutes after local midnight: {set, rise}. Auto uses
+// approximate local sunset to sunrise (core/sun.js, cached by ui/theme.js under
+// "neptic-fathers:sun" for the boot script); 19:00–06:00 when unknown.
+export const DEFAULT_WINDOW = Object.freeze({ set: EVENING_START * 60, rise: EVENING_END * 60 });
+
+function validWindow(w) {
+  return w && Number.isFinite(w.set) && Number.isFinite(w.rise) && w.set > w.rise && w.set < 1440 && w.rise >= 0;
 }
 
-// The next 06:00 or 19:00 after `now`, as a Date.
-export function nextBoundary(now = new Date()) {
-  const y = now.getFullYear(), m = now.getMonth(), d = now.getDate(), h = now.getHours();
-  if (h < EVENING_END) return new Date(y, m, d, EVENING_END);
-  if (h < EVENING_START) return new Date(y, m, d, EVENING_START);
-  return new Date(y, m, d + 1, EVENING_END);
+export function isEvening(now = new Date(), win = DEFAULT_WINDOW) {
+  const w = validWindow(win) ? win : DEFAULT_WINDOW;
+  const m = now.getHours() * 60 + now.getMinutes();
+  return m >= w.set || m < w.rise;
+}
+
+// The next sunrise or sunset boundary after `now` (the same window is assumed
+// for tomorrow; the theme module recomputes at each boundary).
+export function nextBoundary(now = new Date(), win = DEFAULT_WINDOW) {
+  const w = validWindow(win) ? win : DEFAULT_WINDOW;
+  const y = now.getFullYear(), mo = now.getMonth(), d = now.getDate();
+  const m = now.getHours() * 60 + now.getMinutes();
+  const at = (day, mins) => new Date(y, mo, day, Math.floor(mins / 60), mins % 60);
+  if (m < w.rise) return at(d, w.rise);
+  if (m < w.set) return at(d, w.set);
+  return at(d + 1, w.rise);
 }
 
 // "light" | "sepia" | "dark" for the given settings and moment.
-export function resolveTheme({ theme, eveningTheme, themeOverride }, now = new Date(), prefersDark = false) {
-  if (themeOverride && themeOverride.until > now.getTime()) return themeOverride.theme;
+export function resolveTheme({ theme, eveningTheme }, now = new Date(), prefersDark = false, win = DEFAULT_WINDOW) {
   if (theme && theme !== "auto") return theme;
-  if (eveningTheme !== "off" && isEvening(now)) return eveningTheme;
-  return prefersDark ? "dark" : "light";
+  // The evening theme rests the eyes: it never makes a dark-mode screen
+  // lighter (ux H6). A system set to dark stays dark.
+  if (prefersDark) return "dark";
+  if (eveningTheme !== "off" && isEvening(now, win)) return eveningTheme;
+  return "light";
 }
 
-// A manual theme choice from calm mode holds until the next evening boundary.
-export function overrideTheme(themeName, now = new Date()) {
-  set("themeOverride", { theme: themeName, until: nextBoundary(now).getTime() });
+// Raw cached values outside the settings list (not shown in Settings).
+export function readRaw(key) {
+  try { const v = read(key); return v == null ? null : JSON.parse(v); } catch { return null; }
+}
+export function writeRaw(key, value) {
+  write(key, value == null ? null : JSON.stringify(value));
 }
 
 // Every localStorage key this app owns.

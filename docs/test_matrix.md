@@ -84,7 +84,6 @@ Run every share page that `deploy.sh` lists as changed.
 | 6.2 | 150% text size, wide screen (220 px rail with split view) | | | | | |
 | 6.3 | Light, Sepia and Dark: text readable and focus ring visible | | | | | |
 | 6.4 | Evening Sepia from 19:00 to 06:00 under Auto | | | | | |
-| 6.5 | Calm reading: larger text, section jumps I, II, III and Meditation; Esc closes | | | | | |
 | 6.6 | VoiceOver / TalkBack: role labels read inside the headings ("Saying 1 of 3, the teaching") | | | | | |
 
 ## 7. Reminder and data

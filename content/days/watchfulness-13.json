@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "Heb 4:13",
-        "tr": "kjv",
-        "quote": "Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of him with whom we have to do",
+        "tr": "rsv",
+        "quote": "And before him no creature is hidden, but all are open and laid bare to the eyes of him with whom we have to do",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Isaiah Disc. 15, Ladder 26 summary 38 and Macarius Hom. 31.3 ('seeking Him in thy thoughts', same paragraph) verified. Ps 138:2 LXX and Heb 4:13 verified.",
+      "notes": "Accepted. Isaiah Disc. 15, Ladder 26 summary 38 and Macarius Hom. 31.3 ('seeking Him in thy thoughts', same paragraph) verified. Ps 138:2 LXX and Heb 4:13 verified. fix round 1 re-check (2026-11-28): Heb 4:13 RSV checked; fits. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

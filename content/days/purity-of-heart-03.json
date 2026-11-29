@@ -39,7 +39,7 @@
       {
         "id": "s1",
         "ref": "Mt 6:21",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": "For where your treasure is, there will your heart be also",
         "allusion_keywords": null
       },
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accept. Read Cassian, On the Holy Fathers of Sketis pp. 94-97 (Abba Moses: purity of heart the immediate purpose, the kingdom the goal; rage over a needle; renunciation for love), Maximos, Theology I.5-18, Macarius Hom. 27.16-21 (Macarius himself cites Mt 6:21), and Ps 50:10. Sound and coherent. Fixed in place (our words): 'St Maximos shows why the same outward life can soften or harden' -> 'why the same light of God can soften one soul and harden another': in Maximos it is the one Sun of righteousness that softens wax and hardens clay.",
+      "notes": "Accept. Read Cassian, On the Holy Fathers of Sketis pp. 94-97 (Abba Moses: purity of heart the immediate purpose, the kingdom the goal; rage over a needle; renunciation for love), Maximos, Theology I.5-18, Macarius Hom. 27.16-21 (Macarius himself cites Mt 6:21), and Ps 50:10. Sound and coherent. Fixed in place (our words): 'St Maximos shows why the same outward life can soften or harden' -> 'why the same light of God can soften one soul and harden another': in Maximos it is the one Sun of righteousness that softens wax and hardens clay. fix round 1 re-check (2026-11-28, theological-reviewer-A): Mt 6:21 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -137,6 +137,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

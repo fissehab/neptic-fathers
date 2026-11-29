@@ -30,8 +30,8 @@
       "silouan-p0479": "Living with death always in mind preserves our first fervour, bringing humility and repentance, an undistracted mind and diligent prayer."
     },
     "paragraphs": [
-      "At the point of his own death, Archbishop Theophilus turned to Abba Arsenius and called him blessed, because he had always kept this hour in mind. At his end the archbishop recognised what the monk had practised all his life, and he praised Arsenius not for his learning or his austerity but for this one habit of the heart. St Philotheos of Sinai shows why such remembrance is blessed. Vivid mindfulness of death embraces many virtues: it begets grief for sin and self-control in all things, reminds the soul of judgment, gives birth to prayer and tears, guards the heart, frees it from attachment to material things, and makes it attentive and discerning. St Silouan applies this to a danger every believer meets. Many lose the first fervour of their conversion and never recover it; to keep it, we must live with the thought of death, for a soul even partly prepared for death is not afraid, humility and repentance come, earthly things are forgotten, and prayer stays diligent.",
-      "The wisdom of Sirach gives the counsel in one line: [[s1]]. Remembering the end orders everything we take in hand. And the Lord's word to the church of Ephesus names the loss St Silouan warns against: [[s2]]. Remembrance of death is not gloom; it keeps that first love alive, because it sets each day before the face of God. On the feast of St Theophilus, the question is about this present day."
+      "At the point of his own death, Archbishop Theophilus spoke of Abba Arsenius and called him blessed, because he had always kept this hour in mind. At his end the archbishop recognised what the monk had practised all his life, and he praised Arsenius not for his learning or his austerity but for this one habit of the heart. St Philotheos of Sinai shows why such remembrance is blessed. Vivid mindfulness of death embraces many virtues: it begets grief for sin and self-control in all things, reminds the soul of judgment, gives birth to prayer and tears, guards the heart, frees it from attachment to material things, and makes it attentive and discerning. St Silouan applies this to a danger every believer meets. Many lose the first fervour of their conversion and never recover it; to keep it, we must live with the thought of death, for a soul even partly prepared for death is not afraid, humility and repentance come, earthly things are forgotten, and prayer stays diligent.",
+      "The wisdom of Sirach gives the counsel in one line: [[s1]]. Remembering the end orders everything we take in hand. And the Lord's word to the church of Ephesus names the loss St Silouan warns against: [[s2]]. Remembrance of death is not gloom; it keeps alive the love we had at first, because it sets each day before the face of God. On the feast of St Theophilus, the question is about this present day."
     ],
     "scripture": [
       {
@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "Rev 2:4",
-        "tr": "kjv",
-        "quote": "Nevertheless I have somewhat against thee, because thou hast left thy first love",
+        "tr": "rsv",
+        "quote": "But I have this against you, that you have abandoned the love you had at first",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theophilus 5, Philotheos 38 and Silouan (Fr Stratonicos section, PDF 489) read in context. Life facts (archbishop from 385, †412) agree with Ward and saints.json; 'St' follows saints.json (honoured in the Coptic Church). Sir 7:36 and Rev 2:4 verified. Fixed in place: 'often visited the monks of the desert' overstated what is known (Ward notes an ambiguous relationship and the expulsion of the Origenist monks); now 'had close ties with the monks of the desert', as in saints.json.",
+      "notes": "Accepted. Theophilus 5, Philotheos 38 and Silouan (Fr Stratonicos section, PDF 489) read in context. Life facts (archbishop from 385, †412) agree with Ward and saints.json; 'St' follows saints.json (honoured in the Coptic Church). Sir 7:36 and Rev 2:4 verified. Fixed in place: 'often visited the monks of the desert' overstated what is known (Ward notes an ambiguous relationship and the expulsion of the Origenist monks); now 'had close ties with the monks of the desert', as in saints.json. fix round 1 re-check (2026-11-28): Theophilus/Arsenius fix confirmed: Theophilus (d. 412) died long before Arsenius (d. c. 449), and the saying has him speak of Arsenius at his death, so 'spoke of' replaces the inaccurate 'turned to'. Rev 2:4 RSV checked; 'keeps alive the love we had at first' echoes it. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

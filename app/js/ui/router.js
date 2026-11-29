@@ -3,7 +3,9 @@
 // node tests check it against routes.json; History() adds the browser part:
 // link interception, pushState, and "Back always reaches Today".
 
-const ID = "[a-z0-9]+(?:-[a-z0-9]+)*";
+// Content IDs are lowercase slugs; some registry IDs use "_" (work IDs such
+// as "mark_counsels"), so both separators are allowed. Never "..", "/" or capitals.
+export const ID = "[a-z0-9]+(?:[-_][a-z0-9]+)*";
 
 export function compile(route) {
   const names = [];

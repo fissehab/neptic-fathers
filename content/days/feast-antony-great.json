@@ -37,8 +37,8 @@
       {
         "id": "s1",
         "ref": "1 Cor 10:12",
-        "tr": "kjv",
-        "quote": "Wherefore let him that thinketh he standeth take heed lest he fall",
+        "tr": "rsv",
+        "quote": "Therefore let any one who thinks that he stands take heed lest he fall",
         "allusion_keywords": null
       },
       {
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Antony 7, Isaac Hom. 35 and Unseen Warfare 1.19 read in context. Life facts (†356, gave away his inheritance, withdrew deeper into the desert, disciples gathered) agree with saints.json and Ward. 1 Cor 10:12 and Ps 114:6 verified.",
+      "notes": "Accepted. Antony 7, Isaac Hom. 35 and Unseen Warfare 1.19 read in context. Life facts (†356, gave away his inheritance, withdrew deeper into the desert, disciples gathered) agree with saints.json and Ward. 1 Cor 10:12 and Ps 114:6 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -31,7 +31,7 @@
     },
     "paragraphs": [
       "St Arsenius, still living in the palace, asks God for the way of salvation, and the answer is a call: flee from men and you will be saved. It is a call to withdraw for God, not a contempt for people. Abba John in Cassian then adds a sober caution. Going away from others does not by itself heal our faults; if we retire before they are cured, their working is only held down, while the root of sin lies hidden and alive within us. Solitude reveals the soul; it does not replace repentance. Fr Matthew speaks to the one who has begun to seek quiet. Do not exhaust yourself trying to feel holy or to see something divine, he says, for God is not perceived by the senses. The only work of a retreat is to cease from all work, and in the same chapter he adds that we should simply wait for God in silence.",
-      "The Psalmist, surrounded by trouble in the city, longs for the same flight that Arsenius was given: [[s1]]. The Lord Himself made room for such withdrawal among His apostles, when crowds left them no leisure even to eat: [[s2]]. He calls them apart to rest with Him, not to escape their calling. Most of us cannot leave the world as Arsenius did, but each of us can set aside some still time, and come to it not seeking experiences, but bringing our faults to God and waiting for Him."
+      "The Psalmist, surrounded by trouble in the city, longs for the same flight that Arsenius was given: [[s1]]. The Lord Himself made room for such withdrawal among His apostles, when crowds left them no leisure even to eat: [[s2]]. He calls them away to rest with Him, not to escape their calling. Most of us cannot leave the world as Arsenius did, but each of us can set aside some still time, and come to it not seeking experiences, but bringing our faults to God and waiting for Him."
     ],
     "scripture": [
       {
@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "Mark 6:31",
-        "tr": "kjv",
-        "quote": "Come ye yourselves apart into a desert place, and rest a while",
+        "tr": "rsv",
+        "quote": "Come away by yourselves to a lonely place, and rest a while",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Arsenius 1, Abba John (Conf. 19.12, a former hermit who went back to the coenobium) and Matthew the Poor (Holy Silence; 'simply wait for God in silence' and the work of contrition follow on the same page) verified. 'Flee from men' is presented as withdrawal for God, not contempt. Ps 54:7 LXX and Mark 6:31 verified.",
+      "notes": "Accepted. Arsenius 1, Abba John (Conf. 19.12, a former hermit who went back to the coenobium) and Matthew the Poor (Holy Silence; 'simply wait for God in silence' and the work of contrition follow on the same page) verified. 'Flee from men' is presented as withdrawal for God, not contempt. Ps 54:7 LXX and Mark 6:31 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Mark 6:31 RSV; 'calls them away' matches. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

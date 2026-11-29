@@ -1,0 +1,131 @@
+{
+  "id": "thanksgiving-01",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Thanking the Giver of Every Good",
+  "theme": "thanksgiving",
+  "day_theme": "thanks-for-all-good",
+  "sayings": [
+    {
+      "id": "theodoros-century-073",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-thanks-p0013",
+      "role": "deepening"
+    },
+    {
+      "id": "brianchaninov-arena-30-p0225",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Theodoros the Great Ascetic, a monk of uncertain date, perhaps of the ninth century and sometimes identified with a bishop of Edessa, wrote A Century of Spiritual Texts, found in the Philokalia. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church, describes in The Life of Thanksgiving the levels of thanksgiving, the highest being thanks over tribulation. St Ignatius Brianchaninov (1807-1867), a Russian monk who later became a bishop, closes a chapter of The Arena with short sentences to repeat when troubles come; this is the fifth of them.",
+  "meditation": {
+    "meanings": {
+      "theodoros-century-073": "No one achieves holiness by his own powers: God is the cause of every good in us and is to be thanked for it, while the evils of sin and temptation belong to the demon who instigates them.",
+      "shenouda-thanks-p0013": "To bear tribulation is a virtue and to accept it greater, but to thank God for it with joy shows that we love the Giver and not only His gifts.",
+      "brianchaninov-arena-30-p0225": "A prayer of thanks for the small troubles God's providence allows, by which He exposes hidden passions and prepares us for His judgment."
+    },
+    "paragraphs": [
+      "St Theodoros begins by removing a hidden pride: no one should think that he endures suffering and grows in holiness by his own powers. God is the cause of every good in us, so we are to thank Him for whatever good we do; the evils that trouble us, the deceptions and temptations to sin, we are to ascribe to the demon who instigates them, never to God. Pope Shenouda carries thanksgiving further. To bear tribulation is a virtue and to accept it is greater, but to thank God for it with joy, and not as a mere duty, shows that we love the Giver and not only His gifts. St Ignatius gives words for this in the smallest troubles, thanking God for the tiny and trifling troubles His providence allows, by which He shows us passions we did not know and makes easier our answer at His judgment. The three agree: what St Theodoros gives to the demon is sin and its suggestion, while the troubles for which the others give thanks are trials that God permits for our healing.",
+      "The Apostle says the same of every good in us: [[s1]]. Even the will to do good is His gift, so our labour becomes a reason for thanks rather than for boasting. He also gives the rule that joins the three Fathers: [[s2]]. St Ignatius shows that this includes the small annoyances of an ordinary day, through which the Giver of every good is quietly at work for our salvation."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Phil 2:13",
+        "tr": "rsv",
+        "quote": "for God is at work in you, both to will and to work for his good pleasure",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Thess 5:16-18",
+        "tr": "rsv",
+        "quote": "give thanks in all circumstances; for this is the will of God in Christ Jesus for you",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which small trouble today can I thank God for, and which good thing have I been crediting to myself?",
+  "coherence": {
+    "agreement": "God is the cause of every good in us, so we give Him thanks for it; to thank Him also for tribulation, with joy, shows that we love the Giver and not only His gifts, and so we can thank Him even for small troubles that expose our passions and heal us.",
+    "roles": {
+      "core": "St Theodoros gives the core: no one achieves holiness by his own powers; God is the cause of every good in us, so give thanks to Him for whatever good you do.",
+      "deepening": "Pope Shenouda deepens it: to bear tribulation is a virtue, to accept it greater, and to thank God for it with joy shows that we love the Giver, not only His gifts.",
+      "application": "St Ignatius gives the prayer: 'I thank and glorify Thee, my Lord and God, for these tiny and trifling troubles', by which providence exposes hidden passions and prepares us for judgment."
+    },
+    "no_distortion": "'Thanks' is gratitude to God in all three. The 'evils that trouble you' which St Theodoros attributes to the demon are temptations to sin and sin itself; the tribulations for which Pope Shenouda and St Ignatius thank God are trials His providence permits for our healing, so the three agree and God is never made the author of evil. Ignatius' 'judgment' is the Last Judgment (judging-last-judgment) and 'hell' eternal torment (eternal-torment), named as what God's providence delivers us from, not as a threat.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern giving thanks to God as the source of all, in good and in trouble.",
+        "agreement": "Consistent: Shenouda and Ignatius extend Theodoros' 'thank the Cause of all good' to the troubles that also come from His hand.",
+        "progression": "Thanks for the good, thanks beyond endurance, a prayer to say in small troubles.",
+        "voices": "Sinai-Palestine, modern Coptic and Russian voices.",
+        "fit": "Similar length; Ignatius' prayer is the most personal."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Thanksgiving to God as the source of all good; the deepening and application carry it on to thanks for tribulation, so the 'every good' of the title widens.",
+        "agreement": "Theodoros gives the evils that trouble us to the demon, while Shenouda and Ignatius thank God for the tribulations His providence allows. They agree if Theodoros's 'evils' are read as temptations to sin and the others' troubles as permitted trials; the no-distortion note should say so.",
+        "progression": "Thank the Cause of every good, then thank even over tribulation (love the Giver, not the gifts), then a prayer of thanks for small troubles.",
+        "voices": "Three different Fathers (theodoros-great-ascetic, shenouda-iii, ignatius-brianchaninov); 3 era buckets (modern, russian-athonite, sinai-palestine).",
+        "fit": "Comparable length; Ignatius's prayer form is fitting."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4); every saying read in its source context.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted (new day, reviewed in full, theological-reviewer-A, fix round 1 re-check 2026-11-28). Theodoros Century 73 (Philokalia II, PDF 263, printed 30; context: ch. 72 on remembering sins for humility), Shenouda, The Life of Thanksgiving p. 13 (Thanksgiving Over Tribulation, the highest level), and Arena ch. 30 p. 225 (fifth of the short sentences for troubles) all read in context; the meditation is faithful to each. The no-distortion point is handled well in our words: Theodoros' evils ascribed to the demon are sin and its suggestion, while the troubles the others thank God for are trials He permits; God is never made the author of evil. Context note accurate (the Philokalia ascribes the Century to Theodoros of St Sabas, later bishop of Edessa, and dates it possibly to the 9th century). Phil 2:13 and 1 Thess 5:18 RSV verified and apt. Question sound. No seasonal wording.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
+      },
+      {
+        "stage": "publish",
+        "by": "composer",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

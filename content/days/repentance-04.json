@@ -34,20 +34,20 @@
     },
     "paragraphs": [
       "St Peter of Damaskos speaks plainly to the one tempted to despair. Even if you are not what you should be, do not despair. It is bad enough to have sinned; why add to it by wronging God, imagining Him powerless? Is He who made this great universe for your sake unable to save your soul? St Silouan uncovers the root of such despair: the soul does not know the Lord. The sinful soul fears death because she thinks He will not forgive. But if people knew how greatly He loves us, no one would despair, for the Lord not only forgives but rejoices exceedingly at a sinner's return. Silouan's words about death's door are not an invitation to delay; they are an assurance that no one who asks is turned away. St Gregory Palamas traces the path of repentant grief through the parable. Its first stage is like the prodigal's return, full of dejection: I am no longer worthy to be called your son. Its fulfilment is the moment when the Father runs out to meet him and embraces him.",
-      "The Gospel itself describes that moment: [[s1]]. And the Lord tells what heaven feels at such a return: [[s2]]. Peter's rebuke of despair, Silouan's joy of God and Palamas' embrace all rest on this parable."
+      "The Gospel itself describes that moment: [[s1]]. The son has only begun to turn back, and the father is already running to meet him. And the Lord tells what heaven feels at such a return: [[s2]]. No sin is too great for that welcome. Peter's rebuke of despair, Silouan's joy of God and Palamas' embrace all rest on this parable."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Lk 15:20",
-        "tr": "kjv",
-        "quote": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him"
+        "tr": "rsv",
+        "quote": "But while he was yet at a distance, his father saw him and had compassion, and ran and embraced him and kissed him"
       },
       {
         "id": "s2",
         "ref": "Lk 15:7",
-        "tr": "kjv",
-        "quote": "joy shall be in heaven over one sinner that repenteth"
+        "tr": "rsv",
+        "quote": "there will be more joy in heaven over one sinner who repents"
       }
     ],
     "fathers": []
@@ -100,7 +100,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Peter of Damaskos ('That We Should Not Despair'), Silouan ('On Love'; context: the father receives the prodigal without reproach) and Palamas Xenia 70 agree; the meditation guards Silouan's 'death's door' against being read as licence to delay. Lk 15:20 and 15:7 checked.",
+      "notes": "Accepted. Peter of Damaskos ('That We Should Not Despair'), Silouan ('On Love'; context: the father receives the prodigal without reproach) and Palamas Xenia 70 agree; the meditation guards Silouan's 'death's door' against being read as licence to delay. Lk 15:20 and 15:7 checked. fix round 1 re-check (2026-11-28): Lk 15:20 and 15:7 RSV checked. Added own-words sentences checked: 'The son has only begun to turn back, and the father is already running to meet him' is exactly Lk 15:20; 'No sin is too great for that welcome' is sound, said of the sinner who repents (Lk 15:7). Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

@@ -45,8 +45,8 @@
       {
         "id": "s2",
         "ref": "2 Cor 7:10",
-        "tr": "kjv",
-        "quote": "For godly sorrow worketh repentance to salvation not to be repented of: but the sorrow of the world worketh death"
+        "tr": "rsv",
+        "quote": "For godly grief produces a repentance that leads to salvation and brings no regret, but worldly grief produces death"
       }
     ],
     "fathers": []
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Macarius Hom. 16.11 (mourning joined to hunger for the good), Theophan Letter 36 (on repentance) and Silouan ('On Humility') agree. Ps 50:3 (51:3 KJV) and 2 Cor 7:10 checked.",
+      "notes": "Accepted. Macarius Hom. 16.11 (mourning joined to hunger for the good), Theophan Letter 36 (on repentance) and Silouan ('On Humility') agree. Ps 50:3 (51:3 KJV) and 2 Cor 7:10 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): 2 Cor 7:10 RSV (godly grief ... worldly grief). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

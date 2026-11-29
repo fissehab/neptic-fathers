@@ -33,21 +33,21 @@
     },
     "paragraphs": [
       "St Macarius teaches us to look at others with an undivided eye. If you see a man with one eye, the maimed, the lame or the palsied, do not be divided in your heart, but look on each as though he were whole. This, he says, is purity of heart: to see sinners or sick people and to have compassion on them and be tender towards them. St Isaac shows that such mercy also heals the one who shows it. The merciful man is the physician of his own soul, for with a violent wind he drives the darkness of the passions out of himself; mercy is not only a gift to others but a cleansing of our own heart. St Symeon applies this to the moment we see someone fall. Hate not the person but the passions that war against him, and if he is mastered by them, have greater compassion still, for we are subject to the same weakness and may be tempted too.",
-      "St Isaac draws his teaching from the Beatitude he cites in the same homily: [[s1]]. The mercy we show returns to us, here as well as in the age to come. St Symeon's counsel is almost the Apostle's own: [[s2]]. The one who remembers his own frailty cannot look down on a fallen brother; he can only grieve with him and help him up. Purity of heart, in the Fathers' sense, is not a cold distance from sinners but a gaze cleansed of contempt, able to see the image of God beneath every wound."
+      "St Isaac draws his teaching from the Beatitude he cites in the same homily: [[s1]]. The mercy we show returns to us, here as well as in the age to come. St Symeon's counsel echoes the Apostle's warning: [[s2]]. The one who remembers his own frailty cannot look down on a fallen brother; he can only grieve with him and help him up. Purity of heart, in the Fathers' sense, is not a cold distance from sinners but a gaze cleansed of contempt, able to see the image of God beneath every wound."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Mt 5:7",
-        "tr": "kjv",
-        "quote": "Blessed are the merciful: for they shall obtain mercy",
+        "tr": "rsv",
+        "quote": "Blessed are the merciful, for they shall obtain mercy",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Gal 6:1",
-        "tr": "kjv",
-        "quote": "restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted",
+        "ref": "1 Cor 10:12",
+        "tr": "rsv",
+        "quote": "let any one who thinks that he stands take heed lest he fall",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Macarian Homily 15.8 (purity of heart as compassion for sinners and the sick), Isaac Hom. 64 (the merciful man physician of his own soul) and Symeon Practical Texts 61 agree. Mt 5:7 is the Beatitude Isaac cites immediately after the excerpt; Gal 6:1 apt for Symeon. No distortion.",
+      "notes": "Accepted. Macarian Homily 15.8 (purity of heart as compassion for sinners and the sick), Isaac Hom. 64 (the merciful man physician of his own soul) and Symeon Practical Texts 61 agree. Mt 5:7 is the Beatitude Isaac cites immediately after the excerpt; Gal 6:1 apt for Symeon. No distortion. fix round 1 re-check (2026-11-28, theological-reviewer-A): Mt 5:7 RSV; s2 changed from Gal 6:1 to 1 Cor 10:12 RSV (take heed lest he fall), which fits Symeon's for you too may be tempted. Fixed in place: St Symeon's counsel is almost the Apostle's own overstated the match once Gal 6:1 was removed; now St Symeon's counsel echoes the Apostle's warning. Accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,13 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
       }
     ]
   },

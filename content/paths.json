@@ -103,6 +103,21 @@
         "stillness-08"
       ],
       "required": false
+    },
+    {
+      "id": "week-of-thanksgiving",
+      "title": "A Week of Thanksgiving",
+      "intro": "The Fathers teach that thanksgiving is not a feeling for good days but a way of standing before God at all times. Over seven days this path listens as they give thanks for every good as His gift, for trials that heal, and for the Eucharist, the Church's great thanksgiving. It begins with patience that grows into thanks, and ends with the beatitude of Abba Copres: blessed is he who bears affliction with thankfulness. Read one day at a time, and each evening name before God one gift of that day.",
+      "days": [
+        "passions-virtues-03",
+        "thanksgiving-01",
+        "thanksgiving-02",
+        "humility-10",
+        "thanksgiving-03",
+        "thanksgiving-04",
+        "thanksgiving-05"
+      ],
+      "required": false
     }
   ]
 }

@@ -31,7 +31,7 @@
     },
     "paragraphs": [
       "A brother asks Abba Moses for a word, and the old man sends him back to the very place he has just left: sit in your cell, and it will teach you everything. The cell is not a lesson to be explained but a school to be endured. Abba Abraham shows why this is hard. When accidie presses on the heart, going out seems a cure, yet it is like cold water given to a fever: a moment of relief, then a fiercer burning. The restlessness is not healed by obeying it. St John Climacus then turns the struggle around. The hour of despondency is not a sign of failure but the very time when spiritual heroes come to light, for no battle gains a monk so many crowns. What Abba Moses commands, and Abba Abraham defends, St John crowns with hope.",
-      "The prophet Jeremiah, mourning over Jerusalem, speaks of the man who has learned to bear the yoke: [[s1]]. Sitting alone and silent is not idleness but patient waiting for the salvation of the Lord, which the same passage praises. Our Lord gives the same counsel to His disciples when He warns them of coming trials: [[s2]]. Every Christian has a cell of some kind, the place and duty God has given, and the temptation to escape it in the hour of weariness is common to all. The work of today is to remain there a little longer than restlessness would like."
+      "The prophet Jeremiah, mourning over Jerusalem, speaks of the man who has learned to bear the yoke: [[s1]]. Sitting alone and silent is not idleness but patient waiting for the salvation of the Lord, which the same passage praises. Our Lord promises life to the same endurance when He warns His disciples of coming trials: [[s2]]. Every Christian has a cell of some kind, the place and duty God has given, and the temptation to escape it in the hour of weariness is common to all. The work of today is to remain there a little longer than restlessness would like."
     ],
     "scripture": [
       {
@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "Luke 21:19",
-        "tr": "kjv",
-        "quote": "In your patience possess ye your souls",
+        "tr": "rsv",
+        "quote": "By your endurance you will gain your lives",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Moses 6, Abraham (Conf. 24.5) and Ladder 13.12 verified. Applying 'the cell' to the place and duty God gives each Christian is marked as application in our words and is a common patristic extension. Lam 3:28 LXX (with 3:26-27 in view) and Luke 21:19 verified.",
+      "notes": "Accepted. Moses 6, Abraham (Conf. 24.5) and Ladder 13.12 verified. Applying 'the cell' to the place and duty God gives each Christian is marked as application in our words and is a common patristic extension. Lam 3:28 LXX (with 3:26-27 in view) and Luke 21:19 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Luke 21:19 RSV ('By your endurance you will gain your lives'); our lead-in 'promises life to the same endurance' matches it. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

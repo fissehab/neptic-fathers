@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "Luke 16:10",
-        "tr": "kjv",
-        "quote": "He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much",
+        "tr": "rsv",
+        "quote": "He who is faithful in a very little is faithful also in much; and he who is dishonest in a very little is dishonest also in much",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one fix in our words. Fixed: P2 said 'the bride asks' that the vineyard be guarded; in Brenton the verse falls within the speech the bride reports from her kinsman (Song 2:10-15), and the speaker of 2:15 is disputed among interpreters, so the speaker is now not named. Arena II rule 26, Shenouda (Avoid the first step; the delayed-prayer example on the next page) and Mark Spiritual Law 136 verified. Song 2:15 LXX and Luke 16:10 verified. Song 2:15 should stay here; it is the source of Shenouda's chapter title.",
+      "notes": "Accepted with one fix in our words. Fixed: P2 said 'the bride asks' that the vineyard be guarded; in Brenton the verse falls within the speech the bride reports from her kinsman (Song 2:10-15), and the speaker of 2:15 is disputed among interpreters, so the speaker is now not named. Arena II rule 26, Shenouda (Avoid the first step; the delayed-prayer example on the next page) and Mark Spiritual Law 136 verified. Song 2:15 LXX and Luke 16:10 verified. Song 2:15 should stay here; it is the source of Shenouda's chapter title. fix round 1 re-check (2026-11-28): Lk 16:10 RSV checked; fits. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

@@ -192,7 +192,7 @@
       "tradition_bucket": "egyptian-desert",
       "modern": false,
       "feast_core_allowed": true,
-      "life": "St Moses the Black was born about 330 and was a servant or slave in Egypt who, according to the early accounts, was dismissed for theft and became the leader of a band of robbers. His conversion is not described in detail, but he came to the monks of Scetis and became a disciple of Abba Isidore the Priest. The old stories tell of his fierce struggles against the habits of his former life, and of the patience of his elders with him.\n\nHe grew into one of the gentlest and most humble of the desert fathers, and was ordained priest. When the brothers held a council to judge a monk who had sinned, Moses came carrying a leaking jug filled with water behind him and said that his own sins were running out behind him while he came to judge another. He refused to flee when raiders attacked Scetis, about 407, and was killed with several of his brothers. He is honoured as a martyr. The Coptic Church and the Ethiopian Church hold him in particular affection.",
+      "life": "The year of St Moses the Black's birth is not known; modern writers often place it, as an estimate, about 330. He was a servant or slave in Egypt who, according to the early accounts, was dismissed for theft and became the leader of a band of robbers. His conversion is not described in detail, but he came to the monks of Scetis and became a disciple of Abba Isidore the Priest. The old stories tell of his fierce struggles against the habits of his former life, and of the patience of his elders with him.\n\nHe grew into one of the gentlest and most humble of the desert fathers, and was ordained priest. When the brothers held a council to judge a monk who had sinned, Moses came carrying a leaking jug filled with water behind him and said that his own sins were running out behind him while he came to judge another. He refused to flee when raiders attacked Scetis, about 407, and was killed with several of his brothers. He is honoured as a martyr. The Coptic Church and the Ethiopian Church hold him in particular affection.",
       "works": [
         "ward"
       ]
@@ -325,7 +325,7 @@
       "tradition_bucket": "egyptian-desert",
       "modern": false,
       "feast_core_allowed": true,
-      "life": "Theophilus was Archbishop of Alexandria from 385 until his death in 412, the twenty-third patriarch of that see in the Coptic reckoning. He was a forceful and able leader. In 391 he oversaw the destruction of the great pagan temple of Serapis in Alexandria. He had close ties with the monks of the desert, who sometimes came to him for counsel, and several sayings attributed to him are found in their collections.\n\nHis episcopate was marked by controversy. At first sympathetic to the teaching of Origen, he later condemned it and, in 400, drove out of Nitria the monks known as the Tall Brothers. When they took refuge with St John Chrysostom in Constantinople, Theophilus took a leading part in the Synod of the Oak in 403, which deposed St John. For this reason his memory is judged differently in different churches: the Coptic Church honours him as a saint, while in the Byzantine tradition he is not commemorated. He was the uncle of St Cyril of Alexandria, who succeeded him.",
+      "life": "Theophilus was Archbishop of Alexandria from 385 until his death in 412, the twenty-third patriarch of that see in the Coptic reckoning. He was a forceful and able leader. In 391 he oversaw the destruction of the great pagan temple of Serapis in Alexandria. He had close ties with the monks of the desert, who sometimes came to him for counsel, and several sayings attributed to him are found in their collections.\n\nHis episcopate was marked by controversy. At first sympathetic to the teaching of Origen, he later condemned it and, in 400, drove out of Nitria the monks known as the Tall Brothers. When they took refuge with St John Chrysostom in Constantinople, Theophilus took a leading part in the Synod of the Oak in 403, which deposed St John. For this reason his memory is judged differently in different churches: the Coptic Church honours him as a saint, while he is not generally commemorated in the Byzantine calendars. He was the uncle of St Cyril of Alexandria, who succeeded him.",
       "works": [
         "ward"
       ]
@@ -912,7 +912,7 @@
       "tradition_bucket": "egyptian-desert",
       "modern": false,
       "feast_core_allowed": false,
-      "life": "Abba Isaac was an elder of Scetis whose teaching on prayer St John Cassian recorded in his ninth and tenth Conferences, among the most influential of all. There he teaches unceasing prayer through a single short verse, \"O God, make speed to save me: O Lord, make haste to help me,\" which became the opening of the daily offices. He is not St Isaac the Syrian; whether he is Isaac of the Cells is uncertain.",
+      "life": "Abba Isaac was an elder of Scetis whose teaching on prayer St John Cassian recorded in his ninth and tenth Conferences, among the most influential of all. There he teaches unceasing prayer through a single short verse, \"O God, make speed to save me: O Lord, make haste to help me,\" which became the opening verse of the canonical hours in the Western Church. He is not St Isaac the Syrian; whether he is Isaac of the Cells is uncertain.",
       "works": [
         "cassian"
       ]
@@ -1081,7 +1081,7 @@
       "id": "macarius-homilies",
       "kind": "father",
       "name_line": "St Macarius the Egyptian",
-      "descriptor": "Fifty Spiritual Homilies (attributed)",
+      "descriptor": "Spiritual Homilies (attributed) · 4th–5th c.",
       "descriptor_short": "attributed",
       "attribution_prefix": "Attributed to",
       "honorific": "St",
@@ -1089,7 +1089,7 @@
         "macarius-egyptian",
         "makarios",
         "Pseudo-Macarius",
-        "St Makarios of Egypt (Philokalia paraphrase)"
+        "St Macarius of Egypt (Philokalia Paraphrase)"
       ],
       "identity_note": "One canonical id for the Pseudo-Macarian corpus: the Mason Fifty Spiritual Homilies and the Philokalia paraphrase by Symeon Metaphrastis (one per-Father cap). Distinct from macarius-great, the feast saint; never a feast core and never on a day with another Macarius.",
       "possibly_same": null,
@@ -1279,7 +1279,7 @@
       "tradition_bucket": "sinai-palestine",
       "modern": false,
       "feast_core_allowed": false,
-      "life": "St John Climacus is named after his book, The Ladder (in Greek, klimax) of Divine Ascent. His dates are uncertain: he lived in the late sixth and the seventh centuries, and most scholars place his death about 650. He came to Mount Sinai as a young man and placed himself under an elder named Martyrius. After his elder's death he lived for many years as a hermit at Tholas, near the monastery, devoting himself to prayer and study and guiding those who came to him.\n\nIn old age he was made abbot of the monastery of Sinai. At the request of another John, abbot of Raithou, he wrote the Ladder, which leads the reader in thirty steps, like the thirty years of Christ's hidden life, from renunciation of the world to love, the highest of the virtues. Its short, vivid sentences have made it the most read book in Orthodox monasteries after the Scriptures and the service books. It is read aloud during Great Lent, and the fourth Sunday of Lent is dedicated to him. His feast is on 30 March.",
+      "life": "St John Climacus is named after his book, The Ladder (in Greek, klimax) of Divine Ascent. His dates are uncertain: he lived in the late sixth and the seventh centuries, and estimates of the year of his death range from about 600 to after 650. He came to Mount Sinai as a young man and placed himself under an elder named Martyrius. After his elder's death he lived for many years as a hermit at Tholas, near the monastery, devoting himself to prayer and study and guiding those who came to him.\n\nIn old age he was made abbot of the monastery of Sinai. At the request of another John, abbot of Raithou, he wrote the Ladder, which leads the reader in thirty steps, like the thirty years of Christ's hidden life, from renunciation of the world to love, the highest of the virtues. Its short, vivid sentences have made it the most read book in Orthodox monasteries after the Scriptures and the service books. It is read aloud during Great Lent, and the fourth Sunday of Lent is dedicated to him. His feast is on 30 March.",
       "works": [
         "ladder"
       ]
@@ -1736,17 +1736,18 @@
     {
       "id": "nicodemus-hagiorite",
       "kind": "editors",
-      "name_line": "Unseen Warfare",
-      "descriptor": "ed. St Nicodemus and St Theophan",
-      "descriptor_short": "18th-19th c.",
+      "name_line": "St Nicodemus the Hagiorite and St Theophan the Recluse",
+      "descriptor": "based on L. Scupoli · 18th–19th c.",
+      "descriptor_short": "18th–19th c.",
       "attribution_prefix": "From Unseen Warfare, edited by",
       "honorific": null,
       "aliases": [
-        "St Nicodemus the Hagiorite"
+        "St Nicodemus the Hagiorite",
+        "Unseen Warfare"
       ],
       "identity_note": "Credit: Unseen Warfare, ed. St Nicodemus the Hagiorite and St Theophan the Recluse (based on L. Scupoli). Never \"St Theophan says\". Counts against the theophan-recluse cap; never core; never with Theophan or The Arena.",
       "possibly_same": null,
-      "era": "18th-19th c.",
+      "era": "18th–19th c.",
       "tradition_bucket": "russian-athonite",
       "modern": false,
       "feast_core_allowed": false,
@@ -1846,6 +1847,28 @@
       "life": "Father Matthew the Poor (Matta El-Meskeen) was born Youssef Iskandar in 1919 in Benha, Egypt. He trained and worked as a pharmacist before giving up his career in 1948 to become a monk at the Monastery of St Samuel in Upper Egypt. He later lived at the Syrian Monastery in the Wadi el-Natrun, and for much of the 1960s led a small group of disciples in the caves of the Wadi el-Rayan desert.\n\nIn 1969 Pope Kyrillos VI sent him and his monks to the Monastery of St Macarius in the Wadi el-Natrun, then nearly deserted. Under his guidance it was rebuilt and grew into a large and vigorous community. He wrote many books on prayer, the Scriptures, the Fathers and the spiritual life; Orthodox Prayer Life is among the best known and has been translated into many languages. His writings drew deeply on the desert fathers and on the Greek and Syriac traditions. He died on 8 June 2006.",
       "works": [
         "matthew"
+      ]
+    },
+    {
+      "id": "copres",
+      "kind": "father",
+      "name_line": "Abba Copres",
+      "descriptor": "Desert Father of Scetis · 4th-5th c.",
+      "descriptor_short": "4th-5th c.",
+      "attribution_prefix": null,
+      "honorific": "Abba",
+      "aliases": [
+        "Copres"
+      ],
+      "identity_note": "Ward, Sayings, Copres 1-3. No verified feast.",
+      "possibly_same": null,
+      "era": "4th-5th c.",
+      "tradition_bucket": "egyptian-desert",
+      "modern": false,
+      "feast_core_allowed": false,
+      "life": "Abba Copres lived among the monks of Scetis, probably in the late fourth or the fifth century; his dates are not known. Three short sayings stand under his name in the alphabetical collection. Abba Poemen remembered him as so holy that even when ill in bed he gave thanks and restrained his own will. When the monks of Scetis met to debate a question of Scripture, he turned them from curiosity back to the commandments God had given them.",
+      "works": [
+        "ward"
       ]
     }
   ]

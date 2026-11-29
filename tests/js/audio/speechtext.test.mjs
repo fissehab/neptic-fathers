@@ -120,13 +120,15 @@ describe("spoken text", () => {
     assert.equal(st.speakable("Psalm 50"), "Psalm fifty");
     assert.equal(st.speakable("Mark 5 is a number"), "Mark 5 is a number", "a book name with a bare chapter is left alone");
     assert.equal(st.speakable("Lk 18:13, KJV"), "Luke, chapter eighteen, verse thirteen");
+    assert.equal(st.speakable("Lk 18:13, RSV"), "Luke, chapter eighteen, verse thirteen", "the RSV tag is not read");
+    assert.equal(st.speakable("Ps 50:17 (51:17 Hebrew), Brenton LXX"), "Psalm fifty, verse seventeen", "nor the Brenton LXX tag");
   });
 
   test("meditation markers: the quote and the spoken reference", () => {
     const segs = st.segments({ kind: "day", id: "humility-07" }, "full");
     const m = speech(segs).filter((s) => s.block === "meditation");
     const withQuote = m.find((s) => /open my lips/.test(s.display));
-    assert.equal(withQuote.display, "The psalmist prays “O Lord, thou shalt open my lips” (Ps 50:17 (51:17 KJV), Brenton).");
+    assert.equal(withQuote.display, "The psalmist prays “O Lord, thou shalt open my lips” (Ps 50:17 (51:17 Hebrew), Brenton LXX).");
     assert.equal(withQuote.spoken, "The psalmist prays “O Lord, thou shalt open my lips” (Psalm fifty, verse seventeen).");
     const father = m.find((s) => /Step 25/.test(s.display));
     assert.match(father.spoken, /Saint John Klim-a-kus, Step 25/);

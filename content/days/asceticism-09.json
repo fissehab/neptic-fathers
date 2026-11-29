@@ -39,15 +39,15 @@
       {
         "id": "s1",
         "ref": "Mt 11:12",
-        "tr": "kjv",
-        "quote": "the kingdom of heaven suffereth violence, and the violent take it by force",
+        "tr": "rsv",
+        "quote": "the kingdom of heaven has suffered violence, and men of violence take it by force",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Heb 5:14",
-        "tr": "kjv",
-        "quote": "who by reason of use have their senses exercised to discern both good and evil",
+        "tr": "rsv",
+        "quote": "who have their faculties trained by practice to distinguish good from evil",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accept. Read Arena II.44-49 (rule 48 on the habit of staying in the monastery), Isaac Hom. 67 (signs of progress in stillness; 'do not marvel' if the passions still trouble), Macarius Hom. 4.4-6 in full, and Mt 11:12, Heb 5:14 in full. All three meanings match their sayings; the three agree (habit formed by forcing oneself; the old custom howls until spent; the Lord helps the one who drags his mind back). Reading Mt 11:12 of the inner violence of self-compulsion is patristic (Macarius, Climacus). 'Ours is the turning... the keeping is His' is Macarius' own synergy (4.4: 'all by the power of the Lord'; 4.5: 'saved through grace'), not Pelagian. No changes.",
+      "notes": "Accept. Read Arena II.44-49 (rule 48 on the habit of staying in the monastery), Isaac Hom. 67 (signs of progress in stillness; 'do not marvel' if the passions still trouble), Macarius Hom. 4.4-6 in full, and Mt 11:12, Heb 5:14 in full. All three meanings match their sayings; the three agree (habit formed by forcing oneself; the old custom howls until spent; the Lord helps the one who drags his mind back). Reading Mt 11:12 of the inner violence of self-compulsion is patristic (Macarius, Climacus). 'Ours is the turning... the keeping is His' is Macarius' own synergy (4.4: 'all by the power of the Lord'; 4.5: 'saved through grace'), not Pelagian. No changes. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -135,6 +135,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

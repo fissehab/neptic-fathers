@@ -33,7 +33,7 @@
     },
     "paragraphs": [
       "St Gregory Palamas traces a path with clear steps. Letting go of possessions frees the heart from anxiety; freedom from anxiety allows attentiveness and prayer; attentiveness and prayer bring grief and tears; and these wash away the dispositions shaped by the passions. When the obstacles are gone and the conscience no longer reproaches, joy breaks through. The tears are not the goal but the way. St John Climacus deepens this by naming what God desires: not that we mourn from sorrow of heart, but that we rejoice in Him with spiritual laughter. Tears answer the wound of sin, as a bandage answers a wound; where there is no wound, the bandage is not needed. St Silouan shows how such tears are learned. Soul and mind take on habits, and God helps with His grace the one who forms good ones. Whoever makes it a custom to pray, to love his neighbour and to weep in prayer for the whole world will find himself drawn to prayer, tears and love.",
-      "The Psalm sung by those returning from captivity holds the whole movement in a single line: [[s1]]. The seed is sown in weeping, but the harvest is gladness. Christ, on the night before His Passion, promised His disciples the same turning: [[s2]]. In the Paschal season the Church lives in the joy of that promise, yet the tears of compunction are not forgotten; they are the sowing from which the joy of the Resurrection is reaped. So each of us may ask which small habit of prayer or love we will begin to keep."
+      "The Psalm sung by those returning from captivity holds the whole movement in a single line: [[s1]]. The seed is sown in weeping, but the harvest is gladness. Christ, on the night before His Passion, promised His disciples the same turning: [[s2]]. The Church lives in the joy of that promise above all at Pascha, yet the tears of compunction are never forgotten; they are the sowing from which the joy of the Resurrection is reaped. So each of us may ask which small habit of prayer or love we will begin to keep."
     ],
     "scripture": [
       {
@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "John 16:20",
-        "tr": "kjv",
-        "quote": "ye shall be sorrowful, but your sorrow shall be turned into joy",
+        "tr": "rsv",
+        "quote": "you will be sorrowful, but your sorrow will turn into joy",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Palamas to Xenia 55, Ladder 7.45 and Silouan (force of habit, p. 468) read in context; Climacus's bandage image and Silouan's habit teaching faithfully given. Ps 125:5 LXX and John 16:20 verified. The Paschal-season sentence fits the day's 'paschal' tag.",
+      "notes": "Accepted. Palamas to Xenia 55, Ladder 7.45 and Silouan (force of habit, p. 468) read in context; Climacus's bandage image and Silouan's habit teaching faithfully given. Ps 125:5 LXX and John 16:20 verified. The Paschal-season sentence fits the day's 'paschal' tag. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Paschal wording now 'above all at Pascha', true on any date; John 16:20 RSV fits. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

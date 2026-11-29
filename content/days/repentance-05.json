@@ -33,7 +33,7 @@
     },
     "paragraphs": [
       "St Gregory Palamas teaches the sober truth of the fall. After our forefather's transgression in paradise, we suffered the death of the soul, its separation from God, even before bodily death. We cast away our divine likeness. Yet, he says, we did not lose the divine image. Something of God remains in every person, waiting to be restored. St Isaac shows how God sets about that restoration. One who corrects in order to heal corrects with love; one who seeks vengeance has no love. God chastises with love, not for revenge, far from it, but seeking to make whole His image. Whatever He allows is for healing. St Theophan draws the practical conclusion. Hold firmly to the conviction that our disorder is not natural to us, and do not listen to those who say that this is simply how we are made and nothing can be done. It is not how we are made, and if we undertake our cure, we can do something about it.",
-      "The first chapter of Scripture speaks of what God intended for us: [[s1]]. Palamas' distinction between image and likeness has its root here. The Epistle to the Hebrews gives Isaac's teaching in a single line: [[s2]]. Correction is a sign of sonship, not of rejection. Theophan's confidence that we can be cured rests on this: the image remains, and the One who made it is at work to restore it."
+      "The first chapter of Scripture speaks of what God intended for us: [[s1]]. Palamas' distinction between image and likeness has its root here. The Epistle to the Hebrews gives Isaac's teaching in a single line: [[s2]]. Discipline is a sign of sonship, not of rejection. Theophan's confidence that we can be cured rests on this: the image remains, and the One who made it is at work to restore it."
     ],
     "scripture": [
       {
@@ -45,8 +45,8 @@
       {
         "id": "s2",
         "ref": "Heb 12:6",
-        "tr": "kjv",
-        "quote": "For whom the Lord loveth he chasteneth"
+        "tr": "rsv",
+        "quote": "For the Lord disciplines him whom he loves"
       }
     ],
     "fathers": []
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Palamas 150 Texts 39 (likeness lost, image kept; context: the image is possessed inalienably), Isaac Hom. 48 (chastisement for healing, not revenge) and Theophan Letter 19 agree; no juridical-penal framing. Gen 1:26 (Brenton) and Heb 12:6 checked.",
+      "notes": "Accepted. Palamas 150 Texts 39 (likeness lost, image kept; context: the image is possessed inalienably), Isaac Hom. 48 (chastisement for healing, not revenge) and Theophan Letter 19 agree; no juridical-penal framing. Gen 1:26 (Brenton) and Heb 12:6 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Heb 12:6 RSV; 'Discipline is a sign of sonship' follows it (Heb 12:7-8). Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

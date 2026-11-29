@@ -1,0 +1,32 @@
+{
+  "withdrawn": [
+    {
+      "id": "cassian-conf-02-23",
+      "kind": "saying",
+      "date": "2026-11-28",
+      "reason": "The cut could not end on a full sentence within the word caps (fix round 1, content_accuracy M1); replaced on asceticism-02.",
+      "replaced_by": "cassian-conf-05-10"
+    },
+    {
+      "id": "cassian-conf-16-26",
+      "kind": "saying",
+      "date": "2026-11-28",
+      "reason": "The cut could not end on a full sentence within the word caps (fix round 1, content_accuracy M1); replaced on passions-virtues-10.",
+      "replaced_by": "antony-character-064"
+    },
+    {
+      "id": "cassian-conf-13-07",
+      "kind": "saying",
+      "date": "2026-11-28",
+      "reason": "The cut could not end on a full sentence within the word caps (fix round 1, content_accuracy M1); replaced on repentance-13.",
+      "replaced_by": "cassian-conf-03-05"
+    },
+    {
+      "id": "antony-character-064",
+      "kind": "saying",
+      "date": "2026-11-28",
+      "reason": "Set review: the saying (slow growth in virtue, self-distrust) did not carry the day theme of bearing wrongs on passions-virtues-10; replaced there.",
+      "replaced_by": "cassian-conf-19-14"
+    }
+  ]
+}

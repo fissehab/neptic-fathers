@@ -31,14 +31,14 @@
     },
     "paragraphs": [
       "St John Cassian makes no exception for anger that feels justified. Whatever provokes it, anger blinds the eyes of the soul so that it cannot see the Sun of righteousness. A leaf of gold over the eyes blinds as surely as a leaf of lead; the worth of the cause does not lessen the blindness. Only against our own passions and evil thoughts, he explains, is our incensive power rightly turned. Abba Zosimas shows how the enemy makes anger look respectable. Sometimes the devil troubles us out of nothing at all; at other times he offers a reasonable excuse, so that we suppose we were justly angered for a good reason. That is why great vigilance and prudence are needed. Abba Isaiah gives the practical rule. If you must correct a brother but feel angry and distressed, say absolutely nothing to him; only when prayer has calmed your heart, he adds, speak to him in humility, not accusing but warning.",
-      "St James teaches the same with a single reason: [[s1]]. Even when we wish to defend what is right, our wrath cannot accomplish God's righteousness; it only darkens our sight. Cassian himself reads the psalmist's words as a call to turn our anger against our own sins: [[s2]]. The bed, the place of silence and night, is where anger is examined before God rather than spent on our neighbour. Abba Isaiah's counsel of silence is therefore not mere self-control but a turning of the heart towards God, until it is calm enough to speak with love."
+      "St James teaches the same with a single reason: [[s1]]. Even when we wish to defend what is right, our anger cannot accomplish God's righteousness; it only darkens our sight. Cassian himself reads the psalmist's words as a call to turn our anger against our own sins: [[s2]]. The bed, the place of silence and night, is where anger is examined before God rather than spent on our neighbour. Abba Isaiah's counsel of silence is therefore not mere self-control but a turning of the heart towards God, until it is calm enough to speak with love."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Jas 1:19-20",
-        "tr": "kjv",
-        "quote": "let every man be swift to hear, slow to speak, slow to wrath: For the wrath of man worketh not the righteousness of God",
+        "tr": "rsv",
+        "quote": "Let every man be quick to hear, slow to speak, slow to anger, for the anger of man does not work the righteousness of God",
         "allusion_keywords": null
       },
       {
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Cassian, Eight Vices on anger (no anger against a brother reasonable; incensive power rightly turned only against our own passions), Zosimas Refl. 13 and Isaiah Disc. 27 agree. Jas 1:19-20 and Ps 4:4 (Cassian's own reading of it) checked. Isaiah's further counsel is paraphrased faithfully from the surrounding lines.",
+      "notes": "Accepted. Cassian, Eight Vices on anger (no anger against a brother reasonable; incensive power rightly turned only against our own passions), Zosimas Refl. 13 and Isaiah Disc. 27 agree. Jas 1:19-20 and Ps 4:4 (Cassian's own reading of it) checked. Isaiah's further counsel is paraphrased faithfully from the surrounding lines. fix round 1 re-check (2026-11-28): Jas 1:19-20 RSV checked; 'anger' adjusted to match. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -120,6 +120,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

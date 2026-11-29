@@ -3,9 +3,11 @@
 // buttons, and the one-line day row used in lists.
 
 import { h, icon, sheet, toast } from "./dom.js";
-import { citation, translationCredit, possessive, sayingSnapshot } from "./format.js";
+import { credit, translationCredit, possessive, sayingSnapshot, dashRanges } from "./format.js";
 import { services, audio } from "./services.js";
 import * as favorites from "../store/favorites.js";
+import * as settings from "../store/settings.js";
+import { markThemeWords, themeWordsFor } from "./themewords.js";
 
 // The app context, set once by app.js: {store, router, href(name, params, query)}.
 export const ctx = { store: null, router: null };
@@ -80,8 +82,9 @@ export function favButton({ kind, id, snapshot, label, className = "icon-btn", t
 export function sayingHeading(saying, { level = "h2", position = null, role = null, feast = false, link = true, id = null } = {}) {
   const store = ctx.store;
   const p = store.person(saying);
-  const name = p ? p.name_line : saying.saint;
-  const prefix = (p && p.attribution_prefix) || (saying.speaker && store.saint(saying.saint) ? `As recounted by ${store.saint(saying.saint).name_line}` : null);
+  const c = credit(store, saying);
+  const name = c.name;
+  const prefix = c.prefix;
   const r = role && ROLE_TEXT[role];
   const spoken = [];
   if (position) spoken.push(`Saying ${position} of 3${r ? `, ${r.spoken}` : ""}${feast ? ", on his feast" : ""}: `);
@@ -95,9 +98,11 @@ export function sayingHeading(saying, { level = "h2", position = null, role = nu
   if (link && p) nameEl.append(h("a", { href: href("saint", { id: p.id }) }, name));
   else nameEl.append(name);
   head.append(nameEl);
-  if (p && p.descriptor) {
-    head.append(h("span", { class: "desc desc-long" }, h("span", { class: "sr-only" }, ", "), p.descriptor));
-    head.append(h("span", { class: "desc desc-short" }, h("span", { class: "sr-only" }, ", "), p.descriptor_short || p.descriptor));
+  const longDesc = c.descriptor;
+  const shortDesc = c.descriptorShort || c.descriptor;
+  if (longDesc || shortDesc) {
+    if (longDesc) head.append(h("span", { class: "desc desc-long" }, h("span", { class: "sr-only" }, ", "), dashRanges(longDesc)));
+    if (shortDesc) head.append(h("span", { class: `desc desc-short${longDesc ? "" : " desc-only"}` }, h("span", { class: "sr-only" }, ", "), dashRanges(shortDesc)));
   }
   return head;
 }
@@ -111,7 +116,9 @@ const ROLE_TEXT = {
 // <figure><blockquote cite><p>…</p></blockquote><figcaption>…</figcaption></figure>
 // With `units` (speechtext display units for this block) the words are
 // rendered as <span data-block data-seg> for Listen highlighting.
-export function sayingFigure(saying, { block = null, units = null } = {}) {
+// themeWords: the day's theme word forms, highlighted in the saying's words only
+// (themewords.js) when the "Highlight the day's theme" setting is on.
+export function sayingFigure(saying, { block = null, units = null, themeWords = null } = {}) {
   const store = ctx.store;
   const quote = h("blockquote", { class: "saying-text", cite: href("saying", { id: saying.id }) });
   if (block) quote.dataset.block = block;
@@ -126,17 +133,24 @@ export function sayingFigure(saying, { block = null, units = null } = {}) {
   } else {
     for (const para of text.split(/\n\s*\n/)) quote.append(h("p", null, para.trim()));
   }
-  const cap = h("figcaption", null, h("cite", null, citation(store, saying)));
+  if (themeWords && themeWords.length && settings.get("highlightTheme")) markThemeWords(quote, themeWords);
+  const cap = h("figcaption", null, citeElement(store, saying));
   const credit = translationCredit(store, saying);
-  if (credit) cap.append(h("span", null, credit));
+  if (credit) cap.append(h("span", { class: "translator" }, credit));
   return h("figure", { class: "saying" }, quote, cap);
+}
+
+// <cite><i class="work-title">Sayings of the Desert Fathers</i>, Poemen 21, p. 170</cite>:
+// line 1 of the citation, with the titles the format sets in italics.
+export function citeElement(store, saying) {
+  const parts = credit(store, saying).parts;
+  return h("cite", null, parts.map((p) => (p.i ? h("i", { class: "work-title" }, dashRanges(p.text)) : dashRanges(p.text))));
 }
 
 // ▷ ♡ ↗ under the citation, or one "⋯ Saying options" button when compact.
 export function sayingActions(saying) {
   const store = ctx.store;
-  const p = store.person(saying);
-  const who = possessive(p ? p.name_line : "this Father");
+  const who = possessive(store.displayName(saying) || "this Father");
   const snap = sayingSnapshot(store, saying);
   const row = h("div", { class: "saying-actions", role: "group", "aria-label": `Actions for ${who} saying` });
   if (audio.listen) {
@@ -194,6 +208,14 @@ export function backLink() {
     e.preventDefault();
     ctx.history.back();
   } } }, icon("back"), "Back"));
+}
+
+// The theme words of a day: its day theme's forms and its primary theme's.
+export function dayThemeWords(day) {
+  const store = ctx.store;
+  if (!day) return [];
+  const ids = [...new Set([day.day_theme, day.theme, store.primaryOf(day.theme)].filter(Boolean))];
+  return themeWordsFor(ids.map((id) => store.theme(id)));
 }
 
 export function pageTitle(text) {

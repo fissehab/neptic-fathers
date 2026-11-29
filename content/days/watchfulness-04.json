@@ -33,21 +33,21 @@
     },
     "paragraphs": [
       "St John the Dwarf gives watchfulness its simplest form: to sit in the cell and be always mindful of God. Watching is not first a technique but a remembrance, kept in the place where one has been set. Abba Theonas shows how much is at stake in that remembrance. The saints who hold fast to the recollection of God walk, he says, like rope-dancers on a line stretched high above the ground, where the slightest slip of the foot is fatal; their whole safety lies in that narrow path. St Ignatius then reassures the beginner who hears this and is afraid. Such vigilance is not given at a stroke. It is obtained gradually, by long practice: by attentive reading and prayer, by weighing beforehand each word and action, and by attending to our thoughts and feelings so as not to become the prey of sin.",
-      "In the same chapter St Ignatius recalls the Apostle Peter, who joins vigilance to the struggle against the enemy: [[s1]]. The rope-dancer watches his feet because the fall is real; the Christian watches his heart because the adversary is real, though not stronger than the faith that resists him. The Psalmist shows the other side of the same watch, the eyes fixed not on danger but on God: [[s2]]. To keep the Lord before one's face is the remembrance of which St John the Dwarf speaks, and it is this remembrance that keeps the feet from being moved on the narrow way. It is learned, as St Ignatius says, little by little, through the ordinary hours of each day."
+      "In the same chapter St Ignatius recalls the Apostle Peter, who joins vigilance to the struggle against the enemy: [[s1]]. The rope-dancer watches his feet because the fall is real; the Christian watches his heart because the adversary is real, though not stronger than the faith that resists him. The Psalmist shows the other side of the same watch, the eyes fixed not on danger but on God: [[s2]]. To keep the eyes always on the Lord is the remembrance of which St John the Dwarf speaks, and it is the Lord on whom such eyes rest who draws the feet out of the snare on the narrow way. It is learned, as St Ignatius says, little by little, through the ordinary hours of each day."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "1 Pet 5:8",
-        "tr": "kjv",
-        "quote": "Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour",
+        "tr": "rsv",
+        "quote": "Be sober, be watchful. Your adversary the devil prowls around like a roaring lion, seeking some one to devour",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Ps 15:8",
+        "ref": "Ps 24:15",
         "tr": "brenton",
-        "quote": "I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved",
+        "quote": "Mine eyes are continually to the Lord; for he shall draw my feet out of the snare",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. John the Dwarf 27, Theonas (Conf. 23.9, rope-dancers) and Arena ch. 34 (with 1 Pet 5:8 quoted in the same chapter) verified. 1 Pet 5:8 and Ps 15:8 LXX verified. Ps 15:8 duplicates stillness-06 (and prayer-09); recommended non-blocking swap to Ps 24:15 LXX in B_returns.json.",
+      "notes": "Accepted. John the Dwarf 27, Theonas (Conf. 23.9, rope-dancers) and Arena ch. 34 (with 1 Pet 5:8 quoted in the same chapter) verified. 1 Pet 5:8 and Ps 15:8 LXX verified. Ps 15:8 duplicates stillness-06 (and prayer-09); recommended non-blocking swap to Ps 24:15 LXX in B_returns.json. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Ps 15:8 swapped for Ps 24:15 LXX, as recommended earlier. Fixed in place: our sentence made the remembrance itself draw the feet out of the snare; in the verse it is the Lord who does so, so it now reads 'it is the Lord on whom such eyes rest who draws the feet out of the snare'. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,13 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
       }
     ]
   },

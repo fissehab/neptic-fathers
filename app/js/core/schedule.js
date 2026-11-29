@@ -20,7 +20,7 @@
 //                or {"withdrawn": [...]}.
 //   }
 //   scheduleState = schedule_state.json (DESIGN §4.7): {snapshots: [{effective_date,
-//     content_hash, G, roster: [{day_id, seasons, theme}], last_shown: {id: date|null}}]}
+//     content_hash, G, roster: [{day_id, seasons, theme, day_theme}], last_shown: {id: date|null}}]}
 //
 // RESULT of dayFor:
 //   { date: 'YYYY-MM-DD', dayId: string|null,
@@ -160,9 +160,11 @@ function segmentsFor(p, state) {
   }
   return snaps.map((s, i) => {
     const newest = i === snaps.length - 1;
+    // Older segments replay their stored roster. Snapshots written before day_theme was
+    // stored fall back to the day record's day_theme (unchanged for an existing day).
     const roster = newest ? p.ordinary : asArray(s.roster).map((r) => ({
       day_id: r.day_id, seasons: Array.isArray(r.seasons) ? r.seasons : [], theme: r.theme ?? null,
-      day_theme: r.day_theme ?? null,
+      day_theme: r.day_theme !== undefined ? r.day_theme : (p.days.get(r.day_id)?.day_theme ?? null),
     }));
     const lastShown = new Map();
     for (const [id, v] of Object.entries(s.last_shown || {})) lastShown.set(id, v == null ? null : jdnOf(v));
@@ -432,7 +434,7 @@ export function buildSnapshot(effectiveDate, content, scheduleState, contentHash
   const p = prepare(content);
   const live = p.ordinary.filter((r) => p.days.get(r.day_id).status === 'published');
   const ids = live.map((r) => r.day_id);
-  const roster = live.map((r) => ({ day_id: r.day_id, seasons: [...r.seasons], theme: r.theme }));
+  const roster = live.map((r) => ({ day_id: r.day_id, seasons: [...r.seasons], theme: r.theme, day_theme: r.day_theme ?? null }));
   const G = gapFor(ids.length);
   const snaps = snapshotsOf(scheduleState);
   if (snaps.length === 0) {

@@ -9,7 +9,6 @@ import { loadData, DataMissingError } from "./data.js";
 import { loadServices, services, setupAudio, audio } from "./services.js";
 import { ctx } from "./blocks.js";
 import { initTheme } from "./theme.js";
-import { closeCalm } from "./calm.js";
 import { renderDay } from "./views/day.js";
 import { resolveToday } from "./views/today.js";
 import { renderSaying } from "./views/saying.js";
@@ -20,6 +19,10 @@ import { renderSettings } from "./views/settings.js";
 import { renderAbout, renderCredits, renderNotFound, renderWithdrawn } from "./views/info.js";
 import { localDate } from "../store/db.js";
 import { nextMidnightLocal } from "./time.js";
+import { initInstall } from "./install.js";
+import * as settings from "../store/settings.js";
+import * as guide from "./guide.js";
+import { savePosition, positionOf } from "./readpos.js";
 
 const main = document.getElementById("main");
 const side = document.getElementById("side");
@@ -35,10 +38,18 @@ let midnightTimer = null;
 const VIEWS = {
   async today(m) {
     const now = new Date();
-    const { day } = await resolveToday(now);
+    const notified = m.query.day ? { day: m.query.day, date: m.query.date || null } : null;
+    const { day } = await resolveToday(now, { notified });
+    if (notified) {
+      // Drop ?day=&date= once used, so a reload or a share never repeats it.
+      const u = new URL(location.href);
+      u.searchParams.delete("day");
+      u.searchParams.delete("date");
+      history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+    }
     if (!day) return { el: h("div", { class: "offline-screen" }, h("h1", { tabindex: "-1" }, "No readings yet"), h("p", null, "The readings have not been published yet.")), title: "Today" };
     current.date = localDate(now);
-    return renderDay(day, { today: true, now, preparing: firstLaunch, pathId: m.query.path || null });
+    return renderDay(day, { today: true, now, pathId: m.query.path || null });
   },
   day(m) {
     const store = ctx.store;
@@ -79,8 +90,9 @@ function setHead(m, result) {
   document.title = result.title && m.view !== "today" ? `${result.title} · ${APP_NAME}` : APP_NAME;
   const robots = document.querySelector('meta[name="robots"]');
   const canonical = document.querySelector('link[rel="canonical"]');
-  if (m.route && m.route.noindex) {
-    if (robots) robots.setAttribute("content", "noindex");
+  if (robots) {
+    if (!robots.dataset.initial) robots.dataset.initial = (m.route && m.route.noindex) ? "index" : (robots.getAttribute("content") || "index");
+    robots.setAttribute("content", m.route && m.route.noindex ? "noindex" : robots.dataset.initial);
   }
   // /today/ is never shared: its canonical becomes the day it resolved to.
   if (canonical && m.view === "today" && result.target) {
@@ -97,9 +109,9 @@ function setTabs(tab) {
 
 async function onRoute(m, opts = {}) {
   window.dispatchEvent(new CustomEvent("neptic:navigate", { detail: { view: m.view } }));
-  closeCalm();
   if (current.detachAudio) { current.detachAudio(); current.detachAudio = null; }
   if (current.cleanup) { try { current.cleanup(); } catch { /* ignore */ } current.cleanup = null; }
+  rememberPosition();
   const render = VIEWS[m.view] || VIEWS.notfound;
   let result;
   try {
@@ -117,21 +129,34 @@ async function onRoute(m, opts = {}) {
   else shell.classList.remove("with-side");
   setTabs(m.tab);
   setHead(m, result);
-  current = { ...current, cleanup: result.cleanup || null, view: m.view, match: m };
+  const dayId = result.target && result.target.kind === "day" ? result.target.id : null;
+  current = { ...current, cleanup: result.cleanup || null, view: m.view, match: m, dayId };
   if (m.view !== "today") current.date = null;
   if (result.target && audio.listen) current.detachAudio = audio.listen.attach(main, result.target);
 
   if (opts.scrollTo) {
     const target = document.getElementById(opts.scrollTo.slice(1));
     if (target) target.scrollIntoView();
-  } else if (!opts.pop) {
-    window.scrollTo(0, 0);
+  } else {
+    // Back on a day read before: where the reader left it (Addendum F), never
+    // on a day's first open; instant, so reduced motion is respected.
+    const y = dayId ? positionOf(dayId) : null;
+    if (y) window.scrollTo({ top: y, left: 0, behavior: "instant" });
+    else if (!opts.pop) window.scrollTo(0, 0);
   }
-  if (!opts.initial) {
+  if (!opts.initial && result.focus && result.focus.isConnected) {
+    // Ask and Search: after a submit, land on the results (ux M6), not the form.
+    result.focus.focus({ preventScroll: false });
+  } else if (!opts.initial) {
     const h1 = main.querySelector("h1");
     if (h1) { if (!h1.hasAttribute("tabindex")) h1.setAttribute("tabindex", "-1"); h1.focus({ preventScroll: true }); }
   }
   maybeActivateUpdate();
+}
+
+// The scroll offset of the day being left (and on hiding the page).
+function rememberPosition() {
+  if (current.dayId) savePosition(current.dayId, window.scrollY);
 }
 
 // ------------------------------------------------------------ the local date
@@ -156,7 +181,7 @@ let coldStart = true;
 
 function calmMoment() {
   const busy = (audio.player && audio.player.state !== "idle") ||
-    (document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName)) || document.querySelector("dialog[open], .calm");
+    (document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName)) || document.querySelector("dialog[open]");
   return !busy && ["today", "explore", "notebook", "settings", "about", "credits"].includes(current.view);
 }
 
@@ -165,6 +190,16 @@ function maybeActivateUpdate() {
   if (!registration || !registration.waiting) { coldStart = false; return; }
   if (coldStart || calmMoment()) registration.waiting.postMessage("SKIP_WAITING");
   coldStart = false;
+}
+
+// "Ready to read offline": once per install, at the top, never over the words.
+function offlineReady() {
+  firstLaunch = false;
+  if (settings.get("offlineReadyShown")) return;
+  // One piece of guidance a day: if another was shown today, this waits.
+  if (!guide.claim("offline")) return;
+  settings.set("offlineReadyShown", true);
+  toast("Ready to read offline", { place: "top" });
 }
 
 async function registerWorker() {
@@ -176,27 +211,14 @@ async function registerWorker() {
   } catch {
     registration = null;
     firstLaunch = false;
-    for (const n of document.querySelectorAll(".preparing")) n.remove();
     return;
   }
   registration.addEventListener("updatefound", () => {
     const w = registration.installing;
     if (w) w.addEventListener("statechange", () => { if (w.state === "installed") maybeActivateUpdate(); });
   });
-  navigator.serviceWorker.addEventListener("controllerchange", () => {
-    if (firstLaunch) {
-      firstLaunch = false;
-      for (const n of document.querySelectorAll(".preparing")) n.remove();
-      toast("Ready to read offline");
-    }
-  });
-  navigator.serviceWorker.ready.then(() => {
-    if (firstLaunch && navigator.serviceWorker.controller) {
-      firstLaunch = false;
-      for (const n of document.querySelectorAll(".preparing")) n.remove();
-      toast("Ready to read offline");
-    }
-  });
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (firstLaunch) offlineReady(); });
+  navigator.serviceWorker.ready.then(() => { if (navigator.serviceWorker.controller && !settings.get("offlineReadyShown")) offlineReady(); });
 }
 
 // ------------------------------------------------------------ boot
@@ -214,8 +236,11 @@ function offlineScreen(retry) {
 
 async function boot() {
   initTheme();
+  initInstall();
   listenForAnnouncements();
-  registerWorker();
+  // After "load", so the worker's precache does not compete with the content file.
+  if (document.readyState === "complete") registerWorker();
+  else addEventListener("load", registerWorker, { once: true });
   let routesDoc;
   try {
     const [r] = await Promise.all([fetch(new URL("routes.json", document.baseURI)).then((x) => x.json()), loadServices()]);
@@ -245,11 +270,17 @@ async function boot() {
   hist.start();
 
   scheduleMidnight();
+  let lastUpdateCheck = Date.now();
   const onReturn = () => {
     recheckDate();
-    if (registration) registration.update().catch(() => {});
+    // At most once an hour, so flipping between apps does not refetch sw.js.
+    if (registration && Date.now() - lastUpdateCheck > 3600_000) {
+      lastUpdateCheck = Date.now();
+      registration.update().catch(() => {});
+    }
   };
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) onReturn(); });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) onReturn(); else rememberPosition(); });
+  addEventListener("pagehide", rememberPosition);
   addEventListener("focus", recheckDate);
   addEventListener("pageshow", (e) => { if (e.persisted) onReturn(); });
   document.addEventListener("nf:data-changed", () => { if (["favorites", "journal", "history", "notebook"].includes(current.view)) onRoute(current.match, { initial: true }); });

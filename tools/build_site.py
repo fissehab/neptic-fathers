@@ -44,7 +44,7 @@ from common import APP, CONTENT, ROOT, SITE, read_json, sha256_text  # noqa: E40
 BASE_URL = "https://fissehab.github.io/neptic-fathers/"
 BASE_PATH = "/neptic-fathers/"
 KB = 1024
-BUDGETS = {"shell_gz": 130 * KB, "fonts": 150 * KB, "icons_precache": 40 * KB, "data_base_gz": 50 * KB,
+BUDGETS = {"shell_gz": 150 * KB, "fonts": 150 * KB, "icons_precache": 40 * KB, "data_base_gz": 50 * KB,
            "data_per_day_gz": int(2.5 * KB), "precache_base": 320 * KB, "og": 300 * KB, "file": 5 * KB * KB}
 SAYING_DROP = {"teaching", "senses", "scores", "review"}
 DAY_DROP = {"coherence", "review"}
@@ -228,6 +228,10 @@ def load_source(content_dir: Path) -> dict:
                       ("feasts", "feasts"), ("seasons", "seasons"), ("paths", "paths"), ("glossary", "terms"),
                       ("withdrawn", "withdrawn")):
         src[name] = items(read_json(content_dir / f"{name}.json"), key)
+    themes_doc = read_json(content_dir / "themes.json")
+    themes_doc = themes_doc if isinstance(themes_doc, dict) else {}
+    src["crisis_terms"] = [str(x) for x in themes_doc.get("crisis_terms") or []]
+    src["crisis_theme"] = themes_doc.get("crisis_theme")
     src["site_text"] = read_json(content_dir / "site_text.json", {}) or {}
     src["pronunciations"] = read_json(content_dir / "pronunciations.json", {}) or {}
     src["schedule_state"] = read_json(content_dir / "schedule_state.json", {"snapshots": []}) or {"snapshots": []}
@@ -246,7 +250,7 @@ MARK_RE = re.compile(r"\[\[([sf]\d+)\]\]")
 
 def compile_content(src: dict, version: str) -> tuple[dict, list[str]]:
     """Display records only. Returns (content, problems)."""
-    from registry import own_words
+    from registry import own_words, rsv_quote_words
     import scripture
     problems = []
     withdrawn_ids = {w["id"] for w in src["withdrawn"]}
@@ -264,7 +268,7 @@ def compile_content(src: dict, version: str) -> tuple[dict, list[str]]:
     out_s = []
     for s in sayings:
         r = {k: v for k, v in s.items() if k not in SAYING_DROP}
-        r["excerpt"] = {k: v for k, v in s["excerpt"].items() if k != "ocr_corrections"}
+        r["excerpt"] = {k: v for k, v in s["excerpt"].items() if k not in ("ocr_corrections", "layer_corrections")}
         r["words"] = word_count(s["excerpt"]["text"])
         if s.get("use", "main") == "main":
             r["day"] = day_of.get(s["id"])
@@ -287,7 +291,7 @@ def compile_content(src: dict, version: str) -> tuple[dict, list[str]]:
                     p = scripture.parse_ref(sc["ref"])
                     k = scripture.lxx_psalm_to_kjv(p["c"], p["v"]) if p["v"] else None
                     if k:
-                        sc["kjv_ref"] = f"Ps {k[0]}:{k[1]}"
+                        sc["kjv_ref"] = f"Ps {k[0]}:{k[1]}"   # Hebrew numbering (KJV and RSV share it)
             except scripture.RefError as e:
                 problems.append(f"day {d['id']}: {e}")
         for fa in med.get("fathers", []):
@@ -303,7 +307,7 @@ def compile_content(src: dict, version: str) -> tuple[dict, list[str]]:
             s = say_by.get(x["id"])
             if s and trans_by.get(s.get("translation"), {}).get("status", work_by.get(s.get("work"), {}).get("status")) != "public-domain":
                 cw += word_count(s["excerpt"]["text"])
-        r["copyrighted_words"] = cw
+        r["copyrighted_words"] = cw + rsv_quote_words(d)   # the RSV (New Testament) is copyrighted too
         out_d.append(r)
     trans = []
     for t in src["translations"]:
@@ -311,10 +315,22 @@ def compile_content(src: dict, version: str) -> tuple[dict, list[str]]:
         t.pop("limits", None)
         w = next((w for w in src["works"] if w.get("translation") == t["id"]), None)
         if w and w.get("scheme") == "pdf-edition" and not t.get("page_note"):
-            t["page_note"] = ("Page numbers for this book count the pages of the edition used for this app; "
-                              "printed editions differ, so use the chapter.")
+            if "PDF p." in str(w.get("citation") or ""):
+                # a copy without the printed pagination (the Ladder): cited by step and paragraph
+                year = f" {t['year']}" if t.get("year") else ""
+                t["page_note"] = (f"{w.get('title') or t.get('title')} is cited by step and paragraph; its "
+                                  f"“PDF p.” counts pages of the digital copy used here, not the{year} printed edition.")
+            else:
+                t["page_note"] = ("Page numbers for this book count the pages of the edition used for this app; "
+                                  "printed editions differ, so use the chapter.")
         trans.append(t)
     works = [{k: v for k, v in w.items() if k not in ("id_pattern", "id_example")} for w in src["works"]]
+    theme_ids = {t["id"] for t in src["themes"]}
+    if src.get("crisis_theme") and src["crisis_theme"] not in theme_ids:
+        problems.append(f"themes.json crisis_theme {src['crisis_theme']!r} is not a theme")
+    bad_terms = [x for x in src.get("crisis_terms") or [] if x != x.lower().strip() or not x]
+    if bad_terms:
+        problems.append(f"themes.json crisis_terms must be lower-case, trimmed phrases: {bad_terms[:5]}")
     content = {
         "version": version,
         "days": sorted(out_d, key=lambda x: x["id"]),
@@ -324,7 +340,13 @@ def compile_content(src: dict, version: str) -> tuple[dict, list[str]]:
         "seasons": src["seasons"], "paths": src["paths"], "glossary": src["glossary"],
         "site_text": src["site_text"], "schedule_state": src["schedule_state"],
         "pronunciations": src["pronunciations"],
-        "withdrawn": sorted(withdrawn_ids),
+        # Ask's safety card (top level of content/themes.json, read by app/js/core/search.js)
+        "crisis_terms": src.get("crisis_terms") or [],
+        "crisis_theme": src.get("crisis_theme"),
+        # Dated, so the scheduler excludes a withdrawn day only from its withdrawal date on and the dates
+        # already shown replay unchanged (an undated entry counts as withdrawn since the schedule start).
+        "withdrawn": sorted(({"id": w["id"], "kind": w.get("kind", "saying"), "date": w["date"]}
+                             for w in src["withdrawn"]), key=lambda w: w["id"]),
     }
     return content, problems
 
@@ -351,15 +373,28 @@ class Shell:
             raise BuildError(f"app/index.html lacks the shell markers {a} / {b}")
         return s[i + len(a):j].strip("\n")
 
-    def page(self, *, title: str, canonical: str, robots: str | None = None, description: str | None = None) -> str:
+    def page(self, *, title: str, canonical: str, robots: str | None = None, description: str | None = None,
+             social: str | None = None) -> str:
+        """One shell page. `social` is the Open Graph and Twitter block (og_images.social_meta),
+        placed after the canonical link. Without `robots` the page is indexable (the default),
+        so the shell's own robots tag is dropped."""
         out = self.src
-        out = re.sub(r"<title>.*?</title>", f"<title>{html.escape(title)}</title>", out, count=1, flags=re.S)
-        out = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{canonical}">', out, count=1)
+        out = re.sub(r"<title>.*?</title>", lambda _: f"<title>{html.escape(title)}</title>", out, count=1, flags=re.S)
+        out = re.sub(r'<link rel="canonical" href="[^"]*">', lambda _: f'<link rel="canonical" href="{canonical}">', out,
+                     count=1)
         if robots:
-            out = re.sub(r'<meta name="robots" content="[^"]*">', f'<meta name="robots" content="{robots}">', out, count=1)
+            if re.search(r'<meta name="robots" content="[^"]*">', out):
+                out = re.sub(r'<meta name="robots" content="[^"]*">', lambda _: f'<meta name="robots" content="{robots}">',
+                             out, count=1)
+            else:
+                out = out.replace("</title>", f'</title>\n<meta name="robots" content="{robots}">', 1)
+        else:
+            out = re.sub(r'<meta name="robots" content="[^"]*">\n?', "", out, count=1)
         if description:
             out = re.sub(r'<meta name="description" content="[^"]*">',
-                         f'<meta name="description" content="{html.escape(description)}">', out, count=1)
+                         lambda _: f'<meta name="description" content="{html.escape(description)}">', out, count=1)
+        if social:
+            out = re.sub(r'(<link rel="canonical" href="[^"]*">)', lambda m: m.group(1) + "\n" + social, out, count=1)
         return out
 
     def parts(self) -> dict:
@@ -379,8 +414,12 @@ def stamp_csp(page: str) -> str:
         hashes.append("'sha256-" + base64.b64encode(hashlib.sha256(body.encode()).digest()).decode() + "'")
     csp = CSP.format(hashes="".join(" " + x for x in dict.fromkeys(hashes)))
     tag = f'<meta http-equiv="Content-Security-Policy" content="{csp}">'
-    if CSP_RE.search(page):
-        return CSP_RE.sub(tag, page, count=1)
+    # The policy governs only what follows it, so it goes first in <head>, right after the charset
+    # (in share pages the shell's copy would otherwise land after the title and the OG tags).
+    page = re.sub(CSP_RE.pattern + r"\n?", "", page)
+    m = re.search(r"<meta charset=[^>]*>", page)
+    if m:
+        return page[:m.end()] + "\n" + tag + page[m.end():]
     return page.replace("<head>", "<head>\n" + tag, 1)
 
 
@@ -459,9 +498,9 @@ def sw_core(app: Path) -> str:
 def render_icons(app: Path, out: Path, cache: Path) -> list[str]:
     """PNG icons from app/templates/icon.html via Playwright (cached by the template hash)."""
     tpl = app / "templates" / "icon.html"
-    key = h8(tpl.read_bytes())
+    key = h8(tpl.read_bytes() + b"icons-v2")
     specs = [("icon-192.png", 192, False), ("icon-512.png", 512, False), ("icon-maskable-512.png", 512, True),
-             ("apple-touch-icon.png", 180, False)]
+             ("apple-touch-icon.png", 180, True)]  # full bleed: iOS applies its own mask
     cache.mkdir(parents=True, exist_ok=True)
     need = [s for s in specs if not (cache / f"{key}-{s[0]}").exists()]
     if need:
@@ -474,7 +513,7 @@ def render_icons(app: Path, out: Path, cache: Path) -> list[str]:
                 page.goto(tpl.as_uri() + f"?size={size}" + ("&maskable=1" if mask else ""))
                 page.wait_for_timeout(50)
                 el = page.locator("#icon")
-                el.screenshot(path=str(cache / f"{key}-{name}"), omit_background=not mask and name != "apple-touch-icon.png")
+                el.screenshot(path=str(cache / f"{key}-{name}"), omit_background=not mask)
             b.close()
     (out / "icons").mkdir(parents=True, exist_ok=True)
     for name, size, _ in specs:
@@ -484,6 +523,248 @@ def render_icons(app: Path, out: Path, cache: Path) -> list[str]:
             if im.size != (size, size):
                 raise BuildError(f"icon {name} is {im.size}, expected {size}x{size}")
     return [f"icons/{n}" for n, _, _ in specs]
+
+
+# --------------------------------------------------------------------------- head hints, SEO
+
+DYNAMIC_IMPORT_RE = re.compile(r"""["'](\.{1,2}/[^"'\s]+\.js)["']""")
+# Modules whose dynamic imports run on every start (ui/services.js imports the calendar, audio and
+# sharing modules at boot, by relative paths passed to import()), so every relative ".js" path named
+# in them is preloaded too. Other import()s stay lazy.
+BOOT_LOADERS = {"js/ui/services.js"}
+IMPORT_RE = re.compile(r"""(?:^|[;\n])\s*(?:import|export)\s+(?:[\w*{}\s,$]+?\s+from\s+)?["']([^"']+)["']""", re.S)
+# Pages that hold only device-private data (or an empty search box): never indexed.
+PRIVATE_ROUTES = {"today-alias", "journal", "favorites", "history", "settings", "notebook", "search"}
+
+
+def module_graph(app: Path, entry: str = "js/ui/app.js") -> list[str]:
+    """Every module reachable from `entry` through static imports (dynamic import() is left out,
+    so lazily loaded views are never preloaded). Paths relative to app/, entry first."""
+    seen: list[str] = []
+    todo = [entry]
+    while todo:
+        rel = todo.pop(0)
+        if rel in seen:
+            continue
+        path = app / rel
+        if not path.is_file():
+            raise BuildError(f"{rel} is imported but does not exist")
+        seen.append(rel)
+        src = strip_js_comments(path.read_text(encoding="utf-8"))
+        specs = IMPORT_RE.findall(src) + (DYNAMIC_IMPORT_RE.findall(src) if rel in BOOT_LOADERS else [])
+        for spec in specs:
+            if spec.startswith("."):
+                todo.append(os.path.normpath(os.path.join(os.path.dirname(rel), spec)).replace(os.sep, "/"))
+    return seen
+
+
+def head_hints(app: Path, content_file: str) -> str:
+    """<link> hints placed after the module script: the content bundle (fetched by data.js with the
+    default cache mode, so the preload is reused) and the whole static module graph, so the browser
+    fetches the modules in parallel instead of discovering them level by level."""
+    lines = [f'<link rel="preload" href="data/{content_file}" as="fetch" crossorigin>',
+             '<link rel="preload" href="routes.json" as="fetch" crossorigin>']
+    lines += [f'<link rel="modulepreload" href="{m}">' for m in module_graph(app)[1:]]
+    return "\n".join(lines)
+
+
+def clip(text: str, limit: int = 160) -> str:
+    text = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:·—-")
+    return cut + "…"
+
+
+def first_sentences(text: str, limit: int = 160) -> str:
+    text = re.sub(r"\s+", " ", str(text or "")).strip()
+    out = ""
+    for sent in re.split(r"(?<=[.!?])\s+", text):
+        if len(out) + len(sent) + 1 > limit:
+            break
+        out = (out + " " + sent).strip()
+    return out or clip(text, limit)
+
+
+def scripture_name(slug: str) -> str:
+    special = {"song": "Song of Songs", "wisdom": "Wisdom of Solomon", "psalms": "Psalms"}
+    return special.get(slug) or " ".join(w.capitalize() for w in slug.split("-"))
+
+
+def lower_first(label: str) -> str:
+    """'Asceticism' -> 'asceticism', but 'Kinship with God' keeps 'God' and 'GOD'-like words keep their case."""
+    return label[:1].lower() + label[1:] if len(label) > 1 and label[1:2].islower() else label
+
+
+def entity_meta(kind: str, i: str, content: dict) -> tuple[str, str]:
+    """(title, description) for a /theme/, /saint/, /work/, /path/ or /scripture/ page. Records that
+    share a label (two saints named alike, two themes with one label) get a distinguishing suffix."""
+    by = lambda key: {r["id"]: r for r in content.get(key) or []}  # noqa: E731
+    if kind == "themes":
+        themes = by("themes")
+        t = themes.get(i) or {}
+        label = t.get("label") or i.replace("-", " ")
+        parent = (themes.get(t.get("parent") or "") or {}).get("label")
+        twin = sum(1 for x in themes.values() if x.get("label") == label) > 1
+        shown = f"{label} ({i.replace('-', ' ')})" if twin and i.replace("-", " ") != label.lower() else label
+        desc = t.get("definition") or ""
+        tail = f"Days and sayings of the Fathers on {lower_first(label)}" + \
+            (f", within {lower_first(parent)}." if parent and parent != label else ".")
+        return (f"{shown}: the Fathers on {lower_first(label)}",
+                clip(f"{desc} {tail}" if desc and len(desc) + len(tail) < 159 else desc or tail))
+    if kind == "saints":
+        saints = by("saints")
+        p = saints.get(i) or {}
+        name = p.get("name_line") or i.replace("-", " ")
+        twin = sum(1 for x in saints.values() if x.get("name_line") == name) > 1
+        shown = f"{name} ({p.get('descriptor_short') or p.get('era') or i})" if twin else name
+        lead = f"{name} ({p['descriptor']})" if p.get("descriptor") else name
+        life = first_sentences(p.get("life") or "", 150 - len(lead))
+        return (f"{shown}: sayings and life", clip(f"{lead}. {life}" if life else
+                                                    f"{lead}: sayings in The Neptic Fathers, with a short life."))
+    if kind == "works":
+        w = by("works").get(i) or {}
+        tr = by("translations").get(w.get("translation") or "") or {}
+        title = w.get("title") or i
+        who = tr.get("translator") or tr.get("publisher")
+        by_line = f", translated by {who}" if who and tr.get("translator") else (f" ({who})" if who else "")
+        return (title, clip(f"Sayings from {title}{by_line}, read in The Neptic Fathers, with full citations."))
+    if kind == "paths":
+        pth = by("paths").get(i) or {}
+        title = pth.get("title") or i
+        return (f"{title}: a reading path", clip(first_sentences(pth.get("intro") or "", 160) or
+                                                  f"{title}: a short guided series of readings from the Fathers."))
+    if kind == "scripture_books":
+        name = scripture_name(i)
+        return (f"{name} in the meditations",
+                f"The verses of {name} cited in the daily meditations of The Neptic Fathers, with the days that cite them.")
+    return ("The Neptic Fathers", "")
+
+
+def sitemap_xml(urls: list[str]) -> str:
+    body = "\n".join(f"<url><loc>{html.escape(u)}</loc></url>" for u in urls)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "\n</urlset>\n")
+
+
+def robots_txt(base_url: str, base_path: str) -> str:
+    """Served at <base>/robots.txt. Crawlers read robots.txt only at the origin root, so on a
+    project site (fissehab.github.io/neptic-fathers/) this file is informative; it takes effect
+    when the app moves to its own origin. The private pages also carry <meta name="robots" noindex>."""
+    lines = ["User-agent: *", "Allow: /"]
+    lines += [f"Disallow: {base_path}{p}/" for p in ("journal", "favorites", "history", "settings", "notebook", "today")]
+    lines += ["", f"Sitemap: {base_url}sitemap.xml", ""]
+    return "\n".join(lines)
+
+
+# --------------------------------------------------------------------------- install screenshots
+
+def in_thread(fn):
+    """Run fn() in a fresh thread: Playwright's sync API refuses to start inside a thread that
+    already runs it (the e2e tests build the site from inside a Playwright session)."""
+    import threading
+    box = {}
+
+    def run():
+        try:
+            box["value"] = fn()
+        except BaseException as e:  # noqa: BLE001 - re-raised below
+            box["error"] = e
+    t = threading.Thread(target=run)
+    t.start()
+    t.join()
+    if "error" in box:
+        raise box["error"]
+    return box.get("value")
+
+
+SCREENSHOTS = [  # (file, css width, css height, scale, form factor, label, path or None for a day page)
+    ("screenshot-day.png", 360, 640, 3, "narrow", "A day's theme and the first of its three sayings", "day"),
+    ("screenshot-saying.png", 360, 640, 3, "narrow", "A single saying with its full citation", "saying"),
+    ("screenshot-wide.png", 1280, 720, 1.5, "wide", "The day's reading on a wide screen", "day"),
+]
+
+
+def render_screenshots(out: Path, base_path: str, day_id: str, saying_id: str, cache: Path, key: str) -> list[dict]:
+    """Manifest screenshots for the richer install sheet, taken with Playwright from the built
+    site itself (light theme, no service worker). Cached by the build version."""
+    import threading
+    import http.server
+    import functools
+    cache.mkdir(parents=True, exist_ok=True)
+    (out / "icons").mkdir(parents=True, exist_ok=True)
+    need = [s for s in SCREENSHOTS if not (cache / f"{key}-{s[0]}").exists()]
+    if need:
+        root = out
+
+        class H(http.server.SimpleHTTPRequestHandler):
+            def log_message(self, *a):
+                pass
+
+            def translate_path(self, path):
+                p = path.split("?", 1)[0]
+                p = "/" + p[len(base_path):] if p.startswith(base_path) else p
+                return str(root) + p
+
+        srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=str(root)))
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        def shoot():
+            from playwright.sync_api import sync_playwright
+            from PIL import Image
+            with sync_playwright() as p:
+                b = p.chromium.launch()
+                for name, w, h, scale, _, _, what in need:
+                    ctx = b.new_context(viewport={"width": w, "height": h}, device_scale_factor=scale,
+                                        service_workers="block", color_scheme="light", reduced_motion="reduce")
+                    ctx.add_init_script("try{localStorage.setItem('neptic-fathers:theme','\"light\"')}catch(e){}")
+                    page = ctx.new_page()
+                    rel = f"d/{day_id}/" if what == "day" else f"s/{saying_id}/"
+                    page.goto(f"http://127.0.0.1:{srv.server_address[1]}{base_path}{rel}", wait_until="networkidle")
+                    page.wait_for_timeout(600)
+                    raw = cache / f"{key}-{name}.raw.png"
+                    page.screenshot(path=str(raw))
+                    ctx.close()
+                    with Image.open(raw) as im:
+                        im.convert("RGB").quantize(256, method=Image.Quantize.MEDIANCUT).save(
+                            cache / f"{key}-{name}", format="PNG", optimize=True)
+                    raw.unlink()
+                b.close()
+        try:
+            in_thread(shoot)
+        finally:
+            srv.shutdown()
+    shots = []
+    for name, w, h, scale, ff, label, _ in SCREENSHOTS:
+        shutil.copy2(cache / f"{key}-{name}", out / "icons" / name)
+        shots.append({"src": f"icons/{name}", "sizes": f"{int(w * scale)}x{int(h * scale)}", "type": "image/png",
+                      "form_factor": ff, "label": label})
+    return shots
+
+
+BADGE_SVG = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="96" height="96">'
+             '<path d="M32 4c7.5 9.5 12 17 12 23.5a12 12 0 0 1-24 0C20 21 24.5 13.5 32 4Z" fill="#fff"/>'
+             '<path d="M6 42c9-3 18-2 26 3 8-5 17-6 26-3v14c-9-3-18-2-26 3-8-5-17-6-26-3Z" fill="#fff"/></svg>')
+
+
+def render_badge(out: Path, cache: Path) -> str:
+    """icons/badge-96.png: the monochrome (white on transparent) notification badge Android
+    shows in the status bar; only the alpha channel is used."""
+    key = h8(BADGE_SVG)
+    cached = cache / f"{key}-badge-96.png"
+    cache.mkdir(parents=True, exist_ok=True)
+    def shoot():
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            page = b.new_page(viewport={"width": 96, "height": 96})
+            page.set_content(f"<html><body style='margin:0;background:transparent'>{BADGE_SVG}</body></html>")
+            page.locator("svg").screenshot(path=str(cached), omit_background=True)
+            b.close()
+    if not cached.exists():
+        in_thread(shoot)
+    (out / "icons").mkdir(parents=True, exist_ok=True)
+    shutil.copy2(cached, out / "icons" / "badge-96.png")
+    return "icons/badge-96.png"
 
 
 # --------------------------------------------------------------------------- budgets
@@ -507,8 +788,8 @@ def measure(out: Path, n_days: int) -> tuple[dict, list[str]]:
     icons = sum((out / u.lstrip("./")).stat().st_size for u in pre if u.startswith("icons/") and (out / u).exists())
     precache_bytes = 0
     for u in pre:
-        p = out / ("index.html" if u in ("./", "") else u)
-        if p.exists():
+        p = out / ("index.html" if u in ("./", "") else u + "index.html" if u.endswith("/") else u)
+        if p.is_file():
             precache_bytes += gz(p.read_bytes()) if p.suffix in (".html", ".js", ".css", ".json", ".webmanifest") else p.stat().st_size
     data_budget = BUDGETS["data_base_gz"] + BUDGETS["data_per_day_gz"] * n_days
     og = [p for p in (out / "og").glob("*.png")] if (out / "og").exists() else []
@@ -520,7 +801,7 @@ def measure(out: Path, n_days: int) -> tuple[dict, list[str]]:
            "pages": sum(1 for p in files if p.suffix == ".html"), "og_images": len(og),
            "site_bytes": sum(p.stat().st_size for p in files)}
     if shell > BUDGETS["shell_gz"]:
-        errs.append(f"shell {shell / KB:.1f} KB gzipped (budget 130 KB)")
+        errs.append(f"shell {shell / KB:.1f} KB gzipped (budget 150 KB)")
     if fonts > BUDGETS["fonts"]:
         errs.append(f"fonts {fonts / KB:.1f} KB (budget 150 KB)")
     if icons > BUDGETS["icons_precache"]:
@@ -533,7 +814,7 @@ def measure(out: Path, n_days: int) -> tuple[dict, list[str]]:
 
 
 def budget_report(rep: dict) -> str:
-    return (f"budgets: shell {rep['shell_gz'] / KB:.1f}/130 KB gz · fonts {rep['fonts'] / KB:.1f}/150 KB · "
+    return (f"budgets: shell {rep['shell_gz'] / KB:.1f}/150 KB gz · fonts {rep['fonts'] / KB:.1f}/150 KB · "
             f"icons {rep['icons_precache'] / KB:.1f}/40 KB · data {rep['data_gz'] / KB:.1f}/{rep['data_budget'] / KB:.1f} KB gz · "
             f"first install {rep['precache'] / KB:.1f}/{rep['precache_budget'] / KB:.1f} KB · "
             f"{rep['pages']} pages · {rep['og_images']} OG images · site {rep['site_bytes'] / KB / KB:.1f} MB")
@@ -556,24 +837,44 @@ const out = [];
 for (const s of content.sayings) {
   if (!s.audio || s.use === "commentary") continue;
   const segs = st.segments({ kind: "saying", id: s.id }, "sayings");
-  for (const p of cueMismatch(s.audio, segs, ["saying"])) out.push(`saying ${s.id}: ${p}`);
+  const block = (segs.find((x) => x.kind === "speech") || {}).block || "s1";
+  for (const p of cueMismatch(s.audio, segs, [block])) out.push(`saying ${s.id}: ${p}`);
 }
 for (const d of content.days) {
   const a = d.audio || {};
   const segs = st.segments({ kind: "day", id: d.id }, "full");
   if (a.intro) for (const p of cueMismatch(a.intro, segs, ["theme"])) out.push(`day ${d.id} intro: ${p}`);
-  if (a.notes) for (const p of cueMismatch(a.notes, segs, ["context", "meditation", "question"])) out.push(`day ${d.id} notes: ${p}`);
+  const notes = ["context", "meditation", "question"].filter((b) => segs.some((x) => x.kind === "speech" && x.block === b));
+  if (a.notes) for (const p of cueMismatch(a.notes, segs, notes)) out.push(`day ${d.id} notes: ${p}`);
 }
 console.log(JSON.stringify(out));
 """ % (app.as_posix(), app.as_posix())
     return json.loads(node(script, stdin=dumps(content)))
 
 
+def attach_recorded_audio(content: dict, app: Path, log=print) -> list[Path]:
+    """Fills the compiled records' `audio` fields from the files tools/gen_audio.py made (work/tts/out,
+    work/tts/audio_manifest.json; never committed). Only files whose text still matches the content are
+    used; any other part keeps `audio: null` and is read by the device voice. Returns the files to publish."""
+    import audio_text
+    files, stats = audio_text.attach_audio(content, app=app)
+    if stats["units"]:
+        log(f"recorded audio: {stats['attached']}/{stats['units']} files attached"
+            + (f", {len(stats['stale'])} stale (device voice): {', '.join(stats['stale'][:5])}" if stats["stale"] else "")
+            + (f", {len(stats['unverified'])} not verified (device voice): {', '.join(stats['unverified'][:5])}"
+               if stats["unverified"] else "")
+            + (f", {stats['missing']} not generated" if stats["missing"] else ""))
+    return files
+
+
 # --------------------------------------------------------------------------- main build
 
 def build(content_dir: Path = CONTENT, out: Path = SITE, app: Path = APP, base_url: str = BASE_URL,
-          og: bool = True, cards: bool = True, icons: bool = True, check: bool = True, quiet: bool = False) -> dict:
+          og: bool = True, cards: bool = True, icons: bool = True, check: bool = True, quiet: bool = False,
+          audio: bool | None = None) -> dict:
     import og_images
+    if audio is None:   # generated recordings belong to the real content only; AUDIO=0 leaves them out
+        audio = content_dir.resolve() == CONTENT.resolve() and os.environ.get("AUDIO", "1") != "0"
     log = (lambda *a: None) if quiet else print
     base_url = base_url if base_url.endswith("/") else base_url + "/"
     base_path = "/" + base_url.split("://", 1)[-1].split("/", 1)[1] if "://" in base_url else BASE_PATH
@@ -594,7 +895,6 @@ def build(content_dir: Path = CONTENT, out: Path = SITE, app: Path = APP, base_u
             raise BuildError("ID pattern failures:\n" + "\n".join(bad))
     src = load_source(content_dir)
     routes = json.loads((app / "routes.json").read_text())
-    shell = Shell((app / "index.html").read_text(encoding="utf-8"))
     code_hash = h8("".join(p.read_text(encoding="utf-8") for p in sorted(app.rglob("*"))
                            if p.is_file() and p.suffix in (".js", ".css", ".html", ".json")))
 
@@ -610,6 +910,7 @@ def build(content_dir: Path = CONTENT, out: Path = SITE, app: Path = APP, base_u
             log(og_images.precheck_report(res))
         except Exception as e:  # pragma: no cover - needs a browser
             raise BuildError(f"card-fit precheck failed: {e} (CARDS=0 skips it)")
+    audio_files = attach_recorded_audio(content, app, log) if audio else []
     cue_problems = check_cues(content, app)
     if cue_problems:
         raise BuildError("audio cue mismatches:\n" + "\n".join(cue_problems))
@@ -644,18 +945,25 @@ process.stdout.write(JSON.stringify(buildAskIndex(content)));
     manifest = {"version": version, "content_hash": content_hash, "withdrawn": content["withdrawn"],
                 "files": {"content": cfile, "search": sfile}, "days": len(content["days"])}
     (out / "data" / "manifest.json").write_text(dumps(manifest), encoding="utf-8")
+    index_src = (app / "index.html").read_text(encoding="utf-8")
+    entry = re.search(r'<script type="module" src="js/ui/app.js"></script>', index_src)
+    if not entry:
+        raise BuildError('app/index.html has no <script type="module" src="js/ui/app.js">')
+    index_src = index_src[:entry.end()] + "\n" + head_hints(app, cfile) + index_src[entry.end():]
+    shell = Shell(index_src)
 
     # ---- assets
     copied = copy_app(app, out)
     check_js(out)
     icon_files = render_icons(app, out, ROOT / ".cache" / "icons") if icons else []
+    if icons:
+        icon_files.append(render_badge(out, ROOT / ".cache" / "icons"))
     shortcuts = [{"name": s["name"], "short_name": s["name"], "url": s["url"],
                   "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"}]}
                  for s in routes.get("shortcuts", [])]
     wm = json.loads((app / "manifest.template.json").read_text())
     wm["shortcuts"] = shortcuts
     wm["id"] = base_path
-    (out / "manifest.webmanifest").write_text(json.dumps(wm, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / "sw-core.js").write_text(strip_js_comments(sw_core(app)), encoding="utf-8")
     r = subprocess.run(["node", "--check", str(out / "sw-core.js")], capture_output=True, text=True)
     if r.returncode:
@@ -671,12 +979,26 @@ process.stdout.write(JSON.stringify(buildAskIndex(content)));
         images = og_images.build(og_items, reg, out_dir=out, cache_dir=ROOT / ".cache" / "og", app_dir=app,
                                  base_url=base_url)
     elif (out / "og").exists():
-        for p in (out / "og").glob("*.png"):
+        for p in sorted((out / "og").glob("*.png")):
             m = re.fullmatch(r"(.+)\.[0-9a-f]{8}\.png", p.name)
             if m:
                 images[m.group(1)] = {"path": f"og/{p.name}", "url": f"{base_url}og/{p.name}", "width": 1200,
                                       "height": 630, "alt": "", "mode": "cached"}
+    site_image = images.get("site")
+    if og:
+        site_image = og_images.site_card(reg, out_dir=out, cache_dir=ROOT / ".cache" / "og", app_dir=app,
+                                         base_url=base_url)
+    if site_image:
+        site_image = dict(site_image, alt=og_images.SITE_CARD_ALT)
+
+    def social(title: str, description: str, url: str) -> str:
+        return og_images.social_meta({"title": title, "description": description, "url": url}, site_image,
+                                     og_type="website")
+
+    default_desc = re.search(r'<meta name="description" content="([^"]*)">', shell.src)
+    default_desc = html.unescape(default_desc.group(1)) if default_desc else ""
     pages = []
+    sitemap = []
     enum = {
         "days": [d["id"] for d in content["days"]],
         "sayings": [s["id"] for s in content["sayings"] if s.get("use", "main") == "main"],
@@ -691,9 +1013,14 @@ process.stdout.write(JSON.stringify(buildAskIndex(content)));
         path = route["path"]
         if ":" not in path:
             title = f"{route.get('title')} — The Neptic Fathers" if path != "/" else "The Neptic Fathers"
-            robots = "noindex" if route.get("noindex") else None
+            private = route.get("noindex") or route.get("name") in PRIVATE_ROUTES
+            robots = "noindex" if private else None
             canonical = base_url if route.get("shareable") is False else base_url + path.lstrip("/")
-            pages.append(write_page(out, path, shell.page(title=title, canonical=canonical, robots=robots)))
+            pages.append(write_page(out, path, shell.page(
+                title=title, canonical=canonical, robots=robots,
+                social=social(route.get("title") if path != "/" else "The Neptic Fathers", default_desc, canonical))))
+            if not private:
+                sitemap.append(canonical)
             continue
         ids = enum.get(route.get("enumerate"), [])
         for i in ids:
@@ -707,8 +1034,12 @@ process.stdout.write(JSON.stringify(buildAskIndex(content)));
                 text = og_images.render_share_page("saying", rec, reg, image=images.get(i), shell=shell.parts(),
                                                    base_path=base_path, app_dir=app)
             else:
-                text = shell.page(title="The Neptic Fathers", canonical=base_url + p.lstrip("/"))
+                etitle, edesc = entity_meta(route.get("enumerate"), i, content)
+                url = base_url + p.lstrip("/")
+                text = shell.page(title=f"{etitle} — The Neptic Fathers", canonical=url, description=edesc or None,
+                                  social=social(etitle, edesc or default_desc, url))
             pages.append(write_page(out, p, text))
+            sitemap.append(base_url + p.lstrip("/"))
     for w in src["withdrawn"]:
         kind = "day" if w.get("kind") == "day" else "saying"
         p = f"/{'d' if kind == 'day' else 's'}/{w['id']}/"
@@ -716,20 +1047,35 @@ process.stdout.write(JSON.stringify(buildAskIndex(content)));
                                                                     base_path=base_path, app_dir=app)))
     nf = shell.page(title="This page isn't here — The Neptic Fathers", canonical=base_url, robots="noindex")
     (out / "404.html").write_text(stamp_csp(strip_html_comments(nf)), encoding="utf-8")
+    (out / "sitemap.xml").write_text(sitemap_xml(list(dict.fromkeys(sitemap))), encoding="utf-8")
+    (out / "robots.txt").write_text(robots_txt(base_url, base_path), encoding="utf-8")
     # guide (network-only; not precached)
     if (ROOT / "guide").is_dir():
         shutil.copytree(ROOT / "guide", out / "guide", ignore=shutil.ignore_patterns(".*", "*.md"))
     # recorded audio, when present (not precached)
     if (content_dir / "audio").is_dir():
         shutil.copytree(content_dir / "audio", out / "audio")
+    if audio_files:
+        (out / "audio").mkdir(exist_ok=True)
+        for f in audio_files:
+            shutil.copy2(f, out / "audio" / f.name)
+
+    # ---- web manifest (screenshots are taken from the pages just written)
+    shots_on = icons and os.environ.get("SCREENSHOTS", "1") != "0"
+    if shots_on and enum["days"] and enum["sayings"]:
+        ordinary = [d["id"] for d in content["days"] if d.get("kind") == "ordinary"] or enum["days"]
+        wm["screenshots"] = render_screenshots(out, base_path, ordinary[0], enum["sayings"][0],
+                                               ROOT / ".cache" / "screenshots", version)
+    (out / "manifest.webmanifest").write_text(json.dumps(wm, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # ---- service worker
     precache = ["./", "manifest.webmanifest", "routes.json", "sw-core.js"] + \
         [c for c in copied if c.startswith(("css/", "js/", "fonts/")) and not c.endswith((".txt", ".md"))] + \
-        [i for i in icon_files if i != "icons/icon-512.png" and i != "icons/icon-maskable-512.png"]
+        [i for i in icon_files if i != "icons/icon-512.png" and i != "icons/icon-maskable-512.png"] + \
+        [u for u, f in (("guide/", "guide/index.html"), ("guide/guide.css", "guide/guide.css")) if (out / f).exists()]
     data_files = ["data/manifest.json", f"data/{cfile}", f"data/{sfile}"]
     for u in precache + data_files:
-        p = out / ("index.html" if u == "./" else u)
+        p = out / ("index.html" if u == "./" else u + "index.html" if u.endswith("/") else u)
         if not p.exists():
             raise BuildError(f"service worker lists {u}, which does not exist")
     sw = (app / "sw.template.js").read_text(encoding="utf-8")

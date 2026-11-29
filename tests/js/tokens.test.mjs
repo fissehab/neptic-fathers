@@ -29,9 +29,9 @@ const themes = {
 // The ratios this palette was designed to (rounded down); a regression below
 // these fails even while it is still above the AA floor.
 const DESIGNED = {
-  light: { "ink/bg": 14.2, "ink/leaf": 15.2, "ink/panel": 12.5, "ink-2/bg": 10.0, "muted/bg": 5.9, "accent/bg": 8.2, "gilt/bg": 5.9, "gilt/panel": 5.3 },
-  sepia: { "ink/bg": 11.8, "ink/leaf": 12.8, "ink/panel": 10.2, "ink-2/bg": 8.7, "muted/bg": 6.2, "accent/bg": 7.8, "gilt/bg": 6.2, "gilt/panel": 5.3 },
-  dark: { "ink/bg": 13.8, "ink/leaf": 12.5, "ink/panel": 11.0, "ink-2/bg": 10.5, "muted/bg": 7.1, "accent/bg": 8.5, "gilt/bg": 9.0, "gilt/panel": 7.2 },
+  light: { "ink/bg": 14.2, "ink/leaf": 14.7, "ink/panel": 12.5, "ink-2/bg": 10.0, "muted/bg": 5.9, "accent/bg": 8.2, "gilt/bg": 5.9, "gilt/panel": 5.3 },
+  sepia: { "ink/bg": 11.8, "ink/leaf": 12.3, "ink/panel": 10.2, "ink-2/bg": 8.7, "muted/bg": 6.2, "accent/bg": 7.8, "gilt/bg": 6.2, "gilt/panel": 5.3 },
+  dark: { "ink/bg": 13.8, "ink/leaf": 12.5, "ink/panel": 11.0, "ink-2/bg": 10.5, "muted/bg": 7.1, "accent/bg": 7.3, "gilt/bg": 9.0, "gilt/panel": 7.2 },
 };
 
 const SURFACES = ["bg", "surface", "leaf", "panel"];
@@ -58,13 +58,30 @@ for (const [name, t] of Object.entries(themes)) {
       assert.ok(ratio(t.focus, t[bg]) >= 3, `focus on ${bg}`);
       assert.ok(ratio(t.accent, t[bg]) >= 3, `saying rule on ${bg}`);
     }
-    assert.ok(ratio(t.accent, t.leaf) >= 3, "saying rule on the leaf");
+    assert.ok(ratio(t.accent, t.leaf) >= 3, "accent on the leaf");
+    for (const bg of ["bg", "leaf", "panel"]) assert.ok(ratio(t["saying-rule"], t[bg]) >= 3, `saying rule on ${bg}: ${ratio(t["saying-rule"], t[bg]).toFixed(2)}`);
   });
   test(`${name}: the designed ratios hold`, () => {
     for (const [pair, min] of Object.entries(DESIGNED[name])) {
       const [fg, bg] = pair.split("/");
       assert.ok(ratio(t[fg], t[bg]) >= min, `${pair}: ${ratio(t[fg], t[bg]).toFixed(2)} < ${min}`);
     }
+  });
+  test(`${name}: the subtle leaf is a barely perceptible tint, and the words stay crisp on it`, () => {
+    const lr = ratio(t.leaf, t.bg);
+    assert.ok(lr >= 1.02 && lr <= 1.08, `leaf/page luminance ratio ${lr.toFixed(3)} is outside 1.02-1.08`);
+    assert.ok(ratio(t.ink, t.leaf) >= 10, `ink on leaf: ${ratio(t.ink, t.leaf).toFixed(2)}`);
+    assert.ok(ratio(t["theme-word"], t.leaf) >= 4.5, `theme-word on leaf: ${ratio(t["theme-word"], t.leaf).toFixed(2)}`);
+    assert.ok(ratio(t["saying-rule"], t.leaf) >= 3, "saying rule on leaf");
+  });
+  test(`${name}: theme words at least 4.5:1, distinct from the ink`, () => {
+    for (const bg of [...SURFACES, "hl"]) assert.ok(ratio(t["theme-word"], t[bg]) >= 4.5, `theme-word on ${bg}: ${ratio(t["theme-word"], t[bg]).toFixed(2)}`);
+    assert.notEqual(t["theme-word"], t.ink);
+  });
+  test(`${name}: the night accent is a deep dusty rose, not salmon`, () => {
+    if (name !== "dark") return;
+    assert.equal(t.accent.toUpperCase(), "#D8968A");
+    assert.ok(ratio(t.accent, t.bg) >= 7, `accent on bg: ${ratio(t.accent, t.bg).toFixed(2)}`);
   });
   test(`${name}: restful, not stark; the leaf and the panel are distinct`, () => {
     for (const k of ["bg", "surface", "leaf", "panel"]) assert.ok(!/^#(000000|FFFFFF)$/i.test(t[k]), `${k} is pure black or white`);

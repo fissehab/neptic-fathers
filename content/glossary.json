@@ -109,7 +109,8 @@
         "demon",
         "demons",
         "devil",
-        "enemy"
+        "demonic",
+        "the evil one"
       ]
     },
     {
@@ -133,8 +134,9 @@
       "lang": null,
       "match": [
         "fasting",
-        "fast",
-        "fasts"
+        "fasts",
+        "fasted",
+        "fast days"
       ]
     },
     {
@@ -202,8 +204,8 @@
       "match": [
         "logismoi",
         "logismos",
-        "thoughts",
-        "evil thoughts"
+        "evil thoughts",
+        "tempting thoughts"
       ]
     },
     {
@@ -267,7 +269,6 @@
       "match": [
         "nous",
         "intellect",
-        "mind",
         "noetic"
       ]
     },
@@ -289,7 +290,6 @@
       "pronunciation": null,
       "lang": null,
       "match": [
-        "passion",
         "passions"
       ]
     },
@@ -323,8 +323,7 @@
       "lang": "el-Latn",
       "match": [
         "praxis",
-        "practice of the virtues",
-        "practice"
+        "practice of the virtues"
       ]
     },
     {
@@ -336,8 +335,7 @@
       "match": [
         "prelest",
         "delusion",
-        "self-deception",
-        "deceived"
+        "self-deception"
       ]
     },
     {
@@ -384,7 +382,8 @@
       "lang": null,
       "match": [
         "remembrance of death",
-        "death"
+        "mindfulness of death",
+        "memory of death"
       ]
     },
     {
@@ -431,8 +430,7 @@
       "lang": null,
       "match": [
         "self-distrust",
-        "distrust of oneself",
-        "distrust"
+        "distrust of oneself"
       ]
     },
     {
@@ -445,7 +443,8 @@
         "self-reproach",
         "self-condemnation",
         "self-condemning",
-        "blame"
+        "self-blame",
+        "self-accusation"
       ]
     },
     {
@@ -457,7 +456,6 @@
       "match": [
         "spiritual father",
         "father confessor",
-        "confession",
         "confessor"
       ]
     },
@@ -470,8 +468,8 @@
       "match": [
         "warfare",
         "unseen warfare",
-        "struggle",
-        "battle"
+        "spiritual struggle",
+        "invisible warfare"
       ]
     },
     {
@@ -484,7 +482,6 @@
         "provocation",
         "assent",
         "prepossession",
-        "assault",
         "captivity"
       ]
     },
@@ -497,9 +494,7 @@
       "match": [
         "staretz",
         "starets",
-        "startsy",
-        "elder",
-        "elders"
+        "startsy"
       ]
     },
     {

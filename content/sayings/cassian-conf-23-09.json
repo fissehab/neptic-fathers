@@ -13,10 +13,10 @@
     "number": 23,
     "paragraph": 9,
     "abba": null,
-    "label": "Conference 23, ch. 9 (Abba Theonas)"
+    "label": "23.9 (Abba Theonas)"
   },
   "excerpt": {
-    "text": "the saints who keep a firm hold of the recollection of God and are borne along, as it were, with their steps suspended on a line stretched out on high, may be rightly compared to rope dancers, commonly called funambuli, who risk all their safety and life on the path of that very narrow rope, with no doubt that they will immediately meet with a most dreadful death if their foot swerves or trips in the very slightest degree, or goes over the line of the course in which alone is safety.",
+    "text": "I should say then that the saints who keep a firm hold of the recollection of God and are borne along, as it were, with their steps suspended on a line stretched out on high, may be rightly compared to rope dancers, commonly called funambuli, who risk all their safety and life on the path of that very narrow rope, with no doubt that they will immediately meet with a most dreadful death if their foot swerves or trips in the very slightest degree, or goes over the line of the course in which alone is safety.",
     "ocr": false,
     "ocr_corrections": [],
     "page": {
@@ -24,7 +24,15 @@
       "printed_end": 638,
       "pdf": 658,
       "scheme": "ccel"
-    }
+    },
+    "layer_corrections": [
+      {
+        "source": "SHOULD",
+        "excerpt": "should",
+        "pdf_page": 658,
+        "checked": "compared with the page image (tools/page_image.py) by the CONTENT stream, 2026-11-28"
+      }
+    ]
   },
   "source_note": null,
   "teaching": "Keeping the remembrance of God is like walking a tightrope: the smallest swerve of attention brings a fall.",

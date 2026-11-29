@@ -15,11 +15,75 @@
 <script type="module">
 import * as share from "../js/ui/share.js";
 import * as card from "../js/ui/card.js";
-import { layoutOgSaying, layoutOgDay, FORMATS } from "../js/core/cardlayout.js";
+import { layoutOgSaying, layoutOgDay, FORMATS, personWithPrefix } from "../js/core/cardlayout.js";
 
 const canvas = document.getElementById("og");
 const ctx = canvas.getContext("2d");
 const measure = card.canvasMeasure(ctx);
+
+// One look for day and saying images: the same tracked gilt label, a gilt
+// hairline above the footer on both, and the hedera mark at the footer's right end.
+// The work title in a saying's reference line is set in italic, as in the app.
+function italicTitle(ops, record) {
+  if (!record) return ops;
+  let title = "";
+  try { title = (typeof share.citationTitle === "function" ? share.citationTitle(record) : share.workTitle(record)) || ""; } catch { return ops; }
+  if (!title) return ops;
+  const out = [];
+  for (const op of ops) {
+    const at = op.t === "text" && op.color === "muted" && op.font.style !== "italic" ? op.text.indexOf(title) : -1;
+    if (at < 0) { out.push(op); continue; }
+    const parts = [[op.text.slice(0, at), "normal"], [title, "italic"], [op.text.slice(at + title.length), "normal"]];
+    let x = op.x;
+    for (const [text, style] of parts) {
+      if (!text) continue;
+      const font = { ...op.font, style };
+      out.push({ ...op, text, x, font });
+      x += measure(text, font);
+    }
+  }
+  return out;
+}
+
+// As in the app and on the cards: titles and the saint's name in EB Garamond
+// (mixed case, no dash), which is narrower than the Literata they were
+// measured in, so nothing can overflow.
+function bookFaces(ops, input) {
+  const names = ops.filter((op) => op.t === "text" && op.color === "accent" && op.text.startsWith("— "));
+  return ops.map((op) => {
+    if (op.t !== "text") return op;
+    if (op.color === "ink" && op.font.family === "body" && op.font.size >= 28) return { ...op, font: { ...op.font, family: "saying", size: Math.round(op.font.size * 1.08) } };
+    if (names.length === 1 && op === names[0] && input && input.name) {
+      const who = personWithPrefix(input.prefix, input.name) + (input.descriptor ? ` · ${input.descriptor}` : "");
+      const font = { family: "saying", size: 32, style: "normal" };
+      if (measure(who, font) <= FORMATS.og.w - 2 * FORMATS.og.margin) return { ...op, text: who, font };
+    }
+    return op;
+  });
+}
+
+function oneTemplate(layout, record, input) {
+  const { w, margin: m } = FORMATS.og;
+  const ops = bookFaces(italicTitle(layout.ops, record), input).map((op) => (op.t === "text" && op.color === "gilt" && op.font.size === 30 && op.y < 300
+    ? { ...op, track: 4 } : op));
+  if (!ops.some((op) => op.t === "rule" && op.w > 200)) {
+    const foot = ops[ops.length - 1];
+    const lh = Math.round(foot.font.size * 1.3);
+    const footTop = foot.y - Math.round(lh / 2 + foot.font.size * 0.34);
+    ops.push({ t: "rule", x: m, y: footTop - 14, w: w - 2 * m, h: 1, color: "gilt" });
+  }
+  return { ...layout, ops };
+}
+
+function hedera(footBaseline) {
+  const { w, margin: m } = FORMATS.og;
+  ctx.save();
+  ctx.font = card.cssFont({ family: "saying", size: 40, style: "normal" });
+  ctx.fillStyle = card.PALETTE.gilt;
+  ctx.textAlign = "right";
+  ctx.fillText("❧", w - m, footBaseline + 4);
+  ctx.restore();
+}
 
 function stripPrecomputed(r) {
   const { card: _c, theme_card: _t, ...rest } = r;
@@ -43,7 +107,9 @@ window.nfOg = {
     const input = this.input(kind, record);
     const layout = kind === "day" ? layoutOgDay(input, measure) : layoutOgSaying(input, measure);
     if (!layout.ok) throw new Error(`og layout failed for ${record.id}: ${layout.reason}`);
-    card.drawLayout(ctx, layout, FORMATS.og);
+    const page = oneTemplate(layout, kind === "saying" ? record : null, input);
+    card.drawLayout(ctx, page, FORMATS.og);
+    hedera(page.ops[page.ops.length - 1].t === "text" ? page.ops[page.ops.length - 1].y : page.ops[page.ops.length - 2].y);
     return { dataUrl: canvas.toDataURL("image/png"), mode: layout.mode, fontPx: layout.fontPx };
   },
 

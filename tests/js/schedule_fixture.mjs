@@ -3,6 +3,11 @@
 
 export const THEMES = ["humility", "repentance", "prayer", "watchfulness", "stillness", "love", "the-cross"];
 
+// Sub-themes used as day_theme. Some of them are season themes (repentance, love,
+// prayer, watchfulness), so the season-theme tier depends on day_theme, as in the
+// real content.
+export const DAY_THEMES = ["repentance", "inner-quiet", "love", "attention", "prayer", "obedience", "watchfulness", "tears", "patience", "silence", "humble-speech"];
+
 export const SEASON_THEMES = {
   "great-lent": ["repentance"],
   nineveh: ["repentance"],
@@ -27,7 +32,7 @@ export function makeContent(counts, opts = {}) {
       days.push({
         id, status: "published", kind: "ordinary",
         seasons: season === "untagged" ? [] : [season],
-        theme: THEMES[n % THEMES.length], day_theme: null,
+        theme: THEMES[n % THEMES.length], day_theme: DAY_THEMES[n % DAY_THEMES.length],
         sayings: [{ id: `${id}-s1` }, { id: `${id}-s2` }, { id: `${id}-s3` }],
       });
     }

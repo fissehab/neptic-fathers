@@ -39,8 +39,8 @@
       {
         "id": "s1",
         "ref": "Matt 26:75",
-        "tr": "kjv",
-        "quote": "And he went out, and wept bitterly",
+        "tr": "rsv",
+        "quote": "And he went out and wept bitterly",
         "allusion_keywords": null
       },
       {
@@ -53,10 +53,10 @@
       {
         "id": "s3",
         "ref": "John 21:17",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": null,
         "allusion_keywords": [
-          "lovest thou me",
+          "do you love me",
           "Feed my sheep"
         ]
       }
@@ -111,7 +111,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. John of Karpathos 85, Matthew the Poor ch. 15 (his own text, before the 'Sayings of the Fathers' section) and Isaac Hom. 25 read in context. Holy Wednesday's remembrance of Judas's betrayal is correct for both the Byzantine and the Coptic use. Matt 26:75, Ps 129:7 and John 21:17 (allusion) verified.",
+      "notes": "Accepted. John of Karpathos 85, Matthew the Poor ch. 15 (his own text, before the 'Sayings of the Fathers' section) and Isaac Hom. 25 read in context. Holy Wednesday's remembrance of Judas's betrayal is correct for both the Byzantine and the Coptic use. Matt 26:75, Ps 129:7 and John 21:17 (allusion) verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Matt 26:75 and John 21:17 RSV ('do you love me'). Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -134,6 +134,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -51,7 +51,7 @@
     ],
     "fathers": []
   },
-  "question": "Can you make a few slow prostrations today, each with the name of Christ, asking Him to show you a sin not yet seen?",
+  "question": "Can you make a few slow prostrations or bows today, each with Christ's name, asking Him to show you a sin not yet seen?",
   "coherence": {
     "agreement": "The sight of our sins is a gift of grace that the Church teaches us to ask for with fasting and prostrations in Lent; God shows us our sins gradually so that we are not crushed, and each prostration enacts our fall and our rising.",
     "roles": {
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Brianchaninov ch. 50 (sight of sins a gift of grace), Shenouda (repentance's progression) and Theoliptos (prostration with the invocation of Christ) agree. Ps 18:12 (19:12 KJV) and Ps 94:6 (95:6 KJV) checked.",
+      "notes": "Accepted. Brianchaninov ch. 50 (sight of sins a gift of grace), Shenouda (repentance's progression) and Theoliptos (prostration with the invocation of Christ) agree. Ps 18:12 (19:12 KJV) and Ps 94:6 (95:6 KJV) checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Question now allows 'prostrations or bows'; sound. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

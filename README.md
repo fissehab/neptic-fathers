@@ -33,7 +33,7 @@ make test         # pytest + node --test (no books needed)
 make site         # build site/ (OG=0 skips the Open Graph images; CARDS=0 skips the card precheck)
 make serve        # http://127.0.0.1:8766/neptic-fathers/ (404.html as on GitHub Pages)
 make e2e          # Playwright, Chromium and WebKit: the built fixture site and the front-end specs
-make check        # the full gate: schemas, IDs, verification freshness, Scripture, Psalm map, ledger, lints, feast gate, budgets, reduced leak check
+make check        # the full gate (writes nothing): schemas, cross-references, schedule-snapshot freshness, verification, Scripture, Psalm map, ledger, lints, feast gate, budgets, reduced leak check
 ```
 
 The owner's books stay local: `source_books/` and `work/` are gitignored and never committed, copied or pushed. Verification therefore runs locally, and CI checks the committed hashes instead.
@@ -43,13 +43,17 @@ make ingest                      # all 20 usable books -> work/corpus/ (page map
 make verify-quotes               # every saying, word for word -> content/verification.json (numbers only, never text)
 .venv/bin/python tools/verify_quotes.py --book ward --text "..."         # check one excerpt while curating
 .venv/bin/python tools/page_image.py --book silouan --pdf-page 282       # page image for OCR checks (work/page_images/)
-.venv/bin/python tools/scripture.py lookup "Ps 50:17"                    # Brenton/KJV text and display form
-make ledger                      # quotation totals (docs/quotation_totals.md); --candidates work/candidates projects drafts
+.venv/bin/python tools/scripture.py lookup "Ps 50:17"                    # Brenton (OT) / RSV (NT, local only) text and display form
+.venv/bin/python tools/scripture.py ingest-rsv                           # parse the owner's RSV copy (source_books/) -> work/scripture/rsv_nt.json
+.venv/bin/python tools/verify_scripture.py --write                       # verify Scripture against the local RSV; refresh content/scripture_verification.json (hashes only)
+make ledger                      # writes content/ledger.json and docs/quotation_totals.md; --candidates work/candidates projects drafts
 make lint                        # excerpt and day lints
 make reports                     # docs/selected_passages.md, rejected_passages.md (locator only), commentary_review.md
 make psalm-map                   # vendor/scripture/psalm_map.json and docs/psalm_map_review.md
-make snapshot                    # append a release snapshot to content/schedule_state.json
+make snapshot                    # append a schedule snapshot when the published roster changed (needed before deploy)
 ```
+
+To add a book, add or change days, withdraw a day, or release, follow the checklists in [`docs/MAINTAINING.md`](docs/MAINTAINING.md).
 
 Where things live:
 - `tools/books.toml` holds the page maps, editorial ranges and cleaning rules for each book.
@@ -63,7 +67,9 @@ The build (`tools/build_site.py`) does the following:
 - compiles `site/data/` (hashed `content.<h8>.json` and `search.<h8>.json`, plus `manifest.json`);
 - writes one `index.html` per route and pre-rendered `/d/` and `/s/` pages with Open Graph tags;
 - writes tombstones for withdrawn IDs and `404.html`;
-- renders the icons and Open Graph images with Playwright;
+- renders the icons, the notification badge, the install-sheet screenshots and the Open Graph images (palette PNGs, each under 300 KB, plus one site-wide card for pages without their own) with Playwright (`SCREENSHOTS=0` skips the screenshots);
+- gives every page a title, description, canonical link and Open Graph/Twitter tags, marks the device-private pages `noindex`, and writes `sitemap.xml` and `robots.txt`;
+- adds `modulepreload` hints for the boot modules and a preload of the content bundle to every page;
 - writes `manifest.webmanifest` and `sw.js`;
 - stamps a hash-based Content Security Policy into every page;
 - fails if any performance budget (DESIGN §7) is exceeded.
@@ -82,14 +88,18 @@ One-time setup:
 Each release:
 
 ```sh
-make release      # ingest check -> verify -> leak guard -> check -> test -> snapshot -> site -> e2e -> deploy
+make release      # ingest check -> verify -> ledger -> snapshot -> leak guard -> check -> test -> site -> e2e -> deploy
 # or, step by step:
-make check && make site && make deploy
+make ledger && make snapshot && make check && make test && make site && make e2e && make leak
+git add -A && git commit     # the ledger and content/schedule_state.json are committed with the content
+make deploy
 ```
+
+`make snapshot` is required whenever the published ordinary roster changed (a day added or withdrawn, or an ordinary day's seasons, theme or day_theme changed). Without it a deploy would rewrite dates readers have already seen, so `make check` and `make deploy` refuse a stale snapshot, and refuse a day that vanished without a `content/withdrawn.json` record. See [`docs/MAINTAINING.md`](docs/MAINTAINING.md).
 
 `tools/deploy.sh` goes through these steps:
 1. Sources `tools/gh_owner.sh`, which exports `GH_TOKEN` from `gh auth token --user fissehab` and aborts unless `gh api user` is `fissehab`. The token never appears in a URL.
-2. Runs `make check`.
+2. Checks that the schedule snapshot matches the published roster and that `site/` was built from it, then runs `make check`.
 3. Runs the leak guard over `site/`.
 4. Refuses `source_books/`, `work/`, PDFs, EPUBs, files of 5 MB or more, and the download-site boilerplate found in one PDF.
 5. Writes **one** commit of `site/` and force-pushes it to `gh-pages`, so the repository never grows with rebuilds.
@@ -136,7 +146,6 @@ The day changes at local midnight, and stays the same all day once you have open
 - **Listen ▾**: reads the day aloud. Choose **Sayings only** or **Full lesson**; ▷ under a saying reads that saying alone. The player at the bottom pauses, skips between sections and changes the speed.
 - **♡ Save day** and the ♡ under each saying keep them in your Notebook. Saving a day does not save its sayings, and the reverse.
 - **↗ Share day** and ↗ under a saying open the share sheet: share, copy the link, copy the text with its attribution, save an image card, or Facebook. Links always point to the day (`/d/…`) or the saying (`/s/…`).
-- **◫ Calm**: full-screen reading with larger text. Tap the middle of the screen for the controls; use the arrow keys, J/K or a two-finger swipe to move between the sayings and the meditation. Esc closes it.
 
 On a narrow screen, or at the largest text size, the controls under each saying fold into one **⋯ Saying options** button.
 
@@ -156,9 +165,12 @@ Type a struggle or a topic ("anger", "can't pray", "pride") or tap a suggestion.
 
 ### Settings, About and Credits (the ⚙ button)
 
-- **Theme:** Auto, Light, Sepia or Dark. Under Auto, the evening theme (Sepia by default, or Dark) turns on from 19:00 to 06:00.
-- **Text size:** five steps, from 87.5% to 150%.
-- **Listening:** voice, speed (0.9× by default) and what Listen plays by default.
+- **Theme:** Auto, Light, Sepia or Dark. Under Auto, a dark system stays dark; otherwise the evening theme (Sepia by default, or Dark) turns on from about local sunset to sunrise. The times are estimated from the date and your device's time zone only (no location, no network); in polar day or night, and when the zone is unknown, 19:00 to 06:00 is used.
+- **Highlight the day's theme:** the day's theme words are marked in the sayings (on by default).
+- **Text size:** five steps, from 87.5% to 150%. On first use the app starts at 112.5% or 125% when your device's text is set larger than standard; it never changes a size you chose.
+- **Listening:** voice, speed (0.9× by default) and what Listen plays on a day ("Sayings only" by default). Choosing "Full lesson" from a day's Listen menu is remembered for days only; a single saying always plays alone.
+- **Reading place:** returning to a day you were reading takes you back to where you were (the last 10 days are remembered on this device). A day you open for the first time starts at the top.
+- **Tips:** in the first days, at most one tip a day (the introduction, the install tip, "Ready to read offline"); each is shown once.
 - **Morning reminder:** in the installed app on Android and on desktop Chrome or Edge, an optional daily notification with today's theme (and one short saying in full). Browsers choose the exact moment. iPhone, iPad, Safari and Firefox do not offer free scheduled reminders; open the app or use the Today shortcut instead.
 - **Your data:** **Export** saves your journal, favorites and path positions (and, if you choose, your history) to a file; **Import** merges such a file, never overwriting; **Erase all** removes everything the app stored on this device.
 - **About** explains *nepsis* and the neptic Fathers; **Credits** lists every translation with its publisher. Please buy the books.

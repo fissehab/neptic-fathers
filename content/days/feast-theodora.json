@@ -37,8 +37,8 @@
       {
         "id": "s1",
         "ref": "Acts 14:22",
-        "tr": "kjv",
-        "quote": "we must through much tribulation enter into the kingdom of God",
+        "tr": "rsv",
+        "quote": "through many tribulations we must enter the kingdom of God",
         "allusion_keywords": null
       },
       {
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theodora 2, John of Karpathos 19 and Mark, Works 185 read in context. Life facts (consulted by Theophilus) agree with Ward and saints.json; Karpathos's date agrees with the Philokalia note ('c. 7th century'). Acts 14:22 and Job 1:21 (Brenton) verified. Karpathos himself cites 2 Cor 12:9 in the saying, so the closing link is grounded.",
+      "notes": "Accepted. Theodora 2, John of Karpathos 19 and Mark, Works 185 read in context. Life facts (consulted by Theophilus) agree with Ward and saints.json; Karpathos's date agrees with the Philokalia note ('c. 7th century'). Acts 14:22 and Job 1:21 (Brenton) verified. Karpathos himself cites 2 Cor 12:9 in the saying, so the closing link is grounded. fix round 1 re-check (2026-11-28, theological-reviewer-A): Acts 14:22 RSV (through many tribulations). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

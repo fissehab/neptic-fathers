@@ -33,7 +33,7 @@
     },
     "paragraphs": [
       "Abba Isaiah gathers the whole of Scripture into a few plain demands: that we humble ourselves before our neighbour in all things, remove our own will, ask God for help without ceasing, and keep our eyes from the sleep of forgetfulness. St Silouan shows why the removal of self-will matters so much. The holy Fathers, he says, set obedience above fasting and prayer, because even great labours undertaken by our own will become food for vainglory, while the novice who simply does as he is told has nothing to boast of. Abba Joseph, speaking in Cassian, brings this into the ordinary friction of life with others. The one who gives way to his brother's will is the strong one; the one who must always defend his own decisions is the weak one, who has to be humoured for the sake of peace.",
-      "When King Saul kept back the best of the spoil to offer in sacrifice instead of doing what the Lord had commanded, the prophet Samuel answered: [[s1]]. Saul's offerings were outwardly pious, but they were his own will dressed as devotion, which is exactly the danger St Silouan names. Abba Joseph, in the same chapter, goes on to cite the Apostle: [[s2]]. Strength in Christ is measured not by how firmly we hold our ground but by how much of our neighbour's weakness we are willing to carry. The day therefore turns on small things, the many moments when we might give way to another and lay down our own will without anyone noticing."
+      "When King Saul kept back the best of the spoil to offer in sacrifice instead of doing what the Lord had commanded, the prophet Samuel answered: [[s1]]. Saul's offerings were outwardly pious, but they were his own will dressed as devotion, which is exactly the danger St Silouan names. Abba Joseph, in the same chapter, goes on to cite the Apostle: [[s2]]. Strength in Christ is measured not by how firmly we hold our ground but by how much of our neighbour's weakness we are willing to bear with. The day therefore turns on small things, the many moments when we might give way to another and lay down our own will without anyone noticing."
     ],
     "scripture": [
       {
@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "Rom 15:1",
-        "tr": "kjv",
-        "quote": "We then that are strong ought to bear the infirmities of the weak, and not to please ourselves",
+        "tr": "rsv",
+        "quote": "We who are strong ought to bear with the failings of the weak, and not to please ourselves",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Isaiah Disc. 22 (removing our own will before our neighbour), Silouan on obedience above fasting and prayer (to a spiritual father, as stated) and Abba Joseph, rightly named as Cassian's speaker in Conf. 16.23, agree on the cutting off of self-will. 1 Kgdms (1 Sam) 15:22 apt (Saul's spoil kept for sacrifice); Rom 15:1 is the verse Joseph himself cites in the same chapter. Silouan's writings correctly said to be gathered by Archimandrite Sophrony.",
+      "notes": "Accepted. Isaiah Disc. 22 (removing our own will before our neighbour), Silouan on obedience above fasting and prayer (to a spiritual father, as stated) and Abba Joseph, rightly named as Cassian's speaker in Conf. 16.23, agree on the cutting off of self-will. 1 Kgdms (1 Sam) 15:22 apt (Saul's spoil kept for sacrifice); Rom 15:1 is the verse Joseph himself cites in the same chapter. Silouan's writings correctly said to be gathered by Archimandrite Sophrony. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rom 15:1 RSV (bear with the failings); our sentence changed to bear with, matching. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

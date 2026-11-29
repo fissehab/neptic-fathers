@@ -33,21 +33,21 @@
     },
     "paragraphs": [
       "At the top of his Ladder, St John Climacus can only praise. Love bestows prophecy and yields miracles; it is an abyss of illumination and a fountain of fire that inflames the thirsty soul the more it springs up; it is the state of the angels and the progress of eternity, for in love there is no end to going forward. St Maximos describes what this love does to the intellect at its height. When it goes out of itself in the intensity of its love for God and is illumined by His infinite light, it becomes insensible to everything He has made, just as the eye no longer sees the stars once the sun has risen. Such heights might seem to belong to a few. St Silouan answers that they do not. We need neither wealth nor learning to know the Lord, only obedience, sobriety, a humble spirit and love for our fellow men; the Lord loves such a soul, reveals Himself to her of His own accord and teaches her love and humility.",
-      "St Silouan's confidence echoes the Lord's own thanksgiving: [[s1]]. The knowledge of God is not a reward for cleverness but a gift to the humble. And St John's praise of love as the progress of eternity agrees with the Apostle: [[s2]]. Prophecy and knowledge pass away; love remains and keeps growing in the age to come. In this Paschal season, when the risen Lord fills all things with light, we are reminded that the way to this love begins in small obedience and humble care for those around us."
+      "St Silouan's confidence echoes the Lord's own thanksgiving: [[s1]]. The knowledge of God is not a reward for cleverness but a gift to the humble. And St John's praise of love as the progress of eternity agrees with the Apostle: [[s2]]. Prophecy and knowledge pass away; love remains and keeps growing in the age to come. The Church sings at Pascha that now all things are filled with light, and on any day the way to this love begins in small obedience and humble care for those around us."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Mt 11:25",
-        "tr": "kjv",
-        "quote": "I thank thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes",
+        "tr": "rsv",
+        "quote": "I thank thee, Father, Lord of heaven and earth, that thou hast hidden these things from the wise and understanding and revealed them to babes",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "1 Cor 13:8",
-        "tr": "kjv",
-        "quote": "Charity never faileth: but whether there be prophecies, they shall fail",
+        "tr": "rsv",
+        "quote": "Love never ends; as for prophecies, they will pass away",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Climacus 30.35 ('love is the progress of eternity'), Maximos Love 1.10 (the intellect rapt out of itself) and Silouan on knowing God by humility and love, not learning, agree. Mt 11:25 and 1 Cor 13:8 checked; the gloss that love keeps growing in the age to come is patristic (endless progress) and not attributed to Scripture's words. Paschal reference fits the season.",
+      "notes": "Accepted. Climacus 30.35 ('love is the progress of eternity'), Maximos Love 1.10 (the intellect rapt out of itself) and Silouan on knowing God by humility and love, not learning, agree. Mt 11:25 and 1 Cor 13:8 checked; the gloss that love keeps growing in the age to come is patristic (endless progress) and not attributed to Scripture's words. Paschal reference fits the season. fix round 1 re-check (2026-11-28, theological-reviewer-A): Mt 11:25 and 1 Cor 13:8 RSV (love never ends; prophecies will pass away). Season-neutral rewording: The Church sings at Pascha that now all things are filled with light is accurate (Paschal canon, ode 3) and true on any date. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

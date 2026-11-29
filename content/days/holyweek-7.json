@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "Rom 10:13",
-        "tr": "kjv",
-        "quote": "For whosoever shall call upon the name of the Lord shall be saved",
+        "tr": "rsv",
+        "quote": "every one who calls upon the name of the Lord will be saved",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Macarian Paraphrase 116 ('hell' = Hades), Hesychios 196 and Ladder 27.61 read in context. Ps 106:14 (Brenton) and Rom 10:13 verified. Fixed in place, to give the descent in Orthodox terms (Holy Saturday: in the tomb with the body, in Hades with the soul as God): 'while His soul descends into Hades to free those held there' became 'while in His soul, united to His divinity, He descends into Hades, tramples down death and frees those held there'. The Paraphrase is used as its author uses it, of Christ's present descent into the heart, without merging the two.",
+      "notes": "Accepted. Macarian Paraphrase 116 ('hell' = Hades), Hesychios 196 and Ladder 27.61 read in context. Ps 106:14 (Brenton) and Rom 10:13 verified. Fixed in place, to give the descent in Orthodox terms (Holy Saturday: in the tomb with the body, in Hades with the soul as God): 'while His soul descends into Hades to free those held there' became 'while in His soul, united to His divinity, He descends into Hades, tramples down death and frees those held there'. The Paraphrase is used as its author uses it, of Christ's present descent into the heart, without merging the two. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

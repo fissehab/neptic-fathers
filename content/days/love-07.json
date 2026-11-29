@@ -33,21 +33,21 @@
     },
     "paragraphs": [
       "St Symeon sees Christ hidden in every poor person. The Lord takes on the appearance of each of them and makes Himself like all of them, so that no believer may be arrogant towards another. Instead we are to look on our neighbour as on our God, count ourselves least of all, and spend everything in his service, as Christ poured out His blood for our salvation. Nikitas Stithatos shows where such love is born. Nothing so kindles longing for God and love for our fellow human beings as humility, compunction and pure prayer: humility breaks the spirit and brings tears, and compunction illumines the eye of the heart. Love of neighbour, then, is not first a matter of effort but of a softened heart. St Epiphanius brings it within anyone's reach. God sells righteousness cheaply to those who wish to buy it: a little bread, a cloak of no value, a cup of cold water, a mite.",
-      "Both St Symeon and St Epiphanius echo the Lord's own words. At the judgement the King will say to those who cared for the hungry, the stranger and the prisoner: [[s1]]. And of the smallest gift He promises: [[s2]]. Nothing given in His name is too small to reach Him. The cup of cold water in St Epiphanius's saying is the very cup Christ names, and the bread and the cloak are the food and clothing the King asks of us. In this season of preparation for His coming in the flesh, we look for Him in the face of the poor and give what lies near at hand."
+      "Both St Symeon and St Epiphanius echo the Lord's own words. At the judgement the King will say to those who cared for the hungry, the stranger and the prisoner: [[s1]]. And of the smallest gift He promises: [[s2]]. Nothing given in His name is too small to reach Him. The cup of cold water in St Epiphanius's saying is the very cup Christ names, and the bread and the cloak are the food and clothing the King asks of us. Each year the Church prepares for His coming in the flesh; on any day we can look for Him in the face of the poor and give what lies near at hand."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Mt 25:35-40",
-        "tr": "kjv",
-        "quote": "Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me",
+        "tr": "rsv",
+        "quote": "as you did it to one of the least of these my brethren, you did it to me",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Mt 10:42",
-        "tr": "kjv",
-        "quote": "whosoever shall give to drink unto one of these little ones a cup of cold water only in the name of a disciple, verily I say unto you, he shall in no wise lose his reward",
+        "tr": "rsv",
+        "quote": "whoever gives to one of these little ones even a cup of cold water because he is a disciple, truly, I say to you, he shall not lose his reward",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Symeon Practical Texts 114 (Christ in each of the poor), Nikitas, On the Inner Nature 41 (humility, compunction and pure prayer kindle love) and Epiphanius 16 agree. Mt 25:35-40 is Symeon's own context (texts 111-113); Mt 10:42 apt for Epiphanius' cup of cold water. The Nativity Fast reference matches the day's season. Epiphanius (d. 403), Nikitas (11th c., Studios, disciple of Symeon) correct.",
+      "notes": "Accepted. Symeon Practical Texts 114 (Christ in each of the poor), Nikitas, On the Inner Nature 41 (humility, compunction and pure prayer kindle love) and Epiphanius 16 agree. Mt 25:35-40 is Symeon's own context (texts 111-113); Mt 10:42 apt for Epiphanius' cup of cold water. The Nativity Fast reference matches the day's season. Epiphanius (d. 403), Nikitas (11th c., Studios, disciple of Symeon) correct. fix round 1 re-check (2026-11-28): Mt 25:40 and Mt 10:42 RSV checked ('because he is a disciple' still supports 'given in His name'). Seasonal sentence now 'Each year the Church prepares... on any day we can look for Him', true on any date. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

@@ -37,15 +37,15 @@
       {
         "id": "s1",
         "ref": "2 Tim 1:6",
-        "tr": "kjv",
-        "quote": "stir up the gift of God, which is in thee",
+        "tr": "rsv",
+        "quote": "rekindle the gift of God that is within you",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Phil 2:13",
-        "tr": "kjv",
-        "quote": "For it is God which worketh in you both to will and to do of his good pleasure",
+        "tr": "rsv",
+        "quote": "for God is at work in you, both to will and to work for his good pleasure",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theophan Letter 25 (context is baptismal grace), Macarius Hom. 16.7 and Peter of Damaskos, Treasury intro, read in context. 2 Tim 1:6 and Phil 2:13 verified. Grace and effort are held together in Orthodox terms ('the effort does not make the fire; it uncovers it').",
+      "notes": "Accepted. Theophan Letter 25 (context is baptismal grace), Macarius Hom. 16.7 and Peter of Damaskos, Treasury intro, read in context. 2 Tim 1:6 and Phil 2:13 verified. Grace and effort are held together in Orthodox terms ('the effort does not make the fire; it uncovers it'). fix round 1 re-check (2026-11-28, theological-reviewer-A): 2 Tim 1:6 (rekindle) and Phil 2:13 RSV; fanned into flame fits rekindle. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

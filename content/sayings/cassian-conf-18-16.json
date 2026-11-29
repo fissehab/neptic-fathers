@@ -13,10 +13,10 @@
     "number": 18,
     "paragraph": 16,
     "abba": null,
-    "label": "Conference 18, ch. 16 (Abba Piamun)"
+    "label": "18.16 (Abba Piamun)"
   },
   "excerpt": {
-    "text": "no one is more my enemy than my own heart which is truly the one of my household closest to me. And therefore if we are careful, we cannot possibly be injured by intestine enemies. For where those of our own household are not opposed to us, there also the kingdom of God is secured in peace of heart.",
+    "text": "For no one is more my enemy than my own heart which is truly the one of my household closest to me. And therefore if we are careful, we cannot possibly be injured by intestine enemies. For where those of our own household are not opposed to us, there also the kingdom of God is secured in peace of heart.",
     "ocr": false,
     "ocr_corrections": [],
     "page": {
@@ -91,7 +91,7 @@
     "reviewer": "accept",
     "reason": "Reviewer: Accepted.",
     "code": null,
-    "lint_override": null,
+    "lint_override": "'For' opens a full sentence that names its own subject (one's own heart) and needs no antecedent.",
     "theology": null,
     "date": "2026-11-28"
   },

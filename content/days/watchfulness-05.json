@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "Luke 12:20",
-        "tr": "kjv",
-        "quote": "Thou fool, this night thy soul shall be required of thee: then whose shall those things be, which thou hast provided?",
+        "tr": "rsv",
+        "quote": "Fool! This night your soul is required of you; and the things you have prepared, whose will they be?",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one fix in punctuation. Arena ch. 28, Ladder 6.11 and Evagrios (Extracts on Watchfulness 1) verified; the balance in Evagrios is kept. Fixed: P2 had the marker standing as its own sentence ('would be required. [[s2]].'); now 'would be required: [[s2]].' Sir 7:36 LXX and Luke 12:20 verified.",
+      "notes": "Accepted with one fix in punctuation. Arena ch. 28, Ladder 6.11 and Evagrios (Extracts on Watchfulness 1) verified; the balance in Evagrios is kept. Fixed: P2 had the marker standing as its own sentence ('would be required. [[s2]].'); now 'would be required: [[s2]].' Sir 7:36 LXX and Luke 12:20 verified. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 12:20 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

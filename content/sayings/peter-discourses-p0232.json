@@ -1,0 +1,101 @@
+{
+  "id": "peter-discourses-p0232",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-discourses",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Mortification of the Passions"
+  },
+  "excerpt": {
+    "text": "When a man has been sufficiently illumined, however, to perceive his own faults, he never ceases mourning for himself and for all men, seeing God's great forbearance and what sins we in our wretchedness have committed and still persist in committing. As a result of this he becomes full of gratitude, not daring to condemn anyone, shamed by the profusion of God's blessings and the multitude of our sins.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 232,
+      "printed_end": 232,
+      "pdf": 777,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Seeing one's own faults beside God's forbearance makes a man mourn and become full of gratitude, so that he dares condemn no one.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "own-sins",
+    "not-comparing"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "seeing-ones-sins",
+    "gratitude-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "'A man' is its own subject; 'however' only marks the turn from the non-spiritual soul.",
+      "reviewer_why": "'However' implies an unseen contrast, but the sentence is fully intelligible."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "From seeing one's faults to mourning, gratitude and not judging.",
+      "reviewer_why": "Complete chain: self-knowledge, mourning, gratitude, not judging."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Shows gratitude as a fruit of humility and a guard against judging.",
+      "reviewer_why": "Links gratitude, humility and not condemning."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Peter's discourse on mortification of the passions; the link of self-knowledge and thanks recurs in Book II.",
+      "reviewer_why": "Gratitude is the named result of the whole movement."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'Shamed by the profusion of God's blessings and the multitude of our sins'.",
+      "reviewer_why": "'Shamed by the profusion of God's blessings' is memorable."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at sentence boundaries; the next sentence moves to guarding the senses.",
+      "reviewer_why": "The next sentence (renouncing self-will) continues it without qualification."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Discourse VIII, Mortification of the Passions (pp. 232-233): after describing the soul enslaved to bodily desire, Peter turns to the illumined man. Gratitude is the explicit fruit of self-knowledge and leads to not condemning. The mild 'however' does not create a dangling reference.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

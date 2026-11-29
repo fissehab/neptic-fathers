@@ -6,88 +6,93 @@ Every day's own words (context, meditation, question) with its references, for t
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Cassian/Abba Moses (Philokalia I, PDF 67, 'all extremes are equally harmful'), Macarius Hom. 16.9 (Mason) and Ladder 4.42 read in context. Paraphrase anchor f1 verified: anchor_sha matches Philokalia PDF 61, printed [V1] 99: Antony (recalled by Abba Moses) says discrimination [quotation omitted; see the cited page]; the paraphrase ([quotation omitted; see the cited page]) is faithful and the locator is correct. Deut 5:32 (Brenton) and Heb 13:7 (KJV) verified. Fixed in place: Macarius says the kind [quotation omitted; see the cited page] and the wise 'deceived by their wisdom'; our [quotation omitted; see the cited page] added a claim, now [quotation omitted; see the cited page].
+Reviewer's notes: Accepted. Cassian/Abba Moses (Philokalia I, PDF 67, 'all extremes are equally harmful'), Macarius Hom. 16.9 (Mason) and Ladder 4.42 read in context. Paraphrase anchor f1 verified: anchor_sha matches Philokalia PDF 61, printed [V1] 99: Antony (recalled by Abba Moses) says discrimination [quotation omitted; see the cited page]; the paraphrase ([quotation omitted; see the cited page]) is faithful and the locator is correct. Deut 5:32 (Brenton) and Heb 13:7 (KJV) verified. Fixed in place: Macarius says the kind [quotation omitted; see the cited page] and the wise 'deceived by their wisdom'; our [quotation omitted; see the cited page] added a claim, now [quotation omitted; see the cited page]. fix round 1 re-check (2026-11-28, theological-reviewer-A): Heb 13:7 RSV (consider the outcome of their life, and imitate their faith); our sentence adjusted to imitate/outcome of their life and fits. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Abba Moses of Scetis, a fourth-century Egyptian elder, speaks through St John Cassian, who recorded the teaching of the desert Fathers for the monks of Gaul; this passage is from Cassian's discourse on discrimination preserved in the first volume of the Philokalia. The Spiritual Homilies attributed to St Macarius of Egypt, a classic of early Eastern monastic teaching, speak of the sobriety that guards even our good qualities. St John Climacus, abbot of Sinai in the seventh century, gives his counsel in Step 4 of The Ladder of Divine Ascent, on obedience. Discrimination here means discernment.
 
 Abba Moses names the gift the Fathers prized above every labour: discrimination, the discernment that keeps the soul from excess in either direction. He sets fasting beside overeating and long vigils beside much sleep, for each extreme harms in its own way. St Macarius goes deeper. It is not only our faults that need watching but our good things: kindness left unguarded draws a person aside, and wisdom deceives the wise. So he asks for sobriety in all things, a soul tempered in every direction, kindness with severity and word with deed, and above all a trust placed in the Lord rather than in ourselves. St John Climacus brings this to the reader's own path. To admire the labours of the saints is good, and to emulate them is saving, but to try to copy a whole holy life at a stroke is beyond our measure, and so is itself a lack of discernment.
 
-In the same discourse Abba Moses recalls St Antony teaching that discernment leads a man along the royal road, turning aside neither to immoderate severity nor to laxity [[f1]]. The image is already found in the Law given through Moses: [[s1]]. Excess on the right and carelessness on the left both leave the way that leads to God. The Apostle gives the measure for following the saints when he bids us remember those who have spoken the word of God to us, [[s2]]. We follow their faith and keep their end in view, and we walk their path step by step, as our strength and calling allow. The question for today asks where this measured way touches our own life.
+In the same discourse Abba Moses recalls St Antony teaching that discernment leads a man along the royal road, turning aside neither to immoderate severity nor to laxity [[f1]]. The image is already found in the Law given through Moses: [[s1]]. Excess on the right and carelessness on the left both leave the way that leads to God. The Apostle gives the measure for following the saints when he bids us remember those who have spoken the word of God to us, [[s2]]. We imitate their faith and keep the outcome of their life in view, and we walk their path step by step, as our strength and calling allow. The question for today asks where this measured way touches our own life.
 
 **For today.** Where am I tempted today toward either excess or laxity, and what would the measured, royal way look like?
 
 - [s1] Deut 5:32 (brenton): ye shall not turn aside to the right hand or to the left
-- [s2] Heb 13:7 (kjv): whose faith follow, considering the end of their conversation
+- [s2] Heb 13:7 (rsv): consider the outcome of their life, and imitate their faith
 - [f1] paraphrase of St John Cassian, cassian-discrimination, On the Holy Fathers of Sketis and on Discrimination (PDF p. 61)
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## asceticism-02 · The Soil, Not the Fruit
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Peter of Damaskos (Discourse IX, end), Poemen 184 and Cassian Conf. 2.23 read in context. 1 Tim 4:8 and Gal 5:24 verified; reading 'affections' as the passions is patristic. 'As the Fast unfolds' fits the great-lent season.
+Reviewer's notes: Accepted. Peter of Damaskos (Discourse IX, end), Poemen 184 read in context (original review; Cassian 2.23 has since been replaced, see below). fix round 1 re-check (2026-11-28): Cassian 5.10 (Abba Serapion, Conference 5, ch. 10, Gibson p. 145) read in context: the six faults are linked in a chain and gluttony is chastised first; the meditation's chain (listlessness/accidie, dejection, anger, covetousness, lust/fornication, gluttony) follows the text exactly, and 'not because the body is evil' keeps Poemen's point. Context note (Serapion, fifth Conference, eight principal faults) correct. 1 Tim 4:8 and Gal 5:24 now RSV ('its passions and desires' names the passions directly). 'Whenever we fast' and the new question are season-neutral. Still accepted. Stale selection metadata (coherence.no_distortion and reviewer.why still name Moses/Conf. 2.23) is returned for the curator; not theological.
 
-**Context.** St Peter of Damaskos, a twelfth-century Byzantine monk, wrote the Twenty-four Discourses found in the third volume of the Philokalia; this one is on the remembrance of Christ's sufferings. Abba Poemen of Scetis, the fifth-century Egyptian elder most often quoted in the Sayings of the Desert Fathers, answers a fellow abba who asks why others treat their bodies so harshly. Abba Moses of Scetis, speaking in the second of St John Cassian's Conferences, describes the measure of fasting approved by the Fathers. Ascesis is the Greek word for the disciplined labour of the Christian life.
+**Context.** St Peter of Damaskos, a twelfth-century Byzantine monk, wrote the Twenty-four Discourses found in the third volume of the Philokalia; this one is on the remembrance of Christ's sufferings. Abba Poemen of Scetis, the fifth-century Egyptian elder most often quoted in the Sayings of the Desert Fathers, answers a fellow abba who asks why others treat their bodies so harshly. Abba Serapion, speaking in the fifth of St John Cassian's Conferences, on the eight principal faults, shows how the passions are linked. Ascesis is the Greek word for the disciplined labour of the Christian life.
 
-St Peter of Damaskos sets ascetic labour in its proper place. Fasting, vigil and toil are good, but they are the earth and not the fruit; tilled with time, labour and the help of God, they bear the purity of intellect and the union with God for which they exist. Abba Poemen names the true target. Found washing his feet, he tells Abba Isaac that the Fathers were taught to kill their passions, not their bodies. The body is not the enemy; it is the passions that must die. Abba Moses then gives the measure that follows from this: daily food taken together with daily hunger, so that the mind is neither weakened by exhausting fasts nor weighed down by fullness. The fast serves the mind's freedom for God, and so it is kept steadily rather than violently.
+St Peter of Damaskos sets ascetic labour in its proper place. Fasting, vigil and toil are good, but they are the earth and not the fruit; tilled with time, labour and the help of God, they bear the purity of intellect and the union with God for which they exist. Abba Poemen names the true target. Found washing his feet, he tells Abba Isaac that the Fathers were taught to kill their passions, not their bodies. The body is not the enemy; it is the passions that must die. Abba Serapion shows where that dying begins. The passions hang together like a chain: listlessness is overcome by first mastering dejection, dejection by expelling anger, anger by trampling on covetousness, covetousness by checking lust, and lust by chastising gluttony. The fast is the first link, not because the body is evil, but because the struggle with the passions begins at the table.
 
-The Apostle Paul writes in the same spirit: [[s1]]. He does not despise bodily discipline; he gives it its rank beneath godliness, which is its purpose. And when he speaks of what must die, he names the passions: [[s2]]. This is what Abba Poemen was taught, the crucifixion of the passions in a body that is honoured as God's creation. As the Fast unfolds, the Fathers ask not how much we can endure but whether our fasting is tilling the soil in which the love of God can grow. The question for today is a simple one about measure.
+The Apostle Paul writes in the same spirit: [[s1]]. He does not despise bodily discipline; he gives it its rank beneath godliness, which is its purpose. And when he speaks of what must die, he names the passions: [[s2]]. This is what Abba Poemen was taught, the crucifixion of the passions in a body that is honoured as God's creation. Whenever we fast, the Fathers ask not how much we can endure but whether our fasting is tilling the soil in which the love of God can grow. The question for today is where our fasting is aimed.
 
-**For today.** Is my fasting today aimed at my passions rather than my body, and is it kept with a steady measure?
+**For today.** When I fast, is my fasting aimed at my passions rather than my body, beginning with my appetite at the table?
 
-- [s1] 1 Tim 4:8 (kjv): For bodily exercise profiteth little: but godliness is profitable unto all things
-- [s2] Gal 5:24 (kjv): And they that are Christ's have crucified the flesh with the affections and lusts
+- [s1] 1 Tim 4:8 (rsv): for while bodily training is of some value, godliness is of value in every way
+- [s2] Gal 5:24 (rsv): And those who belong to Christ Jesus have crucified the flesh with its passions and desires
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
+- change log: {'stage': 'set-rereview', 'by': 'lead', 'state': 'saying replaced in fix round 1; reviewer half reset to pending for a fresh set review', 'date': '2026-11-28'}
 
 ## asceticism-03 · Fasting, the Mother of Prayer
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Isaac Hom. 37 (On Fasting and Vigil), Mark 'Concerning Fasting' 3 and Matthew the Poor ch. 13 read in context. Ps 140:2 (Vespers psalm, correctly described) and Matt 17:21 (KJV/Byzantine text) verified. Seasonal line names both of the day's fasts (Great Lent, Apostles' Fast).
+Reviewer's notes: Accepted. Isaac Hom. 37 (On Fasting and Vigil), Mark 'Concerning Fasting' 3 and Matthew the Poor ch. 13 read in context. Ps 140:2 (Vespers psalm, correctly described) and Matt 17:21 (KJV/Byzantine text) verified. Seasonal line names both of the day's fasts (Great Lent, Apostles' Fast). | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Matt 17:21 (absent from the RSV) replaced by Matt 6:18; it sits in Matt 6:5-18, where the Lord teaches prayer and fasting together in secret, so 'teaches the two together in the Sermon on the Mount' is accurate. Seasonal line now names any fast the Church appoints (Great Fast, Apostles' Fast, Wednesdays and Fridays) and the question is season-neutral. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, praises fasting in one of his Ascetical Homilies, written in Syriac for monks. St Mark the Monk, a fifth-century ascetic writer, gives the parable of the farmer in his short work Concerning Fasting. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life, in his chapter on fasting, of how fasting and prayer belong together.
 
 St Isaac heaps title upon title in praise of fasting: the beginning of the struggle, the well-spring of sobriety, the teacher of stillness, the precursor of all good works, and, at the centre of them all, the mother of prayer. St Mark shows why fasting stands at the beginning. A farmer who sows on dry, unprepared earth reaps thorns instead of wheat; so prayer laid on a flesh that has not been disciplined by fasting yields sin rather than righteousness. Fasting is the work done on the ground before the seed. Fr Matthew the Poor then joins the two in one image. Fasting is the burning coal and prayer the frankincense: the coal alone gives no fragrance, and incense without fire gives none either. Fasting quiets the flesh, quenches the fire of passion and curbs the chattering tongue, and in that quiet prayer rises freely.
 
-Fr Matthew's image echoes the evening psalm of the Church: [[s1]]. Prayer is offered like incense, and it needs the fire beneath it. The Lord Himself joins the two when the disciples cannot heal the afflicted boy: [[s2]]. In the Gospel, as in the Fathers, fasting is never set apart from prayer; St Isaac calls it the mother of prayer, and St Mark calls it the preparing of the field. Whether in the Great Fast or the Apostles' Fast, the question is whether our fasting is being given to prayer.
+Fr Matthew's image echoes the evening psalm of the Church: [[s1]]. Prayer is offered like incense, and it needs the fire beneath it. The Lord Himself teaches the two together in the Sermon on the Mount, asking the same hidden heart of each: [[s2]]. In the Gospel, as in the Fathers, fasting is never set apart from prayer; St Isaac calls it the mother of prayer, and St Mark calls it the preparing of the field. Whenever the Church calls us to fast, in the Great Fast, the Apostles' Fast or on an ordinary Wednesday or Friday, the question is whether our fasting is being given to prayer.
 
-**For today.** How can I join today's fasting to prayer, so that what I deny the body becomes time and attention given to God?
+**For today.** When I next fast, how can I join it to prayer, so that what I deny the body becomes time and attention given to God?
 
 - [s1] Ps 140:2 (brenton): Let my prayer be set forth before thee as incense
-- [s2] Matt 17:21 (kjv): Howbeit this kind goeth not out but by prayer and fasting
+- [s2] Matt 6:18 (rsv): that your fasting may not be seen by men but by your Father who is in secret
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## asceticism-04 · Fasting Without Boasting
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Diadochos 47, Macarius Hom. 17.13 and Ladder 14.31 read in context. Luke 18:12 and Matt 27:34 verified. Fixed in place: Climacus speaks of remembrance at a laden table, not of fasting, so 'both are fruits of the fast' became 'both are fruits of that remembrance'.
+Reviewer's notes: Accepted. Diadochos 47, Macarius Hom. 17.13 and Ladder 14.31 read in context. Luke 18:12 and Matt 27:34 verified. Fixed in place: Climacus speaks of remembrance at a laden table, not of fasting, so 'both are fruits of the fast' became 'both are fruits of that remembrance'. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 18:12 and Mt 27:34 RSV (wine mingled with gall); publican -> tax collector. The closing In the fasts of the Church is general, not a claim that today is a fast, so true on any date (day can be shown out of season). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Diadochos, bishop of Photiki in northern Greece in the fifth century, wrote the hundred texts On Spiritual Knowledge and Discrimination found in the first volume of the Philokalia. The Spiritual Homilies attributed to St Macarius of Egypt, a classic of early Eastern monastic teaching, warn here against mistaking outward abstinence for holiness. St John Climacus, the seventh-century abbot of Sinai, writes in Step 14 of The Ladder of Divine Ascent, on gluttony, where he gives practical counsel for the table.
 
 St Diadochos calls fasting a tool. It has real value, but no craftsman boasts of his tools; he lets the finished work show his skill. So the one who fasts should not be proud of it, but with faith in God should think only of reaching the goal. The Macarian homily goes further. Some believe they are already holy because they abstain from marriage and from visible things, yet evil can still live and lift itself up in the mind and heart. The saint is the one cleansed and sanctified in the inner man, and outward abstinence serves that cleansing. St John Climacus then brings the teaching to the table itself. When food is plentiful, remember death and judgment; when drinking, think of the vinegar and gall given to the Lord. Then either we will eat with temperance, or we will sigh and be humbled, and both are fruits of that remembrance.
 
-The Gospel shows a man who fasted and boasted. The Pharisee in the temple tells God, [[s1]], yet it is the publican, with nothing to offer but his sins, who goes home justified. His fast was a tool held up as a trophy. The remembrance Climacus asks for points to the Cross itself: [[s2]]. To recall at a full table what the Lord accepted to taste for us turns eating into thanksgiving and humility. In the fasts of the Church, the question is how we are using the tool we have been given.
+The Gospel shows a man who fasted and boasted. The Pharisee in the temple tells God, [[s1]], yet it is the tax collector, with nothing to offer but his sins, who goes home justified. His fast was a tool held up as a trophy. The remembrance Climacus asks for points to the Cross itself: [[s2]]. To recall at a full table what the Lord accepted to taste for us turns eating into thanksgiving and humility. In the fasts of the Church, the question is how we are using the tool we have been given.
 
 **For today.** When I fast or eat today, will I remember the Lord's vinegar and gall, and keep my fasting free from boasting?
 
-- [s1] Luke 18:12 (kjv): I fast twice in the week, I give tithes of all that I possess
-- [s2] Matt 27:34 (kjv): They gave him vinegar to drink mingled with gall
+- [s1] Luke 18:12 (rsv): I fast twice a week, I give tithes of all that I get
+- [s2] Matt 27:34 (rsv): They offered him wine to drink, mingled with gall
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## asceticism-05 · The Bird and the String
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Ladder 2.7 (Climacus cites the rich young man in the same step, 2.4), Isaiah Disc. 25 and Matthew the Poor ch. 4 read in context. Matt 19:22 and Ps 123:7 verified.
+Reviewer's notes: Accepted. Ladder 2.7 (Climacus cites the rich young man in the same step, 2.4), Isaiah Disc. 25 and Matthew the Poor ch. 4 read in context. Matt 19:22 and Ps 123:7 verified. fix round 1 re-check (2026-11-28): Mt 19:22 RSV checked; sentence unchanged and fits. Still accepted.
 
 **Context.** St John Climacus, abbot of Sinai in the seventh century, writes in Step 2 of The Ladder of Divine Ascent, on detachment. Abba Isaiah of Scetis, a fifth-century Egyptian monk who later lived as a recluse near Gaza, offers the images of the bird and the boat in one of his Ascetic Discourses. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius, writes in Orthodox Prayer Life, in his chapter on the freeing of the soul. In all three, the world means the passions and attachments that bind us, not God's good creation.
 
@@ -97,17 +102,18 @@ The Gospel gives a face to this teaching. The rich young man had kept the comman
 
 **For today.** Which one thing, small or great, am I unwilling to lose, and how could I loosen my hold on it today?
 
-- [s1] Matt 19:22 (kjv): he went away sorrowful: for he had great possessions
+- [s1] Matt 19:22 (rsv): he went away sorrowful; for he had great possessions
 - [s2] Ps 123:7 (brenton): Our soul has been delivered as a sparrow from the snare of the fowlers: the snare is broken, and we are delivered
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## asceticism-06 · The Cloak That Is Too Long
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Neilos (Ascetic Discourse, PDF 173), Macarius Hom. 5.6 and Isaac Hom. 3 read in context. 1 Tim 6:8 and Matt 13:46 verified. Fixed in place: Neilos says superfluous possessions 'are an obstacle to virtue, and are strongly condemned'; our softening 'not evil in themselves' was removed.
+Reviewer's notes: Accepted. Neilos (Ascetic Discourse, PDF 173), Macarius Hom. 5.6 and Isaac Hom. 3 read in context. 1 Tim 6:8 and Matt 13:46 verified. Fixed in place: Neilos says superfluous possessions 'are an obstacle to virtue, and are strongly condemned'; our softening 'not evil in themselves' was removed. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Neilos of Ankyra, a monastic teacher in Asia Minor in the early fifth century, wrote the Ascetic Discourse found in the first volume of the Philokalia. The Spiritual Homilies attributed to St Macarius of Egypt speak, in the fifth homily, of whatever ties a person to the world. St Isaac the Syrian, the seventh-century bishop of Nineveh who became a solitary, urges this renunciation in one of the early homilies of his Ascetical Homilies. Here the world means attachment and passion, not God's creation.
 
@@ -117,17 +123,18 @@ The Apostle gives the measure of the well-fitting cloak: [[s1]]. Need, not desir
 
 **For today.** What do I keep beyond my real need that hinders my prayer or service, and could I part with it today?
 
-- [s1] 1 Tim 6:8 (kjv): And having food and raiment let us be therewith content
-- [s2] Matt 13:46 (kjv): Who, when he had found one pearl of great price, went and sold all that he had, and bought it
+- [s1] 1 Tim 6:8 (rsv): if we have food and clothing, with these we shall be content
+- [s2] Matt 13:46 (rsv): who, on finding one pearl of great value, went and sold all that he had and bought it
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## asceticism-07 · Fire Hidden in the Wood
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theophan Letter 25 (context is baptismal grace), Macarius Hom. 16.7 and Peter of Damaskos, Treasury intro, read in context. 2 Tim 1:6 and Phil 2:13 verified. Grace and effort are held together in Orthodox terms ('the effort does not make the fire; it uncovers it').
+Reviewer's notes: Accepted. Theophan Letter 25 (context is baptismal grace), Macarius Hom. 16.7 and Peter of Damaskos, Treasury intro, read in context. 2 Tim 1:6 and Phil 2:13 verified. Grace and effort are held together in Orthodox terms ('the effort does not make the fire; it uncovers it'). fix round 1 re-check (2026-11-28, theological-reviewer-A): 2 Tim 1:6 (rekindle) and Phil 2:13 RSV; fanned into flame fits rekindle. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Theophan the Recluse, a nineteenth-century Russian bishop who spent his last decades in seclusion, wrote the letters of The Spiritual Life to a young woman under his guidance; this letter speaks of the hidden action of baptismal grace. The Spiritual Homilies attributed to St Macarius of Egypt describe grace forming love in the heart. St Peter of Damaskos, a twelfth-century Byzantine monk, writes in the introduction to his Treasury of Divine Knowledge, in the third volume of the Philokalia, about how good and bad habits are formed and strengthened over time.
 
@@ -137,37 +144,39 @@ St Paul writes to Timothy in St Theophan's very spirit: [[s1]]. The gift is alre
 
 **For today.** Which small good practice will I keep faithfully today, trusting that God's grace is at work in it?
 
-- [s1] 2 Tim 1:6 (kjv): stir up the gift of God, which is in thee
-- [s2] Phil 2:13 (kjv): For it is God which worketh in you both to will and to do of his good pleasure
+- [s1] 2 Tim 1:6 (rsv): rekindle the gift of God that is within you
+- [s2] Phil 2:13 (rsv): for God is at work in you, both to will and to work for his good pleasure
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## asceticism-08 · The Narrow Way and the Light Yoke
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Brianchaninov, Arena intro, Cassian Conf. 24.25 (Abraham, who himself quotes Matt 11:30) and Macarius Hom. 5.6 read in context. Matt 7:14 and Matt 11:30 verified.
+Reviewer's notes: Accepted. Brianchaninov, Arena intro, Cassian Conf. 24.25 (Abraham, who himself quotes Matt 11:30) and Macarius Hom. 5.6 read in context. Matt 7:14 and Matt 11:30 verified. fix round 1 re-check (2026-11-28): Mt 7:14 and Mt 11:30 RSV checked; 'the way is hard and few find it' now matches the RSV wording. Still accepted.
 
 **Context.** St Ignatius Brianchaninov, a nineteenth-century Russian bishop and monastic writer, opens The Arena, his guide for those beginning the monastic life, with a meditation on the Gospel's narrow way. Abba Abraham, an Egyptian elder speaking in the last of St John Cassian's Conferences, answers a question about the Lord's promise that His yoke is easy. The Spiritual Homilies attributed to St Macarius of Egypt urge the seeker of the kingdom not to shrink from the struggles of this life.
 
 St Ignatius Brianchaninov lifts our eyes to where the narrow way goes. It rises from the earth, leads out of the darkness of vanity, and ends before the face of God in unending light. Abba Abraham then answers the objection every struggler feels: if the way is so blessed, why does it feel so hard? The way of the Lord, he says, has its own refreshment when it is kept according to His law. What wearies us is the effort we spend trying at the same time to follow the crooked and perverse ways of this world, and the troubles our distractions bring upon us. The Macarian homily then weighs the labour against the hope. One who longs to reign with Christ through endless ages will welcome the conflicts, labours and temptations of so short a life, even to death.
 
-The Lord speaks of both truths, and the Fathers hold them together. He says the way is hard to find: [[s1]]. And He says that those who come to Him find rest: [[s2]]. Abba Abraham, in the conference from which today's saying comes, takes up this second promise: the narrowness belongs to the way, but the heaviness comes from a divided heart. The Macarian homily keeps the end in view, for a road is measured by where it leads, and this one leads to life. Labour is real on this road, but it is the labour of love walking toward the light, not the weariness of a heart pulled two ways. The question for today is about one crooked path we still try to walk alongside the narrow one.
+The Lord speaks of both truths, and the Fathers hold them together. He says the way is hard and few find it: [[s1]]. And He says that those who come to Him find rest: [[s2]]. Abba Abraham, in the conference from which today's saying comes, takes up this second promise: the narrowness belongs to the way, but the heaviness comes from a divided heart. The Macarian homily keeps the end in view, for a road is measured by where it leads, and this one leads to life. Labour is real on this road, but it is the labour of love walking toward the light, not the weariness of a heart pulled two ways. The question for today is about one crooked path we still try to walk alongside the narrow one.
 
 **For today.** Which crooked path of the world am I still following alongside the narrow way, and so making my own burden heavy?
 
-- [s1] Matt 7:14 (kjv): Because strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it
-- [s2] Matt 11:30 (kjv): For my yoke is easy, and my burden is light
+- [s1] Matt 7:14 (rsv): For the gate is narrow and the way is hard, that leads to life, and those who find it are few
+- [s2] Matt 11:30 (rsv): For my yoke is easy, and my burden is light
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## asceticism-09 · Forcing Oneself to the Good
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept. Read Arena II.44-49 (rule 48 on the habit of staying in the monastery), Isaac Hom. 67 (signs of progress in stillness; 'do not marvel' if the passions still trouble), Macarius Hom. 4.4-6 in full, and Mt 11:12, Heb 5:14 in full. All three meanings match their sayings; the three agree (habit formed by forcing oneself; the old custom howls until spent; the Lord helps the one who drags his mind back). Reading Mt 11:12 of the inner violence of self-compulsion is patristic (Macarius, Climacus). 'Ours is the turning... the keeping is His' is Macarius' own synergy (4.4: 'all by the power of the Lord'; 4.5: 'saved through grace'), not Pelagian. No changes.
+Reviewer's notes: Accept. Read Arena II.44-49 (rule 48 on the habit of staying in the monastery), Isaac Hom. 67 (signs of progress in stillness; 'do not marvel' if the passions still trouble), Macarius Hom. 4.4-6 in full, and Mt 11:12, Heb 5:14 in full. All three meanings match their sayings; the three agree (habit formed by forcing oneself; the old custom howls until spent; the Lord helps the one who drags his mind back). Reading Mt 11:12 of the inner violence of self-compulsion is patristic (Macarius, Climacus). 'Ours is the turning... the keeping is His' is Macarius' own synergy (4.4: 'all by the power of the Lord'; 4.5: 'saved through grace'), not Pelagian. No changes. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Ignatius Brianchaninov (1807-1867), a Russian monk who later became a bishop, wrote The Arena as guidance for the monastic life; this rule urges the novice to form the habit of staying within the monastery. St Isaac the Syrian, the seventh-century Bishop of Nineveh who returned to solitude, describes in his sixty-seventh homily the signs by which a monk in stillness may judge his progress, and tells him not to marvel if the passions still trouble him. The Fifty Spiritual Homilies attributed to St Macarius of Egypt describe, in the fourth homily, the one whom the Lord helps and keeps under His care.
 
@@ -177,39 +186,41 @@ The Lord Himself spoke of such effort: [[s1]]. The Fathers read these words of t
 
 **For today.** Which one small good habit will I force myself to keep today, even while old customs protest?
 
-- [s1] Mt 11:12 (kjv): the kingdom of heaven suffereth violence, and the violent take it by force
-- [s2] Heb 5:14 (kjv): who by reason of use have their senses exercised to discern both good and evil
+- [s1] Mt 11:12 (rsv): the kingdom of heaven has suffered violence, and men of violence take it by force
+- [s2] Heb 5:14 (rsv): who have their faculties trained by practice to distinguish good from evil
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['brianchaninov-arena-48-p0430', 'cassian-conf-05-10', 'isaac-hom-067-07'], 'previous_selection_reason': "Set reviewer: reject. Cassian conf 5.10 (Serapion's chain of the passions) does not speak of habit; the set links by keyword only. Repairable: see half1_proposals.json."}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': []}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## asceticism-10 · Renouncing the World Every Day
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept. Read Cassian Conf. 24.2-3 (Abba Abraham; Lk 9:23 is cited by Abraham himself), Matthew the Poor's ten guidelines (p. 118-119), and Paraphrase 95-102 (text 100 itself cites Mt 9:12). Context, meanings and both Scripture links are taken from the sayings' own contexts. The lint keyword-overlap warning is a false alarm: all three treat renunciation of the world as daily, humble self-surrender to God the Physician. No changes.
+Reviewer's notes: Accept. Read Cassian Conf. 24.2-3 (Abba Abraham; Lk 9:23 is cited by Abraham himself), Matthew the Poor's ten guidelines (p. 118-119), and Paraphrase 95-102 (text 100 itself cites Mt 9:12). Context, meanings and both Scripture links are taken from the sayings' own contexts. The lint keyword-overlap warning is a false alarm: all three treat renunciation of the world as daily, humble self-surrender to God the Physician. No changes. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 9:23 and Mt 9:12 RSV; whole -> well matches the RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St John Cassian (c. 360-c. 435) records in his twenty-fourth Conference the teaching of Abba Abraham, an elder of the Egyptian desert, who rebukes visiting monks for longing to return home and reminds them of the true method of renunciation. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius, gives in Orthodox Prayer Life a list of guidelines for the practice of asceticism. St Symeon Metaphrastis, a tenth-century Byzantine writer, recast the homilies attributed to St Macarius of Egypt as a Paraphrase, found in the Philokalia; here he describes the soul that is poor in spirit.
 
 Abba Abraham warns that it is little to have renounced the world once, in the early days of conversion, unless that renunciation is renewed daily to the very end of life. Fr Matthew shows what such daily renunciation must reach. Many have freed themselves from the world by the most severe austerities and still gone astray, because they did not hand themselves over in lowliness and humility to the hand of God and the work of grace. Freedom from the world must become freedom from ourselves, so that God may take us and shape us freely. The Paraphrase of St Macarius describes the soul in which this has begun. Poor in spirit, it is aware of its wounds and of the darkness of the passions around it, calls on the Lord continually, takes no delight in the good things of this world, and seeks only the good Physician, entrusting itself to His treatment.
 
-Abba Abraham supports his words at once with the Lord's own: [[s1]]. The cross is taken up daily, not once, and the self that is denied is the very self from which Fr Matthew says we must be freed. The Paraphrase, in the same passage, recalls another saying of Christ: [[s2]]. A renunciation that ended in pride at our own austerities would place us among the whole, who feel no need of a physician. Daily renunciation keeps us among the sick who know their need, and so within reach of the One who heals.
+Abba Abraham supports his words at once with the Lord's own: [[s1]]. The cross is taken up daily, not once, and the self that is denied is the very self from which Fr Matthew says we must be freed. The Paraphrase, in the same passage, recalls another saying of Christ: [[s2]]. A renunciation that ended in pride at our own austerities would place us among the well, who feel no need of a physician. Daily renunciation keeps us among the sick who know their need, and so within reach of the One who heals.
 
 **For today.** What attachment, outward or inward, can I renounce again today and entrust to Christ the Physician?
 
-- [s1] Lk 9:23 (kjv): If any man will come after me, let him deny himself, and take up his cross daily, and follow me
-- [s2] Mt 9:12 (kjv): They that be whole need not a physician, but they that are sick
+- [s1] Lk 9:23 (rsv): If any man would come after me, let him deny himself and take up his cross daily and follow me
+- [s2] Mt 9:12 (rsv): Those who are well have no need of a physician, but those who are sick
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['cassian-conf-24-02', 'matthew-prayer-p0119', 'mark-law-084'], 'previous_selection_reason': 'Set reviewer: reject. Mark, Law 84 is off theme (knowledge through action, not renunciation); keyword-free mismatch. Repairable: see half1_proposals.json.'}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': []}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## asceticism-11 · Keeping Vigil for God
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept. Read Cassian Conf. 10.13-14 (Abba Isaac on stability of heart), Peter of Damaskos, Third Stage of Contemplation (the rule of psalmody; inward grief needed for purification), Shenouda, The Spiritual Man ch. 2 (pp. 26-28), Ps 118:62 and Mt 26:38-41. Sound and coherent: vigil as a means serving a contrite heart, not a feat. Fixed in place (our words): 'his vigil was filled with God's words rather than with his own strength' (a contrast the verse does not make) -> 'his vigil was filled with praise of God's righteous judgments'.
+Reviewer's notes: Accept. Read Cassian Conf. 10.13-14 (Abba Isaac on stability of heart), Peter of Damaskos, Third Stage of Contemplation (the rule of psalmody; inward grief needed for purification), Shenouda, The Spiritual Man ch. 2 (pp. 26-28), Ps 118:62 and Mt 26:38-41. Sound and coherent: vigil as a means serving a contrite heart, not a feat. Fixed in place (our words): 'his vigil was filled with God's words rather than with his own strength' (a contrast the verse does not make) -> 'his vigil was filled with praise of God's righteous judgments'. fix round 1 re-check (2026-11-28): Mt 26:41 RSV checked; fits. Still accepted.
 
 **Context.** St John Cassian (c. 360-c. 435) records in his tenth Conference the teaching of Abba Isaac, an elder of Scetis, on keeping the mind fixed on God; asked how a wandering heart can be made firm, he answers here. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, sets out in A Treasury of Divine Knowledge, in the Philokalia, a rule of psalmody and prayer, and explains what bodily labours are for. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church, writes in The Spiritual Man that the spiritual person puts God first in all his concerns.
 
@@ -220,17 +231,18 @@ The psalmist kept such a watch: [[s1]]. He rose to give thanks, and his vigil wa
 **For today.** What part of my rest or leisure can I give to God in prayer tonight or tomorrow morning?
 
 - [s1] Ps 118:62 (brenton): At midnight I arose, to give thanks to thee for the judgments of thy righteousness
-- [s2] Mt 26:41 (kjv): Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak
+- [s2] Mt 26:41 (rsv): Watch and pray that you may not enter into temptation; the spirit indeed is willing, but the flesh is weak
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['cassian-conf-10-14', 'theoliptos-texts-006', 'shenouda-spirit-p0027'], 'previous_selection_reason': "Set reviewer: reject. Theoliptos, Texts 6 is about understanding the psalms, not vigil; the set holds together only through 'chant/prayer'. Repairable: see half1_proposals.json."}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': ["paragraphs[1]: 'He rose to give thanks, and his vigil was filled with God's words rather than with his own strength.' -> 'He rose to give thanks, and his vigil was filled with praise of God's righteous judgments.'"]}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## feast-antony-great · Humility Through the Snares
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Antony 7, Isaac Hom. 35 and Unseen Warfare 1.19 read in context. Life facts (†356, gave away his inheritance, withdrew deeper into the desert, disciples gathered) agree with saints.json and Ward. 1 Cor 10:12 and Ps 114:6 verified.
+Reviewer's notes: Accepted. Antony 7, Isaac Hom. 35 and Unseen Warfare 1.19 read in context. Life facts (†356, gave away his inheritance, withdrew deeper into the desert, disciples gathered) agree with saints.json and Ward. 1 Cor 10:12 and Ps 114:6 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Antony the Great (†356), the Egyptian father of monks, gave away his inheritance as a young man and withdrew ever deeper into the desert, where disciples gathered around him; this saying comes from the Sayings of the Desert Fathers. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in one of his Ascetical Homilies of the city of humility. Unseen Warfare, the classic guide to the inner struggle edited by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse, warns one who has received grace against presumption.
 
@@ -240,11 +252,12 @@ The Apostle gives the same caution in a few words: [[s1]]. The humble do not thi
 
 **For today.** Where do I feel safe and strong today, and how can I lay that strength humbly before God instead?
 
-- [s1] 1 Cor 10:12 (kjv): Wherefore let him that thinketh he standeth take heed lest he fall
+- [s1] 1 Cor 10:12 (rsv): Therefore let any one who thinks that he stands take heed lest he fall
 - [s2] Ps 114:6 (brenton): The Lord preserves the simple: I was brought low, and he delivered me
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## feast-arsenius-great · Never Regretting Silence
 
@@ -270,26 +283,27 @@ The silence of St Arsenius had its root in a call he received after withdrawing 
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Bessarion 11, Cassian Conf. 1.22 and Philotheos 25 read in context. Life facts (wanderer, poverty, wonders) agree with Ward (Bessarion 12, wonders in 1-5) and saints.json. Rev 4:8 verified; joining Bessarion's Cherubim and Seraphim to the living creatures 'full of eyes' is sound.
+Reviewer's notes: Accepted. Bessarion 11, Cassian Conf. 1.22 and Philotheos 25 read in context. Life facts (wanderer, poverty, wonders) agree with Ward (Bessarion 12, wonders in 1-5) and saints.json. Rev 4:8 verified; joining Bessarion's Cherubim and Seraphim to the living creatures 'full of eyes' is sound. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rev 4:8 RSV (full of eyes all round and within; never cease to sing); meditation adjusted (all round and within) and fits. Feast wording only shows on the feast. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Bessarion, an Egyptian desert Father of the fourth and fifth centuries remembered for his wandering life, his poverty and his wonders, spoke this saying at the point of death; it is preserved in the Sayings of the Desert Fathers. Abba Moses of Scetis teaches on guarding the heart in the first of St John Cassian's Conferences, written down for the monks of Gaul. St Philotheos of Sinai, a monk of uncertain date, perhaps of the ninth or tenth century, wrote the Forty Texts on Watchfulness found in the third volume of the Philokalia. Nepsis is the Greek word for this watchfulness.
 
 Dying, St Bessarion left his disciples a single image: the monk should be like the Cherubim and the Seraphim, all eye. This is nepsis, the watchfulness of the heart, held up as the angels' own way of being. Abba Moses shows what such watching involves. We are to search every inner chamber of the heart and trace the footprints of whatever comes in, lest some beast of the mind, a lion or a dragon, pass through and leave a track that shows others the way in, because we were careless about our thoughts. St Philotheos then joins this watching to prayer. Attention perceives what is entering and in some measure closes the door against it; calling on the Lord Jesus Christ disperses the enemies together with their fantasies. Watchfulness purifies prayer, and prayer purifies watchfulness.
 
-The Scriptures show the living creatures before the throne of God as St Bessarion pictured the monk: [[s1]]. They are full of eyes within, and they never cease to glorify God; their watching and their praise are one act. This is what St Philotheos asks of us: attention that turns at once into the invocation of Christ, so that seeing the thought and calling on the Lord become a single movement of the heart. On the feast of St Bessarion, who lived as a pilgrim owning nothing, we are invited to a small but real share in his vigilance.
+The Scriptures show the living creatures before the throne of God as St Bessarion pictured the monk: [[s1]]. They are full of eyes all round and within, and they never cease to glorify God; their watching and their praise are one act. This is what St Philotheos asks of us: attention that turns at once into the invocation of Christ, so that seeing the thought and calling on the Lord become a single movement of the heart. On the feast of St Bessarion, who lived as a pilgrim owning nothing, we are invited to a small but real share in his vigilance.
 
 **For today.** When a thought enters my heart today, will I notice it at once and answer it by calling on the name of Jesus?
 
-- [s1] Rev 4:8 (kjv): they were full of eyes within: and they rest not day and night, saying, Holy, holy, holy, Lord God Almighty
+- [s1] Rev 4:8 (rsv): full of eyes all round and within, and day and night they never cease to sing, “Holy, holy, holy, is the Lord God Almighty, who was and is and is to come!”
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## feast-epiphanius-cyprus · Prayer at Every Hour
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Epiphanius 3, Theodoros Century 60 and Lucius 1 read in context. Life facts agree with Ward's headnote and saints.json (born in Palestine, monastery at Besanduk, bishop of Salamis, †403). Lucius was abbot of the Enaton (Ward); the context 'monk of the Enaton' is acceptable. Theodoros's date agrees with the Philokalia note ('? 9th century', bishop of Edessa). Ps 50:1 (Lucius's prayer is its opening) and 1 Thess 5:17 verified. Fixed in place: the abbot only says 'we are very careful to recite Terce, Sext and None'; 'monks who were proud of keeping' read pride into the saying, now 'monks who assured him they were careful to keep'.
+Reviewer's notes: Accepted. Epiphanius 3, Theodoros Century 60 and Lucius 1 read in context. Life facts agree with Ward's headnote and saints.json (born in Palestine, monastery at Besanduk, bishop of Salamis, †403). Lucius was abbot of the Enaton (Ward); the context 'monk of the Enaton' is acceptable. Theodoros's date agrees with the Philokalia note ('? 9th century', bishop of Edessa). Ps 50:1 (Lucius's prayer is its opening) and 1 Thess 5:17 verified. Fixed in place: the abbot only says 'we are very careful to recite Terce, Sext and None'; 'monks who were proud of keeping' read pride into the saying, now 'monks who assured him they were careful to keep'. fix round 1 re-check (2026-11-28): 1 Thess 5:17 RSV ('Pray constantly') checked; 'fulfils the Apostle's command' fits. Feast day, no seasonal wording. Still accepted.
 
 **Context.** St Epiphanius (†403), born in Palestine, founded a monastery there before becoming bishop of Salamis in Cyprus; this saying from the Sayings of the Desert Fathers records his answer to the abbot of that monastery. St Theodoros the Great Ascetic, to whom the Philokalia ascribes A Century of Spiritual Texts, is a figure of uncertain date, sometimes identified with a ninth-century bishop of Edessa. Abba Lucius, a fifth-century monk of the Enaton near Alexandria, shows visitors how he prays while working. Terce, Sext and None are the third, sixth and ninth hours of prayer.
 
@@ -300,16 +314,17 @@ The words Abba Lucius repeats are the opening of the great psalm of repentance: 
 **For today.** What work of my hands today can I accompany with a short, repeated prayer for God's mercy?
 
 - [s1] Ps 50:1 (brenton): Have mercy upon me, O God, according to thy great mercy
-- [s2] 1 Thess 5:17 (kjv): Pray without ceasing
+- [s2] 1 Thess 5:17 (rsv): Pray constantly
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## feast-isaac-kellia · No Grievance in the Cell
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Isaac of the Cells 9, Diadochos 15 and Maximos Love 3.90 read in context. Life facts (priest of the Cells, late 4th-early 5th c.) agree with Ward and saints.json. Matt 5:24 and 5:44 verified.
+Reviewer's notes: Accepted. Isaac of the Cells 9, Diadochos 15 and Maximos Love 3.90 read in context. Life facts (priest of the Cells, late 4th-early 5th c.) agree with Ward and saints.json. Matt 5:24 and 5:44 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Isaac, priest of Kellia, the settlement of monks' cells in the Egyptian desert, lived in the late fourth and early fifth centuries; his saying is preserved in the Sayings of the Desert Fathers. St Diadochos, bishop of Photiki in northern Greece in the fifth century, wrote the hundred texts On Spiritual Knowledge and Discrimination in the first volume of the Philokalia. St Maximos the Confessor (†662), monk and defender of the faith, offers his remedy in the Four Hundred Texts on Love, in the second volume of the Philokalia.
 
@@ -319,17 +334,18 @@ St Isaac's care for both sides follows the Lord's command: [[s1]]. Reconciliatio
 
 **For today.** Whom do I remember with resentment, and will I pray for that person by name today?
 
-- [s1] Matt 5:24 (kjv): Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift
-- [s2] Matt 5:44 (kjv): pray for them which despitefully use you, and persecute you
+- [s1] Matt 5:24 (rsv): Leave your gift there before the altar and go; first be reconciled to your brother, and then come and offer your gift
+- [s2] Matt 5:44 (rsv): pray for those who persecute you
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## feast-john-dwarf · The Light Burden of Self-Accusation
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. John the Dwarf 21, Zosimas Reflection 4 and Cassian Conf. 18.11 (Piamun) read in context. Life facts (Scetis, obedience, the dry stick) agree with Ward, the Synaxarium entry in feasts.json and saints.json. Ps 140:4 (the Fathers' verse against self-justification) and Luke 23:41 verified. The Piamun passage (Conf. 18.11, humility proved by bearing accusation calmly) is distinct from humility-11's (Conf. 18.13, patience needs humility, not the desert): different chapters, different points, and each context note describes its own. Fixed in place: Luke 23:39 says only that the other thief 'railed on him, saying, If thou be Christ, save thyself and us'; 'blaming everyone but himself' went beyond the text, now 'only railed at Christ, demanding to be saved'.
+Reviewer's notes: Accepted. John the Dwarf 21, Zosimas Reflection 4 and Cassian Conf. 18.11 (Piamun) read in context. Life facts (Scetis, obedience, the dry stick) agree with Ward, the Synaxarium entry in feasts.json and saints.json. Ps 140:4 (the Fathers' verse against self-justification) and Luke 23:41 verified. The Piamun passage (Conf. 18.11, humility proved by bearing accusation calmly) is distinct from humility-11's (Conf. 18.13, patience needs humility, not the desert): different chapters, different points, and each context note describes its own. Fixed in place: Luke 23:39 says only that the other thief 'railed on him, saying, If thou be Christ, save thyself and us'; 'blaming everyone but himself' went beyond the text, now 'only railed at Christ, demanding to be saved'. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 23:41 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St John the Dwarf, a monk of Scetis in the late fourth and early fifth centuries, is remembered for his obedience to his elder, who set him to water a dry stick; this saying is from the Sayings of the Desert Fathers. Abba Zosimas, a Palestinian abba of the late fifth and early sixth centuries, speaks of the humble person in his Reflections, here in Fr John Chryssavgis's translation. Abba Piamun, an Egyptian elder speaking in St John Cassian's eighteenth Conference, describes true humility of heart and how it is tested.
 
@@ -340,16 +356,17 @@ The Psalmist asks to be kept from the habit St John calls heavy: [[s1]]. To find
 **For today.** When I am blamed today, rightly or wrongly, will I lay down my defence and accuse myself before God?
 
 - [s1] Ps 140:4 (brenton): Incline not my heart to evil things, to employ pretexts for sins
-- [s2] Luke 23:41 (kjv): And we indeed justly; for we receive the due reward of our deeds
+- [s2] Luke 23:41 (rsv): And we indeed justly; for we are receiving the due reward of our deeds
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## feast-macarius-alexandria · Judge No One Else
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Macarius of Alexandria 2, Poemen 27 and Arena ch. 36 read in context. Life facts (priest of the Cells, austerity, visit to Pachomius, †c. 393) agree with Ward's headnote and saints.json. Rom 14:4 and 13:10 verified. The set keeps a superior's duty to correct apart from condemnation, as Macarius's 1 Cor 5:12-13 requires.
+Reviewer's notes: Accepted. Macarius of Alexandria 2, Poemen 27 and Arena ch. 36 read in context. Life facts (priest of the Cells, austerity, visit to Pachomius, †c. 393) agree with Ward's headnote and saints.json. Rom 14:4 and 13:10 verified. The set keeps a superior's duty to correct apart from condemnation, as Macarius's 1 Cor 5:12-13 requires. fix round 1 re-check (2026-11-28): Rom 14:4 and Rom 13:10 RSV checked; surrounding sentences fit. Still accepted.
 
 **Context.** St Macarius of Alexandria (†c. 393), priest of the monastic settlement of Kellia, was famed for his austerity; this saying from the Sayings of the Desert Fathers records his visit to St Pachomius, founder of the communal monasteries of Tabennisi. Abba Poemen, the fifth-century elder of Scetis most often quoted in the Sayings, speaks of true silence. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, writes in The Arena, his guide for those beginning the monastic life, on zeal toward one's neighbour.
 
@@ -359,17 +376,18 @@ St Paul asks the question to which St Macarius gives the answer: [[s1]]. Each se
 
 **For today.** Whom have I been judging silently in my heart, and how can I keep a commandment of love toward that person today?
 
-- [s1] Rom 14:4 (kjv): Who art thou that judgest another man's servant? to his own master he standeth or falleth
-- [s2] Rom 13:10 (kjv): Love worketh no ill to his neighbour: therefore love is the fulfilling of the law
+- [s1] Rom 14:4 (rsv): Who are you to pass judgment on the servant of another? It is before his own master that he stands or falls
+- [s2] Rom 13:10 (rsv): Love does no wrong to a neighbor; therefore love is the fulfilling of the law
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## feast-macarius-great · Lord, as You Will
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Macarius the Great 19, Evagrios On Prayer 34 and Ladder 28.10 read in context. Life facts (founder of Scetis, †c. 390) agree with Ward's headnote and saints.json. Matt 6:7-8 and Ps 142:6 verified.
+Reviewer's notes: Accepted. Macarius the Great 19, Evagrios On Prayer 34 and Ladder 28.10 read in context. Life facts (founder of Scetis, †c. 390) agree with Ward's headnote and saints.json. Matt 6:7-8 and Ps 142:6 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Macarius the Great (†c. 390), the Egyptian founder of monastic life in the desert of Scetis, was a spiritual father to many; his answer on prayer is preserved in the Sayings of the Desert Fathers. Evagrios of Pontus (†399), a learned monk of Kellia who sat at the feet of the Egyptian elders, wrote the treatise On Prayer found in the first volume of the Philokalia. St John Climacus, the seventh-century abbot of Sinai, speaks of brevity in Step 28 of The Ladder of Divine Ascent, on prayer.
 
@@ -379,37 +397,39 @@ The Lord Himself teaches this simplicity: [[s1]]. Prayer does not inform God; it
 
 **For today.** Can I pray today in a few words, entrusting my needs to God's will, and simply cry for His help when the struggle grows fierce?
 
-- [s1] Matt 6:7-8 (kjv): use not vain repetitions, as the heathen do: for they think that they shall be heard for their much speaking. Be not ye therefore like unto them: for your Father knoweth what things ye have need of, before ye ask him
+- [s1] Matt 6:7-8 (rsv): do not heap up empty phrases as the Gentiles do; for they think that they will be heard for their many words. Do not be like them, for your Father knows what you need before you ask him
 - [s2] Ps 142:6 (brenton): I spread forth my hands to thee; my soul thirsts for thee, as a dry land
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## feast-moses-black · The Leaking Jug
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Moses 2 (Ward PDF 172), Isaiah Disc. 8 and Isaac Hom. 5 read in context. Life checked: Ward's headnote calls him 'Moses, called the Robber or the Negro', 'a released slave who lived as a robber in Nitria', trained by Isidore, ordained priest, one of the great fathers of Scetis, martyred with seven others by barbarians. The Coptic Synaxarium (Paona 24, copticchurch.net, read 2026-11-28) says he was 'a slave to people who worshiped the sun', was baptized by St Macarius, ordained priest, and killed by the barbarians 'with seven other brothers'; it calls him 'the Black'. Neither source uses 'Ethiopian', but the tradition does: Palladius (Lausiac History 19) calls him an Ethiopian by race, Zosimas Reflection 4 in this app's own Chryssavgis book has the priests say 'Get out, you Ethiopian', and saints.json lists the alias 'Moses the Ethiopian' (in late antique usage 'Ethiopian' means a black African from beyond Egypt's southern border, Kush). Fixed in place: 'a freed slave' became 'also called the Ethiopian, a former slave'. 'Former' fits all the sources (Ward 'released', saints.json 'dismissed for theft', the Synaxarium 'slave'). Matt 7:3 and Gal 6:1 verified. Note: saints.json's life of Moses says he carried 'a leaking basket of sand'. Ward's Moses 2, the saying used here, says a leaking jug filled with water. That is flagged in C_returns.json for the saints.json owner; this day follows Ward correctly.
+Reviewer's notes: Accepted. Moses 2 (Ward PDF 172), Isaiah Disc. 8 and Isaac Hom. 5 read in context. Life checked: Ward's headnote calls him 'Moses, called the Robber or the Negro', 'a released slave who lived as a robber in Nitria', trained by Isidore, ordained priest, one of the great fathers of Scetis, martyred with seven others by barbarians. The Coptic Synaxarium (Paona 24, copticchurch.net, read 2026-11-28) says he was 'a slave to people who worshiped the sun', was baptized by St Macarius, ordained priest, and killed by the barbarians 'with seven other brothers'; it calls him 'the Black'. Neither source uses 'Ethiopian', but the tradition does: Palladius (Lausiac History 19) calls him an Ethiopian by race, Zosimas Reflection 4 in this app's own Chryssavgis book has the priests say 'Get out, you Ethiopian', and saints.json lists the alias 'Moses the Ethiopian' (in late antique usage 'Ethiopian' means a black African from beyond Egypt's southern border, Kush). Fixed in place: 'a freed slave' became 'also called the Ethiopian, a former slave'. 'Former' fits all the sources (Ward 'released', saints.json 'dismissed for theft', the Synaxarium 'slave'). Matt 7:3 and Gal 6:1 verified. Note: saints.json's life of Moses says he carried 'a leaking basket of sand'. Ward's Moses 2, the saying used here, says a leaking jug filled with water. That is flagged in C_returns.json for the saints.json owner; this day follows Ward correctly. fix round 1 re-check (2026-11-28, theological-reviewer-A): Matt 7:3 RSV (speck/log); new own-words sentence linking the log to St Moses' jug is faithful to Ward Moses 2 (sins running out behind him unseen). s2 changed from Gal 6:1 to 1 Cor 10:12 RSV (take heed lest he fall); it carries St Isaac's stated reason (lest you be tempted by the same), so St Paul adds the reason St Isaac gives holds. The following sentence (will not condemn, but help a brother up gently) is now our application rather than the verse's words, but it is sound and not moralising. Accept.
 
 **Context.** St Moses the Black (†c. 407), also called the Ethiopian, a former slave who had led a band of robbers, became a monk and priest of Scetis and died a martyr when raiders attacked the desert; this story is from the Sayings of the Desert Fathers. Abba Isaiah of Scetis, a fifth-century Egyptian monk who later lived as a recluse near Gaza, speaks of the sickroom in his Ascetic Discourses. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, counsels love for sinners in his Ascetical Homilies.
 
 Called to a council that was to judge a brother, St Moses at first refused to go; when pressed, he came carrying a leaking jug filled with water. Asked what it meant, he said that his sins were running out behind him unseen, and yet he was coming to judge the errors of another. Abba Isaiah explains why judgment is so dangerous for the one who judges. We are all like patients in a sickroom, each with his own affliction, and some wounds have begun to heal; but harmful food makes them break out again, and judging or despising others is that food, sending the penitent back to the beginning of repentance. St Isaac then gives the positive command. Love sinners while hating their works; do not despise anyone for his faults, lest you be tempted by the same, remembering that you share the earthly nature of Adam and are clothed with his weakness.
 
-The Lord's question is the jug of St Moses put into words: [[s1]]. The one who looks honestly at his own sins has no time left to measure a brother's. St Paul adds the reason St Isaac gives: [[s2]]. Restoration, not condemnation, is the work of the spiritual, and it is done in meekness by one who knows his own frailty. On the feast of St Moses, the robber who became a saint through repentance, the question is about the jug each of us carries.
+The Lord's question is the jug of St Moses put into words: [[s1]]. The log we fail to notice is what St Moses carried in his jug, our own sins running out behind us unseen. The one who looks honestly at his own sins has no time left to measure a brother's. St Paul adds the reason St Isaac gives: [[s2]]. Whoever knows that he too may fall will not condemn, but will help a brother up gently, aware of his own frailty. On the feast of St Moses, the robber who became a saint through repentance, the question is about the jug each of us carries.
 
 **For today.** Before I judge anyone today, will I first remember one of my own sins and pray for us both?
 
-- [s1] Matt 7:3 (kjv): And why beholdest thou the mote that is in thy brother's eye, but considerest not the beam that is in thine own eye?
-- [s2] Gal 6:1 (kjv): restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted
+- [s1] Matt 7:3 (rsv): Why do you see the speck that is in your brother’s eye, but do not notice the log that is in your own eye?
+- [s2] 1 Cor 10:12 (rsv): let any one who thinks that he stands take heed lest he fall
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## feast-poemen · Covering a Brother's Fault
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Poemen 64, Macarius the Great 32 and Isaac Hom. 51 read in context. Life facts (Scetis, then Terenuthis) agree with Ward's headnote and saints.json. Gen 9:23 (Brenton) and 1 Pet 4:8 verified. The day notes that covering is not denial of the correction owed by those responsible.
+Reviewer's notes: Accepted. Poemen 64, Macarius the Great 32 and Isaac Hom. 51 read in context. Life facts (Scetis, then Terenuthis) agree with Ward's headnote and saints.json. Gen 9:23 (Brenton) and 1 Pet 4:8 verified. The day notes that covering is not denial of the correction owed by those responsible. fix round 1 re-check (2026-11-28): 1 Pet 4:8 RSV checked; 'Love covers' now matches. Still accepted.
 
 **Context.** Abba Poemen, the fifth-century elder of Scetis and later of Terenuthis, is the Father most often quoted in the Sayings of the Desert Fathers; here a brother asks him whether to conceal another's sin. St Macarius the Great (†c. 390), founder of monastic life in Scetis, is remembered in another saying of the same collection for covering what he saw and heard. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, gives his counsel in the Ascetical Homilies.
 
@@ -420,16 +440,17 @@ The Scriptures give an early picture of St Isaac's cloak. When Noah lay uncovere
 **For today.** When I learn of another's fault today, will I cover it with silence and prayer instead of speaking of it?
 
 - [s1] Gen 9:23 (brenton): Sem and Japheth having taken a garment, put it on both their backs and went backwards, and covered the nakedness of their father
-- [s2] 1 Pet 4:8 (kjv): for charity shall cover the multitude of sins
+- [s2] 1 Pet 4:8 (rsv): since love covers a multitude of sins
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## feast-sarah · Give Me Strength
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Sarah 1, Diadochos 98 and Unseen Warfare 1.6 read in context. Life facts agree with Ward and saints.json. Ps 17:33 and Eph 6:13 verified. Fixed in place: a sentence made Unseen Warfare's reasoning (God does not forsake the wounded) into Amma Sarah's own inner motive, which no source records. It is now given as the book's teaching about perseverance: 'Unseen Warfare gives the ground of such perseverance... and so we too may keep asking, as she did, for strength rather than release'.
+Reviewer's notes: Accepted. Sarah 1, Diadochos 98 and Unseen Warfare 1.6 read in context. Life facts agree with Ward and saints.json. Ps 17:33 and Eph 6:13 verified. Fixed in place: a sentence made Unseen Warfare's reasoning (God does not forsake the wounded) into Amma Sarah's own inner motive, which no source records. It is now given as the book's teaching about perseverance: 'Unseen Warfare gives the ground of such perseverance... and so we too may keep asking, as she did, for strength rather than release'. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** Amma Sarah, a desert mother of Egypt in the fourth or fifth century, is one of the few women whose words are kept in the Sayings of the Desert Fathers, where amma, mother, is the title given to such elders. St Diadochos, bishop of Photiki in northern Greece in the fifth century, defines dispassion in his hundred texts On Spiritual Knowledge and Discrimination in the Philokalia. Unseen Warfare, the guide to the inner struggle edited by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse, speaks of the unending struggle.
 
@@ -440,10 +461,11 @@ Amma Sarah's prayer is also the Psalmist's confession: [[s1]]. Strength is God's
 **For today.** In the temptation that troubles me most, will I ask God today not to remove it but to give me strength?
 
 - [s1] Ps 17:33 (brenton): It is God that girds me with strength
-- [s2] Eph 6:13 (kjv): take unto you the whole armour of God, that ye may be able to withstand in the evil day, and having done all, to stand
+- [s2] Eph 6:13 (rsv): take the whole armor of God, that you may be able to withstand in the evil day, and having done all, to stand
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## feast-silvanus · The Thought Not Let In
 
@@ -469,7 +491,7 @@ The prophet Ezekiel was shown the secret idols of which St Neilos speaks: [[s1]]
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theodora 2, John of Karpathos 19 and Mark, Works 185 read in context. Life facts (consulted by Theophilus) agree with Ward and saints.json; Karpathos's date agrees with the Philokalia note ('c. 7th century'). Acts 14:22 and Job 1:21 (Brenton) verified. Karpathos himself cites 2 Cor 12:9 in the saying, so the closing link is grounded.
+Reviewer's notes: Accepted. Theodora 2, John of Karpathos 19 and Mark, Works 185 read in context. Life facts (consulted by Theophilus) agree with Ward and saints.json; Karpathos's date agrees with the Philokalia note ('c. 7th century'). Acts 14:22 and Job 1:21 (Brenton) verified. Karpathos himself cites 2 Cor 12:9 in the saying, so the closing link is grounded. fix round 1 re-check (2026-11-28, theological-reviewer-A): Acts 14:22 RSV (through many tribulations). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Amma Theodora, a desert mother of Egypt in the fourth or fifth century who was consulted by Archbishop Theophilus of Alexandria, is quoted in the Sayings of the Desert Fathers. St John of Karpathos, an ascetic writer probably of the seventh century, wrote his hundred texts to encourage monks in India who had written to him; they are in the first volume of the Philokalia. St Mark the Monk, a fifth-century ascetic writer, gives this counsel in his work on those who think they are justified by works.
 
@@ -479,59 +501,62 @@ The apostles confirmed the new disciples with the same truth Amma Theodora teach
 
 **For today.** In the difficulty I face now, can I stop asking why and through whom, and ask how to bear it with thanks?
 
-- [s1] Acts 14:22 (kjv): we must through much tribulation enter into the kingdom of God
+- [s1] Acts 14:22 (rsv): through many tribulations we must enter the kingdom of God
 - [s2] Job 1:21 (brenton): the Lord gave, the Lord has taken away: as it seemed good to the Lord, so has it come to pass; blessed be the name of the Lord
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## feast-theophilus-alexandria · Keeping the Hour in Mind
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theophilus 5, Philotheos 38 and Silouan (Fr Stratonicos section, PDF 489) read in context. Life facts (archbishop from 385, †412) agree with Ward and saints.json; 'St' follows saints.json (honoured in the Coptic Church). Sir 7:36 and Rev 2:4 verified. Fixed in place: 'often visited the monks of the desert' overstated what is known (Ward notes an ambiguous relationship and the expulsion of the Origenist monks); now 'had close ties with the monks of the desert', as in saints.json.
+Reviewer's notes: Accepted. Theophilus 5, Philotheos 38 and Silouan (Fr Stratonicos section, PDF 489) read in context. Life facts (archbishop from 385, †412) agree with Ward and saints.json; 'St' follows saints.json (honoured in the Coptic Church). Sir 7:36 and Rev 2:4 verified. Fixed in place: 'often visited the monks of the desert' overstated what is known (Ward notes an ambiguous relationship and the expulsion of the Origenist monks); now 'had close ties with the monks of the desert', as in saints.json. fix round 1 re-check (2026-11-28): Theophilus/Arsenius fix confirmed: Theophilus (d. 412) died long before Arsenius (d. c. 449), and the saying has him speak of Arsenius at his death, so 'spoke of' replaces the inaccurate 'turned to'. Rev 2:4 RSV checked; 'keeps alive the love we had at first' echoes it. Still accepted.
 
 **Context.** St Theophilus (†412), archbishop of Alexandria from 385, had close ties with the monks of the desert and appears in their sayings; at his own death he spoke these words about Abba Arsenius, preserved in the Sayings of the Desert Fathers. St Philotheos of Sinai, a monk of uncertain date, perhaps of the ninth or tenth century, wrote the Forty Texts on Watchfulness in the Philokalia. St Silouan the Athonite (†1938), a Russian monk of Mount Athos, gives this counsel in his writings, gathered by his disciple Archimandrite Sophrony, beside his memory of the Caucasian anchorite Fr Stratonicos.
 
-At the point of his own death, Archbishop Theophilus turned to Abba Arsenius and called him blessed, because he had always kept this hour in mind. At his end the archbishop recognised what the monk had practised all his life, and he praised Arsenius not for his learning or his austerity but for this one habit of the heart. St Philotheos of Sinai shows why such remembrance is blessed. Vivid mindfulness of death embraces many virtues: it begets grief for sin and self-control in all things, reminds the soul of judgment, gives birth to prayer and tears, guards the heart, frees it from attachment to material things, and makes it attentive and discerning. St Silouan applies this to a danger every believer meets. Many lose the first fervour of their conversion and never recover it; to keep it, we must live with the thought of death, for a soul even partly prepared for death is not afraid, humility and repentance come, earthly things are forgotten, and prayer stays diligent.
+At the point of his own death, Archbishop Theophilus spoke of Abba Arsenius and called him blessed, because he had always kept this hour in mind. At his end the archbishop recognised what the monk had practised all his life, and he praised Arsenius not for his learning or his austerity but for this one habit of the heart. St Philotheos of Sinai shows why such remembrance is blessed. Vivid mindfulness of death embraces many virtues: it begets grief for sin and self-control in all things, reminds the soul of judgment, gives birth to prayer and tears, guards the heart, frees it from attachment to material things, and makes it attentive and discerning. St Silouan applies this to a danger every believer meets. Many lose the first fervour of their conversion and never recover it; to keep it, we must live with the thought of death, for a soul even partly prepared for death is not afraid, humility and repentance come, earthly things are forgotten, and prayer stays diligent.
 
-The wisdom of Sirach gives the counsel in one line: [[s1]]. Remembering the end orders everything we take in hand. And the Lord's word to the church of Ephesus names the loss St Silouan warns against: [[s2]]. Remembrance of death is not gloom; it keeps that first love alive, because it sets each day before the face of God. On the feast of St Theophilus, the question is about this present day.
+The wisdom of Sirach gives the counsel in one line: [[s1]]. Remembering the end orders everything we take in hand. And the Lord's word to the church of Ephesus names the loss St Silouan warns against: [[s2]]. Remembrance of death is not gloom; it keeps alive the love we had at first, because it sets each day before the face of God. On the feast of St Theophilus, the question is about this present day.
 
 **For today.** If today were my last day, what would I do with more fervour, and what would I gladly set aside?
 
 - [s1] Sir 7:36 (brenton): Whatsoever thou takest in hand, remember the end, and thou shalt never do amiss
-- [s2] Rev 2:4 (kjv): Nevertheless I have somewhat against thee, because thou hast left thy first love
+- [s2] Rev 2:4 (rsv): But I have this against you, that you have abandoned the love you had at first
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## holyweek-1 · The Meek King and the Simple Heart
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept (Palm Sunday). Read Ladder Step 24 in full (24.26: the Lord simple, simplicity never apart from humility), Mark, Baptism Q. 11-12 (the heart's inner chambers, faith-hope-love from 1 Cor 13:13), Ward, Joseph of Panephysis 1-9, and Mt 21:1-16 with Ps 8:2. Mt 21:5 is the Evangelist citing the prophet; Ps 8:2 is quoted by the Lord in the Temple (Mt 21:16) after the chief priests and scribes took offence: both accurate. Joseph's 'judge' is condemnation, Climacus' 'simplicity' is guilelessness: no distortion. Laying down duplicity, curiosity and judging under the image of the garments spread in the way is a homiletic image in the Church's own manner for this feast, and it names only what the three sayings ask. No changes.
+Reviewer's notes: Accept (Palm Sunday). Read Ladder Step 24 in full (24.26: the Lord simple, simplicity never apart from humility), Mark, Baptism Q. 11-12 (the heart's inner chambers, faith-hope-love from 1 Cor 13:13), Ward, Joseph of Panephysis 1-9, and Mt 21:1-16 with Ps 8:2. Mt 21:5 is the Evangelist citing the prophet; Ps 8:2 is quoted by the Lord in the Temple (Mt 21:16) after the chief priests and scribes took offence: both accurate. Joseph's 'judge' is condemnation, Climacus' 'simplicity' is guilelessness: no distortion. Laying down duplicity, curiosity and judging under the image of the garments spread in the way is a homiletic image in the Church's own manner for this feast, and it names only what the three sayings ask. No changes. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Matt 21:5, 21:8 RSV; 'on the road' adjusted. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St John Climacus, the seventh-century abbot of the monastery at Mount Sinai, writes in Step 24 of The Ladder of Divine Ascent on meekness, simplicity and guilelessness. St Mark the Monk, an ascetic writer of the fifth century, answers questions on the grace of baptism and the struggle with thoughts in his work Concerning Holy Baptism, and here describes the inner chambers of the heart. Abba Joseph of Panephysis, a Desert Father of fourth- or fifth-century Egypt, lived with his disciples in the Nile Delta; in the Sayings of the Desert Fathers he answers Abba Poemen. This is Palm Sunday, when Christ enters Jerusalem.
 
 St John Climacus calls all who wish to draw the Lord to themselves to come to Him as disciples to their Master: simply, without hypocrisy, duplicity or guile, and not out of idle curiosity. The Lord Himself is simple, and He seeks souls that are simple and innocent; and simplicity, St John adds, is never found apart from humility. St Mark shows where the Lord is received. The pure inner chambers of the soul, the home of Christ, admit no thought carried in from this age, but only faith, hope and love. Abba Joseph gives Abba Poemen a rule for keeping that home simple: in every circumstance to ask, Who am I? and to judge no one. The first keeps us lowly before God; the second keeps the heart from filling with the faults of others. To the one who keeps this rule he promises rest, here and hereafter.
 
-Today the King comes to His city, as the Evangelist recalls the words of the prophet: [[s1]]. He comes without display, and the simple welcome Him best. The crowds spread their garments in the way [[s3]]; the Fathers ask us to lay down our duplicity, our curiosity and our judgments of others, so that nothing in us stands between the King and His home. When the children cried out in the Temple and the chief priests and scribes took offence, the Lord answered them from the psalm: [[s2]]. As Christ enters Jerusalem, He asks to enter the inner chambers of each heart, and He looks there for the simplicity and humility that make room for Him.
+Today the King comes to His city, as the Evangelist recalls the words of the prophet: [[s1]]. He comes without display, and the simple welcome Him best. The crowds spread their garments on the road [[s3]]; the Fathers ask us to lay down our duplicity, our curiosity and our judgments of others, so that nothing in us stands between the King and His home. When the children cried out in the Temple and the chief priests and scribes took offence, the Lord answered them from the psalm: [[s2]]. As Christ enters Jerusalem, He asks to enter the inner chambers of each heart, and He looks there for the simplicity and humility that make room for Him.
 
 **For today.** Whom am I tempted to judge today, and can I ask myself instead, Who am I?
 
-- [s1] Mt 21:5 (kjv): Behold, thy King cometh unto thee, meek, and sitting upon an ass
+- [s1] Mt 21:5 (rsv): Behold, your king is coming to you, humble, and mounted on an ass
 - [s2] Ps 8:2 (brenton): Out of the mouth of babes and sucklings hast thou perfected praise
-- [s3] Mt 21:8 (kjv): spread their garments in the way
+- [s3] Mt 21:8 (rsv): spread their garments on the road
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['palamas-topics-056', 'mark-baptism-11', 'climacus-ladder-24-26'], 'previous_selection_reason': "Set reviewer: reject. Only the application addresses the day theme (simplicity); Palamas, Topics 56 is about the Incarnation. Either re-theme the day (e.g. 'The King draws near') or swap: see half1_proposals.json."}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': []}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## holyweek-2 · Keeping Awake in Holy Week
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theophan Letter 54, Isaiah Disc. 8 and Macarian Paraphrase 46 read in context. Position 2 is Holy Monday, so 'this first weekday of Holy Week' is correct. Matt 26:41 and Song 5:2 (Brenton) verified. Fixed in place: Gethsemane is on Thursday night, so 'At the end of this week' became 'Later this week, on the night of His betrayal'.
+Reviewer's notes: Accepted. Theophan Letter 54, Isaiah Disc. 8 and Macarian Paraphrase 46 read in context. Position 2 is Holy Monday, so 'this first weekday of Holy Week' is correct. Matt 26:41 and Song 5:2 (Brenton) verified. Fixed in place: Gethsemane is on Thursday night, so 'At the end of this week' became 'Later this week, on the night of His betrayal'. fix round 1 re-check (2026-11-28, theological-reviewer-A): Matt 26:41 RSV. Holy Week wording (first weekday, later this week) is safe: holyweek-n is only ever scheduled on its Holy Week day. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Theophan the Recluse, a nineteenth-century Russian bishop who spent his last decades in seclusion, explains the words used for the inner watch in one of the letters of The Spiritual Life, written to a young woman under his guidance. Abba Isaiah of Scetis, a fifth-century Egyptian monk who later lived near Gaza, speaks of himself in his Ascetic Discourses. The Paraphrase of the Spiritual Homilies attributed to St Macarius of Egypt, made by St Symeon Metaphrastis in the tenth century and included in the third volume of the Philokalia, speaks of the soul's need to watch.
 
@@ -541,17 +566,18 @@ Later this week, on the night of His betrayal, in the garden of Gethsemane, the 
 
 **For today.** During these holy days, when will I pause each day to watch over my heart and keep it awake for Christ?
 
-- [s1] Matt 26:41 (kjv): Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak
+- [s1] Matt 26:41 (rsv): Watch and pray that you may not enter into temptation; the spirit indeed is willing, but the flesh is weak
 - [s2] Song 5:2 (brenton): I sleep, but my heart is awake: the voice of my kinsman knocks at the door
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## holyweek-3 · Ready for the Unknown Hour
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept (Tuesday of Holy Week). Read Arena ch. 2 (private and general judgment by the Gospel) in full, Peter of Damaskos, Treasury, Introduction pp. 77-79, Hesychios 149-167, and Mt 25:1-13, Ps 38:4. The fear of death is set out as remedy, not despair, and Peter's context supports this directly: 'the Physician of our souls' sends suffering 'to help us', and we should thank Him for His compassion; elsewhere he insists no one should despair. Note for the record: in Peter's context this is the beginners' fear of punishment, which leads on through gratitude to the fear of God and love (p. 78); the commentary rightly calls it a remedy and does not equate it with perfect fear, so the coherence no_distortion label 'fear-of-god' is loose but does not reach the reader. The parable of the ten virgins fits Great Tuesday, when the Church reads it. Fixed in place (our words): 'shows why the thought of death is given to us' -> 'why the fear of death is given to us', since Peter speaks of the fear of death and punishment.
+Reviewer's notes: Accept (Tuesday of Holy Week). Read Arena ch. 2 (private and general judgment by the Gospel) in full, Peter of Damaskos, Treasury, Introduction pp. 77-79, Hesychios 149-167, and Mt 25:1-13, Ps 38:4. The fear of death is set out as remedy, not despair, and Peter's context supports this directly: 'the Physician of our souls' sends suffering 'to help us', and we should thank Him for His compassion; elsewhere he insists no one should despair. Note for the record: in Peter's context this is the beginners' fear of punishment, which leads on through gratitude to the fear of God and love (p. 78); the commentary rightly calls it a remedy and does not equate it with perfect fear, so the coherence no_distortion label 'fear-of-god' is loose but does not reach the reader. The parable of the ten virgins fits Great Tuesday, when the Church reads it. Fixed in place (our words): 'shows why the thought of death is given to us' -> 'why the fear of death is given to us', since Peter speaks of the fear of death and punishment. fix round 1 re-check (2026-11-28): Mt 25:13 RSV checked; the shorter RSV verse still fits the parable sentence. Holy Week wording is fixed by position. Still accepted.
 
 **Context.** St Ignatius Brianchaninov (1807-1867), a Russian monk who later became a bishop, teaches in an early chapter of The Arena that Christians will be judged by the commandments of the Gospel; this exhortation closes that chapter. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, explains in the introduction to A Treasury of Divine Knowledge, in the Philokalia, why fallen man needs trials and repentance. St Hesychios the Priest, probably a monk of Sinai in the eighth or ninth century, wrote the short texts On Watchfulness and Holiness, also in the Philokalia. This is the Tuesday of Holy Week.
 
@@ -561,18 +587,19 @@ In the days before His Passion the Lord told of the wise and foolish virgins, an
 
 **For today.** If the remembrance of death stayed as near to me as my breath today, what would I change first?
 
-- [s1] Mt 25:13 (kjv): Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh
+- [s1] Mt 25:13 (rsv): Watch therefore, for you know neither the day nor the hour
 - [s2] Ps 38:4 (brenton): O Lord, make me to know mine end, and the number of my days, what it is; that I may know what I lack
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['brianchaninov-arena-02-p0054', 'macarius-hom-04-06', 'hesychios-watchfulness-155'], 'previous_selection_reason': 'Set reviewer: reject. Macarius, Hom. 4.6 is not about death or readiness as cut (the readiness clause lies past the cut, and the excerpt ends mid-sentence). Repairable: see half1_proposals.json.'}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': ["paragraphs[0]: 'St Peter of Damaskos shows why the thought of death is given to us.' -> 'St Peter of Damaskos shows why the fear of death is given to us.'"]}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## holyweek-4 · Peter's Tears, Not Judas' Despair
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. John of Karpathos 85, Matthew the Poor ch. 15 (his own text, before the 'Sayings of the Fathers' section) and Isaac Hom. 25 read in context. Holy Wednesday's remembrance of Judas's betrayal is correct for both the Byzantine and the Coptic use. Matt 26:75, Ps 129:7 and John 21:17 (allusion) verified.
+Reviewer's notes: Accepted. John of Karpathos 85, Matthew the Poor ch. 15 (his own text, before the 'Sayings of the Fathers' section) and Isaac Hom. 25 read in context. Holy Wednesday's remembrance of Judas's betrayal is correct for both the Byzantine and the Coptic use. Matt 26:75, Ps 129:7 and John 21:17 (allusion) verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Matt 26:75 and John 21:17 RSV ('do you love me'). Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St John of Karpathos, an ascetic writer probably of the seventh century, wrote one hundred texts to encourage monks in India who had written to him; they are in the first volume of the Philokalia. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life, in his chapter on spiritual languor, of the dark seasons of prayer. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, warns against despair in his Ascetical Homilies.
 
@@ -582,39 +609,41 @@ The Gospel tells the end of Peter's denial in one line: [[s1]]. His tears were n
 
 **For today.** When I fall today, will I turn back to God with tears and hope instead of hiding in discouragement?
 
-- [s1] Matt 26:75 (kjv): And he went out, and wept bitterly
+- [s1] Matt 26:75 (rsv): And he went out and wept bitterly
 - [s2] Ps 129:7 (brenton): Let Israel hope in the Lord: for with the Lord is mercy, and with him is plenteous redemption
-- [s3] John 21:17 (kjv): lovest thou me, Feed my sheep
+- [s3] John 21:17 (rsv): do you love me, Feed my sheep
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## holyweek-5 · Coming as Sinners to the Supper
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Bessarion 7, Arena ch. 16 and Cassian Conf. 23.21 (Theonas) read in context. Holy Thursday claims (the Mystical Supper, the washing of the feet) are correct, and Theonas's teaching on frequent Communion with humility is Orthodox. John 13:14, John 13:8 (allusion) and Luke 5:31 verified. Fixed in place: John 13:14 follows the washing (John 13:12), so the order was corrected to 'the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said'.
+Reviewer's notes: Accepted. Bessarion 7, Arena ch. 16 and Cassian Conf. 23.21 (Theonas) read in context. Holy Thursday claims (the Mystical Supper, the washing of the feet) are correct, and Theonas's teaching on frequent Communion with humility is Orthodox. John 13:14, John 13:8 (allusion) and Luke 5:31 verified. Fixed in place: John 13:14 follows the washing (John 13:12), so the order was corrected to 'the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said'. fix round 1 re-check (2026-11-28, theological-reviewer-A): John 13:14 (Teacher), Mt 9:12 and the John 13:8 allusion (no part in me) RSV; our no part in Christ adjusted to match. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Bessarion, an Egyptian desert Father of the fourth and fifth centuries, appears in this story from the Sayings of the Desert Fathers. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, writes in The Arena, his guide for those beginning the monastic life, of how humility toward others softens the heart. Abba Theonas, an Egyptian elder speaking in St John Cassian's twenty-third Conference, teaches how those who know themselves sinners should approach the Lord's Communion, the Holy Mysteries of His Body and Blood, which He gave at the Mystical Supper on this day.
 
 When a brother who had sinned was turned out of the church by the priest, St Bessarion rose and went out with him, saying that he too was a sinner. He did not stand above the fallen man but beside him. St Ignatius shows what such humility does in the heart. Through humility and love in our dealings with our neighbour, hardness and callousness are rolled away like a heavy stone from the entrance of a tomb, and the heart revives for communion with God, toward whom it had been dead. Abba Theonas then brings us to the chalice. Knowing ourselves sinners is no reason to keep away from the Lord's Communion; it is a reason to hasten to it more eagerly, seeking a remedy for our wounds with humility of mind and faith, as those who count themselves unworthy of so great a grace.
 
-On this Thursday the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said: [[s1]]. St Bessarion going out with the excluded brother is a washing of feet. St Peter at first refused to let the Lord wash him, until he learned that without it he would have no part with Christ [[s3]]; we too come to be washed, not because we are clean. The Lord also said why He came: [[s2]]. Abba Theonas teaches us to come to the Mysteries as the sick come to the physician, not as the healthy who need nothing. The question for this holy day is how we will approach.
+On this Thursday the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said: [[s1]]. St Bessarion going out with the excluded brother is a washing of feet. St Peter at first refused to let the Lord wash him, until he learned that without it he would have no part in Christ [[s3]]; we too come to be washed, not because we are clean. The Lord also said why He came: [[s2]]. Abba Theonas teaches us to come to the Mysteries as the sick come to the physician, not as the healthy who need nothing. The question for this holy day is how we will approach.
 
 **For today.** How can I approach Holy Communion humbly, as a sinner seeking healing, and stand beside others who have fallen?
 
-- [s1] John 13:14 (kjv): If I then, your Lord and Master, have washed your feet; ye also ought to wash one another's feet
-- [s2] Luke 5:31 (kjv): They that are whole need not a physician; but they that are sick
-- [s3] John 13:8 (kjv): no part with me
+- [s1] John 13:14 (rsv): If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another’s feet
+- [s2] Luke 5:31 (rsv): Those who are well have no need of a physician, but those who are sick
+- [s3] John 13:8 (rsv): no part in me
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## holyweek-6 · The Immortal Chose the Cross
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Macarius Hom. 15.44 (Mason), Mark, Letter to Nicholas 3.4 and Unseen Warfare 1.40 read in context. Great Friday framing is correct. Phil 2:8 and Luke 9:23 verified. Fixed in place: Mason reads 'The King, the King's Son, held council with His Father'. 'The King, the King's Son' is one person, so our 'The King and the King's Son took counsel with the Father' added a third party; it now reads 'The King's Son took counsel with His Father'.
+Reviewer's notes: Accepted. Macarius Hom. 15.44 (Mason), Mark, Letter to Nicholas 3.4 and Unseen Warfare 1.40 read in context. Great Friday framing is correct. Phil 2:8 and Luke 9:23 verified. Fixed in place: Mason reads 'The King, the King's Son, held council with His Father'. 'The King, the King's Son' is one person, so our 'The King and the King's Son took counsel with the Father' added a third party; it now reads 'The King's Son took counsel with His Father'. fix round 1 re-check (2026-11-28): Phil 2:8 and Lk 9:23 RSV checked; fit. Still accepted.
 
 **Context.** The Spiritual Homilies attributed to St Macarius of Egypt, a classic of early Eastern monastic teaching, speak here of the love of God shown in the Incarnation and the Cross. St Mark the Monk, a fifth-century ascetic writer, writes in his Letter to Nicholas of what makes a true Christian. Unseen Warfare, the guide to the inner struggle edited by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse, asks the reader to receive personally the Lord's command to take up the cross.
 
@@ -624,17 +653,18 @@ The Apostle sums up the mystery of this day: [[s1]]. The humility of the Immorta
 
 **For today.** What cross has the Lord placed on my shoulders today, and will I carry it with Him without complaint?
 
-- [s1] Phil 2:8 (kjv): he humbled himself, and became obedient unto death, even the death of the cross
-- [s2] Luke 9:23 (kjv): If any man will come after me, let him deny himself, and take up his cross daily, and follow me
+- [s1] Phil 2:8 (rsv): he humbled himself and became obedient unto death, even death on a cross
+- [s2] Luke 9:23 (rsv): If any man would come after me, let him deny himself and take up his cross daily and follow me
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## holyweek-7 · Christ in the Tomb of the Heart
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Macarian Paraphrase 116 ('hell' = Hades), Hesychios 196 and Ladder 27.61 read in context. Ps 106:14 (Brenton) and Rom 10:13 verified. Fixed in place, to give the descent in Orthodox terms (Holy Saturday: in the tomb with the body, in Hades with the soul as God): 'while His soul descends into Hades to free those held there' became 'while in His soul, united to His divinity, He descends into Hades, tramples down death and frees those held there'. The Paraphrase is used as its author uses it, of Christ's present descent into the heart, without merging the two.
+Reviewer's notes: Accepted. Macarian Paraphrase 116 ('hell' = Hades), Hesychios 196 and Ladder 27.61 read in context. Ps 106:14 (Brenton) and Rom 10:13 verified. Fixed in place, to give the descent in Orthodox terms (Holy Saturday: in the tomb with the body, in Hades with the soul as God): 'while His soul descends into Hades to free those held there' became 'while in His soul, united to His divinity, He descends into Hades, tramples down death and frees those held there'. The Paraphrase is used as its author uses it, of Christ's present descent into the heart, without merging the two. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** The Paraphrase of the Spiritual Homilies attributed to St Macarius of Egypt, made by St Symeon Metaphrastis in the tenth century and included in the third volume of the Philokalia, speaks of Christ's descent into Hades. St Hesychios, a priest and monk of Sinai of uncertain date, perhaps of the eighth or ninth century, praises the Jesus Prayer in On Watchfulness and Holiness, in the first volume of the Philokalia. St John Climacus, the seventh-century abbot of Sinai, gives his counsel in Step 27 of The Ladder of Divine Ascent, on stillness.
 
@@ -645,16 +675,17 @@ The Psalmist sings of the Lord who freed prisoners sitting in darkness: [[s1]]. 
 **For today.** Today, as the Church waits at the tomb, will I join the name of Jesus to my breathing and call on Him from the heart?
 
 - [s1] Ps 106:14 (brenton): And he brought them out of darkness and the shadow of death, and broke their bonds asunder
-- [s2] Rom 10:13 (kjv): For whosoever shall call upon the name of the Lord shall be saved
+- [s2] Rom 10:13 (rsv): every one who calls upon the name of the Lord will be saved
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## humility-01 · Humility, the Light of Every Virtue
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Ladder 25.16, Isaac Hom. 57 and Maximos Love 3.14 read in context. Luke 17:10 and 2 Cor 10:12 verified. Fixed in place: the meditation put the clause 'which no one fulfils completely' into Maximos's paraphrase, but Maximos does not say it. The clause was removed. The writer's own later line ('every one of us is still a beginner') is kept as our words.
+Reviewer's notes: Accepted. Ladder 25.16, Isaac Hom. 57 and Maximos Love 3.14 read in context. Luke 17:10 and 2 Cor 10:12 verified. Fixed in place: the meditation put the clause 'which no one fulfils completely' into Maximos's paraphrase, but Maximos does not say it. The clause was removed. The writer's own later line ('every one of us is still a beginner') is kept as our words. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 17:10 (unworthy servants) and 2 Cor 10:12 RSV (measure themselves by one another ... without understanding); the RSV wording fits the comparison Maximos forbids even better. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St John Climacus, the seventh-century abbot of Sinai, writes in Step 25 of The Ladder of Divine Ascent, on humility. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, speaks of the reward of ascetic labour in his Ascetical Homilies. St Maximos the Confessor (†662), monk and defender of the faith, gives this counsel in the Four Hundred Texts on Love, found in the second volume of the Philokalia. All three speak of humility as lowliness before God; Isaac's reward is the taste of grace in the soul, not wages.
 
@@ -664,98 +695,103 @@ The Lord teaches the same in His parable of the servant who comes in from the fi
 
 **For today.** With whom do I compare myself, and how would measuring myself by the commandment of love change my day?
 
-- [s1] Luke 17:10 (kjv): We are unprofitable servants: we have done that which was our duty to do
-- [s2] 2 Cor 10:12 (kjv): they measuring themselves by themselves, and comparing themselves among themselves, are not wise
+- [s1] Luke 17:10 (rsv): We are unworthy servants; we have only done what was our duty
+- [s2] 2 Cor 10:12 (rsv): when they measure themselves by one another, and compare themselves with one another, they are without understanding
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## humility-02 · Following the Lowly Lord
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Cassian Conf. 15.7 (Nesteros, who himself quotes Matt 11:29), Matthew the Poor ch. 2 and Nikitas Stithatos 24 (who himself quotes Ps 50) read in context. Matt 11:29, Ps 50:17 and Luke 2:7 (allusion) verified. The Nativity Fast line matches the season.
+Reviewer's notes: Accepted. Cassian Conf. 15.7 (Nesteros, who himself quotes Matt 11:29), Matthew the Poor ch. 2 and Nikitas Stithatos 24 (who himself quotes Ps 50) read in context. Matt 11:29, Ps 50:17 and Luke 2:7 (allusion) verified. The Nativity Fast line matches the season. fix round 1 re-check (2026-11-28): Mt 11:29 RSV checked; 'gentle and lowly' adjusted to match. 'Each year, in the fast before the Nativity' is true on any date. Still accepted.
 
 **Context.** Abba Nesteros, an Egyptian elder speaking in St John Cassian's fifteenth Conference, on the gifts of God, explains why humility ranks above miracles. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius, writes in Orthodox Prayer Life, in his chapter on the degrees of prayer, about grace hiding our progress. St Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, writes in his texts On the Inner Nature of Things, in the fourth volume of the Philokalia.
 
 Abba Nesteros calls humility the mistress of all virtues, the surest foundation of the heavenly building and the Saviour's own special gift. One who follows the gentle Lord not in the grandeur of His miracles but in His patience and humility could even work wonders without danger of being puffed up. Fr Matthew the Poor describes how grace protects this humility in those who pray. The further we progress, the more we feel our poverty, until at a high point we seem to have made no progress at all; grace hides our growth from our eyes so that we do not fall into pride or vanity. St Nikitas then warns against a false copy. Humility is not a scraggy neck, unkempt hair and ragged clothing, to which many people ascribe the whole of this virtue; it comes from a contrite heart and a spirit of self-abasement.
 
-The Lord gives Himself as the model to whom Abba Nesteros points: [[s1]]. He does not bid us learn from Him how to work wonders, but how to be meek and lowly. The Psalmist names the inward humility of which St Nikitas speaks: [[s2]]. In the Nativity Fast the Church prepares to behold that humility in the Son of God laid in a manger [[s3]], without any outward show of greatness. The question for today is about where our humility lives.
+The Lord gives Himself as the model to whom Abba Nesteros points: [[s1]]. He does not bid us learn from Him how to work wonders, but how to be gentle and lowly. The Psalmist names the inward humility of which St Nikitas speaks: [[s2]]. Each year, in the fast before the Nativity, the Church prepares to behold that humility in the Son of God laid in a manger [[s3]], without any outward show of greatness. The question for today is about where our humility lives.
 
 **For today.** Is my humility in my heart or only in my appearance and words, and what would contrition look like today?
 
-- [s1] Matt 11:29 (kjv): learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls
+- [s1] Matt 11:29 (rsv): learn from me; for I am gentle and lowly in heart, and you will find rest for your souls
 - [s2] Ps 50:17 (brenton): a broken and humbled heart God will not despise
-- [s3] Luke 2:7 (kjv): manger
+- [s3] Luke 2:7 (rsv): manger
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## humility-03 · The Humble Cannot Fall
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Macarius Hom. 19.8, Shenouda (Diabolic Wars ch. 1) and Arena ch. 41 read in context. Ps 118:71 and John 5:44 verified. 'God does not cause the fall, but permits it' rightly guards Shenouda's 'permits'.
+Reviewer's notes: Accepted. Macarius Hom. 19.8, Shenouda (Diabolic Wars ch. 1) and Arena ch. 41 read in context. Ps 118:71 and John 5:44 verified. 'God does not cause the fall, but permits it' rightly guards Shenouda's 'permits'. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. John 5:44 RSV; our 'glory ... from the only God' follows it. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** The Spiritual Homilies attributed to St Macarius of Egypt, a classic of early Eastern monastic teaching, speak here of humility and pride. Pope Shenouda III (†2012), the 117th Pope of Alexandria, writes in his book on the wars of the devil, in its opening chapter on the nature of these wars, of why God permits temporary defeat. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, gives these counsels in The Arena, his guide for those beginning the monastic life.
 
 The Macarian homily begins with a paradox. The humble never fall, for where could they fall from, being lower than all? The proud mind is itself a great humiliation, and the humble mind a great exaltation, honour and dignity. Pope Shenouda III shows how God guards His servants from the height from which one can fall. He sometimes permits even saints to be defeated for a time, for their own benefit, because one who always conquers may be attacked by pride; God does not cause the fall, but permits it and turns it to healing, so that they become humble of heart and compassionate toward brothers in the same warfare. St Ignatius then gives the daily rule of the humble. Do not seek praise and approval, fame and glory, or an easy life full of comforts; do not seek love from people, but demand of yourself love and compassion for others.
 
-The Psalmist found the same mercy in his trials: [[s1]]. Affliction received from God's hand teaches what success alone could not. And the Lord shows why seeking praise harms faith itself: [[s2]]. Honour sought from people closes the heart to the honour that comes from God. The humble person, seeking nothing for himself, has nowhere to fall from and much to give. The counsel of St Ignatius is not coldness toward people but freedom from needing their approval, so that love can be given freely. The question for today concerns praise.
+The Psalmist found the same mercy in his trials: [[s1]]. Affliction received from God's hand teaches what success alone could not. And the Lord shows why seeking praise harms faith itself: [[s2]]. Glory sought from people closes the heart to the glory that comes from the only God. The humble person, seeking nothing for himself, has nowhere to fall from and much to give. The counsel of St Ignatius is not coldness toward people but freedom from needing their approval, so that love can be given freely. The question for today concerns praise.
 
 **For today.** Where am I seeking praise or love from others today, and how can I give love instead without expecting a return?
 
 - [s1] Ps 118:71 (brenton): It is good for me that thou hast afflicted me; that I might learn thine ordinances
-- [s2] John 5:44 (kjv): How can ye believe, which receive honour one of another, and seek not the honour that cometh from God only?
+- [s2] John 5:44 (rsv): How can you believe, who receive glory from one another and do not seek the glory that comes from the only God?
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## humility-04 · Nearer to God, More a Sinner
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Matoes 2, Cassian Conf. 23.19 (Theonas, on Rom 7:19) and Isaac Hom. 69 read in context. Job 42:5-6 (Brenton) and 1 Tim 1:15 verified. Great Lent line matches the season.
+Reviewer's notes: Accepted. Matoes 2, Cassian Conf. 23.19 (Theonas, on Rom 7:19) and Isaac Hom. 69 read in context. Job 42:5-6 (Brenton) and 1 Tim 1:15 verified. Great Lent line matches the season. fix round 1 re-check (2026-11-28, theological-reviewer-A): 1 Tim 1:15 RSV (the foremost of sinners). Season-neutral rewording (Great Lent teaches this truthful knowledge of ourselves above all) is true on any date and Orthodox. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Abba Matoes, an Egyptian desert Father of the fourth and fifth centuries, recalls the prophet Isaiah's vision in this saying from the Sayings of the Desert Fathers. Abba Theonas, an Egyptian elder speaking in St John Cassian's twenty-third Conference, on the Apostle's words about the good he wishes to do and does not do, explains why the purest see themselves as unclean. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, speaks of humility as salt in his Ascetical Homilies.
 
 Abba Matoes gives a law of the spiritual life drawn from Scripture. The nearer a man draws to God, the more he sees himself a sinner; it was when the prophet Isaiah saw God that he confessed his lips unclean. The prophet's cry came not from a sense of failure but from the sight of the Lord's glory. Abba Theonas explains why. However far the mind advances toward a finer purity of contemplation, the more unclean it sees itself, as if in the mirror of its own purity, because as it rises toward a loftier vision it longs for greater things than it performs and counts as worthless the things in which it is still entangled. St Isaac gives the practice that follows. Humility is to every virtue what salt is to food, and it can blot out many sins; it is acquired by belittling oneself unceasingly, with a discerning sorrow that is not despair but truthfulness before God.
 
-Holy Job came to the same knowledge at the end of his trials, when God spoke to him out of the whirlwind: [[s1]]. The righteous man who had defended his innocence now sees God and counts himself dust and ashes. St Paul, after a lifetime of apostolic labour, writes: [[s2]]. This is not exaggeration but the clear sight that comes from nearness to God. Such sorrow does not sink into despair, for the same light that shows our uncleanness shows the mercy of the One who came to save sinners. In Great Lent, the question is about this truthful knowledge of ourselves.
+Holy Job came to the same knowledge at the end of his trials, when God spoke to him out of the whirlwind: [[s1]]. The righteous man who had defended his innocence now sees God and counts himself dust and ashes. St Paul, after a lifetime of apostolic labour, writes: [[s2]]. This is not exaggeration but the clear sight that comes from nearness to God. Such sorrow does not sink into despair, for the same light that shows our uncleanness shows the mercy of the One who came to save sinners. Great Lent teaches this truthful knowledge of ourselves above all, and today's question asks for it.
 
 **For today.** Can I see one fault today in the light of God's holiness, and accept it humbly without excusing myself or despairing?
 
 - [s1] Job 42:5-6 (brenton): I have heard the report of thee by the ear before; but now mine eye has seen thee. Wherefore I have counted myself vile, and have fainted: and I esteem myself dust and ashes
-- [s2] 1 Tim 1:15 (kjv): Christ Jesus came into the world to save sinners; of whom I am chief
+- [s2] 1 Tim 1:15 (rsv): Christ Jesus came into the world to save sinners. And I am the foremost of sinners
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## humility-05 · Humility, a Gift of Grace
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Gregory of Sinai, Commandments 115, Macarius Hom. 15.37 and Silouan (the Staretz' own words, Sophrony, Part I) read in context. Ps 33:8 and 1 Cor 13:4 verified. The Paschal line matches the season.
+Reviewer's notes: Accepted. Gregory of Sinai, Commandments 115, Macarius Hom. 15.37 and Silouan (the Staretz' own words, Sophrony, Part I) read in context. Ps 33:8 and 1 Cor 13:4 verified. The Paschal line matches the season. fix round 1 re-check (2026-11-28): 1 Cor 13:4 RSV checked. Paschal sentence reworded ('belongs to every season, and Pascha fills it with new joy'), question made season-neutral; nothing false out of season. Still accepted.
 
 **Context.** St Gregory of Sinai (†1346), a hesychast monk who taught on Sinai, on Mount Athos and in the Balkans, wrote the texts On Commandments and Doctrines in the fourth volume of the Philokalia. The Spiritual Homilies attributed to St Macarius of Egypt describe the insatiable love of God in the saints. St Silouan the Athonite (†1938), a Russian monk of Mount Athos, speaks these words in the account of his life written by his disciple Archimandrite Sophrony, who calls him the Staretz, the elder.
 
 St Gregory of Sinai frees humility from a misunderstanding. The humble person does not have to force himself to think humbly or keep finding fault with himself; such efforts may give an occasion for humility or be its outward form, but humility itself is a grace and a divine gift. The Fathers speak of two kinds: to regard oneself as lower than everyone, which is the beginning, and to ascribe all one's achievement to God, which is the consummation. The Macarian homily shows the grace from which such humility springs. The enjoyment of God cannot be exhausted; the more one tastes of Him, the more one hungers, and those who love Him most count themselves poor and unworthy even of the sun's light. St Silouan gathers this into one line: only one thing is important, humbling oneself, for pride stops us from loving.
 
-In the Paschal season the Psalmist's invitation sounds anew: [[s1]]. Those who have tasted the Lord's goodness are not filled to satiety but drawn further, and so they remain poor in spirit. St Paul describes love in words that show why St Silouan sets humility first: [[s2]]. Pride and love cannot dwell together; humility makes room for love to grow. Here the two kinds of humility St Gregory names meet, for the one who has tasted God's goodness sees everything as gift. In these days of Paschal joy, the question is a simple one.
+The Psalmist's invitation belongs to every season, and Pascha fills it with new joy: [[s1]]. Those who have tasted the Lord's goodness are not filled to satiety but drawn further, and so they remain poor in spirit. St Paul describes love in words that show why St Silouan sets humility first: [[s2]]. Pride and love cannot dwell together; humility makes room for love to grow. Here the two kinds of humility St Gregory names meet, for the one who has tasted God's goodness sees everything as gift. The question that follows is a simple one.
 
-**For today.** In this Paschal season, where can I humble myself today so that pride does not stop me from loving someone?
+**For today.** Where can I humble myself today so that pride does not stop me from loving someone?
 
 - [s1] Ps 33:8 (brenton): Taste and see that the Lord is good: blessed is the man who hopes in him
-- [s2] 1 Cor 13:4 (kjv): Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up
+- [s2] 1 Cor 13:4 (rsv): Love is patient and kind; love is not jealous or boastful
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-C', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## humility-06 · Humility That Uproots Pride
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theodoros 27 (humility the executioner of passions), Unseen Warfare 1.9 (pride of mind harder to heal than pride of will; the context urges submitting one's judgement to others) and Climacus 25.56 (publican and thief) agree; Unseen Warfare as deepening, not core, with its Western origin and Orthodox reworking stated in the context note. Prov 3:34 and Lk 18:14 checked; Lk 18:14 closes the parable Climacus cites. Theodoros' identification with a bishop of Edessa is correctly given as usual, not certain.
+Reviewer's notes: Accepted. Theodoros 27 (humility the executioner of passions), Unseen Warfare 1.9 (pride of mind harder to heal than pride of will; the context urges submitting one's judgement to others) and Climacus 25.56 (publican and thief) agree; Unseen Warfare as deepening, not core, with its Western origin and Orthodox reworking stated in the context note. Prov 3:34 and Lk 18:14 checked; Lk 18:14 closes the parable Climacus cites. Theodoros' identification with a bishop of Edessa is correctly given as usual, not certain. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Theodoros the Great Ascetic wrote the Century of Spiritual Texts preserved in the Philokalia; he is usually identified with a bishop of Edessa, though his dates are uncertain. Unseen Warfare is a book on the inner struggle that began in the West with Lorenzo Scupoli and was reworked for Orthodox readers by St Nicodemus the Hagiorite on Mount Athos and later by St Theophan the Recluse in Russia; this chapter warns against pride of the mind. St John Climacus, the seventh-century abbot of Sinai, writes on humility in Step 25 of The Ladder of Divine Ascent.
 
@@ -766,50 +802,53 @@ Solomon had already spoken the rule that runs through all three: [[s1]]. The Lor
 **For today.** Where today do I insist that my own opinion is best, and can I yield it, asking God only for mercy?
 
 - [s1] Prov 3:34 (brenton): The Lord resists the proud; but he gives grace to the humble
-- [s2] Lk 18:14 (kjv): every one that exalteth himself shall be abased; and he that humbleth himself shall be exalted
+- [s2] Lk 18:14 (rsv): every one who exalts himself will be humbled, but he who humbles himself will be exalted
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## humility-07 · Yielding One's Own Will
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Isaiah Disc. 22 (removing our own will before our neighbour), Silouan on obedience above fasting and prayer (to a spiritual father, as stated) and Abba Joseph, rightly named as Cassian's speaker in Conf. 16.23, agree on the cutting off of self-will. 1 Kgdms (1 Sam) 15:22 apt (Saul's spoil kept for sacrifice); Rom 15:1 is the verse Joseph himself cites in the same chapter. Silouan's writings correctly said to be gathered by Archimandrite Sophrony.
+Reviewer's notes: Accepted. Isaiah Disc. 22 (removing our own will before our neighbour), Silouan on obedience above fasting and prayer (to a spiritual father, as stated) and Abba Joseph, rightly named as Cassian's speaker in Conf. 16.23, agree on the cutting off of self-will. 1 Kgdms (1 Sam) 15:22 apt (Saul's spoil kept for sacrifice); Rom 15:1 is the verse Joseph himself cites in the same chapter. Silouan's writings correctly said to be gathered by Archimandrite Sophrony. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rom 15:1 RSV (bear with the failings); our sentence changed to bear with, matching. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Abba Isaiah was a fifth-century monk of Scetis in Egypt who later lived as a recluse near Gaza; his Ascetic Discourses gather his teaching for his disciples, and this one sums up what God asks of us. St Silouan the Athonite (1866-1938) was a Russian monk of the monastery of St Panteleimon on Mount Athos, whose writings were gathered by his disciple Archimandrite Sophrony; this passage comes from his pages on obedience to a staretz. St John Cassian records Abba Joseph of Egypt speaking on friendship in the sixteenth of his Conferences.
 
 Abba Isaiah gathers the whole of Scripture into a few plain demands: that we humble ourselves before our neighbour in all things, remove our own will, ask God for help without ceasing, and keep our eyes from the sleep of forgetfulness. St Silouan shows why the removal of self-will matters so much. The holy Fathers, he says, set obedience above fasting and prayer, because even great labours undertaken by our own will become food for vainglory, while the novice who simply does as he is told has nothing to boast of. Abba Joseph, speaking in Cassian, brings this into the ordinary friction of life with others. The one who gives way to his brother's will is the strong one; the one who must always defend his own decisions is the weak one, who has to be humoured for the sake of peace.
 
-When King Saul kept back the best of the spoil to offer in sacrifice instead of doing what the Lord had commanded, the prophet Samuel answered: [[s1]]. Saul's offerings were outwardly pious, but they were his own will dressed as devotion, which is exactly the danger St Silouan names. Abba Joseph, in the same chapter, goes on to cite the Apostle: [[s2]]. Strength in Christ is measured not by how firmly we hold our ground but by how much of our neighbour's weakness we are willing to carry. The day therefore turns on small things, the many moments when we might give way to another and lay down our own will without anyone noticing.
+When King Saul kept back the best of the spoil to offer in sacrifice instead of doing what the Lord had commanded, the prophet Samuel answered: [[s1]]. Saul's offerings were outwardly pious, but they were his own will dressed as devotion, which is exactly the danger St Silouan names. Abba Joseph, in the same chapter, goes on to cite the Apostle: [[s2]]. Strength in Christ is measured not by how firmly we hold our ground but by how much of our neighbour's weakness we are willing to bear with. The day therefore turns on small things, the many moments when we might give way to another and lay down our own will without anyone noticing.
 
 **For today.** In what matter today can I give way to another person's wish instead of defending my own way?
 
 - [s1] 1 Kgdms 15:22 (brenton): behold, obedience is better than a good sacrifice, and hearkening than the fat of rams
-- [s2] Rom 15:1 (kjv): We then that are strong ought to bear the infirmities of the weak, and not to please ourselves
+- [s2] Rom 15:1 (rsv): We who are strong ought to bear with the failings of the weak, and not to please ourselves
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## humility-08 · Trusting the Will of God
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theophan Letter 37 (peace in doing God's will in everything), Shenouda (joyful submission to a will believed good) and Isaiah Disc. 4 (God knows better when He does not remove a struggle) build without distortion. 2 Cor 12:7-9 and Lk 22:42 checked; the remark that in Christ the human will gives itself freely to the Father is sound dyothelite teaching. Dates for Theophan and Shenouda correct.
+Reviewer's notes: Accepted. Theophan Letter 37 (peace in doing God's will in everything), Shenouda (joyful submission to a will believed good) and Isaiah Disc. 4 (God knows better when He does not remove a struggle) build without distortion. 2 Cor 12:7-9 and Lk 22:42 checked; the remark that in Christ the human will gives itself freely to the Father is sound dyothelite teaching. Dates for Theophan and Shenouda correct. fix round 1 re-check (2026-11-28): 2 Cor 12:9 RSV checked; 'boast of his weaknesses' matches RSV v. 9. Fixed in place: 'find in it the power' -> 'find in them the power' (agreement with plural 'weaknesses'). Still accepted.
 
 **Context.** St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, wrote the letters of The Spiritual Life to a young woman seeking to live attentively before God; this one urges her to do everything by His will. Pope Shenouda III (1923-2012), the 117th Pope of Alexandria of the Coptic Orthodox Church, writes in The Life of Faith on the obedience of faith and a life of joyful submission to God. Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, gives counsel on spiritual warfare in the fourth of his Ascetic Discourses.
 
 St Theophan sets out the promise first: once a person begins to act according to the will of God in everything, a peace comes that is clear, warm and joyous, a paradise for the soul. Pope Shenouda shows the faith from which this peace grows. The believer does not murmur, because he trusts God's wisdom and love and is convinced that His will is always good and useful; so he submits to it not grudgingly but with joy, and joy does not leave his heart. Abba Isaiah then tests this trust at its hardest point. When we beg God to remove a particular struggle and He does not, we are not to lose heart, for He knows far better than we do what is to our benefit. Surrender is not proved when our prayers are granted but when they are not, and we still give thanks.
 
-The Apostle Paul lived exactly what Abba Isaiah describes. He prayed three times about the thorn in his flesh and received this answer: [[s1]]. The struggle was not taken away, yet with it came grace, so that he could glory in his weakness and find in it the power of Christ resting upon him. Behind his obedience stands the Lord Himself in the garden, asking that the cup pass and yet adding: [[s2]]. In Christ the human will gives itself freely to the Father, and from that surrender comes the peace St Theophan promises. Our part is small and daily: to place each concern in God's hands and to receive His answer, whatever it is, without complaint.
+The Apostle Paul lived exactly what Abba Isaiah describes. He prayed three times about the thorn in his flesh and received this answer: [[s1]]. The struggle was not taken away, yet with it came grace, so that he could boast of his weaknesses and find in them the power of Christ resting upon him. Behind his obedience stands the Lord Himself in the garden, asking that the cup pass and yet adding: [[s2]]. In Christ the human will gives itself freely to the Father, and from that surrender comes the peace St Theophan promises. Our part is small and daily: to place each concern in God's hands and to receive His answer, whatever it is, without complaint.
 
 **For today.** What struggle have I asked God to remove, and can I accept today that He knows better what I need?
 
-- [s1] 2 Cor 12:7-9 (kjv): My grace is sufficient for thee: for my strength is made perfect in weakness
-- [s2] Lk 22:42 (kjv): nevertheless not my will, but thine, be done
+- [s1] 2 Cor 12:7-9 (rsv): My grace is sufficient for you, for my power is made perfect in weakness
+- [s2] Lk 22:42 (rsv): nevertheless not my will, but thine, be done
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## humility-09 · Taking the Blame Before God
 
@@ -835,7 +874,7 @@ The first excuse in Scripture came from Adam himself, who answered God's questio
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept. Read Isaac Hom. 60 (the righteous seek no signs and do not ask to be freed from hardship), Shenouda, Life of Thanksgiving pp. 48-50, Macarius Hom. 26.9-12, Lk 17:10 and Gen 18:27 (Abraham interceding for Sodom). Accurate, coherent, and the closing link of lowliness to hope and thanksgiving is Macarius' own (26.11) and Shenouda's. Shenouda's juridical analogy on the same page is rightly not used. No changes.
+Reviewer's notes: Accept. Read Isaac Hom. 60 (the righteous seek no signs and do not ask to be freed from hardship), Shenouda, Life of Thanksgiving pp. 48-50, Macarius Hom. 26.9-12, Lk 17:10 and Gen 18:27 (Abraham interceding for Sodom). Accurate, coherent, and the closing link of lowliness to hope and thanksgiving is Macarius' own (26.11) and Shenouda's. Shenouda's juridical analogy on the same page is rightly not used. No changes. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Isaac the Syrian, the seventh-century Bishop of Nineveh who returned to the life of solitude, teaches in his sixtieth homily that the truly righteous seek no signs and do not ask to be spared hardship. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church, writes in The Life of Thanksgiving that thanksgiving in its depth needs humility and a broken heart. The Fifty Spiritual Homilies attributed to St Macarius of Egypt describe, in the twenty-sixth homily, the mark of a Christian, together with the daily hope that carries him through his labours.
 
@@ -845,18 +884,19 @@ The Lord taught His disciples the same: [[s1]]. These words do not belittle the 
 
 **For today.** What gift of today, however small, can I receive as undeserved and give thanks to God for it?
 
-- [s1] Lk 17:10 (kjv): when ye shall have done all those things which are commanded you, say, We are unprofitable servants: we have done that which was our duty to do
+- [s1] Lk 17:10 (rsv): when you have done all that is commanded you, say, ‘We are unworthy servants; we have only done what was our duty.’
 - [s2] Gen 18:27 (brenton): Now I have begun to speak to my Lord, and I am earth and ashes
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['isaac-hom-060-05', 'shenouda-thanks-p0049', 'antony-character-170'], 'previous_selection_reason': 'Set reviewer: reject. The application (Antony-attributed 170) moves to thanksgiving at bedtime and leaves the day theme. Repairable: see half1_proposals.json.'}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': []}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## humility-11 · Patience Rooted in Humility
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Abba Piamun, rightly named as Cassian's speaker (Conf. 18.13, answering Germanus' question on keeping gentleness), Isaac Hom. 4 (enduring undeserved harsh words, a crown of thorns) and Mark Spiritual Law 63 agree. 1 Pet 2:21-23 and Mt 7:3 checked. 'Near Diolcos' is correct (Conf. 18.1). No grace/free-will question arises.
+Reviewer's notes: Accepted. Abba Piamun, rightly named as Cassian's speaker (Conf. 18.13, answering Germanus' question on keeping gentleness), Isaac Hom. 4 (enduring undeserved harsh words, a crown of thorns) and Mark Spiritual Law 63 agree. 1 Pet 2:21-23 and Mt 7:3 checked. 'Near Diolcos' is correct (Conf. 18.1). No grace/free-will question arises. fix round 1 re-check (2026-11-28, theological-reviewer-A): 1 Pet 2:23 and Mt 7:3 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Abba Piamun, an elder of the Egyptian desert near Diolcos, answers his visitors in the eighteenth of St John Cassian's Conferences, recorded in Latin in Gaul in the fifth century; asked how gentleness can be kept, he answers that it does not depend on solitude. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the fourth of his Ascetical Homilies on bearing hardship for God. St Mark the Monk, a fifth-century ascetic writer, gives the short counsel of On the Spiritual Law.
 
@@ -866,17 +906,18 @@ St Isaac's crown of thorns points to the Lord Himself, whom the Apostle Peter se
 
 **For today.** When I am spoken to harshly today, can I bear it in silence and turn my eyes to my own faults?
 
-- [s1] 1 Pet 2:21-23 (kjv): Who, when he was reviled, reviled not again; when he suffered, he threatened not; but committed himself to him that judgeth righteously
-- [s2] Mt 7:3 (kjv): why beholdest thou the mote that is in thy brother’s eye, but considerest not the beam that is in thine own eye
+- [s1] 1 Pet 2:21-23 (rsv): When he was reviled, he did not revile in return; when he suffered, he did not threaten; but he trusted to him who judges justly
+- [s2] Mt 7:3 (rsv): Why do you see the speck that is in your brother’s eye, but do not notice the log that is in your own eye
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## love-01 · Praying for Those Who Wrong Us
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Symeon Practical Texts 20, Silouan (the Holy Spirit teaches love of enemies; no wish for their torment; his 'hell' kept as eternal torment, no universalist reading) and Isaiah Disc. 3 agree. Fixed in place: 'not from our own effort but from the Holy Spirit' became 'not from our own resources but from the Holy Spirit', so the sentence does not set Silouan against Symeon's struggle (synergy). Mt 5:44 and Eph 4:26 checked.
+Reviewer's notes: Accepted with one fix in our words. Symeon Practical Texts 20, Silouan (the Holy Spirit teaches love of enemies; no wish for their torment; his 'hell' kept as eternal torment, no universalist reading) and Isaiah Disc. 3 agree. Fixed in place: 'not from our own effort but from the Holy Spirit' became 'not from our own resources but from the Holy Spirit', so the sentence does not set Silouan against Symeon's struggle (synergy). Mt 5:44 and Eph 4:26 checked. fix round 1 re-check (2026-11-28): Mt 5:44 and Eph 4:26 RSV checked; fit. Still accepted.
 
 **Context.** St Symeon the New Theologian (949-1022), abbot of the monastery of St Mamas in Constantinople, wrote the One Hundred and Fifty-Three Practical and Theological Texts found in the Philokalia. St Silouan the Athonite (1866-1938), a Russian monk of the monastery of St Panteleimon on Mount Athos, wrote often of love for enemies; his notes were gathered by his disciple Archimandrite Sophrony. Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, gives plain rules of conduct for beginners living with brothers in the third of his Ascetic Discourses.
 
@@ -886,17 +927,18 @@ All three Fathers are expounding the Lord's own command: [[s1]]. Love here is no
 
 **For today.** Who has hurt me recently, and will I pray for that person by name today before I sleep?
 
-- [s1] Mt 5:44 (kjv): Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you
-- [s2] Eph 4:26 (kjv): Be ye angry, and sin not: let not the sun go down upon your wrath
+- [s1] Mt 5:44 (rsv): Love your enemies and pray for those who persecute you
+- [s2] Eph 4:26 (rsv): Be angry but do not sin; do not let the sun go down on your anger
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## love-02 · Hating the Sickness, Not the Sick
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Isaac Hom. 51 (hate the sin, not the sinner; Christ interceded), Silouan's words as recorded by St Sophrony (credited as Sophrony quoting the staretz; the context note says so and matches Sophrony's frame: love for enemies as the criterion of true communion with God) and Syncletica 13 agree. Lk 19:41 is the very instance Isaac cites next ('He wept over Jerusalem'); Lk 23:34 apt. Syncletica's date and place given conventionally.
+Reviewer's notes: Accepted. Isaac Hom. 51 (hate the sin, not the sinner; Christ interceded), Silouan's words as recorded by St Sophrony (credited as Sophrony quoting the staretz; the context note says so and matches Sophrony's frame: love for enemies as the criterion of true communion with God) and Syncletica 13 agree. Lk 19:41 is the very instance Isaac cites next ('He wept over Jerusalem'); Lk 23:34 apt. Syncletica's date and place given conventionally. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the fifty-first of his Ascetical Homilies on discernment and love for sinners. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, is quoted by his disciple St Sophrony, who records the staretz naming love for enemies as the sure sign of true communion with God. Amma Syncletica, a fourth-century ascetic of Alexandria and one of the desert mothers, speaks in the Sayings of the Desert Fathers about anger: it must not outlast the day, and it must never turn against the person who has grieved us.
 
@@ -906,17 +948,18 @@ St Isaac's words point to the Gospel itself, where the Lord, approaching the cit
 
 **For today.** Whose faults am I tempted to hate today, and can I turn that feeling into a prayer for him?
 
-- [s1] Lk 19:41 (kjv): And when he was come near, he beheld the city, and wept over it
-- [s2] Lk 23:34 (kjv): Father, forgive them; for they know not what they do
+- [s1] Lk 19:41 (rsv): And when he drew near and saw the city he wept over it
+- [s2] Lk 23:34 (rsv): Father, forgive them; for they know not what they do
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## love-03 · Overcoming Evil with Good
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Isaiah Disc. 7 (three virtues and their fruits), Zosimas Refl. 11 and Palamas Decalogue 7 (the chain from anger to murder) agree. Fixed in place: paragraph 2 said Isaiah calls calm endurance 'the mother of meekness', which is not his phrase; now 'the calm endurance which, Abba Isaiah says, brings meekness'. Rom 12:21 and Ps 119:7 (120:7 KJV) checked. Zosimas (6th c., near Caesarea) and Palamas dates correct.
+Reviewer's notes: Accepted with one fix in our words. Isaiah Disc. 7 (three virtues and their fruits), Zosimas Refl. 11 and Palamas Decalogue 7 (the chain from anger to murder) agree. Fixed in place: paragraph 2 said Isaiah calls calm endurance 'the mother of meekness', which is not his phrase; now 'the calm endurance which, Abba Isaiah says, brings meekness'. Rom 12:21 and Ps 119:7 (120:7 KJV) checked. Zosimas (6th c., near Caesarea) and Palamas dates correct. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rom 12:21 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, lists in the seventh of his Ascetic Discourses the virtues that enlighten the intellect and those born from them. Abba Zosimas, a sixth-century abbot in Palestine near Caesarea, speaks in the Reflections his disciples recorded, translated in John Chryssavgis's In the Heart of the Desert. St Gregory Palamas (1296-1359), the Athonite monk who became Archbishop of Thessalonica, sets out the commandments as fulfilled in Christ in A New Testament Decalogue, found in the Philokalia; here he expounds the commandment not to kill.
 
@@ -926,17 +969,18 @@ The Apostle sums up this teaching in a single line: [[s1]]. Evil returned for ev
 
 **For today.** When someone provokes me today, what good can I do in return instead of answering in kind?
 
-- [s1] Rom 12:21 (kjv): Be not overcome of evil, but overcome evil with good
+- [s1] Rom 12:21 (rsv): Do not be overcome by evil, but overcome evil with good
 - [s2] Ps 119:7 (brenton): I was peaceable among them that hated peace
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## love-04 · Forgive, and Then Pray
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Isaiah Disc. 18, Abba Isaac, rightly named as Cassian's speaker (Conf. 9.22 on the Lord's Prayer), and Maximos Love 1.53 agree on forgiveness before prayer. The meditation's line that our forgiveness is 'not a price paid for God's mercy but the sign that we have truly received it' keeps out a juridical reading. Mt 18:33 and Mt 5:24 checked (Mt 5:24 is Maximos' own citation).
+Reviewer's notes: Accepted. Isaiah Disc. 18, Abba Isaac, rightly named as Cassian's speaker (Conf. 9.22 on the Lord's Prayer), and Maximos Love 1.53 agree on forgiveness before prayer. The meditation's line that our forgiveness is 'not a price paid for God's mercy but the sign that we have truly received it' keeps out a juridical reading. Mt 18:33 and Mt 5:24 checked (Mt 5:24 is Maximos' own citation). fix round 1 re-check (2026-11-28): Mt 18:33 and Mt 5:24 RSV checked; fit. Still accepted.
 
 **Context.** Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, writes on forgiveness in the eighteenth of his Ascetic Discourses. Abba Isaac, a priest and elder of Scetis, speaks on prayer in the ninth of St John Cassian's Conferences, where he expounds the Lord's Prayer clause by clause; Cassian recorded these talks in Latin in Gaul in the fifth century. St Maximos the Confessor (580-662), the theologian who suffered for confessing Christ's two wills, wrote the Four Hundred Texts on Love found in the Philokalia.
 
@@ -946,17 +990,18 @@ The Lord gave this teaching a face in the parable of the servant forgiven a vast
 
 **For today.** Is there anyone I have not forgiven from the heart, and can I make peace with him before tonight's prayer?
 
-- [s1] Mt 18:33 (kjv): Shouldest not thou also have had compassion on thy fellowservant, even as I had pity on thee
-- [s2] Mt 5:24 (kjv): first be reconciled to thy brother, and then come and offer thy gift
+- [s1] Mt 18:33 (rsv): Should not you have had mercy on your fellow servant, as I had mercy on you?
+- [s2] Mt 5:24 (rsv): first be reconciled to your brother, and then come and offer your gift
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## love-05 · No Grievance Past Nightfall
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one small fix in our words. Thalassios Love 1.16, Silouan's words as recorded by St Sophrony (credited as Sophrony quoting the staretz; context note says so, and Sophrony's frame, the measure of grace shown in one's attitude to one's neighbour, matches) and Agathon 4 agree. Fixed in place: 'concrete and measurable' became 'concrete' (a modern self-help word). Lev 19:18 and 1 John 2:9-10 checked. Thalassios correctly placed (7th c., Libya, friend of Maximos).
+Reviewer's notes: Accepted with one small fix in our words. Thalassios Love 1.16, Silouan's words as recorded by St Sophrony (credited as Sophrony quoting the staretz; context note says so, and Sophrony's frame, the measure of grace shown in one's attitude to one's neighbour, matches) and Agathon 4 agree. Fixed in place: 'concrete and measurable' became 'concrete' (a modern self-help word). Lev 19:18 and 1 John 2:9-10 checked. Thalassios correctly placed (7th c., Libya, friend of Maximos). | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Thalassios the Libyan, a seventh-century abbot of a monastery in the Libyan desert and a friend and correspondent of St Maximos the Confessor, wrote short texts On Love, Self-control and Life in accordance with the Intellect, gathered in the Philokalia. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, is quoted here by his disciple St Sophrony, in the chapter setting out the staretz's teaching on how the measure of grace in a person shows in his attitude to his neighbour. Abba Agathon, a monk of Scetis in the late fourth and early fifth centuries, was remembered among the desert fathers for his discernment and his guarded tongue.
 
@@ -967,16 +1012,17 @@ The Law given through Moses already joined these things together: [[s1]]. Love o
 **For today.** Before I sleep tonight, is there a grievance I am holding, or one held against me, that I can mend?
 
 - [s1] Lev 19:18 (brenton): And thy hand shall not avenge thee; and thou shalt not be angry with the children of thy people; and thou shalt love thy neighbour as thyself
-- [s2] 1 John 2:9-10 (kjv): He that saith he is in the light, and hateth his brother, is in darkness even until now
+- [s2] 1 John 2:9-10 (rsv): He who says he is in the light and hates his brother is in the darkness still
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## love-06 · Our Life Is with Our Neighbour
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Antony 9, Climacus 26.69 (love greater than prayer, in a concrete choice; the meditation says expressly this is not contempt for prayer) and Macarian Homily 3 (credited to the tradition, as is proper) agree. 1 Cor 8:12 apt; 1 Cor 12:26 is the image Homily 3 itself develops.
+Reviewer's notes: Accepted. Antony 9, Climacus 26.69 (love greater than prayer, in a concrete choice; the meditation says expressly this is not contempt for prayer) and Macarian Homily 3 (credited to the tradition, as is proper) agree. 1 Cor 8:12 apt; 1 Cor 12:26 is the image Homily 3 itself develops. fix round 1 re-check (2026-11-28, theological-reviewer-A): 1 Cor 8:12 and 12:26 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Antony the Great (died 356), the father of Egyptian monasticism, speaks in the alphabetical collection of the Sayings of the Desert Fathers. St John Climacus, the seventh-century abbot of Sinai, discusses in Step 26 of The Ladder of Divine Ascent, on discernment, how to choose between two duties. The Fifty Spiritual Homilies, which tradition attributes to St Macarius the Egyptian and which come from fourth- or fifth-century monastic circles, describe in Homily 3 how brothers living together should rejoice in one another's labours, whether prayer, reading or work.
 
@@ -986,138 +1032,145 @@ St Antony's words closely echo the Apostle Paul, who warns those careless of a w
 
 **For today.** When someone interrupts my plans today, can I receive the person as a gift from God rather than a hindrance?
 
-- [s1] 1 Cor 8:12 (kjv): But when ye sin so against the brethren, and wound their weak conscience, ye sin against Christ
-- [s2] 1 Cor 12:26 (kjv): And whether one member suffer, all the members suffer with it; or one member be honoured, all the members rejoice with it
+- [s1] 1 Cor 8:12 (rsv): Thus, sinning against your brethren and wounding their conscience when it is weak, you sin against Christ
+- [s2] 1 Cor 12:26 (rsv): If one member suffers, all suffer together; if one member is honored, all rejoice together
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## love-07 · Christ in the Least of Our Neighbours
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Symeon Practical Texts 114 (Christ in each of the poor), Nikitas, On the Inner Nature 41 (humility, compunction and pure prayer kindle love) and Epiphanius 16 agree. Mt 25:35-40 is Symeon's own context (texts 111-113); Mt 10:42 apt for Epiphanius' cup of cold water. The Nativity Fast reference matches the day's season. Epiphanius (d. 403), Nikitas (11th c., Studios, disciple of Symeon) correct.
+Reviewer's notes: Accepted. Symeon Practical Texts 114 (Christ in each of the poor), Nikitas, On the Inner Nature 41 (humility, compunction and pure prayer kindle love) and Epiphanius 16 agree. Mt 25:35-40 is Symeon's own context (texts 111-113); Mt 10:42 apt for Epiphanius' cup of cold water. The Nativity Fast reference matches the day's season. Epiphanius (d. 403), Nikitas (11th c., Studios, disciple of Symeon) correct. fix round 1 re-check (2026-11-28): Mt 25:40 and Mt 10:42 RSV checked ('because he is a disciple' still supports 'given in His name'). Seasonal sentence now 'Each year the Church prepares... on any day we can look for Him', true on any date. Still accepted.
 
 **Context.** St Symeon the New Theologian (949-1022), abbot of St Mamas in Constantinople, wrote the One Hundred and Fifty-Three Practical and Theological Texts found in the Philokalia; this text follows his reflections on the Lord's words about the least of His brethren. Nikitas Stithatos, his eleventh-century disciple and biographer, a monk of the Studios monastery, wrote the texts On the Inner Nature of Things. St Epiphanius (died 403), a monk in Palestine who became bishop of Salamis in Cyprus, speaks in the Sayings of the Desert Fathers.
 
 St Symeon sees Christ hidden in every poor person. The Lord takes on the appearance of each of them and makes Himself like all of them, so that no believer may be arrogant towards another. Instead we are to look on our neighbour as on our God, count ourselves least of all, and spend everything in his service, as Christ poured out His blood for our salvation. Nikitas Stithatos shows where such love is born. Nothing so kindles longing for God and love for our fellow human beings as humility, compunction and pure prayer: humility breaks the spirit and brings tears, and compunction illumines the eye of the heart. Love of neighbour, then, is not first a matter of effort but of a softened heart. St Epiphanius brings it within anyone's reach. God sells righteousness cheaply to those who wish to buy it: a little bread, a cloak of no value, a cup of cold water, a mite.
 
-Both St Symeon and St Epiphanius echo the Lord's own words. At the judgement the King will say to those who cared for the hungry, the stranger and the prisoner: [[s1]]. And of the smallest gift He promises: [[s2]]. Nothing given in His name is too small to reach Him. The cup of cold water in St Epiphanius's saying is the very cup Christ names, and the bread and the cloak are the food and clothing the King asks of us. In this season of preparation for His coming in the flesh, we look for Him in the face of the poor and give what lies near at hand.
+Both St Symeon and St Epiphanius echo the Lord's own words. At the judgement the King will say to those who cared for the hungry, the stranger and the prisoner: [[s1]]. And of the smallest gift He promises: [[s2]]. Nothing given in His name is too small to reach Him. The cup of cold water in St Epiphanius's saying is the very cup Christ names, and the bread and the cloak are the food and clothing the King asks of us. Each year the Church prepares for His coming in the flesh; on any day we can look for Him in the face of the poor and give what lies near at hand.
 
 **For today.** Whom will I meet today in whom I can serve Christ with some small, concrete gift?
 
-- [s1] Mt 25:35-40 (kjv): Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me
-- [s2] Mt 10:42 (kjv): whosoever shall give to drink unto one of these little ones a cup of cold water only in the name of a disciple, verily I say unto you, he shall in no wise lose his reward
+- [s1] Mt 25:35-40 (rsv): as you did it to one of the least of these my brethren, you did it to me
+- [s2] Mt 10:42 (rsv): whoever gives to one of these little ones even a cup of cold water because he is a disciple, truly, I say to you, he shall not lose his reward
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## love-08 · Peace with God and with All
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Peter of Damaskos Disc. XXI (peace with God and with all, even when suffering at their hands), Silouan 'On Peace' (no peace without love for enemies) and Or 15 agree. 'Wholly deiform' is rendered 'wholly conformed to Him', acceptable. Ps 33:14 (34:14 KJV) and Rom 12:18 checked.
+Reviewer's notes: Accepted. Peter of Damaskos Disc. XXI (peace with God and with all, even when suffering at their hands), Silouan 'On Peace' (no peace without love for enemies) and Or 15 agree. 'Wholly deiform' is rendered 'wholly conformed to Him', acceptable. Ps 33:14 (34:14 KJV) and Rom 12:18 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Advent sentence made season-neutral ('Each year the Church awaits the coming of the Prince of Peace, and on any day...'); Rom 12:18 RSV fits. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Peter of Damaskos, a Byzantine monk probably of the twelfth century, devotes one of the Twenty-Four Discourses in the Philokalia to peace, which he treats as a fruit of the Lord's gift to His disciples. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, wrote the pages on peace from which this passage comes; they were gathered by his disciple Archimandrite Sophrony. Abba Or, a fourth-century Egyptian monk praised for his humility and simplicity, gives a counsel recorded near the end of the alphabetical Sayings of the Desert Fathers.
 
 St Peter of Damaskos joins peace with God and peace with others so closely that one cannot be had without the other. The soul is at peace with God when it is at peace with itself and has become wholly conformed to Him, and when it is at peace with all people, even if it suffers terrible things at their hands. St Silouan, from long experience, explains why this is so. Peace in the soul is impossible unless we beg the Lord with all our hearts for love towards all. The Lord knew that without love for our enemies we would have no peace, and so He gave the commandment to love them; without it we are only now and then at ease, but with it peace dwells in us day and night. Abba Or shows the humble act by which broken peace is restored. If we have spoken evil of a brother and are pierced with remorse, we go and kneel before him, admit it, and promise not to spread the slander further, for detraction is death to the soul.
 
-The psalmist describes the same way: [[s1]]. Peace is not waited for but pursued, and Abba Or's kneeling brother is pursuing it with his whole body. The Apostle adds a word of realism: [[s2]]. We cannot command the hearts of others, but we can leave nothing undone on our side, as St Peter teaches when he speaks of peace kept even with those who wrong us. In this season when the Church awaits the coming of the Prince of Peace, we can ask for the love that makes peace possible and take one step to restore it.
+The psalmist describes the same way: [[s1]]. Peace is not waited for but pursued, and Abba Or's kneeling brother is pursuing it with his whole body. The Apostle adds a word of realism: [[s2]]. We cannot command the hearts of others, but we can leave nothing undone on our side, as St Peter teaches when he speaks of peace kept even with those who wrong us. Each year the Church awaits the coming of the Prince of Peace, and on any day we can ask for the love that makes peace possible and take one step to restore it.
 
 **For today.** Have I spoken against anyone recently, and how can I go to that person and restore peace today?
 
 - [s1] Ps 33:14 (brenton): Turn away from evil, and do good; seek peace, and pursue it
-- [s2] Rom 12:18 (kjv): If it be possible, as much as lieth in you, live peaceably with all men
+- [s2] Rom 12:18 (rsv): If possible, so far as it depends upon you, live peaceably with all
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## love-09 · Compassion for Those Who Fall
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Macarian Homily 15.8 (purity of heart as compassion for sinners and the sick), Isaac Hom. 64 (the merciful man physician of his own soul) and Symeon Practical Texts 61 agree. Mt 5:7 is the Beatitude Isaac cites immediately after the excerpt; Gal 6:1 apt for Symeon. No distortion.
+Reviewer's notes: Accepted. Macarian Homily 15.8 (purity of heart as compassion for sinners and the sick), Isaac Hom. 64 (the merciful man physician of his own soul) and Symeon Practical Texts 61 agree. Mt 5:7 is the Beatitude Isaac cites immediately after the excerpt; Gal 6:1 apt for Symeon. No distortion. fix round 1 re-check (2026-11-28, theological-reviewer-A): Mt 5:7 RSV; s2 changed from Gal 6:1 to 1 Cor 10:12 RSV (take heed lest he fall), which fits Symeon's for you too may be tempted. Fixed in place: St Symeon's counsel is almost the Apostle's own overstated the match once Gal 6:1 was removed; now St Symeon's counsel echoes the Apostle's warning. Accept.
 
 **Context.** The Fifty Spiritual Homilies, which tradition attributes to St Macarius the Egyptian and which come from fourth- or fifth-century monastic circles, urge in Homily 15 that Christians judge no one, not even open sinners. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes on mercy in the sixty-fourth of his Ascetical Homilies. St Symeon the New Theologian (949-1022), abbot of St Mamas in Constantinople, teaches in his Practical and Theological Texts in the Philokalia that the faithful should see Christ dwelling in each of their brethren.
 
 St Macarius teaches us to look at others with an undivided eye. If you see a man with one eye, the maimed, the lame or the palsied, do not be divided in your heart, but look on each as though he were whole. This, he says, is purity of heart: to see sinners or sick people and to have compassion on them and be tender towards them. St Isaac shows that such mercy also heals the one who shows it. The merciful man is the physician of his own soul, for with a violent wind he drives the darkness of the passions out of himself; mercy is not only a gift to others but a cleansing of our own heart. St Symeon applies this to the moment we see someone fall. Hate not the person but the passions that war against him, and if he is mastered by them, have greater compassion still, for we are subject to the same weakness and may be tempted too.
 
-St Isaac draws his teaching from the Beatitude he cites in the same homily: [[s1]]. The mercy we show returns to us, here as well as in the age to come. St Symeon's counsel is almost the Apostle's own: [[s2]]. The one who remembers his own frailty cannot look down on a fallen brother; he can only grieve with him and help him up. Purity of heart, in the Fathers' sense, is not a cold distance from sinners but a gaze cleansed of contempt, able to see the image of God beneath every wound.
+St Isaac draws his teaching from the Beatitude he cites in the same homily: [[s1]]. The mercy we show returns to us, here as well as in the age to come. St Symeon's counsel echoes the Apostle's warning: [[s2]]. The one who remembers his own frailty cannot look down on a fallen brother; he can only grieve with him and help him up. Purity of heart, in the Fathers' sense, is not a cold distance from sinners but a gaze cleansed of contempt, able to see the image of God beneath every wound.
 
 **For today.** When I see someone fall today, can I hate the sin, pity the person and remember my own weakness?
 
-- [s1] Mt 5:7 (kjv): Blessed are the merciful: for they shall obtain mercy
-- [s2] Gal 6:1 (kjv): restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted
+- [s1] Mt 5:7 (rsv): Blessed are the merciful, for they shall obtain mercy
+- [s2] 1 Cor 10:12 (rsv): let any one who thinks that he stands take heed lest he fall
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 
 ## love-10 · Love Kindled by Love
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Abba Chaeremon, rightly named as Cassian's speaker (Conf. 11.7, from fear and hope to love), Theophan Letter 50 ('love ignites love') and Macarian Homily 11.15 agree. No semi-Pelagian reading: the saying and meditation ground our love wholly in God's prior love ('Our love is always an answer, never the first word'; 1 John 4:19, which Chaeremon himself cites). Mt 7:7 apt for 'knocking'. Paschal reference fits the season.
+Reviewer's notes: Accepted. Abba Chaeremon, rightly named as Cassian's speaker (Conf. 11.7, from fear and hope to love), Theophan Letter 50 ('love ignites love') and Macarian Homily 11.15 agree. No semi-Pelagian reading: the saying and meditation ground our love wholly in God's prior love ('Our love is always an answer, never the first word'; 1 John 4:19, which Chaeremon himself cites). Mt 7:7 apt for 'knocking'. Paschal reference fits the season. fix round 1 re-check (2026-11-28): 1 Jn 4:19 and Mt 7:7 RSV checked. 'At Pascha, and again every Sunday' is true on any date. Still accepted.
 
 **Context.** Abba Chaeremon, an aged elder of the Egyptian desert, speaks on perfection in the eleventh of St John Cassian's Conferences, describing the passage from fear of punishment and hope of reward to love; Cassian recorded these talks in Latin in Gaul in the fifth century. St Theophan the Recluse (1815-1894), a Russian bishop who lived his last decades in seclusion, writes in his letters on the spiritual life about keeping God in remembrance. The Fifty Spiritual Homilies, traditionally attributed to St Macarius the Egyptian, close Homily 11 with encouragement to keep knocking at God's door.
 
 Abba Chaeremon describes the summit of the spiritual life. We begin by avoiding sin from fear of punishment or hope of reward, but perfection is reached only when, as God first loved us for nothing but our salvation, we love Him for nothing but His own love. St Theophan shows how such love is born in us. Love ignites love. Once we have felt the Lord's love for us we cannot remain indifferent, and the heart is drawn to Him in gratitude; if we keep it under the conviction of that love, its warmth soon grows into a flame. In the same letter he urges his reader to recall the many hidden mercies of God in her own life, for these warm the heart most of all. The homily of St Macarius assures us that this love is not distant. The Lord is nearer than the body is to the soul, ready to open the locked doors of the heart, if only we continue seeking Him to the end.
 
-Abba Chaeremon leans on St John's words, which stand at the root of all three sayings: [[s1]]. Our love is always an answer, never the first word. And the Lord who is so near gives His own promise to those who persevere in seeking: [[s2]]. In this Paschal season the Church sings of a love that went down to death and rose again for us, and that love is the conviction St Theophan asks us to keep before the heart. To remember it often, and to keep knocking, is the whole of our part.
+Abba Chaeremon leans on St John's words, which stand at the root of all three sayings: [[s1]]. Our love is always an answer, never the first word. And the Lord who is so near gives His own promise to those who persevere in seeking: [[s2]]. At Pascha, and again every Sunday, the Church sings of a love that went down to death and rose again for us, and that love is the conviction St Theophan asks us to keep before the heart. To remember it often, and to keep knocking, is the whole of our part.
 
 **For today.** What mercy of God in my own life can I recall today and thank Him for with all my heart?
 
-- [s1] 1 John 4:19 (kjv): We love him, because he first loved us
-- [s2] Mt 7:7 (kjv): Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you
+- [s1] 1 John 4:19 (rsv): We love, because he first loved us
+- [s2] Mt 7:7 (rsv): Ask, and it will be given you; seek, and you will find; knock, and it will be opened to you
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## love-11 · Love That Casts Out Fear
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept. Read Ward, Antony 26-38, Zosimas, Reflections I-II, Macarius Hom. 46.1-4, 1 John 4:18 and Isa 49:15 in full. Antony's 'I no longer fear God, but I love Him' is read in harmony with the fear of God: the commentary cites his very next saying (Antony 33, 'Always have the fear of God before your eyes') and limits the fear that love casts out to the dread of a slave, as 1 John 4:18 ('fear hath torment') and the Fathers do. Ward prints '(John 4.18)'; the commentary correctly cites 1 John. Macarius' babe and mother is synergy, not Pelagian: God comes 'of His own accord' (46.3). Fixed in place (our words): 'gives way to the trust of a son' -> 'the trust and reverence of a son', so that the pure, filial fear that remains in love (Ps 18:10 LXX) is not read as abolished.
+Reviewer's notes: Accept. Read Ward, Antony 26-38, Zosimas, Reflections I-II, Macarius Hom. 46.1-4, 1 John 4:18 and Isa 49:15 in full. Antony's 'I no longer fear God, but I love Him' is read in harmony with the fear of God: the commentary cites his very next saying (Antony 33, 'Always have the fear of God before your eyes') and limits the fear that love casts out to the dread of a slave, as 1 John 4:18 ('fear hath torment') and the Fathers do. Ward prints '(John 4.18)'; the commentary correctly cites 1 John. Macarius' babe and mother is synergy, not Pelagian: God comes 'of His own accord' (46.3). Fixed in place (our words): 'gives way to the trust of a son' -> 'the trust and reverence of a son', so that the pure, filial fear that remains in love (Ps 18:10 LXX) is not read as abolished. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Paschal wording replaced by 'the trust that the Resurrection gives and every Sunday renews', true on any date. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Antony the Great (c. 251-356), father of Egyptian monasticism, speaks in a short saying preserved in the Sayings of the Desert Fathers. Abba Zosimas, abbot of a monastery near Caesarea in Palestine around the turn of the sixth century, taught in conversations his disciples recorded as his Reflections, translated in John Chryssavgis's In the Heart of the Desert. The Fifty Spiritual Homilies attributed to St Macarius of Egypt answer, in the forty-sixth homily, those who claim that fallen man can do nothing good at all, by describing the soul that seeks the Lord.
 
 St Antony testifies that he no longer fears God but loves Him, because love casts out fear. The same Antony urges the brethren elsewhere to keep the fear of God before their eyes; the fear that love casts out is the dread of a slave, which gives way to the trust and reverence of a son. Abba Zosimas shows how such love is reached. People's desires differ in strength: a fervent desire can bring a person to God in a moment, while a lukewarm one will not arrive there in fifty years. St Macarius shows that even the weakest longing is not in vain. A babe cannot walk to its mother, yet it rolls and cries, seeking her; and the mother, overcome by love, comes to it herself, takes it up and nurses it. So God does with the soul that comes to Him and longs for Him.
 
-St Antony draws his words from the Apostle John: [[s1]]. Through the prophet God speaks of a love stronger even than a mother's, the love St Macarius sees running to the crying child: [[s2]]. In this Paschal season of joy, the Fathers do not ask us first to be strong, but to desire God with our whole heart and to cry out to Him. The soul that longs for Him, however helpless, is not left alone; He comes to it Himself.
+St Antony draws his words from the Apostle John: [[s1]]. Through the prophet God speaks of a love stronger even than a mother's, the love St Macarius sees running to the crying child: [[s2]]. The Fathers do not ask us first to be strong, but to desire God with our whole heart and to cry out to Him, with the trust that the Resurrection gives and every Sunday renews. The soul that longs for Him, however helpless, is not left alone; He comes to it Himself.
 
 **For today.** Where has my desire for God grown lukewarm, and how can I cry out to Him today like a child?
 
-- [s1] 1 John 4:18 (kjv): There is no fear in love; but perfect love casteth out fear
+- [s1] 1 John 4:18 (rsv): There is no fear in love, but perfect love casts out fear
 - [s2] Isa 49:15 (brenton): Will a woman forget her child, so as not to have compassion upon the offspring of her womb? but if a woman should even forget these, yet I will not forget thee, saith the Lord
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['cassian-conf-11-06', 'zosimas-refl-02', 'macarius-hom-46-03'], 'previous_selection_reason': 'Set reviewer: reject. The core (Cassian 11.6) does not state the love of God; as cut it is a neutral list of motives. Repairable: see half1_proposals.json.'}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': ["paragraphs[0]: 'the fear that love casts out is the dread of a slave, which gives way to the trust of a son.' -> 'the fear that love casts out is the dread of a slave, which gives way to the trust and reverence of a son.'"]}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## love-12 · Love, the Progress of Eternity
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Climacus 30.35 ('love is the progress of eternity'), Maximos Love 1.10 (the intellect rapt out of itself) and Silouan on knowing God by humility and love, not learning, agree. Mt 11:25 and 1 Cor 13:8 checked; the gloss that love keeps growing in the age to come is patristic (endless progress) and not attributed to Scripture's words. Paschal reference fits the season.
+Reviewer's notes: Accepted. Climacus 30.35 ('love is the progress of eternity'), Maximos Love 1.10 (the intellect rapt out of itself) and Silouan on knowing God by humility and love, not learning, agree. Mt 11:25 and 1 Cor 13:8 checked; the gloss that love keeps growing in the age to come is patristic (endless progress) and not attributed to Scripture's words. Paschal reference fits the season. fix round 1 re-check (2026-11-28, theological-reviewer-A): Mt 11:25 and 1 Cor 13:8 RSV (love never ends; prophecies will pass away). Season-neutral rewording: The Church sings at Pascha that now all things are filled with light is accurate (Paschal canon, ode 3) and true on any date. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St John Climacus, the seventh-century abbot of Sinai, ends The Ladder of Divine Ascent with Step 30, on faith, hope and love, the highest rung of the ladder. St Maximos the Confessor (580-662), monk and theologian, opens his Four Hundred Texts on Love, found in the Philokalia, with texts on the intellect's love for God. St Silouan the Athonite (1866-1938), a simple Russian peasant who became a monk of Mount Athos, writes on the knowledge of God, insisting that poor monks and shepherds may know the Lord through the Holy Spirit as truly as the learned.
 
 At the top of his Ladder, St John Climacus can only praise. Love bestows prophecy and yields miracles; it is an abyss of illumination and a fountain of fire that inflames the thirsty soul the more it springs up; it is the state of the angels and the progress of eternity, for in love there is no end to going forward. St Maximos describes what this love does to the intellect at its height. When it goes out of itself in the intensity of its love for God and is illumined by His infinite light, it becomes insensible to everything He has made, just as the eye no longer sees the stars once the sun has risen. Such heights might seem to belong to a few. St Silouan answers that they do not. We need neither wealth nor learning to know the Lord, only obedience, sobriety, a humble spirit and love for our fellow men; the Lord loves such a soul, reveals Himself to her of His own accord and teaches her love and humility.
 
-St Silouan's confidence echoes the Lord's own thanksgiving: [[s1]]. The knowledge of God is not a reward for cleverness but a gift to the humble. And St John's praise of love as the progress of eternity agrees with the Apostle: [[s2]]. Prophecy and knowledge pass away; love remains and keeps growing in the age to come. In this Paschal season, when the risen Lord fills all things with light, we are reminded that the way to this love begins in small obedience and humble care for those around us.
+St Silouan's confidence echoes the Lord's own thanksgiving: [[s1]]. The knowledge of God is not a reward for cleverness but a gift to the humble. And St John's praise of love as the progress of eternity agrees with the Apostle: [[s2]]. Prophecy and knowledge pass away; love remains and keeps growing in the age to come. The Church sings at Pascha that now all things are filled with light, and on any day the way to this love begins in small obedience and humble care for those around us.
 
 **For today.** What simple act of obedience, humility or love for another can open my heart to the Lord today?
 
-- [s1] Mt 11:25 (kjv): I thank thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes
-- [s2] 1 Cor 13:8 (kjv): Charity never faileth: but whether there be prophecies, they shall fail
+- [s1] Mt 11:25 (rsv): I thank thee, Father, Lord of heaven and earth, that thou hast hidden these things from the wise and understanding and revealed them to babes
+- [s2] 1 Cor 13:8 (rsv): Love never ends; as for prophecies, they will pass away
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## love-14 · Finding the Lord in His Commandments
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with fixes in our words (Isaac on Gehenna). Mark Spiritual Law 191, Isaac Hom. 28 and Silouan agree on love of God shown in keeping His commandments. Isaac checked in full context (p. 141: those in Gehenna are scourged by the scourge of love; they are not deprived of the love of God; love works in two ways). Fixed in place so that Isaac speaks only in his own terms and no universalist inference can be drawn: paragraph 1 had 'how decisive our response to this love is', 'a wronged friend', 'bitter regret before the love that was refused' and 'God's love is the same; we differ in how we stand before it' (none in Isaac's saying); now it says only that the power of love works in two ways, tormenting sinners as one friend suffers from another and becoming joy to those who observed its duties, that this torment of Gehenna is bitter regret, and that love inebriates the sons of Heaven. The Isaac meaning and coherence.no_distortion (which said 'not a separate wrath') were reworded to the same effect. Day now 500 words (lint passes); leak guard clean. John 14:21 and John 15:13 (Last Supper discourse) checked.
+Reviewer's notes: Accepted with fixes in our words (Isaac on Gehenna). Mark Spiritual Law 191, Isaac Hom. 28 and Silouan agree on love of God shown in keeping His commandments. Isaac checked in full context (p. 141: those in Gehenna are scourged by the scourge of love; they are not deprived of the love of God; love works in two ways). Fixed in place so that Isaac speaks only in his own terms and no universalist inference can be drawn: paragraph 1 had 'how decisive our response to this love is', 'a wronged friend', 'bitter regret before the love that was refused' and 'God's love is the same; we differ in how we stand before it' (none in Isaac's saying); now it says only that the power of love works in two ways, tormenting sinners as one friend suffers from another and becoming joy to those who observed its duties, that this torment of Gehenna is bitter regret, and that love inebriates the sons of Heaven. The Isaac meaning and coherence.no_distortion (which said 'not a separate wrath') were reworded to the same effect. Day now 500 words (lint passes); leak guard clean. John 14:21 and John 15:13 (Last Supper discourse) checked. fix round 1 re-check (2026-11-28): Jn 14:21 and Jn 15:13 RSV checked; fit. Still accepted.
 
 **Context.** St Mark the Monk, a fifth-century ascetic writer, gathered short sayings in On the Spiritual Law; this one stands among texts on keeping the commandments and finding peace. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the twenty-eighth of his Ascetical Homilies on the love of God in the age to come, which is joy to some and torment to others. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, offers this among his short thoughts and observations on the ascetic life.
 
@@ -1127,17 +1180,18 @@ The Lord Himself joined the commandments and His presence in a single promise: [
 
 **For today.** Which one commandment of Christ will I keep carefully today, seeking Him within it?
 
-- [s1] John 14:21 (kjv): He that hath my commandments, and keepeth them, he it is that loveth me: and he that loveth me shall be loved of my Father, and I will love him, and will manifest myself to him
-- [s2] John 15:13 (kjv): Greater love hath no man than this, that a man lay down his life for his friends
+- [s1] John 14:21 (rsv): He who has my commandments and keeps them, he it is who loves me; and he who loves me will be loved by my Father, and I will love him and manifest myself to him
+- [s2] John 15:13 (rsv): Greater love has no man than this, that a man lay down his life for his friends
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## love-15 · Nothing Before Love
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one small fix in our words. Abba Joseph (of Thmuis), rightly named as Cassian's speaker (Conf. 16.7), Fr Matthew and Climacus 10.7 agree. Fr Matthew is checked in context (Orthodox Prayer Life pp. 138-139): he speaks of man's love for God, whole-hearted love of the heart, not emotional love; the meditation says so expressly ('speaking of our love for God') and the Song of Songs link (Song 8:7) is read of that love. The bridge to bearing injury from a brother is in our own words and not attributed to him. Fixed in place: 'choose love over being right' (self-help idiom) became 'choose love over anger, as he teaches' (Joseph). Mt 7:1 is quoted by Climacus right after the excerpt.
+Reviewer's notes: Accepted with one small fix in our words. Abba Joseph (of Thmuis), rightly named as Cassian's speaker (Conf. 16.7), Fr Matthew and Climacus 10.7 agree. Fr Matthew is checked in context (Orthodox Prayer Life pp. 138-139): he speaks of man's love for God, whole-hearted love of the heart, not emotional love; the meditation says so expressly ('speaking of our love for God') and the Song of Songs link (Song 8:7) is read of that love. The bridge to bearing injury from a brother is in our own words and not attributed to him. Fixed in place: 'choose love over being right' (self-help idiom) became 'choose love over anger, as he teaches' (Joseph). Mt 7:1 is quoted by Climacus right after the excerpt. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** Abba Joseph of Thmuis in Egypt speaks on friendship in the sixteenth of St John Cassian's Conferences, recorded in Latin in Gaul in the fifth century; this chapter teaches that nothing should be put before love. Fr Matthew the Poor (1919-2006), a Coptic Orthodox monk and spiritual father of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life on the purification of the heart and the whole-hearted love God seeks. St John Climacus, the seventh-century abbot of Sinai, writes against slander and judging in Step 10 of The Ladder of Divine Ascent.
 
@@ -1148,37 +1202,39 @@ The Song of Songs describes the love Fr Matthew speaks of: [[s1]]. The waters of
 **For today.** When others criticise someone in my presence today, will I refuse to join in and remember my own sins?
 
 - [s1] Song 8:7 (brenton): Much water will not be able to quench love, and rivers shall not drown it
-- [s2] Mt 7:1 (kjv): Judge not, that ye be not judged
+- [s2] Mt 7:1 (rsv): Judge not, that you be not judged
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## pascha · Christ Is Risen, the Firstfruits
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with two fixes in our words; reviewed with particular care for the feast. Theodora 10 (Christ who died and is risen is pledge, example and prototype of our resurrection), Theognostos 12 (freedom from fear of death, the pledge of salvation, the kingdom within) and Benjamin 4 (rejoice always, pray, give thanks) build from the Resurrection to its joy to its daily practice. 1 Cor 15:20 (firstfruits; the general resurrection, no universalist claim about salvation), Ps 117:24 (118:24 KJV), sung at Pascha in the Church, and 1 Thess 5:16-18 (the Apostle behind Benjamin's words) checked. Fixed in place: (1) the context note dated Theognostos 'perhaps of the thirteenth century'; the Philokalia note gives '? 14th century' (not before the late 8th, perhaps the 14th), so it now reads 'a Byzantine priest and monk whose date is uncertain, perhaps of the thirteenth or fourteenth century'; (2) 'A dying man speaks of joy, because death no longer has the last word' attributed a motive Benjamin does not state, and the idiom is modern; it now reads 'On the threshold of death, he speaks of joy.' The Paschal proclamation (Christ is risen, death has lost its terror) is sound.
+Reviewer's notes: Accepted with two fixes in our words; reviewed with particular care for the feast. Theodora 10 (Christ who died and is risen is pledge, example and prototype of our resurrection), Theognostos 12 (freedom from fear of death, the pledge of salvation, the kingdom within) and Benjamin 4 (rejoice always, pray, give thanks) build from the Resurrection to its joy to its daily practice. 1 Cor 15:20 (firstfruits; the general resurrection, no universalist claim about salvation), Ps 117:24 (118:24 KJV), sung at Pascha in the Church, and 1 Thess 5:16-18 (the Apostle behind Benjamin's words) checked. Fixed in place: (1) the context note dated Theognostos 'perhaps of the thirteenth century'; the Philokalia note gives '? 14th century' (not before the late 8th, perhaps the 14th), so it now reads 'a Byzantine priest and monk whose date is uncertain, perhaps of the thirteenth or fourteenth century'; (2) 'A dying man speaks of joy, because death no longer has the last word' attributed a motive Benjamin does not state, and the idiom is modern; it now reads 'On the threshold of death, he speaks of joy.' The Paschal proclamation (Christ is risen, death has lost its terror) is sound. fix round 1 re-check (2026-11-28, theological-reviewer-A): 1 Cor 15:20 RSV (has been raised; first fruits; fallen asleep) and the 1 Thess 5:16-18 allusion (Rejoice always, pray constantly); our sentences adjusted (first fruits, pray constantly) and fit Abba Benjamin's counsel. Pascha-only wording is safe. Minor: the title still reads Firstfruits (one word), a common spelling, left as is. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Amma Theodora, one of the desert mothers of fourth- and fifth-century Egypt, answers an elder's question about the resurrection of the dead in the Sayings of the Desert Fathers. St Theognostos, a Byzantine priest and monk whose date is uncertain, perhaps of the thirteenth or fourteenth century, wrote On the Practice of the Virtues, Contemplation and the Priesthood, found in the Philokalia; this text describes the signs that the pledge of salvation has been received. Abba Benjamin, a priest of Kellia, the settlement of hermits in the Egyptian desert known as the Cells, gives his last words to his spiritual sons as he is dying.
 
-Asked how we shall rise at the resurrection of the dead, Amma Theodora does not speculate. She points to a Person: we have as pledge, example and prototype Him who died for us and is risen, Christ our God. What happened to His body is the promise and the pattern of what will happen to ours. St Theognostos shows that this future already touches the present. When the heart is untroubled by passion, yearns more and more for God, and no longer fears death but regards it as a dream, even longing for release, it has received the pledge of salvation and carries the kingdom of heaven within, rejoicing with inexpressible joy. Abba Benjamin, on his deathbed, gives the rule of life that flows from this joy. His last counsel to his sons is drawn from the Apostle [[s3]]: to be joyful at all times, to pray without ceasing and to give thanks for all things. On the threshold of death, he speaks of joy.
+Asked how we shall rise at the resurrection of the dead, Amma Theodora does not speculate. She points to a Person: we have as pledge, example and prototype Him who died for us and is risen, Christ our God. What happened to His body is the promise and the pattern of what will happen to ours. St Theognostos shows that this future already touches the present. When the heart is untroubled by passion, yearns more and more for God, and no longer fears death but regards it as a dream, even longing for release, it has received the pledge of salvation and carries the kingdom of heaven within, rejoicing with inexpressible joy. Abba Benjamin, on his deathbed, gives the rule of life that flows from this joy. His last counsel to his sons is drawn from the Apostle [[s3]]: to be joyful at all times, to pray constantly and to give thanks for all things. On the threshold of death, he speaks of joy.
 
-St Paul proclaims the mystery that stands behind Amma Theodora's answer: [[s1]]. The firstfruits are the first sheaf of a harvest still to come, and in the risen Christ the rising of all who have fallen asleep has already begun. For this reason the Church, keeping Pascha as the feast of feasts, sings with the psalmist: [[s2]]. This joy is not a passing feeling but the joy St Theognostos describes, born of a heart freed from the fear of death. Christ is risen, and death has lost its terror. So the day invites us to do as Abba Benjamin taught: to rejoice, to pray and to give thanks, carrying the light of the Resurrection into every hour.
+St Paul proclaims the mystery that stands behind Amma Theodora's answer: [[s1]]. The first fruits are the first sheaf of a harvest still to come, and in the risen Christ the rising of all who have fallen asleep has already begun. For this reason the Church, keeping Pascha as the feast of feasts, sings with the psalmist: [[s2]]. This joy is not a passing feeling but the joy St Theognostos describes, born of a heart freed from the fear of death. Christ is risen, and death has lost its terror. So the day invites us to do as Abba Benjamin taught: to rejoice, to pray and to give thanks, carrying the light of the Resurrection into every hour.
 
 **For today.** How can I carry the joy of the Resurrection into this day through prayer and thanksgiving for all things?
 
-- [s1] 1 Cor 15:20 (kjv): But now is Christ risen from the dead, and become the firstfruits of them that slept
+- [s1] 1 Cor 15:20 (rsv): But in fact Christ has been raised from the dead, the first fruits of those who have fallen asleep
 - [s2] Ps 117:24 (brenton): This is the day which the Lord has made: let us exult and rejoice in it
-- [s3] 1 Thess 5:16-18 (kjv): Rejoice evermore, Pray without ceasing, give thanks
+- [s3] 1 Thess 5:16-18 (rsv): Rejoice always, pray constantly, give thanks
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## passions-virtues-01 · The Many Faces of Vainglory
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Cassian, Eight Vices (self-esteem's many forms), Isaiah Disc. 12 (wine tasted too often) and Climacus 22.39 (stages in conquering vainglory) agree. Mt 6:1 and 6:18 checked. Cassian speaks in his own voice here; no grace question arises.
+Reviewer's notes: Accepted. Cassian, Eight Vices (self-esteem's many forms), Isaiah Disc. 12 (wine tasted too often) and Climacus 22.39 (stages in conquering vainglory) agree. Mt 6:1 and 6:18 checked. Cassian speaks in his own voice here; no grace question arises. fix round 1 re-check (2026-11-28): Mt 6:1 and Mt 6:18 RSV checked; RSV 'piety' covers almsgiving, prayer and fasting, which the next sentence names. Still accepted.
 
 **Context.** St John Cassian, the fifth-century monk who brought the teaching of the Egyptian desert to Gaul, wrote On the Eight Vices, found in the Philokalia; the seventh struggle he describes is against self-esteem, the passion more often called vainglory. Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, compares the young monk to new wine in the twelfth of his Ascetic Discourses. St John Climacus, the seventh-century abbot of Sinai, treats vainglory in Step 22 of The Ladder of Divine Ascent.
 
@@ -1188,37 +1244,39 @@ The Lord addresses this hidden passion in the Sermon on the Mount: [[s1]]. He do
 
 **For today.** What good can I do today in secret, and keep hidden, without wishing anyone to know of it?
 
-- [s1] Mt 6:1 (kjv): Take heed that ye do not your alms before men, to be seen of them: otherwise ye have no reward of your Father which is in heaven
-- [s2] Mt 6:18 (kjv): That thou appear not unto men to fast, but unto thy Father which is in secret: and thy Father, which seeth in secret, shall reward thee openly
+- [s1] Mt 6:1 (rsv): Beware of practicing your piety before men in order to be seen by them; for then you will have no reward from your Father who is in heaven
+- [s2] Mt 6:18 (rsv): that your fasting may not be seen by men but by your Father who is in secret; and your Father who sees in secret will reward you
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## passions-virtues-02 · Pleasing God, Not People
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Mark's Disputation 9 (the monk's words on the passion to please people), Ilias Gnomic Anthology 116 and Neilos' Ascetic Discourse (the heavenly tribunal, context citing David's 'my praise shall be from Thee') agree. Gal 1:10 and 1 Cor 4:3-4 checked. Ilias (11th-12th c.) and Neilos (5th c., Ancyra) correct.
+Reviewer's notes: Accepted. Mark's Disputation 9 (the monk's words on the passion to please people), Ilias Gnomic Anthology 116 and Neilos' Ascetic Discourse (the heavenly tribunal, context citing David's 'my praise shall be from Thee') agree. Gal 1:10 and 1 Cor 4:3-4 checked. Ilias (11th-12th c.) and Neilos (5th c., Ancyra) correct. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Added sentence 'He looks for one verdict only, the Lord's' is faithful to 1 Cor 4:4 ('It is the Lord who judges me'), within the cited range 4:3-4. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Mark the Monk, a fifth-century ascetic writer, speaks in his Disputation with an Attorney, a dialogue in which a monk answers a lawyer's objections; here the monk explains why the desire to please people is so dangerous. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, gathered short sayings on prayer and the passions in his Gnomic Anthology, found in the Philokalia. St Neilos the Ascetic, a fifth-century monk of Ancyra in Asia Minor, defends the monastic life against its critics in his Ascetic Discourse, also in the Philokalia.
 
 St Mark exposes the subtlety of the desire to please people. Other passions are plain to those caught in them, and so they lead to tears and humility. But this one clothes itself in the words and outward forms of godliness, so that those deceived by it hardly recognise it, and therefore do not repent. Ilias the Presbyter shows how it harms the life of prayer. Whoever is held by ostentation and ambition cannot pray purely, for the attachments and idle thoughts these passions breed twine round him like ropes and drag his intellect down, like a bird that tries to fly while its feet are tied. St Neilos offers the remedy: change the audience. People often speak ill of what is good out of malice, but the tribunal on high judges with impartiality and truth. Let us give joy to that heavenly tribunal, and not be anxious about human opinion, which can neither reward nor punish.
 
-The Apostle Paul faced the same choice: [[s1]]. To serve Christ is to give up living for the approval of others. Elsewhere he speaks with the freedom of a man who has done so: [[s2]]. This is not indifference to our neighbour, but release from the need to be admired, so that the heart, freed from its ropes, can rise to God in prayer. Through the day we may notice how often we adjust our words and deeds to be seen well, and quietly turn back to the One whose judgement alone is true.
+The Apostle Paul faced the same choice: [[s1]]. To serve Christ is to give up living for the approval of others. Elsewhere he speaks with the freedom of a man who has done so: [[s2]]. He looks for one verdict only, the Lord's. This is not indifference to our neighbour, but release from the need to be admired, so that the heart, freed from its ropes, can rise to God in prayer. Through the day we may notice how often we adjust our words and deeds to be seen well, and quietly turn back to the One whose judgement alone is true.
 
 **For today.** Where today am I acting to be seen well by others, and can I do it for God alone?
 
-- [s1] Gal 1:10 (kjv): do I seek to please men? for if I yet pleased men, I should not be the servant of Christ
-- [s2] 1 Cor 4:3-4 (kjv): But with me it is a very small thing that I should be judged of you, or of man’s judgment
+- [s1] Gal 1:10 (rsv): Or am I trying to please men? If I were still pleasing men, I should not be a servant of Christ
+- [s2] 1 Cor 4:3-4 (rsv): But with me it is a very small thing that I should be judged by you or by any human court
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## passions-virtues-03 · From Patience to Thanksgiving
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Isaac Hom. 42 (patience the mother of consolation; the meditation keeps his following sentence that it comes as God's gift through prayer and tears), Shenouda (thanksgiving beyond endurance) and Abba Theodore, rightly named as Cassian's speaker (Conf. 6.10, the 'ambidextrous'), agree. Job 1:21 and Phil 4:12 (cited by Theodore) checked. Theodore of Kellia correct.
+Reviewer's notes: Accepted. Isaac Hom. 42 (patience the mother of consolation; the meditation keeps his following sentence that it comes as God's gift through prayer and tears), Shenouda (thanksgiving beyond endurance) and Abba Theodore, rightly named as Cassian's speaker (Conf. 6.10, the 'ambidextrous'), agree. Job 1:21 and Phil 4:12 (cited by Theodore) checked. Theodore of Kellia correct. fix round 1 re-check (2026-11-28, theological-reviewer-A): Phil 4:12 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes on patience and faintheartedness in the forty-second of his Ascetical Homilies, after describing the trials that come with pride. Pope Shenouda III (1923-2012), the 117th Pope of Alexandria of the Coptic Orthodox Church, explains in The Life of Thanksgiving why we give thanks even in hardship. Abba Theodore, a desert elder of Kellia, speaks in the sixth of St John Cassian's Conferences on how the righteous use both prosperity and adversity.
 
@@ -1229,30 +1287,32 @@ The righteous Job shows this thanksgiving at its most costly. Stripped of everyt
 **For today.** What disappointment today can I accept not only patiently but with thanks to God?
 
 - [s1] Job 1:21 (brenton): the Lord gave, the Lord has taken away: as it seemed good to the Lord, so has it come to pass; blessed be the name of the Lord
-- [s2] Phil 4:12 (kjv): I know both how to be abased, and I know how to abound
+- [s2] Phil 4:12 (rsv): I know how to be abased, and I know how to abound
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## passions-virtues-04 · Anger That Blinds
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Cassian, Eight Vices on anger (no anger against a brother reasonable; incensive power rightly turned only against our own passions), Zosimas Refl. 13 and Isaiah Disc. 27 agree. Jas 1:19-20 and Ps 4:4 (Cassian's own reading of it) checked. Isaiah's further counsel is paraphrased faithfully from the surrounding lines.
+Reviewer's notes: Accepted. Cassian, Eight Vices on anger (no anger against a brother reasonable; incensive power rightly turned only against our own passions), Zosimas Refl. 13 and Isaiah Disc. 27 agree. Jas 1:19-20 and Ps 4:4 (Cassian's own reading of it) checked. Isaiah's further counsel is paraphrased faithfully from the surrounding lines. fix round 1 re-check (2026-11-28): Jas 1:19-20 RSV checked; 'anger' adjusted to match. Still accepted.
 
 **Context.** St John Cassian, the fifth-century monk who brought the teaching of the Egyptian desert to Gaul, wrote On the Eight Vices, found in the Philokalia; in the chapter on anger he insists that no anger against a brother is necessary or reasonable. Abba Zosimas, a sixth-century abbot in Palestine near Caesarea, speaks in the Reflections his disciples recorded, translated in John Chryssavgis's In the Heart of the Desert. Abba Isaiah, a fifth-century monk of Scetis who later lived near Gaza, gives counsel on correcting a brother in the twenty-seventh of his Ascetic Discourses.
 
 St John Cassian makes no exception for anger that feels justified. Whatever provokes it, anger blinds the eyes of the soul so that it cannot see the Sun of righteousness. A leaf of gold over the eyes blinds as surely as a leaf of lead; the worth of the cause does not lessen the blindness. Only against our own passions and evil thoughts, he explains, is our incensive power rightly turned. Abba Zosimas shows how the enemy makes anger look respectable. Sometimes the devil troubles us out of nothing at all; at other times he offers a reasonable excuse, so that we suppose we were justly angered for a good reason. That is why great vigilance and prudence are needed. Abba Isaiah gives the practical rule. If you must correct a brother but feel angry and distressed, say absolutely nothing to him; only when prayer has calmed your heart, he adds, speak to him in humility, not accusing but warning.
 
-St James teaches the same with a single reason: [[s1]]. Even when we wish to defend what is right, our wrath cannot accomplish God's righteousness; it only darkens our sight. Cassian himself reads the psalmist's words as a call to turn our anger against our own sins: [[s2]]. The bed, the place of silence and night, is where anger is examined before God rather than spent on our neighbour. Abba Isaiah's counsel of silence is therefore not mere self-control but a turning of the heart towards God, until it is calm enough to speak with love.
+St James teaches the same with a single reason: [[s1]]. Even when we wish to defend what is right, our anger cannot accomplish God's righteousness; it only darkens our sight. Cassian himself reads the psalmist's words as a call to turn our anger against our own sins: [[s2]]. The bed, the place of silence and night, is where anger is examined before God rather than spent on our neighbour. Abba Isaiah's counsel of silence is therefore not mere self-control but a turning of the heart towards God, until it is calm enough to speak with love.
 
 **For today.** When I feel justly angry today, will I keep silent and pray until my heart is calm?
 
-- [s1] Jas 1:19-20 (kjv): let every man be swift to hear, slow to speak, slow to wrath: For the wrath of man worketh not the righteousness of God
+- [s1] Jas 1:19-20 (rsv): Let every man be quick to hear, slow to speak, slow to anger, for the anger of man does not work the righteousness of God
 - [s2] Ps 4:4 (brenton): Be ye angry, and sin not; feel compunction upon your beds for what ye say in your hearts
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## passions-virtues-05 · The Greater Miracle of Patience
 
@@ -1278,27 +1338,28 @@ Solomon had long since given the measure of true strength: [[s1]]. The one who g
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Nikitas, Practice 92 (the dispassionate intellect), Isaac Hom. 71 (dispassion is not feeling no passions but accepting none) and the Metaphrastic Paraphrase 134, credited as 'attributed to St Makarios' as required, agree. Synergy rightly kept: 'Dispassion is His gift, but it is given to those who keep forcing themselves'. 2 Cor 6:10 and Mt 11:12 (cited by the Paraphrase) checked. Paschal reference fits the season.
+Reviewer's notes: Accepted. Nikitas, Practice 92 (the dispassionate intellect), Isaac Hom. 71 (dispassion is not feeling no passions but accepting none) and the Metaphrastic Paraphrase 134, credited as 'attributed to St Makarios' as required, agree. Synergy rightly kept: 'Dispassion is His gift, but it is given to those who keep forcing themselves'. 2 Cor 6:10 and Mt 11:12 (cited by the Paraphrase) checked. Paschal reference fits the season. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. 'Makarios' now 'Macarius' and the Paraphrase is called 'attributed to St Macarius' (Symeon Metaphrastis' reworking); Paschal sentence now cites the Paschal hymn (trampling down death by death), true on any date. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
-**Context.** Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, wrote On the Practice of the Virtues, found in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, answers the question of what human dispassion is in the seventy-first of his Ascetical Homilies. The Paraphrase of the Homilies by St Symeon Metaphrastis, attributed to St Makarios of Egypt, gives in the Philokalia a tenth-century Byzantine reworking of the Macarian homilies.
+**Context.** Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, wrote On the Practice of the Virtues, found in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, answers the question of what human dispassion is in the seventy-first of his Ascetical Homilies. The Paraphrase of the Homilies by St Symeon Metaphrastis, attributed to St Macarius of Egypt, gives in the Philokalia a tenth-century Byzantine reworking of the Macarian homilies.
 
-Nikitas Stithatos describes dispassion, the freedom the Fathers call apatheia. The dispassionate intellect has gained control over its passions and risen above both dejection and joy: it is not subject to bouts of depression nor carried away by high spirits, but is joyful in affliction, restrained when cheerful, and temperate in all things. St Isaac guards against a misunderstanding. Dispassion does not mean that a person feels no passions, but that he accepts none of them. Through the many virtues, seen and hidden, which the saints have acquired, the passions have grown feeble in them and cannot easily rise against the soul. The Paraphrase of St Makarios then shows the road. We must force ourselves, even against our will, towards love when we lack it, towards gentleness, compassion, patience under insult and steadfastness under mockery, and towards prayer, until these become habit; and, as the same text goes on, God, seeing our struggle, gives true prayer and the fruits of the Spirit.
+Nikitas Stithatos describes dispassion, the freedom the Fathers call apatheia. The dispassionate intellect has gained control over its passions and risen above both dejection and joy: it is not subject to bouts of depression nor carried away by high spirits, but is joyful in affliction, restrained when cheerful, and temperate in all things. St Isaac guards against a misunderstanding. Dispassion does not mean that a person feels no passions, but that he accepts none of them. Through the many virtues, seen and hidden, which the saints have acquired, the passions have grown feeble in them and cannot easily rise against the soul. The Paraphrase attributed to St Macarius then shows the road. We must force ourselves, even against our will, towards love when we lack it, towards gentleness, compassion, patience under insult and steadfastness under mockery, and towards prayer, until these become habit; and, as the same text goes on, God, seeing our struggle, gives true prayer and the fruits of the Spirit.
 
-The Apostle describes the state Nikitas speaks of: [[s1]]. Such evenness is not coldness but a joy rooted in Christ that sorrow cannot take away. The Paraphrase rests its call to struggle on the Lord's own words: [[s2]]. In this Paschal season, when the risen Lord has trampled down death, we are reminded that His victory is shared with those who struggle. Dispassion is His gift, but it is given to those who keep forcing themselves, one small act at a time, towards the good.
+The Apostle describes the state Nikitas speaks of: [[s1]]. Such evenness is not coldness but a joy rooted in Christ that sorrow cannot take away. The Paraphrase rests its call to struggle on the Lord's own words: [[s2]]. The Paschal hymn proclaims that Christ has trampled down death by death, and His victory is shared with those who struggle. Dispassion is His gift, but it is given to those who keep forcing themselves, one small act at a time, towards the good.
 
 **For today.** Which virtue do I lack most, and how will I force myself towards it today, even against my inclination?
 
-- [s1] 2 Cor 6:10 (kjv): As sorrowful, yet alway rejoicing
-- [s2] Mt 11:12 (kjv): the kingdom of heaven suffereth violence, and the violent take it by force
+- [s1] 2 Cor 6:10 (rsv): As sorrowful, yet always rejoicing
+- [s2] Mt 11:12 (rsv): the kingdom of heaven has suffered violence, and men of violence take it by force
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## passions-virtues-07 · Patience, Queen of the Virtues
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one small fix in our words. Gregory of Sinai 84 (God-given patience the queen of virtues; Lk 21:19), Peter of Damaskos Disc. V (the rock) and Theophan Letter 46 agree. Fixed in place: 'Today's unanswered hopes are not refusals' went beyond Theophan and presumed on God's answer; now 'Today's unanswered hopes may be the very season in which patience is formed.' Mt 7:24-25 and Ps 39:1 (40:1 KJV) checked.
+Reviewer's notes: Accepted with one small fix in our words. Gregory of Sinai 84 (God-given patience the queen of virtues; Lk 21:19), Peter of Damaskos Disc. V (the rock) and Theophan Letter 46 agree. Fixed in place: 'Today's unanswered hopes are not refusals' went beyond Theophan and presumed on God's answer; now 'Today's unanswered hopes may be the very season in which patience is formed.' Mt 7:24-25 and Ps 39:1 (40:1 KJV) checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Mt 7:25 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Gregory of Sinai (died 1346), a monk of Sinai and Mount Athos who taught stillness and the prayer of the heart, wrote On Commandments and Doctrines, found in the Philokalia; this text names the greatest of the virtues. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, devotes one of his Twenty-Four Discourses in the Philokalia to patient endurance. St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, closes a letter of practical counsel on prayer and reading in The Spiritual Life with this word on trust.
 
@@ -1308,17 +1369,18 @@ St Peter's image of the rock recalls the Lord's parable of the wise man who buil
 
 **For today.** What am I impatient for, and can I keep faithfully to my path today while I wait for God?
 
-- [s1] Mt 7:24-25 (kjv): And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon a rock
+- [s1] Mt 7:24-25 (rsv): And the rain fell, and the floods came, and the winds blew and beat upon that house, but it did not fall, because it had been founded on the rock
 - [s2] Ps 39:1 (brenton): I waited patiently for the Lord; and he attended to me, and hearkened to my supplication
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## passions-virtues-08 · Bread with Salt
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theophan Letter 79 (the pie in the oven; context: enduring with good cheer as from the Lord's hand shares in martyrdom), Ilias Gnomic Anthology 49 (bread with salt) and Maximos Love 2.42 (look for the reason, not the person) agree. Gen 50:20 (after Jacob's death) and Rom 5:3-4 checked.
+Reviewer's notes: Accepted. Theophan Letter 79 (the pie in the oven; context: enduring with good cheer as from the Lord's hand shares in martyrdom), Ilias Gnomic Anthology 49 (bread with salt) and Maximos Love 2.42 (look for the reason, not the person) agree. Gen 50:20 (after Jacob's death) and Rom 5:3-4 checked. fix round 1 re-check (2026-11-28): Rom 5:3-4 RSV checked; 'trials... form in us' fits 'endurance produces character'. Still accepted.
 
 **Context.** St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, writes in The Spiritual Life to a young woman troubled by a situation she found hard to bear. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, gathered short sayings on the ascetic life in his Gnomic Anthology, found in the Philokalia. St Maximos the Confessor (580-662), monk and theologian, wrote the Four Hundred Texts on Love, also in the Philokalia; this text stands among others on the purpose of trials in God's providence.
 
@@ -1329,16 +1391,17 @@ The patriarch Joseph, sold by his brothers, saw exactly as St Maximos counsels w
 **For today.** Whom am I blaming for a trial I face, and can I look instead for God's purpose in it today?
 
 - [s1] Gen 50:20 (brenton): Ye took counsel against me for evil, but God took counsel for me for good
-- [s2] Rom 5:3-4 (kjv): knowing that tribulation worketh patience; And patience, experience; and experience, hope
+- [s2] Rom 5:3-4 (rsv): knowing that suffering produces endurance, and endurance produces character, and character produces hope
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## passions-virtues-09 · Faith as the Ground of Life
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Symeon, On Faith (nothing prevents faith; God's gift and also of our free will), Gregory of Sinai 24 (the commandments work through faith; its fruits self-control and love, its consummation humility) and Fr Matthew (faith as the unshaken basis of conduct) agree. Gal 5:6 and Hab 2:4 (Brenton 'my faith') checked.
+Reviewer's notes: Accepted. Symeon, On Faith (nothing prevents faith; God's gift and also of our free will), Gregory of Sinai 24 (the commandments work through faith; its fruits self-control and love, its consummation humility) and Fr Matthew (faith as the unshaken basis of conduct) agree. Gal 5:6 and Hab 2:4 (Brenton 'my faith') checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Symeon the New Theologian (949-1022), abbot of St Mamas in Constantinople, begins his discourse On Faith, found in the Philokalia, by confessing that he did no more than believe and the Lord accepted him. St Gregory of Sinai (died 1346), a monk of Sinai and Mount Athos who taught stillness and prayer of the heart, wrote On Commandments and Doctrines, also in the Philokalia. Fr Matthew the Poor (1919-2006), a Coptic Orthodox monk and spiritual father of the Monastery of St Macarius in the Egyptian desert, sets out the main principles of a life of constant prayer in Orthodox Prayer Life.
 
@@ -1348,37 +1411,39 @@ St Gregory's teaching is close to the Apostle's description of the faith that ma
 
 **For today.** In what situation today can I act from trust in God rather than from my feelings about how things are going?
 
-- [s1] Gal 5:6 (kjv): faith which worketh by love
+- [s1] Gal 5:6 (rsv): faith working through love
 - [s2] Hab 2:4 (brenton): the just shall live by my faith
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## passions-virtues-10 · Like a Stone into the Sea
 
-Theology: **accept** (2026-11-28) · priest: **awaiting**
+Theology: **pending** (no date) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theophan Letter 78 (bear injustice with good cheer; God judges; the context adds injustices are permitted, not sent, for our good), Silouan 'On Humility' (stone into the sea) and Abba Joseph, rightly named as Cassian's speaker (Conf. 16.26, silence when disturbed), agree. Rom 12:19 apt; Ps 76:4 (77:4 KJV) is the verse Joseph himself cites.
+**Context.** St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, writes in The Spiritual Life to a young woman suffering injustice and false accusation, urging her not only to stand fast but to rejoice. In the nineteenth of St John Cassian's Conferences, Abba John, an elder who had lived both as a hermit and in community, speaks of the patience that must hold firm in every place. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, wrote these lines in his pages on humility, gathered by his disciple Archimandrite Sophrony.
 
-**Context.** St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, writes in The Spiritual Life to a young woman suffering injustice and false accusation, urging her not only to stand fast but to rejoice. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, wrote this in his pages on humility, gathered by his disciple Archimandrite Sophrony. Abba Joseph of Thmuis in Egypt speaks in the sixteenth of St John Cassian's Conferences on how friendship among brothers is kept unbroken.
+St Theophan begins by lifting a burden we were never meant to carry. There is no need to be troubled by injustices and false accusations. The one who causes them will be judged by God; the one who suffers them is to bear them with good cheer and give thanks, remembering the life in which everything will be answered for. Abba John, in Cassian, shows how far this reaches. God's law forbids us not only to avenge an injury but even to keep it in memory, so no loss or annoyance gives us a right to anger. The real injury would be to lose, in a moment of rage, the sight of Christ, who is meek and lowly of heart. St Silouan shows the heart in which this becomes possible. The soul of the humble man is like the sea: throw a stone into it, and for a moment the surface is ruffled, and then the stone sinks to the bottom. So afflictions disappear in the humble heart, because the strength of the Lord is with him.
 
-St Theophan begins by lifting a burden we were never meant to carry. There is no need to be troubled by injustices and false accusations. The one who causes them will be judged by God; the one who suffers them is to bear them with good cheer and give thanks. There is another life in which everything here will be answered for, in praise or in remorse, and in the same letter he adds that injustices are not sent by God but permitted for the good of the one who bears them. St Silouan shows the heart in which this becomes possible. The soul of the humble man is like the sea: throw a stone into it, and for a moment the surface is ruffled, and then the stone sinks to the bottom. So afflictions disappear in the humble heart, because the strength of the Lord is with him. Abba Joseph gives the practice for the moment of provocation. Keep not only your lips but the depth of your heart unmoved; and if you find it even slightly stirred, keep entire silence.
-
-St Theophan's counsel echoes the Apostle: [[s1]]. To leave judgement to God is not to excuse wrong but to set it in hands more just than ours. Abba Joseph himself goes on to cite the psalmist, who knew this silence: [[s2]]. The silence of the troubled heart gives time for the stone to sink. Humility does not make us feel nothing; it gives the wound depth enough to be received without overflowing into words we would regret. Today, when we are misunderstood or wronged, we can let the stone fall into the sea.
+St Theophan's counsel echoes the Apostle: [[s1]]. To leave judgement to God is not to excuse wrong but to set it in hands more just than ours. The psalmist knew the silence in which such endurance begins: [[s2]]. Saying nothing, and giving thanks instead, gives the stone time to sink and keeps the eyes of the heart on Christ. Humility does not make us feel nothing; it gives the wound depth enough to be received without overflowing into words we would regret. Today, when we are misunderstood or wronged, we can let the stone fall into the sea.
 
 **For today.** When I am misjudged or wronged today, can I keep silent, give thanks, and leave the judgement to God?
 
-- [s1] Rom 12:19 (kjv): Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord
+- [s1] Rom 12:19 (rsv): Beloved, never avenge yourselves, but leave it to the wrath of God; for it is written, “Vengeance is mine, I will repay, says the Lord.”
 - [s2] Ps 76:4 (brenton): I was troubled, and spoke not
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
+- change log: {'stage': 'set-rereview', 'by': 'lead', 'state': 'saying replaced in fix round 1; reviewer half reset to pending for a fresh set review', 'date': '2026-11-28'}
+- change log: {'stage': 'composer', 'by': 'composer', 'date': '2026-11-28', 'state': 'commentary updated after swap'}
 
 ## prayer-01 · Gathering the Scattered Mind
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with fixes in our words. Theophan Letter 6 (scattering of thoughts), Gregory of Sinai 60 (memory fragmented by the fall) and Climacus 4.92 (call the mind back without despondency) agree. Fixed in place: (1) Theophan's passage is about the restless state of our thinking generally, not prayer as such; the opening now says 'describes the restless state of our thinking, which anyone who tries to pray soon discovers'; (2) 'Distraction is therefore not a personal failure to be ashamed of' was a psychological framing that also lifted responsibility; it now says distraction is a wound of our fallen nature and, as Gregory goes on to say (§61), is healed above all by constant remembrance of God made firm in prayer (our words; leak guard clean). Lk 10:41-42 and Ps 26:4 (27:4 KJV) checked.
+Reviewer's notes: Accepted with fixes in our words. Theophan Letter 6 (scattering of thoughts), Gregory of Sinai 60 (memory fragmented by the fall) and Climacus 4.92 (call the mind back without despondency) agree. Fixed in place: (1) Theophan's passage is about the restless state of our thinking generally, not prayer as such; the opening now says 'describes the restless state of our thinking, which anyone who tries to pray soon discovers'; (2) 'Distraction is therefore not a personal failure to be ashamed of' was a psychological framing that also lifted responsibility; it now says distraction is a wound of our fallen nature and, as Gregory goes on to say (§61), is healed above all by constant remembrance of God made firm in prayer (our words; leak guard clean). Lk 10:41-42 and Ps 26:4 (27:4 KJV) checked. fix round 1 re-check (2026-11-28): Lk 10:41-42 RSV checked; fits. Still accepted.
 
 **Context.** St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, describes in an early letter of The Spiritual Life the restless state of our thinking. St Gregory of Sinai (died 1346), a monk of Sinai and Mount Athos who taught stillness and the prayer of the heart, explains the origin of distraction in On Commandments and Doctrines, found in the Philokalia. St John Climacus, the seventh-century abbot of Sinai, writes on obedience in Step 4 of The Ladder of Divine Ascent, counselling monks who live in community under a spiritual father.
 
@@ -1388,37 +1453,39 @@ The Lord's word to Martha describes the scattered mind and its healing: [[s1]]. 
 
 **For today.** When my mind wanders in prayer today, will I calmly bring it back each time, without discouragement?
 
-- [s1] Lk 10:41-42 (kjv): thou art careful and troubled about many things: But one thing is needful
+- [s1] Lk 10:41-42 (rsv): you are anxious and troubled about many things; one thing is needful
 - [s2] Ps 26:4 (brenton): One thing have I asked of the Lord, this will I earnestly seek
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## prayer-02 · Standing Before the Lord
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Evagrios, On Prayer 149 (attentiveness), Ilias Gnomic Anthology 76 (frogs, nightingales, silence) and Theophan Letter 32 (attention that the Lord is before us) agree. Evagrios is correctly not styled a saint. Ps 15:8 (16:8 KJV) and Mt 26:41 checked.
+Reviewer's notes: Accepted. Evagrios, On Prayer 149 (attentiveness), Ilias Gnomic Anthology 76 (frogs, nightingales, silence) and Theophan Letter 32 (attention that the Lord is before us) agree. Evagrios is correctly not styled a saint. Ps 15:8 (16:8 KJV) and Mt 26:41 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Ps 15:8 swapped for Ps 122:2 LXX (eyes directed to the Lord as servants to their masters' hands), which fits Theophan's 'the Lord is before us'. Fixed in place: the relative clause 'the psalmist's own practice, who looks' now reads 'what the psalmist practised, looking'. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** Evagrios the Solitary (died 399), a monk of Nitria and Kellia in Egypt, wrote On Prayer: 153 Texts, preserved in the Philokalia, which shaped the Eastern teaching on prayer. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, gathered short sayings in his Gnomic Anthology, also in the Philokalia; just before this text he commends restraining the intellect with the single-phrased Jesus Prayer. St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, writes in The Spiritual Life about wandering thoughts during the services in church.
 
 Evagrios goes straight to the heart of the matter. If you seek prayer attentively you will find it, for nothing is more essential to prayer than attentiveness; so do everything you can to acquire it. Ilias the Presbyter shows that attention is bound up with the state of the soul. Those who indulge their passions are distracted in prayer by their thoughts as if by croaking frogs; those who restrain them are gladdened by changing contemplations, like nightingales moving from branch to branch; but in the dispassionate there is silence and deep stillness of thought. Distraction is not only a problem of technique but a sign of passions still to be healed. St Theophan gives the remedy, simple and within reach. Attend to the fact that the Lord is before you and you are before Him, and place the whole mind in this thought. The fear of God and the desire to please Him hold the attention there, and from them comes warmth of heart, which draws the mind to the One Lord and keeps it from straying.
 
-St Theophan's counsel is the psalmist's own practice: [[s1]]. To set the Lord before us is the root of attention, and it steadies the soul. The Lord asked the same of His disciples in the garden: [[s2]]. Watching and praying belong together, for prayer without attention drifts, and attention without prayer tires. Each time we begin to pray today, we can pause and remember before whom we stand.
+St Theophan's counsel is what the psalmist practised, looking to the Lord as a servant looks to his master's hands: [[s1]]. To keep our eyes on the Lord is the root of attention, and it steadies the soul. The Lord asked the same of His disciples in the garden: [[s2]]. Watching and praying belong together, for prayer without attention drifts, and attention without prayer tires. Each time we begin to pray today, we can pause and remember before whom we stand.
 
 **For today.** Before I begin my prayers today, will I pause to remember that the Lord stands before me?
 
-- [s1] Ps 15:8 (brenton): I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved
-- [s2] Mt 26:41 (kjv): Watch and pray, that ye enter not into temptation
+- [s1] Ps 122:2 (brenton): so our eyes are directed to the Lord our God, until he have mercy upon us
+- [s2] Mt 26:41 (rsv): Watch and pray that you may not enter into temptation
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 
 ## prayer-03 · Praying Through Dryness
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Abba Daniel, rightly named as Cassian's speaker (Conf. 4.3, the three causes of dryness, answering Cassian and Germanus), Isaac Hom. 20 (God permits coldness to train us; if we rouse ourselves a little, grace returns) and Fr Matthew on aridity agree. Isaac's synergy is stated as he states it, with grace as the giver; no semi-Pelagian reading. Ps 62:1 (63:1 KJV) and Lk 18:1 checked.
+Reviewer's notes: Accepted. Abba Daniel, rightly named as Cassian's speaker (Conf. 4.3, the three causes of dryness, answering Cassian and Germanus), Isaac Hom. 20 (God permits coldness to train us; if we rouse ourselves a little, grace returns) and Fr Matthew on aridity agree. Isaac's synergy is stated as he states it, with grace as the giver; no semi-Pelagian reading. Ps 62:1 (63:1 KJV) and Lk 18:1 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 18:1 RSV (not lose heart). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Abba Daniel, a priest of Scetis and disciple of Abba Paphnutius, answers Cassian and his companion Germanus in the fourth of St John Cassian's Conferences; they had asked why a mind full of fervour should suddenly become dry and heavy. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes on heaviness at the night vigil in the twentieth of his Ascetical Homilies. Fr Matthew the Poor (1919-2006), a Coptic Orthodox monk of the Monastery of St Macarius in the Egyptian desert, writes on spiritual aridity in Orthodox Prayer Life.
 
@@ -1429,16 +1496,17 @@ The psalmist prays from exactly such a place: [[s1]]. His thirst is itself a pra
 **For today.** If my prayer feels dry today, will I still keep my rule faithfully, without complaint?
 
 - [s1] Ps 62:1 (brenton): my soul has thirsted for thee: how often has my flesh longed after thee, in a barren and trackless and dry land
-- [s2] Lk 18:1 (kjv): men ought always to pray, and not to faint
+- [s2] Lk 18:1 (rsv): they ought always to pray and not lose heart
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-D', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-D', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## prayer-04 · Labouring on when prayer is dry
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theophan (Letter 15: prayer 'comes and goes', yet the labour may not be abandoned), Macarius (Hom. 27.12, felt grace withdrawn of set purpose) and Matthew (slow, patient struggle) read in context and agree; 'labour' is not presented as earning prayer. Ps 62:1 (63:1 KJV) and Lk 18:1 checked in full and apt. Dates and works accurate.
+Reviewer's notes: Accepted. Theophan (Letter 15: prayer 'comes and goes', yet the labour may not be abandoned), Macarius (Hom. 27.12, felt grace withdrawn of set purpose) and Matthew (slow, patient struggle) read in context and agree; 'labour' is not presented as earning prayer. Ps 62:1 (63:1 KJV) and Lk 18:1 checked in full and apt. Dates and works accurate. fix round 1 re-check (2026-11-28): Lk 18:1 RSV checked; 'lose heart' fits the dry-prayer theme well. 'This week' and 'dry season' are not liturgical. Still accepted.
 
 **Context.** St Theophan the Recluse (1815–1894), a Russian bishop who spent his last decades in seclusion at the Vysha hermitage, wrote The Spiritual Life as letters of guidance to a young woman; here he writes to her about a moment of warm prayer that does not stay. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, are teachings on grace and the heart, often in question and answer. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, wrote Orthodox Prayer Life; this passage comes from his chapter on struggle and constraint.
 
@@ -1449,16 +1517,17 @@ The Psalmist knew this thirst. In a barren land he prays, [[s1]], and the longin
 **For today.** When prayer feels empty this week, what one small, faithful labour of prayer will you keep without waiting to feel anything?
 
 - [s1] Ps 62:1 (brenton): O God, my God, I cry to thee early; my soul has thirsted for thee
-- [s2] Lk 18:1 (kjv): that men ought always to pray, and not to faint
+- [s2] Lk 18:1 (rsv): that they ought always to pray and not lose heart
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## prayer-05 · Calling on the name of Jesus
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Hesychios 5, Unseen Warfare 1.51 (the Jesus Prayer joins the soul to Christ, the only door; context cites Jn 14:6) and Philimon's counsel (Philokalia vol. 2, to the brother John) are faithfully paraphrased. Lk 18:38 and Acts 4:12 checked; Peter before the council after the healing of the lame man is accurate. Context note accurate (Hesychios ?8th-9th c. per Philokalia).
+Reviewer's notes: Accepted. Hesychios 5, Unseen Warfare 1.51 (the Jesus Prayer joins the soul to Christ, the only door; context cites Jn 14:6) and Philimon's counsel (Philokalia vol. 2, to the brother John) are faithfully paraphrased. Lk 18:38 and Acts 4:12 checked; Peter before the council after the healing of the lame man is accurate. Context note accurate (Hesychios ?8th-9th c. per Philokalia). | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Hesychios the Priest, associated with Sinai and probably of the eighth or ninth century, wrote On Watchfulness and Holiness, a series of short chapters found in the first volume of the Philokalia; attentiveness, for him, is the inner watch over the heart. Unseen Warfare is a Western book on spiritual combat that St Nicodemus of the Holy Mountain reworked in the eighteenth century and St Theophan the Recluse revised in the nineteenth; its later chapters teach the Jesus Prayer. Abba Philimon was an Egyptian anchorite whose counsels to a troubled brother are preserved in A Discourse on Abba Philimon, also in the Philokalia. The Jesus Prayer is the short invocation of the Lord's name, repeated with attention.
 
@@ -1468,17 +1537,18 @@ The words of the prayer are the cry of the Gospel itself. The blind man by the r
 
 **For today.** At what moment today could you stop, gather your attention into your heart, and say the Jesus Prayer slowly with awe?
 
-- [s1] Lk 18:38 (kjv): Jesus, thou Son of David, have mercy on me
-- [s2] Acts 4:12 (kjv): there is none other name under heaven given among men, whereby we must be saved
+- [s1] Lk 18:38 (rsv): Jesus, Son of David, have mercy on me
+- [s2] Acts 4:12 (rsv): there is no other name under heaven given among men by which we must be saved
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## prayer-06 · The warmth of the Jesus Prayer
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Gregory of Sinai's warmth 'from the life-quickening Spirit', Brianchaninov's single thought of the sinner's forgiveness (outwardly dry, inwardly fruitful) and Hesychios 98 agree without distortion. Lk 12:49 is Gregory's own allusion; Rom 10:13 is cited by Ignatius immediately after the excerpt (Joel/Paul), so the link is sound; Lk 24:32 apt. Dates accurate.
+Reviewer's notes: Accepted. Gregory of Sinai's warmth 'from the life-quickening Spirit', Brianchaninov's single thought of the sinner's forgiveness (outwardly dry, inwardly fruitful) and Hesychios 98 agree without distortion. Lk 12:49 is Gregory's own allusion; Rom 10:13 is cited by Ignatius immediately after the excerpt (Joel/Paul), so the link is sound; Lk 24:32 apt. Dates accurate. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 24:32, Rom 10:13 and the Lk 12:49 allusion RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Gregory of Sinai (died 1346) was a monk of Sinai who taught stillness and prayer on Mount Athos and in the Balkans; his short chapters On Prayer are in the fourth volume of the Philokalia. St Ignatius Brianchaninov (1807–1867), a Russian bishop and ascetic writer, gave guidance to monks in The Arena; this passage comes from his chapter on the Jesus Prayer. St Hesychios the Priest, associated with Sinai and probably of the eighth or ninth century, wrote On Watchfulness and Holiness, also in the Philokalia. By thoughts these Fathers mean the suggestions that rise in the mind and draw it towards sin.
 
@@ -1488,38 +1558,40 @@ St Gregory himself recalls the Lord's word about bringing fire to the earth [[s3
 
 **For today.** When a troubling or unclean thought comes today, will you answer it at once by calling on the name of Jesus?
 
-- [s1] Lk 24:32 (kjv): Did not our heart burn within us, while he talked with us by the way
-- [s2] Rom 10:13 (kjv): For whosoever shall call upon the name of the Lord shall be saved
-- [s3] Lk 12:49 (kjv): fire, earth
+- [s1] Lk 24:32 (rsv): Did not our hearts burn within us while he talked to us on the road
+- [s2] Rom 10:13 (rsv): every one who calls upon the name of the Lord will be saved
+- [s3] Lk 12:49 (rsv): fire, earth
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## prayer-07 · A whole life become prayer
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Abba Isaac (Conf. 10.7), Matthew (prayer as the bond and the image; context: 'we were created for prayer') and Peter of Damaskos, who is expressly expounding 1 Thess 5:17 in this passage, agree. Ps 33:1 (34:1 KJV) checked. Unseen Warfare/Arena rules not engaged.
+Reviewer's notes: Accepted. Abba Isaac (Conf. 10.7), Matthew (prayer as the bond and the image; context: 'we were created for prayer') and Peter of Damaskos, who is expressly expounding 1 Thess 5:17 in this passage, agree. Ps 33:1 (34:1 KJV) checked. Unseen Warfare/Arena rules not engaged. fix round 1 re-check (2026-11-28): 1 Thess 5:17 RSV checked; 'word' -> 'command' fits. Still accepted.
 
 **Context.** St John Cassian (died about 435) visited the monks of Egypt with his friend Germanus and later wrote down their Conferences in Gaul; in the tenth, Abba Isaac of Scetis teaches the way to unceasing prayer. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, opens his book Orthodox Prayer Life with a chapter on what prayer is. St Peter of Damaskos, a Byzantine monk of the twelfth century, wrote A Treasury of Divine Knowledge, found in the third volume of the Philokalia; this passage comes from his discussion of God's gifts to every person.
 
 Abba Isaac names the goal plainly: a mind cleansed of carnal desires, lifted day by day towards spiritual things, until the whole life and every thought of the heart become one continuous prayer. Fr Matthew shows why so much is at stake. Prayer, he writes, is the bond that links us to God, and in it we discover our own divine image, stamped with the likeness of the Holy Trinity. Without prayer that image loses its glory. Unceasing prayer, then, is not an extra devotion for a few; it is the life for which we were made. St Peter of Damaskos shows how an ordinary day can be turned towards that goal. When we see the light, we remember who gave it; when we look at the sky, the earth and the sea, we marvel and glorify their Creator; when we dress, we thank the One who provides. If everything we do becomes an occasion for glorifying God, he says, we are praying without ceasing.
 
-The Psalmist sings this resolve: [[s1]]. St Paul's command [[s2]] is the very word St Peter is explaining in this passage, and he does not read it as an impossible ideal but as an invitation to let every moment be turned towards God. Abba Isaac's continuous prayer and St Peter's daily thanksgiving are not two paths. The first is the end; the second is a way of beginning, one gift at a time, in the light of morning, in a meal, in the clothes we put on.
+The Psalmist sings this resolve: [[s1]]. St Paul's command [[s2]] is the very command St Peter is explaining in this passage, and he does not read it as an impossible ideal but as an invitation to let every moment be turned towards God. Abba Isaac's continuous prayer and St Peter's daily thanksgiving are not two paths. The first is the end; the second is a way of beginning, one gift at a time, in the light of morning, in a meal, in the clothes we put on.
 
 **For today.** Which three ordinary things you will see or use today can become reminders to give glory to God?
 
 - [s1] Ps 33:1 (brenton): I will bless the Lord at all times: his praise shall be continually in my mouth
-- [s2] 1 Thess 5:17 (kjv): Pray without ceasing
+- [s2] 1 Thess 5:17 (rsv): Pray constantly
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## prayer-08 · Prayer, Mother of the Virtues
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept. Read Mark, Righteous by Works 16-53 (35 sits beside 36: 'whatever we do without prayer and without hope in God' is defective), Isaac Hom. 66 (love as fruit of prayer; prayer as mortification and self-denial), Unseen Warfare I.16 in full (morning arming), Jn 15:1-10 and Eph 6:10-18. The day's new theme, 'prayer, mother of the virtues' (root of the virtues and chief weapon of the struggle), is genuinely carried by all three: Mark (mother of the virtues), Isaac (prayer as self-denial), Unseen Warfare (the Name as the chief weapon). Unseen Warfare is credited to the book and its editors, never 'St Theophan says', and is the application, not the core: placement sound. Fixed in place (our words): (1) context note claimed Isaac speaks of 'truth, love and prayer as fruits of the soul's purification'; Isaac makes love the fruit of prayer, so now 'speaks of truth, of love as the fruit of prayer, and of prayer itself'; (2) 'Prayer is this abiding... they are not first manufactured by our effort and then offered to God' equated prayer with abiding (Jn 15 also joins abiding to keeping the commandments, 15:10) and risked setting grace against the effort Unseen Warfare demands; now 'In prayer we abide in Him, and the virtues are the fruit of that abiding; they do not grow from our effort alone, apart from Him' (cf. Mark 36).
+Reviewer's notes: Accept. Read Mark, Righteous by Works 16-53 (35 sits beside 36: 'whatever we do without prayer and without hope in God' is defective), Isaac Hom. 66 (love as fruit of prayer; prayer as mortification and self-denial), Unseen Warfare I.16 in full (morning arming), Jn 15:1-10 and Eph 6:10-18. The day's new theme, 'prayer, mother of the virtues' (root of the virtues and chief weapon of the struggle), is genuinely carried by all three: Mark (mother of the virtues), Isaac (prayer as self-denial), Unseen Warfare (the Name as the chief weapon). Unseen Warfare is credited to the book and its editors, never 'St Theophan says', and is the application, not the core: placement sound. Fixed in place (our words): (1) context note claimed Isaac speaks of 'truth, love and prayer as fruits of the soul's purification'; Isaac makes love the fruit of prayer, so now 'speaks of truth, of love as the fruit of prayer, and of prayer itself'; (2) 'Prayer is this abiding... they are not first manufactured by our effort and then offered to God' equated prayer with abiding (Jn 15 also joins abiding to keeping the commandments, 15:10) and risked setting grace against the effort Unseen Warfare demands; now 'In prayer we abide in Him, and the virtues are the fruit of that abiding; they do not grow from our effort alone, apart from Him' (cf. Mark 36). | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Mark the Monk, an ascetic writer of the fifth century, wrote On Those who Think that They are Made Righteous by Works, short texts in the Philokalia on grace, works and prayer. St Isaac the Syrian, the seventh-century Bishop of Nineveh, speaks in his sixty-sixth homily of truth, of love as the fruit of prayer, and of prayer itself. Unseen Warfare, a work of Western origin edited for Orthodox readers by St Nicodemus the Hagiorite and St Theophan the Recluse, counsels in its sixteenth chapter how to begin each day's struggle against the passions.
 
@@ -1529,32 +1601,34 @@ The Lord Himself gives the reason why prayer bears the virtues: [[s1]]. In praye
 
 **For today.** Before my first task today, can I turn to Christ with the Jesus Prayer and bold hope in Him?
 
-- [s1] Jn 15:4 (kjv): As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me
-- [s2] Eph 6:18 (kjv): Praying always with all prayer and supplication in the Spirit, and watching thereunto with all perseverance
+- [s1] Jn 15:4 (rsv): As the branch cannot bear fruit by itself, unless it abides in the vine, neither can you, unless you abide in me
+- [s2] Eph 6:18 (rsv): Pray at all times in the Spirit, with all prayer and supplication. To that end keep alert with all perseverance
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['mark-works-035', 'isaac-hom-066-07', 'unseen-warfare-1-16-p0077'], 'previous_selection_reason': "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Rejected: set coheres around prayer's primacy, not the day theme 'unceasing prayer'. Repair: swap the application (see half2_proposals.json) or retitle the day. Min 3."}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': ["context_note: 'speaks in his sixty-sixth homily of truth, love and prayer as fruits of the soul's purification.' -> 'speaks in his sixty-sixth homily of truth, of love as the fruit of prayer, and of prayer itself.'", "paragraphs[1]: 'Prayer is this abiding, and the virtues are its fruit; they are not first manufactured by our effort and then offered to God.' -> 'In prayer we abide in Him, and the virtues are the fruit of that abiding; they do not grow from our effort alone, apart from Him.'"]}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## prayer-09 · God is with us; are we with Him?
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theophan Letter 42, Silouan (opening of 'On Prayer') and Macarius Hom. 9.13 read in context; Macarius' severing from 'the love of the world' is rightly glossed as attachment, and his counsel is applied to work and obedience without stretching. Ps 15:8 (16:8 KJV) and Acts 17:28 checked and apt.
+Reviewer's notes: Accepted. Theophan Letter 42, Silouan (opening of 'On Prayer') and Macarius Hom. 9.13 read in context; Macarius' severing from 'the love of the world' is rightly glossed as attachment, and his counsel is applied to work and obedience without stretching. Ps 15:8 (16:8 KJV) and Acts 17:28 checked and apt. fix round 1 re-check (2026-11-28, theological-reviewer-A): Re-cut Macarius 9.13 excerpt (sever yourselves from the love of the world ... business and care and quest) read in Mason p. 74; the meditation now gives the excerpt and marks the rest (body busy with obedience, mind not parted from the Lord) as he goes on, which matches the source. Acts 17:28 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Theophan the Recluse (1815–1894), a Russian bishop who lived his last decades in seclusion, wrote The Spiritual Life as letters to a young woman; here he speaks of the unceasing remembrance of God. St Silouan the Athonite (1866–1938), a Russian peasant who became a monk of the Monastery of St Panteleimon on Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage opens his chapter on prayer. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here urge an undivided love for the Lord. By the world Macarius means attachment to passing things.
 
-St Theophan points to a simple asymmetry. God is everywhere, always with us, by us and in us; but we are not always with Him, because we do not remember Him. And because we forget, we let ourselves do many things we would never do if we remembered. St Silouan traces the same line from the other end. Whoever loves the Lord is mindful of Him, and the thought of God begets prayer; without prayer the soul does not abide in God's love, for the grace of the Holy Spirit comes through prayer. Prayer in turn keeps a man from sin, because the praying mind stands humbly before the face of the Lord. St Macarius brings this into working life. We are to attach our souls to the Lord alone; and when the body must be busy with tasks and obedience laid on us for God's sake, the mind is not to be parted from its love and longing for Him. Remembrance is not a retreat from duty but the heart's direction within it.
+St Theophan points to a simple asymmetry. God is everywhere, always with us, by us and in us; but we are not always with Him, because we do not remember Him. And because we forget, we let ourselves do many things we would never do if we remembered. St Silouan traces the same line from the other end. Whoever loves the Lord is mindful of Him, and the thought of God begets prayer; without prayer the soul does not abide in God's love, for the grace of the Holy Spirit comes through prayer. Prayer in turn keeps a man from sin, because the praying mind stands humbly before the face of the Lord. St Macarius brings this into working life. We are to sever ourselves from the love of the world and keep the Lord alone as our business, care and quest; and, he goes on, when the body must be busy with tasks and obedience laid on us for God's sake, the mind is not to be parted from its love and longing for Him. Remembrance is not a retreat from duty but the heart's direction within it.
 
 The Psalmist describes this habit of soul: [[s1]]. St Paul, speaking to the Athenians, said of the God they did not know [[s2]]. The Lord is nearer than our own breath; what is missing is our turning towards Him. St Theophan's remedy and St Macarius' counsel meet here: to set the Lord before us in the midst of what we are already doing.
 
 **For today.** During your work today, what simple sign could remind you to turn your mind back to the Lord who is already with you?
 
 - [s1] Ps 15:8 (brenton): I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved
-- [s2] Acts 17:28 (kjv): For in him we live, and move, and have our being
+- [s2] Acts 17:28 (rsv): In him we live and move and have our being
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## prayer-10 · The heart as the place of God
 
@@ -1599,7 +1673,7 @@ The Psalmist knew this kindling: [[s1]]. Moses, preparing Israel to enter a land
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Palamas Three Texts 1 (virtues fit us, prayer unites), Isaac Hom. 23 (keys and the silent inner chamber; context shows this is the threshold of what is beyond prayer) and Macarius Hom. 6.3 (quiet, no offence to others) agree. Reading the 'closet' of Mt 6:6 as also the inner chamber is patristic. Ps 45:10 (46:10 KJV) checked.
+Reviewer's notes: Accepted. Palamas Three Texts 1 (virtues fit us, prayer unites), Isaac Hom. 23 (keys and the silent inner chamber; context shows this is the threshold of what is beyond prayer) and Macarius Hom. 6.3 (quiet, no offence to others) agree. Reading the 'closet' of Mt 6:6 as also the inner chamber is patristic. Ps 45:10 (46:10 KJV) checked. fix round 1 re-check (2026-11-28): Mt 6:6 RSV checked; 'room' still carries 'the closed door'. Still accepted.
 
 **Context.** St Gregory Palamas (1296–1359), an Athonite monk who became Archbishop of Thessalonica and defended the hesychasts, wrote Three Texts on Prayer and Purity of Heart, found in the fourth volume of the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, speaks here, in his Ascetical Homilies, of pure prayer. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here warn against noisy and showy prayer. Pure prayer is prayer freed from distraction, in which the mind stands before God alone.
 
@@ -1609,17 +1683,18 @@ The Lord gave the same instruction: [[s1]]. The closed door of the Gospel is bot
 
 **For today.** Before you pray today, how will you shut the door, outwardly and inwardly, and gather your attention in quiet?
 
-- [s1] Mt 6:6 (kjv): But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret
+- [s1] Mt 6:6 (rsv): But when you pray, go into your room and shut the door and pray to your Father who is in secret
 - [s2] Ps 45:10 (brenton): Be still, and know that I am God
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## prayer-13 · Prayer without distraction
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Lay life is not condemned: the meditation reads Climacus 27.21 within Step 27 on stillness as describing the noise surrounding the mind, not dismissing the prayer of those in the world, and closes with 'whatever our state of life'; Martha's service is not rejected (Lk 10:41-42 checked in full). Fixed in place: 'the Emperor still hears their petition' asserted more than Climacus says; now 'they too bring their petition before the Emperor', which is what the saying states. Maximos 2.1 (Love) and Macarius Hom. 15.13 faithful; dates accurate.
+Reviewer's notes: Accepted with one fix in our words. Lay life is not condemned: the meditation reads Climacus 27.21 within Step 27 on stillness as describing the noise surrounding the mind, not dismissing the prayer of those in the world, and closes with 'whatever our state of life'; Martha's service is not rejected (Lk 10:41-42 checked in full). Fixed in place: 'the Emperor still hears their petition' asserted more than Climacus says; now 'they too bring their petition before the Emperor', which is what the saying states. Maximos 2.1 (Love) and Macarius Hom. 15.13 faithful; dates accurate. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Maximos the Confessor (about 580–662), a Byzantine monk and theologian who suffered for the faith, wrote Four Hundred Texts on Love, found in the second volume of the Philokalia. St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent in thirty steps; this saying comes from Step 27, on stillness, where he compares those living in quiet with those in the busy world. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here teach how to examine the heart at prayer. Distraction means the mind wandering from God during prayer.
 
@@ -1629,36 +1704,38 @@ In the house of Martha the Lord said to her, as she was busy serving Him, [[s1]]
 
 **For today.** When your mind wanders at prayer today, what does it run towards, and what does that show you about where your love is?
 
-- [s1] Lk 10:41-42 (kjv): Martha, Martha, thou art careful and troubled about many things: But one thing is needful
+- [s1] Lk 10:41-42 (rsv): Martha, Martha, you are anxious and troubled about many things; one thing is needful
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted with fixes in our words, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## prayer-14 · Praying as a little child
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. The Paraphrase (Symeon Metaphrastis, 10th c., Philokalia vol. 3), Silouan ('Spiritual Warfare', written from his own experience of pride, as the context shows) and Isaac Hom. 72 (simplicity, not 'knowledge') agree. Ps 130:1 (131:1 KJV) and Lk 18:13-14 checked.
+Reviewer's notes: Accepted. The Paraphrase (Symeon Metaphrastis, 10th c., Philokalia vol. 3), Silouan ('Spiritual Warfare', written from his own experience of pride, as the context shows) and Isaac Hom. 72 (simplicity, not 'knowledge') agree. Ps 130:1 (131:1 KJV) and Lk 18:13-14 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 18:13 RSV (standing far off; God, be merciful). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** A Paraphrase of the Homilies of St Macarius, made by St Symeon Metaphrastis in the tenth century and found in the third volume of the Philokalia, distils the Macarian teaching on prayer and the virtues. St Silouan the Athonite (1866–1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his chapter on spiritual warfare. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, gives here, in his Ascetical Homilies, a counsel on how to stand before God. By knowledge Isaac means human cleverness.
 
 The Macarian Paraphrase sets the measure for all prayer. Unless humility and love, simplicity and goodness regulate it, prayer becomes a pretence of prayer and profits us nothing; and the same is true of fasting, vigil, psalmody and every labour undertaken for virtue. St Silouan, writing from bitter experience, names the obstacle. The Lord often seems not to hear us, because we are proud, or because what we ask would not be for our good. Pride is hard to see in oneself, and the Lord lets the proud feel their helplessness until they humble themselves. Then the enemy is defeated, and the soul finds deep quiet in God. St Isaac shows the posture in which such prayer is offered. When you fall down before God, become in your own thought like an ant, like a creeping thing, like a small child who cannot yet speak clearly. Say nothing before Him with cleverness, but draw near with a child's mind, so that you may be counted worthy of the care a father gives his little children.
 
-The Psalmist describes this smallness: [[s1]]. In the Gospel the publican stood afar off and said only [[s2]], and the Lord said that he went home justified. What the Paraphrase requires, Silouan's experience confirms, and Isaac's image makes simple enough to bring into prayer today.
+The Psalmist describes this smallness: [[s1]]. In the Gospel the publican stood far off and said only [[s2]], and the Lord said that he went home justified. What the Paraphrase requires, Silouan's experience confirms, and Isaac's image makes simple enough to bring into prayer today.
 
 **For today.** In your prayer today, can you lay aside fine words and explanations and speak to God as simply as a small child?
 
 - [s1] Ps 130:1 (brenton): O Lord, my heart is not exalted, neither have mine eyes been haughtily raised
-- [s2] Lk 18:13-14 (kjv): God be merciful to me a sinner
+- [s2] Lk 18:13-14 (rsv): God, be merciful to me a sinner
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## prayer-15 · Words, mind and heart together
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theoliptos (prayer as the mind's dialogue with God), Unseen Warfare 1.47 (words, mind and heart yoked) and Macarius Hom. 33.1 agree. Unseen Warfare is not the core and no Theophan or Arena saying is on the day. Mt 15:8 (from Isaiah) and Mt 22:37 checked.
+Reviewer's notes: Accepted. Theoliptos (prayer as the mind's dialogue with God), Unseen Warfare 1.47 (words, mind and heart yoked) and Macarius Hom. 33.1 agree. Unseen Warfare is not the core and no Theophan or Arena saying is on the day. Mt 15:8 (from Isaiah) and Mt 22:37 checked. fix round 1 re-check (2026-11-28): Mt 15:8 and Mt 22:37 RSV checked; fit. Still accepted.
 
 **Context.** St Theoliptos (about 1250–1322), Metropolitan of Philadelphia in Asia Minor and a teacher of St Gregory Palamas, wrote On Inner Work in Christ and the Monastic Profession, found in the fourth volume of the Philokalia. Unseen Warfare is a Western book on spiritual combat that St Nicodemus of the Holy Mountain reworked in the eighteenth century and St Theophan the Recluse revised in the nineteenth; this passage comes from its chapter on inner prayer. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here teach continual and attentive prayer. The heart, for all three, is the inner centre of the person.
 
@@ -1668,17 +1745,18 @@ The Lord, quoting Isaiah, named the opposite: [[s1]]. And when asked for the fir
 
 **For today.** Choose one short prayer you say every day: can you say it today slowly, understanding each word and letting your heart follow?
 
-- [s1] Mt 15:8 (kjv): This people draweth nigh unto me with their mouth, and honoureth me with their lips; but their heart is far from me
-- [s2] Mt 22:37 (kjv): Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind
+- [s1] Mt 15:8 (rsv): This people honors me with their lips, but their heart is far from me
+- [s2] Mt 22:37 (rsv): You shall love the Lord your God with all your heart, and with all your soul, and with all your mind
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## prayer-16 · Prayer shows the state of the soul
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Theophan Letter 45 (barometer), Peter of Damaskos (requests bring us to contrition) and Matthew Part 3 ch. 16 (test motive and aim) agree; nothing reduces prayer to self-analysis. Fixed in place: 'not by thinking about our souls but by praying and noticing what happens' was the writer's own opposition, not Theophan's; now 'Prayer itself becomes a means of self-observation: in it we learn the truth about where we stand before God.' Mt 6:8 and Ps 138:23 (139:23 KJV) checked.
+Reviewer's notes: Accepted with one fix in our words. Theophan Letter 45 (barometer), Peter of Damaskos (requests bring us to contrition) and Matthew Part 3 ch. 16 (test motive and aim) agree; nothing reduces prayer to self-analysis. Fixed in place: 'not by thinking about our souls but by praying and noticing what happens' was the writer's own opposition, not Theophan's; now 'Prayer itself becomes a means of self-observation: in it we learn the truth about where we stand before God.' Mt 6:8 and Ps 138:23 (139:23 KJV) checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Theophan the Recluse (1815–1894), a Russian bishop who lived his last decades in seclusion, wrote The Spiritual Life as letters to a young woman; this saying comes from his letter on undistracted prayer. St Peter of Damaskos, a Byzantine monk of the twelfth century, wrote A Treasury of Divine Knowledge, found in the third volume of the Philokalia; here he explains why we make requests of God at all. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, wrote Orthodox Prayer Life; this passage opens a chapter on why prayer fades when we lose sight of its purpose. Contrition is the heart's sorrow before God.
 
@@ -1688,37 +1766,39 @@ The Lord Himself said of the Father [[s1]]. Our asking adds nothing to God's kno
 
 **For today.** After you pray today, ask yourself honestly: what moved me to pray, and what was I really seeking from God?
 
-- [s1] Mt 6:8 (kjv): your Father knoweth what things ye have need of, before ye ask him
+- [s1] Mt 6:8 (rsv): your Father knows what you need before you ask him
 - [s2] Ps 138:23 (brenton): Prove me, O God, and know my heart; examine me, and know my paths
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted with fixes in our words, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## prayer-17 · The fire of prayer
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Ilias 105 (iron in fire; the soul remains the same), Macarius Hom. 15.22 and Theophan Letter 71 (context: prayer neglected after quick help, to be acquired again from the beginning and asked of the Lord) agree. Iron-in-fire as union without destruction of nature, with 2 Pet 1:4, is the Orthodox reading; Rev 2:4 checked. Ilias late 11th-early 12th c. per Philokalia.
+Reviewer's notes: Accepted. Ilias 105 (iron in fire; the soul remains the same), Macarius Hom. 15.22 and Theophan Letter 71 (context: prayer neglected after quick help, to be acquired again from the beginning and asked of the Lord) agree. Iron-in-fire as union without destruction of nature, with 2 Pet 1:4, is the Orthodox reading; Rev 2:4 checked. Ilias late 11th-early 12th c. per Philokalia. fix round 1 re-check (2026-11-28, theological-reviewer-A): 2 Pet 1:4 and Rev 2:4 RSV (the love you had at first); our closing sentence adjusted to match and true to Rev 2:5. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Ilias the Presbyter, a Byzantine monk and priest of the eleventh or twelfth century, compiled A Gnomic Anthology of short sayings on prayer and the virtues, found in the third volume of the Philokalia. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here speak of how God answers the soul that loves Him. St Theophan the Recluse (1815–1894), a Russian bishop who lived his last decades in seclusion, wrote The Spiritual Life as letters to a young woman; here he tells her why her prayer had grown cold. The fire in these sayings is the grace of God in prayer.
 
 Ilias the Presbyter uses the image of iron in a forge. When the soul pays no attention to outward things and is gathered in prayer, a flame surrounds it as fire surrounds iron, and makes it wholly incandescent. The soul remains what it is, yet it can no longer be touched, as red-hot iron cannot be held in the hand. St Macarius explains where this fire comes from. If a man loves God, God mingles His own love with him; whatever part of yourself you offer to Him, He mingles a like part of His own with your soul, so that your love and your prayer become pure. The fire is not something we produce; it is God's answer to what we give. St Theophan, writing to someone whose prayer had cooled, shows how to keep offering. First zeal belongs to what is done for the first time. So go to prayer as if you have never yet prayed properly and only now want to begin, and you will always pray with first zeal.
 
-St Peter writes that we are called to become [[s1]]. Ilias' iron, which stays iron while it glows, pictures that union: grace transfigures the soul without destroying what it is. The Lord's warning to the church at Ephesus shows the danger Theophan addresses: [[s2]]. First love is not recovered by feeling but by beginning again.
+St Peter writes that we are called to become [[s1]]. Ilias' iron, which stays iron while it glows, pictures that union: grace transfigures the soul without destroying what it is. The Lord's warning to the church at Ephesus shows the danger Theophan addresses: [[s2]]. The love we had at first is recovered not by feeling but by beginning again.
 
 **For today.** Can you begin your prayer tonight as though it were the first time you had ever truly prayed?
 
-- [s1] 2 Pet 1:4 (kjv): partakers of the divine nature
-- [s2] Rev 2:4 (kjv): I have somewhat against thee, because thou hast left thy first love
+- [s1] 2 Pet 1:4 (rsv): partakers of the divine nature
+- [s2] Rev 2:4 (rsv): I have this against you, that you have abandoned the love you had at first
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## purity-of-heart-01 · The aim behind the deed
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Damaskos (purpose; context confirms acts done for praise or gain lose their goodness), Isaac Hom. 40 and Abba Anthony 35 agree. 1 Kgdms 16:7 (Eliab passed over, David chosen) and Lk 14:28 checked.
+Reviewer's notes: Accepted. Damaskos (purpose; context confirms acts done for praise or gain lose their goodness), Isaac Hom. 40 and Abba Anthony 35 agree. 1 Kgdms 16:7 (Eliab passed over, David chosen) and Lk 14:28 checked. fix round 1 re-check (2026-11-28): Lk 14:28 RSV checked; fits. Still accepted.
 
 **Context.** The short treatise On the Virtues and the Vices, found in the second volume of the Philokalia, is attributed to St John of Damaskos (died about 750), a monk of the Lavra of St Sabas near Jerusalem; here he explains that a good act is good only when rightly done. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, writes in his Ascetical Homilies of the purpose behind ascetic labours. St Antony the Great (about 251–356), the father of monks in Egypt, speaks in the Sayings of the Desert Fathers, the collection of brief words and deeds of the early monks. Purpose means the inward aim of an act.
 
@@ -1729,36 +1809,38 @@ When Samuel came to anoint a king among the sons of Jesse, he admired the eldest
 **For today.** Before one good thing you plan to do today, will you stop and ask honestly what you are doing it for, and for whom?
 
 - [s1] 1 Kgdms 16:7 (brenton): for man looks at the outward appearance, but God looks at the heart
-- [s2] Lk 14:28 (kjv): which of you, intending to build a tower, sitteth not down first, and counteth the cost
+- [s2] Lk 14:28 (rsv): which of you, desiring to build a tower, does not first sit down and count the cost
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## purity-of-heart-02 · A heart that is a sanctuary
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Gregory of Sinai (heart as sanctuary in this life), Macarius Hom. 28.5 (inner eyes recognise the Bridegroom) and Amma Sarah 5 agree; synergy correctly stated ('not achieved by our effort alone'). Mt 5:8 and Ps 50:10 (51:10 KJV) checked.
+Reviewer's notes: Accepted. Gregory of Sinai (heart as sanctuary in this life), Macarius Hom. 28.5 (inner eyes recognise the Bridegroom) and Amma Sarah 5 agree; synergy correctly stated ('not achieved by our effort alone'). Mt 5:8 and Ps 50:10 (51:10 KJV) checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Macarius Hom. 28.5 re-cut to 'eyes deeper within than these eyes, and a hearing deeper within'; the meaning now matches the excerpt, and the friend/Bridegroom image is marked 'he continues' (verified in the same paragraph, Mason p. 216). Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Gregory of Sinai (died 1346), a monk of Sinai who taught stillness and prayer on Mount Athos and in the Balkans, wrote On Commandments and Doctrines, a set of short chapters in the fourth volume of the Philokalia. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here speak of the soul's inner senses. Amma Sarah, a desert mother of the fourth or fifth century who lived for many years as a solitary in Egypt, speaks in the Sayings of the Desert Fathers. Amma, mother, is the title the desert monks gave a spiritual elder among the women.
 
-St Gregory of Sinai speaks of the heart as a sanctuary. Even before the life to come, a heart free of distracting thoughts and moved by the Spirit is a true sanctuary, where everything is done and said spiritually. Without this, he says, our other virtues may make us a stone fit for God's temple, but we will not ourselves be a temple or a celebrant of the Spirit. St Macarius describes what such a heart is able to see. There are eyes deeper than these eyes and a hearing deeper than this hearing. As the bodily eyes recognise the face of a friend, so the eyes of the faithful soul, enlightened by God's light, recognise the true Friend, the longed-for Bridegroom, the Lord. Amma Sarah brings this vision down into our dealings with others. If she prayed that everyone should approve of her conduct, she says, she would end up a penitent at every door; instead she prays that her heart may be pure towards all. Purity before God and purity towards our neighbour are one gift.
+St Gregory of Sinai speaks of the heart as a sanctuary. Even before the life to come, a heart free of distracting thoughts and moved by the Spirit is a true sanctuary, where everything is done and said spiritually. Without this, he says, our other virtues may make us a stone fit for God's temple, but we will not ourselves be a temple or a celebrant of the Spirit. St Macarius describes what such a heart is able to see. There are eyes deeper than these eyes and a hearing deeper than this hearing. As the bodily eyes recognise the face of a friend, he continues, so the eyes of the faithful soul, enlightened by God's light, recognise the true Friend, the longed-for Bridegroom, the Lord. Amma Sarah brings this vision down into our dealings with others. If she prayed that everyone should approve of her conduct, she says, she would end up a penitent at every door; instead she prays that her heart may be pure towards all. Purity before God and purity towards our neighbour are one gift.
 
 The Lord promised [[s1]]. The Fathers do not treat this as a reward reserved for heaven alone; St Gregory and St Macarius speak of a sanctuary and a sight already begun here. The Psalm gives the prayer by which we ask for it, the prayer Amma Sarah chose over the approval of others: [[s2]]. A clean heart is not achieved by our effort alone; it is created by God in those who ask.
 
 **For today.** Whose approval are you most anxious to win, and can you pray today instead for a heart that is pure towards that person?
 
-- [s1] Mt 5:8 (kjv): Blessed are the pure in heart: for they shall see God
+- [s1] Mt 5:8 (rsv): Blessed are the pure in heart, for they shall see God
 - [s2] Ps 50:10 (brenton): Create in me a clean heart, O God; and renew a right spirit in my inward parts
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## purity-of-heart-03 · Where the Mind Dwells
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept. Read Cassian, On the Holy Fathers of Sketis pp. 94-97 (Abba Moses: purity of heart the immediate purpose, the kingdom the goal; rage over a needle; renunciation for love), Maximos, Theology I.5-18, Macarius Hom. 27.16-21 (Macarius himself cites Mt 6:21), and Ps 50:10. Sound and coherent. Fixed in place (our words): 'St Maximos shows why the same outward life can soften or harden' -> 'why the same light of God can soften one soul and harden another': in Maximos it is the one Sun of righteousness that softens wax and hardens clay.
+Reviewer's notes: Accept. Read Cassian, On the Holy Fathers of Sketis pp. 94-97 (Abba Moses: purity of heart the immediate purpose, the kingdom the goal; rage over a needle; renunciation for love), Maximos, Theology I.5-18, Macarius Hom. 27.16-21 (Macarius himself cites Mt 6:21), and Ps 50:10. Sound and coherent. Fixed in place (our words): 'St Maximos shows why the same outward life can soften or harden' -> 'why the same light of God can soften one soul and harden another': in Maximos it is the one Sun of righteousness that softens wax and hardens clay. fix round 1 re-check (2026-11-28, theological-reviewer-A): Mt 6:21 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St John Cassian (c. 360-c. 435) wrote for Abba Leontios an account of the Fathers of Scetis and their teaching on discrimination, found in the Philokalia; here Abba Moses explains to Cassian and Germanos the purpose of the monastic life. St Maximos the Confessor (c. 580-662), the monk and theologian who suffered for the faith, wrote Two Hundred Texts on Theology and the Incarnate Dispensation, also in the Philokalia. The Fifty Spiritual Homilies attributed to St Macarius of Egypt speak, in the twenty-seventh homily, of the fear and trembling with which Christians guard the treasure of grace.
 
@@ -1768,18 +1850,19 @@ St Macarius goes on at once to recall the Lord's words: [[s1]]. Outward renuncia
 
 **For today.** Where did my mind wander today, and what small thing still holds a piece of my heart?
 
-- [s1] Mt 6:21 (kjv): For where your treasure is, there will your heart be also
+- [s1] Mt 6:21 (rsv): For where your treasure is, there will your heart be also
 - [s2] Ps 50:10 (brenton): Create in me a clean heart, O God; and renew a right spirit in my inward parts
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['cassian-discrimination-p0095', 'maximos-theology1-012', 'cassian-conf-03-07'], 'previous_selection_reason': "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Rejected: two Cassian sayings with one teaching. Repair: swap cassian-conf-03-07 (see half2_proposals.json). Min 3."}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': ["paragraphs[0]: 'St Maximos shows why the same outward life can soften or harden.' -> 'St Maximos shows why the same light of God can soften one soul and harden another.'"]}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## purity-of-heart-04 · Christ portrayed in the soul
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Macarius Hom. 30.4 (Christ the painter, context: birth from above), Nikitas 23 and Cassian's Theonas (Conf. 21.26, daily firstfruits) agree; the ardour is stated to be Christ's work, not ours. 2 Cor 3:18 and Ps 5:4 (5:3 KJV) checked.
+Reviewer's notes: Accepted. Macarius Hom. 30.4 (Christ the painter, context: birth from above), Nikitas 23 and Cassian's Theonas (Conf. 21.26, daily firstfruits) agree; the ardour is stated to be Christ's work, not ours. 2 Cor 3:18 and Ps 5:4 (5:3 KJV) checked. fix round 1 re-check (2026-11-28): 2 Cor 3:18 RSV checked; 'being changed into his likeness from one degree of glory to another' fits the painter image even better. Still accepted.
 
 **Context.** The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here speak of the soul born of the Spirit. Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and a disciple of St Symeon the New Theologian, wrote On Spiritual Knowledge, Love and the Perfection of Living, found in the fourth volume of the Philokalia. St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the twenty-first, Abba Theonas speaks of the firstfruits Christians offer to God. Firstfruits are the first portion of a harvest, given to God.
 
@@ -1789,17 +1872,18 @@ St Paul describes the painter's work in his own words: [[s1]]. Theonas' morning 
 
 **For today.** Tomorrow, before you look at your phone or think about the day's business, what will your first thought towards God be?
 
-- [s1] 2 Cor 3:18 (kjv): But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory
+- [s1] 2 Cor 3:18 (rsv): And we all, with unveiled face, beholding the glory of the Lord, are being changed into his likeness from one degree of glory to another
 - [s2] Ps 5:4 (brenton): In the morning thou shalt hear my voice: in the morning will I wait upon thee
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## purity-of-heart-05 · Grace waits for our will
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Theophan Letter 28 (context: grace waits until we incline to it and seek it), Macarius Hom. 8.2 and Shenouda's prayer of dependence stand as synergy, with God's call first (Rev 3:20) and our answer second; no Pelagian framing. Fixed in place: 'how grace then works' implied grace follows our consent, whereas Macarius speaks of grace present 'from our earliest years'; now 'how grace works'. Rev 3:20 and Mt 13:33 checked.
+Reviewer's notes: Accepted with one fix in our words. Theophan Letter 28 (context: grace waits until we incline to it and seek it), Macarius Hom. 8.2 and Shenouda's prayer of dependence stand as synergy, with God's call first (Rev 3:20) and our answer second; no Pelagian framing. Fixed in place: 'how grace then works' implied grace follows our consent, whereas Macarius speaks of grace present 'from our earliest years'; now 'how grace works'. Rev 3:20 and Mt 13:33 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Theophan the Recluse (1815–1894), a Russian bishop who lived his last decades in seclusion, wrote The Spiritual Life as letters to a young woman; here he explains why grace does not act in us by force. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here answer a question about how grace dwells in a person. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, wrote The Life of Repentance and Purity; this prayer comes from a chapter urging us to wrestle with God for help. Grace is God's own life and power given to us.
 
@@ -1809,17 +1893,18 @@ The risen Lord speaks this way to a lukewarm church: [[s1]]. He knocks; He does 
 
 **For today.** Which weakness have you been trying to overcome alone, and can you today ask God, in your own words, to rescue you from it?
 
-- [s1] Rev 3:20 (kjv): Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him
-- [s2] Mt 13:33 (kjv): The kingdom of heaven is like unto leaven, which a woman took, and hid in three measures of meal, till the whole was leavened
+- [s1] Rev 3:20 (rsv): Behold, I stand at the door and knock; if any one hears my voice and opens the door, I will come in to him
+- [s2] Mt 13:33 (rsv): The kingdom of heaven is like leaven which a woman took and hid in three measures of flour, till it was all leavened
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted with fixes in our words, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## purity-of-heart-06 · The inner heaven of dispassion
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Palamas Defence 2 (faculties healed, not destroyed), Climacus 29.2 and Theophan Letter 60 agree; dispassion stated as God's gift with real struggle. Ps 90:13 (91:13 KJV) as treading on the passions/demons is a patristic reading; Mt 5:8 checked.
+Reviewer's notes: Accepted. Palamas Defence 2 (faculties healed, not destroyed), Climacus 29.2 and Theophan Letter 60 agree; dispassion stated as God's gift with real struggle. Ps 90:13 (91:13 KJV) as treading on the passions/demons is a patristic reading; Mt 5:8 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Mt 5:8 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Gregory Palamas (1296–1359), an Athonite monk who became Archbishop of Thessalonica, wrote In Defence of Those who Devoutly Practise a Life of Stillness, found in the fourth volume of the Philokalia. St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent; Step 29 describes dispassion as heaven on earth. St Theophan the Recluse (1815–1894), a Russian bishop who lived in seclusion, wrote The Spiritual Life as letters to a young woman. Dispassion is not indifference but freedom from the passions. The incensive power is the soul's capacity for anger, which can be turned against evil.
 
@@ -1829,17 +1914,18 @@ The Lord's beatitude stands behind Palamas' words: [[s1]]. The Psalm's promise t
 
 **For today.** Which passion most often raises its head in you, and will you meet it today, at its first appearance, with the name of the Lord?
 
-- [s1] Mt 5:8 (kjv): Blessed are the pure in heart: for they shall see God
+- [s1] Mt 5:8 (rsv): Blessed are the pure in heart, for they shall see God
 - [s2] Ps 90:13 (brenton): Thou shalt tread on the asp and basilisk: and thou shalt trample on the lion and dragon
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## purity-of-heart-07 · The Pure Shall See God
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept. Read Macarius Hom. 17.8-14, Cassian Conf. 14.9-10 (Nesteros himself opens ch. 9 with Mt 5:8 and requires practical purification before spiritual knowledge), Silouan, Yearning for God pp. 281-283, and Isa 66:2. The commentary does not set grace against ascetic labour: it speaks of 'a heart made pure and humble' and sets aside only cleverness and human learning, as all three do. No changes.
+Reviewer's notes: Accept. Read Macarius Hom. 17.8-14, Cassian Conf. 14.9-10 (Nesteros himself opens ch. 9 with Mt 5:8 and requires practical purification before spiritual knowledge), Silouan, Yearning for God pp. 281-283, and Isa 66:2. The commentary does not set grace against ascetic labour: it speaks of 'a heart made pure and humble' and sets aside only cleverness and human learning, as all three do. No changes. fix round 1 re-check (2026-11-28): Mt 5:8 RSV checked. Still accepted.
 
 **Context.** The Fifty Spiritual Homilies attributed to St Macarius of Egypt contrast, in the seventeenth homily, those who only speak of spiritual things with those who have tasted them. St John Cassian (c. 360-c. 435) records in his fourteenth Conference the teaching of Abba Nesteros, an elder of the Egyptian desert, on spiritual knowledge and the understanding of Scripture. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, wrote of his yearning for God in notes published by his disciple, Archimandrite Sophrony.
 
@@ -1849,12 +1935,13 @@ This is the promise of the Beatitude: [[s1]]. The Fathers do not make this visio
 
 **For today.** Where do I lean on my own cleverness today, instead of humbling myself before God?
 
-- [s1] Mt 5:8 (kjv): Blessed are the pure in heart: for they shall see God
+- [s1] Mt 5:8 (rsv): Blessed are the pure in heart, for they shall see God
 - [s2] Isa 66:2 (brenton): to whom will I have respect, but to the humble and meek, and the man that trembles at my words
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['macarius-hom-17-10', 'cassian-conf-14-09-b', 'ward-epiphanius-011'], 'previous_selection_reason': "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Rejected: theme drift and two senses of knowledge. Repair: swap ward-epiphanius-011 (see half2_proposals.json). Min 3."}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': []}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## purity-of-heart-08 · Living before the holy God
 
@@ -1880,7 +1967,7 @@ The Psalm states the principle Isaac begins with: [[s1]]. The prophet Isaiah, wh
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Palamas Xenia 42 (context: the body still needs hardship, so fasting is placed beneath prayer, not rejected), Nikitas 51 (context 50: creation is good) and Silouan ('On Grace') agree. Mt 15:19 and Titus 1:15 checked.
+Reviewer's notes: Accepted. Palamas Xenia 42 (context: the body still needs hardship, so fasting is placed beneath prayer, not rejected), Nikitas 51 (context 50: creation is good) and Silouan ('On Grace') agree. Mt 15:19 and Titus 1:15 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Gregory Palamas (1296–1359), an Athonite monk who became Archbishop of Thessalonica, wrote a long letter To the Most Reverend Nun Xenia on the passions and virtues, found in the fourth volume of the Philokalia. Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople, wrote On the Practice of the Virtues, also in the Philokalia. St Silouan the Athonite (1866–1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his chapter on grace. The intellect, or nous, is the inner eye of the soul.
 
@@ -1890,17 +1977,18 @@ The Lord Himself pointed to the source: [[s1]]. St Paul gives the other side, th
 
 **For today.** When an unclean thought comes today, will you turn first to prayer and humility rather than blaming what you saw?
 
-- [s1] Mt 15:19 (kjv): For out of the heart proceed evil thoughts
-- [s2] Titus 1:15 (kjv): Unto the pure all things are pure
+- [s1] Mt 15:19 (rsv): For out of the heart come evil thoughts
+- [s2] Titus 1:15 (rsv): To the pure all things are pure
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## purity-of-heart-10 · The keys to the inner treasury
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Maximos Theology 2.35 (completed by Rom 10:8, as the context shows), Unseen Warfare 2.20 and Silouan ('Concerning Monks') agree; Unseen Warfare not core, no Theophan or Arena that day. Rom 10:8 and 1 Cor 13:3 checked.
+Reviewer's notes: Accepted. Maximos Theology 2.35 (completed by Rom 10:8, as the context shows), Unseen Warfare 2.20 and Silouan ('Concerning Monks') agree; Unseen Warfare not core, no Theophan or Arena that day. Rom 10:8 and 1 Cor 13:3 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rom 10:8 and 1 Cor 13:3 RSV (deliver my body to be burned, but have not love). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Maximos the Confessor (about 580–662), a Byzantine monk and theologian, wrote Two Hundred Texts on Theology and the Incarnate Dispensation of the Son of God, found in the second volume of the Philokalia. Unseen Warfare is a Western book on spiritual combat that St Nicodemus of the Holy Mountain reworked in the eighteenth century and St Theophan the Recluse revised in the nineteenth; this passage comes from its counsel on inner gifts. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage belongs to his chapter on monks. A staretz is an elder and spiritual father.
 
@@ -1910,17 +1998,18 @@ St Maximos completes his own saying with words of St Paul: [[s1]]. Christ is nea
 
 **For today.** Which of the three, obedience, humility or love, is the hole through which your efforts most often drain away?
 
-- [s1] Rom 10:8 (kjv): The word is nigh thee, even in thy mouth, and in thy heart: that is, the word of faith
-- [s2] 1 Cor 13:3 (kjv): though I give my body to be burned, and have not charity, it profiteth me nothing
+- [s1] Rom 10:8 (rsv): The word is near you, on your lips and in your heart (that is, the word of faith which we preach)
+- [s2] 1 Cor 13:3 (rsv): if I deliver my body to be burned, but have not love, I gain nothing
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## repentance-01 · A new foundation at every moment
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Climacus 5.1, John of Karpathos 57 and Abba Silvanus 11 agree. Fixed in place: paragraph 2 attributed to Silvanus the idea that the new start is 'God's gift', whereas his saying stresses labour ('if he works hard'); now 'a new beginning is always within reach of the one who labours, and the Psalm shows that the change is the work of God's right hand' (Ps 76:10, 77:10 KJV). Phil 3:13 checked. Karpathos c. 7th c. per Philokalia.
+Reviewer's notes: Accepted with one fix in our words. Climacus 5.1, John of Karpathos 57 and Abba Silvanus 11 agree. Fixed in place: paragraph 2 attributed to Silvanus the idea that the new start is 'God's gift', whereas his saying stresses labour ('if he works hard'); now 'a new beginning is always within reach of the one who labours, and the Psalm shows that the change is the work of God's right hand' (Ps 76:10, 77:10 KJV). Phil 3:13 checked. Karpathos c. 7th c. per Philokalia. fix round 1 re-check (2026-11-28): Phil 3:13 RSV checked; fits. Still accepted.
 
 **Context.** St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent in thirty steps; Step 5 is on repentance, and this saying is its opening. St John of Karpathos, probably a seventh-century bishop of the island of Karpathos, wrote One Hundred Texts to encourage monks in India who had written to him; they are in the first volume of the Philokalia. Abba Silvanus, a fourth- or fifth-century desert father who lived in Scetis and later at Sinai and in Palestine, answers Abba Moses in the Sayings of the Desert Fathers. Repentance, metanoia in Greek, means a change of mind, a turning back to God.
 
@@ -1931,16 +2020,17 @@ The Psalmist, after a long night of doubt, turns with a fresh beginning: [[s1]].
 **For today.** Where have you been waiting for a better day to begin again, and could you lay that new foundation in this very hour?
 
 - [s1] Ps 76:10 (brenton): And I said, Now I have begun; this is the change of the right hand of the Most High
-- [s2] Phil 3:13 (kjv): forgetting those things which are behind, and reaching forth unto those things which are before
+- [s2] Phil 3:13 (rsv): forgetting what lies behind and straining forward to what lies ahead
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted with fixes in our words, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## repentance-02 · Repentance as daily bread
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one factual fix. Isaac Hom. 46 (second grace), Mark On Repentance 12 (struggle does not purchase the kingdom; no juridical framing) and Theognostos 48 agree. Fixed in place: context note dated Theognostos 'probably of the thirteenth century'; the Philokalia note (vol. 2) says '(? 14th century)', 'perhaps he lived in the fourteenth', so now 'perhaps of the fourteenth century'. Prov 24:16 and Mt 4:17 checked.
+Reviewer's notes: Accepted with one factual fix. Isaac Hom. 46 (second grace), Mark On Repentance 12 (struggle does not purchase the kingdom; no juridical framing) and Theognostos 48 agree. Fixed in place: context note dated Theognostos 'probably of the thirteenth century'; the Philokalia note (vol. 2) says '(? 14th century)', 'perhaps he lived in the fourteenth', so now 'perhaps of the fourteenth century'. Prov 24:16 and Mt 4:17 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, writes in his Ascetical Homilies of repentance as a second grace. St Mark the Monk, an ascetic teacher of the fifth century, wrote a short treatise On Repentance, translated in Counsels on the Spiritual Life. St Theognostos, a Byzantine monk and priest perhaps of the fourteenth century, wrote On the Practice of the Virtues, Contemplation and the Priesthood, found in the second volume of the Philokalia. Compunction is the heart's being pierced with sorrow for sin and longing for God.
 
@@ -1951,16 +2041,17 @@ The wisdom of the Old Testament knows this rhythm of falling and rising: [[s1]].
 **For today.** The next time you fall today, can you turn back to God at once, without panic and without delaying until evening?
 
 - [s1] Prov 24:16 (brenton): For a righteous man will fall seven times, and rise again
-- [s2] Mt 4:17 (kjv): Repent: for the kingdom of heaven is at hand
+- [s2] Mt 4:17 (rsv): Repent, for the kingdom of heaven is at hand
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted with fixes in our words, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## repentance-03 · No stain God cannot wash away
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Karpathos Supplement, Macarius Hom. 4.24 and Shenouda (Life of Faith ch. 2) oppose despair without making light of sin. Ps 50:7 (51:7 KJV) and 1 John 1:9 checked.
+Reviewer's notes: Accepted. Karpathos Supplement, Macarius Hom. 4.24 and Shenouda (Life of Faith ch. 2) oppose despair without making light of sin. Ps 50:7 (51:7 KJV) and 1 John 1:9 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): 1 John 1:9 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St John of Karpathos, probably a seventh-century bishop of the island of Karpathos, added A Supplement to his One Hundred Texts for monks who had written to him; it is in the first volume of the Philokalia. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here urge a quick and hopeful conversion. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, wrote The Life of Faith; this passage comes from its chapter on what faith is. Despair here means losing hope in God's mercy.
 
@@ -1971,76 +2062,80 @@ David, after his great fall, prayed in words the Church still uses: [[s1]]. St J
 **For today.** Is there a sin you secretly believe God cannot wash away, and will you bring it to Him today in faith?
 
 - [s1] Ps 50:7 (brenton): thou shalt wash me, and I shall be made whiter than snow
-- [s2] 1 John 1:9 (kjv): If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness
+- [s2] 1 John 1:9 (rsv): If we confess our sins, he is faithful and just, and will forgive our sins and cleanse us from all unrighteousness
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## repentance-04 · Running to the Father's embrace
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Peter of Damaskos ('That We Should Not Despair'), Silouan ('On Love'; context: the father receives the prodigal without reproach) and Palamas Xenia 70 agree; the meditation guards Silouan's 'death's door' against being read as licence to delay. Lk 15:20 and 15:7 checked.
+Reviewer's notes: Accepted. Peter of Damaskos ('That We Should Not Despair'), Silouan ('On Love'; context: the father receives the prodigal without reproach) and Palamas Xenia 70 agree; the meditation guards Silouan's 'death's door' against being read as licence to delay. Lk 15:20 and 15:7 checked. fix round 1 re-check (2026-11-28): Lk 15:20 and 15:7 RSV checked. Added own-words sentences checked: 'The son has only begun to turn back, and the father is already running to meet him' is exactly Lk 15:20; 'No sin is too great for that welcome' is sound, said of the sinner who repents (Lk 15:7). Still accepted.
 
 **Context.** St Peter of Damaskos, a Byzantine monk of the twelfth century, wrote A Treasury of Divine Knowledge, found in the third volume of the Philokalia; this passage comes from a section on not despairing even after many sins. St Silouan the Athonite (1866–1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage belongs to his chapter on love. St Gregory Palamas (1296–1359), Archbishop of Thessalonica, wrote To the Most Reverend Nun Xenia, also in the Philokalia. Grief, or mourning, is sorrow for sin that leads to God.
 
 St Peter of Damaskos speaks plainly to the one tempted to despair. Even if you are not what you should be, do not despair. It is bad enough to have sinned; why add to it by wronging God, imagining Him powerless? Is He who made this great universe for your sake unable to save your soul? St Silouan uncovers the root of such despair: the soul does not know the Lord. The sinful soul fears death because she thinks He will not forgive. But if people knew how greatly He loves us, no one would despair, for the Lord not only forgives but rejoices exceedingly at a sinner's return. Silouan's words about death's door are not an invitation to delay; they are an assurance that no one who asks is turned away. St Gregory Palamas traces the path of repentant grief through the parable. Its first stage is like the prodigal's return, full of dejection: I am no longer worthy to be called your son. Its fulfilment is the moment when the Father runs out to meet him and embraces him.
 
-The Gospel itself describes that moment: [[s1]]. And the Lord tells what heaven feels at such a return: [[s2]]. Peter's rebuke of despair, Silouan's joy of God and Palamas' embrace all rest on this parable.
+The Gospel itself describes that moment: [[s1]]. The son has only begun to turn back, and the father is already running to meet him. And the Lord tells what heaven feels at such a return: [[s2]]. No sin is too great for that welcome. Peter's rebuke of despair, Silouan's joy of God and Palamas' embrace all rest on this parable.
 
 **For today.** When you feel unworthy to approach God, can you remember the Father running towards the prodigal, and take one step towards Him?
 
-- [s1] Lk 15:20 (kjv): But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him
-- [s2] Lk 15:7 (kjv): joy shall be in heaven over one sinner that repenteth
+- [s1] Lk 15:20 (rsv): But while he was yet at a distance, his father saw him and had compassion, and ran and embraced him and kissed him
+- [s2] Lk 15:7 (rsv): there will be more joy in heaven over one sinner who repents
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## repentance-05 · The image that is never lost
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Palamas 150 Texts 39 (likeness lost, image kept; context: the image is possessed inalienably), Isaac Hom. 48 (chastisement for healing, not revenge) and Theophan Letter 19 agree; no juridical-penal framing. Gen 1:26 (Brenton) and Heb 12:6 checked.
+Reviewer's notes: Accepted. Palamas 150 Texts 39 (likeness lost, image kept; context: the image is possessed inalienably), Isaac Hom. 48 (chastisement for healing, not revenge) and Theophan Letter 19 agree; no juridical-penal framing. Gen 1:26 (Brenton) and Heb 12:6 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Heb 12:6 RSV; 'Discipline is a sign of sonship' follows it (Heb 12:7-8). Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Gregory Palamas (1296–1359), an Athonite monk who became Archbishop of Thessalonica, wrote One Hundred and Fifty Texts on the soul, knowledge and the life of grace, found in the fourth volume of the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, speaks in his Ascetical Homilies of God's correction. St Theophan the Recluse (1815–1894), a Russian bishop who lived in seclusion, wrote The Spiritual Life as letters to a young woman. The Fathers distinguish God's image, given to every human being, from His likeness, the fulfilment of that image in holiness.
 
 St Gregory Palamas teaches the sober truth of the fall. After our forefather's transgression in paradise, we suffered the death of the soul, its separation from God, even before bodily death. We cast away our divine likeness. Yet, he says, we did not lose the divine image. Something of God remains in every person, waiting to be restored. St Isaac shows how God sets about that restoration. One who corrects in order to heal corrects with love; one who seeks vengeance has no love. God chastises with love, not for revenge, far from it, but seeking to make whole His image. Whatever He allows is for healing. St Theophan draws the practical conclusion. Hold firmly to the conviction that our disorder is not natural to us, and do not listen to those who say that this is simply how we are made and nothing can be done. It is not how we are made, and if we undertake our cure, we can do something about it.
 
-The first chapter of Scripture speaks of what God intended for us: [[s1]]. Palamas' distinction between image and likeness has its root here. The Epistle to the Hebrews gives Isaac's teaching in a single line: [[s2]]. Correction is a sign of sonship, not of rejection. Theophan's confidence that we can be cured rests on this: the image remains, and the One who made it is at work to restore it.
+The first chapter of Scripture speaks of what God intended for us: [[s1]]. Palamas' distinction between image and likeness has its root here. The Epistle to the Hebrews gives Isaac's teaching in a single line: [[s2]]. Discipline is a sign of sonship, not of rejection. Theophan's confidence that we can be cured rests on this: the image remains, and the One who made it is at work to restore it.
 
 **For today.** What fault have you excused by saying that is just how I am, and will you begin today to ask God to heal it?
 
 - [s1] Gen 1:26 (brenton): Let us make man according to our image and likeness
-- [s2] Heb 12:6 (kjv): For whom the Lord loveth he chasteneth
+- [s2] Heb 12:6 (rsv): For the Lord disciplines him whom he loves
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## repentance-06 · Bringing the hidden into the light
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Silouan and confession: the meditation states that Silouan's 'no need of other witnesses' is the Spirit's inner assurance of forgiveness and does not set aside the confession commended by Isaac (Hom. 2) and Abba Moses (Conf. 2.10, disclosure to the elders); the question directs the reader to God and to the spiritual father. Ps 31:5 (32:5 KJV) and Jas 5:16 checked.
+Reviewer's notes: Accepted. Silouan and confession: the meditation states that Silouan's 'no need of other witnesses' is the Spirit's inner assurance of forgiveness and does not set aside the confession commended by Isaac (Hom. 2) and Abba Moses (Conf. 2.10, disclosure to the elders); the question directs the reader to God and to the spiritual father. Ps 31:5 (32:5 KJV) and Jas 5:16 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Jas 5:16 RSV (confess your sins). Re-cut Cassian 2.10 excerpt: the clause on thoughts ruling only while hidden is now marked as he goes on to say, matching the source. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, gives this counsel in a homily of short lessons in his Ascetical Homilies. St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the second, Abba Moses speaks of discretion and of opening one's thoughts to the elders. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his chapter on repentance. Confession, for these Fathers, is the disclosure of sins and thoughts to God and to a spiritual father.
 
-St Isaac speaks as a physician of souls. If a sick man recognises his illness, his healing is easy; if he confesses his pain, he draws near its cure. The patient who resists his physician only increases his torment. And there is no unpardonable sin, he says, except the unrepented one. Abba Moses, in Cassian's Conferences, shows why disclosure heals. A wrong thought is weakened at the very moment it is brought to light. Even before the elder has given judgement, confession drags the serpent out of its dark cave and sends it away in disgrace, for evil thoughts rule us only as long as they are hidden in the heart. St Silouan then speaks of what follows repentance. A soul that has lost her peace should repent, and the Lord will forgive her, and joy and peace will return. We need no other witnesses, he says, because the Spirit Himself testifies that our sins are forgiven. Silouan is speaking of the inner assurance of forgiveness, not setting aside the confession Isaac and Moses commend. His token is simple: if you now detest the sin, the Lord has forgiven you.
+St Isaac speaks as a physician of souls. If a sick man recognises his illness, his healing is easy; if he confesses his pain, he draws near its cure. The patient who resists his physician only increases his torment. And there is no unpardonable sin, he says, except the unrepented one. Abba Moses, in Cassian's Conferences, shows why disclosure heals. A wrong thought is weakened at the very moment it is brought to light. Even before the elder has given judgement, confession drags the serpent out of its dark cave and sends it away in disgrace; and, as he goes on to say, evil thoughts rule us only as long as they are hidden in the heart. St Silouan then speaks of what follows repentance. A soul that has lost her peace should repent, and the Lord will forgive her, and joy and peace will return. We need no other witnesses, he says, because the Spirit Himself testifies that our sins are forgiven. Silouan is speaking of the inner assurance of forgiveness, not setting aside the confession Isaac and Moses commend. His token is simple: if you now detest the sin, the Lord has forgiven you.
 
 David describes the same release: [[s1]]. And St James gives the apostolic counsel behind Abba Moses' practice: [[s2]]. What is confessed is healed, and the Spirit gives the peace that confirms it.
 
 **For today.** Is there a thought or sin you keep hidden, and will you bring it to God, and to your spiritual father, at your next opportunity?
 
 - [s1] Ps 31:5 (brenton): I acknowledged my sin, and hid not mine iniquity
-- [s2] Jas 5:16 (kjv): Confess your faults one to another, and pray one for another, that ye may be healed
+- [s2] Jas 5:16 (rsv): Confess your sins to one another, and pray for one another, that you may be healed
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## repentance-07 · The account God will ask of us
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Climacus 7.70 (the closing saying of Step 7), Isaac Hom. 14 and Abba Macarius 27 agree. Mt 5:4 and Ps 6:6 checked.
+Reviewer's notes: Accepted. Climacus 7.70 (the closing saying of Step 7), Isaac Hom. 14 and Abba Macarius 27 agree. Mt 5:4 and Ps 6:6 checked. fix round 1 re-check (2026-11-28): Mt 5:4 RSV checked. Still accepted.
 
 **Context.** St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent; this saying closes Step 7, on joy-making mourning. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, speaks in his Ascetical Homilies of the gift of tears. St Macarius the Great (about 300–390), one of the first monks of Scetis in the Egyptian desert, answers Abba Isaiah in the Sayings of the Desert Fathers, the collection of brief words of the early monks. Mourning, or penthos, is the sorrow of a heart pierced for its sins, which the Fathers call blessed because it leads to comfort.
 
@@ -2050,17 +2145,18 @@ The Lord gave mourning a beatitude: [[s1]]. The Psalmist shows what such mournin
 
 **For today.** Tonight, before sleep, can you spend a few quiet minutes before God sorrowing for your own sins, not anyone else's?
 
-- [s1] Mt 5:4 (kjv): Blessed are they that mourn: for they shall be comforted
+- [s1] Mt 5:4 (rsv): Blessed are those who mourn, for they shall be comforted
 - [s2] Ps 6:6 (brenton): I shall wash my bed every night; I shall water my couch with my tears
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## repentance-08 · Tears that water the soul
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with two fixes in our words. Nikitas 70, Isaac Hom. 54 and Cassian's Pinufius (Conf. 20.10) agree; Pinufius is rightly framed as forbidding dwelling on particular sins, not sorrow for sin. Fixed in place: Isaac's 'plain of limpid purity' had been paraphrased as 'plain of pure stillness', restored to his words; 'The Psalm joins the two kinds of tears that Nikitas distinguishes' stretched Ps 125:5, now 'The Psalm speaks, as Nikitas does, of the harvest that tears bring'. Lk 7:47 checked.
+Reviewer's notes: Accepted with two fixes in our words. Nikitas 70, Isaac Hom. 54 and Cassian's Pinufius (Conf. 20.10) agree; Pinufius is rightly framed as forbidding dwelling on particular sins, not sorrow for sin. Fixed in place: Isaac's 'plain of limpid purity' had been paraphrased as 'plain of pure stillness', restored to his words; 'The Psalm joins the two kinds of tears that Nikitas distinguishes' stretched Ps 125:5, now 'The Psalm speaks, as Nikitas does, of the harvest that tears bring'. Lk 7:47 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and a disciple of St Symeon the New Theologian, wrote On the Practice of the Virtues, found in the fourth volume of the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live as a hermit, speaks in his Ascetical Homilies of tears in prayer. St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the twentieth, Abba Pinufius, an abbot who had sought obscurity as a novice in another monastery, teaches on the end of penitence.
 
@@ -2071,16 +2167,17 @@ The Psalm speaks, as Nikitas does, of the harvest that tears bring: [[s1]]. In t
 **For today.** When you seek compunction today, can you turn your mind towards Christ and His kingdom rather than replaying the details of past sins?
 
 - [s1] Ps 125:5 (brenton): They that sow in tears shall reap in joy
-- [s2] Lk 7:47 (kjv): Her sins, which are many, are forgiven; for she loved much
+- [s2] Lk 7:47 (rsv): Her sins, which are many, are forgiven, for she loved much
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted with fixes in our words, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## repentance-09 · Mourning that keeps us humble
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Macarius Hom. 16.11 (mourning joined to hunger for the good), Theophan Letter 36 (on repentance) and Silouan ('On Humility') agree. Ps 50:3 (51:3 KJV) and 2 Cor 7:10 checked.
+Reviewer's notes: Accepted. Macarius Hom. 16.11 (mourning joined to hunger for the good), Theophan Letter 36 (on repentance) and Silouan ('On Humility') agree. Ps 50:3 (51:3 KJV) and 2 Cor 7:10 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): 2 Cor 7:10 RSV (godly grief ... worldly grief). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here describe the mourning of a soul that has died to God. St Theophan the Recluse (1815–1894), a Russian bishop who lived his last decades in seclusion, wrote The Spiritual Life as letters to a young woman; this passage comes from his letter on repentance. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his chapter on humility. Contrition is a heart broken by sorrow for sin.
 
@@ -2091,36 +2188,38 @@ David prayed [[s1]]. St Paul gives the reason Theophan distinguishes mourning fr
 **For today.** When you notice a fault today, will you simply note it, or will you bring it to God with real sorrow and ask for mercy?
 
 - [s1] Ps 50:3 (brenton): For I am conscious of mine iniquity; and my sin is continually before me
-- [s2] 2 Cor 7:10 (kjv): For godly sorrow worketh repentance to salvation not to be repented of: but the sorrow of the world worketh death
+- [s2] 2 Cor 7:10 (rsv): For godly grief produces a repentance that leads to salvation and brings no regret, but worldly grief produces death
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## repentance-10 · The one sacrifice God accepts
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Brianchaninov ch. 50 (context continues with Ps 50:18-19, so Ps 50:17 is his own), Thalassios 2.75 (providential, not vindictive, suffering) and Silouan ('On the Saints') agree. Ps 50:17 (51:17 KJV) and Heb 12:11 checked.
+Reviewer's notes: Accepted. Brianchaninov ch. 50 (context continues with Ps 50:18-19, so Ps 50:17 is his own), Thalassios 2.75 (providential, not vindictive, suffering) and Silouan ('On the Saints') agree. Ps 50:17 (51:17 KJV) and Heb 12:11 checked. fix round 1 re-check (2026-11-28): Heb 12:11 RSV checked; 'discipline' adjusted to match. Still accepted.
 
 **Context.** St Ignatius Brianchaninov (1807–1867), a Russian bishop and ascetic writer, gave guidance to monks in The Arena; this passage comes from his long chapter on repentance. St Thalassios the Libyan, a seventh-century abbot in Libya and a friend of St Maximos the Confessor, wrote short chapters On Love, Self-control and Life in Accordance with the Intellect, found in the second volume of the Philokalia. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his chapter on the saints. Providence is God's wise care for each person.
 
 St Ignatius Brianchaninov puts repentance at the centre of all offering. From the fallen human spirit God accepts only one sacrifice. Other sacrifices, even the strictest asceticism, are defiled by sin and must first be purified by repentance. This is the one offering of fallen man that God never refuses. Fasting, vigils and labours are not rejected; they become acceptable when a repentant heart offers them. St Thalassios shows that repentance involves a willing acceptance of hardship. If you are not willing to repent by freely choosing to suffer, he says, unsought sufferings will be sent to you by providence. Such trials are not vengeance; they are God's care, calling back those who would not turn on their own. St Silouan turns from warning to encouragement. The saints were people just like us. Many of them began with grievous sins, but through repentance they reached the Kingdom of Heaven. And everyone who reaches the Kingdom does so through repentance, which the merciful Lord granted us by His own sufferings. The door through which the saints entered is open to us.
 
-St Ignatius has in mind the great penitential Psalm: [[s1]]. The Epistle to the Hebrews speaks of the hardship Thalassios describes: [[s2]]. The chastening of Hebrews and the unsought sufferings of Thalassios are the same providence at work. The broken heart offered freely, and the trials received with patience, both become the way into the Kingdom the saints have reached. Silouan's saints, many of whom began in grievous sin, offered that sacrifice, and it was not despised.
+St Ignatius has in mind the great penitential Psalm: [[s1]]. The Epistle to the Hebrews speaks of the hardship Thalassios describes: [[s2]]. The discipline of Hebrews and the unsought sufferings of Thalassios are the same providence at work. The broken heart offered freely, and the trials received with patience, both become the way into the Kingdom the saints have reached. Silouan's saints, many of whom began in grievous sin, offered that sacrifice, and it was not despised.
 
 **For today.** Which of your religious efforts most needs to be offered to God with a humbled heart rather than with quiet satisfaction in yourself?
 
 - [s1] Ps 50:17 (brenton): Sacrifice to God is a broken spirit: a broken and humbled heart God will not despise
-- [s2] Heb 12:11 (kjv): nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby
+- [s2] Heb 12:11 (rsv): later it yields the peaceful fruit of righteousness to those who have been trained by it
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## repentance-11 · The gift of seeing our sins
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Brianchaninov ch. 50 (sight of sins a gift of grace), Shenouda (repentance's progression) and Theoliptos (prostration with the invocation of Christ) agree. Ps 18:12 (19:12 KJV) and Ps 94:6 (95:6 KJV) checked.
+Reviewer's notes: Accepted. Brianchaninov ch. 50 (sight of sins a gift of grace), Shenouda (repentance's progression) and Theoliptos (prostration with the invocation of Christ) agree. Ps 18:12 (19:12 KJV) and Ps 94:6 (95:6 KJV) checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Question now allows 'prostrations or bows'; sound. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Ignatius Brianchaninov (1807–1867), a Russian bishop and ascetic writer, gave guidance to monks in The Arena; this passage comes from his chapter on repentance. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, wrote The Life of Repentance and Purity; this passage comes from a chapter on how repentance grows. St Theoliptos (about 1250–1322), Metropolitan of Philadelphia in Asia Minor, wrote On Inner Work in Christ and the Monastic Profession, found in the fourth volume of the Philokalia. A prostration is a bow to the ground in prayer, a bodily act of repentance.
 
@@ -2128,19 +2227,20 @@ St Ignatius begins with a humbling truth. The mind can see its sins only when th
 
 The Psalmist asks for exactly this gift: [[s1]]. And another Psalm gives Theoliptos' practice its words: [[s2]]. The body bows, the heart asks to see, and God shows only as much as we can bear.
 
-**For today.** Can you make a few slow prostrations today, each with the name of Christ, asking Him to show you a sin not yet seen?
+**For today.** Can you make a few slow prostrations or bows today, each with Christ's name, asking Him to show you a sin not yet seen?
 
 - [s1] Ps 18:12 (brenton): Who will understand his transgressions? purge thou me from my secret sins
 - [s2] Ps 94:6 (brenton): Come, let us worship and fall down before him; and weep before the Lord that made us
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## repentance-12 · Rekindling lost fervour
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Climacus 1.12, Cassian's Daniel (Conf. 4.19, whose context cites Rev 3:17) and Shenouda (Diabolic Wars ch. 3) agree. Rev 3:15-16 and Mic 7:8 (Brenton) checked.
+Reviewer's notes: Accepted. Climacus 1.12, Cassian's Daniel (Conf. 4.19, whose context cites Rev 3:17) and Shenouda (Diabolic Wars ch. 3) agree. Rev 3:15-16 and Mic 7:8 (Brenton) checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rev 3:15-16 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent; this saying comes from Step 1, on renouncing the world. St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the fourth, Abba Daniel speaks of the conflict between flesh and spirit. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, wrote Diabolic Wars on the tactics of the enemy and how to resist them. Fervour is the warm zeal of a soul eager for God; lukewarmness is a settled half-heartedness.
 
@@ -2150,37 +2250,40 @@ The risen Lord spoke Abba Daniel's warning to the church at Laodicea: [[s1]]. An
 
 **For today.** When did your zeal for God last cool, and what door, such as a habit or a neglect, did it leave by?
 
-- [s1] Rev 3:15-16 (kjv): I would thou wert cold or hot. So then because thou art lukewarm, and neither cold nor hot, I will spue thee out of my mouth
+- [s1] Rev 3:15-16 (rsv): Would that you were cold or hot! So, because you are lukewarm, and neither cold nor hot, I will spew you out of my mouth
 - [s2] Mic 7:8 (brenton): Rejoice not against me, mine enemy; for I have fallen yet shall arise
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
-## repentance-13 · God fans the smallest spark
+## repentance-13 · It Is the End That Counts
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Grace and will: Chaeremon's excerpt (Conf. 13.7) says the spark of good will is one God 'Himself has struck' from our hearts, and the meditation says so ('even that turning begins with God... nothing good in us is ours alone, yet nothing is forced'), with Macarius Hom. 4.17 ('the whole success... is His own work in us'): Orthodox synergy, no semi-Pelagian reading. Silouan's 'all shall be saved' is kept with his condition 'provided we repent', and 2 Pet 3:9 is introduced as 'the condition on which he insists', so no universalist reading. Mt 12:20 (Isa 42:3) checked.
+Reviewer's notes: Original review (before fix round 1) accepted the set with Cassian 13.7 (Chaeremon); that saying has been replaced, see below. fix round 1 re-check (2026-11-28): New core Cassian 3.5 (Abba Paphnutius, Conference 3, ch. 5, Gibson p. 80-81) read in context: after Moses the Ethiopian (compelled conversion perfected), Judas (noble call ruined) and Paul, he concludes 'everything depends upon the end'; context also says that the Lord's loving kindness gave them room for repentance. Meditation paraphrase accurate; context note (Paphnutius, the three calls) correct. Grace and will: 'what we do with the time still given to us' is immediately balanced by Macarius Hom. 4.17 (the success of the effort is God's own work in us, verified in context, same §17), so Orthodox synergy, not Pelagian. Silouan kept with 'provided we repent'; 2 Pet 3:9 RSV ('patience... time given us for repentance') fits, no universalism. Mt 12:20 RSV (Isa 42:3) fits 'the Lord does not despise a weak or late beginning'. New title and question sound; no seasonal wording. Still accepted. Stale reviewer.why fields (Chaeremon, spark) returned for the curator; not theological.
 
-**Context.** The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here call the reader to conversion without delay. St John Cassian (died about 435) recorded the teaching of Egyptian monks in his Conferences; in the thirteenth, Abba Chaeremon, an aged elder, speaks of God's protection and grace. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his reminiscences and conversations. Conversion means turning the whole self back towards God.
+**Context.** St John Cassian (died about 435) recorded the teaching of the Egyptian monks in his Conferences; in the third, Abba Paphnutius of Scetis speaks of the different ways in which people are called to God. The Fifty Spiritual Homilies, long attributed to St Macarius of Egypt and dating from the fourth or fifth century, here call the reader to turn to God without delay. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, left writings gathered by his disciple Archimandrite Sophrony; this passage comes from his reminiscences and conversations. Conversion means turning the whole self back towards God.
 
-St Macarius tells us what God is waiting for. Let us only keep watch, holding to a good intention, and turn to Him honestly, asking His help, and He is ready to save us. He looks for our will to turn to Him with a fervent impulse, as far as we are able, and for faith and zeal springing from a good purpose; the whole success of the work is His own in us. Abba Chaeremon shows how even that turning begins with God. When His goodness sees in us the very smallest spark of good will, which He Himself has struck from the hard flint of our hearts, He fans it, fosters it and nurses it with His breath. Nothing good in us is ours alone, yet nothing is forced. St Silouan speaks from his own experience of mercy. All sinners will be saved and not one soul perish, he writes, provided we repent, for the Lord's nature is goodness beyond words. Turn to God, then, and say, Lord, forgive me, and do not imagine that He will not forgive.
+Abba Paphnutius sets everything in the light of the end. A man who began with a noble conversion may, through carelessness, come to nothing, while one who was driven into the monastic life by necessity may, through the fear of God and earnestness, be made perfect. How we began does not decide where we finish; what we do with the time still given to us does. St Macarius tells us what God asks of that time. Let us only keep watch, holding to a good intention, and turn to Him honestly, asking His help, and He is ready to save us. In the same homily he adds that God looks for our will to turn to Him with a fervent impulse, as far as we are able, and that the whole success of the work is His own in us. St Silouan speaks from his own experience of mercy. All sinners will be saved and not one soul perish, he writes, provided we repent, for the Lord's nature is goodness beyond words. Turn to God, then, and say, Lord, forgive me, and do not imagine that He will not forgive.
 
-Isaiah's prophecy of the Messiah, fulfilled in Christ, describes Chaeremon's spark: [[s1]]. St Peter gives the reason Silouan can speak so boldly, and the condition on which he insists: [[s2]]. God's longing to save meets our turning, however small.
+The Lord does not despise a weak or a late beginning. The Gospel recalls what Isaiah foretold of Him: [[s1]]. A poor start, a long delay, even a fall after a good beginning, is not the end of the story while we are still able to turn. St Peter gives the reason St Silouan can speak so boldly, and the condition on which he insists: [[s2]]. God's patience is not indifference; it is time given to us for repentance. The question is not how we began, but whether we will turn to Him today.
 
-**For today.** What small spark of good desire is in you today, and how will you offer it to God rather than doubting His mercy?
+**For today.** Whatever my beginning has been, what one step of turning to God can I take today, trusting that He is ready to save?
 
-- [s1] Mt 12:20 (kjv): A bruised reed shall he not break, and smoking flax shall he not quench
-- [s2] 2 Pet 3:9 (kjv): not willing that any should perish, but that all should come to repentance
+- [s1] Mt 12:20 (rsv): He will not break a bruised reed or quench a smoldering wick
+- [s2] 2 Pet 3:9 (rsv): not wishing that any should perish, but that all should reach repentance
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-A', 'state': 'written, awaiting theology', 'date': '2026-11-28'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-A', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
+- change log: {'stage': 'set-rereview', 'by': 'lead', 'state': 'saying replaced in fix round 1; reviewer half reset to pending for a fresh set review', 'date': '2026-11-28'}
 
 ## repentance-14 · Hating the Sin, Confessing It
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Isaac (Hom. 32, 'On the Passions'), Elias 3 and Matthew the Poor (Struggle and Constraint, counsel 6) read in context; meanings faithful. 'Hatred' is rightly limited to hatred of sin. Ps 31:5 LXX (32:5 KJV) and 1 John 1:9 verified in full and apt. The non-juridical gloss on confession is in line with DESIGN 3.6.
+Reviewer's notes: Accepted. Isaac (Hom. 32, 'On the Passions'), Elias 3 and Matthew the Poor (Struggle and Constraint, counsel 6) read in context; meanings faithful. 'Hatred' is rightly limited to hatred of sin. Ps 31:5 LXX (32:5 KJV) and 1 John 1:9 verified in full and apt. The non-juridical gloss on confession is in line with DESIGN 3.6. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh and then lived as a solitary, wrote his Ascetical Homilies in Syriac; this passage comes from a homily on the causes of the passions. Abba Elias, called the minister, was a monk of the Egyptian desert whose few sayings are kept in the alphabetical collection of the Sayings of the Desert Fathers. Fr Matthew the Poor (1919-2006) was a Coptic monk and spiritual father at the Monastery of St Macarius in Egypt; his counsel comes from a chapter of Orthodox Prayer Life on struggle and constraint.
 
@@ -2191,36 +2294,38 @@ David shows the whole path in one verse of the Psalms: [[s1]]. Acknowledging the
 **For today.** Which sin do I keep returning to, and will I name it honestly before God today and begin the struggle again?
 
 - [s1] Ps 31:5 (brenton): I acknowledged my sin, and hid not mine iniquity: I said, I will confess mine iniquity to the Lord against myself; and thou forgavest the ungodliness of my heart
-- [s2] 1 John 1:9 (kjv): If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness
+- [s2] 1 John 1:9 (rsv): If we confess our sins, he is faithful and just, and will forgive our sins and cleanse us from all unrighteousness
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## repentance-15 · A Repentance That Lasts a Lifetime
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Writer's flag checked: the Philokalia translation uses Hebrew/KJV psalm numbering (e.g. it cites Ps. 51:10 for 'Create in me a pure heart'), so Hesychios's 'cf. Ps. 142:2' is KJV 142:2 = Ps 141:2 LXX in our numbering, 'I will pour out before him my supplication: I will declare before him mine affliction'. The verse is correct and the LXX superscription (David in the cave) supports 'prayer in the cave'. LXX Ps 142:2 ('enter not into judgment') would have been wrong. Pinufius (Conf. 20.5) and Shenouda (Part Four, publican and lifelong repentance on the same page) verified; the difference between end and road is stated, not smoothed.
+Reviewer's notes: Accepted. Writer's flag checked: the Philokalia translation uses Hebrew/KJV psalm numbering (e.g. it cites Ps. 51:10 for 'Create in me a pure heart'), so Hesychios's 'cf. Ps. 142:2' is KJV 142:2 = Ps 141:2 LXX in our numbering, 'I will pour out before him my supplication: I will declare before him mine affliction'. The verse is correct and the LXX superscription (David in the cave) supports 'prayer in the cave'. LXX Ps 142:2 ('enter not into judgment') would have been wrong. Pinufius (Conf. 20.5) and Shenouda (Part Four, publican and lifelong repentance on the same page) verified; the difference between end and road is stated, not smoothed. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 18:13 RSV; publican -> tax collector throughout. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Abba Pinufius, an Egyptian abbot and priest, speaks in the twentieth of St John Cassian's Conferences, a talk on the end of penitence and the marks of pardon, written down in Gaul in the 420s. Pope Shenouda III (1923-2012), 117th Pope of Alexandria, wrote The Life of Repentance and Purity; this passage warns against speaking of one's sins as wholly past. St Hesychios the Priest, a monk of Sinai of uncertain date, wrote On Watchfulness and Holiness, found in the first volume of the Philokalia.
 
 Abba Pinufius sets the goal of repentance high. Its full description is never again to yield to the sins for which we repent, and its proof is that their very love has been driven out of the heart. Pope Shenouda shows where most of us stand on the way to that goal. You were a sinner, he says, and you are still a sinner; the difference is that once you sinned without noticing, and now you know what you are and struggle, with the grace of the Lord, to repent. In the same passage he adds that repentance remains with a person all his life. The two teachers do not contradict each other: one names the end, the other the long road. St Hesychios then speaks to the moment when that road seems too long, in trouble, despair or lost hope. We should do as David did, pouring out our hearts to God and telling Him our needs just as they are, because He can make the burden light and save us from the dejection that corrupts.
 
-David's prayer in the cave is the model St Hesychios has in mind: [[s1]]. Nothing is arranged or improved before it is brought to God. Christ praises the same plainness in the publican, whom Pope Shenouda recalls in this very chapter: [[s2]]. The publican does not claim that his sins are behind him, and that is why he goes home justified. Lifelong repentance, then, is not a weight of gloom but a steady honesty before God, which leaves no room for despair because it never stops speaking to Him. With that, each of us can ask what we are still carrying alone.
+David's prayer in the cave is the model St Hesychios has in mind: [[s1]]. Nothing is arranged or improved before it is brought to God. Christ praises the same plainness in the tax collector, whom Pope Shenouda recalls in this very chapter: [[s2]]. The tax collector does not claim that his sins are behind him, and that is why he goes home justified. Lifelong repentance, then, is not a weight of gloom but a steady honesty before God, which leaves no room for despair because it never stops speaking to Him. With that, each of us can ask what we are still carrying alone.
 
 **For today.** What trouble or old sin am I still carrying alone, and will I pour it out plainly before God today?
 
 - [s1] Ps 141:2 (brenton): I will pour out before him my supplication: I will declare before him mine affliction
-- [s2] Luke 18:13 (kjv): And the publican, standing afar off, would not lift up so much as his eyes unto heaven, but smote upon his breast, saying, God be merciful to me a sinner
+- [s2] Luke 18:13 (rsv): But the tax collector, standing far off, would not even lift up his eyes to heaven, but beat his breast, saying, ‘God, be merciful to me a sinner!’
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## repentance-16 · Life in Obedience to God's Word
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accept. Read Palamas, To Xenia 6-16 (death and life of the soul; [quotation omitted; see the cited page]), Mark, Spiritual Law 60-107 (84 continues: [quotation omitted; see the cited page]), Shenouda, Discipleship pp. 12-14, Ps 118:105 and Jas 1:22. The lamp lighting the next step is supported by Mark[quotation omitted; see the cited page]Repentance, then, is not first a feeling but a step[quotation omitted; see the cited page]is not words alone but a step', which is what Shenouda and James say.
+Reviewer's notes: Accept. Read Palamas, To Xenia 6-16 (death and life of the soul; [quotation omitted; see the cited page]), Mark, Spiritual Law 60-107 (84 continues: [quotation omitted; see the cited page]), Shenouda, Discipleship pp. 12-14, Ps 118:105 and Jas 1:22. The lamp lighting the next step is supported by Mark[quotation omitted; see the cited page]Repentance, then, is not first a feeling but a step[quotation omitted; see the cited page]is not words alone but a step', which is what Shenouda and James say. fix round 1 re-check (2026-11-28): Jas 1:22 RSV checked. Still accepted.
 
 **Context.** St Gregory Palamas (1296-1359), the Athonite monk who became Archbishop of Thessalonica, wrote To the Most Reverend Nun Xenia, in the Philokalia, on the passions, the virtues and the death and life of the soul. St Mark the Monk, a fifth-century ascetic writer, gathered his teaching in On the Spiritual Law, short texts also found in the Philokalia. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church, sets out in Discipleship the conditions for following Christ; here he speaks of turning what we have heard into life.
 
@@ -2231,37 +2336,39 @@ The psalmist shows how God's word leads us one step at a time: [[s1]]. A lamp li
 **For today.** What good do I already know I should do, which I have put off, and can begin today?
 
 - [s1] Ps 118:105 (brenton): Thy law is a lamp to my feet, and a light to my paths
-- [s2] Jas 1:22 (kjv): But be ye doers of the word, and not hearers only, deceiving your own selves
+- [s2] Jas 1:22 (rsv): But be doers of the word, and not hearers only, deceiving yourselves
 - change log: {'date': '2026-11-28', 'by': 'composer', 'change': 'set recomposed after set review', 'previous_sayings': ['palamas-xenia-013', 'peter-treasury-p0077', 'shenouda-disc-p0013'], 'previous_selection_reason': "Composed by the curation lead from the reviewed pool; awaiting the Reviewer's set verdict and coherence scores. | Set Reviewer (half 2, blind to curator scores): Rejected: the deepening is off theme. Repair: swap peter-treasury-p0077 (see half2_proposals.json). Min 3."}
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theology-reviewer-E', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': ["paragraphs[1]: 'Repentance, then, is not first a feeling but a step:' -> 'Repentance, then, is not words alone but a step:'"]}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## repentance-17 · Sorrow That Turns to Joy
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Palamas to Xenia 55, Ladder 7.45 and Silouan (force of habit, p. 468) read in context; Climacus's bandage image and Silouan's habit teaching faithfully given. Ps 125:5 LXX and John 16:20 verified. The Paschal-season sentence fits the day's 'paschal' tag.
+Reviewer's notes: Accepted. Palamas to Xenia 55, Ladder 7.45 and Silouan (force of habit, p. 468) read in context; Climacus's bandage image and Silouan's habit teaching faithfully given. Ps 125:5 LXX and John 16:20 verified. The Paschal-season sentence fits the day's 'paschal' tag. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Paschal wording now 'above all at Pascha', true on any date; John 16:20 RSV fits. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Gregory Palamas (1296-1359), monk of Mount Athos and later Archbishop of Thessalonica, wrote a long letter of counsel to the nun Xenia, included in the fourth volume of the Philokalia. St John Climacus, abbot of Sinai in the seventh century, speaks in Step 7 of The Ladder of Divine Ascent, on mourning that brings joy. St Silouan the Athonite (1866-1938), a Russian monk of the Monastery of St Panteleimon on Athos, reflects on the force of habit in writings gathered by his disciple, Archimandrite Sophrony.
 
 St Gregory Palamas traces a path with clear steps. Letting go of possessions frees the heart from anxiety; freedom from anxiety allows attentiveness and prayer; attentiveness and prayer bring grief and tears; and these wash away the dispositions shaped by the passions. When the obstacles are gone and the conscience no longer reproaches, joy breaks through. The tears are not the goal but the way. St John Climacus deepens this by naming what God desires: not that we mourn from sorrow of heart, but that we rejoice in Him with spiritual laughter. Tears answer the wound of sin, as a bandage answers a wound; where there is no wound, the bandage is not needed. St Silouan shows how such tears are learned. Soul and mind take on habits, and God helps with His grace the one who forms good ones. Whoever makes it a custom to pray, to love his neighbour and to weep in prayer for the whole world will find himself drawn to prayer, tears and love.
 
-The Psalm sung by those returning from captivity holds the whole movement in a single line: [[s1]]. The seed is sown in weeping, but the harvest is gladness. Christ, on the night before His Passion, promised His disciples the same turning: [[s2]]. In the Paschal season the Church lives in the joy of that promise, yet the tears of compunction are not forgotten; they are the sowing from which the joy of the Resurrection is reaped. So each of us may ask which small habit of prayer or love we will begin to keep.
+The Psalm sung by those returning from captivity holds the whole movement in a single line: [[s1]]. The seed is sown in weeping, but the harvest is gladness. Christ, on the night before His Passion, promised His disciples the same turning: [[s2]]. The Church lives in the joy of that promise above all at Pascha, yet the tears of compunction are never forgotten; they are the sowing from which the joy of the Resurrection is reaped. So each of us may ask which small habit of prayer or love we will begin to keep.
 
 **For today.** Which small habit of prayer, of love for my neighbour, or of compunction will I begin to keep from today?
 
 - [s1] Ps 125:5 (brenton): They that sow in tears shall reap in joy
-- [s2] John 16:20 (kjv): ye shall be sorrowful, but your sorrow shall be turned into joy
+- [s2] John 16:20 (rsv): you will be sorrowful, but your sorrow will turn into joy
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## spiritual-warfare-01 · Our Struggle, God's Victory
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Macarius Hom. 3.4, Mark (Mind's Advice 5) and Peter of Damaskos (Dispassion) verified in context; grace and effort held together without Pelagian or quietist slant. Ps 117:13 LXX and John 15:5 verified. Note only: the question's 'neither argue with it' follows Peter's method; Macarius's 'strike back' in the same homily is a different emphasis, which P2 keeps by saying the struggle is not given up. Acceptable.
+Reviewer's notes: Accepted. Macarius Hom. 3.4, Mark (Mind's Advice 5) and Peter of Damaskos (Dispassion) verified in context; grace and effort held together without Pelagian or quietist slant. Ps 117:13 LXX and John 15:5 verified. Note only: the question's 'neither argue with it' follows Peter's method; Macarius's 'strike back' in the same homily is a different emphasis, which P2 keeps by saying the struggle is not given up. Acceptable. fix round 1 re-check (2026-11-28, theological-reviewer-A): John 15:5 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** The Fifty Spiritual Homilies have come down under the name of St Macarius the Egyptian; they were probably written by a monastic teacher in Syria or Mesopotamia in the late fourth century. St Mark the Monk, a fifth-century ascetic writer, gives here the mind's counsel to its own soul on the inner war. St Peter of Damaskos, a twelfth-century Byzantine monk, wrote A Treasury of Divine Knowledge, found in the third volume of the Philokalia; this passage comes from his section on dispassion.
 
@@ -2272,16 +2379,17 @@ The Psalmist speaks as one who has known both halves of this truth: [[s1]]. He w
 **For today.** When a troubling thought comes today, will I neither argue with it nor give in, but hand it over to Christ?
 
 - [s1] Ps 117:13 (brenton): I was thrust, and sorely shaken, that I might fall: but the Lord helped me
-- [s2] John 15:5 (kjv): He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing
+- [s2] John 15:5 (rsv): He who abides in me, and I in him, he it is that bears much fruit, for apart from me you can do nothing
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## spiritual-warfare-02 · Rowing Against the Current
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Theodore (Conf. 6.14), Neilos (habit as second nature; 'prolonged effort' and Lot's wife on the same page) and Isaiah Disc. 16 verified. Fixed: P2 said Theodore 'draws his image from the Apostle Paul'; the rowing image is Theodore's own, he begins his answer from Phil 3:13. Now reads 'begins his answer from the words of the Apostle Paul'. Phil 3:13 and Prov 24:16 LXX verified.
+Reviewer's notes: Accepted with one fix in our words. Theodore (Conf. 6.14), Neilos (habit as second nature; 'prolonged effort' and Lot's wife on the same page) and Isaiah Disc. 16 verified. Fixed: P2 said Theodore 'draws his image from the Apostle Paul'; the rowing image is Theodore's own, he begins his answer from Phil 3:13. Now reads 'begins his answer from the words of the Apostle Paul'. Phil 3:13 and Prov 24:16 LXX verified. fix round 1 re-check (2026-11-28): Phil 3:13 RSV checked; 'forgetting of what lies behind' adjusted to match. Still accepted.
 
 **Context.** Abba Theodore, an Egyptian elder of great learning, speaks in the sixth of St John Cassian's Conferences, a talk on what is truly good and evil, written down in Gaul in the 420s. St Neilos the Ascetic, a monk of Ankyra in Asia Minor who died around 430, wrote the Ascetic Discourse found in the first volume of the Philokalia; here he speaks of the pull of old habits. Abba Isaiah, a monk of Scetis who later lived near Gaza and died around 490, gives this counsel in his Ascetic Discourses.
 
@@ -2291,17 +2399,18 @@ Abba Theodore himself begins his answer from the words of the Apostle Paul, who 
 
 **For today.** Where have I let my hands slacken, and what one small effort will I take up again today without discouragement?
 
-- [s1] Phil 3:13 (kjv): this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before
+- [s1] Phil 3:13 (rsv): one thing I do, forgetting what lies behind and straining forward to what lies ahead
 - [s2] Prov 24:16 (brenton): For a righteous man will fall seven times, and rise again
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## spiritual-warfare-03 · The Drum in the Wind
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theodore (Conf. 6.3, good/bad/indifferent), Isaac (end of Hom. 2, where 'fear for the body' is listed among the passions, which supports P1) and Shenouda (fox and drum; God restrains the devil, Job) verified. Matt 10:28 and Ps 26:1 LXX verified; Shenouda himself cites Ps 27:1 just before the saying.
+Reviewer's notes: Accepted. Theodore (Conf. 6.3, good/bad/indifferent), Isaac (end of Hom. 2, where 'fear for the body' is listed among the passions, which supports P1) and Shenouda (fox and drum; God restrains the devil, Job) verified. Matt 10:28 and Ps 26:1 LXX verified; Shenouda himself cites Ps 27:1 just before the saying. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** Abba Theodore, an Egyptian elder, speaks in the sixth of St John Cassian's Conferences, explaining that all things are good, bad or indifferent, so that faith may stand firm in temptation. St Isaac the Syrian, a seventh-century monk and for a short time bishop of Nineveh, closes the second of his Ascetical Homilies with this word on fear. Pope Shenouda III (1923-2012), 117th Pope of Alexandria, wrote Diabolic Wars; this story comes from his chapter on how to overcome them, where he teaches that God restrains the devil.
 
@@ -2311,51 +2420,54 @@ Christ gives the same teaching to His disciples when He sends them out among dan
 
 **For today.** What fear has been making the most noise in my heart, and can I face it today trusting that only sin truly harms?
 
-- [s1] Matt 10:28 (kjv): And fear not them which kill the body, but are not able to kill the soul
+- [s1] Matt 10:28 (rsv): And do not fear those who kill the body but cannot kill the soul
 - [s2] Ps 26:1 (brenton): The Lord is my light and my Saviour; whom shall I fear? the Lord is the defender of my life; of whom shall I be afraid
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## spiritual-warfare-04 · The Seed That Dies
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Makarian Paraphrase 60 (section 'Patient Endurance'), Maximos Various Texts 1.44 and Unseen Warfare II.7 (Tabor and Golgotha, in a chapter on spiritual cooling) verified. Suffering is not sought for its own sake. John 12:24 and Ps 65:12 LXX verified.
+Reviewer's notes: Accepted. Makarian Paraphrase 60 (section 'Patient Endurance'), Maximos Various Texts 1.44 and Unseen Warfare II.7 (Tabor and Golgotha, in a chapter on spiritual cooling) verified. Suffering is not sought for its own sake. John 12:24 and Ps 65:12 LXX verified. fix round 1 re-check (2026-11-28, theological-reviewer-A): John 12:24 RSV (grain of wheat). Season-neutral rewording (At Pascha the Church rejoices that this grain ... has risen) is true on any date. Context note now says the Homilies attributed to St Macarius, which is accurate. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
-**Context.** The first saying comes from the Paraphrase of the Homilies of St Makarios of Egypt made by St Symeon Metaphrastis in tenth-century Constantinople, found in the third volume of the Philokalia, in a section on patient endurance. St Maximos the Confessor (c. 580-662), monk and theologian who suffered for the faith, wrote the Various Texts on Theology, the Divine Economy, and Virtue and Vice, in the second volume. Unseen Warfare, edited by St Nicodemus the Hagiorite and St Theophan the Recluse, speaks here of times of spiritual dryness.
+**Context.** The first saying comes from the Paraphrase of the Homilies attributed to St Macarius of Egypt made by St Symeon Metaphrastis in tenth-century Constantinople, found in the third volume of the Philokalia, in a section on patient endurance. St Maximos the Confessor (c. 580-662), monk and theologian who suffered for the faith, wrote the Various Texts on Theology, the Divine Economy, and Virtue and Vice, in the second volume. Unseen Warfare, edited by St Nicodemus the Hagiorite and St Theophan the Recluse, speaks here of times of spiritual dryness.
 
-The Makarian homily begins with an image from the field and the orchard. A grain of corn sown in the earth, or a graft set into a tree, must pass through a kind of decay and humiliation before it clothes itself in glory and bears a rich crop. So in afflictions borne with endurance and faith the promised glory lies hidden. St Maximos deepens this by naming the outcome. Every affliction endured for virtue ends in joy, every labour in rest, every shame in glory, and all of them in being with God and remaining with Him for ever. The suffering does not matter for its own sake; what matters is the One to whom it leads. Unseen Warfare then makes this personal. We are to follow the Lord willingly not only up Mount Tabor, when divine light and spiritual sweetness fill us, but also to Golgotha, when darkness, pressure and temptation come from within and without.
+The Macarian homily begins with an image from the field and the orchard. A grain of corn sown in the earth, or a graft set into a tree, must pass through a kind of decay and humiliation before it clothes itself in glory and bears a rich crop. So in afflictions borne with endurance and faith the promised glory lies hidden. St Maximos deepens this by naming the outcome. Every affliction endured for virtue ends in joy, every labour in rest, every shame in glory, and all of them in being with God and remaining with Him for ever. The suffering does not matter for its own sake; what matters is the One to whom it leads. Unseen Warfare then makes this personal. We are to follow the Lord willingly not only up Mount Tabor, when divine light and spiritual sweetness fill us, but also to Golgotha, when darkness, pressure and temptation come from within and without.
 
-Christ spoke of Himself in the same image as He went toward His Passion: [[s1]]. In this Paschal season the Church rejoices that this grain, buried in the tomb, has risen and borne fruit, and the life of every Christian who follows Him takes the same shape. The Psalmist, looking back on a time of trial, saw where it had led: [[s2]]. Fire and water were real, yet they were the road to refreshment, not its end. Our own dry seasons may be one of these hidden sowings, and the question for today is whether we will keep walking with Christ through them.
+Christ spoke of Himself in the same image as He went toward His Passion: [[s1]]. At Pascha the Church rejoices that this grain, buried in the tomb, has risen and borne fruit, and the life of every Christian who follows Him takes the same shape. The Psalmist, looking back on a time of trial, saw where it had led: [[s2]]. Fire and water were real, yet they were the road to refreshment, not its end. Our own dry seasons may be one of these hidden sowings, and the question for today is whether we will keep walking with Christ through them.
 
 **For today.** In a time of dryness or trial today, will I keep to my prayer and walk with Christ instead of turning back?
 
-- [s1] John 12:24 (kjv): Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit
+- [s1] John 12:24 (rsv): Unless a grain of wheat falls into the earth and dies, it remains alone; but if it dies, it bears much fruit
 - [s2] Ps 65:12 (brenton): we went through fire and water; but thou broughtest us out into a place of refreshment
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## spiritual-warfare-05 · The Door of the Cross
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Isaac Hom. 74 (the cross the door to mysteries; Isaac himself quotes 2 Cor 1:5 next), Macarius Hom. 12.5 and the Discourse on Philimon verified. 'Suffering' is ascetic struggle, stated explicitly. 2 Cor 1:5 and Rom 8:17 verified.
+Reviewer's notes: Accepted. Isaac Hom. 74 (the cross the door to mysteries; Isaac himself quotes 2 Cor 1:5 next), Macarius Hom. 12.5 and the Discourse on Philimon verified. 'Suffering' is ascetic struggle, stated explicitly. 2 Cor 1:5 and Rom 8:17 verified. fix round 1 re-check (2026-11-28): 2 Cor 1:5 and Rom 8:17 RSV checked; 'comfort' adjusted to match. Seasonal sentence ('Each Great Lent... and in every season each small effort... belongs to that same journey') is true on any date. Still accepted.
 
 **Context.** St Isaac the Syrian, a seventh-century monk and for a short time bishop of Nineveh, wrote his Ascetical Homilies in Syriac; this saying comes from one of the later homilies. The Fifty Spiritual Homilies, handed down under the name of St Macarius the Egyptian, were probably written by a monastic teacher in Syria or Mesopotamia in the late fourth century; here he speaks of imitating Christ's sufferings. A Discourse on Abba Philimon, in the second volume of the Philokalia, records the teaching of an Egyptian anchorite of uncertain date, answering a brother who asked how to gain a pure intellect.
 
 St Isaac calls the cross a door. Through it the intellect enters into the knowledge of heavenly mysteries, and that knowledge is hidden within the sufferings of the cross, not beside them. In the lines that follow he adds that the more we share in those sufferings, the more we perceive through them. St Macarius deepens this by turning to Christ Himself. Since the Lord accepted the crown of thorns and the cross, we are to be crucified with the Crucified and to suffer with Him who suffered, so that we may be glorified with Him who is glorified. The bride shares the Bridegroom's way, and there is no other road into the city of the saints than the rough and narrow one. Abba Philimon then brings the cross into the ordinary day. Asked how to gain a pure intellect, he answered that one must struggle, that the heart must strive and suffer, for what is worth having does not come to the one who sleeps; even the harvest of the earth needs labour. The suffering these Fathers mean is the bearing of the cross in ascetic struggle, never harm sought for its own sake.
 
-St Isaac himself goes on to quote the Apostle: [[s1]]. Suffering and consolation grow together, because both are found in Christ. The Apostle says the same in his letter to the Romans, in words very close to St Macarius: [[s2]]. In Great Lent the Church walks toward the Cross with Christ in order to come to His Resurrection, and each small effort of the heart belongs to that journey. So we may ask where today's door of the cross stands.
+St Isaac himself goes on to quote the Apostle: [[s1]]. Suffering and comfort grow together, because both are found in Christ. The Apostle says the same in his letter to the Romans, in words very close to St Macarius: [[s2]]. Each Great Lent the Church walks toward the Cross with Christ in order to come to His Resurrection, and in every season each small effort of the heart belongs to that same journey. So we may ask where today's door of the cross stands.
 
 **For today.** What small labour or hardship will I accept today, without complaint, as a share in the cross of Christ?
 
-- [s1] 2 Cor 1:5 (kjv): For as the sufferings of Christ abound in us, so our consolation also aboundeth by Christ
-- [s2] Rom 8:17 (kjv): joint-heirs with Christ; if so be that we suffer with him, that we may be also glorified together
+- [s1] 2 Cor 1:5 (rsv): For as we share abundantly in Christ’s sufferings, so through Christ we share abundantly in comfort too
+- [s2] Rom 8:17 (rsv): fellow heirs with Christ, provided we suffer with him in order that we may also be glorified with him
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## spiritual-warfare-06 · When the Enemy Storms In
 
@@ -2401,27 +2513,28 @@ The Psalmist prays in the humility St Silouan describes: [[s1]]. The humble hear
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Moses 6, Abraham (Conf. 24.5) and Ladder 13.12 verified. Applying 'the cell' to the place and duty God gives each Christian is marked as application in our words and is a common patristic extension. Lam 3:28 LXX (with 3:26-27 in view) and Luke 21:19 verified.
+Reviewer's notes: Accepted. Moses 6, Abraham (Conf. 24.5) and Ladder 13.12 verified. Applying 'the cell' to the place and duty God gives each Christian is marked as application in our words and is a common patristic extension. Lam 3:28 LXX (with 3:26-27 in view) and Luke 21:19 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Luke 21:19 RSV ('By your endurance you will gain your lives'); our lead-in 'promises life to the same endurance' matches it. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Moses the Black, once a robber and later a monk and priest of Scetis in Egypt, died around 407; his word comes from the Sayings of the Desert Fathers. Abba Abraham speaks in the last of St John Cassian's Conferences, answering Cassian and his friend Germanus when they were tempted to leave the desert and return home. St John Climacus, a seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent; Step 13 treats despondency, the listlessness the Fathers call accidie.
 
 A brother asks Abba Moses for a word, and the old man sends him back to the very place he has just left: sit in your cell, and it will teach you everything. The cell is not a lesson to be explained but a school to be endured. Abba Abraham shows why this is hard. When accidie presses on the heart, going out seems a cure, yet it is like cold water given to a fever: a moment of relief, then a fiercer burning. The restlessness is not healed by obeying it. St John Climacus then turns the struggle around. The hour of despondency is not a sign of failure but the very time when spiritual heroes come to light, for no battle gains a monk so many crowns. What Abba Moses commands, and Abba Abraham defends, St John crowns with hope.
 
-The prophet Jeremiah, mourning over Jerusalem, speaks of the man who has learned to bear the yoke: [[s1]]. Sitting alone and silent is not idleness but patient waiting for the salvation of the Lord, which the same passage praises. Our Lord gives the same counsel to His disciples when He warns them of coming trials: [[s2]]. Every Christian has a cell of some kind, the place and duty God has given, and the temptation to escape it in the hour of weariness is common to all. The work of today is to remain there a little longer than restlessness would like.
+The prophet Jeremiah, mourning over Jerusalem, speaks of the man who has learned to bear the yoke: [[s1]]. Sitting alone and silent is not idleness but patient waiting for the salvation of the Lord, which the same passage praises. Our Lord promises life to the same endurance when He warns His disciples of coming trials: [[s2]]. Every Christian has a cell of some kind, the place and duty God has given, and the temptation to escape it in the hour of weariness is common to all. The work of today is to remain there a little longer than restlessness would like.
 
 **For today.** When restlessness urges me today to leave my place or my task, can I stay with it a little longer in prayer?
 
 - [s1] Lam 3:28 (brenton): He will sit alone, and be silent, because he has borne it upon him
-- [s2] Luke 21:19 (kjv): In your patience possess ye your souls
+- [s2] Luke 21:19 (rsv): By your endurance you will gain your lives
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## stillness-02 · The Silence That Teaches
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Isidore of Pelusium 1, Gregory of Sinai Commandments 104 and Sisoes 5 verified. Fixed: P1 said 'his one prayer' for thirty years; Sisoes says he has not prayed about his faults but has made this prayer. Now reads 'he has not prayed to God about his faults but has made this one prayer'. Ps 140:3 LXX and Jas 3:2 verified.
+Reviewer's notes: Accepted with one fix in our words. Isidore of Pelusium 1, Gregory of Sinai Commandments 104 and Sisoes 5 verified. Fixed: P1 said 'his one prayer' for thirty years; Sisoes says he has not prayed about his faults but has made this prayer. Now reads 'he has not prayed to God about his faults but has made this one prayer'. Ps 140:3 LXX and Jas 3:2 verified. fix round 1 re-check (2026-11-28, theological-reviewer-A): Jas 3:2 RSV (makes no mistakes in what he says). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Isidore of Pelusium, a monk and priest in the Nile Delta who died around 450, left a great many letters; this saying of his is kept in the Sayings of the Desert Fathers. St Gregory of Sinai, a fourteenth-century hesychast who taught stillness and prayer on Sinai and Mount Athos, wrote the texts On Commandments and Doctrines found in the fourth volume of the Philokalia. Abba Sisoes, a fifth-century monk of Scetis who later lived on the mountain of St Antony, speaks in the Sayings with disarming frankness about his own struggle.
 
@@ -2432,50 +2545,53 @@ The Psalmist makes the same request of God that Abba Sisoes made: [[s1]]. The gu
 **For today.** Where today is my tongue most likely to run ahead of my heart, and will I pray before speaking there?
 
 - [s1] Ps 140:3 (brenton): Set a watch, O Lord, on my mouth, and a strong door about my lips
-- [s2] Jas 3:2 (kjv): If any man offend not in word, the same is a perfect man, and able also to bridle the whole body
+- [s2] Jas 3:2 (rsv): If any one makes no mistakes in what he says he is a perfect man, able to bridle the whole body also
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## stillness-03 · The Soul's Only Resting Place
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theophan Letter 9 (longing for God), Macarius Hom. 45.5 (God rests in man alone) and Silouan on the will of God verified. Ps 61:1 LXX and Matt 11:29 verified.
+Reviewer's notes: Accepted. Theophan Letter 9 (longing for God), Macarius Hom. 45.5 (God rests in man alone) and Silouan on the will of God verified. Ps 61:1 LXX and Matt 11:29 verified. fix round 1 re-check (2026-11-28): Mt 11:29 RSV checked; 'gentleness' adjusted to match. Still accepted.
 
 **Context.** St Theophan the Recluse, a nineteenth-century Russian bishop who spent his last decades in seclusion at Vysha, wrote The Spiritual Life as letters to a young woman; here he speaks of the spirit's longing for God. The Fifty Spiritual Homilies, traditionally attributed to St Macarius the Egyptian, come from the monastic world of the late fourth century. St Silouan, a Russian monk of the monastery of St Panteleimon on Mount Athos who died in 1938, left writings published by his disciple, Archimandrite Sophrony; this passage comes from his reflections on the will of God.
 
 St Theophan explains a restlessness everyone knows. The spirit comes from God and seeks God; it wants to taste Him, and only when it abides in living communion with Him does it rest. Until then, however many comforts a person has, he has very little. St Macarius deepens this by showing that the longing runs both ways. God governs all creation, yet He did not set His throne in sun or stars; He was well pleased to rest in man alone. And the prudent soul, after going the round of all created things, found rest nowhere but in the Lord. This is the kinship of God and man. St Silouan draws out a plain test from it. If we are distressed over anything, he says, we have not yet fully given ourselves to the will of God, though we may think we have. Rest in God is not a feeling to be manufactured but the fruit of surrender.
 
-The Psalmist asks himself the question St Silouan asks us: [[s1]]. Peace comes where the soul is subjected to God, for salvation is from Him and not from what we hold. Christ Himself promises this rest to all who come to Him and take up His yoke: [[s2]]. The rest He gives is found in His meekness and lowliness, not in the absence of trouble. When distress rises today, it can become a quiet signal to return, to hand the matter over to God, and to seek in Him what no created thing can give.
+The Psalmist asks himself the question St Silouan asks us: [[s1]]. Peace comes where the soul is subjected to God, for salvation is from Him and not from what we hold. Christ Himself promises this rest to all who come to Him and take up His yoke: [[s2]]. The rest He gives is found in His gentleness and lowliness, not in the absence of trouble. When distress rises today, it can become a quiet signal to return, to hand the matter over to God, and to seek in Him what no created thing can give.
 
 **For today.** When something distresses me today, will I stop and hand it over to God's will before I act?
 
 - [s1] Ps 61:1 (brenton): Shall not my soul be subjected to God? for of him is my salvation
-- [s2] Matt 11:29 (kjv): Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls
+- [s2] Matt 11:29 (rsv): Take my yoke upon you, and learn from me; for I am gentle and lowly in heart, and you will find rest for your souls
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## stillness-04 · Withdrawal Rightly Understood
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Arsenius 1, Abba John (Conf. 19.12, a former hermit who went back to the coenobium) and Matthew the Poor (Holy Silence; 'simply wait for God in silence' and the work of contrition follow on the same page) verified. 'Flee from men' is presented as withdrawal for God, not contempt. Ps 54:7 LXX and Mark 6:31 verified.
+Reviewer's notes: Accepted. Arsenius 1, Abba John (Conf. 19.12, a former hermit who went back to the coenobium) and Matthew the Poor (Holy Silence; 'simply wait for God in silence' and the work of contrition follow on the same page) verified. 'Flee from men' is presented as withdrawal for God, not contempt. Ps 54:7 LXX and Mark 6:31 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Mark 6:31 RSV; 'calls them away' matches. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Arsenius the Great, a learned Roman who served at the imperial court before fleeing to the desert of Scetis in the late fourth century, died around 449; his sayings stand at the head of the Sayings of the Desert Fathers. Abba John, in St John Cassian's nineteenth Conference, had lived as a hermit and returned to a community, and speaks of what solitude can and cannot do. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius in Egypt, wrote Orthodox Prayer Life; this passage comes from its chapter on holy silence.
 
 St Arsenius, still living in the palace, asks God for the way of salvation, and the answer is a call: flee from men and you will be saved. It is a call to withdraw for God, not a contempt for people. Abba John in Cassian then adds a sober caution. Going away from others does not by itself heal our faults; if we retire before they are cured, their working is only held down, while the root of sin lies hidden and alive within us. Solitude reveals the soul; it does not replace repentance. Fr Matthew speaks to the one who has begun to seek quiet. Do not exhaust yourself trying to feel holy or to see something divine, he says, for God is not perceived by the senses. The only work of a retreat is to cease from all work, and in the same chapter he adds that we should simply wait for God in silence.
 
-The Psalmist, surrounded by trouble in the city, longs for the same flight that Arsenius was given: [[s1]]. The Lord Himself made room for such withdrawal among His apostles, when crowds left them no leisure even to eat: [[s2]]. He calls them apart to rest with Him, not to escape their calling. Most of us cannot leave the world as Arsenius did, but each of us can set aside some still time, and come to it not seeking experiences, but bringing our faults to God and waiting for Him.
+The Psalmist, surrounded by trouble in the city, longs for the same flight that Arsenius was given: [[s1]]. The Lord Himself made room for such withdrawal among His apostles, when crowds left them no leisure even to eat: [[s2]]. He calls them away to rest with Him, not to escape their calling. Most of us cannot leave the world as Arsenius did, but each of us can set aside some still time, and come to it not seeking experiences, but bringing our faults to God and waiting for Him.
 
 **For today.** Can I set aside a short time of quiet today, asking nothing of it except to wait for God?
 
 - [s1] Ps 54:7 (brenton): Lo! I have fled afar off, and lodged in the wilderness
-- [s2] Mark 6:31 (kjv): Come ye yourselves apart into a desert place, and rest a while
+- [s2] Mark 6:31 (rsv): Come away by yourselves to a lonely place, and rest a while
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## stillness-05 · The Stillness of Hesychia
 
@@ -2501,7 +2617,7 @@ The Psalmist hears God Himself command what Nikitas describes: [[s1]]. Knowledge
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Alonius 1, Isaiah Disc. 24 (tranquillity as the rest beyond the journey; the 'ignorant think they have arrived') and Shenouda (The Spiritual Man, rest and labour) verified. Ps 15:8 LXX and John 14:27 verified. Ps 15:8 also appears on watchfulness-04 (and on prayer-09, outside this batch); here it is the strongest of the uses, tied directly to Alonius's 'only myself and God', so this day should keep it (see recommendation for watchfulness-04 in B_returns.json).
+Reviewer's notes: Accepted. Alonius 1, Isaiah Disc. 24 (tranquillity as the rest beyond the journey; the 'ignorant think they have arrived') and Shenouda (The Spiritual Man, rest and labour) verified. Ps 15:8 LXX and John 14:27 verified. Ps 15:8 also appears on watchfulness-04 (and on prayer-09, outside this batch); here it is the strongest of the uses, tied directly to Alonius's 'only myself and God', so this day should keep it (see recommendation for watchfulness-04 in B_returns.json). fix round 1 re-check (2026-11-28, theological-reviewer-A): John 14:27 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** Abba Alonius, a monk of the Egyptian desert in the fourth or fifth century, is remembered for a few short sayings in the Sayings of the Desert Fathers. Abba Isaiah, a monk of Scetis who later lived near Gaza and died around 490, wrote the Ascetic Discourses; Discourse 24 describes tranquillity as the rest that crowns a long journey of struggle. Pope Shenouda III, the 117th Pope of Alexandria, who died in 2012, wrote The Spiritual Man; this passage comes from its chapter on rest and labour.
 
@@ -2512,10 +2628,11 @@ The Psalmist shows what it means to stand alone before God: [[s1]]. To set the L
 **For today.** Which problem fills my mind today, and can I set God between myself and it in a short prayer?
 
 - [s1] Ps 15:8 (brenton): I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved
-- [s2] John 14:27 (kjv): Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled
+- [s2] John 14:27 (rsv): Peace I leave with you; my peace I give to you; not as the world gives do I give to you. Let not your hearts be troubled
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## stillness-07 · Wine Left to Settle
 
@@ -2541,7 +2658,7 @@ King David names the one desire that makes such staying sweet: [[s1]]. He does n
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Peter of Damaskos (Obedience and Stillness), Syncletica 19 and Isaac (Conf. 9.35) verified. Fixed: P2 said Hannah prayed 'in just this way', but Cassian specifies 'closed lips' while Hannah's lips moved; now reads 'prayed in silence, from the heart'. Matt 6:6 and 1 Kgdms 1:13 verified.
+Reviewer's notes: Accepted with one fix in our words. Peter of Damaskos (Obedience and Stillness), Syncletica 19 and Isaac (Conf. 9.35) verified. Fixed: P2 said Hannah prayed 'in just this way', but Cassian specifies 'closed lips' while Hannah's lips moved; now reads 'prayed in silence, from the heart'. Matt 6:6 and 1 Kgdms 1:13 verified. fix round 1 re-check (2026-11-28): Mt 6:6 RSV checked. Still accepted.
 
 **Context.** St Peter of Damaskos, a twelfth-century Byzantine monk, wrote A Treasury of Divine Knowledge, found in the third volume of the Philokalia; this passage comes from his chapter on obedience and stillness. Amma Syncletica, a fourth-century Desert Mother of Alexandria, is among the few women whose sayings are kept in the Sayings of the Desert Fathers. Abba Isaac speaks in St John Cassian's ninth Conference, the first of two on prayer, where he explains the Gospel command to pray in one's chamber with the door shut.
 
@@ -2551,37 +2668,138 @@ The words Abba Isaac is explaining are Christ's own: [[s1]]. Hannah, the mother 
 
 **For today.** Amid today's noise, when will I close the door of my heart for a few moments and pray to God in secret?
 
-- [s1] Matt 6:6 (kjv): But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret
+- [s1] Matt 6:6 (rsv): But when you pray, go into your room and shut the door and pray to your Father who is in secret
 - [s2] 1 Kgdms 1:13 (brenton): And she was speaking in her heart, and her lips moved, but her voice was not heard
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## stillness-09 · The One Thing Needful
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theophan Letter 18 ('the one thing needful'), Matthew the Poor (Bridling the Mind) and Diadochos 70 verified. Luke 10:41-42 and Prov 10:19 LXX verified.
+Reviewer's notes: Accepted. Theophan Letter 18 ('the one thing needful'), Matthew the Poor (Bridling the Mind) and Diadochos 70 verified. Luke 10:41-42 and Prov 10:19 LXX verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Luke 10:41-42 RSV; 'anxious and troubled' matches. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Theophan the Recluse, a nineteenth-century Russian bishop, wrote The Spiritual Life as letters to a young woman; in this letter he recalls that the needs of spirit, soul and body are not of equal worth. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius in Egypt, wrote Orthodox Prayer Life; this passage comes from its chapter on bridling the mind. St Diadochos, fifth-century bishop of Photiki in Epirus, wrote the hundred texts On Spiritual Knowledge and Discrimination in the Philokalia's first volume.
 
 St Theophan sets the needs of the spirit above all others. When they are met, there is peace even if other needs go unmet; when they are not, there is no peace however richly everything else is supplied. That is why, he says, their satisfaction is called the one thing needful. Fr Matthew describes what it is like when this need is met. When the love of God warms the heart, it holds not only the mind or the senses but the whole person, and brings a repose and quietude that are nothing other than paradise, the security of living in the presence of almighty God. St Diadochos then shows how this warmth is kept. When the door of a steam bath is left open, the heat quickly escapes; so the soul that wants to say many things lets its remembrance of God escape through the door of speech, even when all it says is good. What has been warmed by love is guarded by restraint.
 
-Theophan's phrase comes from the Lord's words in the house of Martha and Mary: [[s1]]. Martha's service was not evil, yet she was troubled about many things, while Mary sat at the Lord's feet and listened. Solomon gives the warning that Diadochos makes vivid: [[s2]]. Even good words, multiplied, can scatter the heart's warmth. The practice for today is to guard one warm moment of prayer by keeping silence afterward, rather than spending it at once in talk.
+Theophan's phrase comes from the Lord's words in the house of Martha and Mary: [[s1]]. Martha's service was not evil, yet she was anxious and troubled about many things, while Mary sat at the Lord's feet and listened. Solomon gives the warning that Diadochos makes vivid: [[s2]]. Even good words, multiplied, can scatter the heart's warmth. The practice for today is to guard one warm moment of prayer by keeping silence afterward, rather than spending it at once in talk.
 
 **For today.** After a moment of prayer today, can I keep a little silence so that its warmth is not spent at once in talk?
 
-- [s1] Luke 10:41-42 (kjv): Martha, Martha, thou art careful and troubled about many things: But one thing is needful: and Mary hath chosen that good part, which shall not be taken away from her
+- [s1] Luke 10:41-42 (rsv): Martha, Martha, you are anxious and troubled about many things; one thing is needful. Mary has chosen the good portion, which shall not be taken away from her
 - [s2] Prov 10:19 (brenton): By a multitude of words thou shalt not escape sin; but if thou refrain thy lips thou wilt be prudent
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
+
+## thanksgiving-01 · Thanking the Giver of Every Good
+
+Theology: **accept** (2026-11-28) · priest: **awaiting**
+
+Reviewer's notes: Accepted (new day, reviewed in full, theological-reviewer-A, fix round 1 re-check 2026-11-28). Theodoros Century 73 (Philokalia II, PDF 263, printed 30; context: ch. 72 on remembering sins for humility), Shenouda, The Life of Thanksgiving p. 13 (Thanksgiving Over Tribulation, the highest level), and Arena ch. 30 p. 225 (fifth of the short sentences for troubles) all read in context; the meditation is faithful to each. The no-distortion point is handled well in our words: Theodoros' evils ascribed to the demon are sin and its suggestion, while the troubles the others thank God for are trials He permits; God is never made the author of evil. Context note accurate (the Philokalia ascribes the Century to Theodoros of St Sabas, later bishop of Edessa, and dates it possibly to the 9th century). Phil 2:13 and 1 Thess 5:18 RSV verified and apt. Question sound. No seasonal wording.
+
+**Context.** St Theodoros the Great Ascetic, a monk of uncertain date, perhaps of the ninth century and sometimes identified with a bishop of Edessa, wrote A Century of Spiritual Texts, found in the Philokalia. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church, describes in The Life of Thanksgiving the levels of thanksgiving, the highest being thanks over tribulation. St Ignatius Brianchaninov (1807-1867), a Russian monk who later became a bishop, closes a chapter of The Arena with short sentences to repeat when troubles come; this is the fifth of them.
+
+St Theodoros begins by removing a hidden pride: no one should think that he endures suffering and grows in holiness by his own powers. God is the cause of every good in us, so we are to thank Him for whatever good we do; the evils that trouble us, the deceptions and temptations to sin, we are to ascribe to the demon who instigates them, never to God. Pope Shenouda carries thanksgiving further. To bear tribulation is a virtue and to accept it is greater, but to thank God for it with joy, and not as a mere duty, shows that we love the Giver and not only His gifts. St Ignatius gives words for this in the smallest troubles, thanking God for the tiny and trifling troubles His providence allows, by which He shows us passions we did not know and makes easier our answer at His judgment. The three agree: what St Theodoros gives to the demon is sin and its suggestion, while the troubles for which the others give thanks are trials that God permits for our healing.
+
+The Apostle says the same of every good in us: [[s1]]. Even the will to do good is His gift, so our labour becomes a reason for thanks rather than for boasting. He also gives the rule that joins the three Fathers: [[s2]]. St Ignatius shows that this includes the small annoyances of an ordinary day, through which the Giver of every good is quietly at work for our salvation.
+
+**For today.** Which small trouble today can I thank God for, and which good thing have I been crediting to myself?
+
+- [s1] Phil 2:13 (rsv): for God is at work in you, both to will and to work for his good pleasure
+- [s2] 1 Thess 5:16-18 (rsv): give thanks in all circumstances; for this is the will of God in Christ Jesus for you
+- change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
+- change log: {'stage': 'theology', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
+- change log: {'stage': 'publish', 'by': 'composer', 'state': 'published', 'date': '2026-11-28'}
+
+## thanksgiving-02 · The Tutor's Discipline
+
+Theology: **accept** (2026-11-28) · priest: **awaiting**
+
+Reviewer's notes: Accepted (full review, new day). Sayings read in context: Brianchaninov Arena ch. 32 p. 239 (the closing exhortation after 'evil serves as an instrument of God'; the next sentence warns against fleeing troubles), Macarius Hom. 32.10 (Mason p. 238: grace permits the soul to be exercised for its benefit; the tutor simile), Symeon Practical and Theological Texts 133 (Philokalia vol. 4; continues with Rom 5:3-5). Meditation faithful; permission/purpose/practice progression is sound and keeps God as permitting, not authoring, evil. Context note facts (Brianchaninov 1807-1867, bishop; Symeon 949-1022, St Mamas; 153 Texts; Homily 32 on the soul at war with old habits) correct. Ps 118:71 (Brenton) and Heb 12:11 (RSV) checked and fit; 'the Apostle' for Hebrews is the traditional attribution. Fixed in place (season-neutral, since tagged days can be scheduled out of Lent): 'Great Lent is a season of such schooling, when the Church places us under...' -> 'The Church's fasts are seasons of such schooling, when she places us under the discipline of fasting, prayer and repentance; yet every day has its own trials to bear.'; question 'this Lenten day' -> 'this day'.
+
+**Context.** St Ignatius Brianchaninov (1807-1867), a Russian monk who later became a bishop, teaches in a chapter of The Arena that even evil serves God's providence for His servants, and ends it with this exhortation. The Fifty Spiritual Homilies attributed to St Macarius of Egypt describe, in the thirty-second homily, the soul that leaves the world and finds itself at war with its old habits. St Symeon the New Theologian (949-1022), abbot of the monastery of St Mamas in Constantinople, gave counsels to monks in his One Hundred and Fifty-Three Practical and Theological Texts, in the Philokalia.
+
+St Ignatius tells the servants of God to know for certain that the troubles which befall them do not come of themselves but by God's permission, and so to bear them with patience and perseverance, offering Him praise and thanksgiving. St Macarius shows the purpose hidden in that permission. A rich man's child is given a tutor who for a while makes him smart under the strap; the stripes seem grievous until the child becomes a man, and then he thanks the tutor. So grace chastises us by design, until we come to the perfect man. St Symeon makes this a daily readiness: each day we are to receive afflictions of every kind, to regard them as release from many sins, and to thank God for them. St Ignatius names the permission, St Macarius the purpose and St Symeon the daily practice: the same trial is seen first as allowed by God, then as the training of grace, and at last as something to be received with thanks each morning.
+
+The Church's fasts are seasons of such schooling, when she places us under the discipline of fasting, prayer and repentance; yet every day has its own trials to bear. The psalmist speaks as one who has grown up under the tutor and looks back with thanks: [[s1]]. The Apostle admits that discipline does not feel like a gift while it lasts: [[s2]]. We are not asked to pretend that the strap is pleasant. We are asked to trust the design of the One who trains us, to bear the trial of this day, and to begin even now the thanksgiving that will be complete when the training is ended.
+
+**For today.** What hardship of this day can I accept as grace's training, and thank God for it?
+
+- [s1] Ps 118:71 (brenton): It is good for me that thou hast afflicted me; that I might learn thine ordinances
+- [s2] Heb 12:11 (rsv): For the moment all discipline seems painful rather than pleasant; later it yields the peaceful fruit of righteousness to those who have been trained by it
+- change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
+- change log: {'stage': 'publish', 'by': 'composer', 'state': 'published', 'date': '2026-11-28'}
+
+## thanksgiving-03 · Gratitude Born of Humility
+
+Theology: **accept** (2026-11-28) · priest: **awaiting**
+
+Reviewer's notes: fix round 1 re-check (2026-11-28): Full review (new day). Maximos, Various Texts III.62 (Philokalia II p. 226), Peter of Damaskos, Twenty-Four Discourses, 'Mortification of the Passions' (Philokalia III p. 232) and Abba Isaiah, Discourse 29 (p. 236, among the 'woe to us' sayings) read in source context; context note accurate. The three agree: confession as thanksgiving humbles; seeing one's faults beside God's forbearance makes one grateful and unwilling to condemn; Isaiah laments ingratitude and forgetfulness of past ordeals. 'From which His help delivered us' is a fair reading of Isaiah's 'past ordeals ... God's help'. Ps 102:2 LXX and Luke 7:47 RSV verified and fit (Simon condemned her in his heart, Luke 7:39). Fixed in place: 'In this fast before the Nativity, as we wait...' was false on dates outside the Nativity Fast (season-tagged days circulate all year); it now reads 'Each year the Church prepares in fasting for the Nativity of the Son of God who humbled Himself to be born among us, and on every day thanksgiving and humility grow together in the heart that remembers.'
+
+**Context.** St Maximos the Confessor (c. 580-662), the monk and theologian who suffered for the faith, wrote the Various Texts on Theology, the Divine Economy, and Virtue and Vice, found in the Philokalia. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses, also in the Philokalia, on the mortification of the passions. Abba Isaiah of Scetis (died c. 490), a monk of Scetis who later lived near Gaza, laments in the twenty-ninth of his Ascetic Discourses, in a long series of sayings beginning with woe to us, our failures before God.
+
+St Maximos teaches that every genuine confession humbles the soul. As thanksgiving, it teaches the soul that it was delivered by the grace of God; as self-accusation, that its crimes came from its own deliberate indolence. Both forms make us lowly. St Peter of Damaskos shows how the two meet in one heart. When a man is illumined to see his own faults, he mourns for himself and for all, seeing God's great forbearance beside the sins we still commit; and so he becomes full of gratitude and dares to condemn no one, shamed by the abundance of God's blessings. Abba Isaiah turns this into a lament we may make our own: woe to us who do not thank God for all He has given us, but forget the misfortunes and ordeals from which His help delivered us, and so prove unworthy of His present grace.
+
+The psalmist rouses his own soul against such forgetfulness: [[s1]]. The Lord showed the same bond between knowing one's debt and loving much, when a sinful woman washed His feet while His host condemned her in his heart: [[s2]]. The one who knows how much he has been forgiven has no room left for judging others. Abba Isaiah's woe is not despair; it is the cry of a heart waking up to what it has received. Each year the Church prepares in fasting for the Nativity of the Son of God who humbled Himself to be born among us, and on every day thanksgiving and humility grow together in the heart that remembers.
+
+**For today.** What deliverance in my past have I forgotten to thank God for, and whom have I judged instead?
+
+- [s1] Ps 102:2 (brenton): Bless the Lord, O my soul, and forget not all his praises
+- [s2] Lk 7:47 (rsv): her sins, which are many, are forgiven, for she loved much; but he who is forgiven little, loves little
+- change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
+- change log: {'stage': 'publish', 'by': 'composer', 'state': 'published', 'date': '2026-11-28'}
+
+## thanksgiving-04 · What Shall I Render to the Lord?
+
+Theology: **accept** (2026-11-28) · priest: **awaiting**
+
+Reviewer's notes: Accepted (new day, reviewed in full, theological-reviewer-A, fix round 1 re-check 2026-11-28). Mark, Letter to Nicolas (Philokalia I, PDF 100, printed 148: how to begin the life according to God), Ilias Gnomic Anthology 2.43 (PDF 634) and Unseen Warfare 2.05 p. 291 (the chapter on thanksgiving, ending on the Eucharist) read in context; meanings and meditation faithful. Unseen Warfare's counsel is wholly Orthodox here (thanks shown by offering ourselves in the Eucharist); its Western origin is stated in the context note; not the core; no Arena or Theophan saying on the day. Ps 115:3-4 LXX (Brenton) verified; reading the cup of salvation toward the Eucharist is traditional. Fixed in place: (1) In this Paschal season removed from the last sentence, since the day can be shown outside Paschaltide; (2) the Eucharist is offered to God, whose very name means thanksgiving made the name seem God's, now the Eucharist, whose very name means thanksgiving, is offered to God; (3) Before the holy offering the priest calls ... Let us give thanks unto the Lord -> As the holy offering begins, since that call opens the anaphora. Question sound.
+
+**Context.** St Mark the Monk, an ascetic writer of the fifth century, counsels a young solitary in his Letter to Nicolas the Solitary, in the Philokalia, on how to begin the life according to God. Ilias the Presbyter, a Byzantine monk of the eleventh or twelfth century, compiled a Gnomic Anthology of short sayings, also in the Philokalia. Unseen Warfare, a work of Western origin edited for Orthodox readers by St Nicodemus the Hagiorite and St Theophan the Recluse, ends a chapter on thanksgiving to God with this counsel.
+
+St Mark tells the young solitary how to begin the life according to God: call to mind continually all the blessings God in His love has given in the past and still gives, and do not let forgetfulness or laziness make you unmindful of them, lest the rest of life pass uselessly and without thanks. Ilias the Presbyter shows that thanksgiving grows as the soul grows. Those in ascetic practice give thanks in prayer because they have been freed from their fetters; contemplatives, standing in the courts of the virtues, give thanks because they have also taken captive those who warred against them. Unseen Warfare, in the edition of St Nicodemus and St Theophan, brings this remembrance to its fullest place, the liturgy in church where the Eucharist, whose very name means thanksgiving, is offered to God. There, it says, the only fitting thanks is a complete readiness to offer ourselves and all we have to God.
+
+The psalmist asks the question that such remembrance raises, and answers it: [[s1]]. In the Divine Liturgy of the Orthodox Church this answer is given in deed. As the holy offering begins, the priest calls the faithful, Let us give thanks unto the Lord, and the gifts are offered to God on behalf of all and for all. Remembering His blessings each day prepares us to stand there with thankful hearts, offering Him ourselves together with the bread and the cup.
+
+**For today.** Which of God's blessings to me can I recall today, and bring with thanks to the next Divine Liturgy?
+
+- [s1] Ps 115:3-4 (brenton): What shall I render to the Lord for all the things wherein he has rewarded me? I will take the cup of salvation, and call upon the name of the Lord
+- change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
+- change log: {'stage': 'theology', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
+- change log: {'stage': 'publish', 'by': 'composer', 'state': 'published', 'date': '2026-11-28'}
+
+## thanksgiving-05 · Blessed Is the Thankful Sufferer
+
+Theology: **accept** (2026-11-28) · priest: **awaiting**
+
+Reviewer's notes: Accepted (full review, new day). Sayings read in context: Symeon On Faith p. 21 (Philokalia vol. 4; the lament on ingratitude, 'greater punishment... greater blessings', rendered faithfully as 'a heavier judgment'), Brianchaninov Arena ch. 29 p. 209 (thanksgiving for the cross opening into consolation; next sentence on a sorrowless life agrees), Copres 2 (Ward p. 118; Copres 1, Poemen on his thanks in illness, supports the context note). Context note facts correct. The synthesis (ingratitude for small gifts and resentment of the cross are one blindness) is a fair joining of Symeon and Ignatius, not stretching either. 2 Cor 6:10 (RSV) and Ps 33:19 (Brenton) checked and fit. Untagged; no seasonal wording. No changes.
+
+**Context.** St Symeon the New Theologian (949-1022), abbot of the monastery of St Mamas in Constantinople, grieves in his discourse On Faith, in the Philokalia, that we neglect the gifts God offers to faith. St Ignatius Brianchaninov (1807-1867), a Russian monk who later became a bishop, teaches in a chapter of The Arena that the troubles God sends are a call to follow Christ with the cross. Abba Copres, a Desert Father of Scetis, was praised by Abba Poemen for giving thanks even when he lay ill; his saying is preserved in the Sayings of the Desert Fathers.
+
+St Symeon names the purpose for which we were made: to receive lesser blessings in this world and, through gratitude and love for God, to come to great and eternal blessings in the life to come. Yet, he laments, far from caring for the blessings in store, we are ungrateful even for those at hand, and having been given more, we deserve a heavier judgment. St Ignatius shows the gratitude that reaches even the cross. When a Christian surrenders himself to God's will, denies himself and casts all his cares on Him, he thanks and glorifies God for the cross; then faith and unspeakable consolation appear in his heart, and his earthly sufferings become a source of delight. Abba Copres seals the day in a single beatitude: blessed is he who bears affliction with thankfulness.
+
+St Symeon's warning and St Ignatius's consolation belong together: the ingratitude that overlooks small gifts is the same blindness that resents the cross, and the thankfulness that learns to see the one learns in time to see the other. The Apostle describes this paradox from his own life: [[s1]]. Gratitude learned in the gifts at hand, our daily bread, the people near us, the breath of each morning, becomes the strength that keeps thanks alive when the cross comes. The psalmist adds the hope that sustains it: [[s2]]. The one who thanks God today for what is at hand is being made ready to bless Him tomorrow in whatever He permits.
+
+**For today.** What blessing at hand have I taken for granted, and how can I thank God for it before evening?
+
+- [s1] 2 Cor 6:10 (rsv): as sorrowful, yet always rejoicing; as poor, yet making many rich; as having nothing, and yet possessing everything
+- [s2] Ps 33:19 (brenton): Many are the afflictions of the righteous: but out of them all the Lord will deliver them
+- change log: {'stage': 'commentary', 'by': 'commentary-writer-E', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
+- change log: {'stage': 'publish', 'by': 'composer', 'state': 'published', 'date': '2026-11-28'}
 
 ## watchfulness-01 · The Thought at the Door
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Moses (Conf. 1.17), Mark (On Baptism, where Mark himself cites 2 Cor 10:5 just before the saying) and Theophan Letter 57 (guilt grows with delay, same page) verified. 2 Cor 10:5 and Prov 4:23 LXX verified.
+Reviewer's notes: Accepted. Moses (Conf. 1.17), Mark (On Baptism, where Mark himself cites 2 Cor 10:5 just before the saying) and Theophan Letter 57 (guilt grows with delay, same page) verified. 2 Cor 10:5 and Prov 4:23 LXX verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** Abba Moses of Scetis speaks in the first of St John Cassian's Conferences, the talks Cassian heard from the Egyptian desert Fathers in the late fourth century and wrote down in Latin, in Gaul, in the 420s. St Mark the Monk, a fifth-century ascetic writer, answers questions on holy baptism, explaining why evil thoughts still trouble those who have been baptised. St Theophan the Recluse, a nineteenth-century Russian bishop, writes to a young woman under his direction about the inner struggle with passionate thoughts, feelings and desires.
 
@@ -2591,37 +2809,39 @@ In this same answer St Mark appeals to the Apostle Paul, who speaks of the power
 
 **For today.** When a thought approaches me today, will I turn from it at its first appearance, before I begin to dwell on it?
 
-- [s1] 2 Cor 10:5 (kjv): Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ
+- [s1] 2 Cor 10:5 (rsv): We destroy arguments and every proud obstacle to the knowledge of God, and take every thought captive to obey Christ
 - [s2] Prov 4:23 (brenton): Keep thine heart with the utmost care; for out of these are the issues of life
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## watchfulness-02 · Weeding the Garden of the Heart
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Thalassios 4.39, Isaac Hom. 6 (seize the first thoughts swiftly, same page) and Arena ch. 40 verified. Phil 4:8 verified; Song 2:15 LXX verified and acceptably used, but the same verse is used on watchfulness-10, where it is integral (Shenouda's chapter title quotes it). Recommendation to vary it here is in B_returns.json; non-blocking.
+Reviewer's notes: Accepted. Thalassios 4.39, Isaac Hom. 6 (seize the first thoughts swiftly, same page) and Arena ch. 40 verified. Phil 4:8 verified; Song 2:15 LXX verified and acceptably used, but the same verse is used on watchfulness-10, where it is integral (Shenouda's chapter title quotes it). Recommendation to vary it here is in B_returns.json; non-blocking. fix round 1 re-check (2026-11-28, theological-reviewer-A): Phil 4:8 RSV. s2 changed from Song 2:15 to Matt 13:25 RSV (while men were sleeping, his enemy came and sowed weeds), which fits St Ignatius' tares and the call to vigilance; using only the sleeping and sowing is in line with the patristic reading of the verse and does not contradict the parable. Fixed in place: the weeds take root while the watchman sleeps added a watchman not in the parable; now The enemy sows while men sleep, and the weeds take root long before anyone sees them among the wheat. Accept.
 
 **Context.** St Thalassios, a seventh-century abbot in Libya and a friend of St Maximos the Confessor, wrote short texts On Love, Self-control and Life in accordance with the Intellect, found in the second volume of the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who returned to the hermit's life, wrote the Ascetical Homilies; Homily 6 treats the warfare of thoughts. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, wrote The Arena as counsel for monks of his day; chapter 40 urges vigilance over small sins.
 
 St Thalassios uses an image every gardener knows. A garden that is not weeded chokes its own vegetables; so an intellect that does not purify its thoughts wastes all its labour. The good seed is there, but it is overgrown. St Isaac deepens this with a wise counsel about how to weed. It is better to elude the passions by the recollection of the virtues than by resisting and disputing with them, for when the passions rise up to fight they leave images in the mind and confuse a man's thinking. In the same homily he urges us to seize the first thoughts swiftly, before they open the way to worse. St Ignatius then gives the practical rule. Never neglect the tares that spring up in the heart. Reject thoughts at once, uproot sinful feelings by setting against them the commandments of the Gospel and by prayer. Young tares come up easily; rooted by time and habit, they need the greatest efforts.
 
-St Paul shows where the mind should turn instead of arguing with what is evil: [[s1]]. This is Isaac's recollection of the virtues: the heart is filled with what is good, and evil finds less room. The Song of Songs gives an image of early vigilance: [[s2]]. The vines are tender, and small foxes can ruin them before the grapes ripen. The work of today is to notice one small weed early, and to turn from it to prayer and to the good, without stopping to dispute with it.
+St Paul shows where the mind should turn instead of arguing with what is evil: [[s1]]. This is Isaac's recollection of the virtues: the heart is filled with what is good, and evil finds less room. The Lord's parable shows when the weeds are sown: [[s2]]. The enemy sows while men sleep, and the weeds take root long before anyone sees them among the wheat. The work of today is to notice one small weed early, and to turn from it to prayer and to the good, without stopping to dispute with it.
 
 **For today.** Which small thought or habit is taking root in me now, and will I turn from it today to prayer?
 
-- [s1] Phil 4:8 (kjv): whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things
-- [s2] Song 2:15 (brenton): Take us the little foxes that spoil the vines: for our vines put forth tender grapes
+- [s1] Phil 4:8 (rsv): whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is gracious, if there is any excellence, if there is anything worthy of praise, think about these things
+- [s2] Matt 13:25 (rsv): But while men were sleeping, his enemy came and sowed weeds among the wheat, and went away
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 
 ## watchfulness-03 · Small Beginnings of Sin
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Arena ch. 47, Mark Spiritual Law 120 and Isaac Hom. 5 verified. Jas 1:14-15 and Ps 18:13 LXX verified; reading the 'strangers' who must not gain dominion as the sins that rule a man is a standard patristic reading.
+Reviewer's notes: Accepted. Arena ch. 47, Mark Spiritual Law 120 and Isaac Hom. 5 verified. Jas 1:14-15 and Ps 18:13 LXX verified; reading the 'strangers' who must not gain dominion as the sins that rule a man is a standard patristic reading. fix round 1 re-check (2026-11-28): Jas 1:14-15 RSV checked; 'conception and birth' still matches 'desire when it has conceived gives birth to sin'. Still accepted.
 
 **Context.** St Ignatius Brianchaninov (1807-1867), a Russian bishop, wrote The Arena as counsel for monks beginning the ascetic life; this chapter treats the close kinship between the virtues and between the vices. St Mark the Monk, a fifth-century ascetic writer, gives short chapters in On the Spiritual Law. St Isaac the Syrian, a seventh-century bishop of Nineveh who returned to the solitary life, writes in his fifth homily that each passion must be fought early and with its own remedy.
 
@@ -2631,37 +2851,39 @@ The Apostle James traces the same growth from within: [[s1]]. What the three Fat
 
 **For today.** Which small fault, thought or habit that I have treated as slight should I uproot today, while it is still small?
 
-- [s1] Jas 1:14-15 (kjv): But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death
+- [s1] Jas 1:14-15 (rsv): But each person is tempted when he is lured and enticed by his own desire. Then desire when it has conceived gives birth to sin; and sin when it is full-grown brings forth death
 - [s2] Ps 18:13 (brenton): if they do not gain the dominion over me, then shall I be blameless, and I shall be clear from great sin
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## watchfulness-04 · Mindful of God
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. John the Dwarf 27, Theonas (Conf. 23.9, rope-dancers) and Arena ch. 34 (with 1 Pet 5:8 quoted in the same chapter) verified. 1 Pet 5:8 and Ps 15:8 LXX verified. Ps 15:8 duplicates stillness-06 (and prayer-09); recommended non-blocking swap to Ps 24:15 LXX in B_returns.json.
+Reviewer's notes: Accepted. John the Dwarf 27, Theonas (Conf. 23.9, rope-dancers) and Arena ch. 34 (with 1 Pet 5:8 quoted in the same chapter) verified. 1 Pet 5:8 and Ps 15:8 LXX verified. Ps 15:8 duplicates stillness-06 (and prayer-09); recommended non-blocking swap to Ps 24:15 LXX in B_returns.json. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Ps 15:8 swapped for Ps 24:15 LXX, as recommended earlier. Fixed in place: our sentence made the remembrance itself draw the feet out of the snare; in the verse it is the Lord who does so, so it now reads 'it is the Lord on whom such eyes rest who draws the feet out of the snare'. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St John the Dwarf was a monk of Scetis in Egypt in the late fourth and early fifth centuries, remembered in the Sayings of the Desert Fathers for his obedience and humility. Abba Theonas speaks in St John Cassian's twenty-third Conference, on why even the saints are not wholly without sin, since their minds are drawn away from the contemplation of God; here he describes the care with which the recollection of God is kept. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, writes in The Arena for monks at the beginning of the ascetic life.
 
 St John the Dwarf gives watchfulness its simplest form: to sit in the cell and be always mindful of God. Watching is not first a technique but a remembrance, kept in the place where one has been set. Abba Theonas shows how much is at stake in that remembrance. The saints who hold fast to the recollection of God walk, he says, like rope-dancers on a line stretched high above the ground, where the slightest slip of the foot is fatal; their whole safety lies in that narrow path. St Ignatius then reassures the beginner who hears this and is afraid. Such vigilance is not given at a stroke. It is obtained gradually, by long practice: by attentive reading and prayer, by weighing beforehand each word and action, and by attending to our thoughts and feelings so as not to become the prey of sin.
 
-In the same chapter St Ignatius recalls the Apostle Peter, who joins vigilance to the struggle against the enemy: [[s1]]. The rope-dancer watches his feet because the fall is real; the Christian watches his heart because the adversary is real, though not stronger than the faith that resists him. The Psalmist shows the other side of the same watch, the eyes fixed not on danger but on God: [[s2]]. To keep the Lord before one's face is the remembrance of which St John the Dwarf speaks, and it is this remembrance that keeps the feet from being moved on the narrow way. It is learned, as St Ignatius says, little by little, through the ordinary hours of each day.
+In the same chapter St Ignatius recalls the Apostle Peter, who joins vigilance to the struggle against the enemy: [[s1]]. The rope-dancer watches his feet because the fall is real; the Christian watches his heart because the adversary is real, though not stronger than the faith that resists him. The Psalmist shows the other side of the same watch, the eyes fixed not on danger but on God: [[s2]]. To keep the eyes always on the Lord is the remembrance of which St John the Dwarf speaks, and it is the Lord on whom such eyes rest who draws the feet out of the snare on the narrow way. It is learned, as St Ignatius says, little by little, through the ordinary hours of each day.
 
 **For today.** At what ordinary moment of this day can I deliberately recall that God is before me, and practise keeping that remembrance?
 
-- [s1] 1 Pet 5:8 (kjv): Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour
-- [s2] Ps 15:8 (brenton): I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved
+- [s1] 1 Pet 5:8 (rsv): Be sober, be watchful. Your adversary the devil prowls around like a roaring lion, seeking some one to devour
+- [s2] Ps 24:15 (brenton): Mine eyes are continually to the Lord; for he shall draw my feet out of the snare
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 
 ## watchfulness-05 · As If Dying Tomorrow
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in punctuation. Arena ch. 28, Ladder 6.11 and Evagrios (Extracts on Watchfulness 1) verified; the balance in Evagrios is kept. Fixed: P2 had the marker standing as its own sentence ('would be required. [[s2]].'); now 'would be required: [[s2]].' Sir 7:36 LXX and Luke 12:20 verified.
+Reviewer's notes: Accepted with one fix in punctuation. Arena ch. 28, Ladder 6.11 and Evagrios (Extracts on Watchfulness 1) verified; the balance in Evagrios is kept. Fixed: P2 had the marker standing as its own sentence ('would be required. [[s2]].'); now 'would be required: [[s2]].' Sir 7:36 LXX and Luke 12:20 verified. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 12:20 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Ignatius Brianchaninov, a nineteenth-century Russian bishop, opens a chapter of The Arena on the remembrance of death, which he counsels monks to practise daily. St John Climacus, a seventh-century abbot of the monastery on Mount Sinai, devotes the sixth step of The Ladder of Divine Ascent to the same remembrance. Evagrios the Solitary, a fourth-century deacon who became a monk in the Egyptian deserts of Nitria and Kellia, gives this counsel first in a collection of short texts on watchfulness preserved in the Philokalia.
 
@@ -2672,56 +2894,59 @@ The wise man of the Old Testament puts the whole teaching in one line: [[s1]]. T
 **For today.** What one task today can I do while deliberately remembering that my life will end, without hurry and without neglecting my body?
 
 - [s1] Sir 7:36 (brenton): Whatsoever thou takest in hand, remember the end, and thou shalt never do amiss
-- [s2] Luke 12:20 (kjv): Thou fool, this night thy soul shall be required of thee: then whose shall those things be, which thou hast provided?
+- [s2] Luke 12:20 (rsv): Fool! This night your soul is required of you; and the things you have prepared, whose will they be?
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## watchfulness-06 · The Draft Still Open
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one factual fix in our words. Fixed: the context note said Isaac 'opens' his sixty-second homily with the rough-draft image; it is para. 26, the closing passage before the doxology and Homily 63, so now 'closes'. Paphnutius (Conf. 3.8) and Shenouda (Jacob before Pharaoh on the same page) verified. Gen 47:9 LXX and 2 Cor 6:2 verified.
+Reviewer's notes: Accepted with one factual fix in our words. Fixed: the context note said Isaac 'opens' his sixty-second homily with the rough-draft image; it is para. 26, the closing passage before the doxology and Homily 63, so now 'closes'. Paphnutius (Conf. 3.8) and Shenouda (Jacob before Pharaoh on the same page) verified. Gen 47:9 LXX and 2 Cor 6:2 verified. fix round 1 re-check (2026-11-28): 2 Cor 6:2 RSV checked; 'acceptable time' adjusted to match. Still accepted.
 
 **Context.** St Isaac the Syrian, a seventh-century bishop of Nineveh who returned to the solitary life, closes his sixty-second homily with this image. Abba Paphnutius of Scetis speaks in the third of St John Cassian's Conferences, on the three renunciations: of outward goods, of our former ways and vices, and of all that is passing. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church of Alexandria, writes in The Life of Repentance and Purity on what sin is and why it must be fled.
 
 St Isaac gives the image that holds the whole day. Life in this world is a manuscript still in rough draft: we can add to it, strike things out, and correct it. In the world to come the document is written on a clean scroll and sealed with the royal seal, and nothing more can be changed. Abba Paphnutius shows what must be erased while the draft is open. The sins we have gathered are our very own possessions, clinging to body and soul; unless we cut them off while we are still in the flesh, they will go with us beyond death. Pope Shenouda turns from bodily death to another kind. Days spent in sin are, in his words, periods of death, so that a man's true age is counted only in the days he has lived with God. He asks each reader plainly whether he is alive or dead, meaning alive or dead to God now.
 
-In the same chapter Pope Shenouda recalls the patriarch Jacob standing before Pharaoh and naming his days: [[s1]]. Jacob was a hundred and thirty, yet he spoke of his years as few, and Pope Shenouda suggests that most of us, asked our age, would answer as Jacob did. The Apostle Paul shows that the draft is open only for a time, and that the time is the present: [[s2]]. St Isaac's sealed scroll and St Paul's accepted time say the same thing from two sides. Today is still written in our own hand. What we correct today is corrected; what we leave, we carry.
+In the same chapter Pope Shenouda recalls the patriarch Jacob standing before Pharaoh and naming his days: [[s1]]. Jacob was a hundred and thirty, yet he spoke of his years as few, and Pope Shenouda suggests that most of us, asked our age, would answer as Jacob did. The Apostle Paul shows that the draft is open only for a time, and that the time is the present: [[s2]]. St Isaac's sealed scroll and St Paul's acceptable time say the same thing from two sides. Today is still written in our own hand. What we correct today is corrected; what we leave, we carry.
 
 **For today.** What is one line in the draft of my life, a sin or habit, that I can begin to erase today, while I still can?
 
 - [s1] Gen 47:9 (brenton): The days of the years of my life, wherein I sojourn, are a hundred and thirty years; few and evil have been the days of the years of my life
-- [s2] 2 Cor 6:2 (kjv): behold, now is the accepted time; behold, now is the day of salvation
+- [s2] 2 Cor 6:2 (rsv): Behold, now is the acceptable time; behold, now is the day of salvation
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## watchfulness-07 · Testing What Enters the Heart
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Gregory of Sinai On Stillness 10, Macarius Hom. 7.3 and Arena ch. 7 (the good of fallen nature mixed with evil) verified. 1 John 4:1 and Gal 5:22 verified.
+Reviewer's notes: Accepted. Gregory of Sinai On Stillness 10, Macarius Hom. 7.3 and Arena ch. 7 (the good of fallen nature mixed with evil) verified. 1 John 4:1 and Gal 5:22 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. 1 John 4:1 RSV; 'testing of the spirits' follows it. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Gregory of Sinai (died 1346), a monk of Sinai who later taught the prayer of the heart on Mount Athos, writes On Stillness, preserved in the Philokalia, warning against images and visions in prayer. The Fifty Spiritual Homilies handed down under the name of St Macarius the Egyptian date from around 400; here a question asks how grace can be told apart from sin disguised as grace. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, writes in The Arena about the danger of trusting the merely natural goodness of our fallen nature.
 
 St Gregory of Sinai describes what comes from God in prayer: a warmth of heart that burns away the passions, fills the soul with joy, and establishes it in unwavering love and surety. He adds what the holy fathers teach: if the heart is left in doubt whether to accept something that enters it, that thing is not from God. St Macarius gives the reason, and the signs. The things of grace come with joy, peace, love and truth; the forms of sin are disordered and have no love or joy towards God, even when they look alike, as bitter endive looks like sweet lettuce. St Ignatius then guards against a quieter danger. Not only evil thoughts must be tested, but good ones too. When a good thought or impulse comes, stop; do not rush to act on it, but check it with the Gospel, for the good of our fallen nature is, as he says in the same chapter, mixed with evil.
 
-St John the Theologian gives the same counsel to the whole Church: [[s1]]. St Ignatius's pause before acting is this same trying of the spirits, brought into the small decisions of each day. St Paul names the fruit by which the Spirit is known, and its first words are those St Macarius uses: [[s2]]. Where these grow, the heart has its surety; where there is unrest and doubt, it is wiser to wait and ask. So the question of the day is not only what we feel moved to do, but whether it bears the Gospel's likeness.
+St John the Theologian gives the same counsel to the whole Church: [[s1]]. St Ignatius's pause before acting is this same testing of the spirits, brought into the small decisions of each day. St Paul names the fruit by which the Spirit is known, and its first words are those St Macarius uses: [[s2]]. Where these grow, the heart has its surety; where there is unrest and doubt, it is wiser to wait and ask. So the question of the day is not only what we feel moved to do, but whether it bears the Gospel's likeness.
 
 **For today.** Before acting on an impulse today, even a good one, will I pause and ask whether it agrees with the Gospel?
 
-- [s1] 1 John 4:1 (kjv): Beloved, believe not every spirit, but try the spirits whether they are of God
-- [s2] Gal 5:22 (kjv): But the fruit of the Spirit is love, joy, peace
+- [s1] 1 John 4:1 (rsv): Beloved, do not believe every spirit, but test the spirits to see whether they are of God
+- [s2] Gal 5:22 (rsv): But the fruit of the Spirit is love, joy, peace
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## watchfulness-08 · Light That Melts the Heart
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with small fixes in our words. Fixed: (1) Silouan says 'Humble yourself, and the light will disappear'; our P1 and the meaning said 'a false light' / 'the false light', which adds a qualifier he does not use. Both now follow his wording. (2) 'ed.' in the context note spelled out as 'edited by'. (3) 'are the first fruits St Gregory lists' changed to 'are among the first fruits' (tears come first in his list). Gregory of Sinai Signs of Grace 9 and Unseen Warfare II.23 verified. 2 Cor 11:14 and Ps 50:17 LXX verified.
+Reviewer's notes: Accepted with small fixes in our words. Fixed: (1) Silouan says 'Humble yourself, and the light will disappear'; our P1 and the meaning said 'a false light' / 'the false light', which adds a qualifier he does not use. Both now follow his wording. (2) 'ed.' in the context note spelled out as 'edited by'. (3) 'are the first fruits St Gregory lists' changed to 'are among the first fruits' (tears come first in his list). Gregory of Sinai Signs of Grace 9 and Unseen Warfare II.23 verified. 2 Cor 11:14 and Ps 50:17 LXX verified. fix round 1 re-check (2026-11-28, theological-reviewer-A): 2 Cor 11:14 RSV (Satan disguises himself). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** St Gregory of Sinai (died 1346), a monk of Sinai and teacher of stillness on Mount Athos, wrote short texts on the signs of grace and delusion for the confessor Longinos; they are preserved in the Philokalia. Unseen Warfare, edited by St Nicodemus the Hagiorite and St Theophan the Recluse, is an Orthodox reworking of an earlier Western book on the inner struggle. St Silouan the Athonite (1866-1938), a Russian monk of the monastery of St Panteleimon on Mount Athos, speaks in writings gathered by his disciple Archimandrite Sophrony, here on intrusive thoughts and delusion.
 
@@ -2731,11 +2956,12 @@ The Apostle Paul warns that the enemy can take on the very appearance the father
 
 **For today.** Does what moves me in prayer and in daily life make me more humble, and more tender toward God and my neighbour?
 
-- [s1] 2 Cor 11:14 (kjv): And no marvel; for Satan himself is transformed into an angel of light
+- [s1] 2 Cor 11:14 (rsv): And no wonder, for even Satan disguises himself as an angel of light
 - [s2] Ps 50:17 (brenton): Sacrifice to God is a broken spirit: a broken and humbled heart God will not despise
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## watchfulness-09 · Not Trusting One's Own Judgment
 
@@ -2761,7 +2987,7 @@ The wise man of Proverbs says the same in a single image: [[s1]]. The young Samu
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Fixed: P2 said 'the bride asks' that the vineyard be guarded; in Brenton the verse falls within the speech the bride reports from her kinsman (Song 2:10-15), and the speaker of 2:15 is disputed among interpreters, so the speaker is now not named. Arena II rule 26, Shenouda (Avoid the first step; the delayed-prayer example on the next page) and Mark Spiritual Law 136 verified. Song 2:15 LXX and Luke 16:10 verified. Song 2:15 should stay here; it is the source of Shenouda's chapter title.
+Reviewer's notes: Accepted with one fix in our words. Fixed: P2 said 'the bride asks' that the vineyard be guarded; in Brenton the verse falls within the speech the bride reports from her kinsman (Song 2:10-15), and the speaker of 2:15 is disputed among interpreters, so the speaker is now not named. Arena II rule 26, Shenouda (Avoid the first step; the delayed-prayer example on the next page) and Mark Spiritual Law 136 verified. Song 2:15 LXX and Luke 16:10 verified. Song 2:15 should stay here; it is the source of Shenouda's chapter title. fix round 1 re-check (2026-11-28): Lk 16:10 RSV checked; fits. Still accepted.
 
 **Context.** St Ignatius Brianchaninov, a nineteenth-century Russian bishop, gives this counsel in the second part of The Arena, among practical rules for novices, in a passage on keeping reverence and order in church. Pope Shenouda III (1923-2012), Patriarch of the Coptic Orthodox Church of Alexandria, writes in The Life of Repentance and Purity, in a chapter titled Avoid the first step, and beware of the small foxes. St Mark the Monk, a fifth-century ascetic writer, gives this image in On the Spiritual Law, a collection of short texts preserved in the Philokalia.
 
@@ -2772,36 +2998,38 @@ The chapter title that Pope Shenouda chose comes from the Song of Songs, where t
 **For today.** What small permission, a delay, a careless word, a little indulgence, do I give the enemy without noticing, and can I refuse it today?
 
 - [s1] Song 2:15 (brenton): Take us the little foxes that spoil the vines: for our vines put forth tender grapes
-- [s2] Luke 16:10 (kjv): He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much
+- [s2] Luke 16:10 (rsv): He who is faithful in a very little is faithful also in much; and he who is dishonest in a very little is dishonest also in much
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## watchfulness-11 · The House of the Heart
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with one fix in our words. Fixed: the context note said Theophan's correspondent cannot avoid 'the social life of her family'; Letter 4 speaks only of worldly social life she cannot wholly shun, so it now reads 'the social life around her'. Macarius Hom. 15.32, Piamun (Conf. 18.16, with Paphnutius from 18.15) and Theophan Letter 4 verified. Jer 17:9 LXX and Luke 17:21 verified (Piamun himself cites Luke 17:21).
+Reviewer's notes: Accepted with one fix in our words. Fixed: the context note said Theophan's correspondent cannot avoid 'the social life of her family'; Letter 4 speaks only of worldly social life she cannot wholly shun, so it now reads 'the social life around her'. Macarius Hom. 15.32, Piamun (Conf. 18.16, with Paphnutius from 18.15) and Theophan Letter 4 verified. Jer 17:9 LXX and Luke 17:21 verified (Piamun himself cites Luke 17:21). | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Piamun (Conf. 18.15-16) quotes Luke 17:21 as 'the kingdom of God is within you' and builds on it (strength of the inner man, not cell, desert or companions). The RSV text reads 'in the midst of you' (RSV margin: 'within you'), and the adjusted sentence ('already in our midst') had moved away from Piamun's sense. Fixed in place: the lead-in now says Piamun reads the verse, as the Fathers commonly do, of the kingdom within us, and the next sentence reads 'If the kingdom is within'. Flagged as a note in work/theology/recheck_C_returns.json in case the lead prefers a different verse. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** The Fifty Spiritual Homilies, handed down under the name of St Macarius the Egyptian and dating from around 400, speak often of the heart as the place where grace and sin meet. Abba Piamun, an elder of the Egyptian desert, speaks in the eighteenth of St John Cassian's Conferences, here on patience, teaching that peace is not found in outward circumstances. St Theophan the Recluse, a nineteenth-century Russian bishop, writes to a young woman who cannot avoid the social life around her, advising her how to remain inwardly free within it.
 
 St Macarius opens the heart to us as a great house of unfathomable depth, with reception-rooms and bedchambers, doors, porches and passages. In it is the workshop of righteousness or of unrighteousness; in it are death and life. Nothing decisive happens outside it. Abba Piamun draws the consequence. Since everything is decided within, no one is more my enemy than my own heart, the member of my household closest to me. In the same chapter he recalls St Paphnutius, who stood unmoved under a false accusation because his hope was fixed within, and the envious brother who accused him, whom neither solitude nor holy company could protect. If the heart is guarded, outward enemies cannot truly harm us, and the kingdom of God is kept in peace. St Theophan turns this into counsel for one who must live among many people. Let what you see pass by your eyes and what you hear pass by your ears; behave simply and sincerely like everyone else; but guard the heart from sympathies and attractions.
 
-The prophet Jeremiah speaks of the same depth that St Macarius describes: [[s1]]. Only God knows the heart fully, which is why it must be watched with care and offered to Him. Abba Piamun himself recalls the Lord's word about where the kingdom is found: [[s2]]. If the kingdom is within, then so is the battle, and the peace we look for in better surroundings is first sought in the guarded heart. This is the practical question of the day, wherever we find ourselves.
+The prophet Jeremiah speaks of the same depth that St Macarius describes: [[s1]]. Only God knows the heart fully, which is why it must be watched with care and offered to Him. Abba Piamun himself recalls the Lord's word about where the kingdom is found, and he reads it, as the Fathers commonly do, of the kingdom within us: [[s2]]. If the kingdom is within, then it is not sought in better surroundings, and the peace we look for begins here, in the guarded heart. This is the practical question of the day, wherever we find ourselves.
 
 **For today.** In the company and circumstances I cannot avoid today, how can I let things pass by while guarding my heart?
 
 - [s1] Jer 17:9 (brenton): The heart is deep beyond all things, and it is the man, and who can know him?
-- [s2] Luke 17:21 (kjv): behold, the kingdom of God is within you
+- [s2] Luke 17:21 (rsv): behold, the kingdom of God is in the midst of you
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 
 ## watchfulness-12 · Keeping the Harvest
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Theodoros Century 97 (who cites Gen 2:15 himself), Gregory of Sinai On Prayer 3 and Isaiah Disc. 26 verified. Gen 2:15 LXX and Rev 3:11 verified.
+Reviewer's notes: Accepted. Theodoros Century 97 (who cites Gen 2:15 himself), Gregory of Sinai On Prayer 3 and Isaiah Disc. 26 verified. Gen 2:15 LXX and Rev 3:11 verified. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rev 3:11 RSV (hold fast what you have). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.
 
 **Context.** A Century of Spiritual Texts is preserved in the Philokalia under the name of St Theodoros the Great Ascetic, traditionally identified with a ninth-century bishop of Edessa, though the authorship is uncertain. St Gregory of Sinai (died 1346), a monk of Sinai who later taught on Mount Athos, writes seven short texts on prayer, here on mastering the intellect. Abba Isaiah of Scetis, a fifth-century monk of Egypt who settled near Gaza, speaks in a discourse that gathers sayings recorded by his disciples.
 
@@ -2812,16 +3040,17 @@ St Theodoros recalls the first command given to man in Paradise, which joined wo
 **For today.** What grace or good habit God has already given me most needs to be guarded today, and how will I keep it?
 
 - [s1] Gen 2:15 (brenton): And the Lord God took the man whom he had formed, and placed him in the garden of Delight, to cultivate and keep it
-- [s2] Rev 3:11 (kjv): hold that fast which thou hast, that no man take thy crown
+- [s2] Rev 3:11 (rsv): hold fast what you have, so that no one may seize your crown
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-A', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 
 ## watchfulness-13 · Thoughts in God's Sight
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted. Isaiah Disc. 15, Ladder 26 summary 38 and Macarius Hom. 31.3 ('seeking Him in thy thoughts', same paragraph) verified. Ps 138:2 LXX and Heb 4:13 verified.
+Reviewer's notes: Accepted. Isaiah Disc. 15, Ladder 26 summary 38 and Macarius Hom. 31.3 ('seeking Him in thy thoughts', same paragraph) verified. Ps 138:2 LXX and Heb 4:13 verified. fix round 1 re-check (2026-11-28): Heb 4:13 RSV checked; fits. Still accepted.
 
 **Context.** Abba Isaiah of Scetis, a fifth-century monk of Egypt who later lived near Gaza, writes in one of his Ascetic Discourses on caring for the soul, since the intellect cannot attend at once to the things of God and of the world. St John Climacus, a seventh-century abbot of Sinai, gives this image in the brief summary that closes the twenty-sixth step of The Ladder of Divine Ascent, on discernment. The Fifty Spiritual Homilies, handed down under the name of St Macarius the Egyptian, date from around 400.
 
@@ -2832,16 +3061,17 @@ The Psalmist stands in the same light and is not afraid of it: [[s1]]. To be kno
 **For today.** Which thought that I entertain in secret would I be ashamed to act out before others, and will I turn it toward the Lord?
 
 - [s1] Ps 138:2 (brenton): Thou knowest my down-sitting and mine up-rising: thou understandest my thoughts long before
-- [s2] Heb 4:13 (kjv): Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of him with whom we have to do
+- [s2] Heb 4:13 (rsv): And before him no creature is hidden, but all are open and laid bare to the eyes of him with whom we have to do
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': False}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theology-reviewer-B', 'state': 'accepted, awaiting priest', 'date': '2026-11-28'}
 
 ## watchfulness-14 · Attentiveness and the Cry for Help
 
 Theology: **accept** (2026-11-28) · priest: **awaiting**
 
-Reviewer's notes: Accepted with fixes in our words. Writer's flag checked: Cassian's version of the verse ('O God, make speed to save me: O Lord, make haste to help me') and Brenton's Ps 69:1 ('Draw nigh, O God, to my help') are two different translations, and P2 presented the Brenton wording as 'Abba Isaac's verse'. Now: 'Abba Isaac's verse opens a short psalm. Cassian's translator gives it in his own wording, and Brenton's Septuagint words the same verse differently: [[s1]].' Also fixed: 'at the memory of rich food' changed to 'when the scent of royal dainties seems to reach the monk', which is what Cassian describes. Nikiphoros (attentiveness), Nikitas Knowledge 84 and Isaac (Conf. 10.10) verified; 1 Cor 3:7 verified.
+Reviewer's notes: Accepted with fixes in our words. Writer's flag checked: Cassian's version of the verse ('O God, make speed to save me: O Lord, make haste to help me') and Brenton's Ps 69:1 ('Draw nigh, O God, to my help') are two different translations, and P2 presented the Brenton wording as 'Abba Isaac's verse'. Now: 'Abba Isaac's verse opens a short psalm. Cassian's translator gives it in his own wording, and Brenton's Septuagint words the same verse differently: [[s1]].' Also fixed: 'at the memory of rich food' changed to 'when the scent of royal dainties seems to reach the monk', which is what Cassian describes. Nikiphoros (attentiveness), Nikitas Knowledge 84 and Isaac (Conf. 10.10) verified; 1 Cor 3:7 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. 1 Cor 3:7 RSV. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.
 
 **Context.** St Nikiphoros the Monk, a thirteenth-century hesychast of Mount Athos, writes On Watchfulness and the Guarding of the Heart, preserved in the Philokalia, explaining that attentiveness, watchfulness and guarding of the heart name one thing. Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, wrote one hundred texts on spiritual knowledge. Abba Isaac speaks in the tenth of St John Cassian's Conferences, the second on prayer, teaching a short verse of the Psalms for continual use.
 
@@ -2852,8 +3082,9 @@ Abba Isaac's verse opens a short psalm. Cassian's translator gives it in his own
 **For today.** When a passion or temptation stirs in me today, will I cry at once to God for help instead of relying on my own strength?
 
 - [s1] Ps 69:1 (brenton): Draw nigh, O God, to my help
-- [s2] 1 Cor 3:7 (kjv): So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase
+- [s2] 1 Cor 3:7 (rsv): So neither he who plants nor he who waters is anything, but only God who gives the growth
 - change log: {'stage': 'commentary', 'by': 'commentary-writer-B', 'date': '2026-11-28', 'state': 'commentary-written-awaiting-theology'}
 - change log: {'stage': 'theology', 'by': 'theological-reviewer-B', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest', 'fixed_in_place': True}
 - change log: {'stage': 'publish', 'by': 'lead', 'state': 'published', 'date': '2026-11-28'}
+- change log: {'stage': 'theology-recheck', 'by': 'theological-reviewer-C', 'date': '2026-11-28', 'state': 'theology-accepted-awaiting-priest'}
 

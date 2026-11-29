@@ -1,5 +1,5 @@
 // Today and the day view (DESIGN §2.2): order of sections, the 600 px layout
-// rule, compact saying controls, the theme switch in the evening, calm mode.
+// rule, compact saying controls, the theme switch in the evening.
 import { test, expect } from "@playwright/test";
 import { ready } from "./helpers.js";
 
@@ -83,22 +83,19 @@ test("Settings theme and text size apply at once and persist", async ({ page }) 
   await expect(page.getByText(/Free scheduled reminders are not available|Remind me each morning/)).toBeVisible();
 });
 
-test("calm reading: larger text, section jumps, theme override, Escape closes", async ({ page }) => {
+test("calm reading mode is gone: no calm UI, and the day actions are Listen, Save, Share", async ({ page }) => {
   await page.goto("d/humility-01/");
   await ready(page);
-  await page.getByRole("button", { name: "Calm reading" }).click();
-  const calm = page.locator(".calm");
-  await expect(calm).toBeVisible();
-  await expect(calm.locator(".saying-actions, .journal")).toHaveCount(0);
+  await expect(page.locator(".calm, .calm-bar, .calm-close, .calm-hint")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: /calm/i })).toHaveCount(0);
+  await expect(page.getByRole("menuitem", { name: /calm/i })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "More day actions" })).toHaveCount(0);
+  const labels = await page.locator(".day-actions > *:not([hidden])").evaluateAll((els) => els.map((e) => e.getAttribute("aria-label") || e.textContent.trim()));
+  expect(labels.join(" | ")).toMatch(/Listen.*\| Save day \| Share day$/);
   await page.keyboard.press("j");
-  await page.keyboard.press("j");
-  await expect(calm.locator(":focus")).toHaveClass(/saying-head|day-title/);
-  await page.mouse.click(160, 400);
-  await expect(page.locator(".calm-bar")).toBeVisible();
-  await page.getByRole("button", { name: "Dark" }).click();
-  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
   await page.keyboard.press("Escape");
-  await expect(calm).toHaveCount(0);
+  await expect(page.locator(".calm")).toHaveCount(0);
+  expect(await page.evaluate(() => document.documentElement.classList.contains("calm-open"))).toBe(false);
 });
 
 test("Yesterday's day appears from history", async ({ page }) => {
@@ -113,4 +110,32 @@ test("Yesterday's day appears from history", async ({ page }) => {
   if (first !== second) await expect(page.getByRole("link", { name: "Yesterday's day ›" })).toBeVisible();
   await page.goto("history/");
   await expect(page.locator("main .rows li")).toHaveCount(2);
+});
+
+test("hierarchy: the Fathers' words lead our words by about 1.3x optically", async ({ page }) => {
+  await page.goto("d/humility-01/");
+  await ready(page);
+  const ratio = (root) => page.evaluate((r) => {
+    const q = (s) => parseFloat(getComputedStyle(document.querySelector(`${r} ${s}`)).fontSize);
+    // EB Garamond x-height .40 em, Literata .507 em.
+    return (q(".saying-text") * 0.40) / (q(".meditation p") * 0.507);
+  }, root);
+  expect(await ratio("main")).toBeGreaterThan(1.22);
+  const saint = await page.evaluate(() => { const c = getComputedStyle(document.querySelector(".saint-name")); return [c.fontFamily, c.fontVariantCaps, c.fontWeight]; });
+  expect(saint[0]).toMatch(/^"?EB Garamond/);
+  expect(saint[1]).toBe("small-caps");
+  expect(saint[2]).toBe("400");
+  const med = await page.evaluate(() => { const c = getComputedStyle(document.querySelector(".meditation")); return [c.backgroundColor, c.borderTopStyle]; });
+  expect(med).toEqual(["rgba(0, 0, 0, 0)", "solid"]);
+});
+
+test("at 150% text and 320 px the tab labels do not touch and the brand stays on one line", async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("neptic-fathers:textSize", "150"));
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.goto("");
+  await ready(page);
+  const boxes = await page.locator(".tab span").evaluateAll((els) => els.map((e) => { const r = e.getBoundingClientRect(); return [r.left, r.right]; }));
+  for (let i = 1; i < boxes.length; i++) expect(boxes[i][0] - boxes[i - 1][1]).toBeGreaterThanOrEqual(4);
+  const brand = await page.locator(".brand span").evaluate((e) => [e.getBoundingClientRect().height, parseFloat(getComputedStyle(e).lineHeight)]);
+  expect(brand[0]).toBeLessThan(brand[1] * 1.5);
 });

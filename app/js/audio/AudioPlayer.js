@@ -15,7 +15,7 @@
 import * as speechtext from "../core/speechtext.js";
 import { lookupIn } from "../core/speechtext.js";
 import { Emitter, withEnv, readPref, writePref, isOnline } from "./env.js";
-import { VoiceManager, PREF_MODE } from "./voices.js";
+import { VoiceManager, PREF_MODE, PREF_MODE_DAY } from "./voices.js";
 import { SpeechProvider } from "./SpeechProvider.js";
 import { RecordedProvider, buildPlaylist, hasRecording } from "./RecordedProvider.js";
 import { AudioCache } from "./cache.js";
@@ -96,14 +96,22 @@ export class AudioPlayer {
     return v;
   }
 
-  getMode() {
+  // The Listen mode. "sayings" by default. A choice made from a day view is kept
+  // apart ("audio.mode.day", Addendum F): getMode("day") returns it first, so a
+  // reader who once chose the full lesson there gets it first there again;
+  // single-saying listening is not affected.
+  getMode(context = null) {
+    if (context === "day") {
+      const d = readPref(this.env, PREF_MODE_DAY, null);
+      if (MODES.includes(d)) return d;
+    }
     const m = readPref(this.env, PREF_MODE, "sayings");
     return MODES.includes(m) ? m : "sayings";
   }
 
-  setMode(m) {
+  setMode(m, context = null) {
     if (!MODES.includes(m)) throw new Error(`Unknown listen mode: ${m}`);
-    writePref(this.env, PREF_MODE, m);
+    writePref(this.env, context === "day" ? PREF_MODE_DAY : PREF_MODE, m);
   }
 
   // ---- availability -------------------------------------------------------
@@ -151,7 +159,7 @@ export class AudioPlayer {
   /** Must be called directly from the tap handler (iOS). */
   play(target, mode) {
     if (!this.content) throw new Error("AudioPlayer: setContent() first");
-    const m = target.kind === "saying" ? "saying" : (MODES.includes(mode) ? mode : this.getMode());
+    const m = target.kind === "saying" ? "saying" : (MODES.includes(mode) ? mode : this.getMode("day"));
     this.stop();
     this.target = target;
     this.mode = m;

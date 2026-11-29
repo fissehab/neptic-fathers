@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "1 John 2:9-10",
-        "tr": "kjv",
-        "quote": "He that saith he is in the light, and hateth his brother, is in darkness even until now",
+        "tr": "rsv",
+        "quote": "He who says he is in the light and hates his brother is in the darkness still",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one small fix in our words. Thalassios Love 1.16, Silouan's words as recorded by St Sophrony (credited as Sophrony quoting the staretz; context note says so, and Sophrony's frame, the measure of grace shown in one's attitude to one's neighbour, matches) and Agathon 4 agree. Fixed in place: 'concrete and measurable' became 'concrete' (a modern self-help word). Lev 19:18 and 1 John 2:9-10 checked. Thalassios correctly placed (7th c., Libya, friend of Maximos).",
+      "notes": "Accepted with one small fix in our words. Thalassios Love 1.16, Silouan's words as recorded by St Sophrony (credited as Sophrony quoting the staretz; context note says so, and Sophrony's frame, the measure of grace shown in one's attitude to one's neighbour, matches) and Agathon 4 agree. Fixed in place: 'concrete and measurable' became 'concrete' (a modern self-help word). Lev 19:18 and 1 John 2:9-10 checked. Thalassios correctly placed (7th c., Libya, friend of Maximos). | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

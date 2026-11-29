@@ -39,8 +39,8 @@
       {
         "id": "s1",
         "ref": "Jas 1:14-15",
-        "tr": "kjv",
-        "quote": "But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death",
+        "tr": "rsv",
+        "quote": "But each person is tempted when he is lured and enticed by his own desire. Then desire when it has conceived gives birth to sin; and sin when it is full-grown brings forth death",
         "allusion_keywords": null
       },
       {
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Arena ch. 47, Mark Spiritual Law 120 and Isaac Hom. 5 verified. Jas 1:14-15 and Ps 18:13 LXX verified; reading the 'strangers' who must not gain dominion as the sins that rule a man is a standard patristic reading.",
+      "notes": "Accepted. Arena ch. 47, Mark Spiritual Law 120 and Isaac Hom. 5 verified. Jas 1:14-15 and Ps 18:13 LXX verified; reading the 'strangers' who must not gain dominion as the sins that rule a man is a standard patristic reading. fix round 1 re-check (2026-11-28): Jas 1:14-15 RSV checked; 'conception and birth' still matches 'desire when it has conceived gives birth to sin'. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

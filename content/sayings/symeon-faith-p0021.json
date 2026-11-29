@@ -1,0 +1,102 @@
+{
+  "id": "symeon-faith-p0021",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-faith",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Faith"
+  },
+  "excerpt": {
+    "text": "This is our purpose, for this we were created and brought forth: that after having received lesser blessings in this world we may through our gratitude to God and our love for Him enjoy great and eternal blessings in the life to come. But, alas, far from having any concern for the blessings in store, we are even ungrateful for those at hand, and we are like the demons, or - if truth be told - even worse. Thus we deserve greater punishment than they, for we have been given greater blessings.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 21,
+      "printed_end": 21,
+      "pdf": 885,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "We were created to pass through gratitude and love from this world's blessings to eternal ones, yet we are ungrateful even for the gifts at hand.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "gratitude",
+    "eternal-life"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "seeing-ones-sins",
+    "thanks-in-affliction"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "'This is our purpose' points forward to the clause after the colon, which the excerpt contains.",
+      "reviewer_why": "'This' is cataphoric, explained immediately; nothing outside."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Purpose, failure and its consequence, complete.",
+      "reviewer_why": "Purpose, failure and consequence in one movement."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A sharp call to gratitude for present gifts.",
+      "reviewer_why": "Places gratitude at the purpose of human life."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "The pastoral heart of Symeon's discourse On Faith.",
+      "reviewer_why": "Gratitude is the explicit theme."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'Like the demons, or ... even worse'.",
+      "reviewer_why": "'Ungrateful for those at hand ... like the demons' is striking."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at sentence boundaries before he turns to the Incarnation.",
+      "reviewer_why": "Context (faith, God's bounty) supports it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: On Faith p. 21: Symeon's lament on human ingratitude after his account of George. 'This is our purpose' points forward to the colon clause, so the lint override for the 'This' opener is justified. The harsh comparison with the demons is Symeon's own and follows from the argument.",
+    "code": null,
+    "lint_override": "Opens 'This is our purpose', which points forward to the clause after the colon within the excerpt.",
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

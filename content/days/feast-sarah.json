@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "Eph 6:13",
-        "tr": "kjv",
-        "quote": "take unto you the whole armour of God, that ye may be able to withstand in the evil day, and having done all, to stand",
+        "tr": "rsv",
+        "quote": "take the whole armor of God, that you may be able to withstand in the evil day, and having done all, to stand",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Sarah 1, Diadochos 98 and Unseen Warfare 1.6 read in context. Life facts agree with Ward and saints.json. Ps 17:33 and Eph 6:13 verified. Fixed in place: a sentence made Unseen Warfare's reasoning (God does not forsake the wounded) into Amma Sarah's own inner motive, which no source records. It is now given as the book's teaching about perseverance: 'Unseen Warfare gives the ground of such perseverance... and so we too may keep asking, as she did, for strength rather than release'.",
+      "notes": "Accepted. Sarah 1, Diadochos 98 and Unseen Warfare 1.6 read in context. Life facts agree with Ward and saints.json. Ps 17:33 and Eph 6:13 verified. Fixed in place: a sentence made Unseen Warfare's reasoning (God does not forsake the wounded) into Amma Sarah's own inner motive, which no source records. It is now given as the book's teaching about perseverance: 'Unseen Warfare gives the ground of such perseverance... and so we too may keep asking, as she did, for strength rather than release'. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -8,14 +8,16 @@
     {
      "day_id": "humility-01",
      "seasons": [],
-     "theme": "humility"
+     "theme": "humility",
+     "day_theme": "not-judging"
     },
     {
      "day_id": "watchfulness-01",
      "seasons": [
       "great-lent"
      ],
-     "theme": "watchfulness"
+     "theme": "watchfulness",
+     "day_theme": "not-judging"
     }
    ],
    "last_shown": {

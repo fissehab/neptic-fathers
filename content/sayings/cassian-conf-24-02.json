@@ -13,10 +13,10 @@
     "number": 24,
     "paragraph": 2,
     "abba": null,
-    "label": "Conference 24, ch. 2 (Abba Abraham)"
+    "label": "24.2 (Abba Abraham)"
   },
   "excerpt": {
-    "text": "it is but little for a monk to have once made his renunciation, i.e., in the early days of his conversion to have disregarded the present world, unless he continues to renounce it daily. For to the very end of this life we must with the prophet say this: \"And I have not desired the day of man, Thou knowest.\"",
+    "text": "For it is but little for a monk to have once made his renunciation, i.e., in the early days of his conversion to have disregarded the present world, unless he continues to renounce it daily. For to the very end of this life we must with the prophet say this: \"And I have not desired the day of man, Thou knowest.\"",
     "ocr": false,
     "ocr_corrections": [],
     "page": {
@@ -91,7 +91,7 @@
     "reviewer": "accept",
     "reason": "Reviewer: Accepted.",
     "code": null,
-    "lint_override": null,
+    "lint_override": "Begins with 'For', the true start of the sentence; it names its own subject (a monk's renunciation) and needs no antecedent.",
     "theology": null,
     "date": "2026-11-28"
   },

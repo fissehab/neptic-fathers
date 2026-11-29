@@ -126,14 +126,15 @@ test("in season, days tagged with the season come first", () => {
   assert.equal(new Set(tagged.map((r) => r.dayId)).size, 30);
   const firstOther = lent.findIndex((r) => !dayById.get(r.dayId).seasons.includes("great-lent"));
   assert.ok(firstOther === -1 || firstOther >= 30);
-  // the next tier is days whose theme fits the season (repentance)
+  // the next tier is days whose theme or day_theme fits the season (repentance)
+  const fits = (d) => d.theme === "repentance" || d.day_theme === "repentance";
   const others = lent.slice(30).map((r) => dayById.get(r.dayId));
-  const fitting = others.filter((d) => d.theme === "repentance").length;
-  assert.ok(fitting > 0);
-  // a non-fitting day is chosen only when no eligible repentance day remains: every fitting
+  assert.ok(others.filter(fits).length > 0);
+  assert.ok(others.some((d) => d.theme !== "repentance" && d.day_theme === "repentance"), "day_theme alone qualifies a day");
+  // a non-fitting day is chosen only when no eligible fitting day remains: every fitting
   // day shown in the rest of Lent comes before the first non-fitting one
-  const firstNonFit = others.findIndex((d) => d.theme !== "repentance");
-  const lastFit = others.map((d) => d.theme).lastIndexOf("repentance");
+  const firstNonFit = others.findIndex((d) => !fits(d));
+  const lastFit = others.map(fits).lastIndexOf(true);
   if (firstNonFit !== -1 && lastFit !== -1) assert.ok(lastFit < firstNonFit, `fit ${lastFit} after non-fit ${firstNonFit}`);
 });
 

@@ -31,7 +31,7 @@
     },
     "paragraphs": [
       "Abba Moses names the gift the Fathers prized above every labour: discrimination, the discernment that keeps the soul from excess in either direction. He sets fasting beside overeating and long vigils beside much sleep, for each extreme harms in its own way. St Macarius goes deeper. It is not only our faults that need watching but our good things: kindness left unguarded draws a person aside, and wisdom deceives the wise. So he asks for sobriety in all things, a soul tempered in every direction, kindness with severity and word with deed, and above all a trust placed in the Lord rather than in ourselves. St John Climacus brings this to the reader's own path. To admire the labours of the saints is good, and to emulate them is saving, but to try to copy a whole holy life at a stroke is beyond our measure, and so is itself a lack of discernment.",
-      "In the same discourse Abba Moses recalls St Antony teaching that discernment leads a man along the royal road, turning aside neither to immoderate severity nor to laxity [[f1]]. The image is already found in the Law given through Moses: [[s1]]. Excess on the right and carelessness on the left both leave the way that leads to God. The Apostle gives the measure for following the saints when he bids us remember those who have spoken the word of God to us, [[s2]]. We follow their faith and keep their end in view, and we walk their path step by step, as our strength and calling allow. The question for today asks where this measured way touches our own life."
+      "In the same discourse Abba Moses recalls St Antony teaching that discernment leads a man along the royal road, turning aside neither to immoderate severity nor to laxity [[f1]]. The image is already found in the Law given through Moses: [[s1]]. Excess on the right and carelessness on the left both leave the way that leads to God. The Apostle gives the measure for following the saints when he bids us remember those who have spoken the word of God to us, [[s2]]. We imitate their faith and keep the outcome of their life in view, and we walk their path step by step, as our strength and calling allow. The question for today asks where this measured way touches our own life."
     ],
     "scripture": [
       {
@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "Heb 13:7",
-        "tr": "kjv",
-        "quote": "whose faith follow, considering the end of their conversation",
+        "tr": "rsv",
+        "quote": "consider the outcome of their life, and imitate their faith",
         "allusion_keywords": null
       }
     ],
@@ -120,7 +120,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Cassian/Abba Moses (Philokalia I, PDF 67, 'all extremes are equally harmful'), Macarius Hom. 16.9 (Mason) and Ladder 4.42 read in context. Paraphrase anchor f1 verified: anchor_sha matches Philokalia PDF 61, printed [V1] 99: Antony (recalled by Abba Moses) says discrimination [quotation omitted; see the cited page]; the paraphrase ([quotation omitted; see the cited page]) is faithful and the locator is correct. Deut 5:32 (Brenton) and Heb 13:7 (KJV) verified. Fixed in place: Macarius says the kind [quotation omitted; see the cited page] and the wise 'deceived by their wisdom'; our [quotation omitted; see the cited page] added a claim, now [quotation omitted; see the cited page].",
+      "notes": "Accepted. Cassian/Abba Moses (Philokalia I, PDF 67, 'all extremes are equally harmful'), Macarius Hom. 16.9 (Mason) and Ladder 4.42 read in context. Paraphrase anchor f1 verified: anchor_sha matches Philokalia PDF 61, printed [V1] 99: Antony (recalled by Abba Moses) says discrimination [quotation omitted; see the cited page]; the paraphrase ([quotation omitted; see the cited page]) is faithful and the locator is correct. Deut 5:32 (Brenton) and Heb 13:7 (KJV) verified. Fixed in place: Macarius says the kind [quotation omitted; see the cited page] and the wise 'deceived by their wisdom'; our [quotation omitted; see the cited page] added a claim, now [quotation omitted; see the cited page]. fix round 1 re-check (2026-11-28, theological-reviewer-A): Heb 13:7 RSV (consider the outcome of their life, and imitate their faith); our sentence adjusted to imitate/outcome of their life and fits. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -143,6 +143,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

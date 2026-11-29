@@ -31,21 +31,21 @@
     },
     "paragraphs": [
       "Abba Abraham warns that it is little to have renounced the world once, in the early days of conversion, unless that renunciation is renewed daily to the very end of life. Fr Matthew shows what such daily renunciation must reach. Many have freed themselves from the world by the most severe austerities and still gone astray, because they did not hand themselves over in lowliness and humility to the hand of God and the work of grace. Freedom from the world must become freedom from ourselves, so that God may take us and shape us freely. The Paraphrase of St Macarius describes the soul in which this has begun. Poor in spirit, it is aware of its wounds and of the darkness of the passions around it, calls on the Lord continually, takes no delight in the good things of this world, and seeks only the good Physician, entrusting itself to His treatment.",
-      "Abba Abraham supports his words at once with the Lord's own: [[s1]]. The cross is taken up daily, not once, and the self that is denied is the very self from which Fr Matthew says we must be freed. The Paraphrase, in the same passage, recalls another saying of Christ: [[s2]]. A renunciation that ended in pride at our own austerities would place us among the whole, who feel no need of a physician. Daily renunciation keeps us among the sick who know their need, and so within reach of the One who heals."
+      "Abba Abraham supports his words at once with the Lord's own: [[s1]]. The cross is taken up daily, not once, and the self that is denied is the very self from which Fr Matthew says we must be freed. The Paraphrase, in the same passage, recalls another saying of Christ: [[s2]]. A renunciation that ended in pride at our own austerities would place us among the well, who feel no need of a physician. Daily renunciation keeps us among the sick who know their need, and so within reach of the One who heals."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Lk 9:23",
-        "tr": "kjv",
-        "quote": "If any man will come after me, let him deny himself, and take up his cross daily, and follow me",
+        "tr": "rsv",
+        "quote": "If any man would come after me, let him deny himself and take up his cross daily and follow me",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Mt 9:12",
-        "tr": "kjv",
-        "quote": "They that be whole need not a physician, but they that are sick",
+        "tr": "rsv",
+        "quote": "Those who are well have no need of a physician, but those who are sick",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accept. Read Cassian Conf. 24.2-3 (Abba Abraham; Lk 9:23 is cited by Abraham himself), Matthew the Poor's ten guidelines (p. 118-119), and Paraphrase 95-102 (text 100 itself cites Mt 9:12). Context, meanings and both Scripture links are taken from the sayings' own contexts. The lint keyword-overlap warning is a false alarm: all three treat renunciation of the world as daily, humble self-surrender to God the Physician. No changes.",
+      "notes": "Accept. Read Cassian Conf. 24.2-3 (Abba Abraham; Lk 9:23 is cited by Abraham himself), Matthew the Poor's ten guidelines (p. 118-119), and Paraphrase 95-102 (text 100 itself cites Mt 9:12). Context, meanings and both Scripture links are taken from the sayings' own contexts. The lint keyword-overlap warning is a false alarm: all three treat renunciation of the world as daily, humble self-surrender to God the Physician. No changes. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 9:23 and Mt 9:12 RSV; whole -> well matches the RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -133,6 +133,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

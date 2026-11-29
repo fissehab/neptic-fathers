@@ -43,8 +43,8 @@
       {
         "id": "s2",
         "ref": "Lk 14:28",
-        "tr": "kjv",
-        "quote": "which of you, intending to build a tower, sitteth not down first, and counteth the cost"
+        "tr": "rsv",
+        "quote": "which of you, desiring to build a tower, does not first sit down and count the cost"
       }
     ],
     "fathers": []
@@ -97,7 +97,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Damaskos (purpose; context confirms acts done for praise or gain lose their goodness), Isaac Hom. 40 and Abba Anthony 35 agree. 1 Kgdms 16:7 (Eliab passed over, David chosen) and Lk 14:28 checked.",
+      "notes": "Accepted. Damaskos (purpose; context confirms acts done for praise or gain lose their goodness), Isaac Hom. 40 and Abba Anthony 35 agree. 1 Kgdms 16:7 (Eliab passed over, David chosen) and Lk 14:28 checked. fix round 1 re-check (2026-11-28): Lk 14:28 RSV checked; fits. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -118,6 +118,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

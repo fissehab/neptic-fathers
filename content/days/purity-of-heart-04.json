@@ -39,8 +39,8 @@
       {
         "id": "s1",
         "ref": "2 Cor 3:18",
-        "tr": "kjv",
-        "quote": "But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory"
+        "tr": "rsv",
+        "quote": "And we all, with unveiled face, beholding the glory of the Lord, are being changed into his likeness from one degree of glory to another"
       },
       {
         "id": "s2",
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Macarius Hom. 30.4 (Christ the painter, context: birth from above), Nikitas 23 and Cassian's Theonas (Conf. 21.26, daily firstfruits) agree; the ardour is stated to be Christ's work, not ours. 2 Cor 3:18 and Ps 5:4 (5:3 KJV) checked.",
+      "notes": "Accepted. Macarius Hom. 30.4 (Christ the painter, context: birth from above), Nikitas 23 and Cassian's Theonas (Conf. 21.26, daily firstfruits) agree; the ardour is stated to be Christ's work, not ours. 2 Cor 3:18 and Ps 5:4 (5:3 KJV) checked. fix round 1 re-check (2026-11-28): 2 Cor 3:18 RSV checked; 'being changed into his likeness from one degree of glory to another' fits the painter image even better. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -120,6 +120,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

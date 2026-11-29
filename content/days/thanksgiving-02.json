@@ -1,0 +1,133 @@
+{
+  "id": "thanksgiving-02",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Tutor's Discipline",
+  "theme": "thanksgiving",
+  "day_theme": "trials-as-gifts",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-32-p0239",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-32-10",
+      "role": "deepening"
+    },
+    {
+      "id": "symeon-practical-133",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Ignatius Brianchaninov (1807-1867), a Russian monk who later became a bishop, teaches in a chapter of The Arena that even evil serves God's providence for His servants, and ends it with this exhortation. The Fifty Spiritual Homilies attributed to St Macarius of Egypt describe, in the thirty-second homily, the soul that leaves the world and finds itself at war with its old habits. St Symeon the New Theologian (949-1022), abbot of the monastery of St Mamas in Constantinople, gave counsels to monks in his One Hundred and Fifty-Three Practical and Theological Texts, in the Philokalia.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-32-p0239": "The troubles that befall us come by God's permission, so we bear them patiently and offer Him praise and thanksgiving for them.",
+      "macarius-hom-32-10": "As a grown son thanks the tutor whose strap once smarted, so the soul comes to thank grace, which chastises it by design until it reaches maturity.",
+      "symeon-practical-133": "Be ready each day for afflictions of every kind, take them as release from many sins, and thank God for them."
+    },
+    "paragraphs": [
+      "St Ignatius tells the servants of God to know for certain that the troubles which befall them do not come of themselves but by God's permission, and so to bear them with patience and perseverance, offering Him praise and thanksgiving. St Macarius shows the purpose hidden in that permission. A rich man's child is given a tutor who for a while makes him smart under the strap; the stripes seem grievous until the child becomes a man, and then he thanks the tutor. So grace chastises us by design, until we come to the perfect man. St Symeon makes this a daily readiness: each day we are to receive afflictions of every kind, to regard them as release from many sins, and to thank God for them. St Ignatius names the permission, St Macarius the purpose and St Symeon the daily practice: the same trial is seen first as allowed by God, then as the training of grace, and at last as something to be received with thanks each morning.",
+      "The Church's fasts are seasons of such schooling, when she places us under the discipline of fasting, prayer and repentance; yet every day has its own trials to bear. The psalmist speaks as one who has grown up under the tutor and looks back with thanks: [[s1]]. The Apostle admits that discipline does not feel like a gift while it lasts: [[s2]]. We are not asked to pretend that the strap is pleasant. We are asked to trust the design of the One who trains us, to bear the trial of this day, and to begin even now the thanksgiving that will be complete when the training is ended."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 118:71",
+        "tr": "brenton",
+        "quote": "It is good for me that thou hast afflicted me; that I might learn thine ordinances",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Heb 12:11",
+        "tr": "rsv",
+        "quote": "For the moment all discipline seems painful rather than pleasant; later it yields the peaceful fruit of righteousness to those who have been trained by it",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What hardship of this day can I accept as grace's training, and thank God for it?",
+  "coherence": {
+    "agreement": "Troubles come not of themselves but by God's permission, so we bear them and offer Him thanks; grace chastises like a tutor whom the grown child later thanks, and each day we receive afflictions as release from sins and thank God for them.",
+    "roles": {
+      "core": "St Ignatius gives the core: the troubles that befall you come by God's permission; bear them with patience and offer praise and thanksgiving for them.",
+      "deepening": "St Macarius deepens it: as a child smarts under a tutor's straps and thanks him when grown, so grace chastises us by design until we reach the perfect man.",
+      "application": "St Symeon applies it: be ready each day to receive afflictions as release from many sins, and thank God for them."
+    },
+    "no_distortion": "'Chastise' in Macarius is grace's training, not punishment; 'afflictions' are trials permitted by God in all three.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All three concern thanking God for trials.",
+        "agreement": "Fully consistent.",
+        "progression": "Principle, the purpose seen later, daily practice.",
+        "voices": "Russian, desert and Byzantine voices.",
+        "fit": "Short sayings of similar tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about thanking God for trials as sent or permitted by Him.",
+        "agreement": "Consistent: permission, purpose and daily readiness.",
+        "progression": "Troubles come by God's permission, so give thanks; then why (the tutor's straps, later thanked); then be ready each day to receive afflictions with thanks. The Great Lent tag fits this ascetic acceptance of hardship.",
+        "voices": "Three different Fathers (ignatius-brianchaninov, macarius-homilies, symeon-new-theologian); 3 era buckets (byzantine-neptic, egyptian-desert, russian-athonite).",
+        "fit": "Symeon is short; tone comparable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4); every saying read in its source context.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted (full review, new day). Sayings read in context: Brianchaninov Arena ch. 32 p. 239 (the closing exhortation after 'evil serves as an instrument of God'; the next sentence warns against fleeing troubles), Macarius Hom. 32.10 (Mason p. 238: grace permits the soul to be exercised for its benefit; the tutor simile), Symeon Practical and Theological Texts 133 (Philokalia vol. 4; continues with Rom 5:3-5). Meditation faithful; permission/purpose/practice progression is sound and keeps God as permitting, not authoring, evil. Context note facts (Brianchaninov 1807-1867, bishop; Symeon 949-1022, St Mamas; 153 Texts; Homily 32 on the soul at war with old habits) correct. Ps 118:71 (Brenton) and Heb 12:11 (RSV) checked and fit; 'the Apostle' for Hebrews is the traditional attribution. Fixed in place (season-neutral, since tagged days can be scheduled out of Lent): 'Great Lent is a season of such schooling, when the Church places us under...' -> 'The Church's fasts are seasons of such schooling, when she places us under the discipline of fasting, prayer and repentance; yet every day has its own trials to bear.'; question 'this Lenten day' -> 'this day'.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "composer",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -12,7 +12,7 @@ No EPUB files and no `favorites.md` were present.
 | 2 | St. Isaac the Syrian _ The Ascetical Homilies.pdf | The Ascetical Homilies | St Isaac the Syrian | Holy Transfiguration Monastery | Holy Transfiguration Monastery, Boston, 1984 | Copyrighted | PDF pp. 1–300 yes; pp. 301–488 scanned, OCR'd (see below) |
 | 3 | TheLadderofDivineAscent.pdf | The Ladder of Divine Ascent | St John Climacus | Archimandrite Lazarus Moore | Harper & Brothers, 1959 (this copy: a Word-document conversion) | Treated as copyrighted (US renewal status of the 1959 translation not established; conservative choice) | Yes (129 pp.); no print pagination, cited by PDF page |
 | 4 | Matthew the Poor (Fr. Matta ElMeskeen) - Orthodox Prayer Life (2003).pdf | Orthodox Prayer Life: The Interior Way | Fr Matta El-Meskeen (Matthew the Poor) | Monastery of St Macarius, Wadi El-Natroun | St Vladimir's Seminary Press, 2003 | Copyrighted | Yes (ABBYY OCR, 290 pp.); printed page = PDF page + 2 |
-| 5 | the sayings of the desert fathers.pdf | The Sayings of the Desert Fathers: The Alphabetical Collection | Desert Fathers and Mothers | Benedicta Ward SLG | Mowbray, 1975 | Copyrighted | Yes (ABBYY OCR, 302 pp.) |
+| 5 | the sayings of the desert fathers.pdf | The Sayings of the Desert Fathers: The Alphabetical Collection | Desert Fathers and Mothers | Benedicta Ward SLG | Cistercian Publications, Kalamazoo, revised edition 1984 (first published 1975 by Cistercian and A. R. Mowbray); the owner's copy and all page numbers are the 1984 revised edition | Copyrighted | Yes (ABBYY OCR, 302 pp.) |
 | 6 | conferences.pdf | The Conferences | St John Cassian | Edgar C. S. Gibson (Nicene and Post-Nicene Fathers, ser. 2, vol. 11, 1894), CCEL edition | CCEL (Christian Classics Ethereal Library) | Public domain | Yes (720 pp.) |
 | 7 | fifty-spiritual-homilies-st-macarius-the-great.pdf | Fifty Spiritual Homilies | attributed to St Macarius the Egyptian ("Pseudo-Macarius") | A. J. Mason | SPCK, Translations of Christian Literature, 1921 | Public domain in the US (published before 1929) | Yes (392 pp.) |
 | 8 | st_silouan_the_athonite.pdf | Saint Silouan the Athonite | St Silouan (writings) and Archimandrite Sophrony (life) | Rosemary Edmonds (from the Russian) | St Vladimir's Seminary Press, 1999 | Copyrighted | Yes (514 pp.) |
@@ -48,8 +48,10 @@ No EPUB files and no `favorites.md` were present.
 - Previously listed: The *Sayings of the Desert Fathers* (Ward, alphabetical collection) is present.
 - The Coptic Synaxarium is not in the folder. Feast dates come from published Coptic Orthodox sources (see "Calendar sources").
 
-## Scripture (public domain; used for automated verification)
-See `vendor/scripture/README.md`: Brenton's Septuagint (1851) and the King James Version, from eBible.org.
+## Scripture
+- **Old Testament:** Brenton's Septuagint (1851), public domain, from eBible.org (`vendor/scripture/README.md`); cited in LXX numbering, Psalms with the Hebrew number in brackets.
+- **New Testament:** the Revised Standard Version (DESIGN Addendum D). Copyrighted: "Scripture quotations from the New Testament are from the Revised Standard Version of the Bible, copyright © 1946, 1952, and 1971 the Division of Christian Education of the National Council of the Churches of Christ in the United States of America. Used by permission. All rights reserved." The publisher allows up to 500 verses without written permission (not a complete book, not 25% or more of the quoting work) with that notice on the Credits page. Only the quoted verses are stored, in `content/days/`; the owner's copy (`source_books/rsv_nt_verses.txt`, pasted from Bible Gateway) and its parsed form (`work/scripture/rsv_nt.json`) are never committed. `content/scripture_verification.json` holds only SHA-256 hashes so CI can confirm each quotation was verified word for word; `tools/verify_scripture.py` also checks the 500-verse limit.
+- The King James Version (`vendor/scripture/kjv_vpl.txt`, public domain outside the UK) is kept only to align the Psalm numbering (`tools/psalm_map.py`); it is no longer quoted.
 
 ## Calendar sources
 

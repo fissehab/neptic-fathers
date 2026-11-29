@@ -31,7 +31,7 @@
     },
     "paragraphs": [
       "Abba Isaac names the goal plainly: a mind cleansed of carnal desires, lifted day by day towards spiritual things, until the whole life and every thought of the heart become one continuous prayer. Fr Matthew shows why so much is at stake. Prayer, he writes, is the bond that links us to God, and in it we discover our own divine image, stamped with the likeness of the Holy Trinity. Without prayer that image loses its glory. Unceasing prayer, then, is not an extra devotion for a few; it is the life for which we were made. St Peter of Damaskos shows how an ordinary day can be turned towards that goal. When we see the light, we remember who gave it; when we look at the sky, the earth and the sea, we marvel and glorify their Creator; when we dress, we thank the One who provides. If everything we do becomes an occasion for glorifying God, he says, we are praying without ceasing.",
-      "The Psalmist sings this resolve: [[s1]]. St Paul's command [[s2]] is the very word St Peter is explaining in this passage, and he does not read it as an impossible ideal but as an invitation to let every moment be turned towards God. Abba Isaac's continuous prayer and St Peter's daily thanksgiving are not two paths. The first is the end; the second is a way of beginning, one gift at a time, in the light of morning, in a meal, in the clothes we put on."
+      "The Psalmist sings this resolve: [[s1]]. St Paul's command [[s2]] is the very command St Peter is explaining in this passage, and he does not read it as an impossible ideal but as an invitation to let every moment be turned towards God. Abba Isaac's continuous prayer and St Peter's daily thanksgiving are not two paths. The first is the end; the second is a way of beginning, one gift at a time, in the light of morning, in a meal, in the clothes we put on."
     ],
     "scripture": [
       {
@@ -43,8 +43,8 @@
       {
         "id": "s2",
         "ref": "1 Thess 5:17",
-        "tr": "kjv",
-        "quote": "Pray without ceasing"
+        "tr": "rsv",
+        "quote": "Pray constantly"
       }
     ],
     "fathers": []
@@ -97,7 +97,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Abba Isaac (Conf. 10.7), Matthew (prayer as the bond and the image; context: 'we were created for prayer') and Peter of Damaskos, who is expressly expounding 1 Thess 5:17 in this passage, agree. Ps 33:1 (34:1 KJV) checked. Unseen Warfare/Arena rules not engaged.",
+      "notes": "Accepted. Abba Isaac (Conf. 10.7), Matthew (prayer as the bond and the image; context: 'we were created for prayer') and Peter of Damaskos, who is expressly expounding 1 Thess 5:17 in this passage, agree. Ps 33:1 (34:1 KJV) checked. Unseen Warfare/Arena rules not engaged. fix round 1 re-check (2026-11-28): 1 Thess 5:17 RSV checked; 'word' -> 'command' fits. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -118,6 +118,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

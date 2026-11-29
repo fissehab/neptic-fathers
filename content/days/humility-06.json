@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "Lk 18:14",
-        "tr": "kjv",
-        "quote": "every one that exalteth himself shall be abased; and he that humbleth himself shall be exalted",
+        "tr": "rsv",
+        "quote": "every one who exalts himself will be humbled, but he who humbles himself will be exalted",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theodoros 27 (humility the executioner of passions), Unseen Warfare 1.9 (pride of mind harder to heal than pride of will; the context urges submitting one's judgement to others) and Climacus 25.56 (publican and thief) agree; Unseen Warfare as deepening, not core, with its Western origin and Orthodox reworking stated in the context note. Prov 3:34 and Lk 18:14 checked; Lk 18:14 closes the parable Climacus cites. Theodoros' identification with a bishop of Edessa is correctly given as usual, not certain.",
+      "notes": "Accepted. Theodoros 27 (humility the executioner of passions), Unseen Warfare 1.9 (pride of mind harder to heal than pride of will; the context urges submitting one's judgement to others) and Climacus 25.56 (publican and thief) agree; Unseen Warfare as deepening, not core, with its Western origin and Orthodox reworking stated in the context note. Prov 3:34 and Lk 18:14 checked; Lk 18:14 closes the parable Climacus cites. Theodoros' identification with a bishop of Edessa is correctly given as usual, not certain. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

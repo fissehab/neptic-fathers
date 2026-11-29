@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "Jas 1:22",
-        "tr": "kjv",
-        "quote": "But be ye doers of the word, and not hearers only, deceiving your own selves",
+        "tr": "rsv",
+        "quote": "But be doers of the word, and not hearers only, deceiving yourselves",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accept. Read Palamas, To Xenia 6-16 (death and life of the soul; [quotation omitted; see the cited page]), Mark, Spiritual Law 60-107 (84 continues: [quotation omitted; see the cited page]), Shenouda, Discipleship pp. 12-14, Ps 118:105 and Jas 1:22. The lamp lighting the next step is supported by Mark[quotation omitted; see the cited page]Repentance, then, is not first a feeling but a step[quotation omitted; see the cited page]is not words alone but a step', which is what Shenouda and James say.",
+      "notes": "Accept. Read Palamas, To Xenia 6-16 (death and life of the soul; [quotation omitted; see the cited page]), Mark, Spiritual Law 60-107 (84 continues: [quotation omitted; see the cited page]), Shenouda, Discipleship pp. 12-14, Ps 118:105 and Jas 1:22. The lamp lighting the next step is supported by Mark[quotation omitted; see the cited page]Repentance, then, is not first a feeling but a step[quotation omitted; see the cited page]is not words alone but a step', which is what Shenouda and James say. fix round 1 re-check (2026-11-28): Jas 1:22 RSV checked. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -134,6 +134,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

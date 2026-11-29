@@ -4,7 +4,7 @@
   "use": "main",
   "saint": "mark-monk",
   "speaker": null,
-  "work": "mark_counsels",
+  "work": "mark-svs-baptism",
   "translation": "mark-vivian-casiday-2009",
   "ref": {
     "kind": "text",
@@ -13,10 +13,10 @@
     "number": 11,
     "paragraph": null,
     "abba": null,
-    "label": "Concerning Holy Baptism, Eleventh Question"
+    "label": "11"
   },
   "excerpt": {
-    "text": "The pure inner chambers of the soul and the home of Christ admit of no unvarnished thought imported from this age, whether rational or irrational, only the three qualities of which the Apostle spoke: faith, hope, love",
+    "text": "The pure inner chambers of the soul and the home of Christ admit of no unvarnished thought imported from this age, whether rational or irrational, only the three qualities of which the Apostle spoke: faith, hope, love.",
     "ocr": false,
     "ocr_corrections": [],
     "page": {
@@ -24,7 +24,15 @@
       "printed_end": 317,
       "pdf": 319,
       "scheme": "printed"
-    }
+    },
+    "layer_corrections": [
+      {
+        "source": "love",
+        "excerpt": "love.",
+        "pdf_page": 319,
+        "checked": "compared with the page image (tools/page_image.py) by the CONTENT stream, 2026-11-28"
+      }
+    ]
   },
   "source_note": null,
   "teaching": "The innermost heart, where Christ dwells, admits no worldly thought but only faith, hope and love.",

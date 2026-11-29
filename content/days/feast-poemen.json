@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "1 Pet 4:8",
-        "tr": "kjv",
-        "quote": "for charity shall cover the multitude of sins",
+        "tr": "rsv",
+        "quote": "since love covers a multitude of sins",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Poemen 64, Macarius the Great 32 and Isaac Hom. 51 read in context. Life facts (Scetis, then Terenuthis) agree with Ward's headnote and saints.json. Gen 9:23 (Brenton) and 1 Pet 4:8 verified. The day notes that covering is not denial of the correction owed by those responsible.",
+      "notes": "Accepted. Poemen 64, Macarius the Great 32 and Isaac Hom. 51 read in context. Life facts (Scetis, then Terenuthis) agree with Ward's headnote and saints.json. Gen 9:23 (Brenton) and 1 Pet 4:8 verified. The day notes that covering is not denial of the correction owed by those responsible. fix round 1 re-check (2026-11-28): 1 Pet 4:8 RSV checked; 'Love covers' now matches. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

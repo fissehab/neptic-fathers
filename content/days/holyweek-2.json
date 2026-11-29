@@ -39,8 +39,8 @@
       {
         "id": "s1",
         "ref": "Matt 26:41",
-        "tr": "kjv",
-        "quote": "Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak",
+        "tr": "rsv",
+        "quote": "Watch and pray that you may not enter into temptation; the spirit indeed is willing, but the flesh is weak",
         "allusion_keywords": null
       },
       {
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theophan Letter 54, Isaiah Disc. 8 and Macarian Paraphrase 46 read in context. Position 2 is Holy Monday, so 'this first weekday of Holy Week' is correct. Matt 26:41 and Song 5:2 (Brenton) verified. Fixed in place: Gethsemane is on Thursday night, so 'At the end of this week' became 'Later this week, on the night of His betrayal'.",
+      "notes": "Accepted. Theophan Letter 54, Isaiah Disc. 8 and Macarian Paraphrase 46 read in context. Position 2 is Holy Monday, so 'this first weekday of Holy Week' is correct. Matt 26:41 and Song 5:2 (Brenton) verified. Fixed in place: Gethsemane is on Thursday night, so 'At the end of this week' became 'Later this week, on the night of His betrayal'. fix round 1 re-check (2026-11-28, theological-reviewer-A): Matt 26:41 RSV. Holy Week wording (first weekday, later this week) is safe: holyweek-n is only ever scheduled on its Holy Week day. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

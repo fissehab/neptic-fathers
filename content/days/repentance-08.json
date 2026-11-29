@@ -43,8 +43,8 @@
       {
         "id": "s2",
         "ref": "Lk 7:47",
-        "tr": "kjv",
-        "quote": "Her sins, which are many, are forgiven; for she loved much"
+        "tr": "rsv",
+        "quote": "Her sins, which are many, are forgiven, for she loved much"
       }
     ],
     "fathers": []
@@ -97,7 +97,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with two fixes in our words. Nikitas 70, Isaac Hom. 54 and Cassian's Pinufius (Conf. 20.10) agree; Pinufius is rightly framed as forbidding dwelling on particular sins, not sorrow for sin. Fixed in place: Isaac's 'plain of limpid purity' had been paraphrased as 'plain of pure stillness', restored to his words; 'The Psalm joins the two kinds of tears that Nikitas distinguishes' stretched Ps 125:5, now 'The Psalm speaks, as Nikitas does, of the harvest that tears bring'. Lk 7:47 checked.",
+      "notes": "Accepted with two fixes in our words. Nikitas 70, Isaac Hom. 54 and Cassian's Pinufius (Conf. 20.10) agree; Pinufius is rightly framed as forbidding dwelling on particular sins, not sorrow for sin. Fixed in place: Isaac's 'plain of limpid purity' had been paraphrased as 'plain of pure stillness', restored to his words; 'The Psalm joins the two kinds of tears that Nikitas distinguishes' stretched Ps 125:5, now 'The Psalm speaks, as Nikitas does, of the harvest that tears bring'. Lk 7:47 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -119,6 +119,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

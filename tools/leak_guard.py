@@ -9,6 +9,8 @@ Full guard (local; needs work/corpus from `make ingest`):
      or explicit paths;
   3. a shingle passes only inside spans recorded in content/verification.json (the verified
      excerpts), or when the same 12 words are public-domain Scripture in vendor/scripture/.
+  The copyrighted RSV (the local work/scripture/rsv_nt.json, when present) is guarded the same way:
+  its 12-word shingles pass only inside the RSV quotations of content/days (tr "rsv").
 Reduced guard (--reduced; CI, no books): no PDF or EPUB anywhere in the repository, no
 file of 5 MB or more, no "holybooks.com", rejected sayings carry no text, and verification
 entries carry no text.
@@ -80,6 +82,9 @@ class BookSet:
                     old.unlink()
                 cache.write_bytes(a.tobytes())
             self.arrays[p.stem] = a
+        rsv = rsv_words()
+        if rsv:
+            self.arrays["rsv"] = array("Q", sorted({h for ws in rsv for h, _ in shingles(ws)}))
         return self
 
     def hit(self, h: int) -> str | None:
@@ -88,6 +93,32 @@ class BookSet:
             if i < len(a) and a[i] == h:
                 return k
         return None
+
+
+def rsv_words() -> list[list[str]]:
+    """The local RSV's verses as word lists, one run per chapter (empty when the file is absent)."""
+    import scripture
+    if not scripture.rsv_available():
+        return []
+    by_ch: dict[tuple[str, int], list[tuple[int, str]]] = {}
+    for (b, c, v), t in scripture.load_vpl("rsv").items():
+        by_ch.setdefault((b, c), []).append((v, t))
+    return [word_list(" ".join(t for _, t in sorted(vs))) for vs in by_ch.values()]
+
+
+def rsv_quotes() -> list[str]:
+    """The RSV quotations (and allusion keywords) of content/days: the only RSV text allowed in the repository."""
+    out = []
+    d = content_dir() / "days"
+    for p in sorted(d.glob("*.json")) if d.is_dir() else []:
+        try:
+            day = json.loads(p.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            continue
+        for sc in (day.get("meditation") or {}).get("scripture") or []:
+            if sc.get("tr") == "rsv":
+                out += [sc.get("quote") or ""] + list(sc.get("allusion_keywords") or [])
+    return out
 
 
 DASH_SPACE = re.compile(r"[\u2012-\u2015\u2212]|--|\s-\s?|-\s")
@@ -123,6 +154,9 @@ def allowed_hashes() -> set[int]:
             out.update(h for h, _ in shingles(word_list(variant)))
         label = (rec.get("ref") or {}).get("label") or ""
         out.update(h for h, _ in shingles(word_list(label)))
+    for q in rsv_quotes():
+        for variant in (q, DASH_SPACE.sub(" ", q)):
+            out.update(h for h, _ in shingles(word_list(variant)))
     for book, es in by_book.items():
         p = corpus_dir() / f"{book}.json"
         if not p.exists():
@@ -155,6 +189,12 @@ def _strings(obj, skip=frozenset()) -> list[str]:
     return out
 
 
+def _items(data, key):
+    if isinstance(data, dict):
+        return data.get(key) or []
+    return data or []
+
+
 def in_scripture(words: list[str]) -> bool:
     """True when a run of SUB consecutive words of the window is Scripture (vendor/scripture) or a phrase
     in tools/leak_allow.txt (titles, the Jesus Prayer): a quotation that runs into a reference or a marker."""
@@ -174,13 +214,25 @@ def in_scripture(words: list[str]) -> bool:
         # that quotes it (Matthew quoting Isaac, Shenouda citing 1 John)
         from normalize import normalize as _norm
         ents = (read_json(content_dir() / "verification.json", {}) or {}).get("entries", {})
+        works = {w.get("id"): w for w in _items(read_json(content_dir() / "works.json"), "works")}
         for _, rec in load_sayings():
+            # the citation apparatus joins the work title and the locator ("A Treasury of Divine Knowledge,
+            # The Seven Forms of Bodily Discipline"); the pair can match a book's own chapter heading
+            w = works.get(rec.get("work")) or {}
+            label = (rec.get("ref") or {}).get("label") or ""
+            for title in {w.get("title"), w.get("short_title")} - {None, ""}:
+                txt.append(f"{title} {label}")
             e = ents.get(rec.get("id"))
             t = (rec.get("excerpt") or {}).get("text", "")
             if e and e.get("sha256") == hashlib.sha256(_norm(t).encode()).hexdigest():
                 txt.append(t)
                 txt.append(DASH_SPACE.sub(" ", t))
                 txt.append((rec.get("ref") or {}).get("label") or "")
+        # the days' RSV quotations (checked by verify_scripture.py): a rendered quotation runs into its
+        # reference ("... take it by force Mt 11:12"), and a book that quotes the RSV holds the same 12 words
+        for q in rsv_quotes():
+            txt.append(q)
+            txt.append(DASH_SPACE.sub(" ", q))
         allow = Path(__file__).with_name("leak_allow.txt")
         if allow.exists():
             txt.append("\n".join(ln for ln in allow.read_text(encoding="utf-8").splitlines()

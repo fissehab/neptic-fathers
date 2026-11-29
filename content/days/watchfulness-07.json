@@ -33,20 +33,20 @@
     },
     "paragraphs": [
       "St Gregory of Sinai describes what comes from God in prayer: a warmth of heart that burns away the passions, fills the soul with joy, and establishes it in unwavering love and surety. He adds what the holy fathers teach: if the heart is left in doubt whether to accept something that enters it, that thing is not from God. St Macarius gives the reason, and the signs. The things of grace come with joy, peace, love and truth; the forms of sin are disordered and have no love or joy towards God, even when they look alike, as bitter endive looks like sweet lettuce. St Ignatius then guards against a quieter danger. Not only evil thoughts must be tested, but good ones too. When a good thought or impulse comes, stop; do not rush to act on it, but check it with the Gospel, for the good of our fallen nature is, as he says in the same chapter, mixed with evil.",
-      "St John the Theologian gives the same counsel to the whole Church: [[s1]]. St Ignatius's pause before acting is this same trying of the spirits, brought into the small decisions of each day. St Paul names the fruit by which the Spirit is known, and its first words are those St Macarius uses: [[s2]]. Where these grow, the heart has its surety; where there is unrest and doubt, it is wiser to wait and ask. So the question of the day is not only what we feel moved to do, but whether it bears the Gospel's likeness."
+      "St John the Theologian gives the same counsel to the whole Church: [[s1]]. St Ignatius's pause before acting is this same testing of the spirits, brought into the small decisions of each day. St Paul names the fruit by which the Spirit is known, and its first words are those St Macarius uses: [[s2]]. Where these grow, the heart has its surety; where there is unrest and doubt, it is wiser to wait and ask. So the question of the day is not only what we feel moved to do, but whether it bears the Gospel's likeness."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "1 John 4:1",
-        "tr": "kjv",
-        "quote": "Beloved, believe not every spirit, but try the spirits whether they are of God",
+        "tr": "rsv",
+        "quote": "Beloved, do not believe every spirit, but test the spirits to see whether they are of God",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Gal 5:22",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": "But the fruit of the Spirit is love, joy, peace",
         "allusion_keywords": null
       }
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Gregory of Sinai On Stillness 10, Macarius Hom. 7.3 and Arena ch. 7 (the good of fallen nature mixed with evil) verified. 1 John 4:1 and Gal 5:22 verified.",
+      "notes": "Accepted. Gregory of Sinai On Stillness 10, Macarius Hom. 7.3 and Arena ch. 7 (the good of fallen nature mixed with evil) verified. 1 John 4:1 and Gal 5:22 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. 1 John 4:1 RSV; 'testing of the spirits' follows it. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

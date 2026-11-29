@@ -39,14 +39,14 @@
       {
         "id": "s1",
         "ref": "Lk 19:41",
-        "tr": "kjv",
-        "quote": "And when he was come near, he beheld the city, and wept over it",
+        "tr": "rsv",
+        "quote": "And when he drew near and saw the city he wept over it",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Lk 23:34",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": "Father, forgive them; for they know not what they do",
         "allusion_keywords": null
       }
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Isaac Hom. 51 (hate the sin, not the sinner; Christ interceded), Silouan's words as recorded by St Sophrony (credited as Sophrony quoting the staretz; the context note says so and matches Sophrony's frame: love for enemies as the criterion of true communion with God) and Syncletica 13 agree. Lk 19:41 is the very instance Isaac cites next ('He wept over Jerusalem'); Lk 23:34 apt. Syncletica's date and place given conventionally.",
+      "notes": "Accepted. Isaac Hom. 51 (hate the sin, not the sinner; Christ interceded), Silouan's words as recorded by St Sophrony (credited as Sophrony quoting the staretz; the context note says so and matches Sophrony's frame: love for enemies as the criterion of true communion with God) and Syncletica 13 agree. Lk 19:41 is the very instance Isaac cites next ('He wept over Jerusalem'); Lk 23:34 apt. Syncletica's date and place given conventionally. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -14,7 +14,7 @@ function historyAdapter(store) {
     get: (date) => history.get(date).catch(() => null),
     put: (row) => {
       const d = store.day(row.day_id);
-      return history.pin(row.date, row.day_id, d ? store.daySnapshot(d) : {}, { replace: true }).catch(() => null);
+      return history.pin(row.date, row.day_id, d ? store.daySnapshot(d) : {}, { replace: row.replace !== false }).catch(() => null);
     },
   };
 }
@@ -39,10 +39,19 @@ function scheduleContent(store) {
   return raw;
 }
 
-export async function resolveToday(now = new Date()) {
+// notified: {day, date} from a reminder tap (./today/?day=<id>&date=<iso>).
+// When it is for today and the day is published, that day is pinned first, so
+// the page shows the day the notification announced (DESIGN §5.10).
+export async function resolveToday(now = new Date(), { notified = null } = {}) {
   const store = ctx.store;
   const date = localDate(now);
   const adapter = historyAdapter(store);
+  if (notified && notified.date === date && notified.day && store.day(notified.day) && store.isLive(store.day(notified.day))) {
+    try {
+      if (services.schedule && typeof services.schedule.pinDay === "function") await services.schedule.pinDay(adapter, now, notified.day);
+      else if (!(await adapter.get(date))) await adapter.put({ date, day_id: notified.day });
+    } catch { /* fall back to the schedule */ }
+  }
   if (services.schedule && typeof services.schedule.todayDay === "function") {
     try {
       const r = await services.schedule.todayDay({ now, content: scheduleContent(store), scheduleState: store.scheduleState, history: adapter });

@@ -1,4 +1,4 @@
 # Public-domain Scripture texts used for automated verification
 
 - brenton_lxx_vpl.txt — Sir Lancelot C. L. Brenton, The Septuagint Version of the Old Testament (1851). Public domain. Source: https://ebible.org/Scriptures/eng-Brenton_vpl.zip (downloaded 2026-11-28). Verse numbering follows eBible (Psalm superscriptions counted as verses, e.g. Ps 50:17 = "O Lord, thou shalt open my lips").
-- kjv_vpl.txt — King James Version (1611/1769). Public domain outside the UK. Source: https://ebible.org/Scriptures/eng-kjv_vpl.zip (downloaded 2026-11-28). Square brackets mark translators' italics.
+- kjv_vpl.txt — King James Version (1611/1769). Public domain outside the UK. Used only to align the Psalm numbering (LXX -> Hebrew, tools/psalm_map.py); New Testament quotations now come from the RSV (DESIGN Addendum D), which is copyrighted and kept only locally under work/, never here. Source: https://ebible.org/Scriptures/eng-kjv_vpl.zip (downloaded 2026-11-28). Square brackets mark translators' italics.

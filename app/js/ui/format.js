@@ -3,6 +3,8 @@
 // "Work, Reference, p. N"; editions without printed pages read
 // "Work, ch. 33 · p. 245 of this edition"; "PDF" never appears on screen.
 
+import * as cite from "../core/citation.js";
+
 export const ROLES = {
   core: { numeral: "I", label: "The teaching", spoken: "the teaching" },
   deepening: { numeral: "II", label: "Going deeper", spoken: "going deeper" },
@@ -20,48 +22,42 @@ export const SEASON_LABELS = {
   "nativity-fast": "Nativity Fast",
 };
 
+// The resolved credit for a saying (core/citation.js): prefix, name,
+// descriptor, citation and the one-line attribution.
+export function credit(store, s) {
+  const person = store.person(s);
+  const host = s.speaker ? store.saint(s.saint) : null;
+  return cite.credit(s, { person, host, work: store.work(s.work), translation: store.translations.get(s.translation) || null });
+}
+
 export function workTitle(store, s) {
-  const w = store.work(s.work);
-  return (w && (w.short_title || w.title)) || s.work || "";
+  return cite.workTitle(store.work(s.work), s.work || "");
 }
 
-export function pageText(s) {
-  const page = (s.excerpt && s.excerpt.page) || {};
-  const ref = s.ref || {};
-  const scheme = page.scheme || "printed";
-  const num = page.printed != null ? page.printed : page.pdf;
-  if (num == null) return "";
-  const end = page.printed_end != null && page.printed_end !== page.printed ? page.printed_end : null;
-  const range = end != null && scheme !== "pdf-edition" ? `pp. ${num}–${end}` : `p. ${num}`;
-  switch (scheme) {
-    case "pdf-edition": return `p. ${page.pdf != null ? page.pdf : num} of this edition`;
-    case "ccel": return `${range} (CCEL edition)`;
-    case "mason": return `${range} (Mason)`;
-    default: return ref.volume ? `vol. ${ref.volume}, ${range}` : range;
-  }
+export function pageText(store, s) {
+  return cite.pageText(s);
 }
 
+// "Work, Reference, page" under a saying. The work is left out when the
+// heading's prefix already names it ("From Unseen Warfare, edited by").
 export function citation(store, s) {
-  if (s.citation) return s.citation;
-  const ref = s.ref || {};
-  const scheme = ((s.excerpt && s.excerpt.page) || {}).scheme;
-  const page = pageText(s);
-  const head = [workTitle(store, s), ref.label].filter(Boolean).join(", ");
-  if (!page) return head;
-  return scheme === "pdf-edition" && ref.label ? `${head} · ${page}` : `${head}, ${page}`;
+  return credit(store, s).citation;
 }
 
+// Number ranges take an en dash on screen: "9th-10th c." -> "9th–10th c.",
+// "Conferences 1-2" -> "Conferences 1–2", "pp. 107-108" -> "pp. 107–108".
+export function dashRanges(s) {
+  return String(s == null ? "" : s).replace(/(\d)(st|nd|rd|th)?-(\d)/g, "$1$2–$3");
+}
+
+// Line 2 under a saying: "tr. Ward" (or "ed. …"); publisher and year are on Credits only.
 export function translationCredit(store, s) {
-  const t = store.translations.get(s.translation);
-  if (!t) return "";
-  if (t.short_credit) return `tr. ${t.short_credit}`;
-  const who = t.translator_short || t.translator || t.publisher || "";
-  return who ? `tr. ${who}${t.year ? ` (${t.year})` : ""}` : "";
+  return credit(store, s).translator;
 }
 
 export function sayingSnapshot(store, s) {
-  const p = store.person(s);
-  return { saint: p ? p.name_line : s.saint, reference: citation(store, s) };
+  const c = credit(store, s);
+  return { saint: c.who, reference: c.citation };
 }
 
 // "Abba Poemen's saying" for accessible names.
@@ -121,15 +117,15 @@ export function parseRef(ref) {
   return book ? { book, chapter: Number(m[2]), verse: m[3] || null } : null;
 }
 
-// Shown reference: the build's display_ref when present; Psalms add the KJV number.
+// Shown reference: the build's display_ref when present; Psalms add the Hebrew (RSV/KJV) number.
 export function displayRef(item) {
   if (item.display_ref) return item.display_ref;
   const p = parseRef(item.ref);
   if (p && p.book.slug === "psalms" && item.kjv_ref) {
     const k = /(\d+(?::[\d\-–,]+)?)\s*$/.exec(item.kjv_ref);
-    if (k) return `${item.ref} (${k[1]} KJV)`;
+    if (k) return `${item.ref} (${k[1]} Hebrew)`;
   }
   return item.ref;
 }
 
-export const TR_LABEL = { brenton: "Brenton", kjv: "KJV", lxx: "LXX" };
+export const TR_LABEL = { brenton: "Brenton LXX", rsv: "RSV", kjv: "KJV", lxx: "LXX" };

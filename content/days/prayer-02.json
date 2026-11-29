@@ -31,21 +31,21 @@
     },
     "paragraphs": [
       "Evagrios goes straight to the heart of the matter. If you seek prayer attentively you will find it, for nothing is more essential to prayer than attentiveness; so do everything you can to acquire it. Ilias the Presbyter shows that attention is bound up with the state of the soul. Those who indulge their passions are distracted in prayer by their thoughts as if by croaking frogs; those who restrain them are gladdened by changing contemplations, like nightingales moving from branch to branch; but in the dispassionate there is silence and deep stillness of thought. Distraction is not only a problem of technique but a sign of passions still to be healed. St Theophan gives the remedy, simple and within reach. Attend to the fact that the Lord is before you and you are before Him, and place the whole mind in this thought. The fear of God and the desire to please Him hold the attention there, and from them comes warmth of heart, which draws the mind to the One Lord and keeps it from straying.",
-      "St Theophan's counsel is the psalmist's own practice: [[s1]]. To set the Lord before us is the root of attention, and it steadies the soul. The Lord asked the same of His disciples in the garden: [[s2]]. Watching and praying belong together, for prayer without attention drifts, and attention without prayer tires. Each time we begin to pray today, we can pause and remember before whom we stand."
+      "St Theophan's counsel is what the psalmist practised, looking to the Lord as a servant looks to his master's hands: [[s1]]. To keep our eyes on the Lord is the root of attention, and it steadies the soul. The Lord asked the same of His disciples in the garden: [[s2]]. Watching and praying belong together, for prayer without attention drifts, and attention without prayer tires. Each time we begin to pray today, we can pause and remember before whom we stand."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Ps 15:8",
+        "ref": "Ps 122:2",
         "tr": "brenton",
-        "quote": "I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved",
+        "quote": "so our eyes are directed to the Lord our God, until he have mercy upon us",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Mt 26:41",
-        "tr": "kjv",
-        "quote": "Watch and pray, that ye enter not into temptation",
+        "tr": "rsv",
+        "quote": "Watch and pray that you may not enter into temptation",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Evagrios, On Prayer 149 (attentiveness), Ilias Gnomic Anthology 76 (frogs, nightingales, silence) and Theophan Letter 32 (attention that the Lord is before us) agree. Evagrios is correctly not styled a saint. Ps 15:8 (16:8 KJV) and Mt 26:41 checked.",
+      "notes": "Accepted. Evagrios, On Prayer 149 (attentiveness), Ilias Gnomic Anthology 76 (frogs, nightingales, silence) and Theophan Letter 32 (attention that the Lord is before us) agree. Evagrios is correctly not styled a saint. Ps 15:8 (16:8 KJV) and Mt 26:41 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Ps 15:8 swapped for Ps 122:2 LXX (eyes directed to the Lord as servants to their masters' hands), which fits Theophan's 'the Lord is before us'. Fixed in place: the relative clause 'the psalmist's own practice, who looks' now reads 'what the psalmist practised, looking'. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,13 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
       }
     ]
   },

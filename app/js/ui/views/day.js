@@ -4,23 +4,27 @@
 // words, clearly separated), For Today, the journal and the links.
 
 import { h, icon, ornament } from "../dom.js";
-import { ctx, href, sayingHeading, sayingFigure, sayingActions, favButton, openShare, prepareShare, themeCardAvailable, dayRow } from "../blocks.js";
-import { longDate, SEASON_LABELS, ROLE_ORDER, displayRef, TR_LABEL, citation } from "../format.js";
+import { ctx, href, dayThemeWords, sayingHeading, sayingFigure, sayingActions, favButton, openShare, prepareShare, themeCardAvailable, dayRow } from "../blocks.js";
+import { longDate, SEASON_LABELS, ROLE_ORDER, displayRef, TR_LABEL, credit } from "../format.js";
+import { credit as citeCredit } from "../../core/citation.js";
 import { journalSection } from "../journal.js";
 import { services, audio, unitsFor, seasonsOn } from "../services.js";
-import { openCalm } from "../calm.js";
 import * as history from "../../store/history.js";
 import * as pathsStore from "../../store/paths.js";
 import { localDate, shiftDate } from "../../store/db.js";
+import * as settings from "../../store/settings.js";
+import * as guide from "../guide.js";
+import { installHint, canPrompt, promptInstall, onInstallChange } from "../install.js";
 
 const BLOCKS = ["s1", "s2", "s3"];
 
-export function renderDay(day, { today = false, now = new Date(), pathId = null, preparing = false } = {}) {
+export function renderDay(day, { today = false, now = new Date(), pathId = null } = {}) {
   const store = ctx.store;
   const date = localDate(now);
   const target = { kind: "day", id: day.id, today };
   const units = unitsFor(target, "full") || {};
   const art = h("article", { class: "day", "data-day": day.id });
+  if (today) { const intro = firstRunIntro(); if (intro) art.append(intro); }
 
   // 1. Date line, or "A day on <theme>".
   const themeLabel = store.themeLabel(day.theme);
@@ -54,26 +58,25 @@ export function renderDay(day, { today = false, now = new Date(), pathId = null,
   const sayings = orderSayings(store.sayingsOfDay(day));
   const voices = h("p", { class: "voices" }, "Three voices: ");
   sayings.forEach(({ saying }, i) => {
-    const p = store.person(saying);
     if (i) voices.append(" · ");
-    voices.append(h("a", { href: `#s${i + 1}` }, p ? p.name_line : saying.saint));
+    voices.append(h("a", { href: `#s${i + 1}` }, store.displayName(saying)));
   });
   art.append(voices);
 
-  // 4. Day actions.
-  const actions = h("div", { class: "day-actions", role: "group", "aria-label": "Day actions" });
+  // 4. Day actions: one quiet row (Listen, Save, Share),
+  // so the first saying starts high on a phone (visual H6). The offline
+  // status is a toast now, never a line on the page.
+  const actions = h("div", { class: "day-actions quiet-actions", role: "group", "aria-label": "Day actions" });
   if (audio.listen) actions.append(audio.listen.buildListenControl(target));
-  actions.append(favButton({ kind: "day", id: day.id, snapshot: store.daySnapshot(day), label: "Save day", className: "btn", text: "Save day" }));
-  actions.append(h("button", { type: "button", class: "btn", "aria-label": "Share day", on: { click: () => openShare({ kind: "day", id: day.id }) } },
-    icon("share"), h("span", { class: "btn-label" }, "Share day")));
-  actions.append(h("button", { type: "button", class: "btn", "aria-label": "Calm reading", on: { click: () => openCalm(art, day) } },
-    icon("calm"), h("span", { class: "btn-label" }, "Calm")));
+  actions.append(favButton({ kind: "day", id: day.id, snapshot: store.daySnapshot(day), label: "Save day", className: "btn quiet-btn", text: "Save" }));
+  actions.append(h("button", { type: "button", class: "btn quiet-btn", "aria-label": "Share day", on: { click: () => openShare({ kind: "day", id: day.id }) } },
+    icon("share"), h("span", { class: "btn-label" }, "Share")));
   art.append(actions);
   prepareShare({ kind: "day", id: day.id });
-  if (preparing) art.append(h("p", { class: "note preparing" }, "Preparing for offline reading…"));
 
   // 5–6. The three sayings, separated by space and the gilt ornament.
   const section = h("div", { class: "sayings" });
+  const themeWords = dayThemeWords(day);
   const feast = day.kind === "feast" && Boolean(day.feast_for);
   sayings.forEach(({ saying, role }, i) => {
     if (i) section.append(ornament());
@@ -82,7 +85,7 @@ export function renderDay(day, { today = false, now = new Date(), pathId = null,
     const headId = `s${i + 1}-h`;
     const a = h("article", { class: "saying-block", id: `s${i + 1}`, "aria-labelledby": headId, "data-block": block });
     a.append(sayingHeading(saying, { position: i + 1, role: role || ROLE_ORDER[i], feast: isFeastCore, id: headId }));
-    a.append(sayingFigure(saying, { block, units: units[block] }));
+    a.append(sayingFigure(saying, { block, units: units[block], themeWords }));
     a.append(sayingActions(saying));
     section.append(a);
   });
@@ -124,7 +127,8 @@ export function renderDay(day, { today = false, now = new Date(), pathId = null,
   const ul = h("ul");
   for (const { saying } of sayings) {
     const p = store.person(saying);
-    if (p) ul.append(h("li", null, h("a", { href: href("saint", { id: p.id }) }, p.name_line), p.descriptor ? ` · ${p.descriptor}` : ""));
+    const c = credit(store, saying);
+    if (p) ul.append(h("li", null, h("a", { href: href("saint", { id: p.id }) }, c.name), c.descriptor ? ` · ${c.descriptor}` : ""));
   }
   about.append(ul);
   links.append(about);
@@ -160,6 +164,42 @@ export function renderDay(day, { today = false, now = new Date(), pathId = null,
   return { el: art, side, target, title: day.title, cleanup };
 }
 
+// The first-run note (ux M1): what the app is, once. Guidance is rationed to
+// one piece a day (Addendum F); the install tip comes on a later day.
+function firstRunIntro() {
+  if (!settings.get("introDismissed") && guide.claim("intro")) {
+    return guidanceCard("first-run", "About this app",
+      [h("p", null, "Each morning: one theme and three sayings of the Fathers, with a short meditation. It works offline, and what you save stays on this device.")],
+      () => settings.set("introDismissed", true), "Close the introduction");
+  }
+  if (settings.get("introDismissed") || guide.wasShown("intro")) {
+    const hint = installHint();
+    if ((hint || canPrompt()) && !settings.readRaw("installTipDismissed") && guide.claim("install")) {
+      const row = h("p", { class: "first-run-install" });
+      const renderInstall = () => {
+        row.replaceChildren(canPrompt()
+          ? h("button", { type: "button", class: "linkish", on: { click: () => promptInstall() } }, "Install the app")
+          : (installHint() || ""));
+      };
+      renderInstall();
+      onInstallChange(renderInstall);
+      return guidanceCard("first-run install-tip", "Install tip", [row], () => settings.writeRaw("installTipDismissed", true), "Close the install tip");
+    }
+  }
+  return null;
+}
+
+function guidanceCard(cls, label, children, onClose, closeLabel) {
+  const box = h("aside", { class: cls, "aria-label": label }, ...children);
+  box.append(h("button", { type: "button", class: "first-run-close", "aria-label": closeLabel, on: { click: () => {
+    onClose();
+    const title = document.getElementById("day-title");
+    box.remove();
+    if (title) title.focus();
+  } } }, "×"));
+  return box;
+}
+
 // A heading the player highlights while it reads that block's lead
 // (speechtext segment 0 with a display): data-block="X" data-seg="0".
 function markLead(el, block, units) {
@@ -188,7 +228,7 @@ function blockText(block, text, units) {
 
 // ------------------------------------------------------------ meditation
 // Paragraphs carry [[s1]] (Scripture) and [[f1]] (another Father) markers.
-// Scripture shows the quotation in italics with "(Ps 50:17 (51:17 KJV), Brenton)".
+// Scripture shows the quotation in italics with "(Ps 50:17 (51:17 Hebrew), Brenton LXX)" or "(Matthew 5:8, RSV)".
 
 function markerParts(day, key) {
   const store = ctx.store;
@@ -210,13 +250,14 @@ function markerParts(day, key) {
   if (f) {
     if (f.mode === "quote" && f.saying && store.saying(f.saying)) {
       const rec = store.saying(f.saying);
-      const p = store.person(rec);
-      const cite = `(${p ? p.name_line : rec.saint}, ${citation(store, rec)})`;
+      const cite = `(${credit(store, rec).line})`;
       return { needle: null, nodes: () => [h("q", { class: "fathers-quote" }, rec.excerpt.text), " ", h("cite", null, cite)] };
     }
     const p = store.saint(f.saint);
     const w = store.work(f.work);
-    const parts = [p ? p.name_line : f.saint, w ? (w.short_title || w.title) : null, f.ref && f.ref.label].filter(Boolean).join(", ");
+    // The same line 1 as a saying's citation, without a page.
+    const ref = w ? citeCredit({ id: f.id, work: f.work, ref: f.ref || {}, excerpt: { page: {} } }, { person: p, work: w }).citation : (f.ref && f.ref.label);
+    const parts = [p ? p.name_line : f.saint, ref].filter(Boolean).join(", ");
     return { needle: null, nodes: () => [h("cite", null, `(see ${parts})`)] };
   }
   return null;
@@ -287,12 +328,12 @@ function marginIndex(day, sayings) {
   ["I", "II", "III"].forEach((n, i) => {
     const s = sayings[i];
     if (!s) return;
-    const p = store.person(s.saying);
-    const label = p ? `${p.name_line}${p.descriptor_short ? ` · ${p.descriptor_short}` : ""}` : s.saying.saint;
+    const c = credit(store, s.saying);
+    const label = `${c.name}${c.descriptorShort ? ` · ${c.descriptorShort}` : ""}`;
     ol.append(h("li", null, h("a", { href: `#s${i + 1}` }, h("span", { class: "n" }, n), label)));
   });
   if (day.meditation) ol.append(h("li", null, h("a", { href: "#meditation" }, h("span", { class: "n", "aria-hidden": "true" }, "❧"), "For Meditation")));
-  if (day.question) ol.append(h("li", null, h("a", { href: "#question" }, h("span", { class: "n", "aria-hidden": "true" }, "?"), "For Today")));
+  if (day.question) ol.append(h("li", null, h("a", { href: "#question" }, h("span", { class: "n", "aria-hidden": "true" }, ""), "For Today")));
   nav.append(ol);
   return nav;
 }

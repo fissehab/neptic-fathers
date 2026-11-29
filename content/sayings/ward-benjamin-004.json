@@ -13,7 +13,7 @@
     "number": 4,
     "paragraph": null,
     "abba": "benjamin",
-    "label": "Abba Benjamin 4"
+    "label": "Benjamin 4"
   },
   "excerpt": {
     "text": "As he was dying, Abba Benjamin said to his sons, 'If you observe the following, you can be saved, \"Be joyful at all times, pray without ceasing and give thanks for all things.\" '",
@@ -33,7 +33,8 @@
     "application"
   ],
   "themes": [
-    "prayer"
+    "prayer",
+    "thanksgiving"
   ],
   "subthemes": [
     "thanksgiving",
@@ -42,7 +43,8 @@
   "day_themes": [
     "thanksgiving",
     "unceasing-prayer",
-    "resurrection-joy"
+    "resurrection-joy",
+    "thanks-for-all-good"
   ],
   "review_flag": "ocr",
   "feast_eligible": false,

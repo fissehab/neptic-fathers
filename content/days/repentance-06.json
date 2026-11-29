@@ -32,7 +32,7 @@
       "silouan-p0347": "A soul that has lost peace should repent; the Spirit Himself testifies that our sins are forgiven, and a token of forgiveness is that we now detest the sin."
     },
     "paragraphs": [
-      "St Isaac speaks as a physician of souls. If a sick man recognises his illness, his healing is easy; if he confesses his pain, he draws near its cure. The patient who resists his physician only increases his torment. And there is no unpardonable sin, he says, except the unrepented one. Abba Moses, in Cassian's Conferences, shows why disclosure heals. A wrong thought is weakened at the very moment it is brought to light. Even before the elder has given judgement, confession drags the serpent out of its dark cave and sends it away in disgrace, for evil thoughts rule us only as long as they are hidden in the heart. St Silouan then speaks of what follows repentance. A soul that has lost her peace should repent, and the Lord will forgive her, and joy and peace will return. We need no other witnesses, he says, because the Spirit Himself testifies that our sins are forgiven. Silouan is speaking of the inner assurance of forgiveness, not setting aside the confession Isaac and Moses commend. His token is simple: if you now detest the sin, the Lord has forgiven you.",
+      "St Isaac speaks as a physician of souls. If a sick man recognises his illness, his healing is easy; if he confesses his pain, he draws near its cure. The patient who resists his physician only increases his torment. And there is no unpardonable sin, he says, except the unrepented one. Abba Moses, in Cassian's Conferences, shows why disclosure heals. A wrong thought is weakened at the very moment it is brought to light. Even before the elder has given judgement, confession drags the serpent out of its dark cave and sends it away in disgrace; and, as he goes on to say, evil thoughts rule us only as long as they are hidden in the heart. St Silouan then speaks of what follows repentance. A soul that has lost her peace should repent, and the Lord will forgive her, and joy and peace will return. We need no other witnesses, he says, because the Spirit Himself testifies that our sins are forgiven. Silouan is speaking of the inner assurance of forgiveness, not setting aside the confession Isaac and Moses commend. His token is simple: if you now detest the sin, the Lord has forgiven you.",
       "David describes the same release: [[s1]]. And St James gives the apostolic counsel behind Abba Moses' practice: [[s2]]. What is confessed is healed, and the Spirit gives the peace that confirms it."
     ],
     "scripture": [
@@ -45,8 +45,8 @@
       {
         "id": "s2",
         "ref": "Jas 5:16",
-        "tr": "kjv",
-        "quote": "Confess your faults one to another, and pray one for another, that ye may be healed"
+        "tr": "rsv",
+        "quote": "Confess your sins to one another, and pray for one another, that you may be healed"
       }
     ],
     "fathers": []
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Silouan and confession: the meditation states that Silouan's 'no need of other witnesses' is the Spirit's inner assurance of forgiveness and does not set aside the confession commended by Isaac (Hom. 2) and Abba Moses (Conf. 2.10, disclosure to the elders); the question directs the reader to God and to the spiritual father. Ps 31:5 (32:5 KJV) and Jas 5:16 checked.",
+      "notes": "Accepted. Silouan and confession: the meditation states that Silouan's 'no need of other witnesses' is the Spirit's inner assurance of forgiveness and does not set aside the confession commended by Isaac (Hom. 2) and Abba Moses (Conf. 2.10, disclosure to the elders); the question directs the reader to God and to the spiritual father. Ps 31:5 (32:5 KJV) and Jas 5:16 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Jas 5:16 RSV (confess your sins). Re-cut Cassian 2.10 excerpt: the clause on thoughts ruling only while hidden is now marked as he goes on to say, matching the source. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

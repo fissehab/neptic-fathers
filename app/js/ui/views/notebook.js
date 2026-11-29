@@ -48,27 +48,47 @@ export function renderFavorites(query, heading = "Favorites") {
     try { rows = await favorites.list(k || undefined); } catch { list.replaceChildren(storageError()); return; }
     list.replaceChildren();
     if (!rows.length) {
-      list.append(h("p", { class: "empty" }, k === "day" ? "No saved days yet. Use ♡ Save day under a day's title." : k === "saying" ? "No saved sayings yet. Use ♡ under a saying." : "Nothing saved yet. Use ♡ to keep a day or a saying here."));
+      list.append(h("p", { class: "empty", tabindex: "-1" }, k === "day" ? "No saved days yet. Use ♡ Save day under a day's title." : k === "saying" ? "No saved sayings yet. Use ♡ under a saying." : "Nothing saved yet. Use ♡ to keep a day or a saying here."));
       return;
     }
     const ul = h("ul", { class: "rows" });
-    for (const r of rows) ul.append(favRow(store, r, () => fill(k)));
+    for (const r of rows) ul.append(favRow(store, r, () => fill(k), list));
     list.append(ul);
   }
   show(kind);
   return { el, title: heading };
 }
 
-function favRow(store, r, refresh) {
+// After a removal, focus stays in the list (ux H4): the row that took the
+// removed row's place, else the one before it, else the empty-state text.
+function focusRow(list, index) {
+  const rows = [...list.querySelectorAll(".rows > li")];
+  const li = rows[Math.min(index, rows.length - 1)];
+  const target = li ? (li.querySelector("a[href], button") || li) : list.querySelector(".empty");
+  if (target) {
+    if (!target.matches("a[href], button") && !target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+    target.focus();
+  }
+}
+
+function favRow(store, r, refresh, list) {
   const rec = r.kind === "day" ? store.day(r.id) : store.saying(r.id);
   const live = rec && store.isLive(rec);
   const snap = r.snapshot || {};
   const remove = h("button", { type: "button", class: "icon-btn", "aria-pressed": "true",
     "aria-label": `Remove ${r.kind === "day" ? (snap.title || "this day") : "this saying"} from favorites`,
-    on: { click: async () => {
+    on: { click: async (e) => {
+      const li = e.currentTarget.closest("li");
+      const index = li ? [...li.parentElement.children].indexOf(li) : 0;
       const prev = await favorites.remove(r.kind, r.id);
-      refresh();
-      toast("Removed from favorites", { action: "Undo", onAction: async () => { await favorites.restore(prev); refresh(); } });
+      await refresh();
+      focusRow(list, index);
+      // Undo stays until it is used, dismissed or another page opens.
+      toast("Removed from favorites", { action: "Undo", persist: true, onAction: async () => {
+        await favorites.restore(prev);
+        await refresh();
+        focusRow(list, index);
+      } });
     } } }, icon("heart"));
   let body;
   if (!live) {
@@ -78,11 +98,19 @@ function favRow(store, r, refresh) {
   } else if (r.kind === "day") {
     body = h("a", { class: "row", href: href("day", { id: rec.id }) }, h("span", { class: "row-title" }, rec.title),
       h("span", { class: "row-meta" }, [store.themeLabel(rec.theme), ...store.daySaintNames(rec)].join(" · ")),
-      h("span", { class: "row-meta" }, `Day · saved ${shortDate(r.saved_at.slice(0, 10))}`));
+      h("span", { class: "row-meta" }, `Day · saved ${shortDate(localISO(r.saved_at))}`));
   } else {
     body = listSaying(rec);
   }
   return h("li", null, h("div", { class: "row-line" }, body, r.kind === "day" || !live ? remove : null));
+}
+
+// The local calendar date of an ISO timestamp (saved_at is UTC).
+function localISO(ts) {
+  const d = new Date(ts);
+  if (Number.isNaN(d.getTime())) return String(ts).slice(0, 10);
+  const p = (n) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
 }
 
 export function renderJournal(query) {

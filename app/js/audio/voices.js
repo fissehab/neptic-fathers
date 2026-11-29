@@ -12,6 +12,7 @@ export const MAX_RATE = 1.5;
 export const PREF_VOICE = "audio.voice";
 export const PREF_RATE = "audio.rate";
 export const PREF_MODE = "audio.mode";
+export const PREF_MODE_DAY = "audio.mode.day";
 
 // macOS novelty and effect voices never read the Fathers.
 const NOVELTY = /\b(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Jester|Junior|Organ|Pipe Organ|Princess|Ralph|Superstar|Trinoids|Whisper|Wobble|Zarvox|Grandma|Grandpa|Rocko|Shelley|Flo|Eddy|Reed|Sandy|Fred)\b/;

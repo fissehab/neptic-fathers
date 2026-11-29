@@ -31,6 +31,13 @@
                          "pdf_page": {"type": "integer", "minimum": 1},
                          "occurrence": {"type": "integer", "minimum": 1, "description": "which occurrence of the excerpt token (1-based), when the token repeats in the excerpt"},
                          "checked": {"type": "string", "description": "who checked it against the page image, and when"}}}},
+        "layer_corrections": {"description": "text-layer tokens that differ from the printed page only in punctuation or case (non-OCR pages), each checked against the page image", "type": "array", "items": {
+          "type": "object", "additionalProperties": false, "required": ["source", "excerpt", "pdf_page", "checked"],
+          "properties": {"source": {"type": "string", "pattern": "^\\S+$"},
+                         "excerpt": {"type": "string", "pattern": "^\\S+$"},
+                         "pdf_page": {"type": "integer", "minimum": 1},
+                         "occurrence": {"type": "integer", "minimum": 1},
+                         "checked": {"type": "string", "minLength": 1, "description": "the page image compared (tools/page_image.py), by whom and when"}}}},
         "page": {"$ref": "_defs.schema.json#/$defs/page"}
       }
     },

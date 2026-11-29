@@ -45,8 +45,8 @@
       {
         "id": "s2",
         "ref": "Mt 4:17",
-        "tr": "kjv",
-        "quote": "Repent: for the kingdom of heaven is at hand"
+        "tr": "rsv",
+        "quote": "Repent, for the kingdom of heaven is at hand"
       }
     ],
     "fathers": []
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one factual fix. Isaac Hom. 46 (second grace), Mark On Repentance 12 (struggle does not purchase the kingdom; no juridical framing) and Theognostos 48 agree. Fixed in place: context note dated Theognostos 'probably of the thirteenth century'; the Philokalia note (vol. 2) says '(? 14th century)', 'perhaps he lived in the fourteenth', so now 'perhaps of the fourteenth century'. Prov 24:16 and Mt 4:17 checked.",
+      "notes": "Accepted with one factual fix. Isaac Hom. 46 (second grace), Mark On Repentance 12 (struggle does not purchase the kingdom; no juridical framing) and Theognostos 48 agree. Fixed in place: context note dated Theognostos 'probably of the thirteenth century'; the Philokalia note (vol. 2) says '(? 14th century)', 'perhaps he lived in the fourteenth', so now 'perhaps of the fourteenth century'. Prov 24:16 and Mt 4:17 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

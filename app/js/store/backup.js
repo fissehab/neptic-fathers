@@ -353,7 +353,15 @@ export async function importBackup(textOrObject) {
     const sameText = (a, b) => a.text === b.text;
     const duplicateOnDay = (e) => all.some((x) => x.day_id === e.day_id && x.local_date === e.local_date && sameText(x, e));
 
-    for (const e of data.journal) {
+    // Roles survive a round trip: the entries that were the device's own
+    // (from_backup false) are placed first, so they take the primary slot of
+    // their {day, date}; entries that were imported alongside stay alongside.
+    // An entry already on this device is never displaced: an incoming entry
+    // for the same {day, date} is kept next to it, marked "from backup".
+    const incoming = data.journal.map((e, i) => [e, i])
+      .sort((a, b) => (Boolean(a[0].from_backup) - Boolean(b[0].from_backup)) || a[1] - b[1])
+      .map(([e]) => e);
+    for (const e of incoming) {
       const existing = byId.get(e.id);
       if (existing && existing.day_id === e.day_id && existing.local_date === e.local_date && sameText(existing, e)) {
         summary.journalSkipped++;
@@ -361,14 +369,16 @@ export async function importBackup(textOrObject) {
       }
       if (duplicateOnDay(e)) { summary.journalSkipped++; continue; }
       const primary = all.find((x) => x.key === primaryKey(e.day_id, e.local_date));
+      const snapshot = cleanSnapshot(e.snapshot || {});
       let rec;
-      if (!existing && !primary) {
-        rec = { ...e, key: primaryKey(e.day_id, e.local_date), from_backup: Boolean(e.from_backup), snapshot: cleanSnapshot(e.snapshot || {}) };
+      if (!e.from_backup && !existing && !primary) {
+        rec = { ...e, key: primaryKey(e.day_id, e.local_date), from_backup: false, snapshot };
         summary.journalAdded++;
       } else {
         const id = existing ? uuid() : e.id;
-        rec = { ...e, id, key: backupKey(e.day_id, e.local_date, id), from_backup: true, snapshot: cleanSnapshot(e.snapshot || {}) };
-        summary.journalConflicts++;
+        rec = { ...e, id, key: backupKey(e.day_id, e.local_date, id), from_backup: true, snapshot };
+        if (e.from_backup && !existing) summary.journalAdded++;
+        else summary.journalConflicts++;
       }
       await t.put("journal", rec);
       all.push(rec);
@@ -411,6 +421,11 @@ export async function eraseAll({ cacheStorage = globalThis.caches } = {}) {
   const d = await db();
   await d.deleteDatabase();
   const keys = removeOwnKeys();
+  // The per-tab reading positions (sessionStorage) go too.
+  try {
+    const ss = globalThis.sessionStorage;
+    if (ss) for (const k of Object.keys(ss)) if (k.startsWith(PREFIX)) { ss.removeItem(k); keys.push(k); }
+  } catch { /* blocked */ }
   const caches = [];
   if (cacheStorage && typeof cacheStorage.delete === "function") {
     try { if (await cacheStorage.delete(AUDIO_CACHE)) caches.push(AUDIO_CACHE); } catch { /* blocked */ }

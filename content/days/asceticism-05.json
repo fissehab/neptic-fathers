@@ -39,8 +39,8 @@
       {
         "id": "s1",
         "ref": "Matt 19:22",
-        "tr": "kjv",
-        "quote": "he went away sorrowful: for he had great possessions",
+        "tr": "rsv",
+        "quote": "he went away sorrowful; for he had great possessions",
         "allusion_keywords": null
       },
       {
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Ladder 2.7 (Climacus cites the rich young man in the same step, 2.4), Isaiah Disc. 25 and Matthew the Poor ch. 4 read in context. Matt 19:22 and Ps 123:7 verified.",
+      "notes": "Accepted. Ladder 2.7 (Climacus cites the rich young man in the same step, 2.4), Isaiah Disc. 25 and Matthew the Poor ch. 4 read in context. Matt 19:22 and Ps 123:7 verified. fix round 1 re-check (2026-11-28): Mt 19:22 RSV checked; sentence unchanged and fits. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

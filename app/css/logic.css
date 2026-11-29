@@ -1,0 +1,77 @@
+/* logic.css: styles for markup added by the LOGIC stream (fix round 1).
+   Tokens come from tokens.css; app.css (VISUAL) owns everything else.
+   Nothing here restyles .saying-text, .meditation, .saint-name or the toast. */
+
+/* ------------------------------------------------------------ Today: one quiet action row */
+.quiet-actions { flex-wrap: nowrap; align-items: center; gap: 6px; }
+.quiet-actions .quiet-btn { padding: 0 14px; }
+.listen-more { min-width: var(--tap); }
+.listen-saying .listen-glyph + .listen-label { margin-left: 6px; }
+
+/* Phones open on the words: the voices line repeats the names just below, and the
+   labels give way to the icons when the row would wrap. */
+@media (max-width: 599px) {
+  .day .voices { display: none; }
+  .quiet-actions .quiet-btn .btn-label { display: none; }
+  .quiet-actions .quiet-btn { padding: 0 12px; min-width: var(--tap); }
+}
+
+
+
+/* A person whose only descriptor is the short one shows it at every width. */
+@media (min-width: 360px) { .desc-short.desc-only { display: inline !important; } }
+
+/* ------------------------------------------------------------ first run */
+.first-run {
+  position: relative; margin: 0 0 18px; padding: 12px 44px 12px 16px; border-radius: var(--radius);
+  background: var(--panel); border: 1px solid var(--rule); color: var(--ink-2);
+  font: 400 var(--fs-meta)/1.5 var(--font-ui);
+}
+.first-run p { margin: 0; }
+.first-run p + p { margin-top: 4px; }
+.first-run-install { color: var(--muted); }
+.first-run-close {
+  position: absolute; top: 2px; right: 2px; min-width: var(--tap); min-height: var(--tap);
+  border: 0; background: none; border-radius: 22px; color: var(--muted); cursor: pointer; font: 400 1.25rem/1 var(--font-ui);
+}
+.first-run-close:hover { background: var(--accent-soft); color: var(--ink); }
+
+/* ------------------------------------------------------------ Ask: crisis card */
+.crisis-card {
+  margin: 8px 0 20px; padding: 16px 18px; border-radius: var(--radius);
+  background: var(--panel); border: 1px solid var(--rule); border-left: 3px solid var(--gilt);
+  font: 400 var(--fs-meta)/1.55 var(--font-ui); color: var(--ink);
+}
+.crisis-card h2 { margin: 0 0 6px; font: 600 1.125rem/1.3 var(--font-ui); color: var(--ink); }
+.crisis-card p { margin: 0 0 10px; }
+.crisis-card p:last-child { margin-bottom: 0; }
+.crisis-card .crisis-link { text-decoration: none; }
+
+/* ------------------------------------------------------------ search hits */
+mark.hit { background: var(--hl); color: inherit; border-radius: 2px; padding: 0 .1em; }
+
+/* ------------------------------------------------------------ sheets and toasts */
+.confirm-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.nf-share-action.is-done { color: var(--accent); border-color: var(--accent); }
+.toast .toast-dismiss { text-decoration: none; min-width: 36px; font-size: 1.1rem; }
+
+/* ------------------------------------------------------------ Explore */
+.explore-start { margin: 8px 0 12px; }
+.explore-start .rows { margin-top: 0; }
+.path-continue:empty { display: none; }
+.path-continue-row { border: 1px solid var(--rule); border-radius: var(--radius); padding: 12px 14px; margin: 0 0 6px; background: var(--surface); }
+.path-continue-row .row-title { color: var(--accent); }
+
+/* The journal's dictation tip (touch devices only; added by journal.js). */
+.journal-voice-hint { margin: 4px 0 0; font: 400 var(--fs-meta)/1.45 var(--font-ui); color: var(--muted); }
+
+/* The device's text size (Addendum F). The probe reads Apple's Dynamic Type size;
+   elsewhere the font declaration is ignored and it inherits the default. */
+.nf-os-probe { position: absolute; visibility: hidden; pointer-events: none; font: -apple-system-body; }
+/* When the browser's own default text was large at first run, the sizes are
+   absolute so the default is not scaled twice. */
+:root[data-os-text] { font-size: 16px; }
+:root[data-os-text][data-text-size="87.5"] { font-size: 14px; }
+:root[data-os-text][data-text-size="112.5"] { font-size: 18px; }
+:root[data-os-text][data-text-size="125"] { font-size: 20px; }
+:root[data-os-text][data-text-size="150"] { font-size: 24px; }

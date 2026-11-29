@@ -1,0 +1,99 @@
+{
+  "id": "ward-copres-002",
+  "status": "published",
+  "use": "main",
+  "saint": "copres",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": null,
+    "abba": "copres",
+    "label": "Copres 2"
+  },
+  "excerpt": {
+    "text": "Abba Copres said, 'Blessed is he who bears affliction with thankfulness.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 118,
+      "printed_end": 118,
+      "pdf": 152,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Blessed is the one who bears affliction with thankfulness.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "bearing-affliction"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "use-of-temptations",
+    "thanks-in-affliction"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A whole apophthegm.",
+      "reviewer_why": "Complete apophthegm."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One beatitude, complete.",
+      "reviewer_why": "A whole beatitude."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A counsel to carry into a hard day.",
+      "reviewer_why": "Clear, portable counsel."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Copres' teaching (cf. his saying 1, giving thanks in illness).",
+      "reviewer_why": "Thankfulness in affliction is the saying's only content."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Beatitude form, nine words.",
+      "reviewer_why": "Short beatitude form, 11 words."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The whole saying, checked against the page image.",
+      "reviewer_why": "Standalone saying in Ward."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Page image checked (Ward p. 118, PDF 152): the saying appears under the heading COPRES as no. 2, word for word ('Abba Copres said, 'Blessed is he who bears affliction with thankfulness.''); no OCR corrections. Copres 1 (Poemen on Copres giving thanks when ill) confirms his character. Attribution correct. NOTE: 'copres' is not yet in content/saints.json, so a saints entry is needed before publication.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

@@ -1,0 +1,100 @@
+{
+  "id": "theodoros-century-073",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 73,
+    "paragraph": null,
+    "abba": null,
+    "label": "73"
+  },
+  "excerpt": {
+    "text": "Let no one think that he endures suffering and achieves holiness through his own powers. For God is the cause of all the good that comes to us, just as the demon that deceives our souls is the cause of all the evils. Therefore, give thanks to their Cause for whatever good acts you perform; and attribute to their instigator the evils that trouble you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 30,
+      "printed_end": 30,
+      "pdf": 263,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "No one achieves holiness by his own power; give thanks to God, the cause of every good act, and do not credit yourself.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "grace",
+    "self-opinion"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "grace-and-effort",
+    "thanks-for-all-good"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The whole numbered text.",
+      "reviewer_why": "Whole numbered text."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Warning, ground and counsel, complete.",
+      "reviewer_why": "Premise, ground and command."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Turns every good act into thanksgiving.",
+      "reviewer_why": "Guards against pride, directs thanks to God."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Theodoros' Century repeatedly guards against self-esteem.",
+      "reviewer_why": "Thanksgiving is the conclusion."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Clear antithesis of the two causes.",
+      "reviewer_why": "'Give thanks to their Cause' is crisp."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The whole text.",
+      "reviewer_why": "Text is complete."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Century 73 complete; standalone, explicitly commands thanks to God as the cause of every good act.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

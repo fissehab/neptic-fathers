@@ -37,8 +37,8 @@
       {
         "id": "s1",
         "ref": "Rev 3:15-16",
-        "tr": "kjv",
-        "quote": "I would thou wert cold or hot. So then because thou art lukewarm, and neither cold nor hot, I will spue thee out of my mouth"
+        "tr": "rsv",
+        "quote": "Would that you were cold or hot! So, because you are lukewarm, and neither cold nor hot, I will spew you out of my mouth"
       },
       {
         "id": "s2",
@@ -97,7 +97,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Climacus 1.12, Cassian's Daniel (Conf. 4.19, whose context cites Rev 3:17) and Shenouda (Diabolic Wars ch. 3) agree. Rev 3:15-16 and Mic 7:8 (Brenton) checked.",
+      "notes": "Accepted. Climacus 1.12, Cassian's Daniel (Conf. 4.19, whose context cites Rev 3:17) and Shenouda (Diabolic Wars ch. 3) agree. Rev 3:15-16 and Mic 7:8 (Brenton) checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rev 3:15-16 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -119,6 +119,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

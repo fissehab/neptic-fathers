@@ -3,7 +3,7 @@
    a 220 px rail with list-and-detail from 1100 px. No inline styles (CSP). */
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; font-synthesis-weight: none; font-synthesis-style: none; }
 body {
   margin: 0;
   background: var(--bg);
@@ -51,10 +51,13 @@ i[lang="el-Latn"], .greek { font-style: italic; }
 @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .topbar { background: color-mix(in srgb, var(--bg) 86%, transparent); -webkit-backdrop-filter: saturate(1.2) blur(12px); backdrop-filter: saturate(1.2) blur(12px); }
 }
+/* Chrome text is capped in px so the largest text size enlarges the reading, not the bars. */
 .brand {
-  display: flex; align-items: center; gap: 10px; min-height: var(--tap);
-  font: 600 1rem/1.2 var(--font-body); color: var(--ink); text-decoration: none; letter-spacing: .005em;
+  display: flex; align-items: center; gap: 10px; min-height: var(--tap); min-width: 0;
+  font: 400 min(1.1875rem, 20px)/1.2 var(--font-saying); color: var(--ink); text-decoration: none; letter-spacing: .01em;
+  white-space: nowrap;
 }
+.brand span { overflow: hidden; text-overflow: ellipsis; }
 .brand-mark { width: 28px; height: 28px; flex: none; }
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
@@ -76,14 +79,15 @@ i[lang="el-Latn"], .greek { font-style: italic; }
 }
 .tab {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-  position: relative; min-height: 58px; color: var(--muted); text-decoration: none;
-  font: 500 .6875rem/1.1 var(--font-ui); letter-spacing: .02em;
+  position: relative; min-height: 58px; min-width: 0; padding: 0 2px; color: var(--muted); text-decoration: none;
+  font: 500 min(.75rem, 12px)/1.1 var(--font-ui); letter-spacing: .02em;
   transition: color .18s var(--ease), background-color .18s var(--ease);
 }
 .tab[aria-current="page"]::before {
   content: ""; position: absolute; top: 0; left: 36%; right: 36%; height: 2px; border-radius: 0 0 2px 2px; background: var(--accent);
 }
-.tab svg { width: 22px; height: 22px; }
+.tab svg { width: 22px; height: 22px; flex: none; }
+.tab span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tab[aria-current="page"] { color: var(--accent); font-weight: 700; }
 .tab:hover { color: var(--ink); }
 
@@ -98,6 +102,7 @@ main {
 
 @media (min-width: 720px) {
   .app { padding-left: 84px; }
+  .tabs { background: var(--bg); }
   .tabs {
     top: 0; right: auto; width: 84px; bottom: 0;
     grid-template-columns: none; grid-auto-rows: 72px; align-content: start;
@@ -112,7 +117,7 @@ main {
   .app { padding-left: 220px; }
   .tabs { width: 220px; grid-auto-rows: 52px; padding: 72px 12px 0; }
   .tab { flex-direction: row; justify-content: flex-start; gap: 14px; padding: 0 14px; min-height: 48px;
-    border-radius: 10px; font-size: .9375rem; }
+    border-radius: 10px; font-size: min(.9375rem, 16px); }
   .tab[aria-current="page"]::before { display: none; }
   .tab[aria-current="page"] { background: var(--accent-soft); }
   #dock { left: 220px; }
@@ -129,21 +134,28 @@ main {
 }
 .side ol { list-style: none; margin: 0; padding: 0; }
 .side a { display: flex; gap: 10px; padding: 6px 0; color: var(--muted); text-decoration: none; min-height: 32px; }
-.side a .n { width: 2.2em; flex: none; font-variant: small-caps; }
+.side a .n { width: 2.2em; flex: none; font: 400 1rem/1.35 var(--font-saying); color: var(--gilt); letter-spacing: .04em; }
 .side a[aria-current="true"] { color: var(--ink); font-weight: 700; }
 
 /* ------------------------------------------------------------ type helpers */
 
 .meta { font: 400 var(--fs-meta)/1.5 var(--font-ui); color: var(--muted); }
-.label {
-  font: 600 var(--fs-label)/1.4 var(--font-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+/* Labels: tracked small capitals of the book face (true smcp and c2sc from EB Garamond). */
+.label, .role, legend, .theme-label a, .nf-theme-label a, .nf-role,
+.context h2, .question h2, .meditation h2, .nf-context h2, .nf-meditation h2, .nf-question h2 {
+  font: 400 1.0625rem/1.4 var(--font-saying); font-variant-caps: all-small-caps; font-variant-numeric: lining-nums;
+  letter-spacing: .13em; text-transform: none; color: var(--muted);
 }
-.page-title { font-size: var(--fs-h1); line-height: 1.15; margin: 4px 0 16px; }
-.section-title { font: 600 1.1875rem/1.3 var(--font-body); margin: 36px 0 12px; }
+/* Display titles in EB Garamond: lighter and more bookish than a bold text face. */
+.page-title, .day-title, .nf-day-title {
+  font: 400 calc(var(--fs-h1) * 1.12)/1.12 var(--font-saying); letter-spacing: -.005em; color: var(--ink);
+}
+.page-title { margin: 4px 0 18px; }
+.section-title { font: 400 1.375rem/1.25 var(--font-saying); margin: 40px 0 10px; letter-spacing: .005em; }
 .lede { color: var(--ink-2); }
 .back { margin: -4px 0 8px -8px; }
 .prose { max-width: var(--measure); }
-.prose h2 { font-size: 1.1875rem; margin: 1.6em 0 .5em; }
+.prose h2 { font: 400 1.375rem/1.25 var(--font-saying); margin: 1.6em 0 .5em; }
 .note { color: var(--muted); font: 400 var(--fs-meta)/1.55 var(--font-ui); }
 .warning {
   border-left: 3px solid var(--gilt); background: var(--panel); padding: 12px 16px; border-radius: 0 10px 10px 0;
@@ -171,7 +183,7 @@ main {
 .linkish { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; min-height: var(--tap); }
 
 input[type="search"], input[type="text"], input[type="time"], select, textarea {
-  width: 100%; min-height: var(--tap); padding: 10px 12px; border-radius: 10px;
+  font-family: var(--font-ui); width: 100%; min-height: var(--tap); padding: 10px 12px; border-radius: 10px;
   border: 1px solid var(--control); background: var(--surface); color: var(--ink);
   transition: border-color .18s var(--ease), box-shadow .18s var(--ease);
 }
@@ -181,9 +193,13 @@ textarea { min-height: 10rem; padding: 14px 16px; line-height: 1.7; resize: vert
 select { width: auto; max-width: 100%; }
 .field { margin: 14px 0; }
 .field > label, .field > .field-label { display: block; font: 600 var(--fs-meta)/1.4 var(--font-ui); margin-bottom: 6px; }
-fieldset { border: 1px solid var(--rule); border-radius: 14px; padding: 12px 16px 16px; margin: 0 0 20px; background: var(--surface); }
-legend { font: 600 var(--fs-label)/1.4 var(--font-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); padding: 0 8px; }
-fieldset fieldset { background: transparent; }
+/* Settings read as sections of a book's front matter, not boxed form groups:
+   a hairline, a small-capital heading, then the choices. */
+fieldset { border: 0; border-top: 1px solid var(--rule); border-radius: 0; padding: 20px 0 14px; margin: 0; min-width: 0; background: none; }
+legend { float: left; width: 100%; padding: 0; margin: 0 0 12px; color: var(--ink-2); font-size: 1.125rem; }
+legend + * { clear: both; }
+fieldset fieldset { border-top: 0; padding: 10px 0 0; }
+fieldset fieldset legend { font: 600 var(--fs-meta)/1.4 var(--font-ui); font-variant-caps: normal; letter-spacing: 0; color: var(--ink-2); margin-bottom: 8px; }
 .choices { display: flex; flex-wrap: wrap; gap: 8px; }
 .choice { position: relative; }
 .choice input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
@@ -192,8 +208,18 @@ fieldset fieldset { background: transparent; }
   border: 1px solid var(--control); background: var(--surface); font: 500 var(--fs-meta)/1 var(--font-ui);
   transition: background-color .18s var(--ease), border-color .18s var(--ease), color .18s var(--ease);
 }
-.choice input:checked + span { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
+.choice input:checked + span { background: var(--accent-soft); border-color: var(--accent); color: var(--ink); box-shadow: inset 0 0 0 1px var(--accent); }
 .choice input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 2px; }
+/* In Settings the choices are one segmented row each (theme, text size, speed). */
+fieldset .choices { display: flex; flex-wrap: wrap; gap: 2px; padding: 3px; border-radius: 12px; width: fit-content; max-width: 100%;
+  background: color-mix(in srgb, var(--panel) 70%, var(--bg)); }
+fieldset .choice { flex: 1 1 auto; }
+fieldset .choice span { width: 100%; justify-content: center; border: 0; border-radius: 9px; background: transparent; padding: 0 12px;
+  font-variant-numeric: tabular-nums; color: var(--ink-2); }
+fieldset .choice input:checked + span { background: var(--surface); color: var(--ink); font-weight: 600;
+  box-shadow: 0 1px 2px rgba(42, 34, 28, .12), inset 0 0 0 1px var(--control); }
+@media (max-width: 400px) { fieldset .choice span { padding: 0 8px; } }
+fieldset .choice input:not(:checked):hover + span { background: color-mix(in srgb, var(--surface) 60%, transparent); }
 .switch { display: flex; align-items: center; gap: 12px; min-height: var(--tap); font: 500 var(--fs-meta)/1.3 var(--font-ui); cursor: pointer; }
 .switch input { width: 22px; height: 22px; accent-color: var(--accent-fill); flex: none; }
 
@@ -206,16 +232,27 @@ fieldset fieldset { background: transparent; }
 }
 .chip:hover { border-color: var(--ink-2); }
 .chip[aria-pressed="true"], .chip[aria-current="page"] { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
+/* Section switches (Explore's "Browse by", the Notebook sections): a quiet segmented control. */
+.subnav { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 3px; margin: 4px 0 20px; list-style: none;
+  background: color-mix(in srgb, var(--panel) 70%, var(--bg)); border-radius: 12px; max-width: 100%; }
+.subnav .chip { border: 0; background: transparent; color: var(--ink-2); border-radius: 9px; min-height: 40px; padding: 0 14px; }
+.subnav .chip:hover { background: color-mix(in srgb, var(--surface) 60%, transparent); }
+.subnav .chip[aria-current="page"] { background: var(--surface); color: var(--ink); font-weight: 600;
+  box-shadow: 0 1px 2px rgba(42, 34, 28, .12), inset 0 0 0 1px var(--rule); }
+/* Filters (Notebook: All, Days, Sayings): text tabs with an underline. */
+.chips[role="group"] { gap: 4px 18px; margin: 4px 0 8px; border-bottom: 1px solid var(--rule); }
+.chips[role="group"] .chip { border: 0; border-radius: 0; background: none; padding: 0 2px; color: var(--muted); box-shadow: inset 0 -2px 0 transparent; }
+.chips[role="group"] .chip[aria-pressed="true"] { background: none; color: var(--accent); box-shadow: inset 0 -2px 0 var(--accent); font-weight: 600; }
 .searchbar { display: flex; gap: 8px; margin: 12px 0; }
 .searchbar input { flex: 1; }
 
 /* ------------------------------------------------------------ day view */
 
 .dateline { font: 500 var(--fs-meta)/1.5 var(--font-ui); color: var(--muted); margin: 0 0 18px; letter-spacing: .01em; }
-.theme-label { margin: 0 0 6px; }
-.theme-label a { font: 600 var(--fs-label)/1.4 var(--font-ui); letter-spacing: .16em; text-transform: uppercase; color: var(--gilt); text-decoration: none; }
+.theme-label { margin: 0 0 4px; }
+.theme-label a, .nf-theme-label a { color: var(--gilt); text-decoration: none; letter-spacing: .16em; }
 .theme-label a:hover { text-decoration: underline; }
-.day-title { font-size: var(--fs-h1); line-height: 1.15; margin: 0 0 12px; }
+.day-title { margin: 0 0 12px; }
 .voices { font: 400 var(--fs-meta)/1.55 var(--font-ui); color: var(--muted); margin: 0 0 18px; }
 .voices a { color: var(--ink-2); text-decoration-color: var(--rule); }
 .voices a:hover { text-decoration-color: currentColor; }
@@ -225,63 +262,86 @@ fieldset fieldset { background: transparent; }
 .day-actions .btn-label { display: inline; }
 .preparing { margin: 8px 0 0; }
 
-/* The three sayings: space and the gilt ornament between them, never boxes;
-   only the Fathers' words themselves rest on the bright leaf. */
-.sayings { margin-top: 36px; }
+/* The three sayings. The Fathers' words lead: EB Garamond at 1.5 times the
+   body (about 1.3 times its optical size), set against a fine oxblood rule
+   (gilt at night), like a page, never a callout card. Space and the ❧
+   ornament separate them. */
+.sayings { margin-top: 32px; }
 .saying-block { scroll-margin-top: 76px; }
-.saying-head { margin: 0 0 14px; font-weight: 400; }
+.saying-head { margin: 0 0 12px; font-weight: 400; }
 .saying-head > span { display: block; }
-.role { font: 600 var(--fs-label)/1.5 var(--font-ui); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
-.prefix { font: italic 400 var(--fs-meta)/1.4 var(--font-body); color: var(--muted); margin-bottom: 2px; }
-.saint-name { font: 600 var(--fs-saint)/1.35 var(--font-body); font-variant: small-caps; letter-spacing: .045em; color: var(--accent); }
+.role { margin-bottom: 6px; }
+.prefix { font: italic 400 1.0625rem/1.35 var(--font-saying); color: var(--muted); margin-bottom: 1px; }
+.saint-name, .nf-saint {
+  font: 400 var(--fs-saint)/1.3 var(--font-saying); font-variant-caps: small-caps; font-variant-numeric: oldstyle-nums;
+  letter-spacing: .05em; color: var(--accent);
+}
 .saint-name a { color: inherit; text-decoration: none; }
 .saint-name a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
-.desc { font: 400 var(--fs-meta)/1.45 var(--font-ui); color: var(--muted); margin-top: 2px; }
+.desc { font: 400 var(--fs-meta)/1.45 var(--font-ui); color: var(--muted); margin-top: 1px; }
 .desc-short { display: none !important; }
 .saying { margin: 0; }
-.saying-text {
-  margin: 0; padding: 18px 20px 20px 18px;
-  background: var(--leaf); border-left: 3px solid var(--accent); border-radius: 3px 14px 14px 3px;
-  box-shadow: inset 0 0 0 1px var(--leaf-edge), var(--leaf-shadow);
-  font: 400 var(--fs-saying)/var(--lh-saying) var(--font-saying); color: var(--ink);
+/* The subtle leaf: a barely perceptible tint (1.04-1.06 x the page), soft
+   corners, no border or shadow; a gentle holder, never a card. The fine
+   saying rule runs down its inline-start edge. */
+:root { --leaf-x: 1; --leaf-y: 1.05; }   /* in body ems: roomier from 720 px, tighter when space is short */
+@media (min-width: 720px) { :root { --leaf-x: 1.3; --leaf-y: 1.15; } }
+.saying, .nf-saying { --leaf-indent: calc(1.5px + var(--leaf-x) * var(--fs-body)); }
+.saying-text, .nf-saying-text {
+  margin: 0; padding: calc(var(--leaf-y) * var(--fs-body)) calc(var(--leaf-x) * var(--fs-body)) calc(var(--leaf-y) * 1.05 * var(--fs-body));
+  background: var(--leaf); border: 0; border-inline-start: 1.5px solid var(--saying-rule); border-radius: 2px 12px 12px 2px; box-shadow: none;
+  font: 400 calc(var(--saying-scale) * 1em)/var(--lh-saying) var(--font-saying); color: var(--ink);
   hanging-punctuation: first allow-end last; text-wrap: pretty; font-variant-numeric: oldstyle-nums;
 }
-.saying-text p { margin: 0 0 .55em; }
-.saying-text p:last-child { margin: 0; }
-.saying figcaption { margin: 12px 0 0 21px; font: 400 var(--fs-meta)/1.5 var(--font-ui); color: var(--muted); }
-.saying figcaption cite { font-style: normal; display: block; color: var(--ink-2); }
-.saying figcaption span { display: block; font-size: .8125rem; }
-.saying-in { margin: 6px 0 0 21px; font: 400 var(--fs-meta)/1.5 var(--font-ui); }
+.saying-text p, .nf-saying-text p { margin: 0 0 .5em; }
+/* The day's theme words inside the Fathers' words: EB Garamond SemiBold Italic
+   (a real face) in a deep liturgical blue; emphasis, never a link. */
+.nf-theme-word { font-family: var(--font-saying); font-style: italic; font-weight: 600; color: var(--theme-word); text-decoration: none; letter-spacing: .005em; }
+.nf-theme-word.is-speaking, .is-speaking .nf-theme-word { color: var(--theme-word); }
+.saying-text p:last-child, .nf-saying-text p:last-child { margin: 0; }
+/* The apparatus: an italic work title, the reference and the translator, in the book face. */
+.saying figcaption, .nf-saying figcaption { margin: 12px 0 0 var(--leaf-indent); font: 400 1rem/1.45 var(--font-saying); color: var(--muted); text-wrap: balance; }
+.saying figcaption cite, .nf-citation { font-style: normal; display: block; color: var(--ink-2); font-size: 1.0625rem; font-variant-numeric: oldstyle-nums; }
+.saying figcaption .work-title, .nf-saying figcaption .work-title, .nf-citation i, .meditation cite .work-title { font-style: italic; }
+.saying figcaption span, .nf-credit { display: block; font: 400 .8125rem/1.5 var(--font-ui); margin-top: 2px; }
+.saying-in { margin: 6px 0 0 var(--leaf-indent); font: 400 var(--fs-meta)/1.5 var(--font-ui); }
 .saying-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 2px; margin: 2px -6px 0 0; }
 .saying-actions .listen-saying, .saying-actions .icon-btn { color: var(--muted); }
 .saying-more { display: none; }
-.ornament { display: flex; justify-content: center; align-items: center; gap: 14px; color: var(--gilt); margin: 2.5rem 0 2.25rem; }
-.ornament svg { width: 14px; height: 14px; }
-.ornament .dot { width: 3px; height: 3px; border-radius: 50%; background: currentColor; opacity: .8; }
-.fleuron { text-align: center; color: var(--gilt); font: 400 1.75rem/1 var(--font-saying); margin: 3rem 0 2rem; }
-.fleuron::before, .fleuron::after { content: ""; display: inline-block; vertical-align: middle; width: 28%; height: 1px; background: var(--rule); margin: 0 16px; }
 
-/* Our words: context, the meditation panel, the question. */
-.context h2, .question h2, .meditation h2, .journal-title {
-  font: 600 var(--fs-label)/1.4 var(--font-ui); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px;
+/* One ornament throughout: the hedera ❧ (EB Garamond), between gilt hairlines.
+   The pseudo-elements draw it whatever the markup inside holds. */
+.ornament, .fleuron, .nf-ornament {
+  display: block; position: relative; height: 1.5rem; margin: 2.75rem 0 2.5rem; padding: 0; text-align: center;
+  color: var(--gilt); font: 400 1.375rem/1.5rem var(--font-saying);
+  background: linear-gradient(var(--gilt-rule), var(--gilt-rule)) no-repeat calc(50% - 38px) 50% / 44px 1px,
+              linear-gradient(var(--gilt-rule), var(--gilt-rule)) no-repeat calc(50% + 38px) 50% / 44px 1px;
 }
-.context { margin: 0 0 28px; color: var(--ink); }
+.ornament > *, .fleuron, .nf-ornament { font-size: 0; }
+.ornament > * { display: none; }
+.ornament::before, .fleuron::before, .nf-ornament::before { content: "❧" / ""; font-size: 1.375rem; display: inline-block; }
+.fleuron::after { content: none; }
+.fleuron { margin: 3rem 0 2.25rem; }
+
+/* Our words: context, the meditation and the question. Quieter than the
+   sayings (.92 em Literata in ink-2), unboxed, each under a gilt hairline with
+   a small-capital label: clearly ours, clearly apart from the Fathers'. */
+.context, .meditation, .question { font-size: calc(var(--our-scale) * 1em); }
+.context h2, .question h2, .meditation h2 { margin: 0 0 8px; font-size: 1.125rem; }
+.context { margin: 0 0 32px; color: var(--ink-2); }
 .meditation {
-  background: var(--panel); border-radius: 18px; padding: 22px 20px 10px; margin: 0 0 28px;
-  box-shadow: inset 0 0 0 1px var(--leaf-edge);
+  margin: 0 0 32px; padding: 22px 0 4px; color: var(--ink-2);
+  background: none; border-top: 1px solid var(--gilt-rule); border-radius: 0; box-shadow: none;
 }
-.meditation h2 { color: var(--gilt); margin-bottom: 2px; }
-.meditation h2::before { content: "❧"; display: inline-block; margin-right: .5em; font: 400 1rem/1 var(--font-saying); letter-spacing: 0; vertical-align: -1px; }
-.meditation h2::before { content: "❧" / ""; }
-.our-words { font: italic 400 var(--fs-meta)/1.45 var(--font-body); color: var(--muted); margin: 0 0 14px; }
+.meditation h2 { color: var(--gilt); margin-bottom: 0; }
+.meditation h2::before { content: "❧" / ""; display: inline-block; margin-right: .45em; font: 400 1.25rem/1 var(--font-saying); letter-spacing: 0; font-variant-caps: normal; vertical-align: -1px; }
+.our-words { font: italic 400 1rem/1.45 var(--font-body); color: var(--muted); margin: 0 0 14px; }
 .meditation p { line-height: 1.72; }
 .meditation .scripture-quote { font-style: italic; }
-.meditation .fathers-quote { font-family: var(--font-saying); font-size: 1.1em; }
-.meditation cite { font-style: normal; color: var(--ink-2); font-size: .94em; }
-.question {
-  border: 1px solid var(--rule); background: var(--surface); border-radius: 18px; padding: 20px 20px 8px; margin: 0 0 28px;
-}
-.question p { font: italic 400 var(--fs-question)/1.55 var(--font-body); color: var(--ink); }
+.meditation .fathers-quote { font-family: var(--font-saying); font-size: 1.12em; color: var(--ink); }
+.meditation cite { font-style: normal; color: var(--muted); font-size: .94em; }
+.question { margin: 0 0 32px; padding: 22px 0 0; border-top: 1px solid var(--gilt-rule); }
+.question p { font: italic 400 calc(var(--fs-question) * 1.04)/1.55 var(--font-body); color: var(--ink); }
 .journal { margin: 0 0 28px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 .journal > summary { list-style: none; display: flex; align-items: center; gap: 12px; min-height: 56px; cursor: pointer; }
 .journal > summary::-webkit-details-marker { display: none; }
@@ -312,7 +372,11 @@ fieldset fieldset { background: transparent; }
   transition: background-color .18s var(--ease);
 }
 .listen-play { border-radius: 22px 0 0 22px; }
-.listen-play::before { content: "▷ "; }
+.listen-play { display: inline-flex; align-items: center; gap: 6px; }
+.listen-play, .listen-more { flex: none; }
+/* Controls keep a sane size at the largest text sizes: the reading grows, the buttons less so. */
+.btn, .listen-play, .listen-more, .chip, .choice span, .icon-btn { font-size: min(var(--fs-meta), 16px); }
+.listen-glyph { font-family: var(--font-ui); line-height: 1; }
 .listen-play:only-child, .listen-play:not(:has(+ .listen-more:not([hidden]))) { border-radius: 22px; }
 .listen-more { border-radius: 0 22px 22px 0; border-left: 0; padding: 0 12px; }
 .listen-menu {
@@ -349,8 +413,7 @@ fieldset fieldset { background: transparent; }
   .desc-short { display: block !important; }
   .saying-actions > :not(.saying-more) { display: none !important; }
   .saying-more { display: inline-flex; }
-  .saying-text { padding: 14px 14px 16px 13px; }
-  .saying figcaption, .saying-in { margin-left: 16px; }
+  :root { --leaf-x: .8; --leaf-y: .9; }
   main { padding-left: 12px; padding-right: 12px; }
 }
 :root[data-text-size="150"] .saying-actions > :not(.saying-more) { display: none !important; }
@@ -360,9 +423,9 @@ fieldset fieldset { background: transparent; }
 
 .rows { list-style: none; margin: 0; padding: 0; }
 .rows > li { border-bottom: 1px solid var(--rule); }
-.row { display: flex; flex-direction: column; gap: 3px; padding: 14px 2px; min-height: var(--tap); color: var(--ink); text-decoration: none; }
+.row { display: flex; flex-direction: column; gap: 2px; padding: 14px 4px; min-height: var(--tap); color: var(--ink); text-decoration: none; }
 a.row:hover .row-title { text-decoration: underline; }
-.row-title { font: 600 1.0625rem/1.35 var(--font-body); color: var(--ink); }
+.row-title { font: 400 1.25rem/1.3 var(--font-saying); color: var(--ink); }
 a.row { transition: background-color .18s var(--ease); border-radius: 8px; }
 a.row:hover { background: color-mix(in srgb, var(--accent-soft) 55%, transparent); }
 .row-meta { font: 400 var(--fs-meta)/1.45 var(--font-ui); color: var(--muted); }
@@ -371,12 +434,13 @@ a.row:hover { background: color-mix(in srgb, var(--accent-soft) 55%, transparent
 .stack > * + * { margin-top: 2.75rem; }
 .list-saying { padding: 4px 0; }
 .count { color: var(--muted); font: 400 var(--fs-meta) var(--font-ui); }
-.empty { color: var(--muted); padding: 36px 16px 28px; text-align: center; font: italic 400 1rem/1.6 var(--font-body); max-width: 26rem; margin: 0 auto; }
+.empty { color: var(--muted); padding: 36px 16px 28px; text-align: center; font: italic 400 1.1875rem/1.55 var(--font-saying); max-width: 26rem; margin: 0 auto; }
 .empty::before { content: "❧"; display: block; margin: 0 0 12px; color: var(--gilt); font: normal 400 1.9rem/1 var(--font-saying); }
 .empty::before { content: "❧" / ""; }
-.subnav { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; padding: 0; list-style: none; }
-.theme-group { margin: 0 0 6px; padding: 14px 0 10px; border-bottom: 1px solid var(--rule); }
-.theme-group > a { font: 600 1.125rem/1.3 var(--font-body); color: var(--ink); text-decoration-color: var(--control); }
+.theme-group { margin: 0; padding: 16px 0 10px; border-bottom: 1px solid var(--rule); }
+.theme-group > a { font: 400 1.375rem/1.3 var(--font-saying); color: var(--ink); text-decoration: none; }
+.theme-group > a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.theme-group > .count { font-variant-numeric: tabular-nums; }
 .theme-group > a:hover { color: var(--accent); }
 .theme-group ul { margin: 6px 0 0; padding: 0; list-style: none; }
 .theme-group li { margin: 0; }
@@ -384,11 +448,19 @@ a.row:hover { background: color-mix(in srgb, var(--accent-soft) 55%, transparent
 .theme-group li a::before { content: ""; width: 14px; height: 1px; background: var(--gilt); flex: none; }
 .theme-group li a:hover { color: var(--accent); text-decoration: underline; }
 .pairs li { padding: 8px 0; }
-.glossary dt { font: 600 1.125rem/1.3 var(--font-body); margin-top: 22px; }
+.glossary dt { font: 400 1.375rem/1.3 var(--font-saying); margin-top: 24px; color: var(--ink); }
+.glossary dt i { font-weight: 400; }
 .glossary dd { margin: 4px 0 0; }
 .pron { color: var(--muted); font: 400 var(--fs-meta) var(--font-ui); margin-left: 6px; }
 .disclaimer { margin: 28px 0 0; padding: 14px 0 0; border-top: 1px dashed var(--control); color: var(--ink-2); font: 400 var(--fs-meta)/1.55 var(--font-ui); }
 .matched { margin: 8px 0 16px; }
+/* Work and translation details: a two-column list, no browser indentation. */
+dl.meta { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 16px; margin: 12px 0 18px; }
+dl.meta dt { color: var(--muted); }
+dl.meta dd { margin: 0; color: var(--ink-2); }
+main ul:not([class]), main ol:not([class]) { padding-left: 1.25em; }
+main ul:not([class]) > li { margin: 0 0 .35em; }
+main ul:not([class]) > li::marker { color: var(--gilt); }
 
 @media (min-width: 1100px) {
   .split { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 32px; }
@@ -428,8 +500,13 @@ dialog::backdrop { background: rgba(27, 20, 14, .42); -webkit-backdrop-filter: b
 .nf-share-note { font: 400 var(--fs-meta)/1.45 var(--font-ui); color: var(--muted); margin: 6px 2px; }
 .nf-share-close, .sheet-close { margin-top: 10px; width: 100%; min-height: 48px; border-radius: 12px; border: 0; background: transparent; color: var(--accent); font: 600 .9375rem var(--font-ui); cursor: pointer; }
 
+/* Toasts sit above the tab bar, and above the Listen dock when it shows
+   (body.has-dock). "Ready to read offline" goes to the top (data-place="top"),
+   under the bar, never over the first saying. Centred with the individual
+   translate property so the motion keyframes never cancel it. */
 .toast {
-  position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(76px + env(safe-area-inset-bottom)); z-index: 60;
+  --toast-bottom: calc(72px + env(safe-area-inset-bottom));
+  position: fixed; left: 0; right: 0; margin-inline: auto; width: max-content; bottom: var(--toast-bottom); z-index: 60;
   display: flex; align-items: center; gap: 12px; max-width: calc(100% - 32px);
   background: var(--ink); color: var(--bg); padding: 12px 18px; border-radius: 22px; box-shadow: var(--shadow);
   font: 500 var(--fs-meta)/1.3 var(--font-ui); opacity: 0; pointer-events: none; transition: opacity .25s var(--ease), transform .25s var(--ease);
@@ -437,71 +514,74 @@ dialog::backdrop { background: rgba(27, 20, 14, .42); -webkit-backdrop-filter: b
 .toast.show { opacity: 1; pointer-events: auto; }
 .toast:empty { display: none; }
 .toast button { background: none; border: 0; color: inherit; text-decoration: underline; font-weight: 700; min-height: 36px; cursor: pointer; }
-@media (min-width: 720px) { .toast { bottom: 24px; left: calc(50% + 42px); } }
+body.has-dock .toast { --toast-bottom: calc(57px + 64px + env(safe-area-inset-bottom)); }
+.toast[data-place="top"] { top: calc(60px + env(safe-area-inset-top)); bottom: auto; }
+:root[data-theme="dark"] .toast { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--rule), var(--shadow); }
+@media (min-width: 720px) {
+  .toast { --toast-bottom: 24px; left: 84px; }
+  body.has-dock .toast { --toast-bottom: 84px; }
+}
+@media (min-width: 1100px) { .toast { left: 220px; } }
 
 .offline-screen { text-align: center; padding: 48px 8px; }
 .offline-screen h1 { font-size: 1.5rem; margin-bottom: 12px; }
 .offline-screen::before { content: "❧"; display: block; color: var(--gilt); font: 400 2.25rem/1 var(--font-saying); margin-bottom: 16px; }
 .offline-screen::before { content: "❧" / ""; }
 
-/* ------------------------------------------------------------ calm reading */
-
-.calm {
-  position: fixed; inset: 0; z-index: 80; overflow-y: auto; background: var(--bg); color: var(--ink);
-  font-size: 125%; line-height: 1.8;
-}
-.calm-inner { max-width: 34rem; margin: 0 auto; padding: 4rem 20px 8rem; animation: nf-fade .5s var(--ease) both; }
-.calm .saying-block { margin-top: 6rem; }
-.calm .saying-block:first-of-type { margin-top: 3rem; }
-.calm .saying-text { line-height: 1.7; background: transparent; box-shadow: none; padding: 4px 0 4px 20px; border-radius: 0; }
-.calm .saying figcaption { margin-left: 23px; }
-.calm .saying-actions, .calm .journal, .calm .day-actions, .calm .theme-card-link, .calm .day-links, .calm .voices { display: none !important; }
-.calm-bar {
-  position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 81;
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; padding: 6px; max-width: calc(100% - 24px);
-  background: var(--surface); border: 1px solid var(--rule); border-radius: 28px; box-shadow: var(--shadow);
-  font-size: 1rem; line-height: 1; animation: nf-rise .3s var(--ease) both;
-}
-.calm-bar .icon-btn { font-size: .875rem; color: var(--ink-2); }
-.calm-bar .sep { width: 1px; background: var(--rule); margin: 6px 2px; }
-.calm h1, .calm h2 { scroll-margin-top: 2rem; }
-
 /* ------------------------------------------------------------ pre-rendered share pages (tools/og_images.py) */
 
 .nf-main { max-width: calc(var(--measure) + 32px); }
-.nf-dateline { font: 400 var(--fs-meta)/1.5 var(--font-ui); color: var(--muted); }
-.nf-theme-label a { font: 600 var(--fs-label)/1.4 var(--font-ui); letter-spacing: .16em; text-transform: uppercase; color: var(--gilt); text-decoration: none; }
-.nf-day-title { font-size: var(--fs-h1); line-height: 1.15; margin: 0 0 12px; }
-.nf-voices { font: 400 var(--fs-meta)/1.5 var(--font-ui); color: var(--muted); }
-.nf-role { font: 600 var(--fs-label)/1.5 var(--font-ui); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin: 36px 0 10px; }
-.nf-saying { margin: 0 0 8px; }
-.nf-saying-text { margin: 0; padding: 18px 20px 20px 18px; background: var(--leaf); border-left: 3px solid var(--accent); border-radius: 3px 14px 14px 3px;
-  box-shadow: inset 0 0 0 1px var(--leaf-edge), var(--leaf-shadow); font: 400 var(--fs-saying)/var(--lh-saying) var(--font-saying); hanging-punctuation: first allow-end last; }
-.nf-saying figcaption { margin: 12px 0 0 21px; font: 400 var(--fs-meta)/1.5 var(--font-ui); color: var(--muted); display: flex; flex-direction: column; }
-.nf-attr-prefix { font-style: italic; }
-.nf-saint { font: 600 var(--fs-saint)/1.35 var(--font-body); font-variant: small-caps; letter-spacing: .045em; color: var(--accent); }
-.nf-citation { font-style: normal; }
-.nf-ornament { text-align: center; color: var(--gilt); margin: 2rem 0; }
-.nf-context h2, .nf-meditation h2, .nf-question h2 { font: 600 var(--fs-label)/1.4 var(--font-ui); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin: 24px 0 8px; }
-.nf-meditation { background: var(--panel); border-radius: 18px; padding: 6px 20px 10px; margin: 28px 0; box-shadow: inset 0 0 0 1px var(--leaf-edge); }
+.nf-dateline { font: 500 var(--fs-meta)/1.5 var(--font-ui); color: var(--muted); margin: 0 0 18px; }
+.nf-theme-label { margin: 0 0 4px; }
+.nf-day-title { margin: 0 0 12px; }
+.nf-voices { font: 400 var(--fs-meta)/1.55 var(--font-ui); color: var(--muted); }
+.nf-role { margin: 0 0 6px; }
+.nf-sayings { margin-top: 32px; }
+/* The same block order as the app: role, prefix, saint and descriptor above
+   the words; citation and credit below. Until the build writes the head
+   before the quotation, the figure is reordered visually. */
+.nf-saying { margin: 0 0 8px; display: flex; flex-direction: column; }
+.nf-saying figcaption { display: contents; }
+.nf-saying > .nf-role { order: 0; }
+.nf-head { order: 1; margin: 0 0 12px; }
+.nf-head > span { display: block; }
+.nf-head .nf-saint, .nf-head .nf-descriptor { margin-bottom: 0; }
+.nf-attr-prefix { order: 1; display: block; font: italic 400 1.0625rem/1.35 var(--font-saying); color: var(--muted); }
+.nf-saint { order: 2; display: block; }
+.nf-descriptor { order: 3; display: block; font: 400 var(--fs-meta)/1.45 var(--font-ui); color: var(--muted); margin: 1px 0 12px; }
+.nf-saying-text { order: 4; }
+.nf-saint { margin-bottom: 12px; }
+.nf-saint:has(+ .nf-descriptor) { margin-bottom: 0; }
+.nf-citation { order: 5; margin: 12px 0 0 var(--leaf-indent); font-family: var(--font-saying); }
+.nf-credit { order: 6; margin-left: var(--leaf-indent); color: var(--muted); }
+.nf-saying-link { order: 7; margin: 6px 0 0 var(--leaf-indent); font: 400 var(--fs-meta)/1.5 var(--font-ui); align-self: flex-start; }
+.nf-saying-view { padding-top: 12px; }
+.nf-saying-view .nf-saying-text { font-size: calc(var(--saying-scale) * 1.08em); }
+.nf-saying-view .nf-voices, .nf-day-link, .nf-more { margin: 24px 0 0; font: 400 var(--fs-meta)/1.55 var(--font-ui); }
+.nf-context, .nf-meditation, .nf-question { font-size: calc(var(--our-scale) * 1em); color: var(--ink-2); }
+.nf-context h2, .nf-meditation h2, .nf-question h2 { font-size: 1.125rem; margin: 0 0 8px; }
+.nf-context { margin: 40px 0 32px; }
+.nf-meditation { margin: 0 0 32px; padding: 22px 0 4px; border-top: 1px solid var(--gilt-rule); }
 .nf-meditation h2 { color: var(--gilt); }
-.nf-our-words { font: italic 400 var(--fs-meta)/1.4 var(--font-body); color: var(--muted); }
+.nf-meditation h2::before { content: "❧" / ""; display: inline-block; margin-right: .45em; font: 400 1.25rem/1 var(--font-saying); font-variant-caps: normal; letter-spacing: 0; }
+.nf-our-words { font: italic 400 1rem/1.45 var(--font-body); color: var(--muted); }
 .nf-scripture { font-style: italic; }
-.nf-father-quote { font-family: var(--font-saying); }
-.nf-question { border: 1px solid var(--rule); background: var(--surface); border-radius: 18px; padding: 6px 20px 8px; }
-.nf-question p { font-style: italic; font-size: var(--fs-question); }
-.nf-tombstone h1 { font-size: 1.5rem; }
+.nf-father-quote { font-family: var(--font-saying); font-size: 1.12em; color: var(--ink); }
+.nf-question { padding: 22px 0 0; border-top: 1px solid var(--gilt-rule); }
+.nf-question p { font: italic 400 calc(var(--fs-question) * 1.04)/1.55 var(--font-body); color: var(--ink); }
+.nf-tombstone h1 { font: 400 1.75rem/1.2 var(--font-saying); }
 
 /* ------------------------------------------------------------ motion (restrained; off with reduced motion) */
 
-@keyframes nf-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes nf-rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @keyframes nf-pop { from { opacity: 0; transform: scale(.98); } to { opacity: 1; transform: none; } }
 @keyframes nf-sheet { from { transform: translateY(24px); opacity: .4; } to { transform: none; opacity: 1; } }
 @keyframes nf-settle { from { transform: translateY(8px); } to { transform: none; } }
 main > article, main > section, main > div { animation: nf-settle .32s var(--ease) both; }
-.toast { transform: translateX(-50%) translateY(6px); }
-.toast.show { transform: translateX(-50%); }
+.toast { transform: translateY(6px); }
+.toast.show { transform: none; }
+.toast[data-place="top"] { transform: translateY(-6px); }
+.toast[data-place="top"].show { transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
@@ -511,18 +591,15 @@ main > article, main > section, main > div { animation: nf-settle .32s var(--eas
   .app { padding: 0; }
 }
 
-html.calm-open, html.calm-open body { overflow: hidden; }
 .saying-view .saying-head { margin-top: 4px; }
-.saying-view .saying-text { font-size: calc(var(--fs-saying) * 1.12); padding: 22px 22px 24px 20px; }
-.saying-view .saying figcaption { margin-left: 23px; }
+.saying-view .saying-text { font-size: calc(var(--saying-scale) * 1.08em); }
 .voices-block { margin: 28px 0 12px; }
 .margin-index { padding-left: 4px; }
 /* The saying view's Listen is a full button, not the bare per-saying icon. */
 .listen-saying.btn { border: 1px solid var(--control); border-radius: 22px; padding: 0 16px; font: 500 var(--fs-meta)/1.2 var(--font-ui); color: var(--ink); }
 .listen-saying.btn[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
 a.btn, .btn { padding-top: 6px; padding-bottom: 6px; text-align: center; }
-.saying-view > .ornament { margin: 1.25rem 0 1.75rem; }
-/* At the largest text size, keep a readable measure: no extra enlargement, slimmer leaf padding. */
-:root[data-text-size="150"] .saying-view .saying-text { font-size: var(--fs-saying); }
-:root[data-text-size="150"] .saying-text { padding: 14px 14px 16px 14px; }
-:root[data-text-size="150"] .saying figcaption, :root[data-text-size="150"] .saying-in { margin-left: 17px; }
+.saying-view > .ornament { margin: .5rem 0 1.75rem; }
+/* At the largest text size, keep a readable measure: no extra enlargement, a slimmer indent. */
+:root[data-text-size="150"] .saying-view .saying-text { font-size: calc(var(--saying-scale) * 1em); }
+:root[data-text-size="150"] { --leaf-x: .7; --leaf-y: .8; }

@@ -31,7 +31,7 @@
     },
     "paragraphs": [
       "The Macarian Paraphrase sets the measure for all prayer. Unless humility and love, simplicity and goodness regulate it, prayer becomes a pretence of prayer and profits us nothing; and the same is true of fasting, vigil, psalmody and every labour undertaken for virtue. St Silouan, writing from bitter experience, names the obstacle. The Lord often seems not to hear us, because we are proud, or because what we ask would not be for our good. Pride is hard to see in oneself, and the Lord lets the proud feel their helplessness until they humble themselves. Then the enemy is defeated, and the soul finds deep quiet in God. St Isaac shows the posture in which such prayer is offered. When you fall down before God, become in your own thought like an ant, like a creeping thing, like a small child who cannot yet speak clearly. Say nothing before Him with cleverness, but draw near with a child's mind, so that you may be counted worthy of the care a father gives his little children.",
-      "The Psalmist describes this smallness: [[s1]]. In the Gospel the publican stood afar off and said only [[s2]], and the Lord said that he went home justified. What the Paraphrase requires, Silouan's experience confirms, and Isaac's image makes simple enough to bring into prayer today."
+      "The Psalmist describes this smallness: [[s1]]. In the Gospel the publican stood far off and said only [[s2]], and the Lord said that he went home justified. What the Paraphrase requires, Silouan's experience confirms, and Isaac's image makes simple enough to bring into prayer today."
     ],
     "scripture": [
       {
@@ -43,8 +43,8 @@
       {
         "id": "s2",
         "ref": "Lk 18:13-14",
-        "tr": "kjv",
-        "quote": "God be merciful to me a sinner"
+        "tr": "rsv",
+        "quote": "God, be merciful to me a sinner"
       }
     ],
     "fathers": []
@@ -97,7 +97,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. The Paraphrase (Symeon Metaphrastis, 10th c., Philokalia vol. 3), Silouan ('Spiritual Warfare', written from his own experience of pride, as the context shows) and Isaac Hom. 72 (simplicity, not 'knowledge') agree. Ps 130:1 (131:1 KJV) and Lk 18:13-14 checked.",
+      "notes": "Accepted. The Paraphrase (Symeon Metaphrastis, 10th c., Philokalia vol. 3), Silouan ('Spiritual Warfare', written from his own experience of pride, as the context shows) and Isaac Hom. 72 (simplicity, not 'knowledge') agree. Ps 130:1 (131:1 KJV) and Lk 18:13-14 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 18:13 RSV (standing far off; God, be merciful). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -119,6 +119,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -13,7 +13,7 @@
 // parity test keeps the two in step.
 
 import * as card from "./card.js";
-import { personWithPrefix } from "../core/cardlayout.js";
+import * as cite from "../core/citation.js";
 
 export const APP_NAME = "The Neptic Fathers";
 export const DEFAULT_BASE_URL = "https://fissehab.github.io/neptic-fathers/";
@@ -21,8 +21,6 @@ export const DEFAULT_BASE_URL = "https://fissehab.github.io/neptic-fathers/";
 // a day shares its three sayings only, never the meditation or context.
 export const MAX_SHARED_SAYING_WORDS = 120;
 export const MAX_DAY_SAYINGS = 3;
-export const THEME_CARD_DISABLED_TEXT =
-  "These sayings are too long for one card. Share each saying’s card instead.";
 
 const ROMAN = ["I", "II", "III"];
 
@@ -83,76 +81,57 @@ export function displayPerson(s) {
   return get("saints", s.speaker) || get("saints", s.saint) || null;
 }
 
+function hostOf(s) {
+  return s.speaker ? get("saints", s.saint) : null;
+}
+
+/** The resolved credit (core/citation.js): prefix, name, citation, attribution line. */
+export function credit(s) {
+  return cite.credit(s, { person: displayPerson(s), host: hostOf(s), work: get("works", s.work), translation: translationRecord(s) });
+}
+
 export function displayName(s) {
-  const p = displayPerson(s);
-  if (p && p.name_line) return p.name_line;
-  return s.saint_name || String(s.speaker || s.saint || "");
+  return credit(s).name;
 }
 
 export function attributionPrefix(s) {
-  const p = displayPerson(s);
-  return (p && p.attribution_prefix) || null;
+  return credit(s).prefix;
 }
 
 export function shortDescriptor(s) {
-  const p = displayPerson(s);
-  return (p && (p.descriptor_short || p.era)) || null;
+  return credit(s).descriptorShort;
 }
 
 export function workTitle(s) {
-  const w = get("works", s.work);
-  return (w && (w.short_title || w.title || w.name)) || s.work_title || String(s.work || "");
+  return cite.workTitle(get("works", s.work), s.work_title || String(s.work || ""));
 }
 
-/** Page text for a citation, following DESIGN §2.2 and §3.1. */
+/** Page text for a citation, following DESIGN §2.2 and §3.1 (and the work's citation form). */
 export function pageText(s) {
-  const page = (s.excerpt && s.excerpt.page) || {};
-  const ref = s.ref || {};
-  const scheme = page.scheme || "printed";
-  const num = page.printed != null ? page.printed : page.pdf;
-  if (num == null) return "";
-  const end = page.printed_end != null && page.printed_end !== page.printed ? page.printed_end : null;
-  const range = end != null && scheme !== "pdf-edition" ? `pp. ${num}–${end}` : `p. ${num}`;
-  switch (scheme) {
-    case "pdf-edition": return `p. ${page.pdf != null ? page.pdf : num} of this edition`;
-    case "ccel": return `${range} (CCEL edition)`;
-    case "mason": return `${range} (Mason)`;
-    default: return ref.volume ? `vol. ${ref.volume}, ${range}` : range;
-  }
+  return cite.pageText(s);
 }
 
-/** "Work, Reference, page" — the display citation (no saint name). */
+/**
+ * "Work, Reference, page" — the display citation (no saint name). The work is
+ * left out when the attribution prefix already names it ("From Unseen Warfare, edited by").
+ */
 export function citation(s) {
-  if (s.citation) return s.citation;
-  const ref = s.ref || {};
-  const scheme = ((s.excerpt && s.excerpt.page) || {}).scheme;
-  const page = pageText(s);
-  const head = [workTitle(s), ref.label].filter(Boolean).join(", ");
-  if (!page) return head;
-  return scheme === "pdf-edition" && ref.label ? `${head} · ${page}` : `${head}, ${page}`;
+  return credit(s).citation;
 }
 
 function translationRecord(s) {
   return get("translations", s.translation);
 }
 
-/** Full credit line: "Translation: …". */
+/** Line 2 of a citation: "tr. Ward", or "ed. …"; publisher and year are on Credits only. */
 export function translationCredit(s) {
-  const t = translationRecord(s);
-  if (!t) return s.translation_credit ? `Translation: ${s.translation_credit}` : "";
-  if (t.credit) return t.credit.startsWith("Translation") ? t.credit : `Translation: ${t.credit}`;
-  const who = t.translator || t.publisher || "";
-  const pub = [t.publisher && t.translator ? t.publisher : null, t.year].filter(Boolean).join(", ");
-  return `Translation: ${who}${pub ? ` (${pub})` : ""}`;
+  const c = credit(s).translator;
+  return c || (s.translation_credit ? `tr. ${s.translation_credit}` : "");
 }
 
-/** Short credit for one-line use: "B. Ward (1975)". */
+/** The translator for one-line use: "Ward". */
 export function shortCredit(s) {
-  const t = translationRecord(s);
-  if (!t) return s.translation_credit || "";
-  if (t.short_credit) return t.short_credit;
-  const who = t.translator || t.publisher || "";
-  return t.year ? `${who} (${t.year})` : who;
+  return translationCredit(s).replace(/^(?:tr|ed)\. /, "");
 }
 
 export function sayingUrl(id) {
@@ -204,13 +183,8 @@ export function daySayings(day) {
 }
 
 function attributionLine(s, withPage) {
-  const who = personWithPrefix(attributionPrefix(s), displayName(s));
-  return `— ${who}, ${withPage ? citation(s) : citationNoPage(s)}`;
-}
-
-function citationNoPage(s) {
-  const ref = s.ref || {};
-  return [workTitle(s), ref.label].filter(Boolean).join(", ");
+  const c = credit(s);
+  return `— ${withPage ? c.line : c.lineNoPage}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -245,12 +219,23 @@ export function dayPayload(day) {
   const head = `${themeLabel(day.theme)}: ${day.title}`;
   const lines = [head];
   for (const s of recs) {
-    const credit = shortCredit(s);
-    const attr = `${attributionLine(s, true)}${credit ? ` (tr. ${credit})` : ""}`;
+    const tr = translationCredit(s);
+    const attr = `${attributionLine(s, true)}${tr ? ` (${tr})` : ""}`;
     lines.push(isShareable(s) ? `“${sayingText(s)}” ${attr}` : attr.replace(/^— /, ""));
   }
   lines.push(`${APP_NAME} · ${url}`);
   return { kind: "day", id: day.id, url, title: head, text: lines.join("\n") };
+}
+
+/** The share text without the link at its end (the link travels as `url`). */
+export function shareText(payload) {
+  const lines = String(payload.text).split("\n");
+  const last = lines.length - 1;
+  if (last > 0 && lines[last].endsWith(payload.url)) {
+    lines[last] = lines[last].slice(0, -payload.url.length).replace(/\s*·\s*$/, "").trim();
+    if (!lines[last]) lines.pop();
+  }
+  return lines.join("\n");
 }
 
 function resolveItem(item) {
@@ -445,20 +430,20 @@ export function open(item) {
     if (!formats.length) list.appendChild(el("p", { className: "nf-share-note" },
       "This saying is too long for an image card. Share the link or the text instead."));
   } else {
-    const avail = card.themeAvailability(payload.record);
-    if (avail.portrait) {
+    // The theme card is offered only when it fits; otherwise nothing is shown
+    // (no dead, disabled button: code_quality M1, ux M10).
+    let fits = false;
+    try { fits = Boolean(card.themeAvailability(payload.record).portrait); } catch { fits = false; }
+    if (fits) {
       formats.push("theme");
       button("image-theme", "Save theme card", { disabled: true, "aria-describedby": "nf-share-prep" });
-    } else {
-      button("image-theme", "Save theme card", { disabled: true, "aria-describedby": "nf-share-theme-off" });
-      list.appendChild(el("p", { id: "nf-share-theme-off", className: "nf-share-note" }, THEME_CARD_DISABLED_TEXT));
     }
   }
   if (formats.length) list.appendChild(el("p", { id: "nf-share-prep", className: "nf-share-note" }, "Preparing image…"));
 
   const fb = el("a", {
     className: "nf-share-action", href: facebookUrl(payload.url), target: "_blank", rel: "noopener noreferrer",
-  }, "Facebook");
+  }, "Facebook (opens a new tab)");
   list.appendChild(fb);
 
   function onClick(ev) {
@@ -467,18 +452,19 @@ export function open(item) {
     const action = b.getAttribute("data-action");
     if (action === "close") return close();
     if (action === "share") {
-      // Synchronous: no await between the tap and navigator.share().
-      navigator.share({ title: payload.title, text: payload.text, url: payload.url }).catch(ignoreAbort);
+      // Synchronous: no await between the tap and navigator.share(). The link
+      // goes in `url` only, so share targets do not show it twice.
+      navigator.share({ title: payload.title, text: shareText(payload), url: payload.url }).catch(ignoreAbort);
       return;
     }
     if (action === "copy-link") {
-      copyText(payload.url).then((ok) => announce(ok ? "Link copied" : "Could not copy the link"));
+      copyText(payload.url).then((ok) => confirmIn(b, ok ? "Link copied" : "Could not copy the link", ok));
       return;
     }
     if (action === "copy-text") {
-      copyText(payload.text).then((ok) => announce(ok
+      copyText(payload.text).then((ok) => confirmIn(b, ok
         ? (item.kind === "day" ? "Day copied with attribution" : "Saying copied with attribution")
-        : "Could not copy the text"));
+        : "Could not copy the text", ok));
       return;
     }
     if (action.startsWith("image-")) {
@@ -493,7 +479,23 @@ export function open(item) {
     }
   }
 
+  // "Copied" shows inside the sheet (ux H2): the page's toast sits behind the
+  // modal and is inert while it is open. The button says "Copied ✓" briefly
+  // and the sheet's own live region announces it.
+  const labels = new WeakMap();
+  function confirmIn(b, message, ok) {
+    status.textContent = "";
+    setTimeout(() => { status.textContent = message; }, 30);
+    if (!ok || !b) return;
+    if (!labels.has(b)) labels.set(b, b.textContent);
+    b.textContent = "Copied ✓";
+    b.classList.add("is-done");
+    setTimeout(() => { if (b.isConnected) { b.textContent = labels.get(b); b.classList.remove("is-done"); } }, 2000);
+  }
+
   dialog.addEventListener("click", onClick);
+  // A tap on the backdrop closes the sheet, as the other sheets do.
+  dialog.addEventListener("click", (ev) => { if (ev.target === dialog) close(); });
   dialog.addEventListener("close", () => cleanup());
   document.body.appendChild(dialog);
   if (typeof dialog.showModal === "function") dialog.showModal();

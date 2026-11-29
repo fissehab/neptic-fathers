@@ -33,14 +33,14 @@
     },
     "paragraphs": [
       "Abba Nesteros calls humility the mistress of all virtues, the surest foundation of the heavenly building and the Saviour's own special gift. One who follows the gentle Lord not in the grandeur of His miracles but in His patience and humility could even work wonders without danger of being puffed up. Fr Matthew the Poor describes how grace protects this humility in those who pray. The further we progress, the more we feel our poverty, until at a high point we seem to have made no progress at all; grace hides our growth from our eyes so that we do not fall into pride or vanity. St Nikitas then warns against a false copy. Humility is not a scraggy neck, unkempt hair and ragged clothing, to which many people ascribe the whole of this virtue; it comes from a contrite heart and a spirit of self-abasement.",
-      "The Lord gives Himself as the model to whom Abba Nesteros points: [[s1]]. He does not bid us learn from Him how to work wonders, but how to be meek and lowly. The Psalmist names the inward humility of which St Nikitas speaks: [[s2]]. In the Nativity Fast the Church prepares to behold that humility in the Son of God laid in a manger [[s3]], without any outward show of greatness. The question for today is about where our humility lives."
+      "The Lord gives Himself as the model to whom Abba Nesteros points: [[s1]]. He does not bid us learn from Him how to work wonders, but how to be gentle and lowly. The Psalmist names the inward humility of which St Nikitas speaks: [[s2]]. Each year, in the fast before the Nativity, the Church prepares to behold that humility in the Son of God laid in a manger [[s3]], without any outward show of greatness. The question for today is about where our humility lives."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Matt 11:29",
-        "tr": "kjv",
-        "quote": "learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls",
+        "tr": "rsv",
+        "quote": "learn from me; for I am gentle and lowly in heart, and you will find rest for your souls",
         "allusion_keywords": null
       },
       {
@@ -53,7 +53,7 @@
       {
         "id": "s3",
         "ref": "Luke 2:7",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": null,
         "allusion_keywords": [
           "manger"
@@ -110,7 +110,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Cassian Conf. 15.7 (Nesteros, who himself quotes Matt 11:29), Matthew the Poor ch. 2 and Nikitas Stithatos 24 (who himself quotes Ps 50) read in context. Matt 11:29, Ps 50:17 and Luke 2:7 (allusion) verified. The Nativity Fast line matches the season.",
+      "notes": "Accepted. Cassian Conf. 15.7 (Nesteros, who himself quotes Matt 11:29), Matthew the Poor ch. 2 and Nikitas Stithatos 24 (who himself quotes Ps 50) read in context. Matt 11:29, Ps 50:17 and Luke 2:7 (allusion) verified. The Nativity Fast line matches the season. fix round 1 re-check (2026-11-28): Mt 11:29 RSV checked; 'gentle and lowly' adjusted to match. 'Each year, in the fast before the Nativity' is true on any date. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -132,6 +132,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

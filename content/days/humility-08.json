@@ -31,20 +31,20 @@
     },
     "paragraphs": [
       "St Theophan sets out the promise first: once a person begins to act according to the will of God in everything, a peace comes that is clear, warm and joyous, a paradise for the soul. Pope Shenouda shows the faith from which this peace grows. The believer does not murmur, because he trusts God's wisdom and love and is convinced that His will is always good and useful; so he submits to it not grudgingly but with joy, and joy does not leave his heart. Abba Isaiah then tests this trust at its hardest point. When we beg God to remove a particular struggle and He does not, we are not to lose heart, for He knows far better than we do what is to our benefit. Surrender is not proved when our prayers are granted but when they are not, and we still give thanks.",
-      "The Apostle Paul lived exactly what Abba Isaiah describes. He prayed three times about the thorn in his flesh and received this answer: [[s1]]. The struggle was not taken away, yet with it came grace, so that he could glory in his weakness and find in it the power of Christ resting upon him. Behind his obedience stands the Lord Himself in the garden, asking that the cup pass and yet adding: [[s2]]. In Christ the human will gives itself freely to the Father, and from that surrender comes the peace St Theophan promises. Our part is small and daily: to place each concern in God's hands and to receive His answer, whatever it is, without complaint."
+      "The Apostle Paul lived exactly what Abba Isaiah describes. He prayed three times about the thorn in his flesh and received this answer: [[s1]]. The struggle was not taken away, yet with it came grace, so that he could boast of his weaknesses and find in them the power of Christ resting upon him. Behind his obedience stands the Lord Himself in the garden, asking that the cup pass and yet adding: [[s2]]. In Christ the human will gives itself freely to the Father, and from that surrender comes the peace St Theophan promises. Our part is small and daily: to place each concern in God's hands and to receive His answer, whatever it is, without complaint."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "2 Cor 12:7-9",
-        "tr": "kjv",
-        "quote": "My grace is sufficient for thee: for my strength is made perfect in weakness",
+        "tr": "rsv",
+        "quote": "My grace is sufficient for you, for my power is made perfect in weakness",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Lk 22:42",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": "nevertheless not my will, but thine, be done",
         "allusion_keywords": null
       }
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theophan Letter 37 (peace in doing God's will in everything), Shenouda (joyful submission to a will believed good) and Isaiah Disc. 4 (God knows better when He does not remove a struggle) build without distortion. 2 Cor 12:7-9 and Lk 22:42 checked; the remark that in Christ the human will gives itself freely to the Father is sound dyothelite teaching. Dates for Theophan and Shenouda correct.",
+      "notes": "Accepted. Theophan Letter 37 (peace in doing God's will in everything), Shenouda (joyful submission to a will believed good) and Isaiah Disc. 4 (God knows better when He does not remove a struggle) build without distortion. 2 Cor 12:7-9 and Lk 22:42 checked; the remark that in Christ the human will gives itself freely to the Father is sound dyothelite teaching. Dates for Theophan and Shenouda correct. fix round 1 re-check (2026-11-28): 2 Cor 12:9 RSV checked; 'boast of his weaknesses' matches RSV v. 9. Fixed in place: 'find in it the power' -> 'find in them the power' (agreement with plural 'weaknesses'). Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -120,6 +120,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

@@ -34,7 +34,7 @@
     },
     "paragraphs": [
       "St Isaac heaps title upon title in praise of fasting: the beginning of the struggle, the well-spring of sobriety, the teacher of stillness, the precursor of all good works, and, at the centre of them all, the mother of prayer. St Mark shows why fasting stands at the beginning. A farmer who sows on dry, unprepared earth reaps thorns instead of wheat; so prayer laid on a flesh that has not been disciplined by fasting yields sin rather than righteousness. Fasting is the work done on the ground before the seed. Fr Matthew the Poor then joins the two in one image. Fasting is the burning coal and prayer the frankincense: the coal alone gives no fragrance, and incense without fire gives none either. Fasting quiets the flesh, quenches the fire of passion and curbs the chattering tongue, and in that quiet prayer rises freely.",
-      "Fr Matthew's image echoes the evening psalm of the Church: [[s1]]. Prayer is offered like incense, and it needs the fire beneath it. The Lord Himself joins the two when the disciples cannot heal the afflicted boy: [[s2]]. In the Gospel, as in the Fathers, fasting is never set apart from prayer; St Isaac calls it the mother of prayer, and St Mark calls it the preparing of the field. Whether in the Great Fast or the Apostles' Fast, the question is whether our fasting is being given to prayer."
+      "Fr Matthew's image echoes the evening psalm of the Church: [[s1]]. Prayer is offered like incense, and it needs the fire beneath it. The Lord Himself teaches the two together in the Sermon on the Mount, asking the same hidden heart of each: [[s2]]. In the Gospel, as in the Fathers, fasting is never set apart from prayer; St Isaac calls it the mother of prayer, and St Mark calls it the preparing of the field. Whenever the Church calls us to fast, in the Great Fast, the Apostles' Fast or on an ordinary Wednesday or Friday, the question is whether our fasting is being given to prayer."
     ],
     "scripture": [
       {
@@ -46,15 +46,15 @@
       },
       {
         "id": "s2",
-        "ref": "Matt 17:21",
-        "tr": "kjv",
-        "quote": "Howbeit this kind goeth not out but by prayer and fasting",
+        "ref": "Matt 6:18",
+        "tr": "rsv",
+        "quote": "that your fasting may not be seen by men but by your Father who is in secret",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "How can I join today's fasting to prayer, so that what I deny the body becomes time and attention given to God?",
+  "question": "When I next fast, how can I join it to prayer, so that what I deny the body becomes time and attention given to God?",
   "coherence": {
     "agreement": "Fasting is the beginning of the struggle and the mother of prayer; without it prayer reaps thorns, for fasting prepares the ground, and fasting and prayer belong together like a burning coal and incense.",
     "roles": {
@@ -102,7 +102,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Isaac Hom. 37 (On Fasting and Vigil), Mark 'Concerning Fasting' 3 and Matthew the Poor ch. 13 read in context. Ps 140:2 (Vespers psalm, correctly described) and Matt 17:21 (KJV/Byzantine text) verified. Seasonal line names both of the day's fasts (Great Lent, Apostles' Fast).",
+      "notes": "Accepted. Isaac Hom. 37 (On Fasting and Vigil), Mark 'Concerning Fasting' 3 and Matthew the Poor ch. 13 read in context. Ps 140:2 (Vespers psalm, correctly described) and Matt 17:21 (KJV/Byzantine text) verified. Seasonal line names both of the day's fasts (Great Lent, Apostles' Fast). | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Matt 17:21 (absent from the RSV) replaced by Matt 6:18; it sits in Matt 6:5-18, where the Lord teaches prayer and fasting together in secret, so 'teaches the two together in the Sermon on the Mount' is accurate. Seasonal line now names any fast the Church appoints (Great Fast, Apostles' Fast, Wednesdays and Fridays) and the question is season-neutral. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -125,6 +125,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

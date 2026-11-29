@@ -33,7 +33,7 @@
     },
     "paragraphs": [
       "St Peter of Damaskos joins peace with God and peace with others so closely that one cannot be had without the other. The soul is at peace with God when it is at peace with itself and has become wholly conformed to Him, and when it is at peace with all people, even if it suffers terrible things at their hands. St Silouan, from long experience, explains why this is so. Peace in the soul is impossible unless we beg the Lord with all our hearts for love towards all. The Lord knew that without love for our enemies we would have no peace, and so He gave the commandment to love them; without it we are only now and then at ease, but with it peace dwells in us day and night. Abba Or shows the humble act by which broken peace is restored. If we have spoken evil of a brother and are pierced with remorse, we go and kneel before him, admit it, and promise not to spread the slander further, for detraction is death to the soul.",
-      "The psalmist describes the same way: [[s1]]. Peace is not waited for but pursued, and Abba Or's kneeling brother is pursuing it with his whole body. The Apostle adds a word of realism: [[s2]]. We cannot command the hearts of others, but we can leave nothing undone on our side, as St Peter teaches when he speaks of peace kept even with those who wrong us. In this season when the Church awaits the coming of the Prince of Peace, we can ask for the love that makes peace possible and take one step to restore it."
+      "The psalmist describes the same way: [[s1]]. Peace is not waited for but pursued, and Abba Or's kneeling brother is pursuing it with his whole body. The Apostle adds a word of realism: [[s2]]. We cannot command the hearts of others, but we can leave nothing undone on our side, as St Peter teaches when he speaks of peace kept even with those who wrong us. Each year the Church awaits the coming of the Prince of Peace, and on any day we can ask for the love that makes peace possible and take one step to restore it."
     ],
     "scripture": [
       {
@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "Rom 12:18",
-        "tr": "kjv",
-        "quote": "If it be possible, as much as lieth in you, live peaceably with all men",
+        "tr": "rsv",
+        "quote": "If possible, so far as it depends upon you, live peaceably with all",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Peter of Damaskos Disc. XXI (peace with God and with all, even when suffering at their hands), Silouan 'On Peace' (no peace without love for enemies) and Or 15 agree. 'Wholly deiform' is rendered 'wholly conformed to Him', acceptable. Ps 33:14 (34:14 KJV) and Rom 12:18 checked.",
+      "notes": "Accepted. Peter of Damaskos Disc. XXI (peace with God and with all, even when suffering at their hands), Silouan 'On Peace' (no peace without love for enemies) and Or 15 agree. 'Wholly deiform' is rendered 'wholly conformed to Him', acceptable. Ps 33:14 (34:14 KJV) and Rom 12:18 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Advent sentence made season-neutral ('Each year the Church awaits the coming of the Prince of Peace, and on any day...'); Rom 12:18 RSV fits. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

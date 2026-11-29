@@ -2,20 +2,22 @@
   "snapshots": [
     {
       "effective_date": "2026-01-01",
-      "content_hash": "78d75673d70bebf07b13fd180fd755bd0672cca65727d11bafd772175d6890dc",
+      "content_hash": "85099a26fa7422ae840be5cf8e316c674a80af6ef10050277e59a2bc2734a082",
       "G": 100,
       "roster": [
         {
           "day_id": "asceticism-01",
           "seasons": [],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "discernment"
         },
         {
           "day_id": "asceticism-02",
           "seasons": [
             "great-lent"
           ],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "purpose-of-ascesis"
         },
         {
           "day_id": "asceticism-03",
@@ -23,7 +25,8 @@
             "great-lent",
             "apostles-fast"
           ],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "fasting"
         },
         {
           "day_id": "asceticism-04",
@@ -31,438 +34,510 @@
             "great-lent",
             "nativity-fast"
           ],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "fasting"
         },
         {
           "day_id": "asceticism-05",
           "seasons": [
             "great-lent"
           ],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "renunciation"
         },
         {
           "day_id": "asceticism-06",
           "seasons": [],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "renunciation"
         },
         {
           "day_id": "asceticism-07",
           "seasons": [],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "grace-and-effort"
         },
         {
           "day_id": "asceticism-08",
           "seasons": [
             "great-lent"
           ],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "narrow-way"
         },
         {
           "day_id": "asceticism-09",
           "seasons": [
             "great-lent"
           ],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "habit"
         },
         {
           "day_id": "asceticism-10",
           "seasons": [],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "renunciation"
         },
         {
           "day_id": "asceticism-11",
           "seasons": [
             "great-lent"
           ],
-          "theme": "asceticism"
+          "theme": "asceticism",
+          "day_theme": "vigil"
         },
         {
           "day_id": "humility-01",
           "seasons": [
             "great-lent"
           ],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "humility-before-god"
         },
         {
           "day_id": "humility-02",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "humility-before-god"
         },
         {
           "day_id": "humility-03",
           "seasons": [],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "pride-and-humility"
         },
         {
           "day_id": "humility-04",
           "seasons": [
             "great-lent"
           ],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "self-reproach"
         },
         {
           "day_id": "humility-05",
           "seasons": [
             "paschal"
           ],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "humility-of-heart"
         },
         {
           "day_id": "humility-06",
           "seasons": [
             "great-lent"
           ],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "pride-and-humility"
         },
         {
           "day_id": "humility-07",
           "seasons": [
             "apostles-fast"
           ],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "obedience"
         },
         {
           "day_id": "humility-08",
           "seasons": [],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "surrender-to-gods-will"
         },
         {
           "day_id": "humility-09",
           "seasons": [
             "great-lent"
           ],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "self-reproach"
         },
         {
           "day_id": "humility-10",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "humility-before-god"
         },
         {
           "day_id": "humility-11",
           "seasons": [],
-          "theme": "humility"
+          "theme": "humility",
+          "day_theme": "bearing-wrongs"
         },
         {
           "day_id": "love-01",
           "seasons": [
             "apostles-fast"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-enemies"
         },
         {
           "day_id": "love-02",
           "seasons": [
             "paschal"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-enemies"
         },
         {
           "day_id": "love-03",
           "seasons": [],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-enemies"
         },
         {
           "day_id": "love-04",
           "seasons": [
             "great-lent"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "forgiveness"
         },
         {
           "day_id": "love-05",
           "seasons": [],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "remembrance-of-wrongs"
         },
         {
           "day_id": "love-06",
           "seasons": [
             "apostles-fast"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-neighbour"
         },
         {
           "day_id": "love-07",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-neighbour"
         },
         {
           "day_id": "love-08",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "peace"
         },
         {
           "day_id": "love-09",
           "seasons": [
             "apostles-fast"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-sinners"
         },
         {
           "day_id": "love-10",
           "seasons": [
             "paschal"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-god"
         },
         {
           "day_id": "love-11",
           "seasons": [
             "paschal"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-god"
         },
         {
           "day_id": "love-12",
           "seasons": [
             "paschal"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-god"
         },
         {
           "day_id": "love-14",
           "seasons": [],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-god"
         },
         {
           "day_id": "love-15",
           "seasons": [
             "apostles-fast"
           ],
-          "theme": "love"
+          "theme": "love",
+          "day_theme": "love-of-neighbour"
         },
         {
           "day_id": "passions-virtues-01",
           "seasons": [],
-          "theme": "passions-virtues"
+          "theme": "passions-virtues",
+          "day_theme": "vainglory"
         },
         {
           "day_id": "passions-virtues-02",
           "seasons": [],
-          "theme": "passions-virtues"
+          "theme": "passions-virtues",
+          "day_theme": "vainglory"
         },
         {
           "day_id": "passions-virtues-03",
           "seasons": [],
-          "theme": "passions-virtues"
+          "theme": "passions-virtues",
+          "day_theme": "patience"
         },
         {
           "day_id": "passions-virtues-04",
           "seasons": [],
-          "theme": "passions-virtues"
+          "theme": "passions-virtues",
+          "day_theme": "anger-and-meekness"
         },
         {
           "day_id": "passions-virtues-05",
           "seasons": [],
-          "theme": "passions-virtues"
+          "theme": "passions-virtues",
+          "day_theme": "anger-and-meekness"
         },
         {
           "day_id": "passions-virtues-06",
           "seasons": [
             "paschal"
           ],
-          "theme": "passions-virtues"
+          "theme": "passions-virtues",
+          "day_theme": "dispassion"
         },
         {
           "day_id": "passions-virtues-07",
           "seasons": [],
-          "theme": "passions-virtues"
+          "theme": "passions-virtues",
+          "day_theme": "patience"
         },
         {
           "day_id": "passions-virtues-08",
           "seasons": [],
-          "theme": "passions-virtues"
+          "theme": "passions-virtues",
+          "day_theme": "patience"
         },
         {
           "day_id": "passions-virtues-09",
           "seasons": [
             "apostles-fast"
           ],
-          "theme": "passions-virtues"
+          "theme": "passions-virtues",
+          "day_theme": "faith"
         },
         {
           "day_id": "passions-virtues-10",
           "seasons": [],
-          "theme": "passions-virtues"
+          "theme": "passions-virtues",
+          "day_theme": "bearing-wrongs"
         },
         {
           "day_id": "prayer-01",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "attention-in-prayer"
         },
         {
           "day_id": "prayer-02",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "attention-in-prayer"
         },
         {
           "day_id": "prayer-03",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "dryness-in-prayer"
         },
         {
           "day_id": "prayer-04",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "dryness-in-prayer"
         },
         {
           "day_id": "prayer-05",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "jesus-prayer"
         },
         {
           "day_id": "prayer-06",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "jesus-prayer"
         },
         {
           "day_id": "prayer-07",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "unceasing-prayer"
         },
         {
           "day_id": "prayer-08",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "prayer-and-the-virtues"
         },
         {
           "day_id": "prayer-09",
           "seasons": [
             "great-lent"
           ],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "remembrance-of-god"
         },
         {
           "day_id": "prayer-10",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "remembrance-of-god"
         },
         {
           "day_id": "prayer-11",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "remembrance-of-god"
         },
         {
           "day_id": "prayer-12",
           "seasons": [
             "paschal"
           ],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "pure-prayer"
         },
         {
           "day_id": "prayer-13",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "pure-prayer"
         },
         {
           "day_id": "prayer-14",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "humility-in-prayer"
         },
         {
           "day_id": "prayer-15",
           "seasons": [],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "prayer-of-the-heart"
         },
         {
           "day_id": "prayer-16",
           "seasons": [
             "great-lent"
           ],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "prayer-as-self-knowledge"
         },
         {
           "day_id": "prayer-17",
           "seasons": [
             "paschal"
           ],
-          "theme": "prayer"
+          "theme": "prayer",
+          "day_theme": "fire-of-prayer"
         },
         {
           "day_id": "purity-of-heart-01",
           "seasons": [],
-          "theme": "purity-of-heart"
+          "theme": "purity-of-heart",
+          "day_theme": "single-mindedness"
         },
         {
           "day_id": "purity-of-heart-02",
           "seasons": [
             "paschal"
           ],
-          "theme": "purity-of-heart"
+          "theme": "purity-of-heart",
+          "day_theme": "pure-in-heart-see-god"
         },
         {
           "day_id": "purity-of-heart-03",
           "seasons": [
             "great-lent"
           ],
-          "theme": "purity-of-heart"
+          "theme": "purity-of-heart",
+          "day_theme": "pure-in-heart"
         },
         {
           "day_id": "purity-of-heart-04",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "purity-of-heart"
+          "theme": "purity-of-heart",
+          "day_theme": "christ-born-in-us"
         },
         {
           "day_id": "purity-of-heart-05",
           "seasons": [],
-          "theme": "purity-of-heart"
+          "theme": "purity-of-heart",
+          "day_theme": "grace-and-free-will"
         },
         {
           "day_id": "purity-of-heart-06",
           "seasons": [
             "paschal"
           ],
-          "theme": "purity-of-heart"
+          "theme": "purity-of-heart",
+          "day_theme": "dispassion"
         },
         {
           "day_id": "purity-of-heart-07",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "purity-of-heart"
+          "theme": "purity-of-heart",
+          "day_theme": "pure-in-heart-see-god"
         },
         {
           "day_id": "purity-of-heart-08",
           "seasons": [],
-          "theme": "purity-of-heart"
+          "theme": "purity-of-heart",
+          "day_theme": "fear-of-god"
         },
         {
           "day_id": "purity-of-heart-09",
           "seasons": [],
-          "theme": "purity-of-heart"
+          "theme": "purity-of-heart",
+          "day_theme": "chastity"
         },
         {
           "day_id": "purity-of-heart-10",
           "seasons": [],
-          "theme": "purity-of-heart"
+          "theme": "purity-of-heart",
+          "day_theme": "seeking-god-within"
         },
         {
           "day_id": "repentance-01",
           "seasons": [
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "daily-new-beginning"
         },
         {
           "day_id": "repentance-02",
           "seasons": [
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "daily-new-beginning"
         },
         {
           "day_id": "repentance-03",
@@ -470,7 +545,8 @@
             "nineveh",
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "hope-against-despair"
         },
         {
           "day_id": "repentance-04",
@@ -478,59 +554,68 @@
             "nineveh",
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "hope-against-despair"
         },
         {
           "day_id": "repentance-05",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "return-to-the-image"
         },
         {
           "day_id": "repentance-06",
           "seasons": [
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "confession"
         },
         {
           "day_id": "repentance-07",
           "seasons": [
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "tears-and-mourning"
         },
         {
           "day_id": "repentance-08",
           "seasons": [],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "tears-and-mourning"
         },
         {
           "day_id": "repentance-09",
           "seasons": [
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "tears-and-mourning"
         },
         {
           "day_id": "repentance-10",
           "seasons": [
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "repentance-as-sacrifice"
         },
         {
           "day_id": "repentance-11",
           "seasons": [
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "seeing-ones-sins"
         },
         {
           "day_id": "repentance-12",
           "seasons": [],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "fervour"
         },
         {
           "day_id": "repentance-13",
@@ -538,36 +623,42 @@
             "nineveh",
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "hope-against-despair"
         },
         {
           "day_id": "repentance-14",
           "seasons": [],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "hatred-of-sin"
         },
         {
           "day_id": "repentance-15",
           "seasons": [
             "great-lent"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "lifelong-repentance"
         },
         {
           "day_id": "repentance-16",
           "seasons": [],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "obedience-to-god"
         },
         {
           "day_id": "repentance-17",
           "seasons": [
             "paschal"
           ],
-          "theme": "repentance"
+          "theme": "repentance",
+          "day_theme": "joyful-sorrow"
         },
         {
           "day_id": "spiritual-warfare-01",
           "seasons": [],
-          "theme": "spiritual-warfare"
+          "theme": "spiritual-warfare",
+          "day_theme": "grace-and-effort"
         },
         {
           "day_id": "spiritual-warfare-02",
@@ -575,175 +666,204 @@
             "great-lent",
             "apostles-fast"
           ],
-          "theme": "spiritual-warfare"
+          "theme": "spiritual-warfare",
+          "day_theme": "courage-and-perseverance"
         },
         {
           "day_id": "spiritual-warfare-03",
           "seasons": [],
-          "theme": "spiritual-warfare"
+          "theme": "spiritual-warfare",
+          "day_theme": "faith-in-battle"
         },
         {
           "day_id": "spiritual-warfare-04",
           "seasons": [
             "paschal"
           ],
-          "theme": "spiritual-warfare"
+          "theme": "spiritual-warfare",
+          "day_theme": "use-of-temptations"
         },
         {
           "day_id": "spiritual-warfare-05",
           "seasons": [
             "great-lent"
           ],
-          "theme": "spiritual-warfare"
+          "theme": "spiritual-warfare",
+          "day_theme": "the-cross"
         },
         {
           "day_id": "spiritual-warfare-06",
           "seasons": [],
-          "theme": "spiritual-warfare"
+          "theme": "spiritual-warfare",
+          "day_theme": "enemy-tactics"
         },
         {
           "day_id": "spiritual-warfare-07",
           "seasons": [],
-          "theme": "spiritual-warfare"
+          "theme": "spiritual-warfare",
+          "day_theme": "enemy-tactics"
         },
         {
           "day_id": "stillness-01",
           "seasons": [],
-          "theme": "stillness"
+          "theme": "stillness",
+          "day_theme": "keeping-the-cell"
         },
         {
           "day_id": "stillness-02",
           "seasons": [],
-          "theme": "stillness"
+          "theme": "stillness",
+          "day_theme": "silence"
         },
         {
           "day_id": "stillness-03",
           "seasons": [
             "paschal"
           ],
-          "theme": "stillness"
+          "theme": "stillness",
+          "day_theme": "rest-in-god"
         },
         {
           "day_id": "stillness-04",
           "seasons": [],
-          "theme": "stillness"
+          "theme": "stillness",
+          "day_theme": "solitude"
         },
         {
           "day_id": "stillness-05",
           "seasons": [],
-          "theme": "stillness"
+          "theme": "stillness",
+          "day_theme": "hesychia"
         },
         {
           "day_id": "stillness-06",
           "seasons": [],
-          "theme": "stillness"
+          "theme": "stillness",
+          "day_theme": "inner-peace"
         },
         {
           "day_id": "stillness-07",
           "seasons": [],
-          "theme": "stillness"
+          "theme": "stillness",
+          "day_theme": "keeping-the-cell"
         },
         {
           "day_id": "stillness-08",
           "seasons": [],
-          "theme": "stillness"
+          "theme": "stillness",
+          "day_theme": "solitude"
         },
         {
           "day_id": "stillness-09",
           "seasons": [
             "paschal"
           ],
-          "theme": "stillness"
+          "theme": "stillness",
+          "day_theme": "one-thing-needful"
         },
         {
           "day_id": "watchfulness-01",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "guarding-thoughts"
         },
         {
           "day_id": "watchfulness-02",
           "seasons": [],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "guarding-thoughts"
         },
         {
           "day_id": "watchfulness-03",
           "seasons": [
             "great-lent"
           ],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "stages-of-a-thought"
         },
         {
           "day_id": "watchfulness-04",
           "seasons": [
             "nativity-fast"
           ],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "nepsis"
         },
         {
           "day_id": "watchfulness-05",
           "seasons": [
             "great-lent"
           ],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "remembrance-of-death"
         },
         {
           "day_id": "watchfulness-06",
           "seasons": [
             "great-lent"
           ],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "remembrance-of-death"
         },
         {
           "day_id": "watchfulness-07",
           "seasons": [
             "paschal"
           ],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "discernment"
         },
         {
           "day_id": "watchfulness-08",
           "seasons": [],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "discernment"
         },
         {
           "day_id": "watchfulness-09",
           "seasons": [
             "apostles-fast"
           ],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "discernment"
         },
         {
           "day_id": "watchfulness-10",
           "seasons": [
             "great-lent"
           ],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "vigilance"
         },
         {
           "day_id": "watchfulness-11",
           "seasons": [],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "the-heart"
         },
         {
           "day_id": "watchfulness-12",
           "seasons": [],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "nepsis"
         },
         {
           "day_id": "watchfulness-13",
           "seasons": [
             "great-lent"
           ],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "guarding-thoughts"
         },
         {
           "day_id": "watchfulness-14",
           "seasons": [
             "great-lent"
           ],
-          "theme": "watchfulness"
+          "theme": "watchfulness",
+          "day_theme": "attentiveness"
         }
       ],
       "last_shown": {
@@ -867,6 +987,1036 @@
         "watchfulness-12": null,
         "watchfulness-13": null,
         "watchfulness-14": null
+      }
+    },
+    {
+      "effective_date": "2026-12-01",
+      "content_hash": "b17d9769154ba0ba60e606f54a25dcf22ec6fd2db829bee0110b0f0160f774fc",
+      "G": 105,
+      "roster": [
+        {
+          "day_id": "asceticism-01",
+          "seasons": [],
+          "theme": "asceticism",
+          "day_theme": "discernment"
+        },
+        {
+          "day_id": "asceticism-02",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "asceticism",
+          "day_theme": "purpose-of-ascesis"
+        },
+        {
+          "day_id": "asceticism-03",
+          "seasons": [
+            "great-lent",
+            "apostles-fast"
+          ],
+          "theme": "asceticism",
+          "day_theme": "fasting"
+        },
+        {
+          "day_id": "asceticism-04",
+          "seasons": [
+            "great-lent",
+            "nativity-fast"
+          ],
+          "theme": "asceticism",
+          "day_theme": "fasting"
+        },
+        {
+          "day_id": "asceticism-05",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "asceticism",
+          "day_theme": "renunciation"
+        },
+        {
+          "day_id": "asceticism-06",
+          "seasons": [],
+          "theme": "asceticism",
+          "day_theme": "renunciation"
+        },
+        {
+          "day_id": "asceticism-07",
+          "seasons": [],
+          "theme": "asceticism",
+          "day_theme": "grace-and-effort"
+        },
+        {
+          "day_id": "asceticism-08",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "asceticism",
+          "day_theme": "narrow-way"
+        },
+        {
+          "day_id": "asceticism-09",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "asceticism",
+          "day_theme": "habit"
+        },
+        {
+          "day_id": "asceticism-10",
+          "seasons": [],
+          "theme": "asceticism",
+          "day_theme": "renunciation"
+        },
+        {
+          "day_id": "asceticism-11",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "asceticism",
+          "day_theme": "vigil"
+        },
+        {
+          "day_id": "humility-01",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "humility",
+          "day_theme": "humility-before-god"
+        },
+        {
+          "day_id": "humility-02",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "humility",
+          "day_theme": "humility-before-god"
+        },
+        {
+          "day_id": "humility-03",
+          "seasons": [],
+          "theme": "humility",
+          "day_theme": "pride-and-humility"
+        },
+        {
+          "day_id": "humility-04",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "humility",
+          "day_theme": "self-reproach"
+        },
+        {
+          "day_id": "humility-05",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "humility",
+          "day_theme": "humility-of-heart"
+        },
+        {
+          "day_id": "humility-06",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "humility",
+          "day_theme": "pride-and-humility"
+        },
+        {
+          "day_id": "humility-07",
+          "seasons": [
+            "apostles-fast"
+          ],
+          "theme": "humility",
+          "day_theme": "obedience"
+        },
+        {
+          "day_id": "humility-08",
+          "seasons": [],
+          "theme": "humility",
+          "day_theme": "surrender-to-gods-will"
+        },
+        {
+          "day_id": "humility-09",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "humility",
+          "day_theme": "self-reproach"
+        },
+        {
+          "day_id": "humility-10",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "humility",
+          "day_theme": "humility-before-god"
+        },
+        {
+          "day_id": "humility-11",
+          "seasons": [],
+          "theme": "humility",
+          "day_theme": "bearing-wrongs"
+        },
+        {
+          "day_id": "love-01",
+          "seasons": [
+            "apostles-fast"
+          ],
+          "theme": "love",
+          "day_theme": "love-of-enemies"
+        },
+        {
+          "day_id": "love-02",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "love",
+          "day_theme": "love-of-enemies"
+        },
+        {
+          "day_id": "love-03",
+          "seasons": [],
+          "theme": "love",
+          "day_theme": "love-of-enemies"
+        },
+        {
+          "day_id": "love-04",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "love",
+          "day_theme": "forgiveness"
+        },
+        {
+          "day_id": "love-05",
+          "seasons": [],
+          "theme": "love",
+          "day_theme": "remembrance-of-wrongs"
+        },
+        {
+          "day_id": "love-06",
+          "seasons": [
+            "apostles-fast"
+          ],
+          "theme": "love",
+          "day_theme": "love-of-neighbour"
+        },
+        {
+          "day_id": "love-07",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "love",
+          "day_theme": "love-of-neighbour"
+        },
+        {
+          "day_id": "love-08",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "love",
+          "day_theme": "peace"
+        },
+        {
+          "day_id": "love-09",
+          "seasons": [
+            "apostles-fast"
+          ],
+          "theme": "love",
+          "day_theme": "love-of-sinners"
+        },
+        {
+          "day_id": "love-10",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "love",
+          "day_theme": "love-of-god"
+        },
+        {
+          "day_id": "love-11",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "love",
+          "day_theme": "love-of-god"
+        },
+        {
+          "day_id": "love-12",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "love",
+          "day_theme": "love-of-god"
+        },
+        {
+          "day_id": "love-14",
+          "seasons": [],
+          "theme": "love",
+          "day_theme": "love-of-god"
+        },
+        {
+          "day_id": "love-15",
+          "seasons": [
+            "apostles-fast"
+          ],
+          "theme": "love",
+          "day_theme": "love-of-neighbour"
+        },
+        {
+          "day_id": "passions-virtues-01",
+          "seasons": [],
+          "theme": "passions-virtues",
+          "day_theme": "vainglory"
+        },
+        {
+          "day_id": "passions-virtues-02",
+          "seasons": [],
+          "theme": "passions-virtues",
+          "day_theme": "vainglory"
+        },
+        {
+          "day_id": "passions-virtues-03",
+          "seasons": [],
+          "theme": "passions-virtues",
+          "day_theme": "patience"
+        },
+        {
+          "day_id": "passions-virtues-04",
+          "seasons": [],
+          "theme": "passions-virtues",
+          "day_theme": "anger-and-meekness"
+        },
+        {
+          "day_id": "passions-virtues-05",
+          "seasons": [],
+          "theme": "passions-virtues",
+          "day_theme": "anger-and-meekness"
+        },
+        {
+          "day_id": "passions-virtues-06",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "passions-virtues",
+          "day_theme": "dispassion"
+        },
+        {
+          "day_id": "passions-virtues-07",
+          "seasons": [],
+          "theme": "passions-virtues",
+          "day_theme": "patience"
+        },
+        {
+          "day_id": "passions-virtues-08",
+          "seasons": [],
+          "theme": "passions-virtues",
+          "day_theme": "patience"
+        },
+        {
+          "day_id": "passions-virtues-09",
+          "seasons": [
+            "apostles-fast"
+          ],
+          "theme": "passions-virtues",
+          "day_theme": "faith"
+        },
+        {
+          "day_id": "passions-virtues-10",
+          "seasons": [],
+          "theme": "passions-virtues",
+          "day_theme": "bearing-wrongs"
+        },
+        {
+          "day_id": "prayer-01",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "attention-in-prayer"
+        },
+        {
+          "day_id": "prayer-02",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "attention-in-prayer"
+        },
+        {
+          "day_id": "prayer-03",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "dryness-in-prayer"
+        },
+        {
+          "day_id": "prayer-04",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "dryness-in-prayer"
+        },
+        {
+          "day_id": "prayer-05",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "prayer",
+          "day_theme": "jesus-prayer"
+        },
+        {
+          "day_id": "prayer-06",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "jesus-prayer"
+        },
+        {
+          "day_id": "prayer-07",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "unceasing-prayer"
+        },
+        {
+          "day_id": "prayer-08",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "prayer",
+          "day_theme": "prayer-and-the-virtues"
+        },
+        {
+          "day_id": "prayer-09",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "prayer",
+          "day_theme": "remembrance-of-god"
+        },
+        {
+          "day_id": "prayer-10",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "remembrance-of-god"
+        },
+        {
+          "day_id": "prayer-11",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "remembrance-of-god"
+        },
+        {
+          "day_id": "prayer-12",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "prayer",
+          "day_theme": "pure-prayer"
+        },
+        {
+          "day_id": "prayer-13",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "pure-prayer"
+        },
+        {
+          "day_id": "prayer-14",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "humility-in-prayer"
+        },
+        {
+          "day_id": "prayer-15",
+          "seasons": [],
+          "theme": "prayer",
+          "day_theme": "prayer-of-the-heart"
+        },
+        {
+          "day_id": "prayer-16",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "prayer",
+          "day_theme": "prayer-as-self-knowledge"
+        },
+        {
+          "day_id": "prayer-17",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "prayer",
+          "day_theme": "fire-of-prayer"
+        },
+        {
+          "day_id": "purity-of-heart-01",
+          "seasons": [],
+          "theme": "purity-of-heart",
+          "day_theme": "single-mindedness"
+        },
+        {
+          "day_id": "purity-of-heart-02",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "purity-of-heart",
+          "day_theme": "pure-in-heart-see-god"
+        },
+        {
+          "day_id": "purity-of-heart-03",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "purity-of-heart",
+          "day_theme": "pure-in-heart"
+        },
+        {
+          "day_id": "purity-of-heart-04",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "purity-of-heart",
+          "day_theme": "christ-born-in-us"
+        },
+        {
+          "day_id": "purity-of-heart-05",
+          "seasons": [],
+          "theme": "purity-of-heart",
+          "day_theme": "grace-and-free-will"
+        },
+        {
+          "day_id": "purity-of-heart-06",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "purity-of-heart",
+          "day_theme": "dispassion"
+        },
+        {
+          "day_id": "purity-of-heart-07",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "purity-of-heart",
+          "day_theme": "pure-in-heart-see-god"
+        },
+        {
+          "day_id": "purity-of-heart-08",
+          "seasons": [],
+          "theme": "purity-of-heart",
+          "day_theme": "fear-of-god"
+        },
+        {
+          "day_id": "purity-of-heart-09",
+          "seasons": [],
+          "theme": "purity-of-heart",
+          "day_theme": "chastity"
+        },
+        {
+          "day_id": "purity-of-heart-10",
+          "seasons": [],
+          "theme": "purity-of-heart",
+          "day_theme": "seeking-god-within"
+        },
+        {
+          "day_id": "repentance-01",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "daily-new-beginning"
+        },
+        {
+          "day_id": "repentance-02",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "daily-new-beginning"
+        },
+        {
+          "day_id": "repentance-03",
+          "seasons": [
+            "nineveh",
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "hope-against-despair"
+        },
+        {
+          "day_id": "repentance-04",
+          "seasons": [
+            "nineveh",
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "hope-against-despair"
+        },
+        {
+          "day_id": "repentance-05",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "repentance",
+          "day_theme": "return-to-the-image"
+        },
+        {
+          "day_id": "repentance-06",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "confession"
+        },
+        {
+          "day_id": "repentance-07",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "tears-and-mourning"
+        },
+        {
+          "day_id": "repentance-08",
+          "seasons": [],
+          "theme": "repentance",
+          "day_theme": "tears-and-mourning"
+        },
+        {
+          "day_id": "repentance-09",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "tears-and-mourning"
+        },
+        {
+          "day_id": "repentance-10",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "repentance-as-sacrifice"
+        },
+        {
+          "day_id": "repentance-11",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "seeing-ones-sins"
+        },
+        {
+          "day_id": "repentance-12",
+          "seasons": [],
+          "theme": "repentance",
+          "day_theme": "fervour"
+        },
+        {
+          "day_id": "repentance-13",
+          "seasons": [
+            "nineveh",
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "hope-against-despair"
+        },
+        {
+          "day_id": "repentance-14",
+          "seasons": [],
+          "theme": "repentance",
+          "day_theme": "hatred-of-sin"
+        },
+        {
+          "day_id": "repentance-15",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "repentance",
+          "day_theme": "lifelong-repentance"
+        },
+        {
+          "day_id": "repentance-16",
+          "seasons": [],
+          "theme": "repentance",
+          "day_theme": "obedience-to-god"
+        },
+        {
+          "day_id": "repentance-17",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "repentance",
+          "day_theme": "joyful-sorrow"
+        },
+        {
+          "day_id": "spiritual-warfare-01",
+          "seasons": [],
+          "theme": "spiritual-warfare",
+          "day_theme": "grace-and-effort"
+        },
+        {
+          "day_id": "spiritual-warfare-02",
+          "seasons": [
+            "great-lent",
+            "apostles-fast"
+          ],
+          "theme": "spiritual-warfare",
+          "day_theme": "courage-and-perseverance"
+        },
+        {
+          "day_id": "spiritual-warfare-03",
+          "seasons": [],
+          "theme": "spiritual-warfare",
+          "day_theme": "faith-in-battle"
+        },
+        {
+          "day_id": "spiritual-warfare-04",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "spiritual-warfare",
+          "day_theme": "use-of-temptations"
+        },
+        {
+          "day_id": "spiritual-warfare-05",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "spiritual-warfare",
+          "day_theme": "the-cross"
+        },
+        {
+          "day_id": "spiritual-warfare-06",
+          "seasons": [],
+          "theme": "spiritual-warfare",
+          "day_theme": "enemy-tactics"
+        },
+        {
+          "day_id": "spiritual-warfare-07",
+          "seasons": [],
+          "theme": "spiritual-warfare",
+          "day_theme": "enemy-tactics"
+        },
+        {
+          "day_id": "stillness-01",
+          "seasons": [],
+          "theme": "stillness",
+          "day_theme": "keeping-the-cell"
+        },
+        {
+          "day_id": "stillness-02",
+          "seasons": [],
+          "theme": "stillness",
+          "day_theme": "silence"
+        },
+        {
+          "day_id": "stillness-03",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "stillness",
+          "day_theme": "rest-in-god"
+        },
+        {
+          "day_id": "stillness-04",
+          "seasons": [],
+          "theme": "stillness",
+          "day_theme": "solitude"
+        },
+        {
+          "day_id": "stillness-05",
+          "seasons": [],
+          "theme": "stillness",
+          "day_theme": "hesychia"
+        },
+        {
+          "day_id": "stillness-06",
+          "seasons": [],
+          "theme": "stillness",
+          "day_theme": "inner-peace"
+        },
+        {
+          "day_id": "stillness-07",
+          "seasons": [],
+          "theme": "stillness",
+          "day_theme": "keeping-the-cell"
+        },
+        {
+          "day_id": "stillness-08",
+          "seasons": [],
+          "theme": "stillness",
+          "day_theme": "solitude"
+        },
+        {
+          "day_id": "stillness-09",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "stillness",
+          "day_theme": "one-thing-needful"
+        },
+        {
+          "day_id": "thanksgiving-01",
+          "seasons": [],
+          "theme": "thanksgiving",
+          "day_theme": "thanks-for-all-good"
+        },
+        {
+          "day_id": "thanksgiving-02",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "thanksgiving",
+          "day_theme": "trials-as-gifts"
+        },
+        {
+          "day_id": "thanksgiving-03",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "thanksgiving",
+          "day_theme": "gratitude-and-humility"
+        },
+        {
+          "day_id": "thanksgiving-04",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "thanksgiving",
+          "day_theme": "thankful-remembrance"
+        },
+        {
+          "day_id": "thanksgiving-05",
+          "seasons": [],
+          "theme": "thanksgiving",
+          "day_theme": "thanks-in-affliction"
+        },
+        {
+          "day_id": "watchfulness-01",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "watchfulness",
+          "day_theme": "guarding-thoughts"
+        },
+        {
+          "day_id": "watchfulness-02",
+          "seasons": [],
+          "theme": "watchfulness",
+          "day_theme": "guarding-thoughts"
+        },
+        {
+          "day_id": "watchfulness-03",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "watchfulness",
+          "day_theme": "stages-of-a-thought"
+        },
+        {
+          "day_id": "watchfulness-04",
+          "seasons": [
+            "nativity-fast"
+          ],
+          "theme": "watchfulness",
+          "day_theme": "nepsis"
+        },
+        {
+          "day_id": "watchfulness-05",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "watchfulness",
+          "day_theme": "remembrance-of-death"
+        },
+        {
+          "day_id": "watchfulness-06",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "watchfulness",
+          "day_theme": "remembrance-of-death"
+        },
+        {
+          "day_id": "watchfulness-07",
+          "seasons": [
+            "paschal"
+          ],
+          "theme": "watchfulness",
+          "day_theme": "discernment"
+        },
+        {
+          "day_id": "watchfulness-08",
+          "seasons": [],
+          "theme": "watchfulness",
+          "day_theme": "discernment"
+        },
+        {
+          "day_id": "watchfulness-09",
+          "seasons": [
+            "apostles-fast"
+          ],
+          "theme": "watchfulness",
+          "day_theme": "discernment"
+        },
+        {
+          "day_id": "watchfulness-10",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "watchfulness",
+          "day_theme": "vigilance"
+        },
+        {
+          "day_id": "watchfulness-11",
+          "seasons": [],
+          "theme": "watchfulness",
+          "day_theme": "the-heart"
+        },
+        {
+          "day_id": "watchfulness-12",
+          "seasons": [],
+          "theme": "watchfulness",
+          "day_theme": "nepsis"
+        },
+        {
+          "day_id": "watchfulness-13",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "watchfulness",
+          "day_theme": "guarding-thoughts"
+        },
+        {
+          "day_id": "watchfulness-14",
+          "seasons": [
+            "great-lent"
+          ],
+          "theme": "watchfulness",
+          "day_theme": "attentiveness"
+        }
+      ],
+      "last_shown": {
+        "asceticism-01": "2026-08-24",
+        "asceticism-02": "2026-11-13",
+        "asceticism-03": "2026-11-02",
+        "asceticism-04": "2026-11-03",
+        "asceticism-05": "2026-11-14",
+        "asceticism-06": "2026-08-26",
+        "asceticism-07": "2026-08-27",
+        "asceticism-08": "2026-11-15",
+        "asceticism-09": "2026-11-16",
+        "asceticism-10": "2026-09-05",
+        "asceticism-11": "2026-11-17",
+        "humility-01": "2026-11-26",
+        "humility-02": "2026-11-07",
+        "humility-03": "2026-09-06",
+        "humility-04": "2026-11-27",
+        "humility-05": "2026-08-08",
+        "humility-06": "2026-11-28",
+        "humility-07": "2026-11-06",
+        "humility-08": "2026-09-07",
+        "humility-09": "2026-11-29",
+        "humility-10": "2026-11-08",
+        "humility-11": "2026-09-08",
+        "love-01": "2026-10-21",
+        "love-02": "2026-09-26",
+        "love-03": "2026-11-18",
+        "love-04": "2026-11-04",
+        "love-05": "2026-11-19",
+        "love-06": "2026-10-22",
+        "love-07": "2026-10-27",
+        "love-08": "2026-10-29",
+        "love-09": "2026-10-23",
+        "love-10": "2026-10-05",
+        "love-11": "2026-10-06",
+        "love-12": "2026-10-07",
+        "love-14": "2026-11-20",
+        "love-15": "2026-10-24",
+        "passions-virtues-01": "2026-09-13",
+        "passions-virtues-02": "2026-09-15",
+        "passions-virtues-03": "2026-09-16",
+        "passions-virtues-04": "2026-09-17",
+        "passions-virtues-05": "2026-09-18",
+        "passions-virtues-06": "2026-10-08",
+        "passions-virtues-07": "2026-09-19",
+        "passions-virtues-08": "2026-09-20",
+        "passions-virtues-09": "2026-10-31",
+        "passions-virtues-10": "2026-09-21",
+        "prayer-01": "2026-09-22",
+        "prayer-02": "2026-09-23",
+        "prayer-03": "2026-09-24",
+        "prayer-04": "2026-09-25",
+        "prayer-05": "2026-11-09",
+        "prayer-06": "2026-09-27",
+        "prayer-07": "2026-09-28",
+        "prayer-08": "2026-11-25",
+        "prayer-09": "2026-07-21",
+        "prayer-10": "2026-09-29",
+        "prayer-11": "2026-09-30",
+        "prayer-12": "2026-08-22",
+        "prayer-13": "2026-08-25",
+        "prayer-14": "2026-10-01",
+        "prayer-15": "2026-10-02",
+        "prayer-16": "2026-07-22",
+        "prayer-17": "2026-08-29",
+        "purity-of-heart-01": "2026-08-28",
+        "purity-of-heart-02": "2026-10-09",
+        "purity-of-heart-03": "2026-07-23",
+        "purity-of-heart-04": "2026-10-25",
+        "purity-of-heart-05": "2026-08-30",
+        "purity-of-heart-06": "2026-10-10",
+        "purity-of-heart-07": "2026-10-26",
+        "purity-of-heart-08": "2026-09-01",
+        "purity-of-heart-09": "2026-09-02",
+        "purity-of-heart-10": "2026-09-03",
+        "repentance-01": "2026-07-24",
+        "repentance-02": "2026-07-25",
+        "repentance-03": "2026-11-10",
+        "repentance-04": "2026-11-11",
+        "repentance-05": "2026-09-04",
+        "repentance-06": "2026-07-26",
+        "repentance-07": "2026-07-27",
+        "repentance-08": "2026-10-03",
+        "repentance-09": "2026-07-28",
+        "repentance-10": "2026-07-29",
+        "repentance-11": "2026-07-30",
+        "repentance-12": "2026-10-04",
+        "repentance-13": "2026-11-12",
+        "repentance-14": "2026-10-11",
+        "repentance-15": "2026-07-31",
+        "repentance-16": "2026-10-12",
+        "repentance-17": "2026-09-10",
+        "spiritual-warfare-01": "2026-10-14",
+        "spiritual-warfare-02": "2026-11-05",
+        "spiritual-warfare-03": "2026-10-15",
+        "spiritual-warfare-04": "2026-09-11",
+        "spiritual-warfare-05": "2026-08-01",
+        "spiritual-warfare-06": "2026-10-17",
+        "spiritual-warfare-07": "2026-10-18",
+        "stillness-01": "2026-11-21",
+        "stillness-02": "2026-11-22",
+        "stillness-03": "2026-10-13",
+        "stillness-04": "2026-11-23",
+        "stillness-05": "2026-11-24",
+        "stillness-06": "2026-08-17",
+        "stillness-07": "2026-08-18",
+        "stillness-08": "2026-08-19",
+        "stillness-09": "2026-10-16",
+        "thanksgiving-01": null,
+        "thanksgiving-02": null,
+        "thanksgiving-03": null,
+        "thanksgiving-04": null,
+        "thanksgiving-05": null,
+        "watchfulness-01": "2026-09-12",
+        "watchfulness-02": "2026-10-20",
+        "watchfulness-03": "2026-11-30",
+        "watchfulness-04": "2026-09-14",
+        "watchfulness-05": "2026-08-03",
+        "watchfulness-06": "2026-08-04",
+        "watchfulness-07": "2026-10-19",
+        "watchfulness-08": "2026-08-20",
+        "watchfulness-09": "2026-11-01",
+        "watchfulness-10": "2026-08-05",
+        "watchfulness-11": "2026-08-21",
+        "watchfulness-12": "2026-08-23",
+        "watchfulness-13": "2026-08-06",
+        "watchfulness-14": "2026-08-07"
       }
     }
   ]

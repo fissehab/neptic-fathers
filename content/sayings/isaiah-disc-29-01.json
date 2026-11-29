@@ -1,0 +1,99 @@
+{
+  "id": "isaiah-disc-29-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 29,
+    "paragraph": null,
+    "abba": null,
+    "label": "29"
+  },
+  "excerpt": {
+    "text": "Woe to us who do not thank God for all he has given us and, forgetful of misfortune, pain, and past ordeals, do not show ourselves worthy before the loving-kindness of God's help and present grace!",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 236,
+      "printed_end": 236,
+      "pdf": 238,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "We are to be pitied when we fail to thank God for all He has given and forget the ordeals from which His help delivered us.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "forgetfulness",
+    "self-accusation"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "seeing-ones-sins",
+    "gratitude-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One complete lament with its own subject.",
+      "reviewer_why": "Each 'Woe to us' line stands alone; no outside referent."
+    },
+    "complete": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "One of Abba Isaiah's 'Woe to us' laments, complete in itself.",
+      "reviewer_why": "One complete lament."
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Turns the reader to self-examination for ingratitude.",
+      "reviewer_why": "Calls the reader to remember God's help and give thanks."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "The Discourse is a chain of such laments; this one names ingratitude.",
+      "reviewer_why": "Thanksgiving is the whole subject of the line, in Isaiah's discourse of compunction."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Lament form, 'forgetful of misfortune, pain, and past ordeals'.",
+      "reviewer_why": "The 'Woe to us' form is memorable, though the clause on worthiness is dense."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Each 'Woe' is a separate sentence.",
+      "reviewer_why": "The litany's context fits it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Discourse 29 'Lamentations' is a litany of 'Woe to us' lines (pp. 235-237); each line is a self-contained lament. This one is entirely about ingratitude for God's gifts and help.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

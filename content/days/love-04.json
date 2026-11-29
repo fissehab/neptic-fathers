@@ -39,15 +39,15 @@
       {
         "id": "s1",
         "ref": "Mt 18:33",
-        "tr": "kjv",
-        "quote": "Shouldest not thou also have had compassion on thy fellowservant, even as I had pity on thee",
+        "tr": "rsv",
+        "quote": "Should not you have had mercy on your fellow servant, as I had mercy on you?",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Mt 5:24",
-        "tr": "kjv",
-        "quote": "first be reconciled to thy brother, and then come and offer thy gift",
+        "tr": "rsv",
+        "quote": "first be reconciled to your brother, and then come and offer your gift",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Isaiah Disc. 18, Abba Isaac, rightly named as Cassian's speaker (Conf. 9.22 on the Lord's Prayer), and Maximos Love 1.53 agree on forgiveness before prayer. The meditation's line that our forgiveness is 'not a price paid for God's mercy but the sign that we have truly received it' keeps out a juridical reading. Mt 18:33 and Mt 5:24 checked (Mt 5:24 is Maximos' own citation).",
+      "notes": "Accepted. Isaiah Disc. 18, Abba Isaac, rightly named as Cassian's speaker (Conf. 9.22 on the Lord's Prayer), and Maximos Love 1.53 agree on forgiveness before prayer. The meditation's line that our forgiveness is 'not a price paid for God's mercy but the sign that we have truly received it' keeps out a juridical reading. Mt 18:33 and Mt 5:24 checked (Mt 5:24 is Maximos' own citation). fix round 1 re-check (2026-11-28): Mt 18:33 and Mt 5:24 RSV checked; fit. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

@@ -39,15 +39,15 @@
       {
         "id": "s1",
         "ref": "Luke 17:10",
-        "tr": "kjv",
-        "quote": "We are unprofitable servants: we have done that which was our duty to do",
+        "tr": "rsv",
+        "quote": "We are unworthy servants; we have only done what was our duty",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "2 Cor 10:12",
-        "tr": "kjv",
-        "quote": "they measuring themselves by themselves, and comparing themselves among themselves, are not wise",
+        "tr": "rsv",
+        "quote": "when they measure themselves by one another, and compare themselves with one another, they are without understanding",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Ladder 25.16, Isaac Hom. 57 and Maximos Love 3.14 read in context. Luke 17:10 and 2 Cor 10:12 verified. Fixed in place: the meditation put the clause 'which no one fulfils completely' into Maximos's paraphrase, but Maximos does not say it. The clause was removed. The writer's own later line ('every one of us is still a beginner') is kept as our words.",
+      "notes": "Accepted. Ladder 25.16, Isaac Hom. 57 and Maximos Love 3.14 read in context. Luke 17:10 and 2 Cor 10:12 verified. Fixed in place: the meditation put the clause 'which no one fulfils completely' into Maximos's paraphrase, but Maximos does not say it. The clause was removed. The writer's own later line ('every one of us is still a beginner') is kept as our words. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 17:10 (unworthy servants) and 2 Cor 10:12 RSV (measure themselves by one another ... without understanding); the RSV wording fits the comparison Maximos forbids even better. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

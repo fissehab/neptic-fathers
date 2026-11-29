@@ -33,30 +33,30 @@
     },
     "paragraphs": [
       "When a brother who had sinned was turned out of the church by the priest, St Bessarion rose and went out with him, saying that he too was a sinner. He did not stand above the fallen man but beside him. St Ignatius shows what such humility does in the heart. Through humility and love in our dealings with our neighbour, hardness and callousness are rolled away like a heavy stone from the entrance of a tomb, and the heart revives for communion with God, toward whom it had been dead. Abba Theonas then brings us to the chalice. Knowing ourselves sinners is no reason to keep away from the Lord's Communion; it is a reason to hasten to it more eagerly, seeking a remedy for our wounds with humility of mind and faith, as those who count themselves unworthy of so great a grace.",
-      "On this Thursday the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said: [[s1]]. St Bessarion going out with the excluded brother is a washing of feet. St Peter at first refused to let the Lord wash him, until he learned that without it he would have no part with Christ [[s3]]; we too come to be washed, not because we are clean. The Lord also said why He came: [[s2]]. Abba Theonas teaches us to come to the Mysteries as the sick come to the physician, not as the healthy who need nothing. The question for this holy day is how we will approach."
+      "On this Thursday the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said: [[s1]]. St Bessarion going out with the excluded brother is a washing of feet. St Peter at first refused to let the Lord wash him, until he learned that without it he would have no part in Christ [[s3]]; we too come to be washed, not because we are clean. The Lord also said why He came: [[s2]]. Abba Theonas teaches us to come to the Mysteries as the sick come to the physician, not as the healthy who need nothing. The question for this holy day is how we will approach."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "John 13:14",
-        "tr": "kjv",
-        "quote": "If I then, your Lord and Master, have washed your feet; ye also ought to wash one another's feet",
+        "tr": "rsv",
+        "quote": "If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another’s feet",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Luke 5:31",
-        "tr": "kjv",
-        "quote": "They that are whole need not a physician; but they that are sick",
+        "tr": "rsv",
+        "quote": "Those who are well have no need of a physician, but those who are sick",
         "allusion_keywords": null
       },
       {
         "id": "s3",
         "ref": "John 13:8",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": null,
         "allusion_keywords": [
-          "no part with me"
+          "no part in me"
         ]
       }
     ],
@@ -110,7 +110,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Bessarion 7, Arena ch. 16 and Cassian Conf. 23.21 (Theonas) read in context. Holy Thursday claims (the Mystical Supper, the washing of the feet) are correct, and Theonas's teaching on frequent Communion with humility is Orthodox. John 13:14, John 13:8 (allusion) and Luke 5:31 verified. Fixed in place: John 13:14 follows the washing (John 13:12), so the order was corrected to 'the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said'.",
+      "notes": "Accepted. Bessarion 7, Arena ch. 16 and Cassian Conf. 23.21 (Theonas) read in context. Holy Thursday claims (the Mystical Supper, the washing of the feet) are correct, and Theonas's teaching on frequent Communion with humility is Orthodox. John 13:14, John 13:8 (allusion) and Luke 5:31 verified. Fixed in place: John 13:14 follows the washing (John 13:12), so the order was corrected to 'the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said'. fix round 1 re-check (2026-11-28, theological-reviewer-A): John 13:14 (Teacher), Mt 9:12 and the John 13:8 allusion (no part in me) RSV; our no part in Christ adjusted to match. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -133,6 +133,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

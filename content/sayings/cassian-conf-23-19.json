@@ -13,10 +13,10 @@
     "number": 23,
     "paragraph": 19,
     "abba": null,
-    "label": "Conference 23, ch. 19 (Abba Theonas)"
+    "label": "23.19 (Abba Theonas)"
   },
   "excerpt": {
-    "text": "however far the human mind may have advanced and progressed towards a finer purity of contemplation, so much the more will it see itself to be unclean, as it were in the mirror of its purity, because while the soul raises itself for a loftier vision and as it looks forth yearns for greater things than it performs, it is sure always to despise as inferior and worthless the things in which it is mixed up.",
+    "text": "For however far the human mind may have advanced and progressed towards a finer purity of contemplation, so much the more will it see itself to be unclean, as it were in the mirror of its purity, because while the soul raises itself for a loftier vision and as it looks forth yearns for greater things than it performs, it is sure always to despise as inferior and worthless the things in which it is mixed up.",
     "ocr": false,
     "ocr_corrections": [],
     "page": {
@@ -88,7 +88,7 @@
     "reviewer": "accept",
     "reason": "Reviewer: Accepted.",
     "code": null,
-    "lint_override": null,
+    "lint_override": "Begins with 'For', the true start of the sentence; it names its own subject (the human mind's progress) and needs no antecedent.",
     "theology": null,
     "date": "2026-11-28"
   },

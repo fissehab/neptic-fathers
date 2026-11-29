@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "Rev 3:11",
-        "tr": "kjv",
-        "quote": "hold that fast which thou hast, that no man take thy crown",
+        "tr": "rsv",
+        "quote": "hold fast what you have, so that no one may seize your crown",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theodoros Century 97 (who cites Gen 2:15 himself), Gregory of Sinai On Prayer 3 and Isaiah Disc. 26 verified. Gen 2:15 LXX and Rev 3:11 verified.",
+      "notes": "Accepted. Theodoros Century 97 (who cites Gen 2:15 himself), Gregory of Sinai On Prayer 3 and Isaiah Disc. 26 verified. Gen 2:15 LXX and Rev 3:11 verified. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rev 3:11 RSV (hold fast what you have). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

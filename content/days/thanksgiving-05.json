@@ -1,0 +1,131 @@
+{
+  "id": "thanksgiving-05",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Blessed Is the Thankful Sufferer",
+  "theme": "thanksgiving",
+  "day_theme": "thanks-in-affliction",
+  "sayings": [
+    {
+      "id": "symeon-faith-p0021",
+      "role": "core"
+    },
+    {
+      "id": "brianchaninov-arena-29-p0209",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-copres-002",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Symeon the New Theologian (949-1022), abbot of the monastery of St Mamas in Constantinople, grieves in his discourse On Faith, in the Philokalia, that we neglect the gifts God offers to faith. St Ignatius Brianchaninov (1807-1867), a Russian monk who later became a bishop, teaches in a chapter of The Arena that the troubles God sends are a call to follow Christ with the cross. Abba Copres, a Desert Father of Scetis, was praised by Abba Poemen for giving thanks even when he lay ill; his saying is preserved in the Sayings of the Desert Fathers.",
+  "meditation": {
+    "meanings": {
+      "symeon-faith-p0021": "We were created to pass through gratitude and love from this world's lesser blessings to eternal ones, yet we are ungrateful even for the gifts at hand.",
+      "brianchaninov-arena-29-p0209": "The Christian who surrenders to God's will thanks Him for the cross, and then faith and consolation make his sufferings a source of delight.",
+      "ward-copres-002": "Blessed is the one who bears affliction with thankfulness."
+    },
+    "paragraphs": [
+      "St Symeon names the purpose for which we were made: to receive lesser blessings in this world and, through gratitude and love for God, to come to great and eternal blessings in the life to come. Yet, he laments, far from caring for the blessings in store, we are ungrateful even for those at hand, and having been given more, we deserve a heavier judgment. St Ignatius shows the gratitude that reaches even the cross. When a Christian surrenders himself to God's will, denies himself and casts all his cares on Him, he thanks and glorifies God for the cross; then faith and unspeakable consolation appear in his heart, and his earthly sufferings become a source of delight. Abba Copres seals the day in a single beatitude: blessed is he who bears affliction with thankfulness.",
+      "St Symeon's warning and St Ignatius's consolation belong together: the ingratitude that overlooks small gifts is the same blindness that resents the cross, and the thankfulness that learns to see the one learns in time to see the other. The Apostle describes this paradox from his own life: [[s1]]. Gratitude learned in the gifts at hand, our daily bread, the people near us, the breath of each morning, becomes the strength that keeps thanks alive when the cross comes. The psalmist adds the hope that sustains it: [[s2]]. The one who thanks God today for what is at hand is being made ready to bless Him tomorrow in whatever He permits."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "2 Cor 6:10",
+        "tr": "rsv",
+        "quote": "as sorrowful, yet always rejoicing; as poor, yet making many rich; as having nothing, and yet possessing everything",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 33:19",
+        "tr": "brenton",
+        "quote": "Many are the afflictions of the righteous: but out of them all the Lord will deliver them",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What blessing at hand have I taken for granted, and how can I thank God for it before evening?",
+  "coherence": {
+    "agreement": "We were created to receive God's blessings with gratitude and love, yet we are ungrateful even for those at hand; the one who surrenders to God's will thanks Him even for the cross, and then suffering becomes consolation, so blessed is he who bears affliction with thankfulness.",
+    "roles": {
+      "core": "St Symeon gives the core: this is our purpose, that through gratitude and love for God we pass from lesser blessings here to eternal ones; but we are ungrateful even for those at hand.",
+      "deepening": "St Ignatius deepens it: the Christian who surrenders to God's will thanks and glorifies Him for the cross, and then faith and consolation make earthly sufferings a delight.",
+      "application": "Abba Copres gives it in one line: 'Blessed is he who bears affliction with thankfulness.'"
+    },
+    "no_distortion": "'World' in Symeon is this present life (world-creation); 'the cross' in Ignatius is the sufferings each disciple is given.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern gratitude, culminating in thanks in affliction.",
+        "agreement": "Consistent: Ignatius shows how the gratitude Symeon calls our purpose reaches even to the cross, and Copres blesses it.",
+        "progression": "Purpose of life, gratitude for the cross, a short beatitude to carry.",
+        "voices": "Byzantine, Russian and desert voices.",
+        "fit": "Copres' line is very short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Thankfulness in affliction; Symeon's core is about gratitude for present blessings and our ingratitude, and does not mention affliction.",
+        "agreement": "Consistent: Symeon on ingratitude, Ignatius on thanks for the cross and Copres on thankful bearing do not pull apart.",
+        "progression": "The purpose of gratitude, then thanks for the cross opening into consolation, then Copres's beatitude. Copres is a fitting seal, though more a blessing than a practice.",
+        "voices": "Three different Fathers (symeon-new-theologian, ignatius-brianchaninov, copres); 3 era buckets (byzantine-neptic, egyptian-desert, russian-athonite).",
+        "fit": "Symeon is long and severe ('worse than the demons'); Copres is 11 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4); every saying read in its source context.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted (full review, new day). Sayings read in context: Symeon On Faith p. 21 (Philokalia vol. 4; the lament on ingratitude, 'greater punishment... greater blessings', rendered faithfully as 'a heavier judgment'), Brianchaninov Arena ch. 29 p. 209 (thanksgiving for the cross opening into consolation; next sentence on a sorrowless life agrees), Copres 2 (Ward p. 118; Copres 1, Poemen on his thanks in illness, supports the context note). Context note facts correct. The synthesis (ingratitude for small gifts and resentment of the cross are one blindness) is a fair joining of Symeon and Ignatius, not stretching either. 2 Cor 6:10 (RSV) and Ps 33:19 (Brenton) checked and fit. Untagged; no seasonal wording. No changes.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "publish",
+        "by": "composer",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

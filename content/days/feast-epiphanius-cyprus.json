@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "1 Thess 5:17",
-        "tr": "kjv",
-        "quote": "Pray without ceasing",
+        "tr": "rsv",
+        "quote": "Pray constantly",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Epiphanius 3, Theodoros Century 60 and Lucius 1 read in context. Life facts agree with Ward's headnote and saints.json (born in Palestine, monastery at Besanduk, bishop of Salamis, †403). Lucius was abbot of the Enaton (Ward); the context 'monk of the Enaton' is acceptable. Theodoros's date agrees with the Philokalia note ('? 9th century', bishop of Edessa). Ps 50:1 (Lucius's prayer is its opening) and 1 Thess 5:17 verified. Fixed in place: the abbot only says 'we are very careful to recite Terce, Sext and None'; 'monks who were proud of keeping' read pride into the saying, now 'monks who assured him they were careful to keep'.",
+      "notes": "Accepted. Epiphanius 3, Theodoros Century 60 and Lucius 1 read in context. Life facts agree with Ward's headnote and saints.json (born in Palestine, monastery at Besanduk, bishop of Salamis, †403). Lucius was abbot of the Enaton (Ward); the context 'monk of the Enaton' is acceptable. Theodoros's date agrees with the Philokalia note ('? 9th century', bishop of Edessa). Ps 50:1 (Lucius's prayer is its opening) and 1 Thess 5:17 verified. Fixed in place: the abbot only says 'we are very careful to recite Terce, Sext and None'; 'monks who were proud of keeping' read pride into the saying, now 'monks who assured him they were careful to keep'. fix round 1 re-check (2026-11-28): 1 Thess 5:17 RSV ('Pray constantly') checked; 'fulfils the Apostle's command' fits. Feast day, no seasonal wording. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

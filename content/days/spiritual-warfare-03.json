@@ -37,8 +37,8 @@
       {
         "id": "s1",
         "ref": "Matt 10:28",
-        "tr": "kjv",
-        "quote": "And fear not them which kill the body, but are not able to kill the soul",
+        "tr": "rsv",
+        "quote": "And do not fear those who kill the body but cannot kill the soul",
         "allusion_keywords": null
       },
       {
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theodore (Conf. 6.3, good/bad/indifferent), Isaac (end of Hom. 2, where 'fear for the body' is listed among the passions, which supports P1) and Shenouda (fox and drum; God restrains the devil, Job) verified. Matt 10:28 and Ps 26:1 LXX verified; Shenouda himself cites Ps 27:1 just before the saying.",
+      "notes": "Accepted. Theodore (Conf. 6.3, good/bad/indifferent), Isaac (end of Hom. 2, where 'fear for the body' is listed among the passions, which supports P1) and Shenouda (fox and drum; God restrains the devil, Job) verified. Matt 10:28 and Ps 26:1 LXX verified; Shenouda himself cites Ps 27:1 just before the saying. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

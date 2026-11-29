@@ -62,7 +62,7 @@ export function makeContent() {
           "First synthetic paragraph naming Abba Poemen. The psalmist prays [[s1]].",
           "Second synthetic paragraph [[f1]]. It closes here.",
         ],
-        scripture: [{ id: "s1", ref: "Ps 50:17", display_ref: "Ps 50:17 (51:17 KJV)", tr: "brenton", quote: "O Lord, thou shalt open my lips" }],
+        scripture: [{ id: "s1", ref: "Ps 50:17", display_ref: "Ps 50:17 (51:17 Hebrew)", tr: "brenton", quote: "O Lord, thou shalt open my lips" }],
         fathers: [{ id: "f1", mode: "paraphrase", saint: "john-climacus", work: "ladder", ref: { kind: "step", number: 25, label: "Step 25" } }],
       },
       question: "What synthetic question will you carry today?",

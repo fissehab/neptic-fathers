@@ -37,8 +37,8 @@
       {
         "id": "s1",
         "ref": "2 Cor 11:14",
-        "tr": "kjv",
-        "quote": "And no marvel; for Satan himself is transformed into an angel of light",
+        "tr": "rsv",
+        "quote": "And no wonder, for even Satan disguises himself as an angel of light",
         "allusion_keywords": null
       },
       {
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with small fixes in our words. Fixed: (1) Silouan says 'Humble yourself, and the light will disappear'; our P1 and the meaning said 'a false light' / 'the false light', which adds a qualifier he does not use. Both now follow his wording. (2) 'ed.' in the context note spelled out as 'edited by'. (3) 'are the first fruits St Gregory lists' changed to 'are among the first fruits' (tears come first in his list). Gregory of Sinai Signs of Grace 9 and Unseen Warfare II.23 verified. 2 Cor 11:14 and Ps 50:17 LXX verified.",
+      "notes": "Accepted with small fixes in our words. Fixed: (1) Silouan says 'Humble yourself, and the light will disappear'; our P1 and the meaning said 'a false light' / 'the false light', which adds a qualifier he does not use. Both now follow his wording. (2) 'ed.' in the context note spelled out as 'edited by'. (3) 'are the first fruits St Gregory lists' changed to 'are among the first fruits' (tears come first in his list). Gregory of Sinai Signs of Grace 9 and Unseen Warfare II.23 verified. 2 Cor 11:14 and Ps 50:17 LXX verified. fix round 1 re-check (2026-11-28, theological-reviewer-A): 2 Cor 11:14 RSV (Satan disguises himself). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

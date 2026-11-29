@@ -37,15 +37,15 @@
       {
         "id": "s1",
         "ref": "Matt 5:24",
-        "tr": "kjv",
-        "quote": "Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift",
+        "tr": "rsv",
+        "quote": "Leave your gift there before the altar and go; first be reconciled to your brother, and then come and offer your gift",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Matt 5:44",
-        "tr": "kjv",
-        "quote": "pray for them which despitefully use you, and persecute you",
+        "tr": "rsv",
+        "quote": "pray for those who persecute you",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Isaac of the Cells 9, Diadochos 15 and Maximos Love 3.90 read in context. Life facts (priest of the Cells, late 4th-early 5th c.) agree with Ward and saints.json. Matt 5:24 and 5:44 verified.",
+      "notes": "Accepted. Isaac of the Cells 9, Diadochos 15 and Maximos Love 3.90 read in context. Life facts (priest of the Cells, late 4th-early 5th c.) agree with Ward and saints.json. Matt 5:24 and 5:44 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

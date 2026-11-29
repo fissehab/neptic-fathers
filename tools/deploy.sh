@@ -3,9 +3,10 @@
 # for the leak guard. LexiMaster's approach: ONE commit of site/ on gh-pages, force-pushed
 # over the last one, so the repository never grows with rebuilds.
 #
-#     make check && make site && make deploy        (or: make release)
+#     make ledger && make snapshot && make check && make site && make deploy   (or: make release)
 #
-# Steps: 1 fissehab token (tools/gh_owner.sh); 2 make check; 3 leak guard over site/;
+# Steps: 1 fissehab token (tools/gh_owner.sh); 2 schedule snapshot current, then make check;
+# 3 leak guard over site/;
 # 4 refuse source_books/, work/, PDFs, EPUBs, files of 5 MB or more and "holybooks.com";
 # 5 one commit-tree of site/, force-pushed to gh-pages; 6 list share pages whose OG tags changed.
 set -eu
@@ -17,14 +18,30 @@ PY=${PY:-.venv/bin/python}
 # 1. the owner's token, verified
 . tools/gh_owner.sh
 
-# 2. the full gate
+# 2. the schedule snapshot must match the published roster (a deploy without one rewrites the
+#    dates readers have already seen), and no day may vanish without a withdrawal record;
+#    then the full gate (which repeats the snapshot check).
+"$PY" tools/schedule_snapshot.py --check || {
+  echo "deploy: the schedule snapshot is stale or a day vanished; run 'make snapshot' (and withdraw, never delete, days), then 'make site'" >&2
+  exit 1
+}
 make check
+
+# 2b. site/ must carry the current schedule state (built after the last 'make snapshot')
+"$PY" - <<'PYEOF' || { echo "deploy: site/ was built before the newest schedule snapshot; run 'make site' again" >&2; exit 1; }
+import json, sys
+m = json.load(open("site/data/manifest.json"))
+built = json.load(open("site/data/" + m["files"]["content"])).get("schedule_state")
+sys.exit(0 if built == json.load(open("content/schedule_state.json")) else 1)
+PYEOF
 
 # 3. the leak guard over what is about to be published
 "$PY" tools/leak_guard.py --site
 
-# 4. never publish the books or anything that looks like them
-if git log --all --oneline -- source_books work '*.pdf' '*.epub' | grep -q .; then
+# 4. never publish the books or anything that looks like them.
+#    source_books/ and work/ are checked in the code history only: the gh-pages branch
+#    legitimately holds the site's own /work/<id>/ book pages. PDFs and EPUBs are refused anywhere.
+if { git log --exclude='refs/heads/gh-pages' --exclude='refs/remotes/*/gh-pages' --all --oneline -- ':(top)source_books' ':(top)work'; git log --all --oneline -- '*.pdf' '*.epub'; } | grep -q .; then
   echo "deploy: git history contains source_books/, work/, a PDF or an EPUB; refusing" >&2; exit 1
 fi
 bad=$(find site -type f \( -iname '*.pdf' -o -iname '*.epub' -o -size +5119k \) | head -5)

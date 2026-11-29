@@ -13,10 +13,10 @@
     "number": 23,
     "paragraph": 2,
     "abba": null,
-    "label": "Homily 23, ¶2"
+    "label": "23"
   },
   "excerpt": {
-    "text": "The movements of the tongue and the heart in prayer are keys; what comes after them, however, is the entrance into secret chambers. Here let every mouth, every tongue become silent, and let the heart (the treasury of the thoughts), and the intellect (the ruler of the senses), and the mind (that swift-winged and most shameless bird), and their every device be still. Here let those who seek tarry, for the Master of the house has come",
+    "text": "The movements of the tongue and the heart in prayer are keys; what comes after them, however, is the entrance into secret chambers. Here let every mouth, every tongue become silent, and let the heart (the treasury of the thoughts), and the intellect (the ruler of the senses), and the mind (that swift-winged and most shameless bird), and their every device be still. Here let those who seek tarry, for the Master of the house has come.",
     "ocr": false,
     "ocr_corrections": [],
     "page": {
@@ -24,7 +24,15 @@
       "printed_end": 116,
       "pdf": 232,
       "scheme": "printed"
-    }
+    },
+    "layer_corrections": [
+      {
+        "source": "come\"",
+        "excerpt": "come.",
+        "pdf_page": 232,
+        "checked": "compared with the page image (tools/page_image.py) by the CONTENT stream, 2026-11-28"
+      }
+    ]
   },
   "source_note": null,
   "teaching": "Words of prayer are keys to an inner chamber where all falls silent before the Master.",

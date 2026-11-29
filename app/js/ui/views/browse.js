@@ -1,11 +1,13 @@
 // Explore and the browse pages (DESIGN §2.3, 02_ui_ux §8): Themes first,
 // then Saints, Works and Scripture; search; reading paths; lives; glossary.
-// Counts are content counts, never "read" counts.
+// Counts are content counts, never "read" counts; a path shows only where the
+// reader is in it ("At day 3 of 7"), which is what "Continue" needs.
 
 import { h, icon } from "../dom.js";
 import { ctx, href, listSaying, dayRow, pageTitle, backLink } from "../blocks.js";
 import { BOOKS, parseRef, displayRef, TR_LABEL } from "../format.js";
 import * as pathsStore from "../../store/paths.js";
+import { attribution, personWithPrefix } from "../../core/citation.js";
 
 const byName = (a, b) => a.localeCompare(b, "en", { sensitivity: "base" });
 
@@ -33,18 +35,64 @@ export function renderExplore(query) {
   const by = EXPLORE_TABS.some(([k]) => k === query.by) ? query.by : "themes";
   const el = h("div");
   el.append(pageTitle("Explore"), searchForm());
+  // Reading paths, Lives and the Glossary first (ux M2): a daily reader's way
+  // back into a path is the top row, not 5,000 px down.
+  el.append(exploreStart());
+  el.append(h("h2", { class: "section-title" }, "Browse"));
   const nav = h("ul", { class: "subnav", "aria-label": "Browse by" });
   for (const [k, label] of EXPLORE_TABS) {
     nav.append(h("li", null, h("a", { class: "chip", href: href("explore", {}, k === "themes" ? null : { by: k }), "aria-current": k === by ? "page" : null }, label)));
   }
   el.append(nav);
   el.append({ themes: themesList, saints: saintsList, works: worksList, scripture: scriptureList }[by]());
-  el.append(h("h2", { class: "section-title" }, "Further reading"),
-    h("ul", { class: "rows" },
-      h("li", null, h("a", { class: "row", href: href("paths") }, h("span", { class: "row-title" }, "Reading paths"), h("span", { class: "row-meta" }, "Short guided series of days"))),
-      h("li", null, h("a", { class: "row", href: href("lives") }, h("span", { class: "row-title" }, "Lives of the Fathers"), h("span", { class: "row-meta" }, "Brief lives, in our words"))),
-      h("li", null, h("a", { class: "row", href: href("glossary") }, h("span", { class: "row-title" }, "Glossary"), h("span", { class: "row-meta" }, "Ascetic terms explained")))));
   return { el, title: "Explore" };
+}
+
+// Where a reader is in each path: {pathId: {pos, updated}} from the store.
+async function pathProgress() {
+  try {
+    const rows = await pathsStore.list();
+    return new Map(rows.map((r) => [r.path_id, r]));
+  } catch { return new Map(); }
+}
+
+function liveDaysOf(store, p) {
+  return (p.days || []).map((d) => store.day(d)).filter((d) => d && store.isLive(d));
+}
+
+// "At day 3 of 7" for a path begun (its place, not a score), "Finished" at the end, else "7 days".
+export function progressText(pos, total) {
+  if (pos == null) return `${total} ${total === 1 ? "day" : "days"}`;
+  if (pos + 1 >= total) return `Finished · ${total} days`;
+  return `At day ${pos + 1} of ${total}`;
+}
+
+function exploreStart() {
+  const store = ctx.store;
+  const wrap = h("section", { class: "explore-start", "aria-labelledby": "explore-paths-h" });
+  wrap.append(h("h2", { id: "explore-paths-h", class: "section-title" }, "Reading paths"));
+  const cont = h("div", { class: "path-continue" });
+  wrap.append(cont);
+  const ul = h("ul", { class: "rows" });
+  ul.append(h("li", null, h("a", { class: "row", href: href("paths") }, h("span", { class: "row-title" }, "All reading paths ›"), h("span", { class: "row-meta" }, "Short guided series of days"))));
+  ul.append(h("li", null, h("a", { class: "row", href: href("lives") }, h("span", { class: "row-title" }, "Lives of the Fathers ›"), h("span", { class: "row-meta" }, "Brief lives, in our words"))));
+  ul.append(h("li", null, h("a", { class: "row", href: href("glossary") }, h("span", { class: "row-title" }, "Glossary ›"), h("span", { class: "row-meta" }, "Ascetic terms explained"))));
+  wrap.append(ul);
+  pathProgress().then((prog) => {
+    // The path read most recently and not yet finished.
+    const current = [...prog.values()].sort((a, b) => (a.updated < b.updated ? 1 : -1)).map((r) => {
+      const p = store.paths.get(r.path_id);
+      const days = p ? liveDaysOf(store, p) : [];
+      return p && r.position + 1 < days.length ? { p, days, pos: r.position } : null;
+    }).find(Boolean);
+    if (!current) return;
+    const { p, days, pos } = current;
+    const next = days[pos + 1];
+    cont.append(h("a", { class: "row path-continue-row", href: href("day", { id: next.id }, { path: p.id }) },
+      h("span", { class: "row-title" }, `Continue: day ${pos + 2} of ${days.length} ›`),
+      h("span", { class: "row-meta" }, `${p.title} · ${next.title}`)));
+  });
+  return wrap;
 }
 
 function daysOfTheme(store, id) {
@@ -164,7 +212,10 @@ export function renderSaint(id) {
   const el = h("div");
   el.append(backLink(), pageTitle(p.name_line));
   if (p.descriptor) el.append(h("p", { class: "meta" }, p.descriptor));
-  if (p.attribution_prefix) el.append(h("p", { class: "note" }, `Sayings appear as: ${p.attribution_prefix} ${p.name_line}`));
+  if (p.attribution_prefix || p.kind === "editors") {
+    const a = attribution(p, { work: store.work((p.works || [])[0]) });
+    el.append(h("p", { class: "note" }, `Sayings appear as: ${personWithPrefix(a.prefix, a.name)}`));
+  }
   if (p.life) el.append(h("section", { class: "prose", "aria-labelledby": "life-h" }, h("h2", { id: "life-h", class: "section-title" }, "Life"),
     ...String(p.life).split(/\n\s*\n/).map((x) => h("p", null, x)), h("p", { class: "note" }, "Written for this app.")));
   const sayings = store.mainSayings().filter((s) => (s.speaker || s.saint) === id || s.saint === id);
@@ -239,7 +290,7 @@ export function renderScripture(slug) {
     li.append(h("ul", { class: "rows" }, r.days.map((d) => h("li", null, dayRow(d)))));
     ul.append(li);
   }
-  el.append(h("p", { class: "note" }, "Each passage lists the days whose meditation cites it. Psalms are numbered as in the Septuagint, with the King James number in brackets."), ul);
+  el.append(h("p", { class: "note" }, "Each passage lists the days whose meditation cites it. Psalms are numbered as in the Septuagint, with the Hebrew numbering (as in the RSV) in brackets."), ul);
   const list = scriptureIndex(store).map(({ book: b }) => [b.name, href("scripture", { book: b.slug })]);
   return { el: split(list, href("scripture", { book: slug }), el, "Books of Scripture"), title: book.name };
 }
@@ -249,10 +300,20 @@ export function renderPaths() {
   const el = h("div");
   el.append(pageTitle("Reading paths"), h("p", { class: "lede" }, "Short guided series of days. Opening a path never changes the day shown on Today."));
   const ul = h("ul", { class: "rows" });
+  const metas = new Map();
   for (const p of store.paths.values()) {
-    const meta = h("span", { class: "row-meta" }, `${(p.days || []).length} days`);
+    const total = liveDaysOf(store, p).length;
+    const meta = h("span", { class: "row-meta" }, progressText(null, total));
+    metas.set(p.id, [meta, total]);
     ul.append(h("li", null, h("a", { class: "row", href: href("path", { id: p.id }) }, h("span", { class: "row-title" }, p.title), meta)));
   }
+  // Progress for paths already begun (ux M2).
+  pathProgress().then((prog) => {
+    for (const [id, [meta, total]] of metas) {
+      const r = prog.get(id);
+      if (r) meta.textContent = progressText(r.position, total);
+    }
+  });
   el.append(store.paths.size ? ul : h("p", { class: "empty" }, "No reading paths yet."));
   return { el, title: "Reading paths" };
 }

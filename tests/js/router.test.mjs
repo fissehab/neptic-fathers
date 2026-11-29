@@ -75,3 +75,36 @@ test("the share alias is not shareable and carries noindex; shortcuts match DESI
   assert.equal(alias.shareable, false);
   assert.deepEqual(doc.shortcuts.map((s) => s.url), ["./today/", "./journal/"]);
 });
+
+// Every real content ID must route and build a link (web_best_practices H3: work IDs
+// such as "mark_counsels" carry "_" and once sent /credits/ and /work/<id>/ to not-found).
+test("every real content ID round-trips through href() and match()", async () => {
+  const { readdirSync } = await import("node:fs");
+  const root = new URL("../../content/", import.meta.url);
+  const reg = (f, k) => JSON.parse(readFileSync(new URL(f, root), "utf8"))[k].map((x) => x.id);
+  const files = (dir) => readdirSync(new URL(dir, root)).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5));
+  const sets = {
+    work: reg("works.json", "works"),
+    saint: reg("saints.json", "saints"),
+    theme: reg("themes.json", "themes"),
+    path: reg("paths.json", "paths"),
+    day: files("days/"),
+    saying: files("sayings/"),
+  };
+  assert.ok(sets.work.some((id) => id.includes("_")), "the registry still has an underscore ID to guard");
+  for (const [name, ids] of Object.entries(sets)) {
+    assert.ok(ids.length > 0, name);
+    for (const id of ids) {
+      const url = "/neptic-fathers/" + r.href(name, { id });
+      const m = r.match(url);
+      assert.equal(m.name, name, url);
+      assert.equal(m.params.id, id, url);
+    }
+  }
+  assert.equal(r.match("/neptic-fathers/credits/").view, "credits");
+  assert.equal(r.match("/neptic-fathers/work/mark_counsels/").params.id, "mark_counsels");
+  for (const bad of ["_x", "x_", "a__b", "a-_b", "A_b"]) {
+    assert.throws(() => r.href("work", { id: bad }), bad);
+    assert.equal(r.match(`/neptic-fathers/work/${bad}/`).view, "notfound", bad);
+  }
+});

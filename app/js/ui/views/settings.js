@@ -28,13 +28,16 @@ export function renderSettings() {
 
   // ---- appearance
   el.append(radios("theme", "Theme", [["auto", "Auto"], ["light", "Light"], ["sepia", "Sepia"], ["dark", "Dark"]], settings.get("theme"), (v) => {
-    settings.reset("themeOverride");
     settings.set("theme", v);
     evening.hidden = v !== "auto";
   }));
-  const evening = radios("evening", "In the evening (19:00–06:00)", [["sepia", "Sepia"], ["dark", "Dark"], ["off", "No change"]], settings.get("eveningTheme"), (v) => settings.set("eveningTheme", v));
+  const evening = radios("evening", "In the evening (about sunset to sunrise)", [["sepia", "Sepia"], ["dark", "Dark"], ["off", "No change"]], settings.get("eveningTheme"), (v) => settings.set("eveningTheme", v));
   evening.hidden = settings.get("theme") !== "auto";
   el.append(evening);
+  // The day's theme words in the sayings (on by default).
+  const hl = h("input", { type: "checkbox", id: "highlight-theme", checked: settings.get("highlightTheme") });
+  hl.addEventListener("change", () => settings.set("highlightTheme", hl.checked));
+  el.append(h("label", { class: "switch", for: "highlight-theme" }, hl, "Highlight the day's theme"));
   el.append(radios("textsize", "Text size", settings.TEXT_SIZES.map((s) => [s, `${s}%`]), settings.get("textSize"), (v) => settings.set("textSize", v)));
 
   // ---- listening (the audio module owns voice, speed and mode)
@@ -55,7 +58,7 @@ export function renderSettings() {
     const rates = [0.7, 0.8, 0.9, 1, 1.1, 1.25];
     const cur = player.getRate();
     listen.append(radios("rate", "Speed", rates.map((r) => [r, `${r}×`]), rates.reduce((a, b) => (Math.abs(b - cur) < Math.abs(a - cur) ? b : a)), (v) => player.setRate(v)));
-    listen.append(radios("listenmode", "Listen plays", [["sayings", "Sayings only"], ["full", "Full lesson"]], player.getMode(), (v) => player.setMode(v)));
+    listen.append(radios("listenmode", "Listen plays", [["sayings", "Sayings only"], ["full", "Full lesson"]], player.getMode("day"), (v) => player.setMode(v, "day")));
   } else {
     listen.append(h("p", { class: "note" }, "Listening isn't available in this browser."));
   }
@@ -76,7 +79,7 @@ function reminderControls() {
   const fs = h("fieldset", null, h("legend", null, "Morning reminder"));
   const sup = reminderSupport();
   if (!sup.supported) {
-    fs.append(h("p", { class: "note" }, "Free scheduled reminders are not available on iPhone and iPad, in Safari or in Firefox. Open the app each morning, or use the Today shortcut on your home screen."));
+    fs.append(h("p", { class: "note" }, sup.note || "Free scheduled reminders are not available in this browser."));
     return fs;
   }
   const cur = settings.get("reminder");
@@ -85,7 +88,7 @@ function reminderControls() {
   const status = h("p", { class: "note" });
   fs.append(h("label", { class: "switch" }, input, "Remind me each morning"),
     h("div", { class: "field" }, h("label", { for: "reminder-time" }, "After"), time), status,
-    h("p", { class: "note" }, "The reminder shows today's theme and, when it is short, one saying in full. Browsers decide the exact moment, so it may come some time after the hour you choose. It works only in the installed app."));
+    h("p", { class: "note" }, sup.note || "Browsers decide the exact moment of a reminder."));
   const apply = async (enabled) => {
     const r = await setReminder({ enabled, time: time.value || "07:00" });
     input.checked = r.enabled;
@@ -101,7 +104,7 @@ export function dataControls({ compact = false } = {}) {
   const wrap = h("div");
   const withHistory = h("input", { type: "checkbox" });
   const exportBtn = h("button", { type: "button", class: "btn" }, "Export");
-  const file = h("input", { type: "file", accept: "application/json,.json", class: "sr-only", id: compact ? "import-file-j" : "import-file", "aria-label": "Import a backup file", tabindex: "-1" });
+  const file = h("input", { type: "file", accept: "application/json,.json", class: "sr-only", id: compact ? "import-file-j" : "import-file", "aria-hidden": "true", tabindex: "-1" });
   const importBtn = h("button", { type: "button", class: "btn" }, "Import");
   exportBtn.addEventListener("click", async () => {
     try {
@@ -127,14 +130,15 @@ export function dataControls({ compact = false } = {}) {
     try {
       const s = await backup.importBackup(await f.text());
       const added = s.journalAdded + s.journalConflicts;
-      toast(`Backup merged: ${added} journal ${added === 1 ? "entry" : "entries"}, ${s.favoritesAdded} favorites added.`);
+      if (!added && !s.favoritesAdded && !s.historyAdded && !s.pathsUpdated) toast("Everything in this file is already here.");
+      else toast(`Backup merged: ${added} journal ${added === 1 ? "entry" : "entries"}, ${s.favoritesAdded} ${s.favoritesAdded === 1 ? "favorite" : "favorites"} added.`);
       document.dispatchEvent(new CustomEvent("nf:data-changed"));
     } catch (e) {
       toast(e && e.name === "BackupError" ? e.message : "The backup could not be read.");
     }
   });
-  wrap.append(h("div", { class: "choices" }, exportBtn, importBtn, file),
-    h("label", { class: "switch" }, withHistory, "Include reading history in the export"),
+  wrap.append(h("label", { class: "switch" }, withHistory, "Include reading history in the export"),
+    h("div", { class: "choices" }, exportBtn, importBtn, file),
     h("p", { class: "note" }, "Export saves your journal, favorites and reading-path positions to a file. Import merges a file into what is already here; nothing is overwritten."));
   if (!compact) {
     const erase = h("button", { type: "button", class: "btn btn-danger" }, "Erase all");

@@ -46,12 +46,13 @@ ledger: ## The quotation ledger (writes content/ledger.json and docs/quotation_t
 leak: ## Full leak guard over tracked files, outgoing commits and site/ (local; needs work/corpus)
 	$(PY) tools/leak_guard.py --tracked --site
 
-check: ## Schemas, IDs, verification freshness, Scripture, Psalm map, ledger, lints, feast gate, budgets, reduced leak check
+check: ## The full gate; writes nothing: schemas, cross-references, snapshot freshness, verification, Scripture, Psalm map, ledger, lints, feast gate, budgets, reduced leak check
 	$(PY) tools/validate.py
+	$(PY) tools/schedule_snapshot.py --check
 	$(PY) tools/verify_quotes.py --check
 	$(PY) tools/verify_scripture.py
 	$(PY) tools/psalm_map.py --check
-	$(PY) tools/quote_ledger.py
+	$(PY) tools/quote_ledger.py --check
 	$(PY) tools/lint_excerpts.py --quiet
 	$(PY) tools/lint_days.py --release
 	$(PY) tools/leak_guard.py --reduced
@@ -85,15 +86,26 @@ e2e: ## Playwright end-to-end tests, Chromium and WebKit: the built fixture site
 reports: ## Review documents (selected/rejected passages, commentary review)
 	$(PY) tools/reports.py
 
-snapshot: ## Append a release snapshot to content/schedule_state.json
-	$(PY) tools/schedule_snapshot.py
+snapshot: ## Append a release snapshot when the roster changed (REBASE=1 regenerates the single base snapshot)
+	$(PY) tools/schedule_snapshot.py $(if $(REBASE),--rebase)
 
-release: ## ingest check -> verify -> leak guard -> check -> test -> snapshot -> site -> e2e -> deploy
+release: ## ingest check -> verify -> ledger -> snapshot -> leak guard -> check -> test -> site -> e2e -> deploy
 	$(PY) tools/ingest.py --report
 	$(PY) tools/verify_quotes.py --all
+	$(MAKE) ledger snapshot
 	$(PY) tools/leak_guard.py --tracked
-	$(MAKE) check test snapshot site e2e
+	$(MAKE) check test site e2e
 	sh tools/deploy.sh
 
 deploy: ## Publish site/ to gh-pages as fissehab (one commit, force-pushed; leak guard first)
 	sh tools/deploy.sh
+
+# ---- recorded audio (local; Kokoro af_heart in work/tts/venv; files in work/tts/out, never committed)
+TTS_PY   ?= work/tts/venv/bin/python
+.PHONY: audio verify-audio
+
+audio: ## Generate the recorded Listen audio (Kokoro af_heart; incremental) into work/tts/out
+	$(TTS_PY) tools/gen_audio.py
+
+verify-audio: ## Transcribe and check every recorded file, re-render failures; writes work/tts/verify_report.md
+	$(TTS_PY) tools/verify_audio.py

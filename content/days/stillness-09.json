@@ -33,14 +33,14 @@
     },
     "paragraphs": [
       "St Theophan sets the needs of the spirit above all others. When they are met, there is peace even if other needs go unmet; when they are not, there is no peace however richly everything else is supplied. That is why, he says, their satisfaction is called the one thing needful. Fr Matthew describes what it is like when this need is met. When the love of God warms the heart, it holds not only the mind or the senses but the whole person, and brings a repose and quietude that are nothing other than paradise, the security of living in the presence of almighty God. St Diadochos then shows how this warmth is kept. When the door of a steam bath is left open, the heat quickly escapes; so the soul that wants to say many things lets its remembrance of God escape through the door of speech, even when all it says is good. What has been warmed by love is guarded by restraint.",
-      "Theophan's phrase comes from the Lord's words in the house of Martha and Mary: [[s1]]. Martha's service was not evil, yet she was troubled about many things, while Mary sat at the Lord's feet and listened. Solomon gives the warning that Diadochos makes vivid: [[s2]]. Even good words, multiplied, can scatter the heart's warmth. The practice for today is to guard one warm moment of prayer by keeping silence afterward, rather than spending it at once in talk."
+      "Theophan's phrase comes from the Lord's words in the house of Martha and Mary: [[s1]]. Martha's service was not evil, yet she was anxious and troubled about many things, while Mary sat at the Lord's feet and listened. Solomon gives the warning that Diadochos makes vivid: [[s2]]. Even good words, multiplied, can scatter the heart's warmth. The practice for today is to guard one warm moment of prayer by keeping silence afterward, rather than spending it at once in talk."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Luke 10:41-42",
-        "tr": "kjv",
-        "quote": "Martha, Martha, thou art careful and troubled about many things: But one thing is needful: and Mary hath chosen that good part, which shall not be taken away from her",
+        "tr": "rsv",
+        "quote": "Martha, Martha, you are anxious and troubled about many things; one thing is needful. Mary has chosen the good portion, which shall not be taken away from her",
         "allusion_keywords": null
       },
       {
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theophan Letter 18 ('the one thing needful'), Matthew the Poor (Bridling the Mind) and Diadochos 70 verified. Luke 10:41-42 and Prov 10:19 LXX verified.",
+      "notes": "Accepted. Theophan Letter 18 ('the one thing needful'), Matthew the Poor (Bridling the Mind) and Diadochos 70 verified. Luke 10:41-42 and Prov 10:19 LXX verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Luke 10:41-42 RSV; 'anxious and troubled' matches. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

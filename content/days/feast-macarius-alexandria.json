@@ -37,15 +37,15 @@
       {
         "id": "s1",
         "ref": "Rom 14:4",
-        "tr": "kjv",
-        "quote": "Who art thou that judgest another man's servant? to his own master he standeth or falleth",
+        "tr": "rsv",
+        "quote": "Who are you to pass judgment on the servant of another? It is before his own master that he stands or falls",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Rom 13:10",
-        "tr": "kjv",
-        "quote": "Love worketh no ill to his neighbour: therefore love is the fulfilling of the law",
+        "tr": "rsv",
+        "quote": "Love does no wrong to a neighbor; therefore love is the fulfilling of the law",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Macarius of Alexandria 2, Poemen 27 and Arena ch. 36 read in context. Life facts (priest of the Cells, austerity, visit to Pachomius, †c. 393) agree with Ward's headnote and saints.json. Rom 14:4 and 13:10 verified. The set keeps a superior's duty to correct apart from condemnation, as Macarius's 1 Cor 5:12-13 requires.",
+      "notes": "Accepted. Macarius of Alexandria 2, Poemen 27 and Arena ch. 36 read in context. Life facts (priest of the Cells, austerity, visit to Pachomius, †c. 393) agree with Ward's headnote and saints.json. Rom 14:4 and 13:10 verified. The set keeps a superior's duty to correct apart from condemnation, as Macarius's 1 Cor 5:12-13 requires. fix round 1 re-check (2026-11-28): Rom 14:4 and Rom 13:10 RSV checked; surrounding sentences fit. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

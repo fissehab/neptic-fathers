@@ -31,21 +31,21 @@
     },
     "paragraphs": [
       "St Mark exposes the subtlety of the desire to please people. Other passions are plain to those caught in them, and so they lead to tears and humility. But this one clothes itself in the words and outward forms of godliness, so that those deceived by it hardly recognise it, and therefore do not repent. Ilias the Presbyter shows how it harms the life of prayer. Whoever is held by ostentation and ambition cannot pray purely, for the attachments and idle thoughts these passions breed twine round him like ropes and drag his intellect down, like a bird that tries to fly while its feet are tied. St Neilos offers the remedy: change the audience. People often speak ill of what is good out of malice, but the tribunal on high judges with impartiality and truth. Let us give joy to that heavenly tribunal, and not be anxious about human opinion, which can neither reward nor punish.",
-      "The Apostle Paul faced the same choice: [[s1]]. To serve Christ is to give up living for the approval of others. Elsewhere he speaks with the freedom of a man who has done so: [[s2]]. This is not indifference to our neighbour, but release from the need to be admired, so that the heart, freed from its ropes, can rise to God in prayer. Through the day we may notice how often we adjust our words and deeds to be seen well, and quietly turn back to the One whose judgement alone is true."
+      "The Apostle Paul faced the same choice: [[s1]]. To serve Christ is to give up living for the approval of others. Elsewhere he speaks with the freedom of a man who has done so: [[s2]]. He looks for one verdict only, the Lord's. This is not indifference to our neighbour, but release from the need to be admired, so that the heart, freed from its ropes, can rise to God in prayer. Through the day we may notice how often we adjust our words and deeds to be seen well, and quietly turn back to the One whose judgement alone is true."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Gal 1:10",
-        "tr": "kjv",
-        "quote": "do I seek to please men? for if I yet pleased men, I should not be the servant of Christ",
+        "tr": "rsv",
+        "quote": "Or am I trying to please men? If I were still pleasing men, I should not be a servant of Christ",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "1 Cor 4:3-4",
-        "tr": "kjv",
-        "quote": "But with me it is a very small thing that I should be judged of you, or of man’s judgment",
+        "tr": "rsv",
+        "quote": "But with me it is a very small thing that I should be judged by you or by any human court",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Mark's Disputation 9 (the monk's words on the passion to please people), Ilias Gnomic Anthology 116 and Neilos' Ascetic Discourse (the heavenly tribunal, context citing David's 'my praise shall be from Thee') agree. Gal 1:10 and 1 Cor 4:3-4 checked. Ilias (11th-12th c.) and Neilos (5th c., Ancyra) correct.",
+      "notes": "Accepted. Mark's Disputation 9 (the monk's words on the passion to please people), Ilias Gnomic Anthology 116 and Neilos' Ascetic Discourse (the heavenly tribunal, context citing David's 'my praise shall be from Thee') agree. Gal 1:10 and 1 Cor 4:3-4 checked. Ilias (11th-12th c.) and Neilos (5th c., Ancyra) correct. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Added sentence 'He looks for one verdict only, the Lord's' is faithful to 1 Cor 4:4 ('It is the Lord who judges me'), within the cited range 4:3-4. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

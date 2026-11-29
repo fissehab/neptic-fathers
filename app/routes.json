@@ -16,16 +16,16 @@
     { "name": "path", "path": "/path/:id/", "view": "path", "tab": "explore", "enumerate": "paths" },
 
     { "name": "ask", "path": "/ask/", "view": "ask", "tab": "ask", "title": "Ask the Fathers", "query": ["q"] },
-    { "name": "notebook", "path": "/notebook/", "view": "notebook", "tab": "notebook", "title": "Notebook" },
+    { "name": "notebook", "path": "/notebook/", "view": "notebook", "tab": "notebook", "title": "Notebook", "noindex": true },
 
-    { "name": "favorites", "path": "/favorites/", "view": "favorites", "tab": "notebook", "title": "Favorites" },
-    { "name": "journal", "path": "/journal/", "view": "journal", "tab": "notebook", "title": "Journal" },
-    { "name": "history", "path": "/history/", "view": "history", "tab": "notebook", "title": "History" },
+    { "name": "favorites", "path": "/favorites/", "view": "favorites", "tab": "notebook", "title": "Favorites", "noindex": true },
+    { "name": "journal", "path": "/journal/", "view": "journal", "tab": "notebook", "title": "Journal", "noindex": true },
+    { "name": "history", "path": "/history/", "view": "history", "tab": "notebook", "title": "History", "noindex": true },
     { "name": "glossary", "path": "/glossary/", "view": "glossary", "tab": "explore", "title": "Glossary" },
     { "name": "lives", "path": "/lives/", "view": "lives", "tab": "explore", "title": "Lives of the Fathers" },
     { "name": "paths", "path": "/paths/", "view": "paths", "tab": "explore", "title": "Reading paths" },
-    { "name": "search", "path": "/search/", "view": "search", "tab": "explore", "title": "Search", "query": ["q"] },
-    { "name": "settings", "path": "/settings/", "view": "settings", "tab": null, "title": "Settings" },
+    { "name": "search", "path": "/search/", "view": "search", "tab": "explore", "title": "Search", "query": ["q"], "noindex": true },
+    { "name": "settings", "path": "/settings/", "view": "settings", "tab": null, "title": "Settings", "noindex": true },
     { "name": "about", "path": "/about/", "view": "about", "tab": null, "title": "About" },
     { "name": "credits", "path": "/credits/", "view": "credits", "tab": null, "title": "Credits" }
   ],

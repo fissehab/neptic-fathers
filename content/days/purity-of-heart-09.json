@@ -37,14 +37,14 @@
       {
         "id": "s1",
         "ref": "Mt 15:19",
-        "tr": "kjv",
-        "quote": "For out of the heart proceed evil thoughts"
+        "tr": "rsv",
+        "quote": "For out of the heart come evil thoughts"
       },
       {
         "id": "s2",
         "ref": "Titus 1:15",
-        "tr": "kjv",
-        "quote": "Unto the pure all things are pure"
+        "tr": "rsv",
+        "quote": "To the pure all things are pure"
       }
     ],
     "fathers": []
@@ -97,7 +97,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Palamas Xenia 42 (context: the body still needs hardship, so fasting is placed beneath prayer, not rejected), Nikitas 51 (context 50: creation is good) and Silouan ('On Grace') agree. Mt 15:19 and Titus 1:15 checked.",
+      "notes": "Accepted. Palamas Xenia 42 (context: the body still needs hardship, so fasting is placed beneath prayer, not rejected), Nikitas 51 (context 50: creation is good) and Silouan ('On Grace') agree. Mt 15:19 and Titus 1:15 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -119,6 +119,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -1,0 +1,99 @@
+{
+  "id": "maximos-various3-062",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-various",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 3,
+    "number": 62,
+    "paragraph": null,
+    "abba": null,
+    "label": "3.62"
+  },
+  "excerpt": {
+    "text": "Every genuine confession humbles the soul. When it takes the form of thanksgiving, it teaches the soul that it has been delivered by the grace of God. When it takes the form of self-accusation, it teaches the soul that it is guilty of crimes through its own deliberate indolence.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 226,
+      "printed_end": 226,
+      "pdf": 462,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "Thanksgiving is a form of confession that humbles the soul by teaching it that it was saved by grace.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "self-accusation",
+    "grace"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "humility-of-heart",
+    "gratitude-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A whole numbered text.",
+      "reviewer_why": "Self-contained."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Complete pairing of the two forms of confession.",
+      "reviewer_why": "Whole teaching: both forms and their effect."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Shows thanksgiving and self-accusation as the two roots of humility.",
+      "reviewer_why": "Links thanksgiving with humility."
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Maximos develops it at once in 3.63; a classic patristic pairing.",
+      "reviewer_why": "Thanksgiving is one of two forms, given equal weight; it is the half that reveals grace."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Clear antithesis: delivered by grace / guilty by indolence.",
+      "reviewer_why": "Crisp parallel structure."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The whole text.",
+      "reviewer_why": "III.63 repeats and confirms it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Various Texts III.62, paired with III.63 on the two forms of confession; self-contained, with thanksgiving as confession of grace that humbles.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

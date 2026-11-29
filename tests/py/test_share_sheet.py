@@ -1,7 +1,7 @@
 """Browser tests for the share sheet (app/js/ui/share.js) in Playwright Chromium.
 
 Checks the tap-safe native share, each fallback, image delivery and the
-disabled theme card, with navigator.share / canShare / clipboard stubbed.
+theme card (offered only when it fits), with navigator.share / canShare / clipboard stubbed.
 Synthetic content only. Skips when Chromium is unavailable.
 """
 from __future__ import annotations
@@ -116,9 +116,9 @@ def test_native_share_is_synchronous_and_complete(browser):
     call = calls[0]
     assert call["sync"] is True, "navigator.share must run inside the tap handler"
     url = "https://fissehab.github.io/neptic-fathers/s/test-abba-001/"
-    assert call["url"] == url and url in call["text"]
-    for piece in ("Synthetic words for a test.", "Abba Testfather", "Synthetic Sayings", "Testfather 1", "p. 10",
-                  "Translation: T. Translator", "The Neptic Fathers"):
+    assert call["url"] == url and url not in call["text"], "the link travels as url only, never twice"
+    for piece in ("Synthetic words for a test.", "Abba Testfather", "Synthetic Sayings 1", "p. 10",
+                  "tr. Translator", "The Neptic Fathers"):
         assert piece in call["text"], piece
     page.close()
 
@@ -145,7 +145,10 @@ def test_fallbacks_without_web_share(browser):
     assert "MEDITATION-MARKER" not in text and "CONTEXT-MARKER" not in text
     fb = page.get_attribute("a.nf-share-action", "href")
     assert fb == "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffissehab.github.io%2Fneptic-fathers%2Fd%2Ftesting-01%2F"
-    page.wait_for_function("document.querySelector('[data-live]').textContent.length > 0")
+    # The confirmation shows inside the sheet (the page toast is behind the modal).
+    page.wait_for_function("document.querySelector('dialog.nf-share-sheet .nf-share-note[aria-live]').textContent.includes('copied')")
+    assert page.locator("[data-action=copy-text]").inner_text() == "Copied ✓"
+    assert page.inner_text("a.nf-share-action") == "Facebook (opens a new tab)"
     page.close()
 
 
@@ -179,7 +182,7 @@ def test_long_saying_offers_no_square_card(browser):
     page.close()
 
 
-def test_theme_card_enabled_or_greyed(browser):
+def test_theme_card_offered_only_when_it_fits(browser):
     page = open_page(browser, share=True, canShareFiles=True)
     open_sheet(page, "day", "testing-01")
     page.evaluate("window.__sheet.ready")
@@ -187,6 +190,6 @@ def test_theme_card_enabled_or_greyed(browser):
     assert page.evaluate("window.__calls")[-1]["files"][0]["name"] == "neptic-fathers-testing-01-theme.png"
     page.evaluate("window.__sheet.close()")
     open_sheet(page, "day", "fixtures-01")
-    assert page.locator("[data-action=image-theme]").is_disabled()
-    assert "too long for one card" in page.inner_text("dialog.nf-share-sheet")
+    assert page.locator("[data-action=image-theme]").count() == 0, "no dead, disabled button"
+    assert page.locator("dialog.nf-share-sheet [disabled]").count() == 0
     page.close()

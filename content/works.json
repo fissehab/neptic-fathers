@@ -12,7 +12,9 @@
       "id_example": "hesychios-watchfulness-005",
       "modern": false,
       "own_words_rule": false,
-      "note": "Generic Philokalia entry; every published saying cites its own Philokalia work below."
+      "note": "Generic Philokalia entry; every published saying cites its own Philokalia work below.",
+      "citation": "{title} {label} · *Philokalia*, {pages}",
+      "short_title": "Philokalia"
     },
     {
       "id": "isaac",
@@ -25,7 +27,9 @@
       "id_example": "isaac-hom-064-12",
       "modern": false,
       "own_words_rule": false,
-      "author": "isaac-syrian"
+      "author": "isaac-syrian",
+      "short_title": "Ascetical Homilies",
+      "citation": "*{title}* {label}, {pages}"
     },
     {
       "id": "ladder",
@@ -39,7 +43,9 @@
       "modern": false,
       "own_words_rule": false,
       "author": "john-climacus",
-      "citation": "Step {step} · p. {page} of this edition"
+      "citation": "*{title}*, {label}",
+      "note": "This copy (a Word-document conversion) has no printed page numbers: cite by Step and paragraph; any page shown is the PDF page.",
+      "short_title": "The Ladder"
     },
     {
       "id": "matthew",
@@ -54,7 +60,9 @@
       "own_words_rule": true,
       "author": "matthew-poor",
       "feast_eligible": false,
-      "secondary": true
+      "secondary": true,
+      "short_title": "Orthodox Prayer Life",
+      "citation": "*{title}*, {pages}"
     },
     {
       "id": "ward",
@@ -67,7 +75,9 @@
       "id_example": "ward-poemen-021",
       "modern": false,
       "own_words_rule": false,
-      "note": "Saying numbers run in sequence per Abba; at most 4 per Abba (Antony and Poemen 6), never consecutive numbers; published sayings average 43 words or fewer (Addendum B)."
+      "note": "Saying numbers run in sequence per Abba; at most 4 per Abba (Antony and Poemen 6), never consecutive numbers; published sayings average 43 words or fewer (Addendum B).",
+      "short_title": "Sayings of the Desert Fathers",
+      "citation": "*{title}*, {label}, {pages}"
     },
     {
       "id": "cassian",
@@ -81,7 +91,8 @@
       "modern": false,
       "own_words_rule": false,
       "author": "john-cassian",
-      "citation": "p. {page} (CCEL edition)"
+      "citation": "*{title}* {label}",
+      "short_title": "Conferences"
     },
     {
       "id": "macarius",
@@ -95,8 +106,9 @@
       "modern": false,
       "own_words_rule": false,
       "author": "macarius-homilies",
-      "citation": "p. {page} (Mason)",
-      "feast_eligible": false
+      "citation": "*{title}* {label}",
+      "feast_eligible": false,
+      "short_title": "Fifty Spiritual Homilies"
     },
     {
       "id": "silouan",
@@ -109,7 +121,9 @@
       "id_example": "silouan-p0301",
       "modern": true,
       "own_words_rule": true,
-      "author": "silouan"
+      "author": "silouan",
+      "short_title": "St Silouan the Athonite",
+      "citation": "*{title}*, {pages}"
     },
     {
       "id": "chryssavgis",
@@ -123,7 +137,9 @@
       "modern": false,
       "own_words_rule": false,
       "feast_eligible": false,
-      "secondary": true
+      "secondary": true,
+      "short_title": "In the Heart of the Desert",
+      "citation": "*{title}*, {pages}"
     },
     {
       "id": "zosimas-reflections",
@@ -137,7 +153,9 @@
       "modern": false,
       "own_words_rule": false,
       "author": "zosimas",
-      "feast_eligible": false
+      "feast_eligible": false,
+      "short_title": "Reflections",
+      "citation": "*{title}* {label} (in Chryssavgis, *In the Heart of the Desert*), {pages}"
     },
     {
       "id": "shen_rep",
@@ -152,7 +170,9 @@
       "own_words_rule": true,
       "author": "shenouda-iii",
       "feast_eligible": false,
-      "secondary": true
+      "secondary": true,
+      "short_title": "The Life of Repentance and Purity",
+      "citation": "*{title}*, {pages}"
     },
     {
       "id": "shen_spirit",
@@ -167,7 +187,9 @@
       "own_words_rule": true,
       "author": "shenouda-iii",
       "feast_eligible": false,
-      "secondary": true
+      "secondary": true,
+      "short_title": "The Spiritual Man",
+      "citation": "*{title}*, {pages}"
     },
     {
       "id": "shen_wars",
@@ -182,7 +204,9 @@
       "own_words_rule": true,
       "author": "shenouda-iii",
       "feast_eligible": false,
-      "secondary": true
+      "secondary": true,
+      "short_title": "Diabolic Wars",
+      "citation": "*{title}*, {pages}"
     },
     {
       "id": "shen_disc",
@@ -197,7 +221,9 @@
       "own_words_rule": true,
       "author": "shenouda-iii",
       "feast_eligible": false,
-      "secondary": true
+      "secondary": true,
+      "short_title": "Discipleship",
+      "citation": "*{title}*, {pages}"
     },
     {
       "id": "shen_thanks",
@@ -212,7 +238,9 @@
       "own_words_rule": true,
       "author": "shenouda-iii",
       "feast_eligible": false,
-      "secondary": true
+      "secondary": true,
+      "short_title": "The Life of Thanksgiving",
+      "citation": "*{title}*, {pages}"
     },
     {
       "id": "shen_faith",
@@ -227,7 +255,9 @@
       "own_words_rule": true,
       "author": "shenouda-iii",
       "feast_eligible": false,
-      "secondary": true
+      "secondary": true,
+      "short_title": "The Life of Faith",
+      "citation": "*{title}*, {pages}"
     },
     {
       "id": "arena",
@@ -242,7 +272,8 @@
       "own_words_rule": true,
       "author": "ignatius-brianchaninov",
       "secondary": true,
-      "citation": "ch. {chapter} · p. {page} of this edition"
+      "citation": "*{title}*, {label}",
+      "short_title": "The Arena"
     },
     {
       "id": "unseen_warfare",
@@ -258,8 +289,9 @@
       "catholic_terms_lint": true,
       "feast_eligible": false,
       "secondary": true,
-      "citation": "Part {part}, ch. {chapter} · p. {page} of this edition",
-      "author": "nicodemus-hagiorite"
+      "citation": "*{title}* {label}",
+      "author": "nicodemus-hagiorite",
+      "short_title": "Unseen Warfare"
     },
     {
       "id": "theophan_spiritual_life",
@@ -272,7 +304,9 @@
       "id_example": "theophan-sl-12-03",
       "modern": false,
       "own_words_rule": false,
-      "author": "theophan-recluse"
+      "author": "theophan-recluse",
+      "short_title": "The Spiritual Life",
+      "citation": "*{title}*, {label}, {pages}"
     },
     {
       "id": "mark_counsels",
@@ -285,7 +319,138 @@
       "id_example": "mark-law-12",
       "modern": false,
       "own_words_rule": false,
-      "author": "mark-monk"
+      "author": "mark-monk",
+      "short_title": "Counsels on the Spiritual Life",
+      "citation": "*{title}*, {pages}",
+      "note": "Generic entry for the SVS volume; every saying cites its own treatise (the mark-svs-* works below)."
+    },
+    {
+      "id": "mark-svs-baptism",
+      "book": "mark_counsels",
+      "title": "Concerning Holy Baptism",
+      "short_title": "Concerning Holy Baptism",
+      "author": "mark-monk",
+      "translation": "mark-vivian-casiday-2009",
+      "status": "copyrighted",
+      "scheme": "printed",
+      "id_pattern": "^mark-baptism-[0-9]{2,3}(-[bcr])?$",
+      "id_example": "mark-baptism-03",
+      "modern": false,
+      "own_words_rule": false,
+      "citation": "*{title}* {label}, {pages}",
+      "note": "A treatise in St Mark the Monk, Counsels on the Spiritual Life (SVS, 2009)."
+    },
+    {
+      "id": "mark-svs-disputation",
+      "book": "mark_counsels",
+      "title": "A Monastic Superior’s Disputation with an Attorney",
+      "short_title": "Disputation with an Attorney",
+      "author": "mark-monk",
+      "translation": "mark-vivian-casiday-2009",
+      "status": "copyrighted",
+      "scheme": "printed",
+      "id_pattern": "^mark-disputation-[0-9]{2,3}(-[bcr])?$",
+      "id_example": "mark-disputation-03",
+      "modern": false,
+      "own_words_rule": false,
+      "citation": "*{title}* {label}, {pages}",
+      "note": "A treatise in St Mark the Monk, Counsels on the Spiritual Life (SVS, 2009)."
+    },
+    {
+      "id": "mark-svs-fasting",
+      "book": "mark_counsels",
+      "title": "Concerning Fasting",
+      "short_title": "Concerning Fasting",
+      "author": "mark-monk",
+      "translation": "mark-vivian-casiday-2009",
+      "status": "copyrighted",
+      "scheme": "printed",
+      "id_pattern": "^mark-fasting-[0-9]{2,3}(-[bcr])?$",
+      "id_example": "mark-fasting-03",
+      "modern": false,
+      "own_words_rule": false,
+      "citation": "*{title}* {label}, {pages}",
+      "note": "A treatise in St Mark the Monk, Counsels on the Spiritual Life (SVS, 2009)."
+    },
+    {
+      "id": "mark-svs-law",
+      "book": "mark_counsels",
+      "title": "On the Spiritual Law",
+      "short_title": "On the Spiritual Law",
+      "author": "mark-monk",
+      "translation": "mark-vivian-casiday-2009",
+      "status": "copyrighted",
+      "scheme": "printed",
+      "id_pattern": "^mark-law-[0-9]{2,3}(-[bcr])?$",
+      "id_example": "mark-law-03",
+      "modern": false,
+      "own_words_rule": false,
+      "citation": "*{title}* {label}, {pages}",
+      "note": "A treatise in St Mark the Monk, Counsels on the Spiritual Life (SVS, 2009)."
+    },
+    {
+      "id": "mark-svs-mind",
+      "book": "mark_counsels",
+      "title": "The Mind’s Advice to Its Own Soul",
+      "short_title": "The Mind’s Advice to Its Own Soul",
+      "author": "mark-monk",
+      "translation": "mark-vivian-casiday-2009",
+      "status": "copyrighted",
+      "scheme": "printed",
+      "id_pattern": "^mark-mind-[0-9]{2,3}(-[bcr])?$",
+      "id_example": "mark-mind-03",
+      "modern": false,
+      "own_words_rule": false,
+      "citation": "*{title}* {label}, {pages}",
+      "note": "A treatise in St Mark the Monk, Counsels on the Spiritual Life (SVS, 2009)."
+    },
+    {
+      "id": "mark-svs-nicholas",
+      "book": "mark_counsels",
+      "title": "A Letter to Nicholas",
+      "short_title": "A Letter to Nicholas",
+      "author": "mark-monk",
+      "translation": "mark-vivian-casiday-2009",
+      "status": "copyrighted",
+      "scheme": "printed",
+      "id_pattern": "^mark-nicholas-[0-9]{2,3}(-[bcr])?$",
+      "id_example": "mark-nicholas-03",
+      "modern": false,
+      "own_words_rule": false,
+      "citation": "*{title}* {label}, {pages}",
+      "note": "A treatise in St Mark the Monk, Counsels on the Spiritual Life (SVS, 2009)."
+    },
+    {
+      "id": "mark-svs-repentance",
+      "book": "mark_counsels",
+      "title": "On Repentance",
+      "short_title": "On Repentance",
+      "author": "mark-monk",
+      "translation": "mark-vivian-casiday-2009",
+      "status": "copyrighted",
+      "scheme": "printed",
+      "id_pattern": "^mark-repentance-[0-9]{2,3}(-[bcr])?$",
+      "id_example": "mark-repentance-03",
+      "modern": false,
+      "own_words_rule": false,
+      "citation": "*{title}* {label}, {pages}",
+      "note": "A treatise in St Mark the Monk, Counsels on the Spiritual Life (SVS, 2009)."
+    },
+    {
+      "id": "mark-svs-works",
+      "book": "mark_counsels",
+      "title": "Concerning Those Who Imagine That They Are Justified by Works",
+      "short_title": "Concerning Those Who Imagine That They Are Justified by Works",
+      "author": "mark-monk",
+      "translation": "mark-vivian-casiday-2009",
+      "status": "copyrighted",
+      "scheme": "printed",
+      "id_pattern": "^mark-works-[0-9]{2,3}(-[bcr])?$",
+      "id_example": "mark-works-03",
+      "modern": false,
+      "own_words_rule": false,
+      "citation": "*{title}* {label}, {pages}",
+      "note": "A treatise in St Mark the Monk, Counsels on the Spiritual Life (SVS, 2009)."
     },
     {
       "id": "isaiah_scetis",
@@ -298,7 +463,9 @@
       "id_example": "isaiah-disc-08-03",
       "modern": false,
       "own_words_rule": false,
-      "author": "isaiah-scetis"
+      "author": "isaiah-scetis",
+      "short_title": "Ascetic Discourses",
+      "citation": "*{title}* {label}, {pages}"
     },
     {
       "id": "antony-character",
@@ -313,7 +480,7 @@
       "id_example": "antony-character-064",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}",
+      "citation": "{title} {label} · *Philokalia*, {pages}",
       "feast_eligible": false,
       "note": "Attributed to St Antony the Great; at most 2 sayings; never a feast core."
     },
@@ -330,7 +497,7 @@
       "id_example": "cassian-discrimination-p0095",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}",
+      "citation": "{title} · *Philokalia* I, {pages}",
       "note": "Duplicates Conferences 1-2 material: never the same teaching twice."
     },
     {
@@ -346,7 +513,7 @@
       "id_example": "cassian-vices-p0074",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title}, {label} · *Philokalia* I, {pages}"
     },
     {
       "id": "damaskos-virtues",
@@ -361,7 +528,7 @@
       "id_example": "damaskos-virtues-p0339",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} · *Philokalia* II, {pages}"
     },
     {
       "id": "diadochos-knowledge",
@@ -376,7 +543,7 @@
       "id_example": "diadochos-knowledge-015",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* I, {pages}"
     },
     {
       "id": "evagrios-asceticism",
@@ -391,7 +558,7 @@
       "id_example": "evagrios-asceticism-p0035",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}",
+      "citation": "{title} · *Philokalia* I, {pages}",
       "feast_eligible": false,
       "note": "Evagrios: no feast; author cap 4."
     },
@@ -408,7 +575,7 @@
       "id_example": "evagrios-prayer-034",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}",
+      "citation": "{title} {label} · *Philokalia* I, {pages}",
       "feast_eligible": false,
       "note": "Evagrios: no feast; author cap 4."
     },
@@ -425,7 +592,7 @@
       "id_example": "evagrios-watchfulness-001",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}",
+      "citation": "{title} {label} · *Philokalia* I, {pages}",
       "feast_eligible": false,
       "note": "Evagrios: no feast; author cap 4."
     },
@@ -442,7 +609,7 @@
       "id_example": "gregorys-commandments-007",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "gregorys-grace",
@@ -457,7 +624,7 @@
       "id_example": "gregorys-grace-009",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "gregorys-prayer",
@@ -472,7 +639,7 @@
       "id_example": "gregorys-prayer-003",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "gregorys-stillness",
@@ -487,7 +654,7 @@
       "id_example": "gregorys-stillness-010",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "hesychios-watchfulness",
@@ -502,7 +669,7 @@
       "id_example": "hesychios-watchfulness-005",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}",
+      "citation": "{title} {label} · *Philokalia* I, {pages}",
       "note": "Texts 54-60 repeat St Mark."
     },
     {
@@ -518,7 +685,7 @@
       "id_example": "ilias-gnomic-049",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* III, {pages}"
     },
     {
       "id": "ilias-gnomic2",
@@ -533,7 +700,7 @@
       "id_example": "ilias-gnomic2-076",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* III, {pages}"
     },
     {
       "id": "isaiah-guarding",
@@ -548,12 +715,12 @@
       "id_example": "isaiah-guarding-015",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* I, {pages}"
     },
     {
       "id": "karpathos-monks",
       "book": "philokalia",
-      "title": "For the Encouragement of the Monks in India: One Hundred Texts",
+      "title": "For the Encouragement of the Monks in India who had Written to Him: One Hundred Texts",
       "short_title": "For the Encouragement of the Monks in India",
       "author": "john-karpathos",
       "translation": "philokalia-pswe",
@@ -563,7 +730,7 @@
       "id_example": "karpathos-monks-004",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* I, {pages}"
     },
     {
       "id": "karpathos-supplement",
@@ -578,7 +745,7 @@
       "id_example": "karpathos-supplement-p0324",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} · *Philokalia* I, {pages}"
     },
     {
       "id": "macarius-paraphrase",
@@ -593,9 +760,9 @@
       "id_example": "macarius-paraphrase-001",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}",
+      "citation": "{title} {label} · *Philokalia* III, {pages}",
       "feast_eligible": false,
-      "note": "Attributed to St Makarios of Egypt (Pseudo-Macarian); never a feast core."
+      "note": "Attributed to St Macarius of Egypt (Pseudo-Macarian); never a feast core."
     },
     {
       "id": "mark-law",
@@ -610,7 +777,7 @@
       "id_example": "mark-law-084",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* I, {pages}"
     },
     {
       "id": "mark-works-pk",
@@ -625,7 +792,7 @@
       "id_example": "mark-works-035",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* I, {pages}"
     },
     {
       "id": "maximos-love",
@@ -640,12 +807,12 @@
       "id_example": "maximos-love1-010",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* II, {pages}"
     },
     {
       "id": "maximos-theology",
       "book": "philokalia",
-      "title": "Two Hundred Texts on Theology and the Incarnate Dispensation",
+      "title": "Two Hundred Texts on Theology and the Incarnate Dispensation of the Son of God",
       "short_title": "Two Hundred Texts on Theology and the Incarnate Dispensation",
       "author": "maximos-confessor",
       "translation": "philokalia-pswe",
@@ -655,7 +822,7 @@
       "id_example": "maximos-theology1-012",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* II, {pages}"
     },
     {
       "id": "maximos-various",
@@ -670,7 +837,7 @@
       "id_example": "maximos-various1-044",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* II, {pages}"
     },
     {
       "id": "neilos-discourse",
@@ -685,7 +852,7 @@
       "id_example": "neilos-discourse-p0216",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} · *Philokalia* I, {pages}"
     },
     {
       "id": "nikiphoros-watchfulness",
@@ -700,7 +867,7 @@
       "id_example": "nikiphoros-watchfulness-p0204",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} · *Philokalia* IV, {pages}"
     },
     {
       "id": "nikitas-knowledge",
@@ -715,12 +882,12 @@
       "id_example": "nikitas-knowledge-023",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "nikitas-nature",
       "book": "philokalia",
-      "title": "On the Inner Nature of Things and on the Purification of the Intellect",
+      "title": "On the Inner Nature of Things and on the Purification of the Intellect: One Hundred Texts",
       "short_title": "On the Inner Nature of Things and on the Purification of the Intellect",
       "author": "nikitas-stithatos",
       "translation": "philokalia-pswe",
@@ -730,7 +897,7 @@
       "id_example": "nikitas-nature-024",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "nikitas-practice",
@@ -745,7 +912,7 @@
       "id_example": "nikitas-practice-051",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "palamas-decalogue",
@@ -760,7 +927,7 @@
       "id_example": "palamas-decalogue-007",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "palamas-defence",
@@ -775,7 +942,7 @@
       "id_example": "palamas-defence-002",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "palamas-prayer",
@@ -790,7 +957,7 @@
       "id_example": "palamas-prayer-001",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "palamas-topics",
@@ -805,7 +972,7 @@
       "id_example": "palamas-topics-039",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "palamas-xenia",
@@ -820,7 +987,7 @@
       "id_example": "palamas-xenia-013",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* IV, {pages}"
     },
     {
       "id": "peter-discourses",
@@ -835,7 +1002,7 @@
       "id_example": "peter-discourses-p0217",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title}, {label} · *Philokalia* III, {pages}"
     },
     {
       "id": "peter-treasury",
@@ -850,7 +1017,7 @@
       "id_example": "peter-treasury-p0077",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title}, {label} · *Philokalia* III, {pages}"
     },
     {
       "id": "philimon-discourse",
@@ -865,7 +1032,7 @@
       "id_example": "philimon-discourse-p0345",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}",
+      "citation": "{title} · *Philokalia* II, {pages}",
       "note": "The host work is anonymous; only Abba Philimon's own speech is quoted."
     },
     {
@@ -881,7 +1048,7 @@
       "id_example": "philotheos-watchfulness-004",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* III, {pages}"
     },
     {
       "id": "symeon-faith",
@@ -896,7 +1063,7 @@
       "id_example": "symeon-faith-p0016",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} · *Philokalia* IV, {pages}"
     },
     {
       "id": "symeon-methods",
@@ -911,7 +1078,7 @@
       "id_example": "symeon-methods-p0067",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}",
+      "citation": "{title} {label} · *Philokalia*, {pages}",
       "feast_eligible": false,
       "note": "Attributed to St Symeon the New Theologian; never a feast core."
     },
@@ -928,7 +1095,7 @@
       "id_example": "symeon-practical-020",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}",
+      "citation": "{title} {label} · *Philokalia* IV, {pages}",
       "note": "Texts 119-152 are by St Symeon the Studite and are excluded."
     },
     {
@@ -944,7 +1111,7 @@
       "id_example": "thalassios-love1-016",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* II, {pages}"
     },
     {
       "id": "theodoros-century",
@@ -959,7 +1126,7 @@
       "id_example": "theodoros-century-013",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* II, {pages}"
     },
     {
       "id": "theognostos-practice",
@@ -974,7 +1141,7 @@
       "id_example": "theognostos-practice-001",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia* II, {pages}"
     },
     {
       "id": "theoliptos-innerwork",
@@ -989,7 +1156,7 @@
       "id_example": "theoliptos-innerwork-p0181",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} · *Philokalia* IV, {pages}"
     },
     {
       "id": "theoliptos-texts",
@@ -1004,7 +1171,7 @@
       "id_example": "theoliptos-texts-006",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia*, {pages}"
     },
     {
       "id": "theophanis-ladder",
@@ -1019,7 +1186,22 @@
       "id_example": "theophanis-ladder-p0067",
       "modern": false,
       "own_words_rule": false,
-      "citation": "The Philokalia, vol. {volume}, p. {page}"
+      "citation": "{title} {label} · *Philokalia*, {pages}"
+    },
+    {
+      "id": "mark-nicolas",
+      "book": "philokalia",
+      "title": "Letter to Nicolas the Solitary",
+      "short_title": "Letter to Nicolas the Solitary",
+      "author": "mark-monk",
+      "translation": "philokalia-pswe",
+      "status": "copyrighted",
+      "scheme": "printed",
+      "id_pattern": "^mark-nicolas-([0-9]{2,3}|p[0-9]{4})(-[bcr])?$",
+      "id_example": "mark-nicolas-p0148",
+      "modern": false,
+      "own_words_rule": false,
+      "citation": "{title} {label} · *Philokalia* I, {pages}"
     }
   ]
 }

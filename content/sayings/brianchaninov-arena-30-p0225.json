@@ -1,0 +1,102 @@
+{
+  "id": "brianchaninov-arena-30-p0225",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 30,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 30"
+  },
+  "excerpt": {
+    "text": "I thank and glorify Thee, my Lord and God, for these tiny and trifling troubles which Thy all-good and most wise providence allows me to suffer, by which Thou exposest my passions unknown to me, by which Thou makest easier for me my answer at Thy dread judgment, by which Thou redeemest me from the eternal torments of hell.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 225,
+      "printed_end": 225,
+      "pdf": 225,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "A short prayer of thanks for small troubles, through which providence exposes hidden passions and prepares us for the judgment.",
+  "senses": {
+    "hell": "eternal-torment",
+    "judging": "judging-last-judgment"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "providence",
+    "hidden-passions"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "use-of-temptations",
+    "thanks-for-all-good"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A complete prayer sentence addressed to God.",
+      "reviewer_why": "A self-contained prayer; 'these troubles' are the praying person's own."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Thanks with its three reasons.",
+      "reviewer_why": "One complete prayer with its three reasons."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A prayer the reader can say in the day's troubles.",
+      "reviewer_why": "Practical prayer to repeat in trouble."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "One of the brief prayers in sorrow he gives in this chapter.",
+      "reviewer_why": "Thanksgiving in affliction is the heart of ch. 30's counsel."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "'Tiny and trifling troubles'; triple 'by which'.",
+      "reviewer_why": "Concrete, repeatable, striking reasons."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "One numbered sentence of his prayers; he says they are drawn from Scripture and the Fathers, and they are his own compilation.",
+      "reviewer_why": "He presents the sentences exactly for this use."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Sentence 5 of the five short prayers Brianchaninov composes as 'our own poor advice' for times of trouble (p. 224-225); his own words, a self-contained prayer of thanks for small troubles.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

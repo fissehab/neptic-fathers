@@ -1,0 +1,99 @@
+{
+  "id": "shenouda-thanks-p0013",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_thanks",
+  "translation": "shenouda-thanks-coepa",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Chapter 1: Life of Thanksgiving"
+  },
+  "excerpt": {
+    "text": "To endure and bear the tribulations is a virtue. To be content with the tribulation and accept it is a greater virtue. And more important is to give thanks over the tribulation, to thank with joy and not as mere duty. Believe me, if we thank over the gifts only, then our love is for the gifts not for God its Giver!",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 13,
+      "printed_end": 13,
+      "pdf": 13,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "To bear trials is a virtue and to accept them is greater, but to thank God for them with joy shows we love Him and not only His gifts.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "thanksgiving",
+    "love"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "use-of-temptations",
+    "love-of-god"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "use-of-temptations",
+    "thanks-for-all-good"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Names 'tribulation' in each step; no outside reference.",
+      "reviewer_why": "Standalone; 'thank over' and 'its Giver' are rough but clear"
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Graded ladder plus its reason.",
+      "reviewer_why": "Complete ladder of virtues"
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Thanksgiving in trials as proof of love for God.",
+      "reviewer_why": "Teaches thanks in trials"
+    },
+    "central": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Highest level of thanksgiving, core of chapter 1.",
+      "reviewer_why": "The highest level of thanksgiving is the book's core"
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Clear three-step ladder and a sharp final line.",
+      "reviewer_why": "Ascending ladder and closing line memorable"
+    },
+    "undistorted": {
+      "curator": 4,
+      "reviewer": 5,
+      "curator_why": "Ends at a full sentence; the next paragraph opens with 'But' and is left out.",
+      "reviewer_why": "Faithful"
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Heart of 'Thanksgiving over Tribulation' in his own words; 0% quotation; span chosen for clean grammar.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

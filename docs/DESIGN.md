@@ -24,7 +24,7 @@
   - one practical question.
   - A day is 500–700 words: about 4½–6 minutes of listening, plus reflection.
 - **Sources:** every saying is verified word for word against the owner's books in `source_books/` (17 usable books) and cited with saint, work, reference, translation and page. Scripture in the commentary is verified against Brenton (LXX) and the KJV.
-- **Further reading:** browse by theme, saint, work and Scripture; search; Ask the Fathers; favorites of days or single sayings; history; journal; reading paths; glossary; lives; calm reading; Listen; sharing with day and saying pages; quote cards and a theme card; a background Coptic calendar (feasts, seasons, Pascha); an optional morning reminder.
+- **Further reading:** browse by theme, saint, work and Scripture; search; Ask the Fathers; favorites of days or single sayings; history; journal; reading paths; glossary; lives; Listen; sharing with day and saying pages; quote cards and a theme card; a background Coptic calendar (feasts, seasons, Pascha); an optional morning reminder.
 - **Hosting:** `https://fissehab.github.io/neptic-fathers/`, repo `fissehab/neptic-fathers`, served from `gh-pages`. It installs exactly like LexiMaster.
 - **Principles:**
   - The Fathers' words are never altered, cut or invented.
@@ -79,7 +79,7 @@ The wireframes, type and colour tokens, icon and responsive rules are those of `
 1. The date and season or feast line ("Feast of St …").
 2. A label with the primary theme (linking to the theme page), then the day **title** as h1.
 3. "Three voices: …", hidden below 360 px.
-4. Day actions: [Listen ▾ Sayings only / Full lesson] [♡ Save day] [↗ Share day] [◫ Calm].
+4. Day actions: [Listen ▾ Sayings only / Full lesson] [♡ Save day] [↗ Share day].
 5. The three sayings, each in full:
    - a muted role label (**I · THE TEACHING**, **II · GOING DEEPER**, **III · IN PRACTICE**; on a feast, "I · THE TEACHING · on his feast");
    - an optional muted attribution prefix ("Attributed to", "As recounted by St John Cassian", "From Unseen Warfare, edited by");
@@ -138,13 +138,9 @@ The wireframes, type and colour tokens, icon and responsive rules are those of `
 - A Safari-tab hint suggests installing first.
 - **Export and import** are as in section 5.15.
 
-**Calm reading:**
-- 25% larger text, a 34rem column, line height 1.8.
-- Section jumps: I, II, III, Meditation.
-- The evening theme (Sepia, 19:00–06:00, on by default when the theme is Auto).
-
 **Settings:**
 - Theme: Auto, Light, Sepia or Dark.
+- The evening theme (Sepia, 19:00–06:00, on by default when the theme is Auto; never lighter than a dark system).
 - Text size in 5 steps (87.5–150%).
 - Voice and speed (0.9× default), and the default Listen mode.
 - Morning reminder.
@@ -738,7 +734,7 @@ app/        index.html routes.json manifest.template.json sw.template.js
             css/ fonts/ templates/(share.html og.html icon.html)
             js/core/  coptic.js schedule.js refs.js psalms.js speechtext.js cardlayout.js search.js normalize.js
             js/audio/ AudioPlayer.js SpeechProvider.js RecordedProvider.js
-            js/ui/    router.js views/* share.js card.js player.js journal.js prayer.js calm.js
+            js/ui/    router.js views/* share.js card.js player.js journal.js
             js/store/ db.js settings.js journal.js favorites.js history.js backup.js
 content/    sayings/ days/ + registries and generated files (section 4)
 schema/     *.schema.json (saying, day, saint, theme, feast, schedule_state, backup, ...)
@@ -1272,7 +1268,7 @@ Enforced by `make check`. The data budgets scale with the number of days.
 
 | Item | Budget |
 |---|---|
-| Shell (HTML, CSS, JS) | ≤ 130 KB gzipped |
+| Shell (HTML, CSS, JS) | ≤ 150 KB gzipped (raised from 130 KB in fix round 1 for citations, Ask ranking, cards and calm mode) |
 | Fonts | ≤ 150 KB |
 | Icons in precache | ≤ 40 KB |
 | Data (content plus search) | ≤ 50 KB + 2.5 KB × days, gzipped (≈ 425 KB at 150 days) |
@@ -1533,7 +1529,6 @@ Each batch owns `content/sayings/` files for its works, plus `work/candidates/<b
 - Every screen in section 2 works at every breakpoint, in all three themes and five text sizes.
 - Routes, `/today/` and Back behave as specified.
 - Favorites, history, recurring-day journal entries, export, import and Erase all work.
-- Prayer and calm modes are done.
 - The layout e2e, axe-core and the shell and font budgets pass.
 
 ### 11.8 Audio
@@ -1595,3 +1590,23 @@ The owner added three more books (see SOURCES.md rows 19–21 and work/CONTEXT.m
 - Removed: the `/prayer/` route and its shell, the Prayer tab, the manifest shortcut (shortcuts are now Today and Journal), the prayer screen (breath guide, rope counter, vibration, Wake Lock), its settings (`prayerVibrate`, `prayerWake`, `breathSeconds`, `ropeKnots`), its night palette and CSS, and the glossary term "Prayer rope".
 - An old `/prayer/` URL gets the app's 404 page ("This page isn't here").
 - Unchanged: the prayer themes, prayer-themed days and sayings, and the glossary term "The Jesus Prayer".
+
+## Addendum D (owner decision, 2026-11-28): Scripture translations
+- **New Testament:** the Revised Standard Version (RSV) replaces the KJV for every New Testament quotation and reference. The RSV is copyrighted (National Council of the Churches of Christ in the USA). Its publisher allows quotation of up to 500 verses without written permission, provided the verses are not a complete book and not 25% or more of the work quoting them, and the RSV copyright notice appears on the Credits page. The app quotes well under 500 New Testament verses.
+- **Old Testament:** stays with Brenton's Septuagint, in LXX numbering, because it is the text the Fathers quote and the Church prays. Psalm references keep the LXX number, with the KJV/RSV number in brackets.
+- **Verification:** every RSV quotation must match an actual copy of the RSV word for word, checked automatically. The text comes from the owner's own copy in source_books/ (copyrighted, so never committed), ingested like the other books into `vendor`-equivalent local storage under work/, with only the quoted verses stored in content/.
+- **Done (2026-11-28):** the owner pasted the quoted verses from Bible Gateway's RSV into source_books/rsv_nt_verses.txt (never committed). All New Testament quotations now use the RSV, verified locally against that file and in CI against content/scripture_verification.json (hashes only). Galatians 6:1 and Mark 9:29 are absent from the paste; Matthew 17:21 is not in the RSV.
+
+## Addendum E (owner decision, 2026-11-28): calm reading mode removed; the evening auto-theme in Settings remains
+- Removed: calm reading (`app/js/ui/calm.js`): the full-screen overlay, its control bar, close button and hint, section jumps, its own history entry, its CSS, and the manual theme choice it held until the next evening boundary (the `themeOverride` setting).
+- The day actions are **Listen, Save, Share**. The ⋯ "More day actions" menu held only Calm reading, so it is gone too.
+- Unchanged: the Theme setting (Auto, Light, Sepia, Dark) and the evening theme under Auto (Sepia, 19:00–06:00 by default, never lighter than a dark system), and the five text sizes.
+
+## Addendum F (2026-11-28): settings defaults improved
+Owner-approved changes to the defaults; nothing new is sent off the device.
+1. **Seasonal evening theme.** Under Auto, a dark system stays dark. Otherwise the evening theme runs from approximate local sunset to sunrise, computed with the NOAA approximation (`app/js/core/sun.js`) from the date and the device's time zone only (no geolocation, network or permission). The zone maps to a representative city in a built-in table of about 160 IANA zones; unknown zones use the UTC offset × 15° for longitude and ±40° latitude, the hemisphere taken from the zone name. Results are clamped (sunset 15:00–22:30, sunrise 03:30–09:30); polar day or night, and a sunset after midnight, fall back to 19:00–06:00. `ui/theme.js` computes the window once a day and caches it under `neptic-fathers:sun` (`{d, set, rise}` in minutes), which the boot script in `index.html` reads before first paint; the theme re-applies at the next boundary and when `prefers-color-scheme` changes.
+2. **The device's text size.** On the first run only, and never over an explicit choice, a default text size of 18 px or more starts the app at 112.5 % (125 % from 20 px). The browser's default rem and, on Apple devices, the Dynamic Type body size are read. When the browser's own default was large, `neptic-fathers:osText` makes the five sizes absolute (16 px base) so text is not scaled twice.
+3. **Listen mode per context.** The default stays "Sayings only". A mode chosen from a day view (its menu, or Settings › Listen plays) is stored as `neptic-fathers:audio.mode.day` and offered first on days; single-saying listening is separate.
+4. **Reading position.** The scroll offset of each day is kept in sessionStorage and in an LRU of the last 10 days (`neptic-fathers:readpos`); returning to a day restores it instantly (no smooth scroll, so reduced motion is respected). A day opened for the first time starts at the top.
+5. **A quieter first week.** At most one piece of guidance per calendar day (the introduction, the install tip, "Ready to read offline"), each shown once, ever; the others wait for later days (`neptic-fathers:guide`). The introduction no longer carries the install tip; that comes on a later day.
+

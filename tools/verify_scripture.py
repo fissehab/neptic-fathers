@@ -1,21 +1,30 @@
 #!/usr/bin/env python3
-"""Verify the Scripture in every meditation (DESIGN 3.6, 5.6). CI-safe (vendor/scripture only).
+"""Verify the Scripture in every meditation (DESIGN 3.6, 5.6, Addendum D).
 
 For each day's meditation.scripture entry:
   * the reference exists (Psalms in the traditional LXX numbering, via the Psalm map);
-  * Old Testament uses tr "brenton", New Testament "kjv";
+  * Old Testament uses tr "brenton" (Brenton's Septuagint), New Testament "rsv" (the RSV);
   * a `quote` is a contiguous run of the mapped verse text ("[...]" italics stripped); a partial
     verse, a capitalised first letter and a dropped final punctuation mark are allowed;
   * `allusion_keywords` are all found in the verse;
   * the cited psalm is confirmed in the Psalm map.
+The RSV is copyrighted and local only (work/scripture/rsv_nt.json, from source_books/ via
+`scripture.py ingest-rsv`). Where it is present, RSV quotations are checked against it and the hash
+manifest content/scripture_verification.json (ref -> sha256 of the normalised passage text and of
+each verified quotation; no text) must be current (`--write` regenerates it). Where it is absent
+(CI), each RSV quotation must be one the manifest records as verified. The RSV publisher allows
+up to 500 verses: the count of distinct quoted verses is checked against that.
 In the meditation paragraphs, quotation marks and reference-like strings ("Ps 50:17") are not
 allowed: quotations and references go through [[sN]] / [[fN]] markers and their records.
 The front end's parser (app/js/ui/format.js parseRef) must read every reference the same way.
 
-    .venv/bin/python tools/verify_scripture.py
+    .venv/bin/python tools/verify_scripture.py            # verify (local: against the RSV; CI: the manifest)
+    .venv/bin/python tools/verify_scripture.py --write    # local: verify and rewrite the manifest
 """
 from __future__ import annotations
 
+import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -23,7 +32,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import APP  # noqa: E402
+from common import APP, content_dir, read_json  # noqa: E402
 import registry  # noqa: E402
 import scripture  # noqa: E402
 
@@ -32,33 +41,50 @@ REF_LIKE = re.compile(r"\b(?:[1-4]\s)?[A-Z][a-z]{1,12}\.?\s\d{1,3}:\d{1,3}\b")
 MARK = re.compile(r"\[\[[sf]\d+\]\]")
 
 
-def norm(t: str) -> str:
-    t = scripture.strip_italics(t)
-    t = t.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
-    return re.sub(r"\s+", " ", t).strip()
+RSV_VERSE_LIMIT = 500      # the RSV publisher's allowance without written permission (Addendum D)
+MANIFEST_NAME = "scripture_verification.json"
+
+norm = scripture.norm_text
+quote_ok = scripture.quote_matches
 
 
-def quote_ok(quote: str, text: str) -> bool:
-    q = norm(quote).rstrip(".,;:!?")
-    t = norm(text)
-    if q in t:
-        return True
-    if q and q[0].isupper() and (q[0].lower() + q[1:]) in t:
-        return True
-    return False
+def sha(t: str) -> str:
+    return hashlib.sha256(t.encode("utf-8")).hexdigest()
 
 
-def check_entry(sc: dict) -> list[str]:
+def claim_key(sc: dict) -> str | None:
+    """What a manifest records as verified for an entry: its quotation or its allusion keywords."""
+    if sc.get("quote"):
+        return sha("quote:" + norm(sc["quote"]))
+    if sc.get("allusion_keywords"):
+        return sha("keywords:" + "|".join(sorted(norm(k).lower() for k in sc["allusion_keywords"])))
+    return None
+
+
+def manifest_path():
+    return content_dir() / MANIFEST_NAME
+
+
+def load_manifest() -> dict:
+    return read_json(manifest_path(), {}) or {}
+
+
+def check_entry(sc: dict, manifest: dict | None = None) -> list[str]:
+    """Errors for one meditation.scripture entry. RSV entries are checked against the local RSV when
+    it is present, otherwise against `manifest` (the committed hash manifest; CI)."""
     errs = []
     try:
         r = scripture.parse_ref(sc["ref"])
     except scripture.RefError as e:
         return [str(e)]
-    want = "kjv" if scripture.BOOK[r["book"]]["testament"] == "NT" else "brenton"
+    want = scripture.default_tr(r["book"])
     if sc.get("tr") != want:
-        errs.append(f"{sc['ref']}: {'New' if want == 'kjv' else 'Old'} Testament quotations use tr '{want}'")
+        errs.append(f"{sc['ref']}: {'New' if want == 'rsv' else 'Old'} Testament quotations use tr '{want}'")
+    tr = sc.get("tr") or want
+    if tr == "rsv" and not scripture.rsv_available():
+        return errs + check_entry_manifest(sc, manifest if manifest is not None else load_manifest())
     try:
-        v = scripture.verses(sc["ref"], sc.get("tr") or want)
+        v = scripture.verses(sc["ref"], tr)
     except scripture.RefError as e:
         return errs + [str(e)]
     if r["book"] == "PSA":
@@ -75,6 +101,57 @@ def check_entry(sc: dict) -> list[str]:
         if k.lower() not in norm(v["text"]).lower():
             errs.append(f"{sc['ref']}: allusion keyword '{k}' is not in the verse")
     return errs
+
+
+def check_entry_manifest(sc: dict, manifest: dict) -> list[str]:
+    """CI: an RSV quotation passes when the manifest records it as verified against the RSV."""
+    if not sc.get("quote") and not sc.get("allusion_keywords"):
+        return [f"{sc['ref']}: needs a quote or allusion_keywords"]
+    e = (manifest.get("entries") or {}).get(sc["ref"])
+    if not e:
+        return [f"{sc['ref']}: not in content/{MANIFEST_NAME} (verify it locally: verify_scripture.py --write)"]
+    if claim_key(sc) not in (e.get("verified") or []):
+        return [f"{sc['ref']}: this {'quote' if sc.get('quote') else 'allusion'} is not recorded as verified against "
+                f"the RSV in content/{MANIFEST_NAME} (verify it locally: verify_scripture.py --write)"]
+    return []
+
+
+def build_manifest(entries: list[dict]) -> dict:
+    """Local: the hash manifest for every RSV entry that verifies (ref -> passage sha256, verse keys,
+    and the sha256 of each verified quotation or allusion). Holds no Scripture text."""
+    out: dict[str, dict] = {}
+    for sc in entries:
+        if sc.get("tr") != "rsv" or check_entry(sc):
+            continue
+        v = scripture.verses(sc["ref"], "rsv")
+        e = out.setdefault(sc["ref"], {"sha256": sha(norm(v["text"])),
+                                       "verses": [f"{k[0]} {k[1]}:{k[2]}" for k in v["keys"]], "verified": []})
+        k = claim_key(sc)
+        if k and k not in e["verified"]:
+            e["verified"].append(k)
+    for e in out.values():
+        e["verified"].sort()
+    return {"_note": "Generated by tools/verify_scripture.py --write from the owner's local RSV (never committed). "
+                     "ref -> sha256 of the normalised RSV passage text, its verses, and the sha256 of each quotation "
+                     "(\"quote:\" + normalised quote) or allusion (\"keywords:\" + sorted keywords) verified against it. "
+                     "CI checks the meditations' RSV quotations against these hashes.",
+            "translation": "rsv", "entries": dict(sorted(out.items()))}
+
+
+def rsv_verse_count(entries: list[dict], manifest: dict) -> int:
+    """Distinct RSV verses quoted (from the local RSV, or the manifest's verse lists in CI)."""
+    keys = set()
+    for sc in entries:
+        if sc.get("tr") != "rsv":
+            continue
+        if scripture.rsv_available():
+            try:
+                keys.update(scripture.verses(sc["ref"], "rsv")["keys"])
+            except scripture.RefError:
+                pass
+        else:
+            keys.update((manifest.get("entries") or {}).get(sc["ref"], {}).get("verses") or [])
+    return len(keys)
 
 
 def check_paragraphs(day: dict) -> list[str]:
@@ -113,17 +190,27 @@ def frontend_parity(refs: list[str]) -> list[str]:
 
 
 def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--write", action="store_true", help="local: rewrite content/" + MANIFEST_NAME)
+    a = ap.parse_args(argv)
     c = registry.Content()
+    manifest = load_manifest()
+    local = scripture.rsv_available()
+    if a.write and not local:
+        print(f"verify_scripture: --write needs the local RSV ({scripture.rsv_path()}); run scripture.py ingest-rsv")
+        return 1
     n = bad = 0
     refs = []
+    all_entries = []
     for d in sorted(c.days.values(), key=lambda x: x["id"]):
         if d.get("status") == "withdrawn":
             continue
         errs = check_paragraphs(d)
         for sc in (d.get("meditation") or {}).get("scripture") or []:
             n += 1
-            errs += check_entry(sc)
+            errs += check_entry(sc, manifest)
             refs.append(sc.get("ref", ""))
+            all_entries.append(sc)
         if errs:
             bad += 1
             print(f"FAIL  {d['id']}")
@@ -139,8 +226,25 @@ def main(argv=None) -> int:
     par = frontend_parity(good_refs)
     for e in par:
         print(f"FAIL  parity: {e}")
-    print(f"verify_scripture: {n} references in {len(c.days)} days, {bad} day(s) failing, {len(par)} parity problem(s)")
-    return 1 if bad or par else 0
+    other = []
+    if local:
+        fresh = build_manifest(all_entries)
+        if a.write:
+            from common import write_json
+            write_json(manifest_path(), fresh)
+            manifest = fresh
+            print(f"wrote content/{MANIFEST_NAME} ({len(fresh['entries'])} RSV passages)")
+        elif fresh.get("entries") != manifest.get("entries"):
+            other.append(f"content/{MANIFEST_NAME} is out of date: run tools/verify_scripture.py --write")
+    nv = rsv_verse_count(all_entries, manifest)
+    if nv > RSV_VERSE_LIMIT:
+        other.append(f"{nv} distinct RSV verses quoted; the publisher allows at most {RSV_VERSE_LIMIT}")
+    for e in other:
+        print(f"FAIL  {e}")
+    print(f"verify_scripture: {n} references in {len(c.days)} days, {bad} day(s) failing, {len(par)} parity problem(s); "
+          f"{nv} RSV verses quoted (limit {RSV_VERSE_LIMIT}), checked against "
+          f"{'the local RSV' if local else 'content/' + MANIFEST_NAME}")
+    return 1 if bad or par or other else 0
 
 
 if __name__ == "__main__":

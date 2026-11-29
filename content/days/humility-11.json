@@ -37,15 +37,15 @@
       {
         "id": "s1",
         "ref": "1 Pet 2:21-23",
-        "tr": "kjv",
-        "quote": "Who, when he was reviled, reviled not again; when he suffered, he threatened not; but committed himself to him that judgeth righteously",
+        "tr": "rsv",
+        "quote": "When he was reviled, he did not revile in return; when he suffered, he did not threaten; but he trusted to him who judges justly",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Mt 7:3",
-        "tr": "kjv",
-        "quote": "why beholdest thou the mote that is in thy brother’s eye, but considerest not the beam that is in thine own eye",
+        "tr": "rsv",
+        "quote": "Why do you see the speck that is in your brother’s eye, but do not notice the log that is in your own eye",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Abba Piamun, rightly named as Cassian's speaker (Conf. 18.13, answering Germanus' question on keeping gentleness), Isaac Hom. 4 (enduring undeserved harsh words, a crown of thorns) and Mark Spiritual Law 63 agree. 1 Pet 2:21-23 and Mt 7:3 checked. 'Near Diolcos' is correct (Conf. 18.1). No grace/free-will question arises.",
+      "notes": "Accepted. Abba Piamun, rightly named as Cassian's speaker (Conf. 18.13, answering Germanus' question on keeping gentleness), Isaac Hom. 4 (enduring undeserved harsh words, a crown of thorns) and Mark Spiritual Law 63 agree. 1 Pet 2:21-23 and Mt 7:3 checked. 'Near Diolcos' is correct (Conf. 18.1). No grace/free-will question arises. fix round 1 re-check (2026-11-28, theological-reviewer-A): 1 Pet 2:23 and Mt 7:3 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

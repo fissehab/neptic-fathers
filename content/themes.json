@@ -1,5 +1,861 @@
 {
-  "_note": "Ten primary themes, the day themes that days are composed on (with the senses of ambiguous terms, canonical ids only), and the subthemes used by published sayings. Synonyms and everyday phrases feed the offline Ask index. Composer, 2026-11-28.",
+  "_note": "Ten primary themes, the day themes that days are composed on (with the senses of ambiguous terms, canonical ids only), and the subthemes used by published sayings. Synonyms and everyday phrases feed the offline Ask index. Composer, 2026-11-28. Top-level crisis_terms and crisis_theme: when an Ask query contains one of these phrases the app shows a safety card first and offers passages of crisis_theme (read by app/js/core/search.js). Top-level `highlight` maps each primary and day theme id to the word forms (and a few short phrases) that express the theme inside the sayings; the app highlights the day's primary-theme and day-theme forms (whole words, case-insensitive). Thanksgiving was added as an eleventh primary theme at the owner's request (2026-11-28). Thanksgiving was added as an eleventh primary theme at the owner's request (2026-11-28).",
+  "crisis_terms": [
+    "suicide",
+    "suicidal",
+    "kill myself",
+    "killing myself",
+    "want to die",
+    "wanna die",
+    "wish i was dead",
+    "wish i were dead",
+    "end my life",
+    "ending my life",
+    "end it all",
+    "take my life",
+    "taking my life",
+    "self-harm",
+    "self harm",
+    "harm myself",
+    "hurt myself",
+    "cut myself",
+    "cutting myself",
+    "no reason to live",
+    "better off dead",
+    "don't want to live",
+    "do not want to live",
+    "don't want to be alive",
+    "not worth living",
+    "overdose"
+  ],
+  "crisis_theme": "hope-against-despair",
+  "highlight": {
+    "asceticism": [
+      "ascetic",
+      "ascetics",
+      "asceticism",
+      "ascesis",
+      "askesis",
+      "fasting",
+      "fasts",
+      "fasted",
+      "abstinence",
+      "abstain",
+      "abstaining",
+      "self-control",
+      "self-restraint",
+      "vigil",
+      "vigils",
+      "discipline",
+      "austerity",
+      "austerities"
+    ],
+    "purity-of-heart": [
+      "pure",
+      "purer",
+      "purest",
+      "purity",
+      "purify",
+      "purifies",
+      "purified",
+      "purifying",
+      "purification",
+      "cleanse",
+      "cleansed",
+      "cleanses",
+      "cleansing",
+      "clean",
+      "cleanness"
+    ],
+    "humility": [
+      "humble",
+      "humbler",
+      "humbled",
+      "humbles",
+      "humbling",
+      "humbly",
+      "humility",
+      "lowly",
+      "lowliness",
+      "meek",
+      "meekness",
+      "gentle",
+      "gentleness",
+      "self-abasement",
+      "self-reproach"
+    ],
+    "repentance": [
+      "repent",
+      "repents",
+      "repented",
+      "repenting",
+      "repentance",
+      "penitence",
+      "penitent",
+      "contrite",
+      "contrition",
+      "compunction",
+      "conversion",
+      "converted",
+      "tears"
+    ],
+    "prayer": [
+      "pray",
+      "prays",
+      "prayed",
+      "praying",
+      "prayer",
+      "prayers"
+    ],
+    "watchfulness": [
+      "watch",
+      "watching",
+      "watchful",
+      "watchfulness",
+      "vigilance",
+      "vigilant",
+      "sober",
+      "sobriety",
+      "attentive",
+      "attentiveness",
+      "attention",
+      "nepsis",
+      "guard",
+      "guarding",
+      "watchfully",
+      "vigilantly",
+      "distraction"
+    ],
+    "passions-virtues": [
+      "passion",
+      "passions",
+      "virtue",
+      "virtues",
+      "vice",
+      "vices",
+      "dispassion",
+      "dispassionate"
+    ],
+    "spiritual-warfare": [
+      "warfare",
+      "war",
+      "wars",
+      "battle",
+      "battles",
+      "struggle",
+      "struggles",
+      "struggling",
+      "combat",
+      "conflict",
+      "temptation",
+      "temptations",
+      "tempted",
+      "tempter",
+      "demon",
+      "demons",
+      "devil",
+      "devils",
+      "enemy",
+      "fight",
+      "fights",
+      "fighting",
+      "wrestle",
+      "wrestling",
+      "foe"
+    ],
+    "stillness": [
+      "stillness",
+      "silence",
+      "silent",
+      "quiet",
+      "quietness",
+      "solitude",
+      "hesychia",
+      "tranquillity",
+      "tranquil"
+    ],
+    "love": [
+      "love",
+      "loves",
+      "loved",
+      "loving",
+      "charity",
+      "compassion",
+      "compassionate",
+      "merciful",
+      "mercy"
+    ],
+    "almsgiving": [
+      "alms",
+      "almsgiving",
+      "generous",
+      "generosity",
+      "the poor",
+      "needy"
+    ],
+    "anger-and-meekness": [
+      "anger",
+      "angry",
+      "wrath",
+      "rage",
+      "irritation",
+      "irritated",
+      "meek",
+      "meekness",
+      "gentle",
+      "gentleness"
+    ],
+    "attention-in-prayer": [
+      "attention",
+      "attentive",
+      "attentively",
+      "distraction",
+      "distractions",
+      "distracted",
+      "wandering",
+      "collected"
+    ],
+    "attentiveness": [
+      "attention",
+      "attentive",
+      "attentiveness",
+      "heed",
+      "heedful",
+      "careful"
+    ],
+    "bearing-wrongs": [
+      "injustice",
+      "injustices",
+      "wrong",
+      "wrongs",
+      "wronged",
+      "insult",
+      "insults",
+      "insulted",
+      "false",
+      "accusation",
+      "accusations",
+      "endure",
+      "endured",
+      "patience",
+      "patiently"
+    ],
+    "chastity": [
+      "chastity",
+      "chaste",
+      "purity",
+      "pure",
+      "lust",
+      "lustful",
+      "fornication",
+      "continence",
+      "impurity",
+      "carnal"
+    ],
+    "christ-born-in-us": [
+      "born",
+      "birth",
+      "Nativity",
+      "incarnation",
+      "formed",
+      "manger"
+    ],
+    "confession": [
+      "confess",
+      "confesses",
+      "confessed",
+      "confession",
+      "disclose",
+      "disclosed",
+      "reveal",
+      "revealed",
+      "hidden"
+    ],
+    "courage-and-perseverance": [
+      "courage",
+      "courageous",
+      "persevere",
+      "perseverance",
+      "persevering",
+      "endurance",
+      "steadfast",
+      "discouraged"
+    ],
+    "daily-new-beginning": [
+      "begin",
+      "beginning",
+      "begin again",
+      "new foundation",
+      "anew"
+    ],
+    "discernment": [
+      "discernment",
+      "discern",
+      "discerning",
+      "discretion",
+      "discrimination",
+      "from God",
+      "check it",
+      "signs",
+      "truth",
+      "put no trust"
+    ],
+    "dispassion": [
+      "dispassion",
+      "dispassionate",
+      "apatheia"
+    ],
+    "dryness-in-prayer": [
+      "dryness",
+      "dry",
+      "cold",
+      "coldness",
+      "barren"
+    ],
+    "enemy-tactics": [
+      "devil",
+      "devils",
+      "demon",
+      "demons",
+      "enemy",
+      "snare",
+      "snares",
+      "wiles",
+      "tricks"
+    ],
+    "faith": [
+      "faith",
+      "believe",
+      "believes",
+      "believed",
+      "belief",
+      "trust"
+    ],
+    "faith-in-battle": [
+      "faith",
+      "courage",
+      "fearless",
+      "trust"
+    ],
+    "fasting": [
+      "fast",
+      "fasting",
+      "fasts",
+      "fasted",
+      "abstinence",
+      "food",
+      "eating",
+      "gluttony",
+      "stomach"
+    ],
+    "fear-of-god": [
+      "fear",
+      "fear of God",
+      "awe",
+      "reverence"
+    ],
+    "fervour": [
+      "fervour",
+      "fervent",
+      "zeal",
+      "zealous",
+      "warmth",
+      "lukewarm"
+    ],
+    "fire-of-prayer": [
+      "fire",
+      "flame",
+      "burning",
+      "kindled",
+      "fervent"
+    ],
+    "forgiveness": [
+      "forgive",
+      "forgives",
+      "forgiven",
+      "forgiving",
+      "forgiveness",
+      "pardon"
+    ],
+    "grace-and-effort": [
+      "grace",
+      "effort",
+      "efforts",
+      "labour",
+      "labours",
+      "struggle",
+      "own power",
+      "fight"
+    ],
+    "grace-and-free-will": [
+      "grace",
+      "free will",
+      "freedom",
+      "freely"
+    ],
+    "guarding-thoughts": [
+      "thought",
+      "thoughts",
+      "guard",
+      "guarding"
+    ],
+    "habit": [
+      "habit",
+      "habits",
+      "custom",
+      "customs"
+    ],
+    "hatred-of-sin": [
+      "hate",
+      "hatred",
+      "detest"
+    ],
+    "hesychia": [
+      "stillness",
+      "hesychia",
+      "silence",
+      "quiet"
+    ],
+    "hope-against-despair": [
+      "hope",
+      "despair",
+      "despairing",
+      "mercy",
+      "merciful",
+      "forgive",
+      "forgiven"
+    ],
+    "humility-before-god": [
+      "humble",
+      "humbled",
+      "humility",
+      "lowly"
+    ],
+    "humility-in-prayer": [
+      "humble",
+      "humility",
+      "simple",
+      "pray",
+      "prayer",
+      "prayers",
+      "praying",
+      "brevity",
+      "one word"
+    ],
+    "humility-of-heart": [
+      "humble",
+      "humbled",
+      "humility",
+      "lowly",
+      "lowliness"
+    ],
+    "inner-peace": [
+      "peace",
+      "peaceful",
+      "calm",
+      "tranquillity",
+      "troubled"
+    ],
+    "jesus-prayer": [
+      "Jesus",
+      "name of Jesus",
+      "Lord Jesus Christ"
+    ],
+    "joyful-sorrow": [
+      "joy",
+      "joyful",
+      "sorrow",
+      "mourning",
+      "tears",
+      "gladness"
+    ],
+    "keeping-the-cell": [
+      "cell",
+      "restless",
+      "restlessness",
+      "listlessness",
+      "accidie",
+      "acedia"
+    ],
+    "lifelong-repentance": [
+      "repent",
+      "repentance",
+      "all our lives",
+      "all his life",
+      "lifelong"
+    ],
+    "love-of-enemies": [
+      "enemies",
+      "enemy",
+      "wrong"
+    ],
+    "love-of-god": [
+      "love",
+      "longing",
+      "desire"
+    ],
+    "love-of-neighbour": [
+      "neighbour",
+      "neighbours",
+      "brother",
+      "brothers"
+    ],
+    "love-of-sinners": [
+      "sinner",
+      "sinners",
+      "compassion",
+      "pity"
+    ],
+    "narrow-way": [
+      "narrow",
+      "strait",
+      "yoke"
+    ],
+    "nepsis": [
+      "watch",
+      "watchful",
+      "watchfulness",
+      "sober",
+      "sobriety",
+      "vigilance",
+      "watchfully",
+      "vigilantly",
+      "preserve"
+    ],
+    "not-judging": [
+      "judge",
+      "judges",
+      "judging",
+      "judged",
+      "condemn",
+      "condemns",
+      "condemning",
+      "condemned",
+      "cover",
+      "covers",
+      "hide",
+      "hides",
+      "conceal",
+      "rebuke",
+      "revile",
+      "fault",
+      "faults"
+    ],
+    "obedience": [
+      "obedience",
+      "obey",
+      "obeys",
+      "obeyed",
+      "obedient",
+      "self-will",
+      "own will"
+    ],
+    "obedience-to-god": [
+      "commandment",
+      "commandments",
+      "obey",
+      "obedience"
+    ],
+    "one-thing-needful": [
+      "one thing needful",
+      "needful",
+      "many things"
+    ],
+    "patience": [
+      "patience",
+      "patient",
+      "patiently",
+      "endure",
+      "endurance",
+      "long-suffering"
+    ],
+    "peace": [
+      "peace",
+      "reconcile",
+      "reconciled",
+      "reconciliation"
+    ],
+    "perseverance-to-the-end": [
+      "persevere",
+      "perseveres",
+      "perseverance",
+      "endure",
+      "endures",
+      "to the end"
+    ],
+    "prayer-as-self-knowledge": [
+      "pray",
+      "prayer"
+    ],
+    "prayer-of-the-heart": [
+      "prayer of the heart",
+      "heart"
+    ],
+    "pride-and-humility": [
+      "pride",
+      "proud",
+      "humble",
+      "humility",
+      "conceit"
+    ],
+    "pure-in-heart": [
+      "pure",
+      "purity",
+      "pure in heart"
+    ],
+    "pure-in-heart-see-god": [
+      "see God",
+      "sees God",
+      "vision",
+      "behold",
+      "pure"
+    ],
+    "pure-prayer": [
+      "pure"
+    ],
+    "purpose-of-ascesis": [
+      "fruit",
+      "soil",
+      "purpose",
+      "goal"
+    ],
+    "remembrance-of-death": [
+      "death",
+      "die",
+      "dying",
+      "dead"
+    ],
+    "remembrance-of-god": [
+      "remember",
+      "remembers",
+      "remembering",
+      "remembrance",
+      "mindful",
+      "forget",
+      "forgetful",
+      "forgetfulness",
+      "recollection",
+      "recollection of God",
+      "think on God",
+      "forgets"
+    ],
+    "remembrance-of-wrongs": [
+      "rancour",
+      "rancor",
+      "resentment",
+      "grudge",
+      "remembrance of wrongs"
+    ],
+    "renunciation": [
+      "renounce",
+      "renounced",
+      "renunciation",
+      "attachment",
+      "attached",
+      "detachment",
+      "possessions"
+    ],
+    "repentance-as-sacrifice": [
+      "sacrifice",
+      "broken",
+      "contrite"
+    ],
+    "rest-in-god": [
+      "rest",
+      "repose"
+    ],
+    "resurrection-joy": [
+      "risen",
+      "resurrection",
+      "rose",
+      "joy"
+    ],
+    "return-to-the-image": [
+      "image",
+      "likeness"
+    ],
+    "seeing-ones-sins": [
+      "sins",
+      "faults",
+      "own sins"
+    ],
+    "seeking-god-within": [
+      "within",
+      "seek",
+      "seeking",
+      "kingdom of God"
+    ],
+    "self-reproach": [
+      "blame",
+      "reproach",
+      "accuse",
+      "excuse",
+      "excuses"
+    ],
+    "silence": [
+      "silence",
+      "silent",
+      "tongue",
+      "speech"
+    ],
+    "simplicity": [
+      "simple",
+      "simplicity",
+      "guile",
+      "guileless"
+    ],
+    "single-mindedness": [
+      "intention",
+      "purpose",
+      "aim",
+      "single"
+    ],
+    "solitude": [
+      "solitude",
+      "alone",
+      "flee",
+      "withdraw"
+    ],
+    "stages-of-a-thought": [
+      "thought",
+      "thoughts",
+      "consent",
+      "provocation",
+      "assent"
+    ],
+    "surrender-to-gods-will": [
+      "will of God",
+      "God's will",
+      "God’s will",
+      "providence"
+    ],
+    "tears-and-mourning": [
+      "tears",
+      "weep",
+      "weeping",
+      "wept",
+      "mourn",
+      "mourning"
+    ],
+    "the-cross": [
+      "cross",
+      "crucified"
+    ],
+    "the-heart": [
+      "heart",
+      "hearts"
+    ],
+    "unceasing-prayer": [
+      "unceasing",
+      "ceasing",
+      "always",
+      "continually"
+    ],
+    "use-of-temptations": [
+      "trial",
+      "trials",
+      "affliction",
+      "afflictions",
+      "temptation",
+      "temptations"
+    ],
+    "vainglory": [
+      "vainglory",
+      "praise",
+      "please people",
+      "pleasing people",
+      "approval",
+      "esteem",
+      "self-esteem"
+    ],
+    "vigil": [
+      "vigil",
+      "vigils",
+      "watch",
+      "watching",
+      "night",
+      "sleep"
+    ],
+    "vigilance": [
+      "small",
+      "slight",
+      "least",
+      "small things"
+    ],
+    "prayer-and-the-virtues": [
+      "virtue",
+      "virtues"
+    ],
+    "thanksgiving": [
+      "thanks",
+      "thank",
+      "thanked",
+      "thanking",
+      "thankful",
+      "thankfully",
+      "thankfulness",
+      "thanksgiving",
+      "thanksgivings",
+      "grateful",
+      "gratefully",
+      "gratitude",
+      "ungrateful",
+      "ungratefully",
+      "ingratitude",
+      "unthankful",
+      "give thanks",
+      "giving thanks",
+      "praise",
+      "praising",
+      "glorify",
+      "glorifies",
+      "glorifying",
+      "eucharist"
+    ],
+    "thanks-for-all-good": [
+      "thanks",
+      "thank",
+      "give thanks",
+      "cause",
+      "good",
+      "glorify"
+    ],
+    "trials-as-gifts": [
+      "thanks",
+      "thanksgiving",
+      "thank",
+      "troubles",
+      "afflictions",
+      "chastise",
+      "chastisement"
+    ],
+    "gratitude-and-humility": [
+      "thanksgiving",
+      "thank",
+      "gratitude",
+      "confession",
+      "humbles",
+      "forbearance"
+    ],
+    "thankful-remembrance": [
+      "blessings",
+      "ungratefully",
+      "give thanks",
+      "thankfulness",
+      "eucharist",
+      "call to mind",
+      "praising"
+    ],
+    "thanks-in-affliction": [
+      "thankfulness",
+      "thanks",
+      "gratitude",
+      "ungrateful",
+      "affliction",
+      "cross",
+      "glorifies"
+    ]
+  },
   "themes": [
     {
       "id": "asceticism",
@@ -265,6 +1121,42 @@
       "family": null
     },
     {
+      "id": "thanksgiving",
+      "level": "primary",
+      "parent": null,
+      "label": "Thanksgiving",
+      "definition": "Thanks and praise to God for all His gifts, in plenty and in affliction, from the heart and in the Eucharist.",
+      "synonyms": [
+        "gratitude",
+        "thankfulness",
+        "giving thanks",
+        "praise",
+        "eucharist",
+        "doxology"
+      ],
+      "phrases": [
+        "thankful",
+        "grateful",
+        "be more grateful",
+        "give thanks",
+        "ungrateful",
+        "ingratitude",
+        "count my blessings",
+        "taking things for granted",
+        "thank God",
+        "saying thank you to God",
+        "gratitude journal",
+        "why should I be thankful",
+        "thank God in hard times"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [
+        "paschal"
+      ],
+      "family": null
+    },
+    {
       "id": "almsgiving",
       "level": "day-theme",
       "parent": "love",
@@ -273,12 +1165,19 @@
       "synonyms": [
         "charity",
         "giving to the poor",
-        "mercy"
+        "mercy",
+        "generosity",
+        "donating",
+        "charity to the poor",
+        "money"
       ],
       "phrases": [
         "helping the poor",
         "giving money",
-        "generosity"
+        "generosity",
+        "giving to charity",
+        "sharing what I have",
+        "helping the needy"
       ],
       "opposite": null,
       "season_affinity": [
@@ -298,13 +1197,28 @@
         "wrath",
         "irritation",
         "meekness",
-        "temper"
+        "temper",
+        "angry",
+        "irritable",
+        "irritated",
+        "irritability",
+        "annoyed",
+        "furious",
+        "mad",
+        "frustrated",
+        "frustration",
+        "gentleness"
       ],
       "phrases": [
         "I get angry",
         "losing my temper",
         "rage",
-        "short-tempered"
+        "short-tempered",
+        "I snap at people",
+        "always irritated",
+        "cannot control my anger",
+        "can't control my anger",
+        "I lose my temper"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -334,12 +1248,21 @@
       "synonyms": [
         "attentiveness",
         "concentration",
-        "recollection"
+        "recollection",
+        "distracted",
+        "distraction",
+        "distractions",
+        "wandering mind",
+        "focus"
       ],
       "phrases": [
         "mind wanders when I pray",
         "distracted in prayer",
-        "can't focus in prayer"
+        "can't focus in prayer",
+        "distracted during prayer",
+        "my mind wanders",
+        "thoughts while praying",
+        "I can't concentrate"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -398,12 +1321,21 @@
       "synonyms": [
         "purity",
         "continence",
-        "lust"
+        "lust",
+        "lustful",
+        "porn",
+        "pornography",
+        "sexual sin",
+        "impurity",
+        "fornication"
       ],
       "phrases": [
         "lustful thoughts",
         "sexual temptation",
-        "impure thoughts"
+        "impure thoughts",
+        "looking at porn",
+        "sexual thoughts",
+        "lust of the eyes"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -455,12 +1387,17 @@
       "synonyms": [
         "confession",
         "disclosure of thoughts",
-        "openness"
+        "openness",
+        "shame",
+        "ashamed",
+        "guilt"
       ],
       "phrases": [
         "going to confession",
         "hiding my sins",
-        "ashamed to confess"
+        "ashamed to confess",
+        "afraid of confession",
+        "telling my sins to a priest"
       ],
       "opposite": null,
       "season_affinity": [
@@ -479,13 +1416,26 @@
         "perseverance",
         "endurance",
         "courage",
-        "steadfastness"
+        "steadfastness",
+        "tired",
+        "weary",
+        "weariness",
+        "burnout",
+        "exhaustion",
+        "discouragement",
+        "discouraged"
       ],
       "phrases": [
         "giving up",
         "keep going",
         "losing heart",
-        "discouraged"
+        "discouraged",
+        "tired of trying",
+        "worn out",
+        "burned out",
+        "burnt out",
+        "want to give up",
+        "what is the point"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -501,13 +1451,19 @@
       "synonyms": [
         "new start",
         "beginning again",
-        "renewal"
+        "renewal",
+        "relapse",
+        "failure",
+        "falling"
       ],
       "phrases": [
         "start again",
         "fresh start",
         "failed again",
-        "begin anew"
+        "begin anew",
+        "I fell again",
+        "same sin again",
+        "starting over"
       ],
       "opposite": null,
       "season_affinity": [
@@ -525,13 +1481,20 @@
       "synonyms": [
         "discretion",
         "discrimination",
-        "judgement"
+        "judgement",
+        "decisions",
+        "choice",
+        "confusion",
+        "confused"
       ],
       "phrases": [
         "how do I know God's will",
         "is this from God",
         "making decisions",
-        "extremes"
+        "extremes",
+        "what should I do",
+        "hard decision",
+        "I am confused"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -571,13 +1534,21 @@
         "aridity",
         "coldness",
         "dryness",
-        "spiritual desert"
+        "spiritual desert",
+        "can't pray",
+        "cannot pray",
+        "dry",
+        "numb"
       ],
       "phrases": [
         "prayer feels empty",
         "God feels far",
         "no feeling in prayer",
-        "dry prayer"
+        "dry prayer",
+        "I can't pray",
+        "prayer is hard",
+        "I feel nothing when I pray",
+        "God is silent"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -594,12 +1565,16 @@
         "demons",
         "the devil",
         "temptation",
-        "assault"
+        "assault",
+        "devil",
+        "evil spirits"
       ],
       "phrases": [
         "the devil attacks",
         "bad thoughts that are not mine",
-        "blasphemous thoughts"
+        "blasphemous thoughts",
+        "demonic attack",
+        "spiritual attack"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -615,12 +1590,24 @@
       "synonyms": [
         "trust",
         "belief",
-        "confidence in God"
+        "confidence in God",
+        "doubt",
+        "doubts",
+        "doubting",
+        "unbelief",
+        "disbelief",
+        "uncertainty"
       ],
       "phrases": [
         "weak faith",
         "doubting God",
-        "trusting God"
+        "trusting God",
+        "I doubt God",
+        "losing my faith",
+        "struggling to believe",
+        "does God exist",
+        "is God real",
+        "crisis of faith"
       ],
       "opposite": null,
       "season_affinity": [
@@ -638,13 +1625,22 @@
       "synonyms": [
         "courage",
         "boldness",
-        "fearlessness"
+        "fearlessness",
+        "fear",
+        "afraid",
+        "fearful",
+        "frightened",
+        "terrified",
+        "dread"
       ],
       "phrases": [
         "afraid",
         "fear",
         "anxious about the future",
-        "scared"
+        "scared",
+        "full of fear",
+        "afraid of the future",
+        "afraid of evil"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -661,13 +1657,21 @@
         "fast",
         "abstinence",
         "self-restraint",
-        "temperance"
+        "temperance",
+        "gluttony",
+        "overeating",
+        "food",
+        "appetite",
+        "greed for food"
       ],
       "phrases": [
         "how to fast",
         "Lent fasting",
         "eating too much",
-        "gluttony"
+        "gluttony",
+        "can't stop eating",
+        "comfort eating",
+        "love of food"
       ],
       "opposite": null,
       "season_affinity": [
@@ -721,13 +1725,24 @@
       "synonyms": [
         "zeal",
         "warmth",
-        "eagerness"
+        "eagerness",
+        "lazy",
+        "laziness",
+        "sloth",
+        "apathy",
+        "indifference",
+        "lukewarmness",
+        "idleness"
       ],
       "phrases": [
         "lukewarm",
         "lost my zeal",
         "spiritually cold",
-        "half-hearted"
+        "half-hearted",
+        "spiritually lazy",
+        "procrastinating",
+        "I don't feel like praying",
+        "no motivation"
       ],
       "opposite": "listlessness",
       "season_affinity": [],
@@ -765,12 +1780,17 @@
       "synonyms": [
         "pardon",
         "reconciliation",
-        "mercy"
+        "mercy",
+        "unforgiveness",
+        "forgive",
+        "resentment"
       ],
       "phrases": [
         "can't forgive",
         "holding a grudge",
-        "forgiving someone"
+        "forgiving someone",
+        "I cannot forgive",
+        "forgive someone who hurt me"
       ],
       "opposite": "remembrance-of-wrongs",
       "season_affinity": [
@@ -828,13 +1848,20 @@
       "synonyms": [
         "custody of the mind",
         "guarding the heart",
-        "thoughts"
+        "thoughts",
+        "logismoi",
+        "obsessive thoughts",
+        "overthinking",
+        "temptations"
       ],
       "phrases": [
         "intrusive thoughts",
         "bad thoughts",
         "can't stop thinking",
-        "dirty thoughts"
+        "dirty thoughts",
+        "scrolling on my phone",
+        "racing thoughts",
+        "I overthink"
       ],
       "opposite": null,
       "season_affinity": [
@@ -853,13 +1880,19 @@
       "synonyms": [
         "custom",
         "routine",
-        "second nature"
+        "second nature",
+        "addiction",
+        "addicted",
+        "compulsion"
       ],
       "phrases": [
         "bad habits",
         "breaking a habit",
         "addiction",
-        "building good habits"
+        "building good habits",
+        "I am addicted",
+        "cannot stop",
+        "same sin again"
       ],
       "opposite": null,
       "season_affinity": [
@@ -917,14 +1950,35 @@
       "synonyms": [
         "hope",
         "mercy",
-        "trust"
+        "trust",
+        "despair",
+        "depression",
+        "depressed",
+        "hopeless",
+        "hopelessness",
+        "despondency",
+        "dejection",
+        "sadness",
+        "sad",
+        "guilt",
+        "shame",
+        "worthless"
       ],
       "phrases": [
         "despair",
         "hopeless",
         "can God forgive me",
         "no way out",
-        "suicidal thoughts"
+        "suicidal thoughts",
+        "I feel hopeless",
+        "I feel depressed",
+        "no hope",
+        "feeling down",
+        "nothing will ever change",
+        "I hate myself",
+        "I can't forgive myself",
+        "too far gone",
+        "God has abandoned me"
       ],
       "opposite": null,
       "season_affinity": [
@@ -942,12 +1996,16 @@
       "definition": "Lowliness before God as the root of every virtue.",
       "synonyms": [
         "lowliness",
-        "self-abasement"
+        "self-abasement",
+        "humble",
+        "humbleness",
+        "pride"
       ],
       "phrases": [
         "being humble",
         "pride",
-        "thinking highly of myself"
+        "thinking highly of myself",
+        "how to be humble"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1007,13 +2065,30 @@
       "synonyms": [
         "peace",
         "tranquillity",
-        "calm"
+        "calm",
+        "anxious",
+        "anxiety",
+        "worry",
+        "worrying",
+        "worried",
+        "worries",
+        "stress",
+        "stressed",
+        "nervous",
+        "panic",
+        "fearful",
+        "overwhelmed"
       ],
       "phrases": [
         "anxiety",
         "worried",
         "stress",
-        "restless"
+        "restless",
+        "I worry all the time",
+        "anxious about everything",
+        "can't stop worrying",
+        "panic attacks",
+        "peace of mind"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -1073,13 +2148,26 @@
       "synonyms": [
         "stability",
         "cell",
-        "staying put"
+        "staying put",
+        "acedia",
+        "boredom",
+        "bored",
+        "restlessness",
+        "listlessness",
+        "sloth",
+        "lazy",
+        "laziness",
+        "tired",
+        "weariness"
       ],
       "phrases": [
         "restless",
         "want to run away",
         "boredom",
-        "acedia"
+        "acedia",
+        "can't sit still",
+        "nothing interests me",
+        "want to be somewhere else"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -1115,13 +2203,21 @@
       "definition": "Loving and praying for those who wrong us.",
       "synonyms": [
         "love your enemies",
-        "praying for enemies"
+        "praying for enemies",
+        "enemies",
+        "enemy",
+        "hatred",
+        "hate",
+        "revenge"
       ],
       "phrases": [
         "someone hates me",
         "enemies",
         "people who hurt me",
-        "revenge"
+        "revenge",
+        "people who hate me",
+        "I hate someone",
+        "wanting revenge"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1158,12 +2254,16 @@
       "synonyms": [
         "divine love",
         "longing for God",
-        "eros for God"
+        "eros for God",
+        "love God",
+        "longing"
       ],
       "phrases": [
         "loving God",
         "want to love God more",
-        "God's love"
+        "God's love",
+        "I want to love God",
+        "how to love God"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1195,13 +2295,23 @@
       "synonyms": [
         "charity",
         "brotherly love",
-        "neighbour"
+        "neighbour",
+        "envy",
+        "envious",
+        "jealousy",
+        "jealous",
+        "kindness"
       ],
       "phrases": [
         "loving others",
         "difficult neighbour",
         "helping people",
-        "family"
+        "family",
+        "jealous of others",
+        "envious of others",
+        "comparing myself to others",
+        "my family",
+        "my spouse"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1298,13 +2408,19 @@
       "definition": "Refusing to condemn others because of our own sins.",
       "synonyms": [
         "not condemning",
-        "non-judgement"
+        "non-judgement",
+        "judgmental",
+        "criticism",
+        "condemnation",
+        "gossip"
       ],
       "phrases": [
         "judging people",
         "gossip about others",
         "criticizing others",
-        "condemning"
+        "condemning",
+        "talking behind backs",
+        "criticizing people"
       ],
       "opposite": "self-reproach",
       "season_affinity": [
@@ -1339,12 +2455,16 @@
       "definition": "Cutting off self-will in obedience to God and one's spiritual father.",
       "synonyms": [
         "obedience",
-        "cutting off self-will"
+        "cutting off self-will",
+        "stubbornness",
+        "self-will",
+        "obey"
       ],
       "phrases": [
         "doing my own will",
         "stubborn",
-        "spiritual father"
+        "spiritual father",
+        "I want my own way"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1396,11 +2516,18 @@
       "label": "The one thing needful",
       "definition": "Peace found when the spirit's needs are met in God.",
       "synonyms": [
-        "the one thing needful"
+        "the one thing needful",
+        "busyness",
+        "busy",
+        "overwhelmed",
+        "stress"
       ],
       "phrases": [
         "what really matters",
-        "busy like Martha"
+        "busy like Martha",
+        "too busy for God",
+        "overwhelmed by work",
+        "no time to pray"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1418,12 +2545,18 @@
       "synonyms": [
         "endurance",
         "long-suffering",
-        "forbearance"
+        "forbearance",
+        "impatient",
+        "impatience",
+        "waiting"
       ],
       "phrases": [
         "impatient",
         "waiting on God",
-        "hard times"
+        "hard times",
+        "I am impatient",
+        "cannot wait",
+        "waiting for God"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -1438,12 +2571,18 @@
       "definition": "Peace with God through peace with all.",
       "synonyms": [
         "reconciliation",
-        "concord"
+        "concord",
+        "conflict",
+        "quarrel",
+        "argument",
+        "strife"
       ],
       "phrases": [
         "making peace",
         "conflict with someone",
-        "quarrel"
+        "quarrel",
+        "arguing with family",
+        "fight with a friend"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1521,13 +2660,21 @@
         "pride",
         "arrogance",
         "vanity",
-        "conceit"
+        "conceit",
+        "proud",
+        "ego",
+        "superiority",
+        "haughtiness",
+        "self-righteousness"
       ],
       "phrases": [
         "proud",
         "arrogant",
         "big ego",
-        "self-importance"
+        "self-importance",
+        "I think I am better",
+        "looking down on others",
+        "I am always right"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1660,13 +2807,18 @@
       "synonyms": [
         "memento mori",
         "mindfulness of death",
-        "mortality"
+        "mortality",
+        "death",
+        "dying",
+        "fear of death"
       ],
       "phrases": [
         "afraid of dying",
         "death",
         "the end of life",
-        "judgment day"
+        "judgment day",
+        "afraid of death",
+        "life is short"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1710,12 +2862,16 @@
       "synonyms": [
         "mindfulness of God",
         "presence of God",
-        "recollection"
+        "recollection",
+        "forgetting God",
+        "mindfulness"
       ],
       "phrases": [
         "forgetting God",
         "thinking of God all day",
-        "God feels absent"
+        "God feels absent",
+        "I forget God",
+        "thinking of God"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1733,13 +2889,18 @@
       "synonyms": [
         "rancour",
         "resentment",
-        "grudge"
+        "grudge",
+        "bitterness",
+        "unforgiveness",
+        "hurt"
       ],
       "phrases": [
         "holding a grudge",
         "resentment",
         "can't let it go",
-        "bitter"
+        "bitter",
+        "I was hurt",
+        "still angry at someone"
       ],
       "opposite": "forgiveness",
       "season_affinity": [],
@@ -1755,13 +2916,28 @@
       "synonyms": [
         "detachment",
         "non-attachment",
-        "poverty"
+        "poverty",
+        "greed",
+        "greedy",
+        "money",
+        "possessions",
+        "wealth",
+        "riches",
+        "materialism",
+        "avarice",
+        "covetousness",
+        "consumerism"
       ],
       "phrases": [
         "too attached",
         "materialism",
         "letting go",
-        "possessions"
+        "possessions",
+        "love of money",
+        "always wanting more",
+        "too much stuff",
+        "worried about money",
+        "attached to things"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1812,12 +2988,21 @@
       "definition": "The soul finds rest only in God.",
       "synonyms": [
         "rest",
-        "repose"
+        "repose",
+        "tired",
+        "exhausted",
+        "exhaustion",
+        "burnout",
+        "weariness"
       ],
       "phrases": [
         "restless heart",
         "nothing satisfies",
-        "empty inside"
+        "empty inside",
+        "need rest",
+        "worn out",
+        "tired of everything",
+        "burned out"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1919,12 +3104,16 @@
       "definition": "Taking the blame before God instead of justifying oneself.",
       "synonyms": [
         "self-accusation",
-        "self-blame"
+        "self-blame",
+        "excuses",
+        "blame",
+        "self-justification"
       ],
       "phrases": [
         "blaming others",
         "making excuses",
-        "self-justification"
+        "self-justification",
+        "it was not my fault"
       ],
       "opposite": "not-judging",
       "season_affinity": [
@@ -1942,13 +3131,19 @@
       "synonyms": [
         "silence",
         "guarding the tongue",
-        "quiet"
+        "quiet",
+        "talkative",
+        "talkativeness",
+        "chatter",
+        "gossip"
       ],
       "phrases": [
         "talk too much",
         "gossip",
         "idle talk",
-        "saying the wrong thing"
+        "saying the wrong thing",
+        "I talk too much",
+        "idle chatter"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -1977,11 +3172,17 @@
       "definition": "Approaching the simple God without guile.",
       "synonyms": [
         "guilelessness",
-        "sincerity"
+        "sincerity",
+        "honesty",
+        "lying",
+        "lies",
+        "dishonesty"
       ],
       "phrases": [
         "complicated faith",
-        "being simple"
+        "being simple",
+        "telling the truth",
+        "I tell lies"
       ],
       "opposite": null,
       "season_affinity": [
@@ -1994,7 +3195,7 @@
       "id": "single-mindedness",
       "level": "day-theme",
       "parent": "purity-of-heart",
-      "label": "Right intention",
+      "label": "Single-mindedness",
       "definition": "A single aim toward God in all we do.",
       "synonyms": [
         "intention",
@@ -2019,12 +3220,21 @@
       "synonyms": [
         "solitude",
         "withdrawal",
-        "retreat"
+        "retreat",
+        "lonely",
+        "loneliness",
+        "alone",
+        "isolated",
+        "isolation"
       ],
       "phrases": [
         "being alone",
         "going on retreat",
-        "lonely"
+        "lonely",
+        "I feel lonely",
+        "I feel alone",
+        "nobody understands me",
+        "living alone"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -2075,12 +3285,22 @@
       "definition": "Trusting God's will and accepting it with peace.",
       "synonyms": [
         "abandonment to providence",
-        "God's will"
+        "God's will",
+        "grief",
+        "grieving",
+        "loss",
+        "bereavement",
+        "acceptance",
+        "providence"
       ],
       "phrases": [
         "God's plan",
         "accepting what happens",
-        "why did God allow this"
+        "why did God allow this",
+        "someone I love died",
+        "grieving a loss",
+        "accepting loss",
+        "why did this happen to me"
       ],
       "opposite": null,
       "season_affinity": [
@@ -2099,12 +3319,18 @@
         "compunction",
         "penthos",
         "mourning",
-        "tears"
+        "tears",
+        "sorrow",
+        "grief",
+        "weeping",
+        "crying"
       ],
       "phrases": [
         "crying for my sins",
         "sorrow for sin",
-        "tears in prayer"
+        "tears in prayer",
+        "sorry for my sins",
+        "sad about my sins"
       ],
       "opposite": null,
       "season_affinity": [
@@ -2198,13 +3424,25 @@
       "synonyms": [
         "trials",
         "afflictions",
-        "tribulation"
+        "tribulation",
+        "illness",
+        "sickness",
+        "sick",
+        "pain",
+        "suffering",
+        "grief",
+        "loss",
+        "hardship"
       ],
       "phrases": [
         "why do I suffer",
         "hard times",
         "trials",
-        "bad things happen"
+        "bad things happen",
+        "why does God allow suffering",
+        "I am ill",
+        "going through hard times",
+        "grieving a loss"
       ],
       "opposite": null,
       "season_affinity": [
@@ -2223,13 +3461,23 @@
         "vanity",
         "people-pleasing",
         "self-esteem",
-        "showing off"
+        "showing off",
+        "vainglory",
+        "praise",
+        "reputation",
+        "recognition",
+        "self-display"
       ],
       "phrases": [
         "wanting praise",
         "what people think",
         "showing off my piety",
-        "approval"
+        "approval",
+        "what others think of me",
+        "need to be noticed",
+        "wanting likes",
+        "wanting to be admired",
+        "fishing for compliments"
       ],
       "opposite": null,
       "season_affinity": [],
@@ -2245,11 +3493,17 @@
       "synonyms": [
         "vigil",
         "night prayer",
-        "psalmody"
+        "psalmody",
+        "sleep",
+        "sleepy",
+        "oversleeping",
+        "night"
       ],
       "phrases": [
         "praying at night",
-        "staying up to pray"
+        "staying up to pray",
+        "getting up to pray",
+        "cannot wake up to pray"
       ],
       "opposite": null,
       "season_affinity": [
@@ -2300,12 +3554,121 @@
       "family": null
     },
     {
+      "id": "thanks-for-all-good",
+      "level": "day-theme",
+      "parent": "thanksgiving",
+      "label": "Thanking the Giver of every good",
+      "definition": "Thanks to God as the cause of every good, in plenty and in trouble.",
+      "synonyms": [
+        "giver of all good",
+        "praise"
+      ],
+      "phrases": [
+        "thank God for everything",
+        "thank God for good things"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "trials-as-gifts",
+      "level": "day-theme",
+      "parent": "thanksgiving",
+      "label": "Thanking God for trials",
+      "definition": "Trials received from God's hand with thanks.",
+      "synonyms": [
+        "trials",
+        "afflictions",
+        "chastening"
+      ],
+      "phrases": [
+        "thank God for hard times",
+        "why did God allow this"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "gratitude-and-humility",
+      "level": "day-theme",
+      "parent": "thanksgiving",
+      "label": "Gratitude and humility",
+      "definition": "Thanksgiving as the humble confession of God's grace.",
+      "synonyms": [
+        "humble gratitude",
+        "confession of grace"
+      ],
+      "phrases": [
+        "entitled",
+        "taking things for granted"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "thankful-remembrance",
+      "level": "day-theme",
+      "parent": "thanksgiving",
+      "label": "Remembering God's gifts",
+      "definition": "Calling God's blessings to mind, and thanksgiving in prayer and the Eucharist.",
+      "synonyms": [
+        "remembrance of blessings",
+        "Eucharist"
+      ],
+      "phrases": [
+        "count my blessings",
+        "forgetting what God has done",
+        "Holy Communion"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "thanks-in-affliction",
+      "level": "day-theme",
+      "parent": "thanksgiving",
+      "label": "Thankfulness in affliction",
+      "definition": "Bearing affliction with thankfulness.",
+      "synonyms": [
+        "thankfulness in suffering",
+        "gratitude in trials"
+      ],
+      "phrases": [
+        "thank God when suffering",
+        "grateful in hard times",
+        "illness"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
       "id": "acedia",
       "level": "subtheme",
       "parent": "passions-virtues",
       "label": "Acedia",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "acedia",
+        "listlessness",
+        "boredom",
+        "laziness",
+        "sloth",
+        "restlessness",
+        "noonday demon",
+        "lazy",
+        "tired",
+        "weariness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2318,7 +3681,12 @@
       "parent": "humility",
       "label": "Affliction",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "suffering",
+        "pain",
+        "hardship",
+        "trouble"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2331,7 +3699,12 @@
       "parent": "repentance",
       "label": "After a fall",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "falling into sin",
+        "relapse",
+        "failure",
+        "I fell again"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2344,7 +3717,12 @@
       "parent": "repentance",
       "label": "Against despair",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "despair",
+        "hope",
+        "hopeless",
+        "discouragement"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2370,7 +3748,16 @@
       "parent": "love",
       "label": "Anger",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "angry",
+        "irritable",
+        "irritability",
+        "wrath",
+        "rage",
+        "temper",
+        "furious",
+        "mad"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2383,7 +3770,11 @@
       "parent": "passions-virtues",
       "label": "Anger blinds",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "anger",
+        "angry",
+        "rage"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2396,7 +3787,14 @@
       "parent": "humility",
       "label": "Anxiety",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "anxiety",
+        "anxious",
+        "worry",
+        "worried",
+        "stress",
+        "nervous"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2409,7 +3807,11 @@
       "parent": "repentance",
       "label": "Assurance",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "assurance of forgiveness",
+        "certainty",
+        "peace of conscience"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2422,7 +3824,11 @@
       "parent": "passions-virtues",
       "label": "Attachment",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "attachment",
+        "clinging",
+        "possessions"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2435,7 +3841,12 @@
       "parent": "watchfulness",
       "label": "Attention",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "focus",
+        "concentration",
+        "attentiveness",
+        "mindfulness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2474,7 +3885,15 @@
       "parent": "passions-virtues",
       "label": "Avarice",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "greed",
+        "greedy",
+        "money",
+        "love of money",
+        "wealth",
+        "covetousness",
+        "materialism"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2487,7 +3906,11 @@
       "parent": "repentance",
       "label": "Balance",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "balance",
+        "moderation",
+        "extremes"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2552,7 +3975,11 @@
       "parent": "prayer",
       "label": "Beginners mind",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "beginning again",
+        "first zeal",
+        "starting over"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2565,7 +3992,10 @@
       "parent": "purity-of-heart",
       "label": "Causes of temptation",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "why temptation",
+        "causes of sin"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2604,7 +4034,11 @@
       "parent": "passions-virtues",
       "label": "Chain of sin",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "habit",
+        "addiction",
+        "bondage"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2617,7 +4051,10 @@
       "parent": "love",
       "label": "Christ born in the heart",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "Nativity",
+        "Christ in me"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2643,7 +4080,12 @@
       "parent": "love",
       "label": "Christ in the poor",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "the poor",
+        "poverty",
+        "charity",
+        "homeless"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2669,7 +4111,10 @@
       "parent": "purity-of-heart",
       "label": "Cleansing the heart",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "purification",
+        "clean heart"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2695,7 +4140,11 @@
       "parent": "prayer",
       "label": "Coldness in prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "cold prayer",
+        "dryness",
+        "lukewarm"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2708,7 +4157,11 @@
       "parent": "watchfulness",
       "label": "Commandments",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "commandment",
+        "law of God",
+        "obedience"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2721,7 +4174,11 @@
       "parent": "love",
       "label": "Community",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "community",
+        "living with others",
+        "common life"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2734,7 +4191,12 @@
       "parent": "love",
       "label": "Compassion",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "mercy",
+        "pity",
+        "kindness",
+        "sympathy"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2760,7 +4222,12 @@
       "parent": "repentance",
       "label": "Compunction",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "sorrow for sin",
+        "contrition",
+        "penthos",
+        "heartfelt sorrow"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2786,7 +4253,10 @@
       "parent": "prayer",
       "label": "Constant prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "unceasing prayer",
+        "praying always"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2799,7 +4269,11 @@
       "parent": "repentance",
       "label": "Contrition",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "sorrow for sin",
+        "broken heart",
+        "remorse"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2812,7 +4286,11 @@
       "parent": "repentance",
       "label": "Conversion",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "conversion",
+        "turning to God",
+        "new life"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2825,7 +4303,10 @@
       "parent": "passions-virtues",
       "label": "Correction without anger",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "correcting others",
+        "anger"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2851,7 +4332,9 @@
       "parent": "love",
       "label": "Cross",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "suffering"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2864,7 +4347,11 @@
       "parent": "humility",
       "label": "Cross bearing",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "carrying the cross",
+        "suffering",
+        "sacrifice"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2877,7 +4364,11 @@
       "parent": "prayer",
       "label": "Crying to god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "cry for help",
+        "calling on God",
+        "help me"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2890,7 +4381,11 @@
       "parent": "watchfulness",
       "label": "Custody of senses",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "screens",
+        "what I look at",
+        "senses"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2903,7 +4398,11 @@
       "parent": "humility",
       "label": "Cutting off self will",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "obedience",
+        "stubbornness",
+        "self-will"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2916,7 +4415,11 @@
       "parent": "asceticism",
       "label": "Daily measure",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "moderation",
+        "daily rule",
+        "measure"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2968,7 +4471,18 @@
       "parent": "asceticism",
       "label": "Dejection",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "sadness",
+        "sad",
+        "sorrow",
+        "depression",
+        "depressed",
+        "unhappy",
+        "low",
+        "feeling down",
+        "melancholy",
+        "despondency"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -2981,7 +4495,11 @@
       "parent": "spiritual-warfare",
       "label": "Delusion",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "prelest",
+        "spiritual deception",
+        "illusion"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3033,7 +4551,11 @@
       "parent": "love",
       "label": "Desire for god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "longing for God",
+        "thirst for God",
+        "yearning"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3046,7 +4568,14 @@
       "parent": "repentance",
       "label": "Despair",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "despair",
+        "hopeless",
+        "hopelessness",
+        "depression",
+        "depressed",
+        "despondency"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3059,7 +4588,11 @@
       "parent": "humility",
       "label": "Detachment",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "letting go",
+        "non-attachment",
+        "renunciation"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3072,7 +4605,11 @@
       "parent": "watchfulness",
       "label": "Devil tactics",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "devil",
+        "tricks of the enemy",
+        "demons"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3098,7 +4635,10 @@
       "parent": "watchfulness",
       "label": "Discerning spirits",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "discernment",
+        "is it from God"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3111,7 +4651,10 @@
       "parent": "watchfulness",
       "label": "Discernment of thoughts",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "discernment",
+        "which thoughts"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3124,7 +4667,11 @@
       "parent": "humility",
       "label": "Discretion",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "discretion",
+        "discernment",
+        "prudence"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3150,7 +4697,12 @@
       "parent": "watchfulness",
       "label": "Distraction",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "distracted",
+        "distractions",
+        "phone",
+        "scattered"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3163,7 +4715,12 @@
       "parent": "prayer",
       "label": "Distraction in prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "distracted",
+        "distraction",
+        "wandering mind",
+        "can't concentrate"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3176,7 +4733,10 @@
       "parent": "love",
       "label": "Divine love",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "God's love",
+        "love of God"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3215,7 +4775,10 @@
       "parent": "love",
       "label": "Ecstasy of love",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "love of God",
+        "rapture"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3228,7 +4791,12 @@
       "parent": "asceticism",
       "label": "Effort",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "struggle",
+        "labour",
+        "striving",
+        "hard work"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3254,7 +4822,11 @@
       "parent": "passions-virtues",
       "label": "Equanimity",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "calm",
+        "composure",
+        "evenness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3267,7 +4839,11 @@
       "parent": "asceticism",
       "label": "Eternal life",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "heaven",
+        "eternal life",
+        "afterlife"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3306,7 +4882,12 @@
       "parent": "passions-virtues",
       "label": "Faith and trust",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "faith",
+        "trust",
+        "confidence in God",
+        "doubt"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3319,7 +4900,11 @@
       "parent": "repentance",
       "label": "Fallen nature",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "sin nature",
+        "fallen human nature",
+        "weakness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3332,7 +4917,10 @@
       "parent": "humility",
       "label": "False humility",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "fake humility",
+        "pretend humility"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3358,7 +4946,9 @@
       "parent": "asceticism",
       "label": "Fasting and prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "fasting"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3371,7 +4961,10 @@
       "parent": "asceticism",
       "label": "Fasting as tool",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "fasting",
+        "purpose of fasting"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3410,7 +5003,12 @@
       "parent": "spiritual-warfare",
       "label": "Fear of demons",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "fear",
+        "afraid",
+        "demons",
+        "the devil"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3423,7 +5021,11 @@
       "parent": "prayer",
       "label": "First thoughts",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "morning",
+        "first thoughts",
+        "waking"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3436,7 +5038,11 @@
       "parent": "love",
       "label": "Forbearance",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "patience",
+        "putting up with people",
+        "tolerance"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3449,7 +5055,11 @@
       "parent": "passions-virtues",
       "label": "Force of habit",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "habit",
+        "addiction",
+        "routine"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3462,7 +5072,11 @@
       "parent": "asceticism",
       "label": "Forcing oneself",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "self-compulsion",
+        "effort",
+        "discipline"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3475,7 +5089,11 @@
       "parent": "watchfulness",
       "label": "Forgetfulness",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "forgetting God",
+        "heedlessness",
+        "carelessness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3488,7 +5106,10 @@
       "parent": "love",
       "label": "Forgiveness and prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "forgiveness",
+        "forgive"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3501,7 +5122,11 @@
       "parent": "purity-of-heart",
       "label": "Free will",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "free will",
+        "freedom",
+        "choice"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3514,7 +5139,14 @@
       "parent": "watchfulness",
       "label": "Freedom from cares",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "worry",
+        "worries",
+        "anxiety",
+        "anxious",
+        "cares",
+        "carefree"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3527,7 +5159,11 @@
       "parent": "spiritual-warfare",
       "label": "Fruit of suffering",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "suffering",
+        "meaning of suffering",
+        "pain"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3592,7 +5228,11 @@
       "parent": "passions-virtues",
       "label": "Glory through suffering",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "suffering",
+        "glory",
+        "reward"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3605,7 +5245,13 @@
       "parent": "prayer",
       "label": "Gluttony",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "gluttony",
+        "overeating",
+        "food",
+        "appetite",
+        "eating too much"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3644,7 +5290,11 @@
       "parent": "repentance",
       "label": "God the physician",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "healing",
+        "physician",
+        "cure"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3670,7 +5320,11 @@
       "parent": "repentance",
       "label": "Gods kindness",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "God's kindness",
+        "goodness of God",
+        "mercy"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3709,7 +5363,11 @@
       "parent": "prayer",
       "label": "Grace",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "divine grace",
+        "gift of God",
+        "God's help"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3722,7 +5380,11 @@
       "parent": "spiritual-warfare",
       "label": "Grace in darkness",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "darkness",
+        "God feels far",
+        "hard times"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3735,7 +5397,11 @@
       "parent": "prayer",
       "label": "Gratitude",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "thanksgiving",
+        "thankfulness",
+        "grateful"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3761,7 +5427,11 @@
       "parent": "watchfulness",
       "label": "Guarding the heart",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "custody of the heart",
+        "guarding the heart",
+        "inner watch"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3774,7 +5444,11 @@
       "parent": "watchfulness",
       "label": "Guarding the tongue",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "speech",
+        "gossip",
+        "idle talk"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3800,7 +5474,11 @@
       "parent": "humility",
       "label": "Hardness of heart",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "hard heart",
+        "insensitivity",
+        "callousness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3813,7 +5491,12 @@
       "parent": "watchfulness",
       "label": "Haste",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "hurry",
+        "rushing",
+        "impulsive",
+        "impulsiveness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3826,7 +5509,11 @@
       "parent": "humility",
       "label": "Healing",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "healing",
+        "cure",
+        "restoration"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3839,7 +5526,11 @@
       "parent": "repentance",
       "label": "Healing of soul",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "healing",
+        "soul",
+        "cure"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3852,7 +5543,11 @@
       "parent": "love",
       "label": "Healing rancor",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "grudge",
+        "resentment",
+        "bitterness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3891,7 +5586,10 @@
       "parent": "watchfulness",
       "label": "Hidden passions",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "hidden sins",
+        "blind spots"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3904,7 +5602,10 @@
       "parent": "passions-virtues",
       "label": "Hidden virtue",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "secret virtue",
+        "showing off"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3930,7 +5631,11 @@
       "parent": "passions-virtues",
       "label": "Hiding virtue",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "humility",
+        "showing off",
+        "secret good"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3943,7 +5648,12 @@
       "parent": "repentance",
       "label": "Holy communion",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "communion",
+        "eucharist",
+        "liturgy",
+        "sacrament"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -3969,7 +5679,11 @@
       "parent": "repentance",
       "label": "Hope",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "hope",
+        "hopeful",
+        "expectation"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4008,7 +5722,11 @@
       "parent": "humility",
       "label": "Humility toward neighbor",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "humility",
+        "serving others",
+        "putting others first"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4034,7 +5752,11 @@
       "parent": "passions-virtues",
       "label": "Hypocrisy",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "hypocrite",
+        "pretending",
+        "fake"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4047,7 +5769,11 @@
       "parent": "watchfulness",
       "label": "Idle talk",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "gossip",
+        "chatter",
+        "idle words"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4073,7 +5799,10 @@
       "parent": "prayer",
       "label": "Image of god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "image of God",
+        "human dignity"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4086,7 +5815,11 @@
       "parent": "prayer",
       "label": "Imagination",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "fantasy",
+        "daydreaming",
+        "images"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4099,7 +5832,11 @@
       "parent": "love",
       "label": "Incarnation",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "Nativity",
+        "Christmas",
+        "Incarnation"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4138,7 +5875,11 @@
       "parent": "humility",
       "label": "Injustice",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "unfairness",
+        "treated unfairly",
+        "wronged"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4164,7 +5905,10 @@
       "parent": "purity-of-heart",
       "label": "Inner holiness",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "holiness",
+        "inner purity"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4190,7 +5934,10 @@
       "parent": "passions-virtues",
       "label": "Inner miracle",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "miracle",
+        "healing of the soul"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4203,7 +5950,10 @@
       "parent": "purity-of-heart",
       "label": "Inner renunciation",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "detachment",
+        "inner freedom"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4216,7 +5966,12 @@
       "parent": "stillness",
       "label": "Inner stillness",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "stillness",
+        "calm",
+        "quiet",
+        "peace"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4242,7 +5997,11 @@
       "parent": "asceticism",
       "label": "Involuntary suffering",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "suffering",
+        "illness",
+        "misfortune"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4268,7 +6027,11 @@
       "parent": "stillness",
       "label": "Joy",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "joy",
+        "happiness",
+        "gladness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4281,7 +6044,11 @@
       "parent": "repentance",
       "label": "Judgment",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "judgment",
+        "last judgment",
+        "judgment day"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4320,7 +6087,10 @@
       "parent": "love",
       "label": "Kinship with god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "image of God",
+        "nearness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4333,7 +6103,10 @@
       "parent": "humility",
       "label": "Knowledge of god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "knowing God",
+        "experience of God"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4359,7 +6132,10 @@
       "parent": "prayer",
       "label": "Labor of prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "effort in prayer",
+        "hard to pray"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4411,7 +6187,15 @@
       "parent": "passions-virtues",
       "label": "Listlessness",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "acedia",
+        "listless",
+        "lazy",
+        "laziness",
+        "sloth",
+        "boredom",
+        "tired"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4424,7 +6208,11 @@
       "parent": "prayer",
       "label": "Longing for god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "longing",
+        "yearning for God",
+        "thirst for God"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4437,7 +6225,10 @@
       "parent": "love",
       "label": "Lords prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "Our Father",
+        "Lord's Prayer"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4450,7 +6241,10 @@
       "parent": "love",
       "label": "Love before all",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "love",
+        "charity"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4463,7 +6257,13 @@
       "parent": "passions-virtues",
       "label": "Lukewarmness",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "lukewarm",
+        "lazy",
+        "laziness",
+        "half-hearted",
+        "apathy"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4476,7 +6276,12 @@
       "parent": "passions-virtues",
       "label": "Many forms of vainglory",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "vainglory",
+        "vanity",
+        "showing off",
+        "praise"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4502,7 +6307,11 @@
       "parent": "repentance",
       "label": "Mercy cleanses",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "mercy",
+        "almsgiving",
+        "kindness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4515,7 +6324,11 @@
       "parent": "love",
       "label": "Mercy creation",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "creation",
+        "animals",
+        "mercy"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4528,7 +6341,11 @@
       "parent": "repentance",
       "label": "Mercy of god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "God's mercy",
+        "forgiveness",
+        "compassion"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4541,7 +6358,11 @@
       "parent": "asceticism",
       "label": "Moderation",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "moderation",
+        "balance",
+        "measure"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4554,7 +6375,11 @@
       "parent": "prayer",
       "label": "Monologic prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "short prayer",
+        "one-word prayer",
+        "Jesus Prayer"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4567,7 +6392,11 @@
       "parent": "prayer",
       "label": "Morning offering",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "morning",
+        "first thoughts",
+        "start of the day"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4580,7 +6409,11 @@
       "parent": "prayer",
       "label": "Morning prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "morning",
+        "waking up",
+        "first thoughts"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4593,7 +6426,11 @@
       "parent": "repentance",
       "label": "Mourning",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "mourning",
+        "grief",
+        "sorrow"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4606,7 +6443,11 @@
       "parent": "repentance",
       "label": "Mourning for sin",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "sorrow for sin",
+        "compunction",
+        "tears"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4619,7 +6460,11 @@
       "parent": "prayer",
       "label": "Name of jesus",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "Jesus Prayer",
+        "name of Jesus",
+        "invocation"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4684,7 +6529,11 @@
       "parent": "spiritual-warfare",
       "label": "Never giving up",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "perseverance",
+        "giving up",
+        "persistence"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4710,7 +6559,10 @@
       "parent": "spiritual-warfare",
       "label": "Non consent",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "refusing temptation",
+        "saying no"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4723,7 +6575,11 @@
       "parent": "love",
       "label": "Non retaliation",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "revenge",
+        "retaliation",
+        "turning the other cheek"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4736,7 +6592,11 @@
       "parent": "humility",
       "label": "Not comparing",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "comparison",
+        "comparing myself",
+        "envy"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4749,7 +6609,12 @@
       "parent": "love",
       "label": "Not envying",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "envy",
+        "envious",
+        "jealousy",
+        "jealous"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4827,7 +6692,11 @@
       "parent": "humility",
       "label": "Openness to elders",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "spiritual father",
+        "confession of thoughts",
+        "openness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4840,7 +6709,10 @@
       "parent": "humility",
       "label": "Outward show",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "appearances",
+        "showing off"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4853,7 +6725,11 @@
       "parent": "humility",
       "label": "Own sins",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "my own sins",
+        "my faults",
+        "not judging"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4866,7 +6742,11 @@
       "parent": "spiritual-warfare",
       "label": "Partial warmth of grace",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "warmth",
+        "grace",
+        "struggle"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4892,7 +6772,12 @@
       "parent": "passions-virtues",
       "label": "Patience in trials",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "patience",
+        "endurance",
+        "hardship",
+        "trials"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4918,7 +6803,11 @@
       "parent": "stillness",
       "label": "Peace within",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "inner peace",
+        "calm",
+        "serenity"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4931,7 +6820,12 @@
       "parent": "passions-virtues",
       "label": "People pleasing",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "approval",
+        "what people think",
+        "pleasing people",
+        "validation"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4944,7 +6838,10 @@
       "parent": "love",
       "label": "Perfect love",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "perfect love",
+        "love"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4957,7 +6854,11 @@
       "parent": "spiritual-warfare",
       "label": "Perseverance after failure",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "giving up",
+        "failure",
+        "keep going"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4970,7 +6871,10 @@
       "parent": "prayer",
       "label": "Perseverance in prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "keep praying",
+        "persistence in prayer"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -4983,7 +6887,11 @@
       "parent": "prayer",
       "label": "Petition",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "asking God",
+        "requests",
+        "petitions"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5009,7 +6917,11 @@
       "parent": "passions-virtues",
       "label": "Poverty of spirit",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "poor in spirit",
+        "humility",
+        "lowliness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5022,7 +6934,10 @@
       "parent": "prayer",
       "label": "Praise of prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "why pray",
+        "value of prayer"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5061,7 +6976,11 @@
       "parent": "love",
       "label": "Prayer for the world",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "praying for others",
+        "intercession",
+        "the world"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5074,7 +6993,11 @@
       "parent": "repentance",
       "label": "Prayer in despair",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "despair",
+        "hopeless",
+        "crying out to God"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5113,7 +7036,11 @@
       "parent": "prayer",
       "label": "Presence of god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "nearness of God",
+        "God's presence",
+        "God is near"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5126,7 +7053,13 @@
       "parent": "prayer",
       "label": "Pride and vainglory",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "pride",
+        "vainglory",
+        "vanity",
+        "arrogance",
+        "ego"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5139,7 +7072,12 @@
       "parent": "humility",
       "label": "Pride of mind",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "pride",
+        "intellectual pride",
+        "arrogance",
+        "know-it-all"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5178,7 +7116,11 @@
       "parent": "prayer",
       "label": "Prostrations",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "metanoia",
+        "bowing",
+        "prostration"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5191,7 +7133,11 @@
       "parent": "spiritual-warfare",
       "label": "Providence",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "God's plan",
+        "divine providence",
+        "why things happen"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5204,7 +7150,11 @@
       "parent": "watchfulness",
       "label": "Provocation and assent",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "temptation",
+        "consent",
+        "provocation"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5217,7 +7167,11 @@
       "parent": "prayer",
       "label": "Psalmody",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "psalms",
+        "singing psalms",
+        "chanting"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5230,7 +7184,10 @@
       "parent": "purity-of-heart",
       "label": "Pure eye",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "single eye",
+        "clear sight"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5243,7 +7200,11 @@
       "parent": "purity-of-heart",
       "label": "Purity",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "chastity",
+        "cleanness",
+        "pure"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5256,7 +7217,10 @@
       "parent": "prayer",
       "label": "Quiet prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "quiet prayer",
+        "silent prayer"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5269,7 +7233,11 @@
       "parent": "love",
       "label": "Rancor excludes love",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "grudge",
+        "rancour",
+        "resentment"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5282,7 +7250,11 @@
       "parent": "watchfulness",
       "label": "Reading",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "spiritual reading",
+        "Scripture reading",
+        "books"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5295,7 +7267,11 @@
       "parent": "love",
       "label": "Reconciliation",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "making peace",
+        "making up",
+        "peace"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5308,7 +7284,10 @@
       "parent": "spiritual-warfare",
       "label": "Rejecting thoughts",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "bad thoughts",
+        "rejecting thoughts"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5321,7 +7300,11 @@
       "parent": "repentance",
       "label": "Remembrance of sins",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "remembering my sins",
+        "past sins",
+        "guilt"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5347,7 +7330,11 @@
       "parent": "humility",
       "label": "Resentment",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "resentment",
+        "bitterness",
+        "grudge"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5360,7 +7347,10 @@
       "parent": "watchfulness",
       "label": "Resisting thoughts",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "bad thoughts",
+        "resisting temptation"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5412,7 +7402,11 @@
       "parent": "repentance",
       "label": "Revealing thoughts",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "confessing thoughts",
+        "disclosure",
+        "openness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5438,7 +7432,11 @@
       "parent": "purity-of-heart",
       "label": "Right intention",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "motives",
+        "intention",
+        "why I do things"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5451,7 +7449,11 @@
       "parent": "spiritual-warfare",
       "label": "Rising after falls",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "falling",
+        "getting up again",
+        "relapse"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5503,7 +7505,10 @@
       "parent": "repentance",
       "label": "Saints",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "saints",
+        "holy people"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5529,7 +7534,10 @@
       "parent": "watchfulness",
       "label": "Secret idols",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "idols",
+        "attachments"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5542,7 +7550,10 @@
       "parent": "love",
       "label": "Seeking god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "searching for God",
+        "looking for God"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5568,7 +7579,11 @@
       "parent": "repentance",
       "label": "Self accusation",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "self-blame",
+        "self-accusation",
+        "owning my faults"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5581,7 +7596,11 @@
       "parent": "asceticism",
       "label": "Self compulsion",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "forcing oneself",
+        "self-discipline",
+        "effort"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5594,7 +7613,11 @@
       "parent": "humility",
       "label": "Self distrust",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "self-reliance",
+        "self-confidence",
+        "pride"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5607,7 +7630,10 @@
       "parent": "prayer",
       "label": "Self examination in prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "self-examination",
+        "examen"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5620,7 +7646,11 @@
       "parent": "repentance",
       "label": "Self knowledge",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "knowing myself",
+        "self-awareness",
+        "self-examination"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5633,7 +7663,10 @@
       "parent": "prayer",
       "label": "Self observation",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "self-examination",
+        "watching myself"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5646,7 +7679,11 @@
       "parent": "humility",
       "label": "Self opinion",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "opinionated",
+        "my own opinion",
+        "stubbornness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5672,7 +7709,11 @@
       "parent": "watchfulness",
       "label": "Self will",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "stubbornness",
+        "my own way",
+        "self-will"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5711,7 +7752,10 @@
       "parent": "prayer",
       "label": "Silent prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "silent prayer",
+        "wordless prayer"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5737,7 +7781,11 @@
       "parent": "watchfulness",
       "label": "Sin begins in thought",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "thoughts",
+        "temptation",
+        "first thought"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5763,7 +7811,11 @@
       "parent": "watchfulness",
       "label": "Small things",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "little things",
+        "small sins",
+        "details"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5776,7 +7828,11 @@
       "parent": "watchfulness",
       "label": "Sobriety",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "nepsis",
+        "sobriety",
+        "alertness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5789,7 +7845,11 @@
       "parent": "love",
       "label": "Spiritual friendship",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "friendship",
+        "friends",
+        "brotherhood"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5802,7 +7862,12 @@
       "parent": "watchfulness",
       "label": "Spiritual guidance",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "spiritual father",
+        "confessor",
+        "guidance",
+        "advice"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5815,7 +7880,10 @@
       "parent": "purity-of-heart",
       "label": "Spiritual knowledge",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "knowledge of God",
+        "understanding"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5841,7 +7909,10 @@
       "parent": "purity-of-heart",
       "label": "Spiritual senses",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "inner senses",
+        "spiritual sight"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5854,7 +7925,11 @@
       "parent": "stillness",
       "label": "Stability",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "stability",
+        "staying put",
+        "restlessness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5880,7 +7955,10 @@
       "parent": "spiritual-warfare",
       "label": "Stages of sin",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "how sin grows",
+        "temptation"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5893,7 +7971,11 @@
       "parent": "spiritual-warfare",
       "label": "Starving the passion",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "starving the passion",
+        "addiction",
+        "habit"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5906,7 +7988,10 @@
       "parent": "prayer",
       "label": "State of soul",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "state of my soul",
+        "spiritual health"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5932,7 +8017,11 @@
       "parent": "prayer",
       "label": "Steadfast faith",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "faith",
+        "steadfastness",
+        "trust"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5945,7 +8034,11 @@
       "parent": "passions-virtues",
       "label": "Steadfastness",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "steadfastness",
+        "stability",
+        "constancy"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5971,7 +8064,11 @@
       "parent": "humility",
       "label": "Surrender to god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "surrender",
+        "letting go",
+        "abandonment to God"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5984,7 +8081,10 @@
       "parent": "purity-of-heart",
       "label": "Synergy",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "cooperation with grace",
+        "grace and effort"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -5997,7 +8097,11 @@
       "parent": "stillness",
       "label": "Talkativeness",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "talking too much",
+        "chatter",
+        "gossip"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6010,7 +8114,11 @@
       "parent": "repentance",
       "label": "Tears",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "weeping",
+        "crying",
+        "tears"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6023,20 +8131,11 @@
       "parent": "spiritual-warfare",
       "label": "Temptation",
       "definition": null,
-      "synonyms": [],
-      "phrases": [],
-      "opposite": null,
-      "senses": [],
-      "season_affinity": [],
-      "family": null
-    },
-    {
-      "id": "thanksgiving",
-      "level": "subtheme",
-      "parent": "humility",
-      "label": "Thanksgiving",
-      "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "temptation",
+        "tempted",
+        "struggle"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6088,7 +8187,12 @@
       "parent": "watchfulness",
       "label": "Thoughts",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "logismoi",
+        "thinking",
+        "thoughts",
+        "overthinking"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6101,7 +8205,12 @@
       "parent": "spiritual-warfare",
       "label": "Thoughts and provocations",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "thoughts",
+        "logismoi",
+        "temptation",
+        "provocation"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6114,7 +8223,9 @@
       "parent": "passions-virtues",
       "label": "Three powers healed",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "healing"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6140,7 +8251,11 @@
       "parent": "stillness",
       "label": "Tranquillity",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "calm",
+        "peace",
+        "serenity"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6153,7 +8268,12 @@
       "parent": "humility",
       "label": "Trials",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "trial",
+        "hardship",
+        "suffering",
+        "testing"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6179,7 +8299,10 @@
       "parent": "passions-virtues",
       "label": "True good and evil",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "good and evil",
+        "what is evil"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6192,7 +8315,11 @@
       "parent": "prayer",
       "label": "Trust",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "trust",
+        "faith",
+        "confidence"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6205,7 +8332,11 @@
       "parent": "spiritual-warfare",
       "label": "Trust in god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "trust",
+        "faith",
+        "reliance on God"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6218,7 +8349,11 @@
       "parent": "prayer",
       "label": "Unanswered prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "God doesn't answer",
+        "unanswered prayers",
+        "silence of God"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6231,7 +8366,11 @@
       "parent": "prayer",
       "label": "Undistracted prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "focused prayer",
+        "concentration in prayer",
+        "distraction"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6244,7 +8383,11 @@
       "parent": "prayer",
       "label": "Union with god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "theosis",
+        "deification",
+        "communion with God"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6270,7 +8413,11 @@
       "parent": "passions-virtues",
       "label": "Virtue",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "virtues",
+        "goodness",
+        "character"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6283,7 +8430,9 @@
       "parent": "love",
       "label": "Virtues chain",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "virtues"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6309,7 +8458,11 @@
       "parent": "spiritual-warfare",
       "label": "Visions",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "visions",
+        "dreams",
+        "apparitions"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6335,7 +8488,11 @@
       "parent": "watchfulness",
       "label": "Wandering thoughts",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "distracted",
+        "wandering mind",
+        "distraction"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6348,7 +8505,11 @@
       "parent": "prayer",
       "label": "Warmth of heart",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "warmth",
+        "fervour",
+        "zeal"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6400,7 +8561,11 @@
       "parent": "purity-of-heart",
       "label": "What dispassion is",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "dispassion",
+        "apatheia",
+        "inner freedom"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6439,7 +8604,11 @@
       "parent": "humility",
       "label": "Will of god",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "God's will",
+        "providence",
+        "acceptance"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6452,7 +8621,10 @@
       "parent": "love",
       "label": "Winning a brother",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "correction",
+        "reconciliation"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6465,7 +8637,11 @@
       "parent": "stillness",
       "label": "Withdrawal",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "retreat",
+        "withdrawal",
+        "solitude"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6478,7 +8654,11 @@
       "parent": "prayer",
       "label": "Withdrawal of grace",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "God feels far",
+        "abandonment",
+        "dryness"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6491,7 +8671,12 @@
       "parent": "watchfulness",
       "label": "Work and prayer",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "work",
+        "job",
+        "busy",
+        "prayer at work"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],
@@ -6517,7 +8702,11 @@
       "parent": "prayer",
       "label": "Zeal",
       "definition": null,
-      "synonyms": [],
+      "synonyms": [
+        "zeal",
+        "fervour",
+        "enthusiasm"
+      ],
       "phrases": [],
       "opposite": null,
       "senses": [],

@@ -28,19 +28,19 @@
   "meditation": {
     "meanings": {
       "gregorys-commandments-007": "A heart free of distracting thoughts and moved by the Spirit is a true sanctuary already in this life; without it we may be a stone in God's temple but not ourselves a temple.",
-      "macarius-hom-28-05": "The soul has inner eyes deeper than the bodily eyes, which, enlightened by God, recognise the Lord as the true Friend and longed-for Bridegroom.",
+      "macarius-hom-28-05": "The soul has inner eyes and an inner hearing, deeper than the bodily senses, by which it may know God.",
       "ward-sarah-005": "Rather than praying that all should approve of her, Amma Sarah prays that her heart may be pure towards all."
     },
     "paragraphs": [
-      "St Gregory of Sinai speaks of the heart as a sanctuary. Even before the life to come, a heart free of distracting thoughts and moved by the Spirit is a true sanctuary, where everything is done and said spiritually. Without this, he says, our other virtues may make us a stone fit for God's temple, but we will not ourselves be a temple or a celebrant of the Spirit. St Macarius describes what such a heart is able to see. There are eyes deeper than these eyes and a hearing deeper than this hearing. As the bodily eyes recognise the face of a friend, so the eyes of the faithful soul, enlightened by God's light, recognise the true Friend, the longed-for Bridegroom, the Lord. Amma Sarah brings this vision down into our dealings with others. If she prayed that everyone should approve of her conduct, she says, she would end up a penitent at every door; instead she prays that her heart may be pure towards all. Purity before God and purity towards our neighbour are one gift.",
+      "St Gregory of Sinai speaks of the heart as a sanctuary. Even before the life to come, a heart free of distracting thoughts and moved by the Spirit is a true sanctuary, where everything is done and said spiritually. Without this, he says, our other virtues may make us a stone fit for God's temple, but we will not ourselves be a temple or a celebrant of the Spirit. St Macarius describes what such a heart is able to see. There are eyes deeper than these eyes and a hearing deeper than this hearing. As the bodily eyes recognise the face of a friend, he continues, so the eyes of the faithful soul, enlightened by God's light, recognise the true Friend, the longed-for Bridegroom, the Lord. Amma Sarah brings this vision down into our dealings with others. If she prayed that everyone should approve of her conduct, she says, she would end up a penitent at every door; instead she prays that her heart may be pure towards all. Purity before God and purity towards our neighbour are one gift.",
       "The Lord promised [[s1]]. The Fathers do not treat this as a reward reserved for heaven alone; St Gregory and St Macarius speak of a sanctuary and a sight already begun here. The Psalm gives the prayer by which we ask for it, the prayer Amma Sarah chose over the approval of others: [[s2]]. A clean heart is not achieved by our effort alone; it is created by God in those who ask."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Mt 5:8",
-        "tr": "kjv",
-        "quote": "Blessed are the pure in heart: for they shall see God"
+        "tr": "rsv",
+        "quote": "Blessed are the pure in heart, for they shall see God"
       },
       {
         "id": "s2",
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Gregory of Sinai (heart as sanctuary in this life), Macarius Hom. 28.5 (inner eyes recognise the Bridegroom) and Amma Sarah 5 agree; synergy correctly stated ('not achieved by our effort alone'). Mt 5:8 and Ps 50:10 (51:10 KJV) checked.",
+      "notes": "Accepted. Gregory of Sinai (heart as sanctuary in this life), Macarius Hom. 28.5 (inner eyes recognise the Bridegroom) and Amma Sarah 5 agree; synergy correctly stated ('not achieved by our effort alone'). Mt 5:8 and Ps 50:10 (51:10 KJV) checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Macarius Hom. 28.5 re-cut to 'eyes deeper within than these eyes, and a hearing deeper within'; the meaning now matches the excerpt, and the friend/Bridegroom image is marked 'he continues' (verified in the same paragraph, Mason p. 216). Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -58,9 +58,12 @@ test("export, import (merge) and Erase all, which removes only our own names", a
   await page.goto("d/humility-02/");
   await ready(page);
   await page.getByRole("button", { name: "Save day" }).click();
+  await expect(page.getByRole("button", { name: "Save day" })).toHaveAttribute("aria-pressed", "true");
   await page.getByText("Reflect in your journal").click();
   await page.locator("#journal-text").fill("Kept for the backup test.");
   await page.locator("#journal-text").blur();
+  // Wait for the write to land before leaving the page (the old race).
+  await expect(page.locator(".journal-status [role='status']")).toHaveText("Saved on this device");
   await page.evaluate(() => localStorage.setItem("another-app:key", "keep"));
 
   await page.goto("settings/");
@@ -75,23 +78,31 @@ test("export, import (merge) and Erase all, which removes only our own names", a
   expect(JSON.stringify(data)).not.toContain("synthetic fixture text");
 
   await page.getByRole("button", { name: "Erase all" }).click();
-  await page.locator("dialog").getByRole("button", { name: "Erase all" }).click();
-  await page.waitForEvent("load");
+  // The confirmation opens on Cancel, never on the destructive button.
+  await expect(page.locator("dialog").getByRole("button", { name: "Cancel" })).toBeFocused();
+  await Promise.all([
+    page.waitForEvent("load"),
+    page.locator("dialog").getByRole("button", { name: "Erase all" }).click(),
+  ]);
   await ready(page);
   const left = await page.evaluate(async () => ({
     keys: Object.keys(localStorage),
     dbs: indexedDB.databases ? (await indexedDB.databases()).map((d) => d.name) : null,
   }));
   expect(left.keys).toContain("another-app:key");
-  expect(left.keys.filter((k) => k.startsWith("neptic-fathers:"))).toEqual([]);
+  // Every neptic-fathers:* key is erased. On the reload the app recomputes its two
+  // small device caches (the evening window and the text-size check); nothing of
+  // the reader's own (settings, reading places, tips) comes back.
+  const BOOT_CACHES = ["neptic-fathers:osTextChecked", "neptic-fathers:sun"];
+  expect(left.keys.filter((k) => k.startsWith("neptic-fathers:") && !BOOT_CACHES.includes(k))).toEqual([]);
 
   await page.goto("favorites/");
   await expect(page.locator("main .rows > li")).toHaveCount(0);
   await page.goto("settings/");
   await page.locator("#import-file").setInputFiles(file);
-  await expect(page.locator("#toast")).toContainText("Backup merged");
+  await expect(page.locator("#toast")).toContainText("Backup merged: 1 journal entry, 1 favorite added.");
   await page.locator("#import-file").setInputFiles(file);
-  await expect(page.locator("#toast")).toContainText("0 journal entries");
+  await expect(page.locator("#toast")).toContainText("Everything in this file is already here.");
   await page.goto("journal/");
   await expect(page.locator("main .rows > li")).toHaveCount(1);
   await page.goto("favorites/");

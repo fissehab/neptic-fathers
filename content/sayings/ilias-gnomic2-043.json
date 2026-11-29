@@ -1,0 +1,99 @@
+{
+  "id": "ilias-gnomic2-043",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic2",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 43,
+    "paragraph": null,
+    "abba": null,
+    "label": "43"
+  },
+  "excerpt": {
+    "text": "When praying, men engaged in ascetic practice are as it were entering the gate of God's commandments; but contemplatives when praising God stand as though in the courts of the virtues. The first give thanks because they have been freed of their fetters, the second because they have also taken captive those who waged war against them.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 53,
+      "printed_end": 53,
+      "pdf": 634,
+      "scheme": "printed"
+    }
+  },
+  "source_note": null,
+  "teaching": "In prayer the beginner thanks God for release from his fetters, the contemplative for victory over his enemies: thanksgiving grows with each stage.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "thanksgiving-and-praise",
+    "three-stages"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "pure-prayer",
+    "thankful-remembrance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The whole numbered text.",
+      "reviewer_why": "'The first' and 'the second' are defined inside the text."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Image and its two stages, complete.",
+      "reviewer_why": "A complete two-part image."
+    },
+    "edifying": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Shows thanksgiving at every stage of prayer.",
+      "reviewer_why": "Shows thanksgiving deepening with spiritual growth."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Ilias' Anthology returns often to praktikos and contemplative in prayer.",
+      "reviewer_why": "Thanksgiving is the conclusion that distinguishes the two stages; consistent with Ilias' practice and contemplation pairing."
+    },
+    "memorable": {
+      "curator": 5,
+      "reviewer": 4,
+      "curator_why": "Gate and courts; fetters and captives.",
+      "reviewer_why": "Gate and courts image, fetters and captives."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "The whole text.",
+      "reviewer_why": "Neighbouring texts (41-44) confirm the reading."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Part IV no. 43, among nos. 33-45 on ascetic practice and contemplation. Self-contained gnomic text; thanksgiving is its point of comparison: both give thanks, for release and for victory.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

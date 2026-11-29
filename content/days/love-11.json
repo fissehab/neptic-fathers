@@ -33,14 +33,14 @@
     },
     "paragraphs": [
       "St Antony testifies that he no longer fears God but loves Him, because love casts out fear. The same Antony urges the brethren elsewhere to keep the fear of God before their eyes; the fear that love casts out is the dread of a slave, which gives way to the trust and reverence of a son. Abba Zosimas shows how such love is reached. People's desires differ in strength: a fervent desire can bring a person to God in a moment, while a lukewarm one will not arrive there in fifty years. St Macarius shows that even the weakest longing is not in vain. A babe cannot walk to its mother, yet it rolls and cries, seeking her; and the mother, overcome by love, comes to it herself, takes it up and nurses it. So God does with the soul that comes to Him and longs for Him.",
-      "St Antony draws his words from the Apostle John: [[s1]]. Through the prophet God speaks of a love stronger even than a mother's, the love St Macarius sees running to the crying child: [[s2]]. In this Paschal season of joy, the Fathers do not ask us first to be strong, but to desire God with our whole heart and to cry out to Him. The soul that longs for Him, however helpless, is not left alone; He comes to it Himself."
+      "St Antony draws his words from the Apostle John: [[s1]]. Through the prophet God speaks of a love stronger even than a mother's, the love St Macarius sees running to the crying child: [[s2]]. The Fathers do not ask us first to be strong, but to desire God with our whole heart and to cry out to Him, with the trust that the Resurrection gives and every Sunday renews. The soul that longs for Him, however helpless, is not left alone; He comes to it Himself."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "1 John 4:18",
-        "tr": "kjv",
-        "quote": "There is no fear in love; but perfect love casteth out fear",
+        "tr": "rsv",
+        "quote": "There is no fear in love, but perfect love casts out fear",
         "allusion_keywords": null
       },
       {
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accept. Read Ward, Antony 26-38, Zosimas, Reflections I-II, Macarius Hom. 46.1-4, 1 John 4:18 and Isa 49:15 in full. Antony's 'I no longer fear God, but I love Him' is read in harmony with the fear of God: the commentary cites his very next saying (Antony 33, 'Always have the fear of God before your eyes') and limits the fear that love casts out to the dread of a slave, as 1 John 4:18 ('fear hath torment') and the Fathers do. Ward prints '(John 4.18)'; the commentary correctly cites 1 John. Macarius' babe and mother is synergy, not Pelagian: God comes 'of His own accord' (46.3). Fixed in place (our words): 'gives way to the trust of a son' -> 'the trust and reverence of a son', so that the pure, filial fear that remains in love (Ps 18:10 LXX) is not read as abolished.",
+      "notes": "Accept. Read Ward, Antony 26-38, Zosimas, Reflections I-II, Macarius Hom. 46.1-4, 1 John 4:18 and Isa 49:15 in full. Antony's 'I no longer fear God, but I love Him' is read in harmony with the fear of God: the commentary cites his very next saying (Antony 33, 'Always have the fear of God before your eyes') and limits the fear that love casts out to the dread of a slave, as 1 John 4:18 ('fear hath torment') and the Fathers do. Ward prints '(John 4.18)'; the commentary correctly cites 1 John. Macarius' babe and mother is synergy, not Pelagian: God comes 'of His own accord' (46.3). Fixed in place (our words): 'gives way to the trust of a son' -> 'the trust and reverence of a son', so that the pure, filial fear that remains in love (Ps 18:10 LXX) is not read as abolished. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Paschal wording replaced by 'the trust that the Resurrection gives and every Sunday renews', true on any date. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -137,6 +137,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -31,7 +31,7 @@
     },
     "paragraphs": [
       "The Macarian homily begins with a paradox. The humble never fall, for where could they fall from, being lower than all? The proud mind is itself a great humiliation, and the humble mind a great exaltation, honour and dignity. Pope Shenouda III shows how God guards His servants from the height from which one can fall. He sometimes permits even saints to be defeated for a time, for their own benefit, because one who always conquers may be attacked by pride; God does not cause the fall, but permits it and turns it to healing, so that they become humble of heart and compassionate toward brothers in the same warfare. St Ignatius then gives the daily rule of the humble. Do not seek praise and approval, fame and glory, or an easy life full of comforts; do not seek love from people, but demand of yourself love and compassion for others.",
-      "The Psalmist found the same mercy in his trials: [[s1]]. Affliction received from God's hand teaches what success alone could not. And the Lord shows why seeking praise harms faith itself: [[s2]]. Honour sought from people closes the heart to the honour that comes from God. The humble person, seeking nothing for himself, has nowhere to fall from and much to give. The counsel of St Ignatius is not coldness toward people but freedom from needing their approval, so that love can be given freely. The question for today concerns praise."
+      "The Psalmist found the same mercy in his trials: [[s1]]. Affliction received from God's hand teaches what success alone could not. And the Lord shows why seeking praise harms faith itself: [[s2]]. Glory sought from people closes the heart to the glory that comes from the only God. The humble person, seeking nothing for himself, has nowhere to fall from and much to give. The counsel of St Ignatius is not coldness toward people but freedom from needing their approval, so that love can be given freely. The question for today concerns praise."
     ],
     "scripture": [
       {
@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "John 5:44",
-        "tr": "kjv",
-        "quote": "How can ye believe, which receive honour one of another, and seek not the honour that cometh from God only?",
+        "tr": "rsv",
+        "quote": "How can you believe, who receive glory from one another and do not seek the glory that comes from the only God?",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Macarius Hom. 19.8, Shenouda (Diabolic Wars ch. 1) and Arena ch. 41 read in context. Ps 118:71 and John 5:44 verified. 'God does not cause the fall, but permits it' rightly guards Shenouda's 'permits'.",
+      "notes": "Accepted. Macarius Hom. 19.8, Shenouda (Diabolic Wars ch. 1) and Arena ch. 41 read in context. Ps 118:71 and John 5:44 verified. 'God does not cause the fall, but permits it' rightly guards Shenouda's 'permits'. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. John 5:44 RSV; our 'glory ... from the only God' follows it. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

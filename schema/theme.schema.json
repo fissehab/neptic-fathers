@@ -3,7 +3,10 @@
   "$id": "https://fissehab.github.io/neptic-fathers/schema/theme.schema.json",
   "title": "Theme registry (content/themes.json), frozen (DESIGN 4.5)",
   "oneOf": [{"type": "array", "items": {"$ref": "#/$defs/theme"}},
-            {"type": "object", "required": ["themes"], "properties": {"themes": {"type": "array", "items": {"$ref": "#/$defs/theme"}}}}],
+            {"type": "object", "required": ["themes"], "properties": {
+              "themes": {"type": "array", "items": {"$ref": "#/$defs/theme"}},
+              "crisis_terms": {"description": "lower-case words and phrases that show Ask's safety card first (matched by phrase containment on the normalised query)", "type": "array", "items": {"type": "string", "minLength": 1}},
+              "crisis_theme": {"description": "the theme whose passages Ask shows under the safety card", "$ref": "_defs.schema.json#/$defs/slug"}}}],
   "$defs": {
     "theme": {
       "type": "object",

@@ -60,14 +60,36 @@ export function tokens(text, { keepStopwords = false } = {}) {
   return keepStopwords ? out : out.filter((t) => !STOPWORDS.has(t));
 }
 
-// A light English stemmer: enough to join "praying"/"prayers"/"prayed" and
-// "judging"/"judgement", never so aggressive that unrelated words collide.
+// Everyday forms the suffix rules cannot join ("angry" and "anger").
+const IRREGULAR = new Map(Object.entries({
+  angry: "anger", angrier: "anger", angrily: "anger", angered: "anger", angering: "anger",
+  hungry: "hunger", hungered: "hunger", greed: "greed", greedy: "greed", greedily: "greed", need: "need", seed: "seed",
+  envious: "envy", envied: "envy", envying: "envy", jealous: "jealousy",
+  proud: "pride", afraid: "fear", fearful: "fear", lazy: "lazy", lazily: "lazy",
+  lonely: "lonely", loneliness: "lonely", alone: "lonely",
+  died: "die", dying: "die", dead: "death", humble: "humble", humbly: "humble", humbled: "humble",
+  forgave: "forgive", forgiven: "forgive", forgiving: "forgive", forgiveness: "forgive",
+  sadder: "sad", saddened: "sad", sadness: "sad",
+  tired: "tire", tiredness: "tire", weary: "weary", weariness: "weary",
+  depressed: "depression", depressing: "depression",
+}));
+
+// "-er" words that are not agent nouns: never cut ("ladder" is not "lad").
+const KEEP_ER = new Set(("anger hunger ladder letter danger finger wonder order power water murder mother father " +
+  "brother sister other under never ever after together matter master monster prayer").split(" "));
+
+// A light English stemmer: enough to join "praying"/"prayers"/"prayed",
+// "judging"/"judgement" and "laziness"/"lazy", never so aggressive that
+// unrelated words collide.
 export function stem(word) {
   let w = word;
+  const irregular = IRREGULAR.has(w);
+  if (irregular) w = IRREGULAR.get(w);
   if (w.length <= 3) return w;
-  const rules = [
+  if (w === "prayer" || w === "prayers") return "pray";
+  const rules = irregular ? [] : [
     ["fulness", "ful"], ["iveness", "ive"], ["ousness", "ous"], ["ements", "e"], ["ement", "e"],
-    ["ments", ""], ["ment", ""], ["ness", ""], ["ities", "ity"], ["ings", ""], ["ing", ""],
+    ["ments", ""], ["ment", ""], ["iness", "y"], ["ness", ""], ["ities", "ity"], ["ings", ""], ["ing", ""],
     ["ied", "y"], ["ies", "y"], ["edly", ""], ["ed", ""], ["ers", ""], ["er", ""], ["ly", ""],
     ["es", ""], ["s", ""],
   ];
@@ -75,6 +97,8 @@ export function stem(word) {
     if (w.endsWith(suf) && w.length - suf.length + rep.length >= 3) {
       if (suf === "s" && (w.endsWith("ss") || w.endsWith("us") || w.endsWith("is"))) continue;
       if (suf === "es" && !/(sses|shes|ches|xes|zes)$/.test(w)) continue;
+      if ((suf === "er" || suf === "ers") && KEEP_ER.has(suf === "ers" ? w.slice(0, -1) : w)) break;
+      if (suf === "ly" && w.length <= 6) break;
       w = w.slice(0, w.length - suf.length) + rep;
       break;
     }

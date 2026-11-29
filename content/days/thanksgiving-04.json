@@ -1,0 +1,127 @@
+{
+  "id": "thanksgiving-04",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "What Shall I Render to the Lord?",
+  "theme": "thanksgiving",
+  "day_theme": "thankful-remembrance",
+  "sayings": [
+    {
+      "id": "mark-nicolas-p0148",
+      "role": "core"
+    },
+    {
+      "id": "ilias-gnomic2-043",
+      "role": "deepening"
+    },
+    {
+      "id": "unseen-warfare-2-05-p0291",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Mark the Monk, an ascetic writer of the fifth century, counsels a young solitary in his Letter to Nicolas the Solitary, in the Philokalia, on how to begin the life according to God. Ilias the Presbyter, a Byzantine monk of the eleventh or twelfth century, compiled a Gnomic Anthology of short sayings, also in the Philokalia. Unseen Warfare, a work of Western origin edited for Orthodox readers by St Nicodemus the Hagiorite and St Theophan the Recluse, ends a chapter on thanksgiving to God with this counsel.",
+  "meditation": {
+    "meanings": {
+      "mark-nicolas-p0148": "Call to mind continually the blessings God has given and still gives, lest forgetfulness and laziness make the rest of life useless and ungrateful.",
+      "ilias-gnomic2-043": "In prayer the one in ascetic practice thanks God for release from his fetters, the contemplative for victory over those who warred against him.",
+      "unseen-warfare-2-05-p0291": "Keep a warm thankfulness to God, above all in the liturgy where the Eucharist, whose name means thanksgiving, is offered, and there offer Him yourself and all you have."
+    },
+    "paragraphs": [
+      "St Mark tells the young solitary how to begin the life according to God: call to mind continually all the blessings God in His love has given in the past and still gives, and do not let forgetfulness or laziness make you unmindful of them, lest the rest of life pass uselessly and without thanks. Ilias the Presbyter shows that thanksgiving grows as the soul grows. Those in ascetic practice give thanks in prayer because they have been freed from their fetters; contemplatives, standing in the courts of the virtues, give thanks because they have also taken captive those who warred against them. Unseen Warfare, in the edition of St Nicodemus and St Theophan, brings this remembrance to its fullest place, the liturgy in church where the Eucharist, whose very name means thanksgiving, is offered to God. There, it says, the only fitting thanks is a complete readiness to offer ourselves and all we have to God.",
+      "The psalmist asks the question that such remembrance raises, and answers it: [[s1]]. In the Divine Liturgy of the Orthodox Church this answer is given in deed. As the holy offering begins, the priest calls the faithful, Let us give thanks unto the Lord, and the gifts are offered to God on behalf of all and for all. Remembering His blessings each day prepares us to stand there with thankful hearts, offering Him ourselves together with the bread and the cup."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 115:3-4",
+        "tr": "brenton",
+        "quote": "What shall I render to the Lord for all the things wherein he has rewarded me? I will take the cup of salvation, and call upon the name of the Lord",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which of God's blessings to me can I recall today, and bring with thanks to the next Divine Liturgy?",
+  "coherence": {
+    "agreement": "We must call to mind unceasingly the blessings God has given and still gives, lest we live ungratefully; thanksgiving grows as prayer grows, from thanks for release to thanks for victory, and its fullest form is the Eucharist, where we offer ourselves.",
+    "roles": {
+      "core": "St Mark gives the core: call to mind continually all the blessings God in His love has bestowed and still bestows, and do not let forgetfulness make you unmindful and ungrateful.",
+      "deepening": "Ilias the Presbyter deepens it: in prayer the ascetic gives thanks for being freed from his fetters, the contemplative for having taken captive those who warred against him.",
+      "application": "Unseen Warfare applies it: keep a warm thankfulness to God, above all at the Eucharist, whose very name means thanksgiving, and offer Him yourself and all you have."
+    },
+    "no_distortion": "'Thanks' is thanksgiving to God in all three; Unseen Warfare's Eucharistic counsel is stated in Orthodox terms (catholic-origin flag retained for the Theological Reviewer).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three concern thankful remembrance of God's gifts in prayer and worship.",
+        "agreement": "Consistent: the three agree and none is bent by its neighbours.",
+        "progression": "Remembrance, its growth in prayer, its liturgical fulfilment.",
+        "voices": "Desert, Byzantine and Russian voices.",
+        "fit": "Similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Remembering God's gifts in thanks; Ilias's two kinds of thanksgiving (ascetics freed from fetters, contemplatives victorious) is a less direct fit.",
+        "agreement": "Consistent; UW's 'offer up yourself and all you possess' is Orthodox Eucharistic self-offering.",
+        "progression": "Call God's blessings to mind constantly, then thanks deepening from deliverance to victory, then the liturgy as the place of thanks. UW 2.05 sits soundly as the application: a concrete practice with no Catholic-terms issue, no Arena or Theophan on the day, and not the core. The Paschal tag fits Eucharistic thanksgiving.",
+        "voices": "Three different Fathers (mark-monk, ilias-presbyter, nicodemus-hagiorite); 3 era buckets (byzantine-neptic, egyptian-desert, russian-athonite).",
+        "fit": "UW opens in lower case ('be careful'), cut from 'So be careful'. Readable as it stands."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4); every saying read in its source context.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted (new day, reviewed in full, theological-reviewer-A, fix round 1 re-check 2026-11-28). Mark, Letter to Nicolas (Philokalia I, PDF 100, printed 148: how to begin the life according to God), Ilias Gnomic Anthology 2.43 (PDF 634) and Unseen Warfare 2.05 p. 291 (the chapter on thanksgiving, ending on the Eucharist) read in context; meanings and meditation faithful. Unseen Warfare's counsel is wholly Orthodox here (thanks shown by offering ourselves in the Eucharist); its Western origin is stated in the context note; not the core; no Arena or Theophan saying on the day. Ps 115:3-4 LXX (Brenton) verified; reading the cup of salvation toward the Eucharist is traditional. Fixed in place: (1) In this Paschal season removed from the last sentence, since the day can be shown outside Paschaltide; (2) the Eucharist is offered to God, whose very name means thanksgiving made the name seem God's, now the Eucharist, whose very name means thanksgiving, is offered to God; (3) Before the holy offering the priest calls ... Let us give thanks unto the Lord -> As the holy offering begins, since that call opens the anaphora. Question sound.",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "composer",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

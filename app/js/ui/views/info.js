@@ -46,7 +46,7 @@ export function renderAbout() {
       h("p", null, "There is no account and no tracking, and the app makes no requests to anyone else. Your journal, favorites and history stay on this device and are never uploaded."));
   }
   el.append(h("h2", null, "How the text is checked"),
-    h("p", null, "Every saying is checked word for word against the printed translation it comes from, and every Scripture quotation against Brenton’s Septuagint or the King James Version. The meditations await a priest’s review."));
+    h("p", null, "Every saying is checked word for word against the printed translation it comes from, and every Scripture quotation against Brenton’s Septuagint or the Revised Standard Version. The meditations await a priest’s review."));
   el.append(h("h2", null, "No streaks"),
     h("p", null, "There are no streaks, points or badges, and the app never tells you that you missed a day. The only record is a quiet private history."));
   el.append(h("p", null, h("a", { href: href("credits") }, "Credits and translations ›")));
@@ -67,20 +67,25 @@ export function renderCredits() {
     if (!t) continue;
     if (t.page_note) pageNote = true;
     const parts = [t.translator && `Translated by ${t.translator}`, t.publisher, t.year && String(t.year)].filter(Boolean).join(", ");
+    // One bad record degrades its own row (plain text), never the whole page.
+    let link;
+    try { link = h("a", { class: "row-title", href: href("work", { id: w.id }) }, w.title); }
+    catch { link = h("span", { class: "row-title" }, w.title); }
     rows.append(h("li", null, h("div", { class: "row" },
-      h("a", { class: "row-title", href: href("work", { id: w.id }) }, w.title),
+      link,
       h("span", { class: "row-meta" }, parts),
       h("span", { class: "row-meta" }, t.status === "public-domain" ? "Public domain" : "In copyright; quoted in short excerpts with thanks"),
       t.note ? h("span", { class: "row-meta" }, t.note) : null)));
   }
   el.append(works.length ? rows : h("p", { class: "note" }, "The list of translations appears once the readings are downloaded."));
-  if (pageNote || works.some((w) => /arena|unseen/i.test(w.id))) {
-    el.append(h("p", { class: "note" }, "For The Arena and Unseen Warfare, page numbers count pages in the digital edition used for this app; printed editions differ, so use the chapter."));
+  if (pageNote || works.some((w) => /arena|unseen|ladder/i.test(w.id))) {
+    el.append(h("p", { class: "note" }, "For The Arena and Unseen Warfare, page numbers count pages in the digital edition used for this app; printed editions differ, so use the chapter. The Ladder of Divine Ascent is cited by step and paragraph; its “PDF p.” counts pages of the digital copy used here, not the 1959 printed edition."));
   }
   el.append(h("p", null, h("i", null, "Unseen Warfare"), " is St Nicodemus the Hagiorite’s reworking (1796) of Lorenzo Scupoli’s ", h("i", null, "Spiritual Combat"), ", later revised by St Theophan the Recluse (1886)."));
   el.append(h("h2", null, "Scripture"),
-    h("p", null, "The Old Testament is quoted from Sir Lancelot Brenton’s translation of the Septuagint (1851), and the New Testament from the King James Version (1611). Both are in the public domain; in the United Kingdom the King James Version is under Crown patent."),
-    h("p", null, "Psalms are numbered as in the Septuagint, with the King James number in brackets."));
+    h("p", null, "The Old Testament is quoted from Sir Lancelot Brenton’s translation of the Septuagint (1851), which is in the public domain, and the New Testament from the Revised Standard Version (RSV)."),
+    h("p", null, "Scripture quotations from the New Testament are from the Revised Standard Version of the Bible, copyright © 1946, 1952, and 1971 the Division of Christian Education of the National Council of the Churches of Christ in the United States of America. Used by permission. All rights reserved."),
+    h("p", null, "Psalms are numbered as in the Septuagint, with the Hebrew numbering (as in the RSV) in brackets."));
   el.append(h("h2", null, "Fonts"),
     h("p", null, "EB Garamond (The EB Garamond Project Authors) and Literata (The Literata Project Authors), both under the SIL Open Font License 1.1; ", h("a", { href: "fonts/LICENSES.md", "data-external": "" }, "licence details"), "."));
   return { el, title: "Credits" };

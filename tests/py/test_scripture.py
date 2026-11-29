@@ -29,11 +29,12 @@ def test_vpl_parser_and_italics():
     assert "[" not in v["text"] and v["keys"] == [("PSA", 51, 17)]
 
 
-def test_ot_brenton_nt_kjv_defaults():
-    assert scripture.verses("Mt 5:8")["tr"] == "kjv"
+def test_ot_brenton_nt_rsv_defaults():
+    assert scripture.default_tr("MAT") == "rsv" and scripture.default_tr("ISA") == "brenton"
     assert scripture.verses("Isa 6:3")["tr"] == "brenton"
+    assert scripture.verses("Mt 5:8", "kjv")["tr"] == "kjv"
     with pytest.raises(scripture.RefError):
-        scripture.verses("Mt 5:999")
+        scripture.verses("Mt 5:999", "kjv")
 
 
 @pytest.mark.parametrize("lxx,file_v,kjv", [

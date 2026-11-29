@@ -34,21 +34,21 @@
     },
     "paragraphs": [
       "St Diadochos calls fasting a tool. It has real value, but no craftsman boasts of his tools; he lets the finished work show his skill. So the one who fasts should not be proud of it, but with faith in God should think only of reaching the goal. The Macarian homily goes further. Some believe they are already holy because they abstain from marriage and from visible things, yet evil can still live and lift itself up in the mind and heart. The saint is the one cleansed and sanctified in the inner man, and outward abstinence serves that cleansing. St John Climacus then brings the teaching to the table itself. When food is plentiful, remember death and judgment; when drinking, think of the vinegar and gall given to the Lord. Then either we will eat with temperance, or we will sigh and be humbled, and both are fruits of that remembrance.",
-      "The Gospel shows a man who fasted and boasted. The Pharisee in the temple tells God, [[s1]], yet it is the publican, with nothing to offer but his sins, who goes home justified. His fast was a tool held up as a trophy. The remembrance Climacus asks for points to the Cross itself: [[s2]]. To recall at a full table what the Lord accepted to taste for us turns eating into thanksgiving and humility. In the fasts of the Church, the question is how we are using the tool we have been given."
+      "The Gospel shows a man who fasted and boasted. The Pharisee in the temple tells God, [[s1]], yet it is the tax collector, with nothing to offer but his sins, who goes home justified. His fast was a tool held up as a trophy. The remembrance Climacus asks for points to the Cross itself: [[s2]]. To recall at a full table what the Lord accepted to taste for us turns eating into thanksgiving and humility. In the fasts of the Church, the question is how we are using the tool we have been given."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Luke 18:12",
-        "tr": "kjv",
-        "quote": "I fast twice in the week, I give tithes of all that I possess",
+        "tr": "rsv",
+        "quote": "I fast twice a week, I give tithes of all that I get",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Matt 27:34",
-        "tr": "kjv",
-        "quote": "They gave him vinegar to drink mingled with gall",
+        "tr": "rsv",
+        "quote": "They offered him wine to drink, mingled with gall",
         "allusion_keywords": null
       }
     ],
@@ -102,7 +102,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Diadochos 47, Macarius Hom. 17.13 and Ladder 14.31 read in context. Luke 18:12 and Matt 27:34 verified. Fixed in place: Climacus speaks of remembrance at a laden table, not of fasting, so 'both are fruits of the fast' became 'both are fruits of that remembrance'.",
+      "notes": "Accepted. Diadochos 47, Macarius Hom. 17.13 and Ladder 14.31 read in context. Luke 18:12 and Matt 27:34 verified. Fixed in place: Climacus speaks of remembrance at a laden table, not of fasting, so 'both are fruits of the fast' became 'both are fruits of that remembrance'. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 18:12 and Mt 27:34 RSV (wine mingled with gall); publican -> tax collector. The closing In the fasts of the Church is general, not a claim that today is a fast, so true on any date (day can be shown out of season). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -125,6 +125,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -1,0 +1,134 @@
+{
+  "id": "thanksgiving-03",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Gratitude Born of Humility",
+  "theme": "thanksgiving",
+  "day_theme": "gratitude-and-humility",
+  "sayings": [
+    {
+      "id": "maximos-various3-062",
+      "role": "core"
+    },
+    {
+      "id": "peter-discourses-p0232",
+      "role": "deepening"
+    },
+    {
+      "id": "isaiah-disc-29-01",
+      "role": "application"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Maximos the Confessor (c. 580-662), the monk and theologian who suffered for the faith, wrote the Various Texts on Theology, the Divine Economy, and Virtue and Vice, found in the Philokalia. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses, also in the Philokalia, on the mortification of the passions. Abba Isaiah of Scetis (died c. 490), a monk of Scetis who later lived near Gaza, laments in the twenty-ninth of his Ascetic Discourses, in a long series of sayings beginning with woe to us, our failures before God.",
+  "meditation": {
+    "meanings": {
+      "maximos-various3-062": "Every genuine confession humbles the soul: as thanksgiving it teaches that we were delivered by grace, as self-accusation that our sins came from our own indolence.",
+      "peter-discourses-p0232": "The one who sees his own faults beside God's forbearance mourns and becomes full of gratitude, so that he dares condemn no one.",
+      "isaiah-disc-29-01": "We are to be pitied when we fail to thank God for all He has given and forget the ordeals from which His help delivered us."
+    },
+    "paragraphs": [
+      "St Maximos teaches that every genuine confession humbles the soul. As thanksgiving, it teaches the soul that it was delivered by the grace of God; as self-accusation, that its crimes came from its own deliberate indolence. Both forms make us lowly. St Peter of Damaskos shows how the two meet in one heart. When a man is illumined to see his own faults, he mourns for himself and for all, seeing God's great forbearance beside the sins we still commit; and so he becomes full of gratitude and dares to condemn no one, shamed by the abundance of God's blessings. Abba Isaiah turns this into a lament we may make our own: woe to us who do not thank God for all He has given us, but forget the misfortunes and ordeals from which His help delivered us, and so prove unworthy of His present grace.",
+      "The psalmist rouses his own soul against such forgetfulness: [[s1]]. The Lord showed the same bond between knowing one's debt and loving much, when a sinful woman washed His feet while His host condemned her in his heart: [[s2]]. The one who knows how much he has been forgiven has no room left for judging others. Abba Isaiah's woe is not despair; it is the cry of a heart waking up to what it has received. Each year the Church prepares in fasting for the Nativity of the Son of God who humbled Himself to be born among us, and on every day thanksgiving and humility grow together in the heart that remembers."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 102:2",
+        "tr": "brenton",
+        "quote": "Bless the Lord, O my soul, and forget not all his praises",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 7:47",
+        "tr": "rsv",
+        "quote": "her sins, which are many, are forgiven, for she loved much; but he who is forgiven little, loves little",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What deliverance in my past have I forgotten to thank God for, and whom have I judged instead?",
+  "coherence": {
+    "agreement": "Thanksgiving is a confession that humbles the soul, teaching it that it was delivered by God's grace; the one who sees his own faults and God's forbearance becomes full of gratitude and condemns no one, and woe to us if we forget God's help and do not thank Him.",
+    "roles": {
+      "core": "St Maximos gives the core: every genuine confession humbles the soul; as thanksgiving it teaches the soul that it was delivered by the grace of God.",
+      "deepening": "St Peter of Damaskos deepens it: the man illumined to see his faults and God's great forbearance becomes full of gratitude, not daring to condemn anyone.",
+      "application": "Abba Isaiah applies it as a warning to self-examination: woe to us who do not thank God for all He has given, forgetful of past ordeals and of His present grace."
+    },
+    "no_distortion": "'Condemn' in Peter is judging-condemning; 'confession' in Maximos is acknowledgement before God, of His grace or of one's own fault.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three link thanksgiving with humility.",
+        "agreement": "Consistent: Peter's gratitude born of self-knowledge is the confession Maximos describes, and Isaiah's 'woe' names its opposite.",
+        "progression": "Principle, its root in self-knowledge, the warning against ingratitude.",
+        "voices": "Byzantine and desert voices: two buckets.",
+        "fit": "Isaiah's saying is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All three are about gratitude born of humble self-knowledge.",
+        "agreement": "Consistent: Maximos's two forms of confession, Peter's gratitude from seeing one's faults, and Isaiah's lament over ingratitude.",
+        "progression": "Thanksgiving and self-accusation humble, then illumination brings gratitude and stops condemnation, then Isaiah's 'woe to us'. The application is a lament rather than a counsel. The Nativity Fast tag is a loose but harmless fit (gratitude and humility before the humble Incarnation).",
+        "voices": "Three different Fathers (maximos-confessor, peter-damaskos, isaiah-scetis); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Comparable length."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Set reviewer: accept (minimum 4); every saying read in its source context.",
+      "code": null,
+      "date": "2026-11-28"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "fix round 1 re-check (2026-11-28): Full review (new day). Maximos, Various Texts III.62 (Philokalia II p. 226), Peter of Damaskos, Twenty-Four Discourses, 'Mortification of the Passions' (Philokalia III p. 232) and Abba Isaiah, Discourse 29 (p. 236, among the 'woe to us' sayings) read in source context; context note accurate. The three agree: confession as thanksgiving humbles; seeing one's faults beside God's forbearance makes one grateful and unwilling to condemn; Isaiah laments ingratitude and forgetfulness of past ordeals. 'From which His help delivered us' is a fair reading of Isaiah's 'past ordeals ... God's help'. Ps 102:2 LXX and Luke 7:47 RSV verified and fit (Simon condemned her in his heart, Luke 7:39). Fixed in place: 'In this fast before the Nativity, as we wait...' was false on dates outside the Nativity Fast (season-tagged days circulate all year); it now reads 'Each year the Church prepares in fasting for the Nativity of the Son of God who humbled Himself to be born among us, and on every day thanksgiving and humility grow together in the heart that remembers.'",
+      "date": "2026-11-28"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "commentary-writer-E",
+        "date": "2026-11-28",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
+      },
+      {
+        "stage": "publish",
+        "by": "composer",
+        "state": "published",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

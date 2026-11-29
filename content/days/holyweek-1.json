@@ -33,14 +33,14 @@
     },
     "paragraphs": [
       "St John Climacus calls all who wish to draw the Lord to themselves to come to Him as disciples to their Master: simply, without hypocrisy, duplicity or guile, and not out of idle curiosity. The Lord Himself is simple, and He seeks souls that are simple and innocent; and simplicity, St John adds, is never found apart from humility. St Mark shows where the Lord is received. The pure inner chambers of the soul, the home of Christ, admit no thought carried in from this age, but only faith, hope and love. Abba Joseph gives Abba Poemen a rule for keeping that home simple: in every circumstance to ask, Who am I? and to judge no one. The first keeps us lowly before God; the second keeps the heart from filling with the faults of others. To the one who keeps this rule he promises rest, here and hereafter.",
-      "Today the King comes to His city, as the Evangelist recalls the words of the prophet: [[s1]]. He comes without display, and the simple welcome Him best. The crowds spread their garments in the way [[s3]]; the Fathers ask us to lay down our duplicity, our curiosity and our judgments of others, so that nothing in us stands between the King and His home. When the children cried out in the Temple and the chief priests and scribes took offence, the Lord answered them from the psalm: [[s2]]. As Christ enters Jerusalem, He asks to enter the inner chambers of each heart, and He looks there for the simplicity and humility that make room for Him."
+      "Today the King comes to His city, as the Evangelist recalls the words of the prophet: [[s1]]. He comes without display, and the simple welcome Him best. The crowds spread their garments on the road [[s3]]; the Fathers ask us to lay down our duplicity, our curiosity and our judgments of others, so that nothing in us stands between the King and His home. When the children cried out in the Temple and the chief priests and scribes took offence, the Lord answered them from the psalm: [[s2]]. As Christ enters Jerusalem, He asks to enter the inner chambers of each heart, and He looks there for the simplicity and humility that make room for Him."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Mt 21:5",
-        "tr": "kjv",
-        "quote": "Behold, thy King cometh unto thee, meek, and sitting upon an ass",
+        "tr": "rsv",
+        "quote": "Behold, your king is coming to you, humble, and mounted on an ass",
         "allusion_keywords": null
       },
       {
@@ -53,10 +53,10 @@
       {
         "id": "s3",
         "ref": "Mt 21:8",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": null,
         "allusion_keywords": [
-          "spread their garments in the way"
+          "spread their garments on the road"
         ]
       }
     ],
@@ -110,7 +110,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accept (Palm Sunday). Read Ladder Step 24 in full (24.26: the Lord simple, simplicity never apart from humility), Mark, Baptism Q. 11-12 (the heart's inner chambers, faith-hope-love from 1 Cor 13:13), Ward, Joseph of Panephysis 1-9, and Mt 21:1-16 with Ps 8:2. Mt 21:5 is the Evangelist citing the prophet; Ps 8:2 is quoted by the Lord in the Temple (Mt 21:16) after the chief priests and scribes took offence: both accurate. Joseph's 'judge' is condemnation, Climacus' 'simplicity' is guilelessness: no distortion. Laying down duplicity, curiosity and judging under the image of the garments spread in the way is a homiletic image in the Church's own manner for this feast, and it names only what the three sayings ask. No changes.",
+      "notes": "Accept (Palm Sunday). Read Ladder Step 24 in full (24.26: the Lord simple, simplicity never apart from humility), Mark, Baptism Q. 11-12 (the heart's inner chambers, faith-hope-love from 1 Cor 13:13), Ward, Joseph of Panephysis 1-9, and Mt 21:1-16 with Ps 8:2. Mt 21:5 is the Evangelist citing the prophet; Ps 8:2 is quoted by the Lord in the Temple (Mt 21:16) after the chief priests and scribes took offence: both accurate. Joseph's 'judge' is condemnation, Climacus' 'simplicity' is guilelessness: no distortion. Laying down duplicity, curiosity and judging under the image of the garments spread in the way is a homiletic image in the Church's own manner for this feast, and it names only what the three sayings ask. No changes. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Matt 21:5, 21:8 RSV; 'on the road' adjusted. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -144,6 +144,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

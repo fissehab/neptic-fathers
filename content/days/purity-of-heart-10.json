@@ -37,14 +37,14 @@
       {
         "id": "s1",
         "ref": "Rom 10:8",
-        "tr": "kjv",
-        "quote": "The word is nigh thee, even in thy mouth, and in thy heart: that is, the word of faith"
+        "tr": "rsv",
+        "quote": "The word is near you, on your lips and in your heart (that is, the word of faith which we preach)"
       },
       {
         "id": "s2",
         "ref": "1 Cor 13:3",
-        "tr": "kjv",
-        "quote": "though I give my body to be burned, and have not charity, it profiteth me nothing"
+        "tr": "rsv",
+        "quote": "if I deliver my body to be burned, but have not love, I gain nothing"
       }
     ],
     "fathers": []
@@ -97,7 +97,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Maximos Theology 2.35 (completed by Rom 10:8, as the context shows), Unseen Warfare 2.20 and Silouan ('Concerning Monks') agree; Unseen Warfare not core, no Theophan or Arena that day. Rom 10:8 and 1 Cor 13:3 checked.",
+      "notes": "Accepted. Maximos Theology 2.35 (completed by Rom 10:8, as the context shows), Unseen Warfare 2.20 and Silouan ('Concerning Monks') agree; Unseen Warfare not core, no Theophan or Arena that day. Rom 10:8 and 1 Cor 13:3 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rom 10:8 and 1 Cor 13:3 RSV (deliver my body to be burned, but have not love). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -119,6 +119,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

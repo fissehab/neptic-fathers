@@ -39,14 +39,14 @@
       {
         "id": "s1",
         "ref": "Lk 18:38",
-        "tr": "kjv",
-        "quote": "Jesus, thou Son of David, have mercy on me"
+        "tr": "rsv",
+        "quote": "Jesus, Son of David, have mercy on me"
       },
       {
         "id": "s2",
         "ref": "Acts 4:12",
-        "tr": "kjv",
-        "quote": "there is none other name under heaven given among men, whereby we must be saved"
+        "tr": "rsv",
+        "quote": "there is no other name under heaven given among men by which we must be saved"
       }
     ],
     "fathers": []
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Hesychios 5, Unseen Warfare 1.51 (the Jesus Prayer joins the soul to Christ, the only door; context cites Jn 14:6) and Philimon's counsel (Philokalia vol. 2, to the brother John) are faithfully paraphrased. Lk 18:38 and Acts 4:12 checked; Peter before the council after the healing of the lame man is accurate. Context note accurate (Hesychios ?8th-9th c. per Philokalia).",
+      "notes": "Accepted. Hesychios 5, Unseen Warfare 1.51 (the Jesus Prayer joins the soul to Christ, the only door; context cites Jn 14:6) and Philimon's counsel (Philokalia vol. 2, to the brother John) are faithfully paraphrased. Lk 18:38 and Acts 4:12 checked; Peter before the council after the healing of the lame man is accurate. Context note accurate (Hesychios ?8th-9th c. per Philokalia). | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -37,8 +37,8 @@
       {
         "id": "s1",
         "ref": "Matt 6:6",
-        "tr": "kjv",
-        "quote": "But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret",
+        "tr": "rsv",
+        "quote": "But when you pray, go into your room and shut the door and pray to your Father who is in secret",
         "allusion_keywords": null
       },
       {
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one fix in our words. Peter of Damaskos (Obedience and Stillness), Syncletica 19 and Isaac (Conf. 9.35) verified. Fixed: P2 said Hannah prayed 'in just this way', but Cassian specifies 'closed lips' while Hannah's lips moved; now reads 'prayed in silence, from the heart'. Matt 6:6 and 1 Kgdms 1:13 verified.",
+      "notes": "Accepted with one fix in our words. Peter of Damaskos (Obedience and Stillness), Syncletica 19 and Isaac (Conf. 9.35) verified. Fixed: P2 said Hannah prayed 'in just this way', but Cassian specifies 'closed lips' while Hannah's lips moved; now reads 'prayed in silence, from the heart'. Matt 6:6 and 1 Kgdms 1:13 verified. fix round 1 re-check (2026-11-28): Mt 6:6 RSV checked. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

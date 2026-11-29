@@ -3,10 +3,11 @@
 //                             files: {content: "content.<h8>.json", search: "search.<h8>.json"}}
 //                             ("content"/"search" at the top level are accepted too)
 //   data/content.<h8>.json    days, sayings and registries, display fields only
-//   data/search.<h8>.json     the Ask index (core/search.js)
+//   data/search.<h8>.json     the Ask index (core/search.js), fetched on first use (Store.loadSearch)
 // and wraps them in lookup helpers for the views.
 
 import { asList } from "../core/search.js";
+import { attribution } from "../core/citation.js";
 
 export class DataMissingError extends Error {
   constructor(message) { super(message); this.name = "DataMissingError"; }
@@ -54,11 +55,11 @@ export async function loadData(base = document.baseURI) {
   const contentFile = files.content;
   const searchFile = files.search;
   if (!contentFile) throw new DataMissingError("The manifest names no content file.");
-  const [content, search] = await Promise.all([
-    getJSON(new URL(contentFile, dataUrl)).catch(() => { throw new DataMissingError("The readings could not be loaded."); }),
-    searchFile ? getJSON(new URL(searchFile, dataUrl)).catch(() => null) : Promise.resolve(null),
-  ]);
-  return new Store(content, search, manifest);
+  const content = await getJSON(new URL(contentFile, dataUrl)).catch(() => { throw new DataMissingError("The readings could not be loaded."); });
+  // The Ask index (search.<h8>.json) is only fetched when Ask or Search opens.
+  const store = new Store(content, null, manifest);
+  store.searchUrl = searchFile ? new URL(searchFile, dataUrl).href : null;
+  return store;
 }
 
 const byId = (list) => new Map(asList(list).filter((r) => r && r.id).map((r) => [r.id, r]));
@@ -89,6 +90,18 @@ export class Store {
     for (const d of this.days.values()) {
       for (const ref of d.sayings || []) this.dayOfSaying.set(typeof ref === "string" ? ref : ref.id, d.id);
     }
+  }
+
+  // Fetch the Ask index once (Ask and Search); null when it cannot be had,
+  // in which case core/search.js builds the index from the content.
+  loadSearch() {
+    if (this.search) return Promise.resolve(this.search);
+    if (!this._searchPromise) {
+      this._searchPromise = (this.searchUrl ? getJSON(this.searchUrl) : Promise.resolve(null))
+        .then((x) => { this.search = x; return x; })
+        .catch(() => { this._searchPromise = null; return null; });
+    }
+    return this._searchPromise;
   }
 
   isLive(rec) {
@@ -133,11 +146,16 @@ export class Store {
     return t ? t.id : id;
   }
 
+  // The name shown for a saying: the person's name line, or the editors of an
+  // editor-type work ("St Nicodemus and St Theophan", never the book's title).
+  displayName(saying) {
+    const p = this.person(saying);
+    if (!p) return saying.saint;
+    return attribution(p, { work: this.work(saying.work), fallbackName: saying.saint }).name;
+  }
+
   daySaintNames(day) {
-    return this.sayingsOfDay(day).map(({ saying }) => {
-      const p = this.person(saying);
-      return p ? p.name_line : saying.saint;
-    });
+    return this.sayingsOfDay(day).map(({ saying }) => this.displayName(saying));
   }
 
   daySnapshot(day) {

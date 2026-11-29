@@ -39,8 +39,8 @@
       {
         "id": "s1",
         "ref": "Mt 25:13",
-        "tr": "kjv",
-        "quote": "Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh",
+        "tr": "rsv",
+        "quote": "Watch therefore, for you know neither the day nor the hour",
         "allusion_keywords": null
       },
       {
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accept (Tuesday of Holy Week). Read Arena ch. 2 (private and general judgment by the Gospel) in full, Peter of Damaskos, Treasury, Introduction pp. 77-79, Hesychios 149-167, and Mt 25:1-13, Ps 38:4. The fear of death is set out as remedy, not despair, and Peter's context supports this directly: 'the Physician of our souls' sends suffering 'to help us', and we should thank Him for His compassion; elsewhere he insists no one should despair. Note for the record: in Peter's context this is the beginners' fear of punishment, which leads on through gratitude to the fear of God and love (p. 78); the commentary rightly calls it a remedy and does not equate it with perfect fear, so the coherence no_distortion label 'fear-of-god' is loose but does not reach the reader. The parable of the ten virgins fits Great Tuesday, when the Church reads it. Fixed in place (our words): 'shows why the thought of death is given to us' -> 'why the fear of death is given to us', since Peter speaks of the fear of death and punishment.",
+      "notes": "Accept (Tuesday of Holy Week). Read Arena ch. 2 (private and general judgment by the Gospel) in full, Peter of Damaskos, Treasury, Introduction pp. 77-79, Hesychios 149-167, and Mt 25:1-13, Ps 38:4. The fear of death is set out as remedy, not despair, and Peter's context supports this directly: 'the Physician of our souls' sends suffering 'to help us', and we should thank Him for His compassion; elsewhere he insists no one should despair. Note for the record: in Peter's context this is the beginners' fear of punishment, which leads on through gratitude to the fear of God and love (p. 78); the commentary rightly calls it a remedy and does not equate it with perfect fear, so the coherence no_distortion label 'fear-of-god' is loose but does not reach the reader. The parable of the ten virgins fits Great Tuesday, when the Church reads it. Fixed in place (our words): 'shows why the thought of death is given to us' -> 'why the fear of death is given to us', since Peter speaks of the fear of death and punishment. fix round 1 re-check (2026-11-28): Mt 25:13 RSV checked; the shorter RSV verse still fits the parable sentence. Holy Week wording is fixed by position. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -136,6 +136,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

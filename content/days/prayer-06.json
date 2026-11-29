@@ -37,19 +37,19 @@
       {
         "id": "s1",
         "ref": "Lk 24:32",
-        "tr": "kjv",
-        "quote": "Did not our heart burn within us, while he talked with us by the way"
+        "tr": "rsv",
+        "quote": "Did not our hearts burn within us while he talked to us on the road"
       },
       {
         "id": "s2",
         "ref": "Rom 10:13",
-        "tr": "kjv",
-        "quote": "For whosoever shall call upon the name of the Lord shall be saved"
+        "tr": "rsv",
+        "quote": "every one who calls upon the name of the Lord will be saved"
       },
       {
         "id": "s3",
         "ref": "Lk 12:49",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": null,
         "allusion_keywords": [
           "fire",
@@ -107,7 +107,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Gregory of Sinai's warmth 'from the life-quickening Spirit', Brianchaninov's single thought of the sinner's forgiveness (outwardly dry, inwardly fruitful) and Hesychios 98 agree without distortion. Lk 12:49 is Gregory's own allusion; Rom 10:13 is cited by Ignatius immediately after the excerpt (Joel/Paul), so the link is sound; Lk 24:32 apt. Dates accurate.",
+      "notes": "Accepted. Gregory of Sinai's warmth 'from the life-quickening Spirit', Brianchaninov's single thought of the sinner's forgiveness (outwardly dry, inwardly fruitful) and Hesychios 98 agree without distortion. Lk 12:49 is Gregory's own allusion; Rom 10:13 is cited by Ignatius immediately after the excerpt (Joel/Paul), so the link is sound; Lk 24:32 apt. Dates accurate. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 24:32, Rom 10:13 and the Lk 12:49 allusion RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -129,6 +129,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

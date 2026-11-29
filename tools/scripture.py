@@ -1,31 +1,57 @@
 #!/usr/bin/env python3
-"""Public-domain Scripture for the meditations (DESIGN 3.6, 5.6). CI-safe.
+"""Scripture for the meditations (DESIGN 3.6, 5.6, Addendum D).
 
-Texts: vendor/scripture/brenton_lxx_vpl.txt (Brenton's Septuagint, Old Testament) and
-kjv_vpl.txt (King James Version, New Testament), eBible.org VPL files "BOOK C:V text".
+Texts:
+  * Old Testament: vendor/scripture/brenton_lxx_vpl.txt (Brenton's Septuagint, public domain),
+    an eBible.org VPL file "BOOK C:V text". CI-safe.
+  * New Testament: the Revised Standard Version (copyrighted; Addendum D). Only the owner's local
+    copy holds it: source_books/rsv_nt_verses.txt (pasted from Bible Gateway), parsed by
+    `scripture.py ingest-rsv` into work/scripture/rsv_nt.json (book -> chapter -> verse -> text;
+    NF_RSV overrides the path). Neither is ever committed; CI checks RSV quotations against the
+    hash manifest content/scripture_verification.json (tools/verify_scripture.py).
+  * vendor/scripture/kjv_vpl.txt (King James Version) stays for the Psalm map (Hebrew numbering)
+    and is available as --tr kjv.
 "[...]" marks translators' italics and is stripped before matching. Psalms are cited in the
 traditional LXX numbering (printed Brenton numbering without superscriptions); the Psalm map
-(vendor/scripture/psalm_map.json, tools/psalm_map.py) turns them into file verses and KJV numbers.
+(vendor/scripture/psalm_map.json, tools/psalm_map.py) turns them into file verses and Hebrew
+(KJV/RSV) numbers.
 
 Lookup, for the commentary writers (the only way Scripture enters a meditation):
     .venv/bin/python tools/scripture.py lookup "Ps 50:17"            # Brenton (OT default)
-    .venv/bin/python tools/scripture.py lookup "Mt 5:8"              # KJV (NT default)
-    .venv/bin/python tools/scripture.py lookup "Ps 50:17" --tr kjv   # the KJV numbering 51:17
+    .venv/bin/python tools/scripture.py lookup "Mt 5:8"              # RSV (NT default; local only)
+    .venv/bin/python tools/scripture.py lookup "Ps 50:17" --tr kjv   # the Hebrew numbering 51:17
     .venv/bin/python tools/scripture.py lookup "1 Kgdms 3:10" --json
-It prints the verse text, the display form ("Ps 50:17 (51:17 KJV)"; "1 Kingdoms (1 Samuel) 3:10")
+    .venv/bin/python tools/scripture.py verify "Mt 5:8" "Blessed are the pure in heart"
+    .venv/bin/python tools/scripture.py ingest-rsv                   # re-parse the owner's RSV copy
+It prints the verse text, the display form ("Ps 50:17 (51:17 Hebrew)"; "1 Kingdoms (1 Samuel) 3:10")
 and the "tr" to record.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import VENDOR_SCRIPTURE, read_json  # noqa: E402
+from common import SOURCE_BOOKS, VENDOR_SCRIPTURE, WORK, read_json, write_json  # noqa: E402
+
+TR_LABEL = {"brenton": "Brenton LXX", "kjv": "KJV", "rsv": "RSV"}
+TRANSLATIONS = tuple(TR_LABEL)
+RSV_SOURCE = SOURCE_BOOKS / "rsv_nt_verses.txt"
+
+
+def rsv_path() -> Path:
+    """The parsed local RSV (work/scripture/rsv_nt.json); NF_RSV overrides it (tests)."""
+    return Path(os.environ.get("NF_RSV", WORK / "scripture" / "rsv_nt.json"))
+
+
+def default_tr(code: str) -> str:
+    """The translation a book is quoted in: RSV for the New Testament, Brenton for the Old."""
+    return "rsv" if BOOK[code]["testament"] == "NT" else "brenton"
 
 # code, LXX display name, Western name (or None), testament, aliases
 BOOKS = [
@@ -154,6 +180,8 @@ def strip_italics(t: str) -> str:
 
 @lru_cache(maxsize=None)
 def load_vpl(tr: str) -> dict[tuple[str, int, int], str]:
+    if tr == "rsv":
+        return load_rsv(str(rsv_path()))
     fn = {"brenton": "brenton_lxx_vpl.txt", "kjv": "kjv_vpl.txt"}[tr]
     out = {}
     with open(VENDOR_SCRIPTURE / fn, encoding="utf-8-sig") as f:
@@ -168,6 +196,143 @@ def load_vpl(tr: str) -> dict[tuple[str, int, int], str]:
                 else:
                     out[key] = m.group(5)
     return out
+
+
+# ---------------------------------------------------------------- the RSV (local only)
+
+class RsvMissing(RefError):
+    """The local RSV (work/scripture/rsv_nt.json) is absent: CI, or `ingest-rsv` not run yet."""
+
+
+@lru_cache(maxsize=None)
+def load_rsv(path: str) -> dict[tuple[str, int, int], str]:
+    p = Path(path)
+    if not p.exists():
+        raise RsvMissing(f"the RSV is local only and {p} does not exist "
+                         f"(run `tools/scripture.py ingest-rsv` with {RSV_SOURCE.relative_to(SOURCE_BOOKS.parent)})")
+    data = json.loads(p.read_text(encoding="utf-8"))
+    out = {}
+    for code, chapters in data["verses"].items():
+        for c, vs in chapters.items():
+            for v, t in vs.items():
+                out[(code, int(c), int(v))] = t
+    return out
+
+
+def rsv_available() -> bool:
+    return rsv_path().exists()
+
+
+_PASTE_HEADER = re.compile(r"^\s*(?P<ref>(?:[1-3] )?[A-Z][A-Za-z]+(?: of [A-Z][a-z]+)? \d+:\d+(?:\s*[-–]\s*(?:\d+:)?\d+)?)\s*$")
+_PASTE_FOOTNOTE = re.compile(r"^\s*(?:[1-3] )?[A-Z][A-Za-z]+ \d+:\d+\s+\S")
+_FOOTNOTE_MARK = re.compile(r"\[[a-z]{1,2}\]")
+_XREF_MARK = re.compile(r"\([A-Z]{1,2}\)")
+
+
+def _split_verses(ref: str, text: str) -> tuple[dict[tuple[str, int, int], str], list[str]]:
+    """'41 But ... 42 one thing ...' -> {(LUK, 10, 41): 'But ...', (LUK, 10, 42): 'one thing ...'}.
+    Bible Gateway prints a chapter's first verse with the chapter number instead of '1'."""
+    r = parse_ref(ref)
+    if r["v"] is None:
+        return {}, [f"{ref}: a passage needs chapter and verse"]
+    seq, c, v = [], r["c"], r["v"]
+    while True:
+        seq.append((c, v))
+        if (c, v) == (r["c2"], r["v2"]):
+            break
+        if c < r["c2"] and v >= 200:
+            return {}, [f"{ref}: cannot walk the range"]
+        v += 1
+        if c < r["c2"] and f" {c + 1} " in f" {text} " and f" {v} " not in f" {text} ":
+            c, v = c + 1, 1
+    starts, pos, problems = [], 0, []
+    for (c, v) in seq:
+        num = c if v == 1 else v
+        m = re.compile(rf"(?:^|(?<=\s)){num}\s+(?=\S)").search(text, pos)
+        if not m:
+            problems.append(f"{ref}: verse number {num} ({c}:{v}) not found")
+            return {}, problems
+        starts.append((m.start(), m.end(), c, v))
+        pos = m.end()
+    if text[:starts[0][0]].strip():
+        problems.append(f"{ref}: text before the first verse number: {text[:starts[0][0]].strip()[:60]!r}")
+    out = {}
+    for i, (s0, e0, c, v) in enumerate(starts):
+        end = starts[i + 1][0] if i + 1 < len(starts) else len(text)
+        t = re.sub(r"\s+", " ", text[e0:end]).strip()
+        if not t:
+            problems.append(f"{ref}: verse {c}:{v} is empty")
+        out[(r["book"], c, v)] = t
+    return out, problems
+
+
+def parse_rsv_paste(raw: str) -> tuple[dict[tuple[str, int, int], str], list[str]]:
+    """Parse passages pasted from Bible Gateway: a reference line ('1 Corinthians 13:4'), then
+    'Revised Standard Version', then the text with leading verse numbers; section headings, footnote
+    markers ([a]), cross-reference markers ((A)), footnote lines ('Luke 10:42 Other ancient ...')
+    and the copyright footer are dropped. Returns the verses and a list of problems."""
+    lines = raw.replace(" ", " ").replace("﻿", "").split("\n")
+    blocks, cur = [], None
+    for ln in lines:
+        m = _PASTE_HEADER.match(ln)
+        if m:
+            try:
+                parse_ref(m.group("ref"))
+                cur = {"ref": m.group("ref"), "lines": []}
+                blocks.append(cur)
+                continue
+            except RefError:
+                pass
+        if cur is not None:
+            cur["lines"].append(ln)
+    verses_out: dict[tuple[str, int, int], str] = {}
+    problems: list[str] = []
+    for b in blocks:
+        body, started = [], False
+        for ln in b["lines"]:
+            t = ln.strip()
+            if not t or t.startswith("Revised Standard Version") or "copyright ©" in t.lower():
+                continue
+            if _PASTE_FOOTNOTE.match(t):
+                break                       # footnotes follow the text; nothing after them is verse text
+            if not started:
+                if not re.match(r"^\d+\s", t):
+                    continue                # a section heading ("Testing the Spirits")
+                started = True
+            body.append(t)
+        if not body:
+            problems.append(f"{b['ref']}: no verse text")
+            continue
+        text = _XREF_MARK.sub("", _FOOTNOTE_MARK.sub("", " ".join(body)))
+        vs, probs = _split_verses(b["ref"], re.sub(r"\s+", " ", text).strip())
+        problems += probs
+        for k, t in vs.items():
+            if k in verses_out and verses_out[k] != t:
+                problems.append(f"{b['ref']}: {k[0]} {k[1]}:{k[2]} differs from an earlier copy")
+            verses_out[k] = t
+    return verses_out, problems
+
+
+def rsv_json(vs: dict[tuple[str, int, int], str], source: str) -> dict:
+    tree: dict = {}
+    for (code, c, v) in sorted(vs, key=lambda k: (ORDER.index(k[0]), k[1], k[2])):
+        tree.setdefault(code, {}).setdefault(str(c), {})[str(v)] = vs[(code, c, v)]
+    return {"translation": "Revised Standard Version (copyrighted; local only, never committed)",
+            "source": source, "verse_count": len(vs), "verses": tree}
+
+
+def ingest_rsv(src: Path = RSV_SOURCE, dest: Path | None = None) -> tuple[int, list[str]]:
+    dest = dest or rsv_path()
+    vs, problems = parse_rsv_paste(src.read_text(encoding="utf-8"))
+    try:
+        label = src.resolve().relative_to(SOURCE_BOOKS.parent).as_posix()
+    except ValueError:
+        label = src.name
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    write_json(dest, rsv_json(vs, label))
+    load_rsv.cache_clear()
+    load_vpl.cache_clear()
+    return len(vs), problems
 
 
 @lru_cache(maxsize=None)
@@ -207,7 +372,11 @@ def verses(ref: str, tr: str | None = None) -> dict:
     """Resolve a reference to its verses in the given translation."""
     r = parse_ref(ref)
     code = r["book"]
-    t = tr or ("kjv" if BOOK[code]["testament"] == "NT" else "brenton")
+    t = tr or default_tr(code)
+    if t not in TRANSLATIONS:
+        raise RefError(f"unknown translation {t!r}")
+    if t == "rsv" and BOOK[code]["testament"] != "NT":
+        raise RefError(f"{ref!r}: the RSV is used for the New Testament only")
     if r["v"] is None:
         raise RefError(f"{ref!r}: cite chapter and verse")
     text = load_vpl(t)
@@ -221,7 +390,7 @@ def verses(ref: str, tr: str | None = None) -> dict:
             else:
                 k = lxx_psalm_to_kjv(r["c"], v)
                 if k is None:
-                    raise RefError(f"Ps {r['c']}:{v} (LXX) has no KJV verse")
+                    raise RefError(f"Ps {r['c']}:{v} (LXX) has no Hebrew-numbered verse")
                 keys.append(("PSA",) + k)
     else:
         c, v = r["c"], r["v"]
@@ -237,13 +406,38 @@ def verses(ref: str, tr: str | None = None) -> dict:
                 raise RefError(f"{ref!r}: verse {c}:{v + 1} does not exist in {t}")
     missing = [k for k in keys if k not in text]
     if missing:
+        if t == "rsv":
+            raise RefError(f"{ref!r}: {missing[0][0]} {missing[0][1]}:{missing[0][2]} is not in the local RSV "
+                           f"(the RSV omits some verses, e.g. Mt 17:21; otherwise add the passage to "
+                           f"{RSV_SOURCE.relative_to(SOURCE_BOOKS.parent)} and run ingest-rsv)")
         raise RefError(f"{ref!r}: {missing[0][0]} {missing[0][1]}:{missing[0][2]} does not exist in {t}")
     return {"ref": ref, "tr": t, "parsed": r, "keys": keys, "text": " ".join(strip_italics(text[k]) for k in keys),
             "display": display_ref(ref)}
 
 
+def norm_text(t: str) -> str:
+    """The form quotations are compared and hashed in: italics brackets dropped, curly quotes
+    straightened, whitespace collapsed."""
+    t = strip_italics(t)
+    t = t.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def quote_matches(quote: str, text: str) -> bool:
+    """A quotation is a contiguous run of the passage; a partial verse, a capitalised first letter
+    and a dropped final punctuation mark are allowed."""
+    q = norm_text(quote).rstrip(".,;:!?")
+    t = norm_text(text)
+    if not q:
+        return False
+    if q in t:
+        return True
+    return bool(q[0].isupper() and (q[0].lower() + q[1:]) in t)
+
+
 def display_ref(ref: str) -> str:
-    """'Ps 50:17' -> 'Ps 50:17 (51:17 KJV)'; '1 Kgdms 3:10' -> '1 Kingdoms (1 Samuel) 3:10'."""
+    """'Ps 50:17' -> 'Ps 50:17 (51:17 Hebrew)'; '1 Kgdms 3:10' -> '1 Kingdoms (1 Samuel) 3:10'.
+    The bracketed number is the Hebrew numbering, which the RSV and the KJV share."""
     r = parse_ref(ref)
     b = BOOK[r["book"]]
     cv = f"{r['c']}" + (f":{r['v']}" if r["v"] is not None else "")
@@ -258,8 +452,7 @@ def display_ref(ref: str) -> str:
                 k2 = lxx_psalm_to_kjv(r["c2"], r["v2"])
                 if k2:
                     kcv += f"-{k2[1]}" if k2[0] == k1[0] else f"-{k2[0]}:{k2[1]}"
-            if kcv.split("-")[0] != f"{r['c']}:{r['v']}" or True:
-                out += f" ({kcv} KJV)" if kcv != cv else ""
+            out += f" ({kcv} Hebrew)" if kcv != cv else ""
         return out
     name = b["name"] + (f" ({b['western']})" if b["western"] else "")
     return f"{name} {cv}"
@@ -270,18 +463,40 @@ def main(argv=None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     lk = sub.add_parser("lookup", help="print a passage")
     lk.add_argument("ref")
-    lk.add_argument("--tr", choices=["brenton", "kjv"])
+    lk.add_argument("--tr", choices=list(TRANSLATIONS))
     lk.add_argument("--json", action="store_true")
+    vf = sub.add_parser("verify", help="check that a quotation is a contiguous run of the passage")
+    vf.add_argument("ref")
+    vf.add_argument("quote")
+    vf.add_argument("--tr", choices=list(TRANSLATIONS))
+    ig = sub.add_parser("ingest-rsv", help="parse the owner's RSV copy into work/scripture/rsv_nt.json")
+    ig.add_argument("--src", type=Path, default=RSV_SOURCE)
+    ig.add_argument("--dest", type=Path)
     a = ap.parse_args(argv)
+    if a.cmd == "ingest-rsv":
+        if not a.src.exists():
+            print(f"error: {a.src} does not exist", file=sys.stderr)
+            return 1
+        n, problems = ingest_rsv(a.src, a.dest)
+        for p in problems:
+            print(f"warning: {p}", file=sys.stderr)
+        print(f"ingest-rsv: {n} verses -> {a.dest or rsv_path()}")
+        return 0
     try:
         res = verses(a.ref, a.tr)
     except RefError as e:
         print(f"error: {e}", file=sys.stderr)
         return 1
+    if a.cmd == "verify":
+        if quote_matches(a.quote, res["text"]):
+            print(f"ok: {res['display']} [{TR_LABEL[res['tr']]}]")
+            return 0
+        print(f"error: not a contiguous part of {res['display']} [{TR_LABEL[res['tr']]}]: {res['text']}", file=sys.stderr)
+        return 1
     if a.json:
         print(json.dumps({k: res[k] for k in ("ref", "tr", "display", "text", "keys")}, ensure_ascii=False))
     else:
-        print(f"{res['display']}  [{ 'Brenton LXX' if res['tr'] == 'brenton' else 'KJV'}; record \"tr\": \"{res['tr']}\"]")
+        print(f"{res['display']}  [{TR_LABEL[res['tr']]}; record \"tr\": \"{res['tr']}\"]")
         print(res["text"])
         if res["parsed"]["book"] == "PSA" and res["tr"] == "brenton":
             print("(file verses: " + ", ".join(f"{k[1]}:{k[2]}" for k in res["keys"]) + ")")

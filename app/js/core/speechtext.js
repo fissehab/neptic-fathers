@@ -107,8 +107,9 @@ const ROMAN = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6 };
 const PREFIX_WORD = ["", "First", "Second", "Third", "Fourth"];
 
 // --------------------------------------------------------------------------
-// Scripture references. Spoken in LXX numbering only: the KJV number that the
-// screen shows in brackets ("Ps 50:17 (51:17 KJV)") is dropped.
+// Scripture references. Spoken in LXX numbering only: the Hebrew number that the
+// screen shows in brackets ("Ps 50:17 (51:17 Hebrew)") is dropped, and so is the
+// translation tag (", RSV", ", Brenton LXX"); Listen names the translations on Credits.
 
 const BOOKS = [
   // [spoken, names…]; `n` = needs a number prefix; `ps` = Psalms (chapter-only allowed)
@@ -204,8 +205,8 @@ const REF_RE = new RegExp(
   `)?` +
   `(?![${L}:])` +
   // a bracketed alternative numbering or translation tag right after the ref
-  `(?<alt>\\s*[(\\[][^()\\[\\]]*?(?:KJV|LXX|Brenton|Hebrew|MT|Masoretic|\\d\\s*Samuel|\\d\\s*Kings|Chronicles)[^()\\[\\]]*[)\\]])?` +
-  `(?<tr>\\s*,\\s*(?:Brenton|KJV|LXX)(?![${L}]))?`,
+  `(?<alt>\\s*[(\\[][^()\\[\\]]*?(?:KJV|RSV|LXX|Brenton|Hebrew|MT|Masoretic|\\d\\s*Samuel|\\d\\s*Kings|Chronicles)[^()\\[\\]]*[)\\]])?` +
+  `(?<tr>\\s*,\\s*(?:Brenton\\s+LXX|Brenton|RSV|KJV|LXX)(?![${L}]))?`,
   "gu");
 
 function verseList(v, v2, more) {
@@ -340,7 +341,7 @@ export function speakable(text, pron = shared.pron) {
   t = t.replace(/[✠✥❧☙⁂]/g, " ");
   t = expandScriptureRefs(t);
   t = stripPageNumbers(t);
-  t = t.replace(/\[(\p{Ll}[^\[\]]*)\]/gu, "$1"); // KJV italics brackets
+  t = t.replace(/\[(\p{Ll}[^\[\]]*)\]/gu, "$1"); // translators' italics brackets
   t = t.replace(/\bH\.\s?H\.(?=\s)/g, "His Holiness");
   t = t.replace(/(^|[^\p{L}])Sts\.?(?=\s+\p{Lu})/gu, "$1Saints");
   t = t.replace(/(^|[^\p{L}])St\.?(?=\s+\p{Lu})/gu, "$1Saint");
@@ -504,7 +505,7 @@ export function attribution(saying, content = shared.content) {
 // --------------------------------------------------------------------------
 // Meditation markers: [[s1]] (Scripture) and [[f1]] (another Father).
 
-const TR_LABEL = { brenton: "Brenton", kjv: "KJV", lxx: "LXX" };
+const TR_LABEL = { brenton: "Brenton LXX", rsv: "RSV", kjv: "KJV", lxx: "LXX" };
 
 function markerText(key, day, content) {
   const med = day.meditation || {};

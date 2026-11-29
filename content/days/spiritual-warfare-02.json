@@ -40,8 +40,8 @@
       {
         "id": "s1",
         "ref": "Phil 3:13",
-        "tr": "kjv",
-        "quote": "this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before",
+        "tr": "rsv",
+        "quote": "one thing I do, forgetting what lies behind and straining forward to what lies ahead",
         "allusion_keywords": null
       },
       {
@@ -102,7 +102,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one fix in our words. Theodore (Conf. 6.14), Neilos (habit as second nature; 'prolonged effort' and Lot's wife on the same page) and Isaiah Disc. 16 verified. Fixed: P2 said Theodore 'draws his image from the Apostle Paul'; the rowing image is Theodore's own, he begins his answer from Phil 3:13. Now reads 'begins his answer from the words of the Apostle Paul'. Phil 3:13 and Prov 24:16 LXX verified.",
+      "notes": "Accepted with one fix in our words. Theodore (Conf. 6.14), Neilos (habit as second nature; 'prolonged effort' and Lot's wife on the same page) and Isaiah Disc. 16 verified. Fixed: P2 said Theodore 'draws his image from the Apostle Paul'; the rowing image is Theodore's own, he begins his answer from Phil 3:13. Now reads 'begins his answer from the words of the Apostle Paul'. Phil 3:13 and Prov 24:16 LXX verified. fix round 1 re-check (2026-11-28): Phil 3:13 RSV checked; 'forgetting of what lies behind' adjusted to match. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

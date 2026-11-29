@@ -39,8 +39,8 @@
       {
         "id": "s1",
         "ref": "2 Cor 10:5",
-        "tr": "kjv",
-        "quote": "Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ",
+        "tr": "rsv",
+        "quote": "We destroy arguments and every proud obstacle to the knowledge of God, and take every thought captive to obey Christ",
         "allusion_keywords": null
       },
       {
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Moses (Conf. 1.17), Mark (On Baptism, where Mark himself cites 2 Cor 10:5 just before the saying) and Theophan Letter 57 (guilt grows with delay, same page) verified. 2 Cor 10:5 and Prov 4:23 LXX verified.",
+      "notes": "Accepted. Moses (Conf. 1.17), Mark (On Baptism, where Mark himself cites 2 Cor 10:5 just before the saying) and Theophan Letter 57 (guilt grows with delay, same page) verified. 2 Cor 10:5 and Prov 4:23 LXX verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

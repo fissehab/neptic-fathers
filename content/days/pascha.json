@@ -32,15 +32,15 @@
       "ward-benjamin-004": "As he was dying, Abba Benjamin left his disciples a way of salvation: to rejoice always, pray without ceasing and give thanks for all things."
     },
     "paragraphs": [
-      "Asked how we shall rise at the resurrection of the dead, Amma Theodora does not speculate. She points to a Person: we have as pledge, example and prototype Him who died for us and is risen, Christ our God. What happened to His body is the promise and the pattern of what will happen to ours. St Theognostos shows that this future already touches the present. When the heart is untroubled by passion, yearns more and more for God, and no longer fears death but regards it as a dream, even longing for release, it has received the pledge of salvation and carries the kingdom of heaven within, rejoicing with inexpressible joy. Abba Benjamin, on his deathbed, gives the rule of life that flows from this joy. His last counsel to his sons is drawn from the Apostle [[s3]]: to be joyful at all times, to pray without ceasing and to give thanks for all things. On the threshold of death, he speaks of joy.",
-      "St Paul proclaims the mystery that stands behind Amma Theodora's answer: [[s1]]. The firstfruits are the first sheaf of a harvest still to come, and in the risen Christ the rising of all who have fallen asleep has already begun. For this reason the Church, keeping Pascha as the feast of feasts, sings with the psalmist: [[s2]]. This joy is not a passing feeling but the joy St Theognostos describes, born of a heart freed from the fear of death. Christ is risen, and death has lost its terror. So the day invites us to do as Abba Benjamin taught: to rejoice, to pray and to give thanks, carrying the light of the Resurrection into every hour."
+      "Asked how we shall rise at the resurrection of the dead, Amma Theodora does not speculate. She points to a Person: we have as pledge, example and prototype Him who died for us and is risen, Christ our God. What happened to His body is the promise and the pattern of what will happen to ours. St Theognostos shows that this future already touches the present. When the heart is untroubled by passion, yearns more and more for God, and no longer fears death but regards it as a dream, even longing for release, it has received the pledge of salvation and carries the kingdom of heaven within, rejoicing with inexpressible joy. Abba Benjamin, on his deathbed, gives the rule of life that flows from this joy. His last counsel to his sons is drawn from the Apostle [[s3]]: to be joyful at all times, to pray constantly and to give thanks for all things. On the threshold of death, he speaks of joy.",
+      "St Paul proclaims the mystery that stands behind Amma Theodora's answer: [[s1]]. The first fruits are the first sheaf of a harvest still to come, and in the risen Christ the rising of all who have fallen asleep has already begun. For this reason the Church, keeping Pascha as the feast of feasts, sings with the psalmist: [[s2]]. This joy is not a passing feeling but the joy St Theognostos describes, born of a heart freed from the fear of death. Christ is risen, and death has lost its terror. So the day invites us to do as Abba Benjamin taught: to rejoice, to pray and to give thanks, carrying the light of the Resurrection into every hour."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "1 Cor 15:20",
-        "tr": "kjv",
-        "quote": "But now is Christ risen from the dead, and become the firstfruits of them that slept",
+        "tr": "rsv",
+        "quote": "But in fact Christ has been raised from the dead, the first fruits of those who have fallen asleep",
         "allusion_keywords": null
       },
       {
@@ -53,11 +53,11 @@
       {
         "id": "s3",
         "ref": "1 Thess 5:16-18",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": null,
         "allusion_keywords": [
-          "Rejoice evermore",
-          "Pray without ceasing",
+          "Rejoice always",
+          "pray constantly",
           "give thanks"
         ]
       }
@@ -112,7 +112,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with two fixes in our words; reviewed with particular care for the feast. Theodora 10 (Christ who died and is risen is pledge, example and prototype of our resurrection), Theognostos 12 (freedom from fear of death, the pledge of salvation, the kingdom within) and Benjamin 4 (rejoice always, pray, give thanks) build from the Resurrection to its joy to its daily practice. 1 Cor 15:20 (firstfruits; the general resurrection, no universalist claim about salvation), Ps 117:24 (118:24 KJV), sung at Pascha in the Church, and 1 Thess 5:16-18 (the Apostle behind Benjamin's words) checked. Fixed in place: (1) the context note dated Theognostos 'perhaps of the thirteenth century'; the Philokalia note gives '? 14th century' (not before the late 8th, perhaps the 14th), so it now reads 'a Byzantine priest and monk whose date is uncertain, perhaps of the thirteenth or fourteenth century'; (2) 'A dying man speaks of joy, because death no longer has the last word' attributed a motive Benjamin does not state, and the idiom is modern; it now reads 'On the threshold of death, he speaks of joy.' The Paschal proclamation (Christ is risen, death has lost its terror) is sound.",
+      "notes": "Accepted with two fixes in our words; reviewed with particular care for the feast. Theodora 10 (Christ who died and is risen is pledge, example and prototype of our resurrection), Theognostos 12 (freedom from fear of death, the pledge of salvation, the kingdom within) and Benjamin 4 (rejoice always, pray, give thanks) build from the Resurrection to its joy to its daily practice. 1 Cor 15:20 (firstfruits; the general resurrection, no universalist claim about salvation), Ps 117:24 (118:24 KJV), sung at Pascha in the Church, and 1 Thess 5:16-18 (the Apostle behind Benjamin's words) checked. Fixed in place: (1) the context note dated Theognostos 'perhaps of the thirteenth century'; the Philokalia note gives '? 14th century' (not before the late 8th, perhaps the 14th), so it now reads 'a Byzantine priest and monk whose date is uncertain, perhaps of the thirteenth or fourteenth century'; (2) 'A dying man speaks of joy, because death no longer has the last word' attributed a motive Benjamin does not state, and the idiom is modern; it now reads 'On the threshold of death, he speaks of joy.' The Paschal proclamation (Christ is risen, death has lost its terror) is sound. fix round 1 re-check (2026-11-28, theological-reviewer-A): 1 Cor 15:20 RSV (has been raised; first fruits; fallen asleep) and the 1 Thess 5:16-18 allusion (Rejoice always, pray constantly); our sentences adjusted (first fruits, pray constantly) and fit Abba Benjamin's counsel. Pascha-only wording is safe. Minor: the title still reads Firstfruits (one word), a common spelling, left as is. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -134,6 +134,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

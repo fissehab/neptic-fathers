@@ -112,6 +112,29 @@ def correction_problems(text: str, corrections: list[dict]) -> list[str]:
     return out
 
 
+def _letters(tok: str) -> str:
+    return "".join(ch for ch in tok if ch.isalnum()).lower()
+
+
+def layer_correction_problems(corrections: list[dict], pages: tuple) -> list[str]:
+    """`layer_corrections`: a text-layer token that differs from the printed page only in punctuation or
+    letter case (a lost full stop, a stray quote mark, capitals for small capitals), on a page that is not
+    OCR. Unlike an OCR correction it may never change, add or drop a letter or digit, and it must say in
+    `checked` that it was compared with the page image."""
+    out = []
+    for c in corrections or []:
+        src, exc = c.get("source", ""), c.get("excerpt", "")
+        if _letters(src) != _letters(exc):
+            out.append(f"layer correction {src!r} -> {exc!r} changes letters: only punctuation and case may differ")
+        elif src == exc:
+            out.append(f"layer correction {exc!r} changes nothing")
+        if c.get("pdf_page") not in pages:
+            out.append(f"layer correction {exc!r} names pdf {c.get('pdf_page')}, not the excerpt's page")
+        if not re.search(r"page[ _-]?image", str(c.get("checked") or ""), re.I):
+            out.append(f"layer correction {exc!r}: 'checked' must name the page image it was compared with")
+    return out
+
+
 def token_re(tok: str) -> re.Pattern:
     return re.compile(r"(?<![^\W_])" + re.escape(tok) + r"(?![^\W_])")
 
@@ -208,11 +231,17 @@ def match_excerpt(book_key: str, text: str, *, corrections=None, want_pdf: int |
     key = "".join(parts)
     spans = c.find_parts(parts)
     if not spans and cfg.get("caps_first_word"):
-        # a chapter's first word printed in capitals ("FOR these ...", CCEL Cassian)
-        m = re.match(r"([\"'(]*)([A-Za-z]+)", parts[0])
-        if m and not m.group(2).isupper():
-            alt = [parts[0][:m.start(2)] + m.group(2).upper() + parts[0][m.end(2):]] + parts[1:]
-            spans = c.find_parts(alt)
+        # a chapter's opening printed in capitals: one word ("FOR these ...", CCEL Cassian) or a short
+        # leading run ("I SHOULD say ...", where the first word is already a capital)
+        words = list(re.finditer(r"[A-Za-z]+", parts[0]))
+        for k in (1, 2, 3):
+            head = parts[0]
+            for m in reversed(words[:k]):
+                head = head[:m.start()] + m.group().upper() + head[m.end():]
+            if head != parts[0]:
+                spans = c.find_parts([head] + parts[1:])
+                if spans:
+                    break
     clean = []
     midword = []
     for h, e in spans:
@@ -325,7 +354,14 @@ def verify_saying(rec: dict, works: dict, books: dict) -> Result:
         r.fail(f"work '{work}' is not in works.json")
         return r
     page = ex.get("page") or {}
-    res = match_excerpt(book, ex.get("text", ""), corrections=ex.get("ocr_corrections"),
+    layer = ex.get("layer_corrections") or []
+    early = [p for p in layer_correction_problems(layer, (None,)) if "not the excerpt's page" not in p]
+    if early:
+        r = Result()
+        for p in early:
+            r.fail(p)
+        return r
+    res = match_excerpt(book, ex.get("text", ""), corrections=(ex.get("ocr_corrections") or []) + layer,
                         want_pdf=page.get("pdf"), books=books)
     if not res.entry:
         return res
@@ -345,7 +381,11 @@ def verify_saying(rec: dict, works: dict, books: dict) -> Result:
         if c.get("pdf_page") not in (e["pdf_page"], e["pdf_page_end"]):
             res.fail(f"OCR correction {c.get('excerpt')!r} names pdf {c.get('pdf_page')}, not the excerpt's page")
         if not ocr_expected(book, e["pdf_page"], books):
-            res.fail("OCR corrections are allowed only on OCR pages")
+            res.fail("OCR corrections are allowed only on OCR pages (a punctuation or case slip in a text "
+                     "layer is a layer_correction)")
+    for p in layer_correction_problems(layer, (e["pdf_page"], e["pdf_page_end"])):
+        if "not the excerpt's page" in p:
+            res.fail(p)
     if book == "chryssavgis" and rec.get("use", "main") == "main":
         for b, s in shingle_hits(normalize(ex.get("text", "")), "chryssavgis"):
             res.fail(f"Chryssavgis translation: an 8-word run is also in '{b}' (use the primary book)")

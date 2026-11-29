@@ -39,15 +39,15 @@
       {
         "id": "s1",
         "ref": "Phil 2:8",
-        "tr": "kjv",
-        "quote": "he humbled himself, and became obedient unto death, even the death of the cross",
+        "tr": "rsv",
+        "quote": "he humbled himself and became obedient unto death, even death on a cross",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Luke 9:23",
-        "tr": "kjv",
-        "quote": "If any man will come after me, let him deny himself, and take up his cross daily, and follow me",
+        "tr": "rsv",
+        "quote": "If any man would come after me, let him deny himself and take up his cross daily and follow me",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Macarius Hom. 15.44 (Mason), Mark, Letter to Nicholas 3.4 and Unseen Warfare 1.40 read in context. Great Friday framing is correct. Phil 2:8 and Luke 9:23 verified. Fixed in place: Mason reads 'The King, the King's Son, held council with His Father'. 'The King, the King's Son' is one person, so our 'The King and the King's Son took counsel with the Father' added a third party; it now reads 'The King's Son took counsel with His Father'.",
+      "notes": "Accepted. Macarius Hom. 15.44 (Mason), Mark, Letter to Nicholas 3.4 and Unseen Warfare 1.40 read in context. Great Friday framing is correct. Phil 2:8 and Luke 9:23 verified. Fixed in place: Mason reads 'The King, the King's Son, held council with His Father'. 'The King, the King's Son' is one person, so our 'The King and the King's Son took counsel with the Father' added a third party; it now reads 'The King's Son took counsel with His Father'. fix round 1 re-check (2026-11-28): Phil 2:8 and Lk 9:23 RSV checked; fit. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

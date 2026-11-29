@@ -146,7 +146,7 @@ def lint_saying(s: dict, c: registry.Content) -> Findings:
         if n < pol.get("target_min", 40) and n:
             f.w(f"{n} words: below the {pol.get('target_min', 40)}-word target")
     from verify_quotes import correction_problems
-    for m in correction_problems(text, ex.get("ocr_corrections") or []):
+    for m in correction_problems(text, (ex.get("ocr_corrections") or []) + (ex.get("layer_corrections") or [])):
         f.e(m)
     # opening words / transitional phrases / colon
     first = re.match(r"[\s\"'“‘(]*([A-Za-z]+)", text)

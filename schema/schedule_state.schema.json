@@ -14,7 +14,7 @@
         "content_hash": {"type": "string", "minLength": 8},
         "G": {"type": "integer", "minimum": 0},
         "roster": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["day_id", "seasons", "theme"],
-          "properties": {"day_id": {"type": "string"}, "seasons": {"type": "array", "items": {"type": "string"}}, "theme": {"type": "string"}}}},
+          "properties": {"day_id": {"type": "string"}, "seasons": {"type": "array", "items": {"type": "string"}}, "theme": {"type": "string"}, "day_theme": {"type": ["string", "null"]}}}},
         "last_shown": {"type": "object", "additionalProperties": {"anyOf": [{"$ref": "_defs.schema.json#/$defs/date"}, {"type": "null"}]}},
         "withdrawn": {"type": "array", "items": {"type": "string"}}
       }}}

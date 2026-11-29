@@ -1,13 +1,14 @@
 /* The Neptic Fathers: colour, type and spacing tokens (DESIGN §2.4).
    Paper by day, true sepia for the evening and a deep warm dark (never pure
-   black). The Fathers' words sit on a bright "leaf"; "For Meditation" on a deeper tinted panel. Oxblood is the
-   one liturgical accent (the saying rule and the saint line), gilt the
-   ornament. Body text is at least 7:1, every text pair at least 4.5:1 and
+   black). The Fathers' words are set larger, in EB Garamond, on a barely
+   tinted leaf with a fine oxblood rule (gilt at night); our own words sit below, quieter, under gilt
+   hairlines. Oxblood is the one liturgical accent (the saying rule and the
+   saint line), gilt the ornament. Body text is at least 7:1, every text pair at least 4.5:1 and
    UI boundaries at least 3:1 (asserted in tests/js/tokens.test.mjs). */
 :root {
   --bg: #F8F4EC;             /* warm paper */
   --surface: #FFFDF8;        /* bars, sheets, controls */
-  --leaf: #FFFCF6;           /* the Fathers' words */
+  --leaf: #FCF8F0;           /* the subtle leaf behind the Fathers' words: 1.04 x the paper */
   --panel: #EFE6D3;          /* the tinted meditation panel */
   --ink: #2A221C;
   --ink-2: #453A31;
@@ -21,24 +22,33 @@
   --accent-fill: #8A1F2C;
   --on-fill: #FFFFFF;
   --focus: #8A1F2C;
+  --saying-rule: #8A1F2C;    /* the hairline beside the Fathers' words */
+  --theme-word: #284B80;     /* the day's theme words in the sayings: a deep liturgical blue */
+  --gilt-rule: rgba(119, 88, 15, .42);
   --leaf-edge: rgba(122, 88, 40, .14);
   --shadow: 0 1px 2px rgba(42, 34, 28, .06), 0 10px 30px rgba(42, 34, 28, .09);
   --leaf-shadow: 0 1px 0 rgba(122, 88, 40, .06), 0 6px 18px -10px rgba(122, 88, 40, .18);
 
-  --font-saying: "EB Garamond", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  --font-body: "Literata", "Iowan Old Style", Georgia, serif;
-  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --font-saying: "EB Garamond", "NF Glyphs", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-body: "Literata", "NF Glyphs", "Iowan Old Style", Georgia, serif;
+  --font-ui: "NF Glyphs", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
 
-  /* Type scale (rem, so the Text size setting scales it all). */
-  --fs-saying: 1.3125rem;    /* 21 px phone, 22 px from 480, 24 px from 720 */
-  --lh-saying: 1.6;
+  /* Type scale (rem, so the Text size setting scales it all). The Fathers'
+     words are sized in em against the body (--saying-scale), so every text
+     size moves them together with our words. EB Garamond's
+     x-height is 0.40 em and Literata's 0.507 em: at 1.5x the body, with our
+     commentary at .92 em, the sayings read about 1.3 times larger. */
   --fs-body: 1.0625rem;      /* 17 px phone, 18 px from 720 */
   --lh-body: 1.7;
-  --fs-question: 1.1875rem;
-  --fs-saint: 1.0625rem;
+  --saying-scale: 1.5;       /* 25.5 px phone, 27 px from 720 */
+  --fs-saying: calc(var(--fs-body) * var(--saying-scale));
+  --lh-saying: 1.5;
+  --our-scale: .92;          /* context, meditation, question */
+  --fs-question: 1.0625rem;
+  --fs-saint: 1.1875rem;     /* EB Garamond small caps */
   --fs-meta: .875rem;
   --fs-label: .75rem;
-  --fs-h1: 1.875rem;         /* 30 px phone, 36 px from 720 */
+  --fs-h1: clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem);
   --measure: 37rem;          /* about 60-70 characters of the sayings */
   --radius: 12px;
   --tap: 44px;
@@ -48,7 +58,7 @@
 :root[data-theme="sepia"] {
   --bg: #F2E8D2;
   --surface: #F8F0DF;
-  --leaf: #F9F2E3;
+  --leaf: #F6EDDA;           /* a touch warmer: 1.05 x */
   --panel: #E7D8B8;
   --ink: #33281B;
   --ink-2: #4A3C2B;
@@ -62,6 +72,9 @@
   --accent-fill: #7D291B;
   --on-fill: #FFFFFF;
   --focus: #7D291B;
+  --saying-rule: #7D291B;
+  --theme-word: #1E3D6B;
+  --gilt-rule: rgba(108, 79, 13, .45);
   --leaf-edge: rgba(108, 79, 13, .16);
   --leaf-shadow: 0 1px 0 rgba(108, 79, 13, .06), 0 6px 18px -10px rgba(108, 79, 13, .22);
   color-scheme: light;
@@ -69,20 +82,23 @@
 :root[data-theme="dark"] {
   --bg: #1B1714;             /* deep warm dark */
   --surface: #24201B;
-  --leaf: #26201A;
+  --leaf: #211C18;           /* very slightly lighter than the night page: 1.06 x */
   --panel: #2C2A21;
   --ink: #EAE2D4;
   --ink-2: #D1C6B4;
   --muted: #AFA391;
   --rule: #3B332B;
   --control: #857766;
-  --accent: #E5A49B;
+  --accent: #D8968A;          /* dusty rose: 7.3:1 on the page */
   --accent-soft: #3D2628;
   --gilt: #D8B565;
   --hl: #423411;
-  --accent-fill: #8E2B35;
+  --accent-fill: #7E2A33;
   --on-fill: #FFF6F2;
-  --focus: #E5A49B;
+  --focus: #D8968A;
+  --theme-word: #9FB6DC;     /* lapis at night */
+  --saying-rule: #B39654;    /* gilt at night, an icon lamp rather than a warning stripe */
+  --gilt-rule: rgba(216, 181, 101, .34);
   --leaf-edge: rgba(216, 181, 101, .10);
   --shadow: 0 1px 2px rgba(0, 0, 0, .35), 0 10px 30px rgba(0, 0, 0, .32);
   --leaf-shadow: 0 1px 0 rgba(0, 0, 0, .2);
@@ -91,20 +107,18 @@
 /* Without JavaScript (a pre-rendered share page), follow the system. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
-    --bg: #1B1714; --surface: #24201B; --leaf: #26201A; --panel: #2C2A21; --ink: #EAE2D4; --ink-2: #D1C6B4;
-    --muted: #AFA391; --rule: #3B332B; --control: #857766; --accent: #E5A49B; --accent-soft: #3D2628;
-    --gilt: #D8B565; --hl: #423411; --accent-fill: #8E2B35; --on-fill: #FFF6F2; --focus: #E5A49B;
+    --bg: #1B1714; --surface: #24201B; --leaf: #211C18; --panel: #2C2A21; --ink: #EAE2D4; --ink-2: #D1C6B4;
+    --muted: #AFA391; --rule: #3B332B; --control: #857766; --accent: #D8968A; --accent-soft: #3D2628;
+    --gilt: #D8B565; --hl: #423411; --accent-fill: #7E2A33; --on-fill: #FFF6F2; --focus: #D8968A;
+    --saying-rule: #B39654; --theme-word: #9FB6DC; --gilt-rule: rgba(216, 181, 101, .34);
     --leaf-edge: rgba(216, 181, 101, .10); --leaf-shadow: 0 1px 0 rgba(0, 0, 0, .2);
     color-scheme: dark;
   }
 }
-@media (min-width: 480px) {
-  :root { --fs-saying: 1.375rem; }
-}
 @media (min-width: 720px) {
-  :root { --fs-saying: 1.5rem; --fs-body: 1.125rem; --fs-question: 1.25rem; --fs-h1: 2.25rem; }
+  :root { --fs-body: 1.125rem; --fs-question: 1.125rem; }
 }
 :root[data-text-size="87.5"] { font-size: 87.5%; }
 :root[data-text-size="112.5"] { font-size: 112.5%; }
-:root[data-text-size="125"] { font-size: 125%; }
-:root[data-text-size="150"] { font-size: 150%; }
+:root[data-text-size="125"] { font-size: 125%; --saying-scale: 1.4; --fs-h1: clamp(1.5rem, 1.3rem + .8vw, 1.75rem); }
+:root[data-text-size="150"] { font-size: 150%; --saying-scale: 1.32; --fs-h1: 1.375rem; }

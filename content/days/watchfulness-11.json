@@ -31,7 +31,7 @@
     },
     "paragraphs": [
       "St Macarius opens the heart to us as a great house of unfathomable depth, with reception-rooms and bedchambers, doors, porches and passages. In it is the workshop of righteousness or of unrighteousness; in it are death and life. Nothing decisive happens outside it. Abba Piamun draws the consequence. Since everything is decided within, no one is more my enemy than my own heart, the member of my household closest to me. In the same chapter he recalls St Paphnutius, who stood unmoved under a false accusation because his hope was fixed within, and the envious brother who accused him, whom neither solitude nor holy company could protect. If the heart is guarded, outward enemies cannot truly harm us, and the kingdom of God is kept in peace. St Theophan turns this into counsel for one who must live among many people. Let what you see pass by your eyes and what you hear pass by your ears; behave simply and sincerely like everyone else; but guard the heart from sympathies and attractions.",
-      "The prophet Jeremiah speaks of the same depth that St Macarius describes: [[s1]]. Only God knows the heart fully, which is why it must be watched with care and offered to Him. Abba Piamun himself recalls the Lord's word about where the kingdom is found: [[s2]]. If the kingdom is within, then so is the battle, and the peace we look for in better surroundings is first sought in the guarded heart. This is the practical question of the day, wherever we find ourselves."
+      "The prophet Jeremiah speaks of the same depth that St Macarius describes: [[s1]]. Only God knows the heart fully, which is why it must be watched with care and offered to Him. Abba Piamun himself recalls the Lord's word about where the kingdom is found, and he reads it, as the Fathers commonly do, of the kingdom within us: [[s2]]. If the kingdom is within, then it is not sought in better surroundings, and the peace we look for begins here, in the guarded heart. This is the practical question of the day, wherever we find ourselves."
     ],
     "scripture": [
       {
@@ -44,8 +44,8 @@
       {
         "id": "s2",
         "ref": "Luke 17:21",
-        "tr": "kjv",
-        "quote": "behold, the kingdom of God is within you",
+        "tr": "rsv",
+        "quote": "behold, the kingdom of God is in the midst of you",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one fix in our words. Fixed: the context note said Theophan's correspondent cannot avoid 'the social life of her family'; Letter 4 speaks only of worldly social life she cannot wholly shun, so it now reads 'the social life around her'. Macarius Hom. 15.32, Piamun (Conf. 18.16, with Paphnutius from 18.15) and Theophan Letter 4 verified. Jer 17:9 LXX and Luke 17:21 verified (Piamun himself cites Luke 17:21).",
+      "notes": "Accepted with one fix in our words. Fixed: the context note said Theophan's correspondent cannot avoid 'the social life of her family'; Letter 4 speaks only of worldly social life she cannot wholly shun, so it now reads 'the social life around her'. Macarius Hom. 15.32, Piamun (Conf. 18.16, with Paphnutius from 18.15) and Theophan Letter 4 verified. Jer 17:9 LXX and Luke 17:21 verified (Piamun himself cites Luke 17:21). | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Piamun (Conf. 18.15-16) quotes Luke 17:21 as 'the kingdom of God is within you' and builds on it (strength of the inner man, not cell, desert or companions). The RSV text reads 'in the midst of you' (RSV margin: 'within you'), and the adjusted sentence ('already in our midst') had moved away from Piamun's sense. Fixed in place: the lead-in now says Piamun reads the verse, as the Fathers commonly do, of the kingdom within us, and the next sentence reads 'If the kingdom is within'. Flagged as a note in work/theology/recheck_C_returns.json in case the lead prefers a different verse. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,13 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest",
+        "fixed_in_place": true
       }
     ]
   },

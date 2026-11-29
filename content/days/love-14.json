@@ -37,15 +37,15 @@
       {
         "id": "s1",
         "ref": "John 14:21",
-        "tr": "kjv",
-        "quote": "He that hath my commandments, and keepeth them, he it is that loveth me: and he that loveth me shall be loved of my Father, and I will love him, and will manifest myself to him",
+        "tr": "rsv",
+        "quote": "He who has my commandments and keeps them, he it is who loves me; and he who loves me will be loved by my Father, and I will love him and manifest myself to him",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "John 15:13",
-        "tr": "kjv",
-        "quote": "Greater love hath no man than this, that a man lay down his life for his friends",
+        "tr": "rsv",
+        "quote": "Greater love has no man than this, that a man lay down his life for his friends",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with fixes in our words (Isaac on Gehenna). Mark Spiritual Law 191, Isaac Hom. 28 and Silouan agree on love of God shown in keeping His commandments. Isaac checked in full context (p. 141: those in Gehenna are scourged by the scourge of love; they are not deprived of the love of God; love works in two ways). Fixed in place so that Isaac speaks only in his own terms and no universalist inference can be drawn: paragraph 1 had 'how decisive our response to this love is', 'a wronged friend', 'bitter regret before the love that was refused' and 'God's love is the same; we differ in how we stand before it' (none in Isaac's saying); now it says only that the power of love works in two ways, tormenting sinners as one friend suffers from another and becoming joy to those who observed its duties, that this torment of Gehenna is bitter regret, and that love inebriates the sons of Heaven. The Isaac meaning and coherence.no_distortion (which said 'not a separate wrath') were reworded to the same effect. Day now 500 words (lint passes); leak guard clean. John 14:21 and John 15:13 (Last Supper discourse) checked.",
+      "notes": "Accepted with fixes in our words (Isaac on Gehenna). Mark Spiritual Law 191, Isaac Hom. 28 and Silouan agree on love of God shown in keeping His commandments. Isaac checked in full context (p. 141: those in Gehenna are scourged by the scourge of love; they are not deprived of the love of God; love works in two ways). Fixed in place so that Isaac speaks only in his own terms and no universalist inference can be drawn: paragraph 1 had 'how decisive our response to this love is', 'a wronged friend', 'bitter regret before the love that was refused' and 'God's love is the same; we differ in how we stand before it' (none in Isaac's saying); now it says only that the power of love works in two ways, tormenting sinners as one friend suffers from another and becoming joy to those who observed its duties, that this torment of Gehenna is bitter regret, and that love inebriates the sons of Heaven. The Isaac meaning and coherence.no_distortion (which said 'not a separate wrath') were reworded to the same effect. Day now 500 words (lint passes); leak guard clean. John 14:21 and John 15:13 (Last Supper discourse) checked. fix round 1 re-check (2026-11-28): Jn 14:21 and Jn 15:13 RSV checked; fit. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -120,6 +120,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

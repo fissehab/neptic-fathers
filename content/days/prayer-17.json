@@ -33,20 +33,20 @@
     },
     "paragraphs": [
       "Ilias the Presbyter uses the image of iron in a forge. When the soul pays no attention to outward things and is gathered in prayer, a flame surrounds it as fire surrounds iron, and makes it wholly incandescent. The soul remains what it is, yet it can no longer be touched, as red-hot iron cannot be held in the hand. St Macarius explains where this fire comes from. If a man loves God, God mingles His own love with him; whatever part of yourself you offer to Him, He mingles a like part of His own with your soul, so that your love and your prayer become pure. The fire is not something we produce; it is God's answer to what we give. St Theophan, writing to someone whose prayer had cooled, shows how to keep offering. First zeal belongs to what is done for the first time. So go to prayer as if you have never yet prayed properly and only now want to begin, and you will always pray with first zeal.",
-      "St Peter writes that we are called to become [[s1]]. Ilias' iron, which stays iron while it glows, pictures that union: grace transfigures the soul without destroying what it is. The Lord's warning to the church at Ephesus shows the danger Theophan addresses: [[s2]]. First love is not recovered by feeling but by beginning again."
+      "St Peter writes that we are called to become [[s1]]. Ilias' iron, which stays iron while it glows, pictures that union: grace transfigures the soul without destroying what it is. The Lord's warning to the church at Ephesus shows the danger Theophan addresses: [[s2]]. The love we had at first is recovered not by feeling but by beginning again."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "2 Pet 1:4",
-        "tr": "kjv",
+        "tr": "rsv",
         "quote": "partakers of the divine nature"
       },
       {
         "id": "s2",
         "ref": "Rev 2:4",
-        "tr": "kjv",
-        "quote": "I have somewhat against thee, because thou hast left thy first love"
+        "tr": "rsv",
+        "quote": "I have this against you, that you have abandoned the love you had at first"
       }
     ],
     "fathers": []
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Ilias 105 (iron in fire; the soul remains the same), Macarius Hom. 15.22 and Theophan Letter 71 (context: prayer neglected after quick help, to be acquired again from the beginning and asked of the Lord) agree. Iron-in-fire as union without destruction of nature, with 2 Pet 1:4, is the Orthodox reading; Rev 2:4 checked. Ilias late 11th-early 12th c. per Philokalia.",
+      "notes": "Accepted. Ilias 105 (iron in fire; the soul remains the same), Macarius Hom. 15.22 and Theophan Letter 71 (context: prayer neglected after quick help, to be acquired again from the beginning and asked of the Lord) agree. Iron-in-fire as union without destruction of nature, with 2 Pet 1:4, is the Orthodox reading; Rev 2:4 checked. Ilias late 11th-early 12th c. per Philokalia. fix round 1 re-check (2026-11-28, theological-reviewer-A): 2 Pet 1:4 and Rev 2:4 RSV (the love you had at first); our closing sentence adjusted to match and true to Rev 2:5. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -1,0 +1,8 @@
+{
+ "$comment": "Recorded voice only (Kokoro af_heart, tools/gen_audio.py). Each key is a term of content/pronunciations.json (or a plain word); its value replaces that entry's 'spoken' respelling in the text given to Kokoro. The device voice and the displayed text are unchanged. Each value was checked by tools/verify_audio.py's pronunciation audit: Kokoro's phonemizer reads 'Sy-ny' and 'Ta-ben-ee-see' partly as letter names (S, N, Y; N, E, C).",
+ "overrides": {
+  "Sinai": "Sigh-nye",
+  "Sinaite": "Sigh-nye-ite",
+  "Tabennisi": "Tah-ben-nee-see"
+ }
+}

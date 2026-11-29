@@ -2,8 +2,11 @@
 <!--
   The app icon (DESIGN §2.4): the oil-lamp flame over an open book, on oxblood.
   Rendered by the build with Playwright into the PNG icons:
-    icon.html?size=192            any-purpose icons (192, 512) and apple-touch-icon (180)
+    icon.html?size=192            any-purpose icons (192, 512): rounded oxblood tile on transparency
+    icon.html?size=180            apple-touch-icon: full bleed (no corners; iOS applies its own mask)
+    icon.html?size=512&square=1   full-bleed square at any size
     icon.html?size=512&maskable=1 maskable icon: the art sits inside the 80% safe zone
+  Below 64 px the soft glow is left out: it muddies the flame at small sizes.
   The page sizes itself to the requested square; screenshot the #icon element.
 -->
 <html lang="en">
@@ -30,7 +33,7 @@
   </defs>
   <rect id="bg" width="512" height="512" rx="112" fill="#7A1F2B"/>
   <g id="art">
-    <circle cx="256" cy="176" r="150" fill="url(#glow)"/>
+    <circle id="glow-disc" cx="256" cy="176" r="150" fill="url(#glow)"/>
     <!-- flame -->
     <path d="M256 62c42 52 66 92 66 128a66 66 0 0 1-132 0c0-36 24-76 66-128Z" fill="url(#flame)"/>
     <path d="M256 140c17 23 26 40 26 56a26 26 0 0 1-52 0c0-16 9-33 26-56Z" fill="#FFF8E6"/>
@@ -54,7 +57,10 @@
       document.getElementById("bg").setAttribute("rx", "0");
       document.getElementById("art").setAttribute("transform", "translate(51.2 51.2) scale(0.8)");
     }
-    if (q.get("square") === "1") document.getElementById("bg").setAttribute("rx", "0");
+    // The apple-touch-icon (180) is always full bleed: iOS masks it, and baked
+    // corners would leave pale slivers at the edge.
+    if (q.get("square") === "1" || size === 180) document.getElementById("bg").setAttribute("rx", "0");
+    if (size < 64) document.getElementById("glow-disc").remove();
   })();
 </script>
 </body>

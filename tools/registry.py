@@ -119,5 +119,11 @@ def meditation_words(day: dict) -> int:
     return sum(text_words(p) for p in (day.get("meditation") or {}).get("paragraphs", []))
 
 
+def rsv_quote_words(day: dict) -> int:
+    """Words of the meditation's RSV (copyrighted) Scripture quotations."""
+    return sum(text_words(sc.get("quote")) for sc in (day.get("meditation") or {}).get("scripture") or []
+               if sc.get("tr") == "rsv")
+
+
 def own_words(day: dict) -> int:
     return text_words(day.get("context_note")) + meditation_words(day) + text_words(day.get("question"))

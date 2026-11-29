@@ -33,7 +33,7 @@
     },
     "paragraphs": [
       "St Theophan explains a restlessness everyone knows. The spirit comes from God and seeks God; it wants to taste Him, and only when it abides in living communion with Him does it rest. Until then, however many comforts a person has, he has very little. St Macarius deepens this by showing that the longing runs both ways. God governs all creation, yet He did not set His throne in sun or stars; He was well pleased to rest in man alone. And the prudent soul, after going the round of all created things, found rest nowhere but in the Lord. This is the kinship of God and man. St Silouan draws out a plain test from it. If we are distressed over anything, he says, we have not yet fully given ourselves to the will of God, though we may think we have. Rest in God is not a feeling to be manufactured but the fruit of surrender.",
-      "The Psalmist asks himself the question St Silouan asks us: [[s1]]. Peace comes where the soul is subjected to God, for salvation is from Him and not from what we hold. Christ Himself promises this rest to all who come to Him and take up His yoke: [[s2]]. The rest He gives is found in His meekness and lowliness, not in the absence of trouble. When distress rises today, it can become a quiet signal to return, to hand the matter over to God, and to seek in Him what no created thing can give."
+      "The Psalmist asks himself the question St Silouan asks us: [[s1]]. Peace comes where the soul is subjected to God, for salvation is from Him and not from what we hold. Christ Himself promises this rest to all who come to Him and take up His yoke: [[s2]]. The rest He gives is found in His gentleness and lowliness, not in the absence of trouble. When distress rises today, it can become a quiet signal to return, to hand the matter over to God, and to seek in Him what no created thing can give."
     ],
     "scripture": [
       {
@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "Matt 11:29",
-        "tr": "kjv",
-        "quote": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls",
+        "tr": "rsv",
+        "quote": "Take my yoke upon you, and learn from me; for I am gentle and lowly in heart, and you will find rest for your souls",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theophan Letter 9 (longing for God), Macarius Hom. 45.5 (God rests in man alone) and Silouan on the will of God verified. Ps 61:1 LXX and Matt 11:29 verified.",
+      "notes": "Accepted. Theophan Letter 9 (longing for God), Macarius Hom. 45.5 (God rests in man alone) and Silouan on the will of God verified. Ps 61:1 LXX and Matt 11:29 verified. fix round 1 re-check (2026-11-28): Mt 11:29 RSV checked; 'gentleness' adjusted to match. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

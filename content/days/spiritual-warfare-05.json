@@ -33,21 +33,21 @@
     },
     "paragraphs": [
       "St Isaac calls the cross a door. Through it the intellect enters into the knowledge of heavenly mysteries, and that knowledge is hidden within the sufferings of the cross, not beside them. In the lines that follow he adds that the more we share in those sufferings, the more we perceive through them. St Macarius deepens this by turning to Christ Himself. Since the Lord accepted the crown of thorns and the cross, we are to be crucified with the Crucified and to suffer with Him who suffered, so that we may be glorified with Him who is glorified. The bride shares the Bridegroom's way, and there is no other road into the city of the saints than the rough and narrow one. Abba Philimon then brings the cross into the ordinary day. Asked how to gain a pure intellect, he answered that one must struggle, that the heart must strive and suffer, for what is worth having does not come to the one who sleeps; even the harvest of the earth needs labour. The suffering these Fathers mean is the bearing of the cross in ascetic struggle, never harm sought for its own sake.",
-      "St Isaac himself goes on to quote the Apostle: [[s1]]. Suffering and consolation grow together, because both are found in Christ. The Apostle says the same in his letter to the Romans, in words very close to St Macarius: [[s2]]. In Great Lent the Church walks toward the Cross with Christ in order to come to His Resurrection, and each small effort of the heart belongs to that journey. So we may ask where today's door of the cross stands."
+      "St Isaac himself goes on to quote the Apostle: [[s1]]. Suffering and comfort grow together, because both are found in Christ. The Apostle says the same in his letter to the Romans, in words very close to St Macarius: [[s2]]. Each Great Lent the Church walks toward the Cross with Christ in order to come to His Resurrection, and in every season each small effort of the heart belongs to that same journey. So we may ask where today's door of the cross stands."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "2 Cor 1:5",
-        "tr": "kjv",
-        "quote": "For as the sufferings of Christ abound in us, so our consolation also aboundeth by Christ",
+        "tr": "rsv",
+        "quote": "For as we share abundantly in Christ’s sufferings, so through Christ we share abundantly in comfort too",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Rom 8:17",
-        "tr": "kjv",
-        "quote": "joint-heirs with Christ; if so be that we suffer with him, that we may be also glorified together",
+        "tr": "rsv",
+        "quote": "fellow heirs with Christ, provided we suffer with him in order that we may also be glorified with him",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Isaac Hom. 74 (the cross the door to mysteries; Isaac himself quotes 2 Cor 1:5 next), Macarius Hom. 12.5 and the Discourse on Philimon verified. 'Suffering' is ascetic struggle, stated explicitly. 2 Cor 1:5 and Rom 8:17 verified.",
+      "notes": "Accepted. Isaac Hom. 74 (the cross the door to mysteries; Isaac himself quotes 2 Cor 1:5 next), Macarius Hom. 12.5 and the Discourse on Philimon verified. 'Suffering' is ascetic struggle, stated explicitly. 2 Cor 1:5 and Rom 8:17 verified. fix round 1 re-check (2026-11-28): 2 Cor 1:5 and Rom 8:17 RSV checked; 'comfort' adjusted to match. Seasonal sentence ('Each Great Lent... and in every season each small effort... belongs to that same journey') is true on any date. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

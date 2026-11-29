@@ -156,7 +156,8 @@ def main():
         "glossary": {"terms": [{"id": "nepsis", "term": "nepsis", "definition": "Fixture definition.", "pronunciation": "NEP-sis"}]},
         "seasons": {"seasons": [{"id": "great-lent", "label": "Great Lent", "themes": ["watchfulness"]}]},
         "schedule_state": {"snapshots": [{"effective_date": "2026-01-01", "content_hash": "fixture-0000", "G": 0,
-                                          "roster": [{"day_id": d["id"], "seasons": d["seasons"], "theme": d["theme"]} for d in days],
+                                          "roster": [{"day_id": d["id"], "seasons": d["seasons"], "theme": d["theme"],
+                                                      "day_theme": d["day_theme"]} for d in days],
                                           "last_shown": {d["id"]: None for d in days}}]},
         "site_text": {"about": "Fixture about text."},
     }

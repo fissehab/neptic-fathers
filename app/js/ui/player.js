@@ -108,17 +108,27 @@ export function createListenUI({ player, doc = globalThis.document, win = global
     const next = el("button", { type: "button", class: "player-next", "data-action": "next", "aria-label": "Next section" }, "⏭");
     const stop = el("button", { type: "button", class: "player-stop", "data-action": "stop", "aria-label": "Stop" }, "■");
     const label = el("span", { class: "player-label", "data-role": "label" }, "");
-    const rate = el("button", { type: "button", class: "player-rate", "data-action": "rate", "aria-label": "Speed" }, fmtRate(player.getRate()));
+    const rate = el("button", { type: "button", class: "player-rate", "data-action": "rate", "aria-label": `Speed, ${fmtRate(player.getRate())}` }, fmtRate(player.getRate()));
     prev.addEventListener("click", () => player.prev());
     next.addEventListener("click", () => player.next());
     toggle.addEventListener("click", () => player.toggle());
-    stop.addEventListener("click", () => player.stop());
+    stop.addEventListener("click", () => {
+      // The dock hides on Stop: hand focus back to the Listen button that
+      // started playback, so keyboard users keep their place (ux H4).
+      const back = [...controls].find((c) => isCurrent(c.target) && c.play.isConnected && !c.play.hidden);
+      player.stop();
+      const target = back ? back.play : doc.querySelector("main h1");
+      if (target && typeof target.focus === "function") {
+        if (!back && !target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+        target.focus();
+      }
+    });
     rate.addEventListener("click", () => {
       const cur = player.getRate();
       const i = RATES.findIndex((r) => Math.abs(r - cur) < 0.001);
       const v = player.setRate(RATES[(i + 1) % RATES.length]);
       rate.textContent = fmtRate(v);
-      rate.setAttribute("aria-label", `Speed ${fmtRate(v)}`);
+      rate.setAttribute("aria-label", `Speed, ${fmtRate(v)}`);
     });
     dock.append(prev, toggle, next, stop, label, rate);
     if (container) container.append(dock);
@@ -139,6 +149,7 @@ export function createListenUI({ player, doc = globalThis.document, win = global
     dock.querySelector('[data-action="next"]').hidden = single;
     dock.querySelector('[data-role="label"]').textContent = player.label();
     dock.querySelector('[data-action="rate"]').textContent = fmtRate(player.getRate());
+    dock.querySelector('[data-action="rate"]').setAttribute("aria-label", `Speed, ${fmtRate(player.getRate())}`);
   }
 
   // ---- Listen controls ----------------------------------------------------
@@ -146,7 +157,8 @@ export function createListenUI({ player, doc = globalThis.document, win = global
   /** [Listen ▾ Sayings only / Full lesson] for a day; [Listen] for a saying. */
   function buildListenControl(target) {
     const wrap = el("div", { class: "listen", role: "group", "aria-label": "Listen", "data-listen-control": target.kind });
-    const play = el("button", { type: "button", class: "listen-play", "data-listen-play": true }, "Listen");
+    const play = el("button", { type: "button", class: "listen-play", "data-listen-play": true, "data-glyph": true });
+    play.append(el("span", { class: "listen-glyph", "aria-hidden": "true" }, "▷"), el("span", { class: "listen-label" }, "Listen"));
     wrap.append(play);
     const note = el("p", { class: "listen-note", "data-listen-note": true, hidden: true });
     let menu = null;
@@ -155,30 +167,53 @@ export function createListenUI({ player, doc = globalThis.document, win = global
       more = el("button", { type: "button", class: "listen-more", "aria-haspopup": "menu", "aria-expanded": "false",
         "aria-label": "Listen options" }, "▾");
       menu = el("div", { class: "listen-menu", role: "menu", hidden: true });
-      const items = [["sayings", "Sayings only"], ["full", "Full lesson"]].map(([mode, text]) => {
+      // The mode last chosen from a day view comes first (Addendum F).
+      const order = player.getMode("day") === "full" ? [["full", "Full lesson"], ["sayings", "Sayings only"]] : [["sayings", "Sayings only"], ["full", "Full lesson"]];
+      const items = order.map(([mode, text]) => {
         const b = el("button", { type: "button", role: "menuitemradio", "data-listen-mode": mode,
-          "aria-checked": String(player.getMode() === mode) }, text);
+          "aria-checked": String(player.getMode("day") === mode) }, text);
         b.addEventListener("click", () => {
-          player.setMode(mode);
+          player.setMode(mode, "day");
           for (const x of items) x.setAttribute("aria-checked", String(x === b));
-          menu.hidden = true;
-          more.setAttribute("aria-expanded", "false");
+          setOpen(false);
           player.play(target, mode);
         });
         return b;
       });
       menu.append(...items);
-      more.addEventListener("click", () => {
-        const open = menu.hidden;
+      // The menu pattern (ux M4): opens on the checked item, arrows move,
+      // Escape or a click outside closes it and returns focus to ▾.
+      const setOpen = (open, focusMore = false) => {
         menu.hidden = !open;
         more.setAttribute("aria-expanded", String(open));
+        const focus = (n) => { if (n && typeof n.focus === "function") n.focus(); };
+        if (open) {
+          focus(items.find((x) => x.getAttribute("aria-checked") === "true") || items[0]);
+          if (typeof doc.addEventListener === "function") doc.addEventListener("pointerdown", outside, true);
+        } else {
+          if (typeof doc.removeEventListener === "function") doc.removeEventListener("pointerdown", outside, true);
+          if (focusMore) focus(more);
+        }
+      };
+      const outside = (e) => { if (typeof wrap.contains === "function" && !wrap.contains(e.target)) setOpen(false); };
+      more.addEventListener("click", () => setOpen(menu.hidden));
+      menu.addEventListener("keydown", (e) => {
+        const i = items.indexOf(doc.activeElement);
+        if (e.key === "Escape") { e.preventDefault(); setOpen(false, true); }
+        else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          e.preventDefault();
+          items[(i + (e.key === "ArrowDown" ? 1 : items.length - 1)) % items.length].focus();
+        } else if (e.key === "Home") { e.preventDefault(); items[0].focus(); }
+        else if (e.key === "End") { e.preventDefault(); items[items.length - 1].focus(); }
+        else if (e.key === "Tab") setOpen(false);
       });
+      for (const x of items) x.setAttribute("tabindex", "-1");
       wrap.append(more, menu);
     }
     play.addEventListener("click", () => {
       if (isCurrent(target) && player.state === "playing") { player.pause(); return; }
       if (isCurrent(target) && player.state === "paused") { player.resume(); return; }
-      player.play(target, target.kind === "day" ? player.getMode() : undefined);
+      player.play(target, target.kind === "day" ? player.getMode("day") : undefined);
     });
     wrap.append(note);
     const c = { wrap, play, more, menu, note, target, born: attachGen };
@@ -189,16 +224,18 @@ export function createListenUI({ player, doc = globalThis.document, win = global
   }
 
   /** The per-saying ▷ button. */
-  function buildSayingButton(id) {
+  function buildSayingButton(id, { label = false } = {}) {
     const target = { kind: "saying", id };
     const b = el("button", { type: "button", class: "listen-saying", "data-listen-saying": id,
-      "aria-label": "Listen to this saying" }, "▷");
+      "aria-label": "Listen to this saying", "data-glyph": true });
+    b.append(el("span", { class: "listen-glyph", "aria-hidden": "true" }, "▷"));
+    if (label) b.append(el("span", { class: "listen-label", "aria-hidden": "true" }, "Listen"));
     b.addEventListener("click", () => {
       if (isCurrent(target) && player.state === "playing") { player.pause(); return; }
       if (isCurrent(target) && player.state === "paused") { player.resume(); return; }
       player.play(target);
     });
-    const c = { wrap: b, play: b, target, note: null, born: attachGen };
+    const c = { wrap: b, play: b, target, note: null, born: attachGen, withLabel: label };
     controls.add(c);
     syncControl(c);
     applyAvailability();
@@ -212,10 +249,21 @@ export function createListenUI({ player, doc = globalThis.document, win = global
 
   function syncControl(c) {
     const current = isCurrent(c.target);
-    const label = current && player.state === "playing" ? "Pause" : current && player.state === "paused" ? "Resume" : null;
-    if (c.target.kind === "day") c.play.textContent = label || "Listen";
-    else c.play.setAttribute("aria-label", label ? `${label} this saying` : "Listen to this saying");
-    c.play.setAttribute("aria-pressed", String(current && player.state === "playing"));
+    const playing = current && player.state === "playing";
+    const label = playing ? "Pause" : current && player.state === "paused" ? "Resume" : null;
+    // The glyph follows the state: ▷ to start or resume, ❚❚ while it plays.
+    const glyph = c.play.querySelector(".listen-glyph");
+    if (glyph) glyph.textContent = playing ? "❚❚" : "▷";
+    c.play.setAttribute("data-state", playing ? "playing" : label ? "paused" : "idle");
+    const text = c.play.querySelector(".listen-label");
+    if (c.target.kind === "day") {
+      if (text) text.textContent = label || "Listen";
+      else c.play.textContent = label || "Listen";
+    } else {
+      if (text) text.textContent = label || "Listen";
+      c.play.setAttribute("aria-label", label ? `${label} this saying` : "Listen to this saying");
+    }
+    c.play.setAttribute("aria-pressed", String(playing));
   }
 
   let availability = { state: "loading", note: null };
@@ -243,7 +291,7 @@ export function createListenUI({ player, doc = globalThis.document, win = global
   }
 
   async function refreshAvailability() {
-    const r = await player.ready(viewTarget || null, player.getMode());
+    const r = await player.ready(viewTarget || null, player.getMode(viewTarget && viewTarget.kind === "day" ? "day" : null));
     availability = r;
     applyAvailability();
     return r;

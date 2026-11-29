@@ -1,5 +1,5 @@
 {
-  "_note": "Seeded by infrastructure with the DESIGN 3.2 limits so the ledger can run per batch; owned by the Composer from here on. These limits live only here.",
+  "_note": "Seeded by infrastructure with the DESIGN 3.2 limits so the ledger can run per batch; owned by the Composer from here on. These limits live only here. `credit` is the short line 2 of every citation (\"tr. Ward\"; null when no translator is named); the full credit on the Credits page is built from translator, publisher and year.",
   "policy": {
     "saying_words": {
       "target_min": 40,
@@ -34,11 +34,12 @@
     {
       "id": "philokalia-pswe",
       "book": "philokalia",
-      "title": "The Philokalia, vols 1-4",
+      "title": "The Philokalia, vols 1–4",
       "translator": "G. E. H. Palmer, Philip Sherrard, Kallistos Ware",
       "publisher": "Faber & Faber",
-      "year": "1979-1995",
-      "status": "copyrighted"
+      "year": "1979–1995",
+      "status": "copyrighted",
+      "credit": "tr. Palmer, Sherrard & Ware"
     },
     {
       "id": "isaac-htm-1984",
@@ -50,7 +51,8 @@
       "status": "copyrighted",
       "limits": {
         "max_ocr_sayings": 22
-      }
+      },
+      "credit": "tr. Holy Transfiguration Monastery"
     },
     {
       "id": "ladder-moore-1959",
@@ -65,7 +67,9 @@
         "count_min": 22,
         "avg_words_max": 60,
         "commentary_quote": false
-      }
+      },
+      "status_note": "This copy is a Word-document conversion without the printed pagination; sayings are cited by Step and paragraph, and any page shown is the PDF page.",
+      "credit": "tr. Moore"
     },
     {
       "id": "matthew-svs-2003",
@@ -74,15 +78,16 @@
       "translator": "Monastery of St Macarius",
       "publisher": "St Vladimir's Seminary Press",
       "year": "2003",
-      "status": "copyrighted"
+      "status": "copyrighted",
+      "credit": "tr. Monastery of St Macarius"
     },
     {
       "id": "ward-1975",
       "book": "ward",
       "title": "The Sayings of the Desert Fathers: The Alphabetical Collection",
       "translator": "Benedicta Ward SLG",
-      "publisher": "Mowbray",
-      "year": "1975",
+      "publisher": "Cistercian Publications, Kalamazoo",
+      "year": "rev. ed. 1984",
       "status": "copyrighted",
       "limits": {
         "max_per_abba": 4,
@@ -94,7 +99,9 @@
         },
         "no_consecutive_numbers": true,
         "avg_words_max": 43
-      }
+      },
+      "status_note": "The owner’s copy is the revised edition of 1984 (first published 1975 by Cistercian Publications and A. R. Mowbray); all page numbers refer to it.",
+      "credit": "tr. Ward"
     },
     {
       "id": "cassian-gibson-1894",
@@ -103,7 +110,8 @@
       "translator": "Edgar C. S. Gibson",
       "publisher": "Christian Literature Company (NPNF 2nd ser. 11); CCEL edition",
       "year": "1894",
-      "status": "public-domain"
+      "status": "public-domain",
+      "credit": "tr. Gibson"
     },
     {
       "id": "macarius-mason-1921",
@@ -112,7 +120,8 @@
       "translator": "A. J. Mason",
       "publisher": "SPCK",
       "year": "1921",
-      "status": "public-domain"
+      "status": "public-domain",
+      "credit": "tr. Mason"
     },
     {
       "id": "silouan-edmonds-1999",
@@ -121,7 +130,8 @@
       "translator": "Rosemary Edmonds",
       "publisher": "St Vladimir's Seminary Press",
       "year": "1999",
-      "status": "copyrighted"
+      "status": "copyrighted",
+      "credit": "tr. Edmonds"
     },
     {
       "id": "chryssavgis-2003",
@@ -133,7 +143,8 @@
       "status": "copyrighted",
       "limits": {
         "max_sayings": 8
-      }
+      },
+      "credit": "tr. Chryssavgis"
     },
     {
       "id": "shenouda-rep-copt-1990",
@@ -145,7 +156,8 @@
       "status": "copyrighted",
       "limits": {
         "author_quota_group": "shenouda-iii"
-      }
+      },
+      "credit": null
     },
     {
       "id": "shenouda-spirit-copt-1998",
@@ -157,7 +169,8 @@
       "status": "copyrighted",
       "limits": {
         "author_quota_group": "shenouda-iii"
-      }
+      },
+      "credit": "tr. Bassilious"
     },
     {
       "id": "shenouda-wars-coepa-1997",
@@ -169,7 +182,8 @@
       "status": "copyrighted",
       "limits": {
         "author_quota_group": "shenouda-iii"
-      }
+      },
+      "credit": "tr. Abbas"
     },
     {
       "id": "shenouda-disc-coepa-1997",
@@ -182,7 +196,8 @@
       "limits": {
         "max_sayings": 4,
         "author_quota_group": "shenouda-iii"
-      }
+      },
+      "credit": "tr. Younan"
     },
     {
       "id": "shenouda-thanks-coepa",
@@ -195,7 +210,8 @@
       "limits": {
         "max_sayings": 4,
         "author_quota_group": "shenouda-iii"
-      }
+      },
+      "credit": null
     },
     {
       "id": "shenouda-faith-coepa-1997",
@@ -208,7 +224,8 @@
       "limits": {
         "max_sayings": 4,
         "author_quota_group": "shenouda-iii"
-      }
+      },
+      "credit": null
     },
     {
       "id": "arena-lazarus-2012",
@@ -217,7 +234,8 @@
       "translator": "Archimandrite Lazarus (Moore)",
       "publisher": "Holy Trinity Publications, Jordanville",
       "year": "2012",
-      "status": "copyrighted"
+      "status": "copyrighted",
+      "credit": "tr. Archimandrite Lazarus"
     },
     {
       "id": "unseen-warfare-op-2020",
@@ -230,7 +248,8 @@
       "limits": {
         "max_sayings": 15,
         "author_quota_group": "theophan-recluse"
-      }
+      },
+      "credit": "ed. Sts Nicodemus & Theophan"
     },
     {
       "id": "theophan-dockham-1995",
@@ -242,7 +261,8 @@
       "status": "copyrighted",
       "limits": {
         "author_quota_group": "theophan-recluse"
-      }
+      },
+      "credit": "tr. Dockham"
     },
     {
       "id": "mark-vivian-casiday-2009",
@@ -251,7 +271,8 @@
       "translator": "Tim Vivian and Augustine Casiday",
       "publisher": "St Vladimir's Seminary Press",
       "year": "2009",
-      "status": "copyrighted"
+      "status": "copyrighted",
+      "credit": "tr. Vivian & Casiday"
     },
     {
       "id": "isaiah-chryssavgis-penkett-2002",
@@ -260,7 +281,8 @@
       "translator": "John Chryssavgis and Pachomios (Robert) Penkett",
       "publisher": "Gorgias Press",
       "year": "2009 (first published 2002)",
-      "status": "copyrighted"
+      "status": "copyrighted",
+      "credit": "tr. Chryssavgis & Penkett"
     }
   ]
 }

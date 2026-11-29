@@ -39,8 +39,8 @@
       {
         "id": "s1",
         "ref": "Mt 5:8",
-        "tr": "kjv",
-        "quote": "Blessed are the pure in heart: for they shall see God",
+        "tr": "rsv",
+        "quote": "Blessed are the pure in heart, for they shall see God",
         "allusion_keywords": null
       },
       {
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accept. Read Macarius Hom. 17.8-14, Cassian Conf. 14.9-10 (Nesteros himself opens ch. 9 with Mt 5:8 and requires practical purification before spiritual knowledge), Silouan, Yearning for God pp. 281-283, and Isa 66:2. The commentary does not set grace against ascetic labour: it speaks of 'a heart made pure and humble' and sets aside only cleverness and human learning, as all three do. No changes.",
+      "notes": "Accept. Read Macarius Hom. 17.8-14, Cassian Conf. 14.9-10 (Nesteros himself opens ch. 9 with Mt 5:8 and requires practical purification before spiritual knowledge), Silouan, Yearning for God pp. 281-283, and Isa 66:2. The commentary does not set grace against ascetic labour: it speaks of 'a heart made pure and humble' and sets aside only cleverness and human learning, as all three do. No changes. fix round 1 re-check (2026-11-28): Mt 5:8 RSV checked. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -134,6 +134,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

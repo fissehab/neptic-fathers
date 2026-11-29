@@ -138,8 +138,8 @@ test("settings validate values and use the neptic-fathers: prefix", () => {
   assert.ok(settings.ownKeys().every((k) => k.startsWith("neptic-fathers:")));
 });
 
-test("evening theme: Sepia 19:00-06:00 under Auto, and a manual choice holds until the next boundary", () => {
-  const s = { theme: "auto", eveningTheme: "sepia", themeOverride: null };
+test("evening theme: Sepia 19:00-06:00 under Auto, never lighter than a dark system", () => {
+  const s = { theme: "auto", eveningTheme: "sepia" };
   assert.equal(settings.resolveTheme(s, new Date(2026, 10, 28, 18, 59)), "light");
   assert.equal(settings.resolveTheme(s, new Date(2026, 10, 28, 18, 59), true), "dark");
   assert.equal(settings.resolveTheme(s, new Date(2026, 10, 28, 19, 0)), "sepia");
@@ -148,13 +148,17 @@ test("evening theme: Sepia 19:00-06:00 under Auto, and a manual choice holds unt
   assert.equal(settings.resolveTheme({ ...s, eveningTheme: "dark" }, new Date(2026, 10, 28, 22)), "dark");
   assert.equal(settings.resolveTheme({ ...s, eveningTheme: "off" }, new Date(2026, 10, 28, 22)), "light");
   assert.equal(settings.resolveTheme({ ...s, theme: "light" }, new Date(2026, 10, 28, 22)), "light");
+  // ux H6: a dark-mode system is never made lighter in the evening.
+  assert.equal(settings.resolveTheme(s, new Date(2026, 10, 28, 19, 3), true), "dark");
+  assert.equal(settings.resolveTheme(s, new Date(2026, 10, 29, 5, 0), true), "dark");
+  assert.equal(settings.resolveTheme({ ...s, eveningTheme: "off" }, new Date(2026, 10, 28, 22), true), "dark");
   const at = new Date(2026, 10, 28, 20, 30);
   assert.deepEqual(settings.nextBoundary(at), new Date(2026, 10, 29, 6));
   assert.deepEqual(settings.nextBoundary(new Date(2026, 10, 28, 3)), new Date(2026, 10, 28, 6));
   assert.deepEqual(settings.nextBoundary(new Date(2026, 10, 28, 12)), new Date(2026, 10, 28, 19));
-  const ov = { theme: "dark", until: settings.nextBoundary(at).getTime() };
-  assert.equal(settings.resolveTheme({ ...s, themeOverride: ov }, new Date(2026, 10, 28, 23)), "dark");
-  assert.equal(settings.resolveTheme({ ...s, themeOverride: ov }, new Date(2026, 10, 29, 7)), "light");
+  // Calm reading's manual theme override is gone (DESIGN Addendum E).
+  assert.ok(!("themeOverride" in settings.DEFAULTS));
+  assert.equal(typeof settings.overrideTheme, "undefined");
 });
 
 test("backup schema file and the embedded schema are identical", () => {
@@ -281,4 +285,40 @@ test("Erase all removes only our own names", async () => {
   assert.equal((await journal.list()).length, 0);
   assert.equal((await fav.list()).length, 0);
   assert.deepEqual(backup.OWN_NAMES, { database: "neptic-fathers", storagePrefix: "neptic-fathers:", cachePrefix: "neptic-fathers-" });
+});
+
+// code_quality M2: export -> Erase all -> import must give back the same roles,
+// whatever order the records come back in (IndexedDB returns them by uuid).
+test("backup round trip keeps the device entry primary and the imported one alongside", async () => {
+  await journal.save({ dayId: "love-01", localDate: "2026-11-28", text: "device text", snapshot: { title: "Love" } });
+  const device = await journal.entryFor("love-01", "2026-11-28");
+  const elsewhere = {
+    format: "neptic-fathers-backup", version: 1, app_version: null, exported_at: "2026-11-28T10:00:00.000Z",
+    journal: [{ id: "00000000-0000-4000-8000-000000000001", day_id: "love-01", local_date: "2026-11-28", text: "other device text",
+      created: "2026-11-28T09:00:00.000Z", updated: "2026-11-28T09:00:00.000Z" }],
+    favorites: [], paths: [],
+  };
+  let s = await backup.importBackup(elsewhere);
+  assert.equal(s.journalConflicts, 1);
+  assert.equal((await journal.entryFor("love-01", "2026-11-28")).text, "device text", "import never swaps the device entry");
+
+  const file = await backup.exportBackup();
+  assert.equal(file.journal.length, 2);
+  for (const order of [file.journal, [...file.journal].reverse()]) {
+    await backup.eraseAll({ cacheStorage: null });
+    setBackend(mem = createMemoryBackend());
+    s = await backup.importBackup({ ...file, journal: order });
+    assert.equal(s.journalAdded, 2, "a faithful restore is not a conflict");
+    assert.equal(s.journalConflicts, 0);
+    const primary = await journal.entryFor("love-01", "2026-11-28");
+    assert.equal(primary.text, "device text");
+    assert.equal(primary.id, device.id);
+    assert.equal(primary.from_backup, false);
+    assert.equal(primary.key, journal.primaryKey("love-01", "2026-11-28"));
+    const others = await journal.earlier("love-01", "2026-11-28");
+    assert.equal(others.length, 1);
+    assert.equal(others[0].text, "other device text");
+    assert.equal(others[0].from_backup, true);
+    assert.equal(others[0].key, journal.backupKey("love-01", "2026-11-28", others[0].id));
+  }
 });

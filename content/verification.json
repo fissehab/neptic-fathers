@@ -17,7 +17,7 @@
       "w_start": 35100,
       "w_end": 35131,
       "words": 0,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3"
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068"
     },
     "brianchaninov-arena-00-p0042": {
       "book": "arena",
@@ -33,7 +33,7 @@
       "w_start": 5755,
       "w_end": 5796,
       "words": 41,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-00-p0042"
     },
     "brianchaninov-arena-02-p0054": {
@@ -50,7 +50,7 @@
       "w_start": 7870,
       "w_end": 7924,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-02-p0054"
     },
     "brianchaninov-arena-07-p0075": {
@@ -67,7 +67,7 @@
       "w_start": 10731,
       "w_end": 10796,
       "words": 65,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-07-p0075"
     },
     "brianchaninov-arena-16-p0146": {
@@ -84,7 +84,7 @@
       "w_start": 27226,
       "w_end": 27278,
       "words": 52,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-16-p0146"
     },
     "brianchaninov-arena-21-p0166": {
@@ -101,7 +101,7 @@
       "w_start": 29800,
       "w_end": 29872,
       "words": 72,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-21-p0166"
     },
     "brianchaninov-arena-23-p0176": {
@@ -118,7 +118,7 @@
       "w_start": 31694,
       "w_end": 31778,
       "words": 84,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-23-p0176"
     },
     "brianchaninov-arena-26-p0417": {
@@ -135,7 +135,7 @@
       "w_start": 96067,
       "w_end": 96113,
       "words": 46,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-26-p0417"
     },
     "brianchaninov-arena-28-p0199": {
@@ -152,8 +152,59 @@
       "w_start": 35450,
       "w_end": 35517,
       "words": 67,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-28-p0199"
+    },
+    "brianchaninov-arena-29-p0209": {
+      "book": "arena",
+      "sha256": "0e62a8903683eee236cacea60b3542cf5ed5d41b36cbca358413b924e8fba5c3",
+      "book_sha256": "eb299c151012db1142ceb4659515f5d9aa2c6d069e4a7c15d40077be176d38b5",
+      "pdf_page": 209,
+      "pdf_page_end": 209,
+      "printed_page": 209,
+      "printed_page_end": 209,
+      "volume": null,
+      "src_start": 220926,
+      "src_end": 221360,
+      "w_start": 38827,
+      "w_end": 38899,
+      "words": 73,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "brianchaninov-arena-29-p0209"
+    },
+    "brianchaninov-arena-30-p0225": {
+      "book": "arena",
+      "sha256": "647d5a019b90747dc1b008ee9d1c98a523ecd9ca743cc6b650f9559a61a63d1e",
+      "book_sha256": "eb299c151012db1142ceb4659515f5d9aa2c6d069e4a7c15d40077be176d38b5",
+      "pdf_page": 225,
+      "pdf_page_end": 225,
+      "printed_page": 225,
+      "printed_page_end": 225,
+      "volume": null,
+      "src_start": 252229,
+      "src_end": 252552,
+      "w_start": 44431,
+      "w_end": 44490,
+      "words": 59,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "brianchaninov-arena-30-p0225"
+    },
+    "brianchaninov-arena-32-p0239": {
+      "book": "arena",
+      "sha256": "a7d3259a084130036fd31083eadd17a5ff5df1b977ef720aca880703e1e192ff",
+      "book_sha256": "eb299c151012db1142ceb4659515f5d9aa2c6d069e4a7c15d40077be176d38b5",
+      "pdf_page": 239,
+      "pdf_page_end": 239,
+      "printed_page": 239,
+      "printed_page_end": 239,
+      "volume": null,
+      "src_start": 275028,
+      "src_end": 275262,
+      "w_start": 48433,
+      "w_end": 48473,
+      "words": 40,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "brianchaninov-arena-32-p0239"
     },
     "brianchaninov-arena-34-p0249": {
       "book": "arena",
@@ -169,7 +220,7 @@
       "w_start": 50306,
       "w_end": 50369,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-34-p0249"
     },
     "brianchaninov-arena-36-p0264": {
@@ -186,7 +237,7 @@
       "w_start": 53929,
       "w_end": 54001,
       "words": 72,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-36-p0264"
     },
     "brianchaninov-arena-40-p0294": {
@@ -203,7 +254,7 @@
       "w_start": 61548,
       "w_end": 61625,
       "words": 77,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-40-p0294"
     },
     "brianchaninov-arena-41-p0300": {
@@ -220,7 +271,7 @@
       "w_start": 63146,
       "w_end": 63212,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-41-p0300"
     },
     "brianchaninov-arena-43-p0335": {
@@ -237,7 +288,7 @@
       "w_start": 75607,
       "w_end": 75682,
       "words": 75,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-43-p0335"
     },
     "brianchaninov-arena-47-p0356": {
@@ -254,7 +305,7 @@
       "w_start": 80163,
       "w_end": 80231,
       "words": 68,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-47-p0356"
     },
     "brianchaninov-arena-48-p0430": {
@@ -271,7 +322,7 @@
       "w_start": 98552,
       "w_end": 98615,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-48-p0430"
     },
     "brianchaninov-arena-50-p0378": {
@@ -288,7 +339,7 @@
       "w_start": 85806,
       "w_end": 85868,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-50-p0378"
     },
     "brianchaninov-arena-50-p0390": {
@@ -305,7 +356,7 @@
       "w_start": 91047,
       "w_end": 91109,
       "words": 62,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "brianchaninov-arena-50-p0390"
     },
     "cassian-conf-01-17": {
@@ -322,7 +373,7 @@
       "w_start": 9983,
       "w_end": 10036,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-01-17"
     },
     "cassian-conf-01-22": {
@@ -339,7 +390,7 @@
       "w_start": 12868,
       "w_end": 12945,
       "words": 77,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-01-22"
     },
     "cassian-conf-02-10": {
@@ -356,12 +407,12 @@
       "w_start": 17221,
       "w_end": 17293,
       "words": 72,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-02-10"
     },
     "cassian-conf-02-10-b": {
       "book": "cassian",
-      "sha256": "f4e0220d9ad1f38b585a40f33701f13747abff7ba8312d762bfc812db873cf9d",
+      "sha256": "edf1aba72d3acd46ccf41c0e277eac39dd9eeafcc4f507f261961c61d4d7fa07",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 72,
       "pdf_page_end": 72,
@@ -369,29 +420,29 @@
       "printed_page_end": 52,
       "volume": null,
       "src_start": 94422,
-      "src_end": 94795,
+      "src_end": 94711,
       "w_start": 17400,
-      "w_end": 17471,
-      "words": 71,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "w_end": 17453,
+      "words": 53,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-02-10-b"
     },
-    "cassian-conf-02-23": {
+    "cassian-conf-03-05": {
       "book": "cassian",
-      "sha256": "0ccd4d1ef724dea6ffd9ac4e9eaf6dd7167a26974c65435f55aaba919a86d399",
+      "sha256": "d7b957b3e8b421654537287d3272c05818ad1623f271419d5a61a39d2fd9d80f",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
-      "pdf_page": 90,
-      "pdf_page_end": 90,
-      "printed_page": 70,
-      "printed_page_end": 70,
+      "pdf_page": 100,
+      "pdf_page_end": 101,
+      "printed_page": 80,
+      "printed_page_end": 81,
       "volume": null,
-      "src_start": 120599,
-      "src_end": 120992,
-      "w_start": 22244,
-      "w_end": 22313,
-      "words": 69,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
-      "id": "cassian-conf-02-23"
+      "src_start": 136243,
+      "src_end": 136522,
+      "w_start": 25146,
+      "w_end": 25194,
+      "words": 48,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "cassian-conf-03-05"
     },
     "cassian-conf-03-08": {
       "book": "cassian",
@@ -407,7 +458,7 @@
       "w_start": 27290,
       "w_end": 27361,
       "words": 71,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-03-08"
     },
     "cassian-conf-04-03": {
@@ -424,7 +475,7 @@
       "w_start": 33144,
       "w_end": 33186,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-04-03"
     },
     "cassian-conf-04-19": {
@@ -441,8 +492,25 @@
       "w_start": 38778,
       "w_end": 38803,
       "words": 25,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-04-19"
+    },
+    "cassian-conf-05-10": {
+      "book": "cassian",
+      "sha256": "67f660f66ecfd016a1bdf45d1ca271ebac64a06d9b2e05c7964dbe5adfc90bfe",
+      "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
+      "pdf_page": 165,
+      "pdf_page_end": 165,
+      "printed_page": 145,
+      "printed_page_end": 145,
+      "volume": null,
+      "src_start": 233051,
+      "src_end": 233405,
+      "w_start": 43052,
+      "w_end": 43112,
+      "words": 60,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "cassian-conf-05-10"
     },
     "cassian-conf-06-03": {
       "book": "cassian",
@@ -458,7 +526,7 @@
       "w_start": 50892,
       "w_end": 50960,
       "words": 68,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-06-03"
     },
     "cassian-conf-06-10": {
@@ -475,7 +543,7 @@
       "w_start": 54754,
       "w_end": 54815,
       "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-06-10"
     },
     "cassian-conf-06-14": {
@@ -492,7 +560,7 @@
       "w_start": 56918,
       "w_end": 56985,
       "words": 67,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-06-14"
     },
     "cassian-conf-08-25": {
@@ -509,7 +577,7 @@
       "w_start": 79202,
       "w_end": 79257,
       "words": 55,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-08-25"
     },
     "cassian-conf-09-22": {
@@ -526,7 +594,7 @@
       "w_start": 86154,
       "w_end": 86201,
       "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-09-22"
     },
     "cassian-conf-09-35": {
@@ -543,7 +611,7 @@
       "w_start": 90213,
       "w_end": 90300,
       "words": 87,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-09-35"
     },
     "cassian-conf-10-07": {
@@ -560,7 +628,7 @@
       "w_start": 93384,
       "w_end": 93423,
       "words": 39,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-10-07"
     },
     "cassian-conf-10-10": {
@@ -577,7 +645,7 @@
       "w_start": 95112,
       "w_end": 95178,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-10-10"
     },
     "cassian-conf-10-14": {
@@ -594,7 +662,7 @@
       "w_start": 98115,
       "w_end": 98141,
       "words": 26,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-10-14"
     },
     "cassian-conf-11-07": {
@@ -611,25 +679,8 @@
       "w_start": 101042,
       "w_end": 101080,
       "words": 38,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-11-07"
-    },
-    "cassian-conf-13-07": {
-      "book": "cassian",
-      "sha256": "860ba1b1d6954cb28de840ceb4831fa1cebb22b7bdacc8d9eee32736d197f7fd",
-      "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
-      "pdf_page": 391,
-      "pdf_page_end": 391,
-      "printed_page": 371,
-      "printed_page_end": 371,
-      "volume": null,
-      "src_start": 582588,
-      "src_end": 582807,
-      "w_start": 107407,
-      "w_end": 107451,
-      "words": 44,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
-      "id": "cassian-conf-13-07"
     },
     "cassian-conf-14-09-b": {
       "book": "cassian",
@@ -645,7 +696,7 @@
       "w_start": 120033,
       "w_end": 120103,
       "words": 70,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-14-09-b"
     },
     "cassian-conf-15-07": {
@@ -662,24 +713,24 @@
       "w_start": 127255,
       "w_end": 127318,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-15-07"
     },
     "cassian-conf-15-08": {
       "book": "cassian",
-      "sha256": "44d44d0458990983a7c4486300c190dfc9dc753d1bd65db3d1e1a355b3767a80",
+      "sha256": "ec08c54b300f8d9d4679ef1a84bb236ac2fc5a55dd4a2a68f449e4f6c7c422c7",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 456,
       "pdf_page_end": 456,
       "printed_page": 436,
       "printed_page_end": 436,
       "volume": null,
-      "src_start": 691005,
+      "src_start": 691001,
       "src_end": 691461,
-      "w_start": 127646,
+      "w_start": 127645,
       "w_end": 127734,
-      "words": 88,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 89,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-15-08"
     },
     "cassian-conf-16-07": {
@@ -696,42 +747,25 @@
       "w_start": 130892,
       "w_end": 130953,
       "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-16-07"
     },
     "cassian-conf-16-23": {
       "book": "cassian",
-      "sha256": "ed39e3d453a41c5286d84e8065f5aedf0ae5c2c0c05aff9423ee8e376c396a4c",
+      "sha256": "8189e74cbd72b440eef5b94195e5b5f3d3d85410bc531d1789f7c7b982e132db",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 487,
       "pdf_page_end": 487,
       "printed_page": 467,
       "printed_page_end": 467,
       "volume": null,
-      "src_start": 732364,
+      "src_start": 732360,
       "src_end": 732884,
-      "w_start": 135300,
+      "w_start": 135299,
       "w_end": 135396,
-      "words": 96,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 97,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-16-23"
-    },
-    "cassian-conf-16-26": {
-      "book": "cassian",
-      "sha256": "58bb8bd76e860672f37fc1bc7746427a01e27ec462dc70ec6645568f8bee3760",
-      "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
-      "pdf_page": 490,
-      "pdf_page_end": 490,
-      "printed_page": 470,
-      "printed_page_end": 470,
-      "volume": null,
-      "src_start": 735061,
-      "src_end": 735414,
-      "w_start": 135807,
-      "w_end": 135873,
-      "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
-      "id": "cassian-conf-16-26"
     },
     "cassian-conf-18-11": {
       "book": "cassian",
@@ -747,7 +781,7 @@
       "w_start": 153370,
       "w_end": 153450,
       "words": 79,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-18-11"
     },
     "cassian-conf-18-13": {
@@ -764,29 +798,29 @@
       "w_start": 153544,
       "w_end": 153653,
       "words": 109,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-18-13"
     },
     "cassian-conf-18-16": {
       "book": "cassian",
-      "sha256": "540e92ea023b810d7dbde8d5fc39865e75a4694c535a0a36aefa903b99461138",
+      "sha256": "a499886a35f23f2e4c03bfa7092367c605996ad022ffc2703c646c39c1851894",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 558,
       "pdf_page_end": 558,
       "printed_page": 538,
       "printed_page_end": 538,
       "volume": null,
-      "src_start": 845494,
+      "src_start": 845490,
       "src_end": 845794,
-      "w_start": 156269,
+      "w_start": 156268,
       "w_end": 156328,
-      "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 60,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-18-16"
     },
     "cassian-conf-19-12": {
       "book": "cassian",
-      "sha256": "f76f597795774dec8f1bc56c0d6505ebe30d515dc767dc0a73a13011e21355e7",
+      "sha256": "c1683958c2259a7da564e0ea3b54e6a534d53eb53bd6f0d72bacea11207ae04b",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 575,
       "pdf_page_end": 575,
@@ -794,130 +828,147 @@
       "printed_page_end": 555,
       "volume": null,
       "src_start": 874371,
-      "src_end": 874667,
+      "src_end": 874723,
       "w_start": 161593,
-      "w_end": 161648,
-      "words": 55,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "w_end": 161660,
+      "words": 67,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-19-12"
+    },
+    "cassian-conf-19-14": {
+      "book": "cassian",
+      "sha256": "ca25c0afc7fe194b9df3db2b90bd473721f37b0a07fda8756beba68cae2b1258",
+      "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
+      "pdf_page": 578,
+      "pdf_page_end": 578,
+      "printed_page": 558,
+      "printed_page_end": 558,
+      "volume": null,
+      "src_start": 881388,
+      "src_end": 881917,
+      "w_start": 162882,
+      "w_end": 162983,
+      "words": 101,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "cassian-conf-19-14"
     },
     "cassian-conf-20-05": {
       "book": "cassian",
-      "sha256": "542ae813c6f9a802c0fba38fe6bc70ac33f5bead0dd5cfe4c4a5c52b15eb7307",
+      "sha256": "805aaeff522f49500bb72f14dd225c84d998a60198a1f533c0b4663e9d426d6c",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 587,
       "pdf_page_end": 587,
       "printed_page": 567,
       "printed_page_end": 567,
       "volume": null,
-      "src_start": 894969,
+      "src_start": 894877,
       "src_end": 895220,
-      "w_start": 165364,
+      "w_start": 165349,
       "w_end": 165411,
-      "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 62,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-20-05"
     },
     "cassian-conf-20-10": {
       "book": "cassian",
-      "sha256": "54e6a2f83217338f96052ec4c531e22f22dc636ad22fd39d2a80ab54810c6541",
+      "sha256": "b05b7863c5865a71d662c5590e784c773513dd7a9acd1c6e45d07c7c1dd8bafa",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 595,
       "pdf_page_end": 595,
       "printed_page": 575,
       "printed_page_end": 575,
       "volume": null,
-      "src_start": 910308,
+      "src_start": 910298,
       "src_end": 910625,
-      "w_start": 168241,
+      "w_start": 168240,
       "w_end": 168300,
-      "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 60,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-20-10"
     },
     "cassian-conf-21-26": {
       "book": "cassian",
-      "sha256": "aee340259b9c101ce3c468b7ccd530ebcd8917aecaeab112155642c18f4255fe",
+      "sha256": "3298fe8fae9347139984ed0ae199f110431fdf95949b5d896732a53a473e7cd3",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 628,
       "pdf_page_end": 628,
       "printed_page": 608,
       "printed_page_end": 608,
       "volume": null,
-      "src_start": 965347,
+      "src_start": 965343,
       "src_end": 965787,
-      "w_start": 178447,
+      "w_start": 178446,
       "w_end": 178519,
-      "words": 72,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 73,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-21-26"
     },
     "cassian-conf-23-09": {
       "book": "cassian",
-      "sha256": "9483f32b413a9a96a87d2f8738997d029ea1befc07f069327b7f2bce05a9f6f2",
+      "sha256": "42c0f695f35f4da21ce0bb73e02c0d2591c37ad28ca97b52cc32c86c2d63c49a",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 658,
       "pdf_page_end": 658,
       "printed_page": 638,
       "printed_page_end": 638,
       "volume": null,
-      "src_start": 1014367,
+      "src_start": 1014344,
       "src_end": 1014855,
-      "w_start": 187492,
+      "w_start": 187487,
       "w_end": 187584,
-      "words": 92,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 97,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-23-09"
     },
     "cassian-conf-23-19": {
       "book": "cassian",
-      "sha256": "b765b942fbe25f33d2bac4e17f89b1904456a2e0ba300dfa37d3b78001053a80",
+      "sha256": "fc44f0fe335c2e400cebb1a02083db5d85182d5bed44ff131ae732338c30bd81",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 671,
       "pdf_page_end": 671,
       "printed_page": 651,
       "printed_page_end": 651,
       "volume": null,
-      "src_start": 1042583,
+      "src_start": 1042579,
       "src_end": 1042989,
-      "w_start": 192816,
+      "w_start": 192815,
       "w_end": 192892,
-      "words": 76,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 77,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-23-19"
     },
     "cassian-conf-23-21": {
       "book": "cassian",
-      "sha256": "3aaf090dcc6c099ee0905ff2d08bd1f59aa19d57b7f90ff7b3fb0b76f0fa750a",
+      "sha256": "229fa7f65f37f652ee59fbfb9e95156b706d94d40cbc5a5baa3904371b290c2c",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 673,
       "pdf_page_end": 673,
       "printed_page": 653,
       "printed_page_end": 653,
       "volume": null,
-      "src_start": 1044668,
+      "src_start": 1044664,
       "src_end": 1045007,
-      "w_start": 193199,
+      "w_start": 193198,
       "w_end": 193258,
-      "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 60,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-23-21"
     },
     "cassian-conf-24-02": {
       "book": "cassian",
-      "sha256": "ef67ea11adc8a8173b72970fb0d5e56ef9dc848735f11a7a6a4c90945f1de7e6",
+      "sha256": "613e8c86e4db09f93f7665af47e8a95fdad5792f8a56d0bf8e4c0afefd064231",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 677,
       "pdf_page_end": 677,
       "printed_page": 657,
       "printed_page_end": 657,
       "volume": null,
-      "src_start": 1052103,
+      "src_start": 1052099,
       "src_end": 1052412,
-      "w_start": 194527,
+      "w_start": 194526,
       "w_end": 194588,
-      "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 62,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-24-02"
     },
     "cassian-conf-24-05": {
@@ -934,24 +985,24 @@
       "w_start": 195319,
       "w_end": 195430,
       "words": 111,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-24-05"
     },
     "cassian-conf-24-06": {
       "book": "cassian",
-      "sha256": "94da3e98d3273fbe6ac10899ed91e12c0589f826a1c77e10f898176d6139a1b1",
+      "sha256": "61ba472adda01ff58e8127386577359685b25ca0ed5c412415661ffc8e4e17c9",
       "book_sha256": "b0de85333c370e18ab49cf6756c4d468ffb2c74fa26c88c927f2dfc6d8a76cfe",
       "pdf_page": 681,
       "pdf_page_end": 681,
       "printed_page": 661,
       "printed_page_end": 661,
       "volume": null,
-      "src_start": 1057104,
+      "src_start": 1057094,
       "src_end": 1057526,
-      "w_start": 195444,
+      "w_start": 195443,
       "w_end": 195523,
-      "words": 79,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "words": 80,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-24-06"
     },
     "cassian-conf-24-25": {
@@ -968,7 +1019,7 @@
       "w_start": 203372,
       "w_end": 203423,
       "words": 51,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-conf-24-25"
     },
     "cassian-discrimination-p0095": {
@@ -985,7 +1036,7 @@
       "w_start": 33384,
       "w_end": 33467,
       "words": 83,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-discrimination-p0095"
     },
     "cassian-discrimination-p0107": {
@@ -1002,7 +1053,7 @@
       "w_start": 38967,
       "w_end": 39031,
       "words": 64,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-discrimination-p0107"
     },
     "cassian-vices-p0083": {
@@ -1019,7 +1070,7 @@
       "w_start": 28234,
       "w_end": 28289,
       "words": 55,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-vices-p0083"
     },
     "cassian-vices-p0091": {
@@ -1036,7 +1087,7 @@
       "w_start": 31642,
       "w_end": 31720,
       "words": 79,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "cassian-vices-p0091"
     },
     "climacus-ladder-01-12": {
@@ -1053,7 +1104,7 @@
       "w_start": 1432,
       "w_end": 1486,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-01-12"
     },
     "climacus-ladder-02-07": {
@@ -1070,7 +1121,7 @@
       "w_start": 3681,
       "w_end": 3724,
       "words": 43,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-02-07"
     },
     "climacus-ladder-04-42": {
@@ -1087,7 +1138,7 @@
       "w_start": 12900,
       "w_end": 12929,
       "words": 29,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-04-42"
     },
     "climacus-ladder-04-92": {
@@ -1104,7 +1155,7 @@
       "w_start": 15780,
       "w_end": 15832,
       "words": 52,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-04-92"
     },
     "climacus-ladder-05-01": {
@@ -1121,7 +1172,7 @@
       "w_start": 19198,
       "w_end": 19246,
       "words": 48,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-05-01"
     },
     "climacus-ladder-06-11": {
@@ -1138,7 +1189,7 @@
       "w_start": 24312,
       "w_end": 24352,
       "words": 40,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-06-11"
     },
     "climacus-ladder-07-45": {
@@ -1155,7 +1206,7 @@
       "w_start": 27268,
       "w_end": 27324,
       "words": 56,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-07-45"
     },
     "climacus-ladder-07-70": {
@@ -1172,7 +1223,7 @@
       "w_start": 29028,
       "w_end": 29070,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-07-70"
     },
     "climacus-ladder-10-07": {
@@ -1189,7 +1240,7 @@
       "w_start": 32329,
       "w_end": 32383,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-10-07"
     },
     "climacus-ladder-13-12": {
@@ -1206,7 +1257,7 @@
       "w_start": 34435,
       "w_end": 34459,
       "words": 24,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-13-12"
     },
     "climacus-ladder-14-31": {
@@ -1223,7 +1274,7 @@
       "w_start": 36229,
       "w_end": 36281,
       "words": 52,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-14-31"
     },
     "climacus-ladder-22-39": {
@@ -1240,7 +1291,7 @@
       "w_start": 48647,
       "w_end": 48707,
       "words": 60,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-22-39"
     },
     "climacus-ladder-23-41": {
@@ -1257,7 +1308,7 @@
       "w_start": 50808,
       "w_end": 50850,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-23-41"
     },
     "climacus-ladder-24-26": {
@@ -1274,7 +1325,7 @@
       "w_start": 52454,
       "w_end": 52516,
       "words": 62,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-24-26"
     },
     "climacus-ladder-25-16": {
@@ -1291,7 +1342,7 @@
       "w_start": 54282,
       "w_end": 54323,
       "words": 41,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-25-16"
     },
     "climacus-ladder-25-56": {
@@ -1308,7 +1359,7 @@
       "w_start": 56288,
       "w_end": 56333,
       "words": 45,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-25-56"
     },
     "climacus-ladder-26-38": {
@@ -1325,7 +1376,7 @@
       "w_start": 69061,
       "w_end": 69098,
       "words": 37,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-26-38"
     },
     "climacus-ladder-26-69": {
@@ -1342,7 +1393,7 @@
       "w_start": 60896,
       "w_end": 60962,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-26-69"
     },
     "climacus-ladder-27-21": {
@@ -1359,7 +1410,7 @@
       "w_start": 71056,
       "w_end": 71114,
       "words": 58,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-27-21"
     },
     "climacus-ladder-27-61": {
@@ -1376,7 +1427,7 @@
       "w_start": 73686,
       "w_end": 73705,
       "words": 19,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-27-61"
     },
     "climacus-ladder-28-10": {
@@ -1393,7 +1444,7 @@
       "w_start": 75752,
       "w_end": 75801,
       "words": 49,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-28-10"
     },
     "climacus-ladder-29-02": {
@@ -1410,7 +1461,7 @@
       "w_start": 78242,
       "w_end": 78282,
       "words": 40,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-29-02"
     },
     "climacus-ladder-30-35": {
@@ -1427,7 +1478,7 @@
       "w_start": 80699,
       "w_end": 80740,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "climacus-ladder-30-35"
     },
     "damaskos-virtues-p0339": {
@@ -1444,7 +1495,7 @@
       "w_start": 276130,
       "w_end": 276162,
       "words": 32,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "damaskos-virtues-p0339"
     },
     "diadochos-knowledge-015": {
@@ -1461,7 +1512,7 @@
       "w_start": 100057,
       "w_end": 100130,
       "words": 73,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "diadochos-knowledge-015"
     },
     "diadochos-knowledge-047": {
@@ -1478,7 +1529,7 @@
       "w_start": 104682,
       "w_end": 104759,
       "words": 77,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "diadochos-knowledge-047"
     },
     "diadochos-knowledge-070": {
@@ -1495,7 +1546,7 @@
       "w_start": 108989,
       "w_end": 109035,
       "words": 46,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "diadochos-knowledge-070"
     },
     "diadochos-knowledge-088": {
@@ -1512,7 +1563,7 @@
       "w_start": 113836,
       "w_end": 113898,
       "words": 62,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "diadochos-knowledge-088"
     },
     "diadochos-knowledge-098": {
@@ -1529,7 +1580,7 @@
       "w_start": 117060,
       "w_end": 117101,
       "words": 41,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "diadochos-knowledge-098"
     },
     "evagrios-asceticism-p0035": {
@@ -1546,7 +1597,7 @@
       "w_start": 8588,
       "w_end": 8647,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "evagrios-asceticism-p0035"
     },
     "evagrios-prayer-034": {
@@ -1563,7 +1614,7 @@
       "w_start": 18750,
       "w_end": 18797,
       "words": 48,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "evagrios-prayer-034"
     },
     "evagrios-prayer-149": {
@@ -1580,7 +1631,7 @@
       "w_start": 23176,
       "w_end": 23202,
       "words": 26,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "evagrios-prayer-149"
     },
     "evagrios-watchfulness-001": {
@@ -1597,7 +1648,7 @@
       "w_start": 16380,
       "w_end": 16435,
       "words": 55,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "evagrios-watchfulness-001"
     },
     "feast-arsenius-great#f1": {
@@ -1616,7 +1667,7 @@
       "w_start": 11502,
       "w_end": 11535,
       "words": 0,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3"
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068"
     },
     "gregorys-commandments-007": {
       "book": "philokalia",
@@ -1632,7 +1683,7 @@
       "w_start": 516206,
       "w_end": 516278,
       "words": 72,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "gregorys-commandments-007"
     },
     "gregorys-commandments-024": {
@@ -1649,7 +1700,7 @@
       "w_start": 518016,
       "w_end": 518061,
       "words": 45,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "gregorys-commandments-024"
     },
     "gregorys-commandments-060": {
@@ -1666,7 +1717,7 @@
       "w_start": 520504,
       "w_end": 520557,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "gregorys-commandments-060"
     },
     "gregorys-commandments-084": {
@@ -1683,7 +1734,7 @@
       "w_start": 523277,
       "w_end": 523348,
       "words": 71,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "gregorys-commandments-084"
     },
     "gregorys-commandments-104": {
@@ -1700,7 +1751,7 @@
       "w_start": 526069,
       "w_end": 526125,
       "words": 56,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "gregorys-commandments-104"
     },
     "gregorys-commandments-115": {
@@ -1717,7 +1768,7 @@
       "w_start": 527662,
       "w_end": 527743,
       "words": 81,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "gregorys-commandments-115"
     },
     "gregorys-grace-009": {
@@ -1734,7 +1785,7 @@
       "w_start": 537167,
       "w_end": 537233,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "gregorys-grace-009"
     },
     "gregorys-prayer-003": {
@@ -1751,7 +1802,7 @@
       "w_start": 542629,
       "w_end": 542674,
       "words": 45,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "gregorys-prayer-003"
     },
     "gregorys-prayer-007": {
@@ -1768,7 +1819,7 @@
       "w_start": 546026,
       "w_end": 546090,
       "words": 65,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "gregorys-prayer-007"
     },
     "gregorys-stillness-010": {
@@ -1785,7 +1836,7 @@
       "w_start": 540307,
       "w_end": 540376,
       "words": 69,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "gregorys-stillness-010"
     },
     "hesychios-watchfulness-005": {
@@ -1802,7 +1853,7 @@
       "w_start": 60045,
       "w_end": 60098,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "hesychios-watchfulness-005"
     },
     "hesychios-watchfulness-098": {
@@ -1819,7 +1870,7 @@
       "w_start": 66780,
       "w_end": 66817,
       "words": 37,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "hesychios-watchfulness-098"
     },
     "hesychios-watchfulness-135": {
@@ -1836,7 +1887,7 @@
       "w_start": 69734,
       "w_end": 69812,
       "words": 78,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "hesychios-watchfulness-135"
     },
     "hesychios-watchfulness-155": {
@@ -1853,7 +1904,7 @@
       "w_start": 71580,
       "w_end": 71635,
       "words": 55,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "hesychios-watchfulness-155"
     },
     "hesychios-watchfulness-196": {
@@ -1870,7 +1921,7 @@
       "w_start": 74768,
       "w_end": 74836,
       "words": 68,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "hesychios-watchfulness-196"
     },
     "ilias-gnomic-049": {
@@ -1887,7 +1938,7 @@
       "w_start": 300711,
       "w_end": 300777,
       "words": 67,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ilias-gnomic-049"
     },
     "ilias-gnomic-105": {
@@ -1904,8 +1955,25 @@
       "w_start": 303187,
       "w_end": 303237,
       "words": 50,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ilias-gnomic-105"
+    },
+    "ilias-gnomic2-043": {
+      "book": "philokalia",
+      "sha256": "245916c6f1588fe8e2f55aa6bc831a1b9d6ac55943a05519526e3c71f29a3e5b",
+      "book_sha256": "a941625ec748451bd08ea7e635763f83e1635ac9e5d21939634184ddfb6a3482",
+      "pdf_page": 634,
+      "pdf_page_end": 634,
+      "printed_page": 53,
+      "printed_page_end": 53,
+      "volume": 3,
+      "src_start": 1717274,
+      "src_end": 1717609,
+      "w_start": 305482,
+      "w_end": 305539,
+      "words": 57,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "ilias-gnomic2-043"
     },
     "ilias-gnomic2-076": {
       "book": "philokalia",
@@ -1921,7 +1989,7 @@
       "w_start": 307176,
       "w_end": 307235,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ilias-gnomic2-076"
     },
     "ilias-gnomic2-116": {
@@ -1938,7 +2006,7 @@
       "w_start": 309265,
       "w_end": 309316,
       "words": 51,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ilias-gnomic2-116"
     },
     "isaac-hom-001-10": {
@@ -1955,7 +2023,7 @@
       "w_start": 42479,
       "w_end": 42510,
       "words": 31,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-001-10"
     },
     "isaac-hom-002-01": {
@@ -1972,7 +2040,7 @@
       "w_start": 44464,
       "w_end": 44516,
       "words": 52,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-002-01"
     },
     "isaac-hom-002-16": {
@@ -1989,7 +2057,7 @@
       "w_start": 47187,
       "w_end": 47234,
       "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-002-16"
     },
     "isaac-hom-003-21": {
@@ -2006,7 +2074,7 @@
       "w_start": 50399,
       "w_end": 50452,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-003-21"
     },
     "isaac-hom-004-02": {
@@ -2023,7 +2091,7 @@
       "w_start": 53420,
       "w_end": 53481,
       "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-004-02"
     },
     "isaac-hom-005-08": {
@@ -2040,7 +2108,7 @@
       "w_start": 59613,
       "w_end": 59676,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-005-08"
     },
     "isaac-hom-005-26": {
@@ -2057,7 +2125,7 @@
       "w_start": 64113,
       "w_end": 64151,
       "words": 38,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-005-26"
     },
     "isaac-hom-006-13": {
@@ -2074,7 +2142,7 @@
       "w_start": 67157,
       "w_end": 67216,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-006-13"
     },
     "isaac-hom-014-02": {
@@ -2091,7 +2159,7 @@
       "w_start": 76981,
       "w_end": 77024,
       "words": 43,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-014-02"
     },
     "isaac-hom-019-02": {
@@ -2108,7 +2176,7 @@
       "w_start": 83838,
       "w_end": 83885,
       "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-019-02"
     },
     "isaac-hom-020-03": {
@@ -2125,12 +2193,12 @@
       "w_start": 85683,
       "w_end": 85751,
       "words": 68,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-020-03"
     },
     "isaac-hom-023-02": {
       "book": "isaac",
-      "sha256": "9cca1e4c2c13166cb35db54159f2c20bf3fe174d1a8488c2fb226584a67f4901",
+      "sha256": "da9e1a04f32436799f35687d4baef6f770d4d7249de6051e0f601d624d678678",
       "book_sha256": "737f6ac2b9769eba96068a292ce8cef3b75313350408d5fc7c622f2906ee3a57",
       "pdf_page": 232,
       "pdf_page_end": 232,
@@ -2138,11 +2206,11 @@
       "printed_page_end": 116,
       "volume": null,
       "src_start": 507711,
-      "src_end": 508145,
+      "src_end": 508146,
       "w_start": 90896,
       "w_end": 90973,
       "words": 77,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-023-02"
     },
     "isaac-hom-025-08": {
@@ -2159,7 +2227,7 @@
       "w_start": 95276,
       "w_end": 95303,
       "words": 27,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-025-08"
     },
     "isaac-hom-028-10": {
@@ -2176,7 +2244,7 @@
       "w_start": 100895,
       "w_end": 100956,
       "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-028-10"
     },
     "isaac-hom-032-06": {
@@ -2193,7 +2261,7 @@
       "w_start": 104400,
       "w_end": 104451,
       "words": 51,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-032-06"
     },
     "isaac-hom-035-04": {
@@ -2210,7 +2278,7 @@
       "w_start": 107101,
       "w_end": 107143,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-035-04"
     },
     "isaac-hom-037-39": {
@@ -2227,7 +2295,7 @@
       "w_start": 112330,
       "w_end": 112385,
       "words": 55,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-037-39"
     },
     "isaac-hom-040-13": {
@@ -2244,7 +2312,7 @@
       "w_start": 122268,
       "w_end": 122304,
       "words": 36,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-040-13"
     },
     "isaac-hom-042-11": {
@@ -2261,7 +2329,7 @@
       "w_start": 125222,
       "w_end": 125270,
       "words": 48,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-042-11"
     },
     "isaac-hom-046-02": {
@@ -2278,7 +2346,7 @@
       "w_start": 129340,
       "w_end": 129388,
       "words": 48,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-046-02"
     },
     "isaac-hom-048-02": {
@@ -2295,7 +2363,7 @@
       "w_start": 131670,
       "w_end": 131711,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-048-02"
     },
     "isaac-hom-048-20": {
@@ -2312,7 +2380,7 @@
       "w_start": 135005,
       "w_end": 135058,
       "words": 55,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-048-20"
     },
     "isaac-hom-051-14": {
@@ -2329,7 +2397,7 @@
       "w_start": 139063,
       "w_end": 139116,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-051-14"
     },
     "isaac-hom-051-28": {
@@ -2346,7 +2414,7 @@
       "w_start": 140881,
       "w_end": 140935,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-051-28"
     },
     "isaac-hom-054-14": {
@@ -2363,7 +2431,7 @@
       "w_start": 148581,
       "w_end": 148623,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-054-14"
     },
     "isaac-hom-057-04": {
@@ -2380,7 +2448,7 @@
       "w_start": 153798,
       "w_end": 153839,
       "words": 41,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-057-04"
     },
     "isaac-hom-060-05": {
@@ -2397,7 +2465,7 @@
       "w_start": 157861,
       "w_end": 157896,
       "words": 35,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-060-05"
     },
     "isaac-hom-062-26": {
@@ -2414,7 +2482,7 @@
       "w_start": 161356,
       "w_end": 161423,
       "words": 67,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-062-26"
     },
     "isaac-hom-064-24": {
@@ -2431,7 +2499,7 @@
       "w_start": 166588,
       "w_end": 166616,
       "words": 28,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-064-24"
     },
     "isaac-hom-066-07": {
@@ -2448,7 +2516,7 @@
       "w_start": 172147,
       "w_end": 172194,
       "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-066-07"
     },
     "isaac-hom-067-07": {
@@ -2465,7 +2533,7 @@
       "w_start": 173786,
       "w_end": 173826,
       "words": 40,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-067-07"
     },
     "isaac-hom-069-07": {
@@ -2482,7 +2550,7 @@
       "w_start": 177492,
       "w_end": 177526,
       "words": 34,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-069-07"
     },
     "isaac-hom-071-11": {
@@ -2499,7 +2567,7 @@
       "w_start": 181352,
       "w_end": 181401,
       "words": 49,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-071-11"
     },
     "isaac-hom-072-02": {
@@ -2516,7 +2584,7 @@
       "w_start": 182995,
       "w_end": 183065,
       "words": 70,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-072-02"
     },
     "isaac-hom-074-11": {
@@ -2533,7 +2601,7 @@
       "w_start": 188620,
       "w_end": 188653,
       "words": 33,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaac-hom-074-11"
     },
     "isaiah-disc-03-01": {
@@ -2550,7 +2618,7 @@
       "w_start": 10652,
       "w_end": 10685,
       "words": 33,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-03-01"
     },
     "isaiah-disc-04-02": {
@@ -2567,7 +2635,7 @@
       "w_start": 15251,
       "w_end": 15291,
       "words": 40,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-04-02"
     },
     "isaiah-disc-07-01": {
@@ -2584,7 +2652,7 @@
       "w_start": 21313,
       "w_end": 21388,
       "words": 75,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-07-01"
     },
     "isaiah-disc-08-01": {
@@ -2601,7 +2669,7 @@
       "w_start": 23076,
       "w_end": 23135,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-08-01"
     },
     "isaiah-disc-08-02": {
@@ -2618,7 +2686,7 @@
       "w_start": 25078,
       "w_end": 25149,
       "words": 71,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-08-02"
     },
     "isaiah-disc-12-01": {
@@ -2635,7 +2703,7 @@
       "w_start": 27437,
       "w_end": 27469,
       "words": 32,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-12-01"
     },
     "isaiah-disc-15-01": {
@@ -2652,7 +2720,7 @@
       "w_start": 30215,
       "w_end": 30261,
       "words": 46,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-15-01"
     },
     "isaiah-disc-16-01": {
@@ -2669,7 +2737,7 @@
       "w_start": 32356,
       "w_end": 32394,
       "words": 38,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-16-01"
     },
     "isaiah-disc-18-01": {
@@ -2686,7 +2754,7 @@
       "w_start": 37596,
       "w_end": 37645,
       "words": 49,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-18-01"
     },
     "isaiah-disc-21-01": {
@@ -2703,7 +2771,7 @@
       "w_start": 40568,
       "w_end": 40596,
       "words": 28,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-21-01"
     },
     "isaiah-disc-22-01": {
@@ -2720,7 +2788,7 @@
       "w_start": 46647,
       "w_end": 46704,
       "words": 57,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-22-01"
     },
     "isaiah-disc-24-01": {
@@ -2737,7 +2805,7 @@
       "w_start": 49392,
       "w_end": 49470,
       "words": 78,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-24-01"
     },
     "isaiah-disc-25-01": {
@@ -2754,7 +2822,7 @@
       "w_start": 53419,
       "w_end": 53484,
       "words": 65,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-25-01"
     },
     "isaiah-disc-26-01": {
@@ -2771,7 +2839,7 @@
       "w_start": 60103,
       "w_end": 60169,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-26-01"
     },
     "isaiah-disc-27-01": {
@@ -2788,8 +2856,25 @@
       "w_start": 63411,
       "w_end": 63443,
       "words": 32,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-disc-27-01"
+    },
+    "isaiah-disc-29-01": {
+      "book": "isaiah_scetis",
+      "sha256": "a3f9a75bd8617c95be81ba30bc31479187ed5a7f6d0fe715e861b117691eb931",
+      "book_sha256": "c68248dcbed25524c46a782a9fb7e31170687ed24e111553b2a174a63e0bbc69",
+      "pdf_page": 238,
+      "pdf_page_end": 238,
+      "printed_page": 236,
+      "printed_page_end": 236,
+      "volume": null,
+      "src_start": 365226,
+      "src_end": 365422,
+      "w_start": 66783,
+      "w_end": 66819,
+      "words": 36,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "isaiah-disc-29-01"
     },
     "isaiah-guarding-027": {
       "book": "philokalia",
@@ -2805,7 +2890,7 @@
       "w_start": 5918,
       "w_end": 5975,
       "words": 57,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "isaiah-guarding-027"
     },
     "karpathos-monks-019": {
@@ -2822,7 +2907,7 @@
       "w_start": 120116,
       "w_end": 120179,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "karpathos-monks-019"
     },
     "karpathos-monks-057": {
@@ -2839,7 +2924,7 @@
       "w_start": 124353,
       "w_end": 124414,
       "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "karpathos-monks-057"
     },
     "karpathos-monks-085": {
@@ -2856,7 +2941,7 @@
       "w_start": 127544,
       "w_end": 127625,
       "words": 81,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "karpathos-monks-085"
     },
     "karpathos-supplement-p0324": {
@@ -2873,7 +2958,7 @@
       "w_start": 129962,
       "w_end": 130035,
       "words": 73,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "karpathos-supplement-p0324"
     },
     "macarius-hom-03-02": {
@@ -2890,7 +2975,7 @@
       "w_start": 21012,
       "w_end": 21074,
       "words": 62,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-03-02"
     },
     "macarius-hom-03-04": {
@@ -2907,7 +2992,7 @@
       "w_start": 21450,
       "w_end": 21504,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-03-04"
     },
     "macarius-hom-04-05": {
@@ -2924,12 +3009,12 @@
       "w_start": 23082,
       "w_end": 23126,
       "words": 44,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-04-05"
     },
     "macarius-hom-04-17": {
       "book": "macarius",
-      "sha256": "d571b6db9f04d3e18d7092cdc909ad7d277760785dcaddecedbd5fce6230ef5b",
+      "sha256": "07398cd9bd048b76c1900a0a4cd107ca44f5bb6e8939572f4a0d7aafa2544b5f",
       "book_sha256": "87009d0d842a837494dbaa4f979f9e06eb73fe9ec02bb1bdd70df489095427a5",
       "pdf_page": 86,
       "pdf_page_end": 86,
@@ -2937,11 +3022,11 @@
       "printed_page_end": 30,
       "volume": null,
       "src_start": 140370,
-      "src_end": 140732,
+      "src_end": 140525,
       "w_start": 25633,
-      "w_end": 25708,
-      "words": 75,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "w_end": 25665,
+      "words": 32,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-04-17"
     },
     "macarius-hom-04-24": {
@@ -2958,7 +3043,7 @@
       "w_start": 27207,
       "w_end": 27285,
       "words": 78,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-04-24"
     },
     "macarius-hom-05-06": {
@@ -2975,7 +3060,7 @@
       "w_start": 29875,
       "w_end": 29920,
       "words": 45,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-05-06"
     },
     "macarius-hom-05-06-b": {
@@ -2992,7 +3077,7 @@
       "w_start": 30865,
       "w_end": 30952,
       "words": 87,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-05-06-b"
     },
     "macarius-hom-06-03": {
@@ -3009,7 +3094,7 @@
       "w_start": 34789,
       "w_end": 34842,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-06-03"
     },
     "macarius-hom-07-03": {
@@ -3026,7 +3111,7 @@
       "w_start": 36232,
       "w_end": 36284,
       "words": 52,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-07-03"
     },
     "macarius-hom-08-02": {
@@ -3043,12 +3128,12 @@
       "w_start": 37110,
       "w_end": 37151,
       "words": 41,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-08-02"
     },
     "macarius-hom-09-13": {
       "book": "macarius",
-      "sha256": "8fe7a1fbcef1d1a0d418ea883f273a764bf399e483268c09342a9604cd952e01",
+      "sha256": "06cccb929938799f63ddfd94ad18f6e3ac38c9400917dec6f62983af27a8b5ab",
       "book_sha256": "87009d0d842a837494dbaa4f979f9e06eb73fe9ec02bb1bdd70df489095427a5",
       "pdf_page": 130,
       "pdf_page_end": 130,
@@ -3056,11 +3141,11 @@
       "printed_page_end": 74,
       "volume": null,
       "src_start": 219149,
-      "src_end": 219498,
+      "src_end": 219306,
       "w_start": 40048,
-      "w_end": 40117,
-      "words": 69,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "w_end": 40079,
+      "words": 31,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-09-13"
     },
     "macarius-hom-11-15-b": {
@@ -3077,7 +3162,7 @@
       "w_start": 44521,
       "w_end": 44573,
       "words": 52,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-11-15-b"
     },
     "macarius-hom-12-05": {
@@ -3094,7 +3179,7 @@
       "w_start": 45494,
       "w_end": 45570,
       "words": 76,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-12-05"
     },
     "macarius-hom-12-12": {
@@ -3111,7 +3196,7 @@
       "w_start": 46718,
       "w_end": 46804,
       "words": 86,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-12-12"
     },
     "macarius-hom-15-08": {
@@ -3128,7 +3213,7 @@
       "w_start": 51325,
       "w_end": 51391,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-15-08"
     },
     "macarius-hom-15-13": {
@@ -3145,7 +3230,7 @@
       "w_start": 52147,
       "w_end": 52222,
       "words": 75,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-15-13"
     },
     "macarius-hom-15-22": {
@@ -3162,7 +3247,7 @@
       "w_start": 53780,
       "w_end": 53848,
       "words": 68,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-15-22"
     },
     "macarius-hom-15-32": {
@@ -3179,7 +3264,7 @@
       "w_start": 55744,
       "w_end": 55791,
       "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-15-32"
     },
     "macarius-hom-15-37": {
@@ -3196,7 +3281,7 @@
       "w_start": 56796,
       "w_end": 56875,
       "words": 79,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-15-37"
     },
     "macarius-hom-15-44": {
@@ -3213,7 +3298,7 @@
       "w_start": 57986,
       "w_end": 58053,
       "words": 67,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-15-44"
     },
     "macarius-hom-16-07": {
@@ -3230,7 +3315,7 @@
       "w_start": 61260,
       "w_end": 61290,
       "words": 30,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-16-07"
     },
     "macarius-hom-16-09": {
@@ -3247,7 +3332,7 @@
       "w_start": 61688,
       "w_end": 61769,
       "words": 81,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-16-09"
     },
     "macarius-hom-16-11": {
@@ -3264,7 +3349,7 @@
       "w_start": 61928,
       "w_end": 62016,
       "words": 88,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-16-11"
     },
     "macarius-hom-17-10": {
@@ -3281,7 +3366,7 @@
       "w_start": 64397,
       "w_end": 64452,
       "words": 55,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-17-10"
     },
     "macarius-hom-17-13": {
@@ -3298,7 +3383,7 @@
       "w_start": 64968,
       "w_end": 65015,
       "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-17-13"
     },
     "macarius-hom-19-08": {
@@ -3315,7 +3400,7 @@
       "w_start": 69179,
       "w_end": 69210,
       "words": 31,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-19-08"
     },
     "macarius-hom-26-11": {
@@ -3332,7 +3417,7 @@
       "w_start": 78178,
       "w_end": 78268,
       "words": 90,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-26-11"
     },
     "macarius-hom-27-12": {
@@ -3349,7 +3434,7 @@
       "w_start": 83909,
       "w_end": 83998,
       "words": 89,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-27-12"
     },
     "macarius-hom-27-18": {
@@ -3366,12 +3451,12 @@
       "w_start": 85024,
       "w_end": 85073,
       "words": 49,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-27-18"
     },
     "macarius-hom-28-05": {
       "book": "macarius",
-      "sha256": "caa60b530c9cb42491d861cb37dded45fb4af9623acedbf65954de90ee9f7456",
+      "sha256": "f4df2232c730ef73facdc1c89888bd890a79477b20dddbcb63dd614436e6257d",
       "book_sha256": "87009d0d842a837494dbaa4f979f9e06eb73fe9ec02bb1bdd70df489095427a5",
       "pdf_page": 272,
       "pdf_page_end": 272,
@@ -3379,11 +3464,11 @@
       "printed_page_end": 216,
       "volume": null,
       "src_start": 470667,
-      "src_end": 471085,
+      "src_end": 470811,
       "w_start": 86940,
-      "w_end": 87014,
-      "words": 74,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "w_end": 86967,
+      "words": 27,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-28-05"
     },
     "macarius-hom-30-04": {
@@ -3400,7 +3485,7 @@
       "w_start": 89660,
       "w_end": 89739,
       "words": 79,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-30-04"
     },
     "macarius-hom-31-03": {
@@ -3417,8 +3502,25 @@
       "w_start": 91405,
       "w_end": 91463,
       "words": 58,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-31-03"
+    },
+    "macarius-hom-32-10": {
+      "book": "macarius",
+      "sha256": "a726023394a62fcc41b697d67e8c55dd6d9c68e87525927996071b94a7659655",
+      "book_sha256": "87009d0d842a837494dbaa4f979f9e06eb73fe9ec02bb1bdd70df489095427a5",
+      "pdf_page": 294,
+      "pdf_page_end": 294,
+      "printed_page": 238,
+      "printed_page_end": 238,
+      "volume": null,
+      "src_start": 510075,
+      "src_end": 510396,
+      "w_start": 94260,
+      "w_end": 94323,
+      "words": 63,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "macarius-hom-32-10"
     },
     "macarius-hom-33-01": {
       "book": "macarius",
@@ -3434,7 +3536,7 @@
       "w_start": 94588,
       "w_end": 94656,
       "words": 68,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-33-01"
     },
     "macarius-hom-45-05": {
@@ -3451,7 +3553,7 @@
       "w_start": 107379,
       "w_end": 107465,
       "words": 86,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-45-05"
     },
     "macarius-hom-46-03": {
@@ -3468,7 +3570,7 @@
       "w_start": 108378,
       "w_end": 108493,
       "words": 115,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-hom-46-03"
     },
     "macarius-paraphrase-022": {
@@ -3485,7 +3587,7 @@
       "w_start": 404785,
       "w_end": 404837,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-paraphrase-022"
     },
     "macarius-paraphrase-046": {
@@ -3502,7 +3604,7 @@
       "w_start": 409762,
       "w_end": 409831,
       "words": 69,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-paraphrase-046"
     },
     "macarius-paraphrase-060": {
@@ -3519,7 +3621,7 @@
       "w_start": 412703,
       "w_end": 412762,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-paraphrase-060"
     },
     "macarius-paraphrase-100": {
@@ -3536,7 +3638,7 @@
       "w_start": 420882,
       "w_end": 420942,
       "words": 60,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-paraphrase-100"
     },
     "macarius-paraphrase-116": {
@@ -3553,7 +3655,7 @@
       "w_start": 424387,
       "w_end": 424476,
       "words": 89,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-paraphrase-116"
     },
     "macarius-paraphrase-134": {
@@ -3570,7 +3672,7 @@
       "w_start": 428103,
       "w_end": 428172,
       "words": 69,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "macarius-paraphrase-134"
     },
     "mark-baptism-03": {
@@ -3587,12 +3689,12 @@
       "w_start": 87921,
       "w_end": 87962,
       "words": 41,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-baptism-03"
     },
     "mark-baptism-11": {
       "book": "mark_counsels",
-      "sha256": "cdfe004b72b7170837dc38091cd184fe207f401e67ff1701645ea76c612c0940",
+      "sha256": "9322de4dba80e63dd589f1bb63a686ee444d9f11edbe6e8b1169e4230bc103d2",
       "book_sha256": "84cee3f179b3da51fae1bdcc7ab594d518f4a51df0502af58dc42752dcf2c4e0",
       "pdf_page": 319,
       "pdf_page_end": 319,
@@ -3604,7 +3706,7 @@
       "w_start": 95858,
       "w_end": 95895,
       "words": 37,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-baptism-11"
     },
     "mark-baptism-17": {
@@ -3621,12 +3723,12 @@
       "w_start": 98626,
       "w_end": 98674,
       "words": 48,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-baptism-17"
     },
     "mark-disputation-09": {
       "book": "mark_counsels",
-      "sha256": "11a1fe9233a132029bbf43c7f922d957fe4486638c5d53985ec04fb830bc36b7",
+      "sha256": "9cb7ddfebf31565ee0471979fbfc4667e1d4f5039668cdec02dd4c9df6cdf4bd",
       "book_sha256": "84cee3f179b3da51fae1bdcc7ab594d518f4a51df0502af58dc42752dcf2c4e0",
       "pdf_page": 235,
       "pdf_page_end": 235,
@@ -3634,11 +3736,11 @@
       "printed_page_end": 233,
       "volume": null,
       "src_start": 388380,
-      "src_end": 388878,
+      "src_end": 388880,
       "w_start": 67332,
       "w_end": 67414,
       "words": 82,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-disputation-09"
     },
     "mark-fasting-03": {
@@ -3655,7 +3757,7 @@
       "w_start": 48344,
       "w_end": 48393,
       "words": 49,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-fasting-03"
     },
     "mark-law-084": {
@@ -3672,7 +3774,7 @@
       "w_start": 41743,
       "w_end": 41801,
       "words": 58,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-law-084"
     },
     "mark-law-120": {
@@ -3689,7 +3791,7 @@
       "w_start": 27887,
       "w_end": 27915,
       "words": 28,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-law-120"
     },
     "mark-law-136": {
@@ -3706,7 +3808,7 @@
       "w_start": 43538,
       "w_end": 43563,
       "words": 25,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-law-136"
     },
     "mark-law-191": {
@@ -3723,7 +3825,7 @@
       "w_start": 29951,
       "w_end": 29972,
       "words": 21,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-law-191"
     },
     "mark-law-63": {
@@ -3740,7 +3842,7 @@
       "w_start": 26072,
       "w_end": 26097,
       "words": 25,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-law-63"
     },
     "mark-mind-05": {
@@ -3757,7 +3859,7 @@
       "w_start": 51851,
       "w_end": 51886,
       "words": 35,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-mind-05"
     },
     "mark-nicholas-03": {
@@ -3774,7 +3876,7 @@
       "w_start": 15420,
       "w_end": 15476,
       "words": 56,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-nicholas-03"
     },
     "mark-nicholas-11": {
@@ -3791,8 +3893,25 @@
       "w_start": 19939,
       "w_end": 19999,
       "words": 60,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-nicholas-11"
+    },
+    "mark-nicolas-p0148": {
+      "book": "philokalia",
+      "sha256": "952fb5f012ffeb883237ad5e49c5998414829e9cf71accbb8eb6e20bd0261ac4",
+      "book_sha256": "a941625ec748451bd08ea7e635763f83e1635ac9e5d21939634184ddfb6a3482",
+      "pdf_page": 100,
+      "pdf_page_end": 100,
+      "printed_page": 148,
+      "printed_page_end": 148,
+      "volume": 1,
+      "src_start": 298515,
+      "src_end": 298863,
+      "w_start": 54104,
+      "w_end": 54166,
+      "words": 62,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "mark-nicolas-p0148"
     },
     "mark-repentance-12": {
       "book": "mark_counsels",
@@ -3808,7 +3927,7 @@
       "w_start": 46100,
       "w_end": 46150,
       "words": 50,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-repentance-12"
     },
     "mark-works-035": {
@@ -3825,7 +3944,7 @@
       "w_start": 46515,
       "w_end": 46540,
       "words": 25,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-works-035"
     },
     "mark-works-122": {
@@ -3842,7 +3961,7 @@
       "w_start": 34989,
       "w_end": 35016,
       "words": 27,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-works-122"
     },
     "mark-works-185": {
@@ -3859,7 +3978,7 @@
       "w_start": 37812,
       "w_end": 37845,
       "words": 33,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "mark-works-185"
     },
     "matthew-prayer-p0023": {
@@ -3876,7 +3995,7 @@
       "w_start": 5801,
       "w_end": 5867,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0023"
     },
     "matthew-prayer-p0051": {
@@ -3893,7 +4012,7 @@
       "w_start": 17884,
       "w_end": 17964,
       "words": 80,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0051"
     },
     "matthew-prayer-p0119": {
@@ -3910,7 +4029,7 @@
       "w_start": 46322,
       "w_end": 46388,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0119"
     },
     "matthew-prayer-p0125": {
@@ -3927,7 +4046,7 @@
       "w_start": 48587,
       "w_end": 48656,
       "words": 69,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0125"
     },
     "matthew-prayer-p0138": {
@@ -3944,7 +4063,7 @@
       "w_start": 53938,
       "w_end": 54001,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0138"
     },
     "matthew-prayer-p0175": {
@@ -3961,7 +4080,7 @@
       "w_start": 68073,
       "w_end": 68140,
       "words": 67,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0175"
     },
     "matthew-prayer-p0179": {
@@ -3978,7 +4097,7 @@
       "w_start": 69720,
       "w_end": 69768,
       "words": 48,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0179"
     },
     "matthew-prayer-p0191": {
@@ -3995,7 +4114,7 @@
       "w_start": 74344,
       "w_end": 74405,
       "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0191"
     },
     "matthew-prayer-p0199": {
@@ -4012,7 +4131,7 @@
       "w_start": 77737,
       "w_end": 77803,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0199"
     },
     "matthew-prayer-p0207": {
@@ -4029,7 +4148,7 @@
       "w_start": 79878,
       "w_end": 79947,
       "words": 71,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0207"
     },
     "matthew-prayer-p0229": {
@@ -4046,7 +4165,7 @@
       "w_start": 88114,
       "w_end": 88184,
       "words": 70,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0229"
     },
     "matthew-prayer-p0236": {
@@ -4063,7 +4182,7 @@
       "w_start": 90236,
       "w_end": 90299,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0236"
     },
     "matthew-prayer-p0249": {
@@ -4080,7 +4199,7 @@
       "w_start": 95455,
       "w_end": 95509,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0249"
     },
     "matthew-prayer-p0257": {
@@ -4097,7 +4216,7 @@
       "w_start": 98458,
       "w_end": 98531,
       "words": 73,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "matthew-prayer-p0257"
     },
     "maximos-love1-010": {
@@ -4114,7 +4233,7 @@
       "w_start": 159624,
       "w_end": 159683,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "maximos-love1-010"
     },
     "maximos-love1-053": {
@@ -4131,7 +4250,7 @@
       "w_start": 161356,
       "w_end": 161419,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "maximos-love1-053"
     },
     "maximos-love2-001": {
@@ -4148,7 +4267,7 @@
       "w_start": 164111,
       "w_end": 164152,
       "words": 41,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "maximos-love2-001"
     },
     "maximos-love2-042": {
@@ -4165,7 +4284,7 @@
       "w_start": 167376,
       "w_end": 167433,
       "words": 57,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "maximos-love2-042"
     },
     "maximos-love3-014": {
@@ -4182,7 +4301,7 @@
       "w_start": 172052,
       "w_end": 172100,
       "words": 48,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "maximos-love3-014"
     },
     "maximos-love3-090": {
@@ -4199,7 +4318,7 @@
       "w_start": 177391,
       "w_end": 177472,
       "words": 81,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "maximos-love3-090"
     },
     "maximos-love4-080": {
@@ -4216,7 +4335,7 @@
       "w_start": 182417,
       "w_end": 182446,
       "words": 29,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "maximos-love4-080"
     },
     "maximos-theology1-012": {
@@ -4233,7 +4352,7 @@
       "w_start": 184461,
       "w_end": 184522,
       "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "maximos-theology1-012"
     },
     "maximos-theology2-035": {
@@ -4250,7 +4369,7 @@
       "w_start": 196852,
       "w_end": 196879,
       "words": 27,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "maximos-theology2-035"
     },
     "maximos-various1-044": {
@@ -4267,8 +4386,25 @@
       "w_start": 208843,
       "w_end": 208894,
       "words": 51,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "maximos-various1-044"
+    },
+    "maximos-various3-062": {
+      "book": "philokalia",
+      "sha256": "797495227e14a4fb500bdc82ca1bca2c78d39685a72eb2b3a8e97847c1deb84c",
+      "book_sha256": "a941625ec748451bd08ea7e635763f83e1635ac9e5d21939634184ddfb6a3482",
+      "pdf_page": 462,
+      "pdf_page_end": 462,
+      "printed_page": 226,
+      "printed_page_end": 226,
+      "volume": 2,
+      "src_start": 1288731,
+      "src_end": 1289009,
+      "w_start": 230521,
+      "w_end": 230570,
+      "words": 49,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "maximos-various3-062"
     },
     "neilos-discourse-p0226": {
       "book": "philokalia",
@@ -4284,7 +4420,7 @@
       "w_start": 87149,
       "w_end": 87223,
       "words": 74,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "neilos-discourse-p0226"
     },
     "neilos-discourse-p0230": {
@@ -4301,7 +4437,7 @@
       "w_start": 89337,
       "w_end": 89397,
       "words": 60,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "neilos-discourse-p0230"
     },
     "neilos-discourse-p0236": {
@@ -4318,7 +4454,7 @@
       "w_start": 92031,
       "w_end": 92098,
       "words": 67,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "neilos-discourse-p0236"
     },
     "neilos-discourse-p0245": {
@@ -4335,7 +4471,7 @@
       "w_start": 95868,
       "w_end": 95938,
       "words": 70,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "neilos-discourse-p0245"
     },
     "neilos-discourse-p0250": {
@@ -4352,7 +4488,7 @@
       "w_start": 97901,
       "w_end": 97969,
       "words": 68,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "neilos-discourse-p0250"
     },
     "nikiphoros-watchfulness-p0204": {
@@ -4369,7 +4505,7 @@
       "w_start": 512851,
       "w_end": 512914,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "nikiphoros-watchfulness-p0204"
     },
     "nikitas-knowledge-023": {
@@ -4386,7 +4522,7 @@
       "w_start": 489535,
       "w_end": 489585,
       "words": 50,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "nikitas-knowledge-023"
     },
     "nikitas-knowledge-084": {
@@ -4403,7 +4539,7 @@
       "w_start": 499373,
       "w_end": 499423,
       "words": 50,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "nikitas-knowledge-084"
     },
     "nikitas-nature-024": {
@@ -4420,7 +4556,7 @@
       "w_start": 475148,
       "w_end": 475190,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "nikitas-nature-024"
     },
     "nikitas-nature-041": {
@@ -4437,7 +4573,7 @@
       "w_start": 477070,
       "w_end": 477137,
       "words": 67,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "nikitas-nature-041"
     },
     "nikitas-nature-064": {
@@ -4454,7 +4590,7 @@
       "w_start": 480642,
       "w_end": 480720,
       "words": 78,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "nikitas-nature-064"
     },
     "nikitas-practice-051": {
@@ -4471,7 +4607,7 @@
       "w_start": 465471,
       "w_end": 465517,
       "words": 46,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "nikitas-practice-051"
     },
     "nikitas-practice-070": {
@@ -4488,7 +4624,7 @@
       "w_start": 467888,
       "w_end": 467940,
       "words": 52,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "nikitas-practice-070"
     },
     "nikitas-practice-092": {
@@ -4505,7 +4641,7 @@
       "w_start": 470927,
       "w_end": 470973,
       "words": 46,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "nikitas-practice-092"
     },
     "palamas-decalogue-007": {
@@ -4522,7 +4658,7 @@
       "w_start": 566463,
       "w_end": 566532,
       "words": 69,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "palamas-decalogue-007"
     },
     "palamas-defence-002": {
@@ -4539,7 +4675,7 @@
       "w_start": 568160,
       "w_end": 568216,
       "words": 56,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "palamas-defence-002"
     },
     "palamas-prayer-001": {
@@ -4556,7 +4692,7 @@
       "w_start": 571986,
       "w_end": 572044,
       "words": 58,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "palamas-prayer-001"
     },
     "palamas-topics-039": {
@@ -4573,7 +4709,7 @@
       "w_start": 580892,
       "w_end": 580935,
       "words": 45,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "palamas-topics-039"
     },
     "palamas-xenia-013": {
@@ -4590,7 +4726,7 @@
       "w_start": 551774,
       "w_end": 551843,
       "words": 69,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "palamas-xenia-013"
     },
     "palamas-xenia-042": {
@@ -4607,7 +4743,7 @@
       "w_start": 558099,
       "w_end": 558190,
       "words": 91,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "palamas-xenia-042"
     },
     "palamas-xenia-055": {
@@ -4624,7 +4760,7 @@
       "w_start": 560576,
       "w_end": 560642,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "palamas-xenia-055"
     },
     "palamas-xenia-070": {
@@ -4641,7 +4777,7 @@
       "w_start": 563386,
       "w_end": 563457,
       "words": 71,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "palamas-xenia-070"
     },
     "peter-discourses-p0217": {
@@ -4658,7 +4794,7 @@
       "w_start": 373042,
       "w_end": 373079,
       "words": 37,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-discourses-p0217"
     },
     "peter-discourses-p0224": {
@@ -4675,8 +4811,25 @@
       "w_start": 376104,
       "w_end": 376170,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-discourses-p0224"
+    },
+    "peter-discourses-p0232": {
+      "book": "philokalia",
+      "sha256": "d71691636150a8e70b4c083788a45cae3c2e1bf2ea44b22f15a448b6f5505706",
+      "book_sha256": "a941625ec748451bd08ea7e635763f83e1635ac9e5d21939634184ddfb6a3482",
+      "pdf_page": 777,
+      "pdf_page_end": 777,
+      "printed_page": 232,
+      "printed_page_end": 232,
+      "volume": 3,
+      "src_start": 2131924,
+      "src_end": 2132328,
+      "w_start": 379803,
+      "w_end": 379872,
+      "words": 69,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "peter-discourses-p0232"
     },
     "peter-discourses-p0238": {
       "book": "philokalia",
@@ -4692,7 +4845,7 @@
       "w_start": 382382,
       "w_end": 382453,
       "words": 71,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-discourses-p0238"
     },
     "peter-discourses-p0260": {
@@ -4709,7 +4862,7 @@
       "w_start": 391049,
       "w_end": 391092,
       "words": 43,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-discourses-p0260"
     },
     "peter-treasury-p0077": {
@@ -4726,7 +4879,7 @@
       "w_start": 314729,
       "w_end": 314778,
       "words": 49,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-treasury-p0077"
     },
     "peter-treasury-p0087": {
@@ -4743,7 +4896,7 @@
       "w_start": 318930,
       "w_end": 318987,
       "words": 57,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-treasury-p0087"
     },
     "peter-treasury-p0092": {
@@ -4760,7 +4913,7 @@
       "w_start": 321222,
       "w_end": 321275,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-treasury-p0092"
     },
     "peter-treasury-p0107": {
@@ -4777,7 +4930,7 @@
       "w_start": 327429,
       "w_end": 327476,
       "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-treasury-p0107"
     },
     "peter-treasury-p0119": {
@@ -4794,7 +4947,7 @@
       "w_start": 332393,
       "w_end": 332450,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-treasury-p0119"
     },
     "peter-treasury-p0148": {
@@ -4811,7 +4964,7 @@
       "w_start": 344485,
       "w_end": 344564,
       "words": 79,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-treasury-p0148"
     },
     "peter-treasury-p0160": {
@@ -4828,7 +4981,7 @@
       "w_start": 349258,
       "w_end": 349312,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-treasury-p0160"
     },
     "peter-treasury-p0173": {
@@ -4845,7 +4998,7 @@
       "w_start": 354770,
       "w_end": 354847,
       "words": 77,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-treasury-p0173"
     },
     "peter-treasury-p0202": {
@@ -4862,7 +5015,7 @@
       "w_start": 367589,
       "w_end": 367622,
       "words": 33,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "peter-treasury-p0202"
     },
     "philimon-discourse-p0347": {
@@ -4879,7 +5032,7 @@
       "w_start": 278381,
       "w_end": 278404,
       "words": 23,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "philimon-discourse-p0347"
     },
     "philimon-discourse-p0354": {
@@ -4896,7 +5049,7 @@
       "w_start": 281340,
       "w_end": 281382,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "philimon-discourse-p0354"
     },
     "philotheos-watchfulness-004": {
@@ -4913,7 +5066,7 @@
       "w_start": 291941,
       "w_end": 291994,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "philotheos-watchfulness-004"
     },
     "philotheos-watchfulness-025": {
@@ -4930,7 +5083,7 @@
       "w_start": 295717,
       "w_end": 295783,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "philotheos-watchfulness-025"
     },
     "philotheos-watchfulness-038": {
@@ -4947,7 +5100,7 @@
       "w_start": 297594,
       "w_end": 297656,
       "words": 62,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "philotheos-watchfulness-038"
     },
     "shenouda-disc-p0013": {
@@ -4964,7 +5117,7 @@
       "w_start": 1301,
       "w_end": 1364,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-disc-p0013"
     },
     "shenouda-faith-p0036": {
@@ -4981,7 +5134,7 @@
       "w_start": 7097,
       "w_end": 7136,
       "words": 39,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-faith-p0036"
     },
     "shenouda-faith-p0074": {
@@ -4998,7 +5151,7 @@
       "w_start": 15803,
       "w_end": 15857,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-faith-p0074"
     },
     "shenouda-faith-p0092": {
@@ -5015,7 +5168,7 @@
       "w_start": 20332,
       "w_end": 20385,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-faith-p0092"
     },
     "shenouda-rep-p0023": {
@@ -5032,7 +5185,7 @@
       "w_start": 3937,
       "w_end": 4003,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-rep-p0023"
     },
     "shenouda-rep-p0073": {
@@ -5049,7 +5202,7 @@
       "w_start": 16511,
       "w_end": 16573,
       "words": 62,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-rep-p0073"
     },
     "shenouda-rep-p0230": {
@@ -5066,7 +5219,7 @@
       "w_start": 57810,
       "w_end": 57884,
       "words": 74,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-rep-p0230"
     },
     "shenouda-rep-p0311": {
@@ -5083,7 +5236,7 @@
       "w_start": 78253,
       "w_end": 78323,
       "words": 70,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-rep-p0311"
     },
     "shenouda-rep-p0349": {
@@ -5100,7 +5253,7 @@
       "w_start": 87864,
       "w_end": 87927,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-rep-p0349"
     },
     "shenouda-spirit-p0027": {
@@ -5117,7 +5270,7 @@
       "w_start": 5777,
       "w_end": 5837,
       "words": 60,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-spirit-p0027"
     },
     "shenouda-spirit-p0109": {
@@ -5134,8 +5287,25 @@
       "w_start": 31738,
       "w_end": 31814,
       "words": 76,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-spirit-p0109"
+    },
+    "shenouda-thanks-p0013": {
+      "book": "shen_thanks",
+      "sha256": "bf558bce7150dde45e2f981a76327edc8341ec2b114b9ade0f40b4fdf2a5802e",
+      "book_sha256": "d16595814be2808f11f0838d8f9ce0f9ba2261dfb3a6d18b4d5c64cff267e8f7",
+      "pdf_page": 13,
+      "pdf_page_end": 13,
+      "printed_page": 13,
+      "printed_page_end": 13,
+      "volume": null,
+      "src_start": 10267,
+      "src_end": 10583,
+      "w_start": 1886,
+      "w_end": 1948,
+      "words": 62,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "shenouda-thanks-p0013"
     },
     "shenouda-thanks-p0049": {
       "book": "shen_thanks",
@@ -5151,7 +5321,7 @@
       "w_start": 10287,
       "w_end": 10328,
       "words": 43,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-thanks-p0049"
     },
     "shenouda-thanks-p0070": {
@@ -5168,7 +5338,7 @@
       "w_start": 15114,
       "w_end": 15165,
       "words": 51,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-thanks-p0070"
     },
     "shenouda-wars-p0017": {
@@ -5185,7 +5355,7 @@
       "w_start": 2430,
       "w_end": 2506,
       "words": 78,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-wars-p0017"
     },
     "shenouda-wars-p0077": {
@@ -5202,7 +5372,7 @@
       "w_start": 16293,
       "w_end": 16363,
       "words": 70,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-wars-p0077"
     },
     "shenouda-wars-p0092": {
@@ -5219,7 +5389,7 @@
       "w_start": 19877,
       "w_end": 19955,
       "words": 78,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-wars-p0092"
     },
     "shenouda-wars-p0153": {
@@ -5236,7 +5406,7 @@
       "w_start": 34491,
       "w_end": 34571,
       "words": 80,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "shenouda-wars-p0153"
     },
     "silouan-p0101": {
@@ -5253,7 +5423,7 @@
       "w_start": 31487,
       "w_end": 31528,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0101"
     },
     "silouan-p0162": {
@@ -5270,7 +5440,7 @@
       "w_start": 51373,
       "w_end": 51402,
       "words": 29,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0162"
     },
     "silouan-p0229": {
@@ -5287,7 +5457,7 @@
       "w_start": 71853,
       "w_end": 71868,
       "words": 16,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0229"
     },
     "silouan-p0275": {
@@ -5304,7 +5474,7 @@
       "w_start": 85185,
       "w_end": 85258,
       "words": 73,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0275"
     },
     "silouan-p0282": {
@@ -5321,7 +5491,7 @@
       "w_start": 87388,
       "w_end": 87452,
       "words": 64,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0282"
     },
     "silouan-p0292": {
@@ -5338,7 +5508,7 @@
       "w_start": 90515,
       "w_end": 90600,
       "words": 85,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0292"
     },
     "silouan-p0298-r": {
@@ -5355,7 +5525,7 @@
       "w_start": 92360,
       "w_end": 92419,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0298-r"
     },
     "silouan-p0306": {
@@ -5372,7 +5542,7 @@
       "w_start": 94933,
       "w_end": 94983,
       "words": 51,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0306"
     },
     "silouan-p0318": {
@@ -5389,7 +5559,7 @@
       "w_start": 98859,
       "w_end": 98942,
       "words": 83,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0318"
     },
     "silouan-p0329": {
@@ -5406,7 +5576,7 @@
       "w_start": 102517,
       "w_end": 102567,
       "words": 50,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0329"
     },
     "silouan-p0335": {
@@ -5423,7 +5593,7 @@
       "w_start": 104328,
       "w_end": 104378,
       "words": 50,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0335"
     },
     "silouan-p0347": {
@@ -5440,7 +5610,7 @@
       "w_start": 108311,
       "w_end": 108374,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0347"
     },
     "silouan-p0354": {
@@ -5457,7 +5627,7 @@
       "w_start": 110307,
       "w_end": 110372,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0354"
     },
     "silouan-p0363": {
@@ -5474,7 +5644,7 @@
       "w_start": 113368,
       "w_end": 113448,
       "words": 80,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0363"
     },
     "silouan-p0382": {
@@ -5491,7 +5661,7 @@
       "w_start": 119509,
       "w_end": 119590,
       "words": 82,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0382"
     },
     "silouan-p0398": {
@@ -5508,7 +5678,7 @@
       "w_start": 124448,
       "w_end": 124495,
       "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0398"
     },
     "silouan-p0414-r": {
@@ -5525,7 +5695,7 @@
       "w_start": 129894,
       "w_end": 129982,
       "words": 88,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0414-r"
     },
     "silouan-p0422": {
@@ -5542,7 +5712,7 @@
       "w_start": 132406,
       "w_end": 132448,
       "words": 42,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0422"
     },
     "silouan-p0429": {
@@ -5559,7 +5729,7 @@
       "w_start": 134778,
       "w_end": 134853,
       "words": 75,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0429"
     },
     "silouan-p0434": {
@@ -5576,7 +5746,7 @@
       "w_start": 136677,
       "w_end": 136745,
       "words": 68,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0434"
     },
     "silouan-p0444": {
@@ -5593,7 +5763,7 @@
       "w_start": 139763,
       "w_end": 139842,
       "words": 79,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0444"
     },
     "silouan-p0461": {
@@ -5610,7 +5780,7 @@
       "w_start": 144267,
       "w_end": 144343,
       "words": 76,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0461"
     },
     "silouan-p0468": {
@@ -5627,7 +5797,7 @@
       "w_start": 146803,
       "w_end": 146890,
       "words": 87,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0468"
     },
     "silouan-p0479": {
@@ -5644,7 +5814,7 @@
       "w_start": 150716,
       "w_end": 150787,
       "words": 71,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0479"
     },
     "silouan-p0500": {
@@ -5661,7 +5831,7 @@
       "w_start": 157291,
       "w_end": 157352,
       "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "silouan-p0500"
     },
     "symeon-faith-p0016": {
@@ -5678,8 +5848,25 @@
       "w_start": 434187,
       "w_end": 434250,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "symeon-faith-p0016"
+    },
+    "symeon-faith-p0021": {
+      "book": "philokalia",
+      "sha256": "bbde305c6f5543873c5209ef9be96016d2f29a6cd8d17435ca4eef73a63817aa",
+      "book_sha256": "a941625ec748451bd08ea7e635763f83e1635ac9e5d21939634184ddfb6a3482",
+      "pdf_page": 885,
+      "pdf_page_end": 885,
+      "printed_page": 21,
+      "printed_page_end": 21,
+      "volume": 4,
+      "src_start": 2447566,
+      "src_end": 2448055,
+      "w_start": 436547,
+      "w_end": 436635,
+      "words": 90,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "symeon-faith-p0021"
     },
     "symeon-practical-020": {
       "book": "philokalia",
@@ -5695,7 +5882,7 @@
       "w_start": 439536,
       "w_end": 439613,
       "words": 77,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "symeon-practical-020"
     },
     "symeon-practical-061": {
@@ -5712,7 +5899,7 @@
       "w_start": 443283,
       "w_end": 443334,
       "words": 51,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "symeon-practical-061"
     },
     "symeon-practical-114": {
@@ -5729,8 +5916,25 @@
       "w_start": 448932,
       "w_end": 449026,
       "words": 94,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "symeon-practical-114"
+    },
+    "symeon-practical-133": {
+      "book": "philokalia",
+      "sha256": "fb6635078309c7856b503016f66b26da84658f37220979bb7e9dfc0b9ac64736",
+      "book_sha256": "a941625ec748451bd08ea7e635763f83e1635ac9e5d21939634184ddfb6a3482",
+      "pdf_page": 909,
+      "pdf_page_end": 909,
+      "printed_page": 54,
+      "printed_page_end": 54,
+      "volume": 4,
+      "src_start": 2528390,
+      "src_end": 2528537,
+      "w_start": 451235,
+      "w_end": 451262,
+      "words": 27,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "symeon-practical-133"
     },
     "thalassios-love1-016": {
       "book": "philokalia",
@@ -5746,7 +5950,7 @@
       "w_start": 264858,
       "w_end": 264878,
       "words": 20,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "thalassios-love1-016"
     },
     "thalassios-love2-075": {
@@ -5763,7 +5967,7 @@
       "w_start": 268069,
       "w_end": 268089,
       "words": 20,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "thalassios-love2-075"
     },
     "thalassios-love4-039": {
@@ -5780,7 +5984,7 @@
       "w_start": 271508,
       "w_end": 271534,
       "words": 26,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "thalassios-love4-039"
     },
     "theodoros-century-027": {
@@ -5797,7 +6001,7 @@
       "w_start": 145726,
       "w_end": 145777,
       "words": 51,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theodoros-century-027"
     },
     "theodoros-century-060": {
@@ -5814,8 +6018,25 @@
       "w_start": 148478,
       "w_end": 148524,
       "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theodoros-century-060"
+    },
+    "theodoros-century-073": {
+      "book": "philokalia",
+      "sha256": "587529784a0f7c4009d57f314956114a41a94d5aa92c31e08e8edcaafa3241f9",
+      "book_sha256": "a941625ec748451bd08ea7e635763f83e1635ac9e5d21939634184ddfb6a3482",
+      "pdf_page": 263,
+      "pdf_page_end": 263,
+      "printed_page": 30,
+      "printed_page_end": 30,
+      "volume": 2,
+      "src_start": 833610,
+      "src_end": 833962,
+      "w_start": 150213,
+      "w_end": 150278,
+      "words": 65,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "theodoros-century-073"
     },
     "theodoros-century-097": {
       "book": "philokalia",
@@ -5831,7 +6052,7 @@
       "w_start": 152752,
       "w_end": 152822,
       "words": 70,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theodoros-century-097"
     },
     "theognostos-practice-012": {
@@ -5848,7 +6069,7 @@
       "w_start": 283786,
       "w_end": 283841,
       "words": 56,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theognostos-practice-012"
     },
     "theognostos-practice-048": {
@@ -5865,7 +6086,7 @@
       "w_start": 287553,
       "w_end": 287590,
       "words": 37,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theognostos-practice-048"
     },
     "theoliptos-innerwork-p0181": {
@@ -5882,7 +6103,7 @@
       "w_start": 504703,
       "w_end": 504764,
       "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theoliptos-innerwork-p0181"
     },
     "theoliptos-innerwork-p0185": {
@@ -5899,7 +6120,7 @@
       "w_start": 506421,
       "w_end": 506492,
       "words": 71,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theoliptos-innerwork-p0185"
     },
     "theophan-sl-04-01": {
@@ -5916,7 +6137,7 @@
       "w_start": 10092,
       "w_end": 10125,
       "words": 33,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-04-01"
     },
     "theophan-sl-06-01": {
@@ -5933,7 +6154,7 @@
       "w_start": 12473,
       "w_end": 12533,
       "words": 60,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-06-01"
     },
     "theophan-sl-09-01": {
@@ -5950,7 +6171,7 @@
       "w_start": 16224,
       "w_end": 16284,
       "words": 60,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-09-01"
     },
     "theophan-sl-15-01": {
@@ -5967,7 +6188,7 @@
       "w_start": 24136,
       "w_end": 24180,
       "words": 44,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-15-01"
     },
     "theophan-sl-18-01": {
@@ -5984,7 +6205,7 @@
       "w_start": 27177,
       "w_end": 27231,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-18-01"
     },
     "theophan-sl-19-01": {
@@ -6001,7 +6222,7 @@
       "w_start": 29152,
       "w_end": 29217,
       "words": 65,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-19-01"
     },
     "theophan-sl-25-01": {
@@ -6018,7 +6239,7 @@
       "w_start": 36801,
       "w_end": 36867,
       "words": 66,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-25-01"
     },
     "theophan-sl-28-01": {
@@ -6035,7 +6256,7 @@
       "w_start": 40439,
       "w_end": 40515,
       "words": 76,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-28-01"
     },
     "theophan-sl-32-01": {
@@ -6052,7 +6273,7 @@
       "w_start": 46546,
       "w_end": 46637,
       "words": 91,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-32-01"
     },
     "theophan-sl-36-01": {
@@ -6069,7 +6290,7 @@
       "w_start": 50834,
       "w_end": 50883,
       "words": 49,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-36-01"
     },
     "theophan-sl-37-01": {
@@ -6086,7 +6307,7 @@
       "w_start": 53232,
       "w_end": 53269,
       "words": 37,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-37-01"
     },
     "theophan-sl-42-01": {
@@ -6103,7 +6324,7 @@
       "w_start": 58068,
       "w_end": 58118,
       "words": 50,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-42-01"
     },
     "theophan-sl-45-01": {
@@ -6120,7 +6341,7 @@
       "w_start": 61339,
       "w_end": 61372,
       "words": 33,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-45-01"
     },
     "theophan-sl-46-01": {
@@ -6137,7 +6358,7 @@
       "w_start": 63080,
       "w_end": 63131,
       "words": 51,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-46-01"
     },
     "theophan-sl-50-01": {
@@ -6154,7 +6375,7 @@
       "w_start": 67911,
       "w_end": 67970,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-50-01"
     },
     "theophan-sl-54-01": {
@@ -6171,7 +6392,7 @@
       "w_start": 71502,
       "w_end": 71576,
       "words": 74,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-54-01"
     },
     "theophan-sl-57-01": {
@@ -6188,7 +6409,7 @@
       "w_start": 75720,
       "w_end": 75760,
       "words": 40,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-57-01"
     },
     "theophan-sl-60-01": {
@@ -6205,7 +6426,7 @@
       "w_start": 80469,
       "w_end": 80551,
       "words": 82,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-60-01"
     },
     "theophan-sl-71-01": {
@@ -6222,7 +6443,7 @@
       "w_start": 90778,
       "w_end": 90835,
       "words": 57,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-71-01"
     },
     "theophan-sl-75-01": {
@@ -6239,7 +6460,7 @@
       "w_start": 94302,
       "w_end": 94364,
       "words": 62,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-75-01"
     },
     "theophan-sl-78-01": {
@@ -6256,7 +6477,7 @@
       "w_start": 97175,
       "w_end": 97233,
       "words": 58,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-78-01"
     },
     "theophan-sl-79-01": {
@@ -6273,7 +6494,7 @@
       "w_start": 98918,
       "w_end": 99005,
       "words": 87,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "theophan-sl-79-01"
     },
     "unseen-warfare-1-06-p0032": {
@@ -6290,7 +6511,7 @@
       "w_start": 6343,
       "w_end": 6402,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-1-06-p0032"
     },
     "unseen-warfare-1-09-p0041": {
@@ -6307,7 +6528,7 @@
       "w_start": 8015,
       "w_end": 8073,
       "words": 58,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-1-09-p0041"
     },
     "unseen-warfare-1-16-p0077": {
@@ -6324,7 +6545,7 @@
       "w_start": 16464,
       "w_end": 16528,
       "words": 64,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-1-16-p0077"
     },
     "unseen-warfare-1-19-p0090": {
@@ -6341,7 +6562,7 @@
       "w_start": 19159,
       "w_end": 19246,
       "words": 87,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-1-19-p0090"
     },
     "unseen-warfare-1-25-p0126": {
@@ -6358,7 +6579,7 @@
       "w_start": 28590,
       "w_end": 28664,
       "words": 74,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-1-25-p0126"
     },
     "unseen-warfare-1-40-p0202": {
@@ -6375,7 +6596,7 @@
       "w_start": 46818,
       "w_end": 46871,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-1-40-p0202"
     },
     "unseen-warfare-1-47-p0236": {
@@ -6392,7 +6613,7 @@
       "w_start": 54066,
       "w_end": 54142,
       "words": 76,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-1-47-p0236"
     },
     "unseen-warfare-1-51-p0254": {
@@ -6409,8 +6630,25 @@
       "w_start": 58172,
       "w_end": 58211,
       "words": 39,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-1-51-p0254"
+    },
+    "unseen-warfare-2-05-p0291": {
+      "book": "unseen_warfare",
+      "sha256": "85563d69832b2d9036836ad01c5468636d9791235e179b3e8dcbe73f2e4e536e",
+      "book_sha256": "c7b0228c196b86c7e04ab732839f33d85879e89aa3759f458983e6512a3e5ac0",
+      "pdf_page": 291,
+      "pdf_page_end": 291,
+      "printed_page": 291,
+      "printed_page_end": 291,
+      "volume": null,
+      "src_start": 371937,
+      "src_end": 372325,
+      "w_start": 67317,
+      "w_end": 67387,
+      "words": 70,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "unseen-warfare-2-05-p0291"
     },
     "unseen-warfare-2-07-p0301": {
       "book": "unseen_warfare",
@@ -6426,7 +6664,7 @@
       "w_start": 69714,
       "w_end": 69770,
       "words": 56,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-2-07-p0301"
     },
     "unseen-warfare-2-20-p0348": {
@@ -6443,7 +6681,7 @@
       "w_start": 78608,
       "w_end": 78647,
       "words": 39,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-2-20-p0348"
     },
     "unseen-warfare-2-23-p0359": {
@@ -6460,7 +6698,7 @@
       "w_start": 81077,
       "w_end": 81124,
       "words": 47,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "unseen-warfare-2-23-p0359"
     },
     "ward-agathon-004": {
@@ -6477,7 +6715,7 @@
       "w_start": 16467,
       "w_end": 16497,
       "words": 30,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-agathon-004"
     },
     "ward-alonius-001": {
@@ -6494,7 +6732,7 @@
       "w_start": 22469,
       "w_end": 22495,
       "words": 26,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-alonius-001"
     },
     "ward-anthony-004": {
@@ -6511,7 +6749,7 @@
       "w_start": 8549,
       "w_end": 8582,
       "words": 33,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-anthony-004"
     },
     "ward-anthony-007": {
@@ -6528,7 +6766,7 @@
       "w_start": 8646,
       "w_end": 8681,
       "words": 35,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-anthony-007"
     },
     "ward-anthony-009": {
@@ -6545,7 +6783,7 @@
       "w_start": 8707,
       "w_end": 8736,
       "words": 29,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-anthony-009"
     },
     "ward-anthony-032": {
@@ -6562,7 +6800,7 @@
       "w_start": 10897,
       "w_end": 10914,
       "words": 17,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-anthony-032"
     },
     "ward-anthony-035": {
@@ -6579,7 +6817,7 @@
       "w_start": 11187,
       "w_end": 11235,
       "words": 48,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-anthony-035"
     },
     "ward-arsenius-001": {
@@ -6596,7 +6834,7 @@
       "w_start": 11463,
       "w_end": 11501,
       "words": 38,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-arsenius-001"
     },
     "ward-arsenius-013": {
@@ -6613,7 +6851,7 @@
       "w_start": 12031,
       "w_end": 12089,
       "words": 58,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-arsenius-013"
     },
     "ward-arsenius-040": {
@@ -6630,7 +6868,7 @@
       "w_start": 15454,
       "w_end": 15482,
       "words": 28,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-arsenius-040"
     },
     "ward-benjamin-004": {
@@ -6647,7 +6885,7 @@
       "w_start": 25460,
       "w_end": 25493,
       "words": 33,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-benjamin-004"
     },
     "ward-bessarion-007": {
@@ -6664,7 +6902,7 @@
       "w_start": 24683,
       "w_end": 24711,
       "words": 28,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-bessarion-007"
     },
     "ward-bessarion-011": {
@@ -6681,8 +6919,25 @@
       "w_start": 24819,
       "w_end": 24840,
       "words": 21,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-bessarion-011"
+    },
+    "ward-copres-002": {
+      "book": "ward",
+      "sha256": "202d5d9485ee36d234cb273f421feac1af12ef4769dbece8450dbb058c9f85f7",
+      "book_sha256": "0a15a501acda366d664e75d7186bc0bace23ce4501d51ae36db204e1e9877f97",
+      "pdf_page": 152,
+      "pdf_page_end": 152,
+      "printed_page": 118,
+      "printed_page_end": 118,
+      "volume": null,
+      "src_start": 281391,
+      "src_end": 281464,
+      "w_start": 53338,
+      "w_end": 53349,
+      "words": 11,
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
+      "id": "ward-copres-002"
     },
     "ward-elias-003": {
       "book": "ward",
@@ -6698,7 +6953,7 @@
       "w_start": 34831,
       "w_end": 34854,
       "words": 23,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-elias-003"
     },
     "ward-epiphanius-003": {
@@ -6715,7 +6970,7 @@
       "w_start": 29943,
       "w_end": 30026,
       "words": 83,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-epiphanius-003"
     },
     "ward-epiphanius-016": {
@@ -6732,7 +6987,7 @@
       "w_start": 30600,
       "w_end": 30632,
       "words": 32,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-epiphanius-016"
     },
     "ward-isaac-cells-009": {
@@ -6749,7 +7004,7 @@
       "w_start": 46668,
       "w_end": 46706,
       "words": 38,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-isaac-cells-009"
     },
     "ward-isidore-pelusia-001": {
@@ -6766,7 +7021,7 @@
       "w_start": 45671,
       "w_end": 45724,
       "words": 53,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-isidore-pelusia-001"
     },
     "ward-john-dwarf-021": {
@@ -6783,7 +7038,7 @@
       "w_start": 42480,
       "w_end": 42511,
       "words": 31,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-john-dwarf-021"
     },
     "ward-john-dwarf-027": {
@@ -6800,7 +7055,7 @@
       "w_start": 42758,
       "w_end": 42792,
       "words": 34,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-john-dwarf-027"
     },
     "ward-joseph-panephysis-002": {
@@ -6817,7 +7072,7 @@
       "w_start": 47265,
       "w_end": 47302,
       "words": 37,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-joseph-panephysis-002"
     },
     "ward-lucius-001": {
@@ -6834,7 +7089,7 @@
       "w_start": 53776,
       "w_end": 53828,
       "words": 52,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-lucius-001"
     },
     "ward-macarius-alex-002": {
@@ -6851,7 +7106,7 @@
       "w_start": 66984,
       "w_end": 67051,
       "words": 67,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-macarius-alex-002"
     },
     "ward-macarius-great-019": {
@@ -6868,7 +7123,7 @@
       "w_start": 58110,
       "w_end": 58174,
       "words": 64,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-macarius-great-019"
     },
     "ward-macarius-great-027": {
@@ -6885,7 +7140,7 @@
       "w_start": 58989,
       "w_end": 59037,
       "words": 48,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-macarius-great-027"
     },
     "ward-macarius-great-032": {
@@ -6902,7 +7157,7 @@
       "w_start": 59288,
       "w_end": 59342,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-macarius-great-032"
     },
     "ward-matoes-002": {
@@ -6919,7 +7174,7 @@
       "w_start": 63372,
       "w_end": 63403,
       "words": 31,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-matoes-002"
     },
     "ward-moses-002": {
@@ -6936,7 +7191,7 @@
       "w_start": 61464,
       "w_end": 61561,
       "words": 97,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-moses-002"
     },
     "ward-moses-006": {
@@ -6953,7 +7208,7 @@
       "w_start": 61888,
       "w_end": 61921,
       "words": 33,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-moses-006"
     },
     "ward-or-015": {
@@ -6970,7 +7225,7 @@
       "w_start": 101516,
       "w_end": 101565,
       "words": 49,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-or-015"
     },
     "ward-poemen-027": {
@@ -6987,7 +7242,7 @@
       "w_start": 73152,
       "w_end": 73196,
       "words": 44,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-poemen-027"
     },
     "ward-poemen-064": {
@@ -7004,7 +7259,7 @@
       "w_start": 75096,
       "w_end": 75150,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-poemen-064"
     },
     "ward-poemen-184": {
@@ -7021,7 +7276,7 @@
       "w_start": 82199,
       "w_end": 82253,
       "words": 54,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-poemen-184"
     },
     "ward-sarah-001": {
@@ -7038,7 +7293,7 @@
       "w_start": 96259,
       "w_end": 96293,
       "words": 34,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-sarah-001"
     },
     "ward-sarah-005": {
@@ -7055,7 +7310,7 @@
       "w_start": 96465,
       "w_end": 96505,
       "words": 40,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-sarah-005"
     },
     "ward-silvanus-006": {
@@ -7072,7 +7327,7 @@
       "w_start": 94054,
       "w_end": 94091,
       "words": 37,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-silvanus-006"
     },
     "ward-silvanus-011": {
@@ -7089,7 +7344,7 @@
       "w_start": 94374,
       "w_end": 94405,
       "words": 31,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-silvanus-011"
     },
     "ward-sisoes-005": {
@@ -7106,7 +7361,7 @@
       "w_start": 89586,
       "w_end": 89636,
       "words": 50,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-sisoes-005"
     },
     "ward-syncletica-013": {
@@ -7123,7 +7378,7 @@
       "w_start": 97801,
       "w_end": 97828,
       "words": 27,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-syncletica-013"
     },
     "ward-syncletica-019": {
@@ -7140,7 +7395,7 @@
       "w_start": 98056,
       "w_end": 98116,
       "words": 60,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-syncletica-019"
     },
     "ward-theodora-002": {
@@ -7157,7 +7412,7 @@
       "w_start": 39451,
       "w_end": 39510,
       "words": 59,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-theodora-002"
     },
     "ward-theodora-004": {
@@ -7174,7 +7429,7 @@
       "w_start": 39714,
       "w_end": 39749,
       "words": 35,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-theodora-004"
     },
     "ward-theodora-010": {
@@ -7191,7 +7446,7 @@
       "w_start": 40158,
       "w_end": 40198,
       "words": 40,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-theodora-010"
     },
     "ward-theophilus-005": {
@@ -7208,7 +7463,7 @@
       "w_start": 39268,
       "w_end": 39294,
       "words": 26,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "ward-theophilus-005"
     },
     "zosimas-refl-02": {
@@ -7225,7 +7480,7 @@
       "w_start": 40020,
       "w_end": 40065,
       "words": 45,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "zosimas-refl-02"
     },
     "zosimas-refl-04": {
@@ -7242,7 +7497,7 @@
       "w_start": 41491,
       "w_end": 41527,
       "words": 36,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "zosimas-refl-04"
     },
     "zosimas-refl-11": {
@@ -7259,7 +7514,7 @@
       "w_start": 46555,
       "w_end": 46618,
       "words": 63,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "zosimas-refl-11"
     },
     "zosimas-refl-13": {
@@ -7276,9 +7531,9 @@
       "w_start": 48076,
       "w_end": 48137,
       "words": 61,
-      "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3",
+      "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068",
       "id": "zosimas-refl-13"
     }
   },
-  "verifier_sha256": "0d46d3dc3daa5894ec7b8dba082ff1cbb2922ae485f709a2f7e08ff8497ce3e3"
+  "verifier_sha256": "2dc085b6d63f6a3813053ea5bebd772d4b7d1657062aa718de6877561372e068"
 }

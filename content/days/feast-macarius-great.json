@@ -37,8 +37,8 @@
       {
         "id": "s1",
         "ref": "Matt 6:7-8",
-        "tr": "kjv",
-        "quote": "use not vain repetitions, as the heathen do: for they think that they shall be heard for their much speaking. Be not ye therefore like unto them: for your Father knoweth what things ye have need of, before ye ask him",
+        "tr": "rsv",
+        "quote": "do not heap up empty phrases as the Gentiles do; for they think that they will be heard for their many words. Do not be like them, for your Father knows what you need before you ask him",
         "allusion_keywords": null
       },
       {
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Macarius the Great 19, Evagrios On Prayer 34 and Ladder 28.10 read in context. Life facts (founder of Scetis, †c. 390) agree with Ward's headnote and saints.json. Matt 6:7-8 and Ps 142:6 verified.",
+      "notes": "Accepted. Macarius the Great 19, Evagrios On Prayer 34 and Ladder 28.10 read in context. Life facts (founder of Scetis, †c. 390) agree with Ward's headnote and saints.json. Matt 6:7-8 and Ps 142:6 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

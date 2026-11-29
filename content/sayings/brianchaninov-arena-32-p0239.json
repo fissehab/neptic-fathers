@@ -1,0 +1,100 @@
+{
+  "id": "brianchaninov-arena-32-p0239",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 32,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 32"
+  },
+  "excerpt": {
+    "text": "Slaves of God! Know for certain that the troubles that befall you come not of themselves but by God's permission; so take all possible care to bear them with patience and perseverance, offering praise and thanksgiving for them to God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 239,
+      "printed_end": 239,
+      "pdf": 239,
+      "scheme": "pdf-edition"
+    }
+  },
+  "source_note": null,
+  "teaching": "Troubles come by God's permission, so bear them patiently and offer God praise and thanksgiving for them.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving",
+    "providence",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "use-of-temptations",
+    "trials-as-gifts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {
+    "standalone": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "An address with its own subject.",
+      "reviewer_why": "Direct address, no outside referent."
+    },
+    "complete": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Ground and counsel together.",
+      "reviewer_why": "Premise (God's permission) and counsel (patience, thanksgiving) complete."
+    },
+    "edifying": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "A direct counsel for trials.",
+      "reviewer_why": "Clear practical counsel."
+    },
+    "central": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "His chapter on troubles as God's instrument.",
+      "reviewer_why": "Praise and thanksgiving for troubles is the conclusion of the counsel."
+    },
+    "memorable": {
+      "curator": 4,
+      "reviewer": 4,
+      "curator_why": "Vocative 'Slaves of God!'",
+      "reviewer_why": "'Slaves of God!' and its plainness carry it."
+    },
+    "undistorted": {
+      "curator": 5,
+      "reviewer": 5,
+      "curator_why": "Cut at a sentence end; the next sentence warns against resisting trials, consistent with this.",
+      "reviewer_why": "Following sentence on resisting troubles agrees with it."
+    }
+  },
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Reviewer: Ch. 32 p. 239: his direct exhortation after the discussion of evil serving God's providence; own words, no quotation.",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-28"
+  },
+  "audio": null
+}

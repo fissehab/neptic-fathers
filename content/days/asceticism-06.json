@@ -37,15 +37,15 @@
       {
         "id": "s1",
         "ref": "1 Tim 6:8",
-        "tr": "kjv",
-        "quote": "And having food and raiment let us be therewith content",
+        "tr": "rsv",
+        "quote": "if we have food and clothing, with these we shall be content",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Matt 13:46",
-        "tr": "kjv",
-        "quote": "Who, when he had found one pearl of great price, went and sold all that he had, and bought it",
+        "tr": "rsv",
+        "quote": "who, on finding one pearl of great value, went and sold all that he had and bought it",
         "allusion_keywords": null
       }
     ],
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Neilos (Ascetic Discourse, PDF 173), Macarius Hom. 5.6 and Isaac Hom. 3 read in context. 1 Tim 6:8 and Matt 13:46 verified. Fixed in place: Neilos says superfluous possessions 'are an obstacle to virtue, and are strongly condemned'; our softening 'not evil in themselves' was removed.",
+      "notes": "Accepted. Neilos (Ascetic Discourse, PDF 173), Macarius Hom. 5.6 and Isaac Hom. 3 read in context. 1 Tim 6:8 and Matt 13:46 verified. Fixed in place: Neilos says superfluous possessions 'are an obstacle to virtue, and are strongly condemned'; our softening 'not evil in themselves' was removed. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

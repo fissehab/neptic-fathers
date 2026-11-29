@@ -15,7 +15,7 @@
       "role": "deepening"
     },
     {
-      "id": "cassian-conf-02-23",
+      "id": "cassian-conf-05-10",
       "role": "application"
     }
   ],
@@ -24,70 +24,70 @@
   "seasons": [
     "great-lent"
   ],
-  "context_note": "St Peter of Damaskos, a twelfth-century Byzantine monk, wrote the Twenty-four Discourses found in the third volume of the Philokalia; this one is on the remembrance of Christ's sufferings. Abba Poemen of Scetis, the fifth-century Egyptian elder most often quoted in the Sayings of the Desert Fathers, answers a fellow abba who asks why others treat their bodies so harshly. Abba Moses of Scetis, speaking in the second of St John Cassian's Conferences, describes the measure of fasting approved by the Fathers. Ascesis is the Greek word for the disciplined labour of the Christian life.",
+  "context_note": "St Peter of Damaskos, a twelfth-century Byzantine monk, wrote the Twenty-four Discourses found in the third volume of the Philokalia; this one is on the remembrance of Christ's sufferings. Abba Poemen of Scetis, the fifth-century Egyptian elder most often quoted in the Sayings of the Desert Fathers, answers a fellow abba who asks why others treat their bodies so harshly. Abba Serapion, speaking in the fifth of St John Cassian's Conferences, on the eight principal faults, shows how the passions are linked. Ascesis is the Greek word for the disciplined labour of the Christian life.",
   "meditation": {
     "meanings": {
       "peter-discourses-p0238": "Ascetic practice is not the goal but the soil from which, with God's help, purity of intellect and union with God grow.",
       "ward-poemen-184": "The Fathers were taught to put to death the passions, not the body.",
-      "cassian-conf-02-23": "The approved measure is to eat each day yet rise a little hungry, so that neither fasting nor fullness disturbs the mind."
+      "cassian-conf-05-10": "The passions hang together like a chain, so the struggle begins with the body's appetite: gluttony is chastised first, and the others are loosened in turn."
     },
     "paragraphs": [
-      "St Peter of Damaskos sets ascetic labour in its proper place. Fasting, vigil and toil are good, but they are the earth and not the fruit; tilled with time, labour and the help of God, they bear the purity of intellect and the union with God for which they exist. Abba Poemen names the true target. Found washing his feet, he tells Abba Isaac that the Fathers were taught to kill their passions, not their bodies. The body is not the enemy; it is the passions that must die. Abba Moses then gives the measure that follows from this: daily food taken together with daily hunger, so that the mind is neither weakened by exhausting fasts nor weighed down by fullness. The fast serves the mind's freedom for God, and so it is kept steadily rather than violently.",
-      "The Apostle Paul writes in the same spirit: [[s1]]. He does not despise bodily discipline; he gives it its rank beneath godliness, which is its purpose. And when he speaks of what must die, he names the passions: [[s2]]. This is what Abba Poemen was taught, the crucifixion of the passions in a body that is honoured as God's creation. As the Fast unfolds, the Fathers ask not how much we can endure but whether our fasting is tilling the soil in which the love of God can grow. The question for today is a simple one about measure."
+      "St Peter of Damaskos sets ascetic labour in its proper place. Fasting, vigil and toil are good, but they are the earth and not the fruit; tilled with time, labour and the help of God, they bear the purity of intellect and the union with God for which they exist. Abba Poemen names the true target. Found washing his feet, he tells Abba Isaac that the Fathers were taught to kill their passions, not their bodies. The body is not the enemy; it is the passions that must die. Abba Serapion shows where that dying begins. The passions hang together like a chain: listlessness is overcome by first mastering dejection, dejection by expelling anger, anger by trampling on covetousness, covetousness by checking lust, and lust by chastising gluttony. The fast is the first link, not because the body is evil, but because the struggle with the passions begins at the table.",
+      "The Apostle Paul writes in the same spirit: [[s1]]. He does not despise bodily discipline; he gives it its rank beneath godliness, which is its purpose. And when he speaks of what must die, he names the passions: [[s2]]. This is what Abba Poemen was taught, the crucifixion of the passions in a body that is honoured as God's creation. Whenever we fast, the Fathers ask not how much we can endure but whether our fasting is tilling the soil in which the love of God can grow. The question for today is where our fasting is aimed."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "1 Tim 4:8",
-        "tr": "kjv",
-        "quote": "For bodily exercise profiteth little: but godliness is profitable unto all things",
+        "tr": "rsv",
+        "quote": "for while bodily training is of some value, godliness is of value in every way",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "Gal 5:24",
-        "tr": "kjv",
-        "quote": "And they that are Christ's have crucified the flesh with the affections and lusts",
+        "tr": "rsv",
+        "quote": "And those who belong to Christ Jesus have crucified the flesh with its passions and desires",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "Is my fasting today aimed at my passions rather than my body, and is it kept with a steady measure?",
+  "question": "When I fast, is my fasting aimed at my passions rather than my body, beginning with my appetite at the table?",
   "coherence": {
-    "agreement": "Ascetic practice is the soil, not the fruit, which is purity of intellect and union with God; we are taught to kill not our bodies but our passions, so the fathers' measure is to eat daily yet rise a little hungry.",
+    "agreement": "Ascetic labour is the soil, not the fruit, which is purity of intellect and union with God; its target is the passions, not the body; and the passions are uprooted in order, beginning from the belly.",
     "roles": {
-      "core": "St Peter of Damaskos gives the core: ascetic practice is not the real task but the earth from which, by God's help, the fruit comes: purity of intellect and union with God.",
-      "deepening": "St Poemen deepens it: 'We have not been taught to kill our bodies, but to kill our passions.'",
-      "application": "Abba Moses in Cassian applies it: the fathers' measure is that daily hunger go with daily meals, so that the mind neither faints from fasting nor is weighed down by eating."
+      "core": "St Peter of Damaskos gives the core: ascetic practice is not the real task but the earth from which, with God's help, the fruit comes: purity of intellect and union with God.",
+      "deepening": "St Poemen deepens it: the Fathers were taught to put to death not the body but the passions.",
+      "application": "Abba Serapion in Cassian applies it: the passions hang together like a chain, so each is overcome by first cutting off the one beneath it, and the struggle begins with gluttony."
     },
-    "no_distortion": "Poemen's 'body' is honoured (body-temple); Moses' moderation is discernment, not laxity.",
+    "no_distortion": "Poemen's 'body' is honoured (body-temple); Serapion's chastising of gluttony is the first step against the passions, not contempt for the body; his 'anger' is the passion (anger-passion).",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
       "voices": 4,
-      "fit": 5,
+      "fit": 4,
       "why": {
-        "same_teaching": "All three concern the right aim and measure of asceticism.",
-        "agreement": "Fully consistent.",
-        "progression": "Purpose, rule, measure.",
-        "voices": "Byzantine and desert voices: two buckets.",
-        "fit": "Similar length."
+        "same_teaching": "All three concern the aim of ascesis: Peter's soil and fruit, Poemen's passions rather than bodies, and Serapion's order for overcoming the passions.",
+        "agreement": "Consistent: Serapion's chain presupposes Poemen's point that the passions, not the body, are the target, and both serve Peter's goal of a purified intellect.",
+        "progression": "Purpose of ascesis, its right target, then a practical order of battle beginning with the belly.",
+        "voices": "Three Fathers (peter-damaskos, poemen, serapion-cassian) in two buckets: Byzantine and Egyptian desert.",
+        "fit": "Comparable length; Serapion's list is a practical order rather than a personal counsel."
       }
     },
     "reviewer": {
-      "same_teaching": 5,
+      "same_teaching": 4,
       "agreement": 5,
       "progression": 4,
       "voices": 4,
       "fit": 4,
       "why": {
-        "same_teaching": "Each says ascesis is a means: preparation, killing passions not the body, measured daily abstinence.",
-        "agreement": "No tension: Poemen's 'kill passions, not bodies' sharpens Peter's 'not the fruit but the earth'.",
-        "progression": "Goal, then the right target, then the daily measure.",
-        "voices": "Three different Fathers (peter-damaskos, poemen, moses-cassian); 2 era buckets (byzantine-neptic, egyptian-desert).",
-        "fit": "Cassian's text opens 'Wherefore' and ends without a full stop; the tone is comparable."
+        "same_teaching": "Ascesis as a means aimed at the passions: Peter's soil not fruit, Poemen's 'kill passions, not bodies', and Serapion's order for uprooting the passions, which begins with gluttony.",
+        "agreement": "Consistent: Serapion's chain assumes what Poemen says, that the passions are the target, and starts with the belly as the root. 'Anger' is the passion.",
+        "progression": "Ascesis as preparation, then its true target, then where to begin (chastise gluttony first and work up the chain). Serapion's list is a practical order rather than a personal counsel.",
+        "voices": "Three different Fathers (peter-damaskos, poemen, serapion-cassian); 2 era buckets (byzantine-neptic, egyptian-desert).",
+        "fit": "Serapion opens on 'Wherefore', a light link; the length is comparable."
       }
     }
   },
@@ -95,13 +95,13 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": "Set reviewer (fresh review after fix round 1): accept (minimum 4); every saying read in its source context.",
       "code": null,
       "date": "2026-11-28"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Peter of Damaskos (Discourse IX, end), Poemen 184 and Cassian Conf. 2.23 read in context. 1 Tim 4:8 and Gal 5:24 verified; reading 'affections' as the passions is patristic. 'As the Fast unfolds' fits the great-lent season.",
+      "notes": "Accepted. Peter of Damaskos (Discourse IX, end), Poemen 184 read in context (original review; Cassian 2.23 has since been replaced, see below). fix round 1 re-check (2026-11-28): Cassian 5.10 (Abba Serapion, Conference 5, ch. 10, Gibson p. 145) read in context: the six faults are linked in a chain and gluttony is chastised first; the meditation's chain (listlessness/accidie, dejection, anger, covetousness, lust/fornication, gluttony) follows the text exactly, and 'not because the body is evil' keeps Poemen's point. Context note (Serapion, fifth Conference, eight principal faults) correct. 1 Tim 4:8 and Gal 5:24 now RSV ('its passions and desires' names the passions directly). 'Whenever we fast' and the new question are season-neutral. Still accepted. Stale selection metadata (coherence.no_distortion and reviewer.why still name Moses/Conf. 2.23) is returned for the curator; not theological.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,18 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "set-rereview",
+        "by": "lead",
+        "state": "saying replaced in fix round 1; reviewer half reset to pending for a fresh set review",
         "date": "2026-11-28"
       }
     ]

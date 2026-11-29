@@ -1,10 +1,26 @@
-/* Self-hosted fonts (SIL OFL 1.1; see fonts/LICENSES.md). 78.9 KB in all. */
+/* Self-hosted fonts (SIL OFL 1.1; see fonts/LICENSES.md). About 132 KB in all (budget 150 KB). */
 @font-face {
   font-family: "EB Garamond";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
   src: url(../fonts/eb-garamond-400-latin.woff2) format("woff2");
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-italic-400-latin.woff2) format("woff2");
+}
+/* SemiBold italic, Latin letters and punctuation only: the day's theme words
+   inside the sayings (.nf-theme-word). A real face, never synthesised. */
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-semibold-italic-latin.woff2) format("woff2");
 }
 @font-face {
   font-family: "Literata";
@@ -19,4 +35,16 @@
   font-weight: 400;
   font-display: swap;
   src: url(../fonts/literata-italic-400-latin.woff2) format("woff2");
+}
+/* The dagger, double dagger and the hedera ornaments are not in Literata or in
+   the system UI fonts. This face lends them from the bundled EB Garamond and
+   heads every font stack (tokens.css), so "†1867" and ❧ always render from our
+   own files. The unicode-range keeps it from being used for anything else. */
+@font-face {
+  font-family: "NF Glyphs";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-400-latin.woff2) format("woff2");
+  unicode-range: U+2020-2021, U+2619, U+2766-2767;
 }

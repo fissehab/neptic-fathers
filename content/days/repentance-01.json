@@ -45,8 +45,8 @@
       {
         "id": "s2",
         "ref": "Phil 3:13",
-        "tr": "kjv",
-        "quote": "forgetting those things which are behind, and reaching forth unto those things which are before"
+        "tr": "rsv",
+        "quote": "forgetting what lies behind and straining forward to what lies ahead"
       }
     ],
     "fathers": []
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one fix in our words. Climacus 5.1, John of Karpathos 57 and Abba Silvanus 11 agree. Fixed in place: paragraph 2 attributed to Silvanus the idea that the new start is 'God's gift', whereas his saying stresses labour ('if he works hard'); now 'a new beginning is always within reach of the one who labours, and the Psalm shows that the change is the work of God's right hand' (Ps 76:10, 77:10 KJV). Phil 3:13 checked. Karpathos c. 7th c. per Philokalia.",
+      "notes": "Accepted with one fix in our words. Climacus 5.1, John of Karpathos 57 and Abba Silvanus 11 agree. Fixed in place: paragraph 2 attributed to Silvanus the idea that the new start is 'God's gift', whereas his saying stresses labour ('if he works hard'); now 'a new beginning is always within reach of the one who labours, and the Psalm shows that the change is the work of God's right hand' (Ps 76:10, 77:10 KJV). Phil 3:13 checked. Karpathos c. 7th c. per Philokalia. fix round 1 re-check (2026-11-28): Phil 3:13 RSV checked; fits. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -120,6 +120,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

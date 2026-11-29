@@ -51,7 +51,7 @@ MAX_OG_BYTES = 300 * 1024
 MAX_DESCRIPTION_SENTENCE = 150
 MAX_SHARED_SAYING_WORDS = 120
 RENDER_ORIGIN = "https://nf-build.invalid"
-CODE_VERSION = "og-1"  # bump to invalidate the OG cache when this file's drawing rules change
+CODE_VERSION = "og-2-palette"  # bump to invalidate the OG cache when this file's drawing rules change
 CODE_FILES = ("templates/og.html", "js/core/cardlayout.js", "js/ui/card.js", "js/ui/share.js")
 ROLE_LABELS = {"core": ("I", "The teaching"), "deepening": ("II", "Going deeper"), "application": ("III", "In practice")}
 MIME = {".js": "text/javascript", ".mjs": "text/javascript", ".html": "text/html", ".css": "text/css",
@@ -118,64 +118,414 @@ def display_person(s: dict, reg: Registries) -> dict | None:
     return reg.saints.get(s.get("speaker") or "") or reg.saints.get(s.get("saint") or "")
 
 
+# --- citation rules: Python twin of app/js/core/citation.js ------------------
+
+_LOCATOR_WORDS = re.compile(
+    r"\b(?:book|part|ch|chapter|homily|step|letter|discourse|conference|reflection|question|introduction|prologue|"
+    r"epilogue|saying)\b|[§¶]", re.I)
+
+
+def _norm(t: Any) -> str:
+    return re.sub(r"\s+", " ", str(t or "").lower()).strip()
+
+
+def _title_needles(work: dict | None) -> list[str]:
+    out: list[str] = []
+    for t in ((work or {}).get("title"), (work or {}).get("short_title")):
+        if not t:
+            continue
+        words = str(t).strip().split()
+        for n in range(len(words), 0, -1):
+            full = n == len(words)
+            if not full and (n < 3 or n / len(words) < 0.6):
+                break
+            cand = _norm(re.sub(r"[\s,:;.]+$", "", " ".join(words[:n])))
+            if cand and cand not in out:
+                out.append(cand)
+    return sorted(out, key=len, reverse=True)
+
+
+def _strip_author(label: str, names: list[str], kind: str | None) -> str:
+    out = label
+    for n in names:
+        if not n:
+            continue
+        name = re.escape(str(n).strip())
+        out = re.sub(rf"\s*\({name}\)\s*$", "", out, flags=re.I).strip()
+        lead = re.match(rf"^{name}(?:,\s*|\s+)(.+)$", out, flags=re.I)
+        if lead:
+            rest = lead.group(1).strip()
+            out = rest
+    return out
+
+
+def clean_label(label: Any, work: dict | None, names: list[str] | None = None, kind: str | None = None) -> str | None:
+    """The reference part of ref.label, without the work title or the author (citation.js cleanLabel)."""
+    raw = re.sub(r"\s+", " ", str(label or "")).strip()
+    if not raw:
+        return None
+    if work:
+        low = raw.lower()
+        for needle in _title_needles(work):
+            i, hit = low.find(needle), -1
+            while i != -1:
+                ok_before = i == 0 or re.search(r",\s*$", raw[:i]) is not None
+                nxt = raw[i + len(needle):i + len(needle) + 1]
+                ok_after = nxt == "" or re.match(r"[\s,:;.)]", nxt) is not None
+                if ok_before and ok_after:
+                    hit = i
+                    break
+                i = low.find(needle, i + 1)
+            if hit == -1:
+                continue
+            rest = re.sub(r"^[\s,:;.\u2013\u2014-]+", "", raw[hit + len(needle):]).strip()
+            if not rest:
+                return None
+            m = re.match(r"^(.*?)[\s,]+(\d+(?:\.\d+)*)$", rest)
+            if m and m.group(1) and not _LOCATOR_WORDS.search(m.group(1)):
+                rest = m.group(2)
+            raw = rest
+            break
+    raw = _strip_author(raw, names or [], kind)
+    return raw or None
+
+
+def _work_title(work: dict | None, fallback: str = "") -> str:
+    w = work or {}
+    return w.get("short_title") or w.get("title") or w.get("name") or fallback or ""
+
+
+def _work_full_title(work: dict | None, fallback: str = "") -> str:
+    w = work or {}
+    return w.get("title") or w.get("short_title") or w.get("name") or fallback or ""
+
+
+def _title_without_author(title: str, names: list[str]) -> str:
+    for n in names:
+        if not n:
+            continue
+        m = re.match(rf"^{re.escape(str(n).strip())},\s*(.+)$", title, flags=re.I)
+        if m:
+            return m.group(1)
+    return title
+
+
+def editor_names(person: dict | None, work: dict | None) -> str:
+    if not person:
+        return ""
+    ed = person.get("editors")
+    if isinstance(ed, list) and ed:
+        return f"{', '.join(ed[:-1])} and {ed[-1]}" if len(ed) > 1 else ed[0]
+    if isinstance(ed, str) and ed.strip():
+        return ed.strip()
+    titles = [_norm(t) for t in ((work or {}).get("title"), (work or {}).get("short_title")) if t]
+    name = person.get("name_line") or ""
+    if name and _norm(name) not in titles:
+        return name
+    m = re.match(r"^\s*(?:ed\.|edited by|eds\.)\s*(.+)$", person.get("descriptor") or "", flags=re.I)
+    if m:
+        return m.group(1).strip()
+    return name
+
+
+def _is_editor_descriptor(d: str | None) -> bool:
+    return re.match(r"^\s*(?:ed\.|eds\.|edited by)", d or "", flags=re.I) is not None
+
+
+def attribution(person: dict | None, *, host: dict | None = None, work: dict | None = None, fallback_name: str = "") -> dict:
+    if person and person.get("kind") == "editors":
+        return {"prefix": "Edited by", "name": editor_names(person, work),
+                "descriptor": None if _is_editor_descriptor(person.get("descriptor")) else (person.get("descriptor") or None),
+                "descriptor_short": person.get("descriptor_short") or None, "editors": True}
+    prefix = (person or {}).get("attribution_prefix") or None
+    if not prefix and host and person and host.get("id") != person.get("id") and host.get("name_line"):
+        prefix = f"As recounted by {host['name_line']}"
+    return {"prefix": prefix, "name": (person or {}).get("name_line") or fallback_name or "",
+            "descriptor": (person or {}).get("descriptor") or None,
+            "descriptor_short": (person or {}).get("descriptor_short") or (person or {}).get("era") or None,
+            "editors": False}
+
+
+def person_with_prefix(prefix: str | None, name: str) -> str:
+    p = str(prefix or "").strip()
+    if not p:
+        return name
+    if re.search(r"\b(to|by)$", p, flags=re.I):
+        return f"{p} {name}"
+    return f"{name}, {p[0].lower()}{p[1:]}"
+
+
+def name_forms(person: dict | None) -> list[str]:
+    if not person:
+        return []
+    out = [x for x in [person.get("name_line"), *(person.get("aliases") or [])] if x]
+    bare = re.sub(r"^(?:St|Saint|Abba|Fr|Pope|Amma)\s+", "", str(person.get("name_line") or ""))
+    if bare and bare != person.get("name_line"):
+        out.append(bare)
+    return out
+
+
+_ROMAN = [(1000, "M"), (900, "CM"), (500, "D"), (400, "CD"), (100, "C"), (90, "XC"), (50, "L"), (40, "XL"),
+          (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]
+
+
+def roman(n: Any) -> str:
+    try:
+        x = int(n)
+    except (TypeError, ValueError):
+        return str(n)
+    if x <= 0 or str(x) != str(n).strip():
+        return str(n)
+    out = ""
+    for v, r in _ROMAN:
+        while x >= v:
+            out += r
+            x -= v
+    return out
+
+
+def page_text(s: dict, work: dict | None = None) -> str:
+    """The page, only where the owner's copy has printed pages (citation.js pageText)."""
+    page = (s.get("excerpt") or {}).get("page") or {}
+    if (page.get("scheme") or "printed") != "printed" or page.get("printed") is None:
+        return ""
+    end = page.get("printed_end")
+    if end is not None and end != page.get("printed"):
+        return f"pp. {page['printed']}–{end}"
+    return f"p. {page['printed']}"
+
+
+def _T(text: Any) -> dict:
+    return {"text": str(text)}
+
+
+def _I(text: Any) -> dict:
+    return {"text": str(text), "i": True}
+
+
+def _num(x: Any) -> Any:
+    return None if x is None or x == "" else x
+
+
+_BOOK_TITLES = {
+    "ward": "Sayings of the Desert Fathers", "ladder": "The Ladder", "isaac": "Ascetical Homilies", "cassian": "Conferences",
+    "macarius": "Fifty Spiritual Homilies", "silouan": "St Silouan the Athonite", "theophan_spiritual_life": "The Spiritual Life",
+    "arena": "The Arena", "unseen_warfare": "Unseen Warfare", "isaiah_scetis": "Ascetic Discourses", "matthew": "Orthodox Prayer Life",
+}
+
+
+def _cite_title(work: dict | None, s: dict) -> str:
+    if work and work.get("cite_title"):
+        return work["cite_title"]
+    book = work and (work.get("book") or work.get("id"))
+    if book in _BOOK_TITLES:
+        return _BOOK_TITLES[book]
+    return _work_title(work, s.get("work_title") or str(s.get("work") or ""))
+
+
+def _join(section: Any) -> list[dict]:
+    if section is None or section == "":
+        return []
+    return [_T(f" {section}")] if re.match(r"\d|[IVXL]+\.\d", str(section)) else [_T(f", {section}")]
+
+
+def _reference_parts(s: dict, work: dict | None, person: dict | None) -> tuple[list[dict], Any]:
+    ref = s.get("ref") or {}
+    book = (work.get("book") or work.get("id")) if work else None
+    title = _cite_title(work, s)
+    label = str(ref.get("label") or "").strip()
+    n, para = _num(ref.get("number")), _num(ref.get("paragraph"))
+    dotted = (f"{n}.{para}" if para is not None else f"{n}") if n is not None else None
+    if book == "philokalia":
+        sec = clean_label(label, work, name_forms(person), ref.get("kind"))
+        return [_T(work.get("short_title") or work.get("title")), *_join(sec)], ref.get("volume")
+    if book == "ward":
+        sec = re.sub(r"^(?:Abba|Amma|St|Saint)\s+", "", label)
+        first = str(ref.get("abba") or "").split("-")[0]
+        if first and first.lower() not in sec.lower():
+            sec = f"{first[0].upper()}{first[1:]}, {sec}"
+        return [_I(title), *_join(sec or None)], None
+    if book == "ladder":
+        m = re.match(r"^Step\s+(\d+)[.,]\s*(\d+)$", label)
+        sec = f"Step {m.group(1)}.{m.group(2)}" if m else (label or (f"Step {dotted}" if dotted else None))
+        return [_I(title), *_join(sec)], None
+    if book in ("isaac", "isaiah_scetis"):
+        return [_I(title), *_join(n)], None
+    if book == "cassian":
+        parts = [_I(title), *_join(dotted if dotted else label)]
+        who = re.search(r"\(([^)]+)\)\s*$", label)
+        if who and not any(x.lower() == who.group(1).lower() for x in name_forms(person)):
+            parts.append(_T(f" ({who.group(1)})"))
+        return parts, None
+    if book == "macarius":
+        return [_I(title), *_join(dotted if dotted else label)], None
+    if book == "theophan_spiritual_life":
+        return [_I(title), *_join(f"Letter {n}" if n is not None else label)], None
+    if book == "arena":
+        return [_I(title), *_join(label or None)], None
+    if book == "unseen_warfare":
+        part = _num(ref.get("part"))
+        return [_I(title), *_join(f"{roman(part)}.{n}" if part is not None and n is not None else label)], None
+    if book == "mark_counsels":
+        m = re.match(r"^(.*?),\s*(Part .+|\S+ Question)$", label) or re.match(r"^(.*?)\s+(\d+(?:\.\d+)*)$", label)
+        if m:
+            return [_I(m.group(1)), *_join(m.group(2))], None
+        return [_I(label or title)], None
+    if book == "chryssavgis":
+        return [_I("Reflections"), *_join(n), _T(" (in Chryssavgis, "), _I("In the Heart of the Desert"), _T(")")], None
+    if re.match(r"^shen_", book or ""):
+        return [_I(title)], None
+    return [_I(title), *_join(clean_label(label, work, name_forms(person), ref.get("kind")))], None
+
+
+_TR_SHORT = {
+    "philokalia-pswe": "Palmer, Sherrard & Ware", "isaac-htm-1984": "Holy Transfiguration Monastery",
+    "ladder-moore-1959": "Moore", "matthew-svs-2003": "Monastery of St Macarius", "ward-1975": "Ward",
+    "cassian-gibson-1894": "Gibson", "macarius-mason-1921": "Mason", "silouan-edmonds-1999": "Edmonds",
+    "chryssavgis-2003": "Chryssavgis", "arena-lazarus-2012": "Archimandrite Lazarus", "theophan-dockham-1995": "Dockham",
+    "mark-vivian-casiday-2009": "Vivian & Casiday", "isaiah-chryssavgis-penkett-2002": "Chryssavgis & Penkett",
+    "shenouda-spirit-copt-1998": "E. & R. Bassilious",
+}
+
+
+def _and_list(xs: list[str]) -> str:
+    return f"{', '.join(xs[:-1])} & {xs[-1]}" if len(xs) > 1 else (xs[0] if xs else "")
+
+
+def surnames(translator: Any) -> str:
+    people = [x.strip() for x in re.split(r"\s*,\s*|\s+and\s+|\s*&\s*", re.sub(r"\([^)]*\)", " ", str(translator or ""))) if x.strip()]
+    out = []
+    for p in people:
+        if re.search(r"\b(?:Monastery|Brotherhood|Press|Society)\b", p) or re.fullmatch(r"[A-Z.]+", p):
+            out.append(p)
+            continue
+        words = [w for w in p.split() if not re.fullmatch(r"SLG|OSB|SJ|Fr\.?|Dr\.?", w)]
+        out.append(words[-1])
+    return _and_list(out)
+
+
+def editors_short(names: Any) -> str:
+    people = [x.strip() for x in re.split(r"\s*,\s*|\s+and\s+|\s*&\s*", str(names or "")) if x.strip()]
+    all_saints = len(people) > 1 and all(re.match(r"^(?:St|Saint)\s", p) for p in people)
+    short = [re.sub(r"^(?:St|Saint)\s+", "", p).split()[0] for p in people]
+    lst = _and_list(short)
+    return f"Sts {lst}" if all_saints else lst
+
+
+def translator_line(translation: dict | None, person: dict | None = None, work: dict | None = None) -> str:
+    if translation is not None and "credit" in translation:
+        c = translation.get("credit")
+        if not c:
+            return ""
+        if re.match(r"^(?:tr|ed)\. ", c):
+            return c
+    if person and person.get("kind") == "editors":
+        return f"ed. {editors_short(editor_names(person, work))}"
+    if not translation:
+        return ""
+    who = translation.get("cite_short") or _TR_SHORT.get(translation.get("id") or "") or surnames(translation.get("translator"))
+    return f"tr. {who}" if who else ""
+
+
+def legacy_label(book: Any, label: str) -> str:
+    """Old-style labels in the short form the templates expect (citation.js legacyLabel)."""
+    pats = [
+        ("cassian", r"^Conference\s+(\d+),\s*ch\.\s*(\d+)(.*)$", lambda m: f"{m.group(1)}.{m.group(2)}{m.group(3)}"),
+        ("macarius", r"^Homily\s+(\d+),\s*§\s*(\d+)$", lambda m: f"{m.group(1)}.{m.group(2)}"),
+        ("isaiah_scetis", r"^Discourse\s+(\d+)$", lambda m: m.group(1)),
+        ("isaac", r"^Homily\s+(\d+)(?:,.*)?$", lambda m: m.group(1)),
+        ("unseen_warfare", r"^Part\s+(\d+),\s*ch\.\s*(\d+)$", lambda m: f"{roman(int(m.group(1)))}.{m.group(2)}"),
+        ("ward", r"^(?:Abba|Amma)\s+(.+)$", lambda m: m.group(1)),
+        ("ladder", r"^Step\s+(\d+),\s*(\d+)$", lambda m: f"Step {m.group(1)}.{m.group(2)}"),
+    ]
+    for b, pat, fn in pats:
+        if book == b:
+            m = re.match(pat, label)
+            if m:
+                return fn(m)
+    return label
+
+
+def is_template(t: Any) -> bool:
+    return isinstance(t, str) and re.search(r"\{(?:title|label|pages)\}", t) is not None
+
+
+def render_template(template: str, *, title: str = "", label: str = "", pages: str = "") -> list[dict]:
+    values = {"title": title, "label": label, "pages": pages}
+    t = str(template)
+    for k in ("label", "pages", "title"):
+        if not values[k]:
+            t = re.sub(r"(?:,\s*|\s+)?(\*?)\{" + k + r"\}(\*?)", lambda m: "" if (m.group(1) and m.group(2)) else m.group(1) + m.group(2), t)
+    t = re.sub(r"\{(title|label|pages)\}", lambda m: values[m.group(1)], t)
+    parts, last = [], 0
+    for m in re.finditer(r"\*([^*]+)\*", t):
+        if m.start() > last:
+            parts.append(_T(t[last:m.start()]))
+        parts.append(_I(m.group(1)))
+        last = m.end()
+    if last < len(t):
+        parts.append(_T(t[last:]))
+    return [p for p in parts if p["text"] != ""]
+
+
+def _text(parts: list[dict]) -> str:
+    return "".join(p["text"] for p in parts)
+
+
+def credit(s: dict, reg: Registries) -> dict:
+    """Name line, line 1 and line 2 (citation.js credit), in the binding CITATION_FORMAT."""
+    person = display_person(s, reg)
+    host = reg.saints.get(s.get("saint") or "") if s.get("speaker") else None
+    work = reg.works.get(s.get("work") or "")
+    translation = reg.translations.get(s.get("translation") or "")
+    a = attribution(person, host=host, work=work, fallback_name=s.get("saint_name") or str(s.get("speaker") or s.get("saint") or ""))
+    page = page_text(s)
+    if work and is_template(work.get("citation")):
+        title = work.get("short_title") or work.get("title") or ""
+        label = legacy_label(work.get("book") or work.get("id"), str((s.get("ref") or {}).get("label") or "").strip())
+        if label and any(_norm(x) == _norm(label) for x in (work.get("title"), work.get("short_title")) if x):
+            label = ""
+        tail = re.search(r"\s*\(([^)]+)\)$", label)
+        if tail and any(_norm(n) == _norm(tail.group(1)) for n in name_forms(person)):
+            label = label[:tail.start()].strip()
+        parts = render_template(work["citation"], title=title, label=label, pages=page)
+        parts_np = render_template(work["citation"], title=title, label=label, pages="")
+    else:
+        ref, volume = _reference_parts(s, work, person)
+        book = (work.get("book") or work.get("id")) if work else None
+        tail_parts = [_T(" · "), _I("Philokalia"), _T(f" {roman(volume)}" if volume else "")] if book == "philokalia" else []
+        parts = [*ref, *tail_parts, *([_T(f", {page}")] if page else [])]
+        parts_np = [*ref, *tail_parts]
+    line1 = s.get("citation") or _text(parts)
+    line1_np = s.get("citation") or _text(parts_np)
+    translator = "" if a["editors"] else translator_line(translation, person, work)
+    who = person_with_prefix(a["prefix"], a["name"])
+    return {**a, "parts": [_T(s["citation"])] if s.get("citation") else parts, "citation": line1,
+            "citation_no_page": line1_np, "translator": translator, "who": who,
+            "line": f"{who}, {line1}", "line_no_page": f"{who}, {line1_np}"}
+
+
 def display_name(s: dict, reg: Registries) -> str:
-    p = display_person(s, reg)
-    if p and p.get("name_line"):
-        return p["name_line"]
-    return s.get("saint_name") or str(s.get("speaker") or s.get("saint") or "")
+    return credit(s, reg)["name"]
 
 
 def attribution_prefix(s: dict, reg: Registries) -> str | None:
-    p = display_person(s, reg)
-    return (p or {}).get("attribution_prefix") or None
+    return credit(s, reg)["prefix"]
 
 
 def work_title(s: dict, reg: Registries) -> str:
-    w = reg.works.get(s.get("work") or "") or {}
-    return w.get("short_title") or w.get("title") or w.get("name") or s.get("work_title") or str(s.get("work") or "")
-
-
-def page_text(s: dict) -> str:
-    page = (s.get("excerpt") or {}).get("page") or {}
-    ref = s.get("ref") or {}
-    scheme = page.get("scheme") or "printed"
-    num = page.get("printed") if page.get("printed") is not None else page.get("pdf")
-    if num is None:
-        return ""
-    end = page.get("printed_end")
-    end = end if end is not None and end != page.get("printed") else None
-    rng = f"pp. {num}–{end}" if end is not None and scheme != "pdf-edition" else f"p. {num}"
-    if scheme == "pdf-edition":
-        return f"p. {page.get('pdf') if page.get('pdf') is not None else num} of this edition"
-    if scheme == "ccel":
-        return f"{rng} (CCEL edition)"
-    if scheme == "mason":
-        return f"{rng} (Mason)"
-    return f"vol. {ref['volume']}, {rng}" if ref.get("volume") else rng
+    return _work_title(reg.works.get(s.get("work") or ""), s.get("work_title") or str(s.get("work") or ""))
 
 
 def citation(s: dict, reg: Registries) -> str:
-    """"Work, Reference, page": the display citation, as in share.js."""
-    if s.get("citation"):
-        return s["citation"]
-    ref = s.get("ref") or {}
-    scheme = ((s.get("excerpt") or {}).get("page") or {}).get("scheme")
-    page = page_text(s)
-    head = ", ".join(x for x in (work_title(s, reg), ref.get("label")) if x)
-    if not page:
-        return head
-    return f"{head} · {page}" if scheme == "pdf-edition" and ref.get("label") else f"{head}, {page}"
+    """Line 1 of the citation, as in share.js."""
+    return credit(s, reg)["citation"]
 
 
 def translation_credit(s: dict, reg: Registries) -> str:
-    t = reg.translations.get(s.get("translation") or "")
-    if not t:
-        return f"Translation: {s['translation_credit']}" if s.get("translation_credit") else ""
-    if t.get("credit"):
-        return t["credit"] if t["credit"].startswith("Translation") else f"Translation: {t['credit']}"
-    who = t.get("translator") or t.get("publisher") or ""
-    pub = ", ".join(str(x) for x in (t.get("publisher") if t.get("translator") else None, t.get("year")) if x)
-    return f"Translation: {who}{f' ({pub})' if pub else ''}"
+    """Line 2: "tr. Ward" / "ed. …"; publisher and year are on the Credits page only."""
+    c = credit(s, reg)["translator"]
+    return c or (f"tr. {s['translation_credit']}" if s.get("translation_credit") else "")
 
 
 def theme_label(theme_id: str | None, reg: Registries) -> str:
@@ -235,12 +585,70 @@ def day_url(did: str, reg: Registries) -> str:
 # Meta tags
 # ---------------------------------------------------------------------------
 
+MAX_DESCRIPTION_CHARS = 300
+
+
+def smart_quotes(text: str) -> str:
+    """Curly quotes for straight ones: an opening quote follows a space or an opening bracket."""
+    t = re.sub(r'(^|[\s(\[{“‘—–-])"', "\\1“", text)
+    t = t.replace('"', "”")
+    t = re.sub(r"(^|[\s(\[{“—–-])'", "\\1‘", t)
+    return t.replace("'", "’")
+
+
+def inner_quotes(text: str) -> str:
+    """Inside an outer “…”, double quotes become single: “ -> ‘ and ” -> ’."""
+    return text.replace("“", "‘").replace("”", "’")
+
+
+def open_single_quotes(text: str) -> int:
+    """How many ‘ are still open at the end (’ between letters is an apostrophe)."""
+    depth = 0
+    for i, ch in enumerate(text):
+        if ch == "‘":
+            depth += 1
+        elif ch == "’" and depth:
+            nxt = text[i + 1:i + 2]
+            if not (nxt and nxt.isalpha()):
+                depth -= 1
+    return depth
+
+
+def description_excerpt(text: str, limit: int = MAX_DESCRIPTION_CHARS) -> str | None:
+    """The saying for a description: whole when it fits, else whole sentences that fit,
+    else cut at a word with "…"; inner quotes curly and closed before the outer ”."""
+    t = inner_quotes(smart_quotes(re.sub(r"\s+", " ", text).strip()))
+    if not t:
+        return None
+    cut = False
+    if len(t) > limit:
+        sentences = re.findall(r".+?[.!?][’)\]]*(?=\s|$)", t)
+        out = ""
+        for sen in sentences:
+            nxt = (out + " " + sen.strip()).strip()
+            if len(nxt) > limit:
+                break
+            out = nxt
+        if not out:
+            out = t[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:—– ")
+            cut = True
+        t = out
+        cut = cut or len(t) < len(re.sub(r"\s+", " ", text).strip())
+    closing = "’" * open_single_quotes(t)
+    if cut:
+        # Close an open inner quote before the ellipsis that marks the cut.
+        t = t + closing + (" …" if re.search(r"[.!?][’)\]]*$", t) else "…")
+        closing = ""
+    return t + closing
+
+
 def saying_meta(s: dict, reg: Registries) -> dict[str, str]:
-    name = display_name(s, reg)
+    c = credit(s, reg)
+    name = c["name"]
     theme = saying_theme_label(s, reg)
-    cite = citation(s, reg)
-    sentence = first_sentence(saying_text(s)) if word_count(saying_text(s)) <= MAX_SHARED_SAYING_WORDS else None
-    desc = f"“{sentence}” — {name}, {cite}" if sentence else f"{name}, {cite}"
+    excerpt = description_excerpt(saying_text(s)) if word_count(saying_text(s)) <= MAX_SHARED_SAYING_WORDS else None
+    line = smart_quotes(c["line"])
+    desc = f"“{excerpt}” — {line}" if excerpt else line
     return {"title": f"{name} on {theme.lower()}", "description": desc, "url": saying_url(s["id"], reg)}
 
 
@@ -248,11 +656,11 @@ def day_meta(day: dict, reg: Registries) -> dict[str, str]:
     recs = day_sayings(day, reg)
     names = [display_name(s, reg) for s in recs]
     theme = theme_label(day.get("theme"), reg)
-    desc = f"{theme}: {day.get('title', '')}."
+    desc = smart_quotes(f"{theme}: {day.get('title', '')}.")
     if recs:
-        sentence = first_sentence(saying_text(recs[0]))
-        if sentence:
-            desc += f" “{sentence}” — {names[0]}"
+        excerpt = description_excerpt(saying_text(recs[0]), MAX_DESCRIPTION_SENTENCE)
+        if excerpt:
+            desc += f" “{excerpt}” — {names[0]}"
     return {"title": f"{theme} — {', '.join(names)}", "description": desc, "url": day_url(day["id"], reg)}
 
 
@@ -308,8 +716,8 @@ def fill_template(template: str, values: dict[str, str]) -> str:
 
 
 def _figure(s: dict, reg: Registries, *, heading: str | None = None, hid: str | None = None, link_self: bool) -> str:
-    person = display_person(s, reg) or {}
-    prefix = attribution_prefix(s, reg)
+    c = credit(s, reg)
+    prefix = c["prefix"]
     text = saying_text(s)
     paras = "".join(f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n|\n", text) if p.strip())
     parts = []
@@ -319,13 +727,15 @@ def _figure(s: dict, reg: Registries, *, heading: str | None = None, hid: str | 
     cap = []
     if prefix:
         cap.append(f'<span class="nf-attr-prefix">{esc(prefix)}</span>')
-    cap.append(f'<span class="nf-saint">{esc(display_name(s, reg))}</span>')
-    if person.get("descriptor"):
-        cap.append(f'<span class="nf-descriptor">{esc(person["descriptor"])}</span>')
-    cap.append(f'<cite class="nf-citation">{esc(citation(s, reg))}</cite>')
-    credit = translation_credit(s, reg)
-    if credit:
-        cap.append(f'<span class="nf-credit">{esc(credit)}</span>')
+    cap.append(f'<span class="nf-saint">{esc(c["name"])}</span>')
+    if c["descriptor"]:
+        cap.append(f'<span class="nf-descriptor">{esc(c["descriptor"])}</span>')
+    if c["citation"]:
+        cite_html = "".join(f'<i class="work-title">{esc(x["text"])}</i>' if x.get("i") else esc(x["text"]) for x in c["parts"])
+        cap.append(f'<cite class="nf-citation">{cite_html}</cite>')
+    tr_credit = translation_credit(s, reg)
+    if tr_credit:
+        cap.append(f'<span class="nf-credit">{esc(tr_credit)}</span>')
     if link_self:
         cap.append(f'<a class="nf-saying-link" href="s/{esc(s["id"])}/">This saying on its own page</a>')
     parts.append(f'<figcaption>{" ".join(cap)}</figcaption>')
@@ -351,12 +761,15 @@ def _meditation_paragraph(text: str, day: dict, reg: Registries) -> str:
             rec = reg.sayings.get(f.get("saying") or "")
             if f.get("mode") == "quote" and rec:
                 out.append(f'<q class="nf-father-quote">{esc(saying_text(rec))}</q> '
-                           f'<cite>({esc(display_name(rec, reg))}, {esc(citation(rec, reg))})</cite>')
+                           f'<cite>({esc(credit(rec, reg)["line"])})</cite>')
             else:
-                who = (reg.saints.get(f.get("saint") or "") or {}).get("name_line") or f.get("saint") or ""
-                label = (f.get("ref") or {}).get("label") or ""
-                wt = (reg.works.get(f.get("work") or "") or {}).get("title") or ""
-                out.append(f"<cite>({esc(', '.join(x for x in (who, wt, label) if x))})</cite>")
+                saint = reg.saints.get(f.get("saint") or "")
+                work = reg.works.get(f.get("work") or "")
+                who = (saint or {}).get("name_line") or f.get("saint") or ""
+                fref = f.get("ref") or {}
+                ref = (credit({"id": f.get("id"), "saint": f.get("saint"), "work": f.get("work"), "ref": fref,
+                               "excerpt": {"page": {}}}, reg)["citation"] if work else fref.get("label")) or ""
+                out.append(f"<cite>({esc(', '.join(x for x in (who, ref) if x))})</cite>")
         pos = m.end()
     out.append(esc(text[pos:]))
     return "".join(out)
@@ -558,7 +971,7 @@ def _shrink_png(data: bytes) -> bytes:
     try:
         from PIL import Image
     except ImportError as exc:  # pragma: no cover
-        raise RuntimeError("an OG image exceeded 300 KB and Pillow is not installed to shrink it") from exc
+        raise RuntimeError("Pillow is required to encode the OG images (pip install pillow)") from exc
     img = Image.open(io.BytesIO(data)).convert("RGB")
     out = io.BytesIO()
     img.quantize(colors=256, method=Image.Quantize.MEDIANCUT).save(out, format="PNG", optimize=True)
@@ -615,8 +1028,9 @@ def build(items: Iterable[dict], registries: Registries | dict | None = None, *,
                 drawn = session.page.evaluate("([k, r]) => window.nfOg.render(k, r)", [kind, record])
                 data = base64.b64decode(drawn["dataUrl"].split(",", 1)[1])
                 mode = drawn["mode"]
-                if len(data) >= MAX_OG_BYTES:
-                    data = _shrink_png(data)
+                # Always store a 256-colour palette PNG: the canvas gives RGBA with an all-opaque alpha,
+                # 3-4x larger for no visible gain (text on flat parchment quantises cleanly).
+                data = _shrink_png(data)
                 if len(data) >= MAX_OG_BYTES:
                     raise RuntimeError(f"OG image for {record['id']} is {len(data)} bytes (limit {MAX_OG_BYTES})")
                 cached_png.write_bytes(data)
@@ -634,6 +1048,59 @@ def build(items: Iterable[dict], registries: Registries | dict | None = None, *,
                 "bytes": len(data), "mode": mode, "alt": _alt(kind, inp, mode), "cached": cached,
             }
     return results
+
+
+SITE_CARD_INPUT = {
+    "themeLabel": "Daily wisdom on watchfulness and purity of heart",
+    "title": APP_NAME,
+    "names": ["One theme and three sayings of the Fathers, every day"],
+    "appName": "",
+}
+SITE_CARD_ALT = (f"{APP_NAME}: daily wisdom on watchfulness and purity of heart. "
+                 "One theme and three sayings of the Fathers, every day.")
+
+
+def site_card(registries: Registries | dict | None = None, *, out_dir: Path | str = ROOT / "site",
+              cache_dir: Path | str = ROOT / ".cache" / "og", app_dir: Path | str = APP_DIR,
+              base_url: str = BASE_URL) -> dict:
+    """The site-wide 1200x630 card for pages that have no image of their own (home, Explore,
+    theme, saint, work, path, Scripture and the other app pages). Drawn with the same layout
+    and fonts as the day images; written to <out_dir>/og/site.<sha8>.png."""
+    reg = _reg(registries, base_url)
+    app_dir, out_dir, cache_dir = Path(app_dir), Path(out_dir), Path(cache_dir)
+    og_dir = out_dir / "og"
+    og_dir.mkdir(parents=True, exist_ok=True)
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    host = urlparse(reg.base_url)
+    inp = dict(SITE_CARD_INPUT, link=(host.netloc + host.path).rstrip("/") + "/")
+    with _Session(reg, app_dir) as session:
+        key = hashlib.sha256((_code_hash(app_dir, session.fonts) + session.font_status + "site" +
+                              json.dumps(inp, sort_keys=True)).encode()).hexdigest()[:24]
+        cached_png = cache_dir / f"{key}.png"
+        if cached_png.is_file():
+            data = cached_png.read_bytes()
+        else:
+            url = session.page.evaluate("""async (input) => {
+              const { layoutOgDay, FORMATS } = await import(new URL("../js/core/cardlayout.js", location.href));
+              const card = await import(new URL("../js/ui/card.js", location.href));
+              const canvas = document.getElementById("og");
+              const ctx = canvas.getContext("2d");
+              const layout = layoutOgDay(input, card.canvasMeasure(ctx));
+              if (!layout.ok) throw new Error("site card layout failed: " + layout.reason);
+              card.drawLayout(ctx, layout, FORMATS.og);
+              return canvas.toDataURL("image/png");
+            }""", inp)
+            data = _shrink_png(base64.b64decode(url.split(",", 1)[1]))
+            cached_png.write_bytes(data)
+    if _png_size(data) != (OG_W, OG_H) or len(data) >= MAX_OG_BYTES:
+        raise RuntimeError("the site OG card has the wrong size")
+    name = f"site.{hashlib.sha256(data).hexdigest()[:8]}.png"
+    for stale in og_dir.glob("site.*.png"):
+        if stale.name != name:
+            stale.unlink()
+    (og_dir / name).write_bytes(data)
+    return {"path": f"og/{name}", "url": f"{reg.base_url}og/{name}", "width": OG_W, "height": OG_H,
+            "bytes": len(data), "mode": "site", "alt": SITE_CARD_ALT}
 
 
 # ---------------------------------------------------------------------------

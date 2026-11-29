@@ -31,14 +31,14 @@
     },
     "paragraphs": [
       "Dying, St Bessarion left his disciples a single image: the monk should be like the Cherubim and the Seraphim, all eye. This is nepsis, the watchfulness of the heart, held up as the angels' own way of being. Abba Moses shows what such watching involves. We are to search every inner chamber of the heart and trace the footprints of whatever comes in, lest some beast of the mind, a lion or a dragon, pass through and leave a track that shows others the way in, because we were careless about our thoughts. St Philotheos then joins this watching to prayer. Attention perceives what is entering and in some measure closes the door against it; calling on the Lord Jesus Christ disperses the enemies together with their fantasies. Watchfulness purifies prayer, and prayer purifies watchfulness.",
-      "The Scriptures show the living creatures before the throne of God as St Bessarion pictured the monk: [[s1]]. They are full of eyes within, and they never cease to glorify God; their watching and their praise are one act. This is what St Philotheos asks of us: attention that turns at once into the invocation of Christ, so that seeing the thought and calling on the Lord become a single movement of the heart. On the feast of St Bessarion, who lived as a pilgrim owning nothing, we are invited to a small but real share in his vigilance."
+      "The Scriptures show the living creatures before the throne of God as St Bessarion pictured the monk: [[s1]]. They are full of eyes all round and within, and they never cease to glorify God; their watching and their praise are one act. This is what St Philotheos asks of us: attention that turns at once into the invocation of Christ, so that seeing the thought and calling on the Lord become a single movement of the heart. On the feast of St Bessarion, who lived as a pilgrim owning nothing, we are invited to a small but real share in his vigilance."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Rev 4:8",
-        "tr": "kjv",
-        "quote": "they were full of eyes within: and they rest not day and night, saying, Holy, holy, holy, Lord God Almighty",
+        "tr": "rsv",
+        "quote": "full of eyes all round and within, and day and night they never cease to sing, “Holy, holy, holy, is the Lord God Almighty, who was and is and is to come!”",
         "allusion_keywords": null
       }
     ],
@@ -92,7 +92,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Bessarion 11, Cassian Conf. 1.22 and Philotheos 25 read in context. Life facts (wanderer, poverty, wonders) agree with Ward (Bessarion 12, wonders in 1-5) and saints.json. Rev 4:8 verified; joining Bessarion's Cherubim and Seraphim to the living creatures 'full of eyes' is sound.",
+      "notes": "Accepted. Bessarion 11, Cassian Conf. 1.22 and Philotheos 25 read in context. Life facts (wanderer, poverty, wonders) agree with Ward (Bessarion 12, wonders in 1-5) and saints.json. Rev 4:8 verified; joining Bessarion's Cherubim and Seraphim to the living creatures 'full of eyes' is sound. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rev 4:8 RSV (full of eyes all round and within; never cease to sing); meditation adjusted (all round and within) and fits. Feast wording only shows on the feast. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -115,6 +115,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

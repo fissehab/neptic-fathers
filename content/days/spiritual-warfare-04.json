@@ -24,7 +24,7 @@
   "seasons": [
     "paschal"
   ],
-  "context_note": "The first saying comes from the Paraphrase of the Homilies of St Makarios of Egypt made by St Symeon Metaphrastis in tenth-century Constantinople, found in the third volume of the Philokalia, in a section on patient endurance. St Maximos the Confessor (c. 580-662), monk and theologian who suffered for the faith, wrote the Various Texts on Theology, the Divine Economy, and Virtue and Vice, in the second volume. Unseen Warfare, edited by St Nicodemus the Hagiorite and St Theophan the Recluse, speaks here of times of spiritual dryness.",
+  "context_note": "The first saying comes from the Paraphrase of the Homilies attributed to St Macarius of Egypt made by St Symeon Metaphrastis in tenth-century Constantinople, found in the third volume of the Philokalia, in a section on patient endurance. St Maximos the Confessor (c. 580-662), monk and theologian who suffered for the faith, wrote the Various Texts on Theology, the Divine Economy, and Virtue and Vice, in the second volume. Unseen Warfare, edited by St Nicodemus the Hagiorite and St Theophan the Recluse, speaks here of times of spiritual dryness.",
   "meditation": {
     "meanings": {
       "macarius-paraphrase-060": "Glory is hidden in afflictions borne with endurance and faith, as a seed or graft must pass through decay and humiliation before it bears its full fruit.",
@@ -32,15 +32,15 @@
       "unseen-warfare-2-07-p0301": "We are to follow the Lord willingly not only to Tabor, in times of light and consolation, but also to Golgotha, in darkness and temptation."
     },
     "paragraphs": [
-      "The Makarian homily begins with an image from the field and the orchard. A grain of corn sown in the earth, or a graft set into a tree, must pass through a kind of decay and humiliation before it clothes itself in glory and bears a rich crop. So in afflictions borne with endurance and faith the promised glory lies hidden. St Maximos deepens this by naming the outcome. Every affliction endured for virtue ends in joy, every labour in rest, every shame in glory, and all of them in being with God and remaining with Him for ever. The suffering does not matter for its own sake; what matters is the One to whom it leads. Unseen Warfare then makes this personal. We are to follow the Lord willingly not only up Mount Tabor, when divine light and spiritual sweetness fill us, but also to Golgotha, when darkness, pressure and temptation come from within and without.",
-      "Christ spoke of Himself in the same image as He went toward His Passion: [[s1]]. In this Paschal season the Church rejoices that this grain, buried in the tomb, has risen and borne fruit, and the life of every Christian who follows Him takes the same shape. The Psalmist, looking back on a time of trial, saw where it had led: [[s2]]. Fire and water were real, yet they were the road to refreshment, not its end. Our own dry seasons may be one of these hidden sowings, and the question for today is whether we will keep walking with Christ through them."
+      "The Macarian homily begins with an image from the field and the orchard. A grain of corn sown in the earth, or a graft set into a tree, must pass through a kind of decay and humiliation before it clothes itself in glory and bears a rich crop. So in afflictions borne with endurance and faith the promised glory lies hidden. St Maximos deepens this by naming the outcome. Every affliction endured for virtue ends in joy, every labour in rest, every shame in glory, and all of them in being with God and remaining with Him for ever. The suffering does not matter for its own sake; what matters is the One to whom it leads. Unseen Warfare then makes this personal. We are to follow the Lord willingly not only up Mount Tabor, when divine light and spiritual sweetness fill us, but also to Golgotha, when darkness, pressure and temptation come from within and without.",
+      "Christ spoke of Himself in the same image as He went toward His Passion: [[s1]]. At Pascha the Church rejoices that this grain, buried in the tomb, has risen and borne fruit, and the life of every Christian who follows Him takes the same shape. The Psalmist, looking back on a time of trial, saw where it had led: [[s2]]. Fire and water were real, yet they were the road to refreshment, not its end. Our own dry seasons may be one of these hidden sowings, and the question for today is whether we will keep walking with Christ through them."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "John 12:24",
-        "tr": "kjv",
-        "quote": "Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit",
+        "tr": "rsv",
+        "quote": "Unless a grain of wheat falls into the earth and dies, it remains alone; but if it dies, it bears much fruit",
         "allusion_keywords": null
       },
       {
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Makarian Paraphrase 60 (section 'Patient Endurance'), Maximos Various Texts 1.44 and Unseen Warfare II.7 (Tabor and Golgotha, in a chapter on spiritual cooling) verified. Suffering is not sought for its own sake. John 12:24 and Ps 65:12 LXX verified.",
+      "notes": "Accepted. Makarian Paraphrase 60 (section 'Patient Endurance'), Maximos Various Texts 1.44 and Unseen Warfare II.7 (Tabor and Golgotha, in a chapter on spiritual cooling) verified. Suffering is not sought for its own sake. John 12:24 and Ps 65:12 LXX verified. fix round 1 re-check (2026-11-28, theological-reviewer-A): John 12:24 RSV (grain of wheat). Season-neutral rewording (At Pascha the Church rejoices that this grain ... has risen) is true on any date. Context note now says the Homilies attributed to St Macarius, which is accurate. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

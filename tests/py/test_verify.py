@@ -264,3 +264,66 @@ def test_dash_lost_leaving_a_space(env, monkeypatch, tmp_path):
     assert vq.match_excerpt("synthsp", "no difference between the parts,—or the whole;").ok
     assert vq.match_excerpt("synthsp", "He is everywhere—beneath the earth.").ok
     assert not vq.match_excerpt("synthsp", "He is everywhere—under the earth.").ok
+
+
+def _layer_book(monkeypatch, tmp_path, text):
+    import ingest as ing
+    from common import load_books
+    toml = tmp_path / "layer.toml"
+    toml.write_text(BOOKS_TOML + '\n[[book]]\nkey = "synthlayer"\ntitle = "L"\nfile = "source_books/l.pdf"\n'
+                    'status = "public-domain"\nscheme = "ccel"\ncaps_first_word = true\n[book.page_map]\nmethod = "pdf"\n')
+    monkeypatch.setenv("NF_BOOKS", str(toml))
+    monkeypatch.setattr(ing, "extract", lambda b: [(1, text)])
+    assert ing.ingest_book(load_books()["synthlayer"], write=True)["errors"] == []
+    corpus.load.cache_clear()
+
+
+def _layer_saying(text, corrections):
+    s = saying("synthlayer-p0001", "synthlayer", text, page={"printed": 1, "printed_end": 1, "pdf": 1, "scheme": "ccel"})
+    s["excerpt"]["layer_corrections"] = corrections
+    return s
+
+
+def test_layer_correction_punctuation_only_on_a_text_page(env, monkeypatch, tmp_path):
+    """A text-layer slip of punctuation or case (not OCR) may be declared as a layer_correction, checked
+    against the page image; it may never change a letter."""
+    _layer_book(monkeypatch, tmp_path, 'The brother said that the master of the house has come" and then he rested.')
+    text = "The brother said that the master of the house has come."
+    books, works = vq.load_books(), vq.load_works()
+    assert not vq.verify_saying(_layer_saying(text, []), works, books).ok           # the layer has come"
+    ok = [{"source": 'come"', "excerpt": "come.", "pdf_page": 1, "checked": "page image pdf 1, 2026-11-28"}]
+    res = vq.verify_saying(_layer_saying(text, ok), works, books)
+    assert res.ok, res.errors
+    # a letter change is refused, even when declared
+    bad = [dict(ok[0], source='cone"')]
+    res = vq.verify_saying(_layer_saying(text, bad), works, books)
+    assert not res.ok and any("changes letters" in e for e in res.errors)
+    # the page image must be named
+    res = vq.verify_saying(_layer_saying(text, [dict(ok[0], checked="looks right")]), works, books)
+    assert not res.ok and any("page image" in e for e in res.errors)
+    # and the page must be the excerpt's
+    res = vq.verify_saying(_layer_saying(text, [dict(ok[0], pdf_page=7)]), works, books)
+    assert not res.ok and any("not the excerpt's page" in e for e in res.errors)
+    # an OCR correction is still refused on a text page
+    s = _layer_saying(text, [])
+    s["excerpt"]["ocr_corrections"] = [{"source": 'come"', "excerpt": "come.", "pdf_page": 1}]
+    res = vq.verify_saying(s, works, books)
+    assert not res.ok and any("only on OCR pages" in e for e in res.errors)
+
+
+def test_layer_correction_rules_unit():
+    probs = vq.layer_correction_problems
+    page_image = "page image pdf 3"
+    assert probs([{"source": "SHOULD", "excerpt": "should", "pdf_page": 3, "checked": page_image}], (3, 3)) == []
+    assert probs([{"source": "deceptions:'", "excerpt": "deceptions.", "pdf_page": 3, "checked": page_image}], (3, 3)) == []
+    assert probs([{"source": "lamb", "excerpt": "lamp", "pdf_page": 3, "checked": page_image}], (3, 3))
+    assert probs([{"source": "come", "excerpt": "come", "pdf_page": 3, "checked": page_image}], (3, 3))
+    assert probs([{"source": "1s", "excerpt": "is", "pdf_page": 3, "checked": page_image}], (3, 3))
+
+
+def test_caps_leading_run(env, monkeypatch, tmp_path):
+    """A chapter opening printed in capitals across a short run ("I SHOULD say ...")."""
+    _layer_book(monkeypatch, tmp_path, "I SHOULD say then that the saints kept the fast with joy.")
+    r = vq.match_excerpt("synthlayer", "I should say then that the saints kept the fast with joy.")
+    assert r.ok, r.errors
+    assert not vq.match_excerpt("synthlayer", "I should speak then that the saints kept the fast.").ok

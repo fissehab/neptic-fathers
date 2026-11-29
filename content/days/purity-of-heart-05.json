@@ -37,14 +37,14 @@
       {
         "id": "s1",
         "ref": "Rev 3:20",
-        "tr": "kjv",
-        "quote": "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him"
+        "tr": "rsv",
+        "quote": "Behold, I stand at the door and knock; if any one hears my voice and opens the door, I will come in to him"
       },
       {
         "id": "s2",
         "ref": "Mt 13:33",
-        "tr": "kjv",
-        "quote": "The kingdom of heaven is like unto leaven, which a woman took, and hid in three measures of meal, till the whole was leavened"
+        "tr": "rsv",
+        "quote": "The kingdom of heaven is like leaven which a woman took and hid in three measures of flour, till it was all leavened"
       }
     ],
     "fathers": []
@@ -97,7 +97,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one fix in our words. Theophan Letter 28 (context: grace waits until we incline to it and seek it), Macarius Hom. 8.2 and Shenouda's prayer of dependence stand as synergy, with God's call first (Rev 3:20) and our answer second; no Pelagian framing. Fixed in place: 'how grace then works' implied grace follows our consent, whereas Macarius speaks of grace present 'from our earliest years'; now 'how grace works'. Rev 3:20 and Mt 13:33 checked.",
+      "notes": "Accepted with one fix in our words. Theophan Letter 28 (context: grace waits until we incline to it and seek it), Macarius Hom. 8.2 and Shenouda's prayer of dependence stand as synergy, with God's call first (Rev 3:20) and our answer second; no Pelagian framing. Fixed in place: 'how grace then works' implied grace follows our consent, whereas Macarius speaks of grace present 'from our earliest years'; now 'how grace works'. Rev 3:20 and Mt 13:33 checked. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -119,6 +119,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-C",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

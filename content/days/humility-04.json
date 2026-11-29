@@ -33,7 +33,7 @@
     },
     "paragraphs": [
       "Abba Matoes gives a law of the spiritual life drawn from Scripture. The nearer a man draws to God, the more he sees himself a sinner; it was when the prophet Isaiah saw God that he confessed his lips unclean. The prophet's cry came not from a sense of failure but from the sight of the Lord's glory. Abba Theonas explains why. However far the mind advances toward a finer purity of contemplation, the more unclean it sees itself, as if in the mirror of its own purity, because as it rises toward a loftier vision it longs for greater things than it performs and counts as worthless the things in which it is still entangled. St Isaac gives the practice that follows. Humility is to every virtue what salt is to food, and it can blot out many sins; it is acquired by belittling oneself unceasingly, with a discerning sorrow that is not despair but truthfulness before God.",
-      "Holy Job came to the same knowledge at the end of his trials, when God spoke to him out of the whirlwind: [[s1]]. The righteous man who had defended his innocence now sees God and counts himself dust and ashes. St Paul, after a lifetime of apostolic labour, writes: [[s2]]. This is not exaggeration but the clear sight that comes from nearness to God. Such sorrow does not sink into despair, for the same light that shows our uncleanness shows the mercy of the One who came to save sinners. In Great Lent, the question is about this truthful knowledge of ourselves."
+      "Holy Job came to the same knowledge at the end of his trials, when God spoke to him out of the whirlwind: [[s1]]. The righteous man who had defended his innocence now sees God and counts himself dust and ashes. St Paul, after a lifetime of apostolic labour, writes: [[s2]]. This is not exaggeration but the clear sight that comes from nearness to God. Such sorrow does not sink into despair, for the same light that shows our uncleanness shows the mercy of the One who came to save sinners. Great Lent teaches this truthful knowledge of ourselves above all, and today's question asks for it."
     ],
     "scripture": [
       {
@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "1 Tim 1:15",
-        "tr": "kjv",
-        "quote": "Christ Jesus came into the world to save sinners; of whom I am chief",
+        "tr": "rsv",
+        "quote": "Christ Jesus came into the world to save sinners. And I am the foremost of sinners",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Matoes 2, Cassian Conf. 23.19 (Theonas, on Rom 7:19) and Isaac Hom. 69 read in context. Job 42:5-6 (Brenton) and 1 Tim 1:15 verified. Great Lent line matches the season.",
+      "notes": "Accepted. Matoes 2, Cassian Conf. 23.19 (Theonas, on Rom 7:19) and Isaac Hom. 69 read in context. Job 42:5-6 (Brenton) and 1 Tim 1:15 verified. Great Lent line matches the season. fix round 1 re-check (2026-11-28, theological-reviewer-A): 1 Tim 1:15 RSV (the foremost of sinners). Season-neutral rewording (Great Lent teaches this truthful knowledge of ourselves above all) is true on any date and Orthodox. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -124,6 +124,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

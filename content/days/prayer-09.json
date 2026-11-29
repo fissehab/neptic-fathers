@@ -29,10 +29,10 @@
     "meanings": {
       "theophan-sl-42-01": "God is always with us and in us, but we are not with Him, because we forget Him, and in forgetting Him we allow ourselves what we otherwise would not.",
       "silouan-p0292": "Love for the Lord keeps Him in mind, the thought of God begets prayer, and prayer brings the grace of the Spirit and keeps us from sin.",
-      "macarius-hom-09-13": "Even when the body is busy with the work and obedience laid on us, the mind should not be parted from its love and longing for the Lord."
+      "macarius-hom-09-13": "Sever yourself from the love of the world and keep the Lord alone as your business, care and quest."
     },
     "paragraphs": [
-      "St Theophan points to a simple asymmetry. God is everywhere, always with us, by us and in us; but we are not always with Him, because we do not remember Him. And because we forget, we let ourselves do many things we would never do if we remembered. St Silouan traces the same line from the other end. Whoever loves the Lord is mindful of Him, and the thought of God begets prayer; without prayer the soul does not abide in God's love, for the grace of the Holy Spirit comes through prayer. Prayer in turn keeps a man from sin, because the praying mind stands humbly before the face of the Lord. St Macarius brings this into working life. We are to attach our souls to the Lord alone; and when the body must be busy with tasks and obedience laid on us for God's sake, the mind is not to be parted from its love and longing for Him. Remembrance is not a retreat from duty but the heart's direction within it.",
+      "St Theophan points to a simple asymmetry. God is everywhere, always with us, by us and in us; but we are not always with Him, because we do not remember Him. And because we forget, we let ourselves do many things we would never do if we remembered. St Silouan traces the same line from the other end. Whoever loves the Lord is mindful of Him, and the thought of God begets prayer; without prayer the soul does not abide in God's love, for the grace of the Holy Spirit comes through prayer. Prayer in turn keeps a man from sin, because the praying mind stands humbly before the face of the Lord. St Macarius brings this into working life. We are to sever ourselves from the love of the world and keep the Lord alone as our business, care and quest; and, he goes on, when the body must be busy with tasks and obedience laid on us for God's sake, the mind is not to be parted from its love and longing for Him. Remembrance is not a retreat from duty but the heart's direction within it.",
       "The Psalmist describes this habit of soul: [[s1]]. St Paul, speaking to the Athenians, said of the God they did not know [[s2]]. The Lord is nearer than our own breath; what is missing is our turning towards Him. St Theophan's remedy and St Macarius' counsel meet here: to set the Lord before us in the midst of what we are already doing."
     ],
     "scripture": [
@@ -45,8 +45,8 @@
       {
         "id": "s2",
         "ref": "Acts 17:28",
-        "tr": "kjv",
-        "quote": "For in him we live, and move, and have our being"
+        "tr": "rsv",
+        "quote": "In him we live and move and have our being"
       }
     ],
     "fathers": []
@@ -99,7 +99,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theophan Letter 42, Silouan (opening of 'On Prayer') and Macarius Hom. 9.13 read in context; Macarius' severing from 'the love of the world' is rightly glossed as attachment, and his counsel is applied to work and obedience without stretching. Ps 15:8 (16:8 KJV) and Acts 17:28 checked and apt.",
+      "notes": "Accepted. Theophan Letter 42, Silouan (opening of 'On Prayer') and Macarius Hom. 9.13 read in context; Macarius' severing from 'the love of the world' is rightly glossed as attachment, and his counsel is applied to work and obedience without stretching. Ps 15:8 (16:8 KJV) and Acts 17:28 checked and apt. fix round 1 re-check (2026-11-28, theological-reviewer-A): Re-cut Macarius 9.13 excerpt (sever yourselves from the love of the world ... business and care and quest) read in Mason p. 74; the meditation now gives the excerpt and marks the rest (body busy with obedience, mind not parted from the Lord) as he goes on, which matches the source. Acts 17:28 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -121,6 +121,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

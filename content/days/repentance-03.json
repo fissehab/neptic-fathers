@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "1 John 1:9",
-        "tr": "kjv",
-        "quote": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness"
+        "tr": "rsv",
+        "quote": "If we confess our sins, he is faithful and just, and will forgive our sins and cleanse us from all unrighteousness"
       }
     ],
     "fathers": []
@@ -100,7 +100,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Karpathos Supplement, Macarius Hom. 4.24 and Shenouda (Life of Faith ch. 2) oppose despair without making light of sin. Ps 50:7 (51:7 KJV) and 1 John 1:9 checked.",
+      "notes": "Accepted. Karpathos Supplement, Macarius Hom. 4.24 and Shenouda (Life of Faith ch. 2) oppose despair without making light of sin. Ps 50:7 (51:7 KJV) and 1 John 1:9 checked. fix round 1 re-check (2026-11-28, theological-reviewer-A): 1 John 1:9 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -122,6 +122,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

@@ -33,7 +33,7 @@
     },
     "paragraphs": [
       "St Isaac gives the image that holds the whole day. Life in this world is a manuscript still in rough draft: we can add to it, strike things out, and correct it. In the world to come the document is written on a clean scroll and sealed with the royal seal, and nothing more can be changed. Abba Paphnutius shows what must be erased while the draft is open. The sins we have gathered are our very own possessions, clinging to body and soul; unless we cut them off while we are still in the flesh, they will go with us beyond death. Pope Shenouda turns from bodily death to another kind. Days spent in sin are, in his words, periods of death, so that a man's true age is counted only in the days he has lived with God. He asks each reader plainly whether he is alive or dead, meaning alive or dead to God now.",
-      "In the same chapter Pope Shenouda recalls the patriarch Jacob standing before Pharaoh and naming his days: [[s1]]. Jacob was a hundred and thirty, yet he spoke of his years as few, and Pope Shenouda suggests that most of us, asked our age, would answer as Jacob did. The Apostle Paul shows that the draft is open only for a time, and that the time is the present: [[s2]]. St Isaac's sealed scroll and St Paul's accepted time say the same thing from two sides. Today is still written in our own hand. What we correct today is corrected; what we leave, we carry."
+      "In the same chapter Pope Shenouda recalls the patriarch Jacob standing before Pharaoh and naming his days: [[s1]]. Jacob was a hundred and thirty, yet he spoke of his years as few, and Pope Shenouda suggests that most of us, asked our age, would answer as Jacob did. The Apostle Paul shows that the draft is open only for a time, and that the time is the present: [[s2]]. St Isaac's sealed scroll and St Paul's acceptable time say the same thing from two sides. Today is still written in our own hand. What we correct today is corrected; what we leave, we carry."
     ],
     "scripture": [
       {
@@ -46,8 +46,8 @@
       {
         "id": "s2",
         "ref": "2 Cor 6:2",
-        "tr": "kjv",
-        "quote": "behold, now is the accepted time; behold, now is the day of salvation",
+        "tr": "rsv",
+        "quote": "Behold, now is the acceptable time; behold, now is the day of salvation",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted with one factual fix in our words. Fixed: the context note said Isaac 'opens' his sixty-second homily with the rough-draft image; it is para. 26, the closing passage before the doxology and Homily 63, so now 'closes'. Paphnutius (Conf. 3.8) and Shenouda (Jacob before Pharaoh on the same page) verified. Gen 47:9 LXX and 2 Cor 6:2 verified.",
+      "notes": "Accepted with one factual fix in our words. Fixed: the context note said Isaac 'opens' his sixty-second homily with the rough-draft image; it is para. 26, the closing passage before the doxology and Homily 63, so now 'closes'. Paphnutius (Conf. 3.8) and Shenouda (Jacob before Pharaoh on the same page) verified. Gen 47:9 LXX and 2 Cor 6:2 verified. fix round 1 re-check (2026-11-28): 2 Cor 6:2 RSV checked; 'acceptable time' adjusted to match. Still accepted.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "stage": "publish",
         "by": "lead",
         "state": "published",
+        "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theology-reviewer-B",
+        "state": "accepted, awaiting priest",
         "date": "2026-11-28"
       }
     ]

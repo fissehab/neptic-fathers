@@ -39,15 +39,15 @@
       {
         "id": "s1",
         "ref": "1 Cor 8:12",
-        "tr": "kjv",
-        "quote": "But when ye sin so against the brethren, and wound their weak conscience, ye sin against Christ",
+        "tr": "rsv",
+        "quote": "Thus, sinning against your brethren and wounding their conscience when it is weak, you sin against Christ",
         "allusion_keywords": null
       },
       {
         "id": "s2",
         "ref": "1 Cor 12:26",
-        "tr": "kjv",
-        "quote": "And whether one member suffer, all the members suffer with it; or one member be honoured, all the members rejoice with it",
+        "tr": "rsv",
+        "quote": "If one member suffers, all suffer together; if one member is honored, all rejoice together",
         "allusion_keywords": null
       }
     ],
@@ -101,7 +101,7 @@
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Antony 9, Climacus 26.69 (love greater than prayer, in a concrete choice; the meditation says expressly this is not contempt for prayer) and Macarian Homily 3 (credited to the tradition, as is proper) agree. 1 Cor 8:12 apt; 1 Cor 12:26 is the image Homily 3 itself develops.",
+      "notes": "Accepted. Antony 9, Climacus 26.69 (love greater than prayer, in a concrete choice; the meditation says expressly this is not contempt for prayer) and Macarian Homily 3 (credited to the tradition, as is proper) agree. 1 Cor 8:12 apt; 1 Cor 12:26 is the image Homily 3 itself develops. fix round 1 re-check (2026-11-28, theological-reviewer-A): 1 Cor 8:12 and 12:26 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
       "date": "2026-11-28"
     },
     "priest": "awaiting",
@@ -123,6 +123,12 @@
         "by": "lead",
         "state": "published",
         "date": "2026-11-28"
+      },
+      {
+        "stage": "theology-recheck",
+        "by": "theological-reviewer-A",
+        "date": "2026-11-28",
+        "state": "theology-accepted-awaiting-priest"
       }
     ]
   },

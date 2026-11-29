@@ -4,7 +4,7 @@
   "use": "main",
   "saint": "mark-monk",
   "speaker": null,
-  "work": "mark_counsels",
+  "work": "mark-svs-disputation",
   "translation": "mark-vivian-casiday-2009",
   "ref": {
     "kind": "text",
@@ -13,10 +13,10 @@
     "number": 9,
     "paragraph": null,
     "abba": null,
-    "label": "Disputation with an Attorney, Part One, 9"
+    "label": "1.9"
   },
   "excerpt": {
-    "text": "How seductive the passion to please people is, and how difficult to discern! This passion even overwhelms common sense! The operations of the other passions are obvious to those who participate in them; as a result, these passions prepare those who are mastered by them to bewail their sins and humbly abase themselves. The desire to please people, however, disguises itself with the words and outward forms of godliness, so that those who are deceived by her cannot easily recognize her deceptions",
+    "text": "How seductive the passion to please people is, and how difficult to discern! This passion even overwhelms common sense! The operations of the other passions are obvious to those who participate in them; as a result, these passions prepare those who are mastered by them to bewail their sins and humbly abase themselves. The desire to please people, however, disguises itself with the words and outward forms of godliness, so that those who are deceived by her cannot easily recognize her deceptions.",
     "ocr": false,
     "ocr_corrections": [],
     "page": {
@@ -24,7 +24,15 @@
       "printed_end": 233,
       "pdf": 235,
       "scheme": "printed"
-    }
+    },
+    "layer_corrections": [
+      {
+        "source": "deceptions:'",
+        "excerpt": "deceptions.",
+        "pdf_page": 235,
+        "checked": "compared with the page image (tools/page_image.py) by the CONTENT stream, 2026-11-28"
+      }
+    ]
   },
   "source_note": null,
   "teaching": "The desire to please people is uniquely dangerous because it hides behind the forms of godliness and so escapes recognition and repentance.",
