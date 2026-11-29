@@ -1610,3 +1610,11 @@ Owner-approved changes to the defaults; nothing new is sent off the device.
 4. **Reading position.** The scroll offset of each day is kept in sessionStorage and in an LRU of the last 10 days (`neptic-fathers:readpos`); returning to a day restores it instantly (no smooth scroll, so reduced motion is respected). A day opened for the first time starts at the top.
 5. **A quieter first week.** At most one piece of guidance per calendar day (the introduction, the install tip, "Ready to read offline"), each shown once, ever; the others wait for later days (`neptic-fathers:guide`). The introduction no longer carries the install tip; that comes on a later day.
 
+
+
+## Addendum G: a separate allowance for the recordings' records (2026-11-29)
+
+The recorded Listen audio adds an `audio` record (file, SHA-256, duration, cues) to every saying and day part.
+Those records are measured on their own, as the gzipped size they add to the content file, against an allowance
+of 80 KB; the reading data keeps its own budget (50 KB + 2.5 KB a day) and the first-install budget still
+applies to the total. With 718 recordings the records take about 72 KB.

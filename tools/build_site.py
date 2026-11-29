@@ -45,7 +45,7 @@ BASE_URL = "https://fissehab.github.io/neptic-fathers/"
 BASE_PATH = "/neptic-fathers/"
 KB = 1024
 BUDGETS = {"shell_gz": 150 * KB, "fonts": 150 * KB, "icons_precache": 40 * KB, "data_base_gz": 50 * KB,
-           "data_per_day_gz": int(2.5 * KB), "precache_base": 320 * KB, "og": 300 * KB, "file": 5 * KB * KB}
+           "data_per_day_gz": int(2.5 * KB), "audio_meta_gz": 80 * KB, "precache_base": 320 * KB, "og": 300 * KB, "file": 5 * KB * KB}
 SAYING_DROP = {"teaching", "senses", "scores", "review"}
 DAY_DROP = {"coherence", "review"}
 CSP = ("default-src 'self'; script-src 'self'{hashes}; style-src 'self'; img-src 'self' data: blob:; "
@@ -791,12 +791,22 @@ def measure(out: Path, n_days: int) -> tuple[dict, list[str]]:
         p = out / ("index.html" if u in ("./", "") else u + "index.html" if u.endswith("/") else u)
         if p.is_file():
             precache_bytes += gz(p.read_bytes()) if p.suffix in (".html", ".js", ".css", ".json", ".webmanifest") else p.stat().st_size
-    data_budget = BUDGETS["data_base_gz"] + BUDGETS["data_per_day_gz"] * n_days
+    # The recordings' records (src, sha256, duration, cues) have their own allowance (DESIGN Addendum G):
+    # measured as the gzipped size they add to the content file, checked against audio_meta_gz.
+    audio_meta = 0
+    for p in data_files:
+        if p.exists() and p.name.startswith("content."):
+            c = json.loads(p.read_text(encoding="utf-8"))
+            bare = dict(c, sayings=[dict(x, audio=None) for x in c.get("sayings", [])],
+                        days=[dict(x, audio=None) for x in c.get("days", [])])
+            audio_meta = max(0, gz(p.read_bytes()) - gz(dumps(bare).encode()))
+    data_budget = BUDGETS["data_base_gz"] + BUDGETS["data_per_day_gz"] * n_days + min(audio_meta, BUDGETS["audio_meta_gz"])
     og = [p for p in (out / "og").glob("*.png")] if (out / "og").exists() else []
     for p in og:
         if p.stat().st_size >= BUDGETS["og"]:
             errs.append(f"{p.name} is {p.stat().st_size} bytes (OG images < 300 KB)")
     rep = {"shell_gz": shell, "fonts": fonts, "icons_precache": icons, "data_gz": data, "data_budget": data_budget,
+           "audio_meta_gz": audio_meta,
            "precache": precache_bytes + data, "precache_budget": BUDGETS["precache_base"] + data_budget,
            "pages": sum(1 for p in files if p.suffix == ".html"), "og_images": len(og),
            "site_bytes": sum(p.stat().st_size for p in files)}
@@ -806,6 +816,8 @@ def measure(out: Path, n_days: int) -> tuple[dict, list[str]]:
         errs.append(f"fonts {fonts / KB:.1f} KB (budget 150 KB)")
     if icons > BUDGETS["icons_precache"]:
         errs.append(f"precached icons {icons / KB:.1f} KB (budget 40 KB)")
+    if audio_meta > BUDGETS["audio_meta_gz"]:
+        errs.append(f"recorded-audio records {audio_meta / KB:.1f} KB gzipped (budget 80 KB)")
     if data > data_budget:
         errs.append(f"data {data / KB:.1f} KB gzipped (budget {data_budget / KB:.1f} KB for {n_days} days)")
     if rep["precache"] > rep["precache_budget"]:
@@ -815,7 +827,8 @@ def measure(out: Path, n_days: int) -> tuple[dict, list[str]]:
 
 def budget_report(rep: dict) -> str:
     return (f"budgets: shell {rep['shell_gz'] / KB:.1f}/150 KB gz · fonts {rep['fonts'] / KB:.1f}/150 KB · "
-            f"icons {rep['icons_precache'] / KB:.1f}/40 KB · data {rep['data_gz'] / KB:.1f}/{rep['data_budget'] / KB:.1f} KB gz · "
+            f"icons {rep['icons_precache'] / KB:.1f}/40 KB · data {rep['data_gz'] / KB:.1f}/{rep['data_budget'] / KB:.1f} KB gz "
+            f"(audio records {rep.get('audio_meta_gz', 0) / KB:.1f}/80 KB) · "
             f"first install {rep['precache'] / KB:.1f}/{rep['precache_budget'] / KB:.1f} KB · "
             f"{rep['pages']} pages · {rep['og_images']} OG images · site {rep['site_bytes'] / KB / KB:.1f} MB")
 
@@ -857,8 +870,8 @@ def attach_recorded_audio(content: dict, app: Path, log=print) -> list[Path]:
     work/tts/audio_manifest.json; never committed). Only files whose text still matches the content are
     used; any other part keeps `audio: null` and is read by the device voice. Returns the files to publish."""
     import audio_text
-    # AUDIO_KINDS: which parts get recordings (owner: the sayings first; day intros and notes once verified).
-    kinds = tuple(k.strip() for k in os.environ.get("AUDIO_KINDS", "saying").split(",") if k.strip())
+    # AUDIO_KINDS: which parts get recordings (default all; e.g. AUDIO_KINDS=saying for the sayings only).
+    kinds = tuple(k.strip() for k in os.environ.get("AUDIO_KINDS", "all").split(",") if k.strip())
     files, stats = audio_text.attach_audio(content, app=app, kinds=None if "all" in kinds else kinds)
     if stats["units"]:
         log(f"recorded audio: {stats['attached']}/{stats['units']} files attached"
