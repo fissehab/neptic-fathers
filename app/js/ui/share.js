@@ -421,11 +421,12 @@ export function open(item) {
 
   const formats = [];
   if (item.kind === "saying") {
+    // One image: the square card (Facebook, Instagram, WhatsApp), or the tall one when the saying is too long for it.
     const avail = card.availability(payload.record);
-    for (const f of ["square", "portrait"]) {
-      if (!avail[f]) continue;
+    const f = avail.square ? "square" : avail.portrait ? "portrait" : null;
+    if (f) {
       formats.push(f);
-      button(`image-${f}`, `Save as image (${f})`, { disabled: true, "aria-describedby": "nf-share-prep" });
+      button(`image-${f}`, "Save as image", { disabled: true, "aria-describedby": "nf-share-prep" });
     }
     if (!formats.length) list.appendChild(el("p", { className: "nf-share-note" },
       "This saying is too long for an image card. Share the link or the text instead."));
@@ -441,10 +442,12 @@ export function open(item) {
   }
   if (formats.length) list.appendChild(el("p", { id: "nf-share-prep", className: "nf-share-note" }, "Preparing image…"));
 
-  const fb = el("a", {
-    className: "nf-share-action", href: facebookUrl(payload.url), target: "_blank", rel: "noopener noreferrer",
-  }, "Facebook (opens a new tab)");
-  list.appendChild(fb);
+  // Facebook only where the device has no share sheet (some computers); on phones Share… already offers it.
+  if (!canNativeShare) {
+    list.appendChild(el("a", {
+      className: "nf-share-action", href: facebookUrl(payload.url), target: "_blank", rel: "noopener noreferrer",
+    }, "Facebook (opens a new tab)"));
+  }
 
   function onClick(ev) {
     const b = ev.target.closest("[data-action]");

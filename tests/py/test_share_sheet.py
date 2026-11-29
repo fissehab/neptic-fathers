@@ -169,8 +169,11 @@ def test_image_downloads_when_files_cannot_be_shared(browser):
     page = open_page(browser, share=True, canShareFiles=False)
     open_sheet(page, "saying", "test-abba-001")
     page.evaluate("window.__sheet.ready")
-    page.click("[data-action=image-portrait]")
-    assert page.evaluate("window.__downloads") == ["neptic-fathers-test-abba-001-portrait.png"]
+    page.click("[data-action=image-square]")
+    assert page.evaluate("window.__downloads") == ["neptic-fathers-test-abba-001-square.png"]
+    # One image button only (the square card when it fits), labelled plainly.
+    assert page.locator("[data-action^=image-]").count() == 1
+    assert page.inner_text("[data-action=image-square]") == "Save as image"
     page.close()
 
 
@@ -179,6 +182,16 @@ def test_long_saying_offers_no_square_card(browser):
     open_sheet(page, "saying", "test-abba-002")
     page.evaluate("window.__sheet.ready")
     assert page.locator("[data-action=image-square]").count() == 0
+    # Too long for the square card: the tall card is offered instead, as the one image button.
+    if page.locator("[data-action=image-portrait]").count():
+        assert page.inner_text("[data-action=image-portrait]") == "Save as image"
+    page.close()
+
+
+def test_facebook_only_without_a_share_sheet(browser):
+    page = open_page(browser, share=True)
+    open_sheet(page, "saying", "test-abba-001")
+    assert page.locator("a.nf-share-action").count() == 0
     page.close()
 
 
