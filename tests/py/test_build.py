@@ -56,7 +56,7 @@ def test_prayer_mode_is_gone(site):
     for page in (out / "index.html", out / "404.html", out / "explore" / "index.html"):
         html = page.read_text()
         assert 'data-tab="prayer"' not in html and 'href="prayer/"' not in html, page
-        assert html.count('class="tab"') == 4, page
+        assert html.count('class="tab"') == 5, page
 
 
 def test_calm_mode_is_gone(site):

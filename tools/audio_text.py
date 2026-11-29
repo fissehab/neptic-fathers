@@ -236,10 +236,12 @@ def verified(entry: dict, results: dict) -> bool:
 
 
 def attach_audio(content: dict, manifest_path: Path = MANIFEST, out_dir: Path = OUT_DIR,
-                 app: Path = APP, results_path: Path | None = VERIFY_RESULTS) -> tuple[list[Path], dict]:
+                 app: Path = APP, results_path: Path | None = VERIFY_RESULTS,
+                 kinds: tuple[str, ...] | None = None) -> tuple[list[Path], dict]:
     """Fills each compiled record's `audio` field from the generated files whose text still matches the
     current content and that passed verification (results_path=None skips that requirement). A stale,
     unverified or missing file leaves the field null, so that part falls back to the device voice.
+    `kinds` (e.g. ("saying",)) limits which parts get recordings; the rest use the device voice.
     Returns (files to publish under site/audio/, stats)."""
     stats = {"attached": 0, "stale": [], "missing": 0, "units": 0, "unverified": []}
     results = None
@@ -251,6 +253,8 @@ def attach_audio(content: dict, manifest_path: Path = MANIFEST, out_dir: Path = 
     if not manifest:
         return [], stats
     units = units_for(content, app=app)
+    if kinds is not None:
+        units = [u for u in units if u["kind"] in kinds]
     stats["units"] = len(units)
     say_by = {s["id"]: s for s in content["sayings"]}
     day_by = {d["id"]: d for d in content["days"]}

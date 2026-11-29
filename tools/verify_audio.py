@@ -858,7 +858,11 @@ def main(argv=None) -> int:
             for chunking in gen_audio.CHUNKINGS:
                 if chunking == r.get("chunking"):
                     continue
-                entry = gen_audio.make_file(u, str(a.out), chunking, a.threads)
+                try:
+                    entry = gen_audio.make_file(u, str(a.out), chunking, a.threads)
+                except Exception as e:  # noqa: BLE001 - try the next chunking
+                    print(f"  {rid}: {chunking} failed: {e}")
+                    continue
                 trial = verify_file(u, entry, a.out, tr, names)
                 if (len(trial["problems"]), trial.get("errors", 99)) < (len(best["problems"]), best.get("errors", 99)):
                     gen_audio.store_entry(manifest, entry, a.out)   # deletes the file it replaces

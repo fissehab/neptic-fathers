@@ -10,57 +10,57 @@ function siteSections(value) {
   if (typeof value === "string") return [{ title: null, paragraphs: value.split(/\n\s*\n/) }];
   if (Array.isArray(value)) {
     if (value.every((x) => typeof x === "string")) return [{ title: null, paragraphs: value }];
-    return value.map((s) => ({ title: s.title || s.heading || null, paragraphs: [].concat(s.paragraphs || s.text || []), links: [].concat(s.links || []) }));
+    return value.map((s) => ({ title: s.title || s.heading || null, paragraphs: [].concat(s.paragraphs || s.text || []), links: [].concat(s.links || []), wide: !!s.wide }));
   }
   if (typeof value === "object") return siteSections(value.sections || value.paragraphs || Object.values(value).filter((x) => typeof x === "string"));
   return [];
 }
 
+// Each section is a card with a blue heading (as in LexiMaster's About page).
 function sectionsInto(el, sections) {
   for (const s of sections) {
-    if (s.title) el.append(h("h2", null, s.title));
-    for (const p of s.paragraphs) el.append(h("p", null, p));
+    // A long section spans the page, its paragraphs side by side on a wide screen.
+    const wide = s.wide && s.paragraphs.length > 1;
+    const card = h("section", { class: wide ? "about-card about-wide" : "about-card" });
+    if (s.title) card.append(h("h2", null, s.title));
+    const body = wide ? h("div", { class: "about-cols" }) : card;
+    for (const p of s.paragraphs) body.append(h("p", null, p));
+    if (wide) card.append(body);
     // Optional buttons (e.g. the install guide, the code on GitHub). External links open in a new tab.
     const links = (s.links || []).filter((l) => l && l.label && l.href);
     if (links.length) {
-      el.append(h("p", { class: "about-links" }, ...links.map((l) => {
+      card.append(h("p", { class: "about-links" }, ...links.map((l) => {
         let external = false;
         try { external = new URL(l.href, location.href).origin !== location.origin; } catch { external = false; }
         return h("a", Object.assign({ class: "btn", href: l.href }, external ? { target: "_blank", rel: "noopener noreferrer" } : {}),
           l.label, external ? h("span", { class: "nf-sr" }, " (opens in a new tab)") : null);
       })));
     }
+    el.append(card);
   }
 }
 
 export function renderAbout() {
   const store = ctx.store;
-  const el = h("div", { class: "prose" });
+  const el = h("div", { class: "about-page" });
   el.append(pageTitle("About"));
   el.append(h("p", { class: "lede" }, "The Neptic Fathers: Daily Wisdom on Watchfulness and Purity of Heart."));
+  const grid = h("div", { class: "about-grid" });
   const fromContent = siteSections(store && store.siteText && store.siteText.about);
   if (fromContent.length) {
-    sectionsInto(el, fromContent);
+    sectionsInto(grid, fromContent);
   } else {
-    el.append(h("h2", null, "Nepsis"),
-      h("p", null, "“Neptic” comes from the Greek ", h("i", { lang: "el-Latn" }, "nepsis"), ": watchfulness, the sober attention of the heart that keeps guard over the thoughts and turns them to God in prayer."),
-      h("p", null, "The neptic Fathers are the monks and teachers, from the deserts of Egypt to Sinai, Syria, Mount Athos and Russia, whose writings on watchfulness, prayer and purity of heart were gathered above all in the Philokalia. Each day this app sets three of their sayings side by side on one theme."));
+    // Fallback when the content (site_text.about) is absent.
+    sectionsInto(grid, [
+      { title: "Nepsis", paragraphs: ["“Neptic” comes from the Greek nepsis: watchfulness, the sober attention of the heart that keeps guard over the thoughts and turns them to God in prayer."] },
+      { title: "The neptic Fathers", paragraphs: ["The monks and teachers whose writings on watchfulness, prayer and purity of heart were gathered above all in the Philokalia. Each day this app sets three of their sayings side by side on one theme."] },
+      { title: "Our words and theirs", paragraphs: ["The ‘For Meditation’ notes are written for this app as aids to reflection; only the quoted sayings are the words of the Fathers."] },
+      { title: "Privacy", paragraphs: ["There is no account and no tracking. Your journal, favorites and history stay on this device and are never uploaded."] },
+    ]);
   }
-  el.append(h("p", null, "The Fathers span the Eastern Orthodox and Coptic traditions."));
-  // site_text.about (content) already carries the meditation note and the privacy
-  // note; the built-in versions are only a fallback when that content is absent.
-  if (!fromContent.length) {
-    el.append(h("h2", null, "Our words and theirs"),
-      h("p", null, "The ‘For Meditation’ notes are written for this app as aids to reflection; only the quoted sayings are the words of the Fathers."));
-    el.append(h("h2", null, "Privacy"),
-      h("p", null, "There is no account and no tracking, and the app makes no requests to anyone else. Your journal, favorites and history stay on this device and are never uploaded."));
-  }
-  el.append(h("h2", null, "How the text is checked"),
-    h("p", null, "Every saying is checked word for word against the printed translation it comes from, and every Scripture quotation against Brenton’s Septuagint or the Revised Standard Version. The meditations await a priest’s review."));
-  el.append(h("h2", null, "No streaks"),
-    h("p", null, "There are no streaks, points or badges, and the app never tells you that you missed a day. The only record is a quiet private history."));
-  el.append(h("p", null, h("a", { href: href("credits") }, "Credits and translations ›")));
-  return { el, title: "About" };
+  el.append(grid);
+  el.append(h("p", { class: "about-foot" }, h("a", { href: href("credits") }, "Credits and translations ›")));
+  return { el, title: "About", wide: true };
 }
 
 export function renderCredits() {

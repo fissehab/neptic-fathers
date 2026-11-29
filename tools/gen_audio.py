@@ -46,7 +46,7 @@ CLAUSE_GAP = 0.12        # s between the pieces of a sentence split at its claus
 FADE_IN = 0.015
 FADE_OUT = 0.040
 EDGE_FADE = 0.006        # every synthesised piece, against clicks at the joins
-CHUNKINGS = ("sentence", "clause", "continuous")
+CHUNKINGS = ("sentence", "clause", "short-clause")
 
 def tts_text(spoken: str, overrides: dict[str, str] | None = None) -> str:
     """The text handed to Kokoro for one segment (audio_text.tts_text)."""
@@ -63,7 +63,8 @@ def clause_pieces(text: str, min_words: int = 6) -> list[str]:
         else:
             out.append(p)
     if len(out) > 1 and len(out[-1].split()) < min_words:
-        out[-2] = f"{out[-2]} {out.pop()}"
+        last = out.pop()
+        out[-1] = f"{out[-1]} {last}"
     return out
 
 
@@ -129,10 +130,12 @@ def _synth(text: str, chunking: str, threads: int):
     k = _kokoro(threads)
     sr = at.SAMPLE_RATE
     edge = int(EDGE_FADE * sr)
-    if chunking == "continuous":
-        a, _ = k.create(text, voice=at.VOICE, speed=at.SPEED, lang=at.LANG, continuous=True)
-        return _fade(a, edge, edge)
-    pieces = clause_pieces(text) if chunking == "clause" else [text]
+    if chunking == "clause":
+        pieces = clause_pieces(text)
+    elif chunking == "short-clause":
+        pieces = clause_pieces(text, min_words=3)
+    else:
+        pieces = [text]
     out = []
     for j, p in enumerate(pieces):
         a, _ = k.create(p, voice=at.VOICE, speed=at.SPEED, lang=at.LANG)

@@ -26,8 +26,8 @@
     { "name": "paths", "path": "/paths/", "view": "paths", "tab": "explore", "title": "Reading paths" },
     { "name": "search", "path": "/search/", "view": "search", "tab": "explore", "title": "Search", "query": ["q"], "noindex": true },
     { "name": "settings", "path": "/settings/", "view": "settings", "tab": null, "title": "Settings", "noindex": true },
-    { "name": "about", "path": "/about/", "view": "about", "tab": null, "title": "About" },
-    { "name": "credits", "path": "/credits/", "view": "credits", "tab": null, "title": "Credits" }
+    { "name": "about", "path": "/about/", "view": "about", "tab": "about", "title": "About" },
+    { "name": "credits", "path": "/credits/", "view": "credits", "tab": "about", "title": "Credits" }
   ],
   "fallback": { "file": "404.html", "view": "notfound", "title": "This page isn't here" },
   "shortcuts": [

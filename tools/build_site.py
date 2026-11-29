@@ -857,7 +857,9 @@ def attach_recorded_audio(content: dict, app: Path, log=print) -> list[Path]:
     work/tts/audio_manifest.json; never committed). Only files whose text still matches the content are
     used; any other part keeps `audio: null` and is read by the device voice. Returns the files to publish."""
     import audio_text
-    files, stats = audio_text.attach_audio(content, app=app)
+    # AUDIO_KINDS: which parts get recordings (owner: the sayings first; day intros and notes once verified).
+    kinds = tuple(k.strip() for k in os.environ.get("AUDIO_KINDS", "saying").split(",") if k.strip())
+    files, stats = audio_text.attach_audio(content, app=app, kinds=None if "all" in kinds else kinds)
     if stats["units"]:
         log(f"recorded audio: {stats['attached']}/{stats['units']} files attached"
             + (f", {len(stats['stale'])} stale (device voice): {', '.join(stats['stale'][:5])}" if stats["stale"] else "")

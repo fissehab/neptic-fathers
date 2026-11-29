@@ -51,15 +51,19 @@ test("in-app navigation uses real URLs and the tab state follows", async ({ page
   await expect(page).toHaveURL(/\/explore\/$/);
 });
 
-test("four tabs in the bar and the rail: Today, Explore, Ask, Notebook", async ({ page }) => {
+test("five tabs in the bar and the rail: Today, Explore, Ask, Notebook, About", async ({ page }) => {
   for (const width of [390, 800, 1200]) {
     await page.setViewportSize({ width, height: 844 });
     await page.goto("");
     await ready(page);
-    await expect(page.locator(".tabs .tab")).toHaveText(["Today", "Explore", "Ask", "Notebook"]);
+    await expect(page.locator(".tabs .tab")).toHaveText(["Today", "Explore", "Ask", "Notebook", "About"]);
     await expect(page.locator('.tab[data-tab="today"]')).toHaveAttribute("aria-current", "page");
     await expect(page.locator('.tab[aria-current="page"]')).toHaveCount(1);
   }
+  await page.locator('.tab[data-tab="about"]').click();
+  await expect(page).toHaveURL(/\/about\/$/);
+  await expect(page.locator("main h1")).toHaveText("About");
+  await expect(page.locator('.tab[data-tab="about"]')).toHaveAttribute("aria-current", "page");
 });
 
 test("the removed /prayer/ URL falls back to the 404 page", async ({ page }) => {

@@ -52,7 +52,7 @@ test("the Jesus Prayer mode is gone: /prayer/ is not a route and falls back to t
   assert.ok(!doc.shortcuts.some((s) => /prayer/.test(s.url)));
   assert.equal(r.match("/neptic-fathers/prayer/").view, "notfound");
   const tabs = [...new Set(doc.routes.map((x) => x.tab).filter(Boolean))];
-  assert.deepEqual(tabs, ["today", "explore", "ask", "notebook"]);
+  assert.deepEqual(tabs, ["today", "explore", "ask", "notebook", "about"]);
 });
 
 test("href builds base-relative URLs and round-trips", () => {

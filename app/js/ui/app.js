@@ -127,6 +127,7 @@ async function onRoute(m, opts = {}) {
   clear(side);
   if (result.side) { side.append(result.side); shell.classList.add("with-side"); }
   else shell.classList.remove("with-side");
+  shell.classList.toggle("wide-page", !!result.wide);
   setTabs(m.tab);
   setHead(m, result);
   const dayId = result.target && result.target.kind === "day" ? result.target.id : null;
