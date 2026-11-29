@@ -323,7 +323,7 @@ FORMAT = {
     "mark_counsels": (rf"^[A-Z][^,]+ [\d.]+(?:, Part .+)?, {P}$|^[A-Z][^,]+, (?:Part .+|\S+ Question), {P}$", r"^tr\. Vivian & Casiday$"),
     "isaiah_scetis": (rf"^Ascetic Discourses \d+, {P}$", r"^tr\. Chryssavgis & Penkett$"),
     "matthew": (rf"^Orthodox Prayer Life, {P}$", r"^tr\. Monastery of St Macarius$"),
-    "chryssavgis": (rf"^Reflections \d+ \(in Chryssavgis, In the Heart of the Desert\), {P}$", r"^tr\. Chryssavgis$"),
+    "chryssavgis": (rf"^Reflections \d+ \(in In the Heart of the Desert\), {P}$", r"^tr\. Chryssavgis$"),
     "shen": (rf"^[A-Z][^,]+, {P}$", r"^(?:tr\. [A-Z].*)?$"),
 }
 

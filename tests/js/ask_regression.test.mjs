@@ -63,7 +63,7 @@ for (const [q, [want, dayPrimaries]] of Object.entries(CASES)) {
 
 test("crisis queries raise the safety flag and still return hope", () => {
   const cfg = crisisConfig(idx, content);
-  for (const q of ["suicide", "I want to die", "thinking of killing myself", "self-harm", "Suicidal thoughts"]) {
+  for (const q of ["suicide", "I want to die", "thinking of killing myself", "self-harm", "Suicidal thoughts", "depression", "I feel depressed", "hopeless", "I can't go on"]) {
     assert.ok(isCrisis(q, cfg), q);
     const r = ask(q, { askIndex: idx, content });
     assert.equal(r.crisis, true, q);
