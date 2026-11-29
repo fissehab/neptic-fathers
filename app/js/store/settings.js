@@ -21,7 +21,7 @@ export const EVENING_END = 6;
 
 export const DEFAULTS = Object.freeze({
   theme: "auto",
-  eveningTheme: "sepia",
+  eveningTheme: "off",   // owner: light by default; sepia/dark in the evening is opt-in
   textSize: 100,
   reminder: Object.freeze({ enabled: false, time: "07:00" }),
   introDismissed: false,

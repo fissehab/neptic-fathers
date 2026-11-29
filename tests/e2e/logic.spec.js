@@ -156,6 +156,7 @@ test("Auto theme: a dark-mode system stays dark in the evening", async ({ browse
   await context.close();
   const light = await browser.newContext({ colorScheme: "light" });
   const p2 = await light.newPage();
+  await p2.addInitScript(() => localStorage.setItem("neptic-fathers:eveningTheme", JSON.stringify("sepia")));
   await p2.clock.install({ time: new Date(2026, 10, 28, 19, 3) });
   await p2.goto("");
   await ready(p2);
@@ -216,6 +217,7 @@ test("Auto theme follows the local sunset from the time zone (London in June)", 
   for (const [hour, minute, want] of [[20, 50, "light"], [21, 40, "sepia"], [4, 20, "sepia"], [5, 30, "light"]]) {
     const context = await browser.newContext({ colorScheme: "light", timezoneId: "Europe/London" });
     const page = await context.newPage();
+    await page.addInitScript(() => localStorage.setItem("neptic-fathers:eveningTheme", JSON.stringify("sepia")));
     await page.clock.install({ time: new Date(Date.UTC(2026, 5, 21, hour - 1, minute)) });
     await page.goto("");
     await ready(page);

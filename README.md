@@ -165,7 +165,7 @@ Type a struggle or a topic ("anger", "can't pray", "pride") or tap a suggestion.
 
 ### Settings, About and Credits (the ⚙ button)
 
-- **Theme:** Auto, Light, Sepia or Dark. Under Auto, a dark system stays dark; otherwise the evening theme (Sepia by default, or Dark) turns on from about local sunset to sunrise. The times are estimated from the date and your device's time zone only (no location, no network); in polar day or night, and when the zone is unknown, 19:00 to 06:00 is used.
+- **Theme:** Auto, Light, Sepia or Dark. Under Auto, a dark system stays dark; otherwise the app stays Light. An optional evening theme (Sepia or Dark, off by default) can turn on from about local sunset to sunrise. The times are estimated from the date and your device's time zone only (no location, no network); in polar day or night, and when the zone is unknown, 19:00 to 06:00 is used.
 - **Highlight the day's theme:** the day's theme words are marked in the sayings (on by default).
 - **Text size:** five steps, from 87.5% to 150%. On first use the app starts at 112.5% or 125% when your device's text is set larger than standard; it never changes a size you chose.
 - **Listening:** voice, speed (0.9× by default) and what Listen plays on a day ("Sayings only" by default). Choosing "Full lesson" from a day's Listen menu is remembered for days only; a single saying always plays alone.

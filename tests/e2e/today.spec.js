@@ -60,7 +60,15 @@ test("feast day: saying I is labelled on his feast and the date line names the f
   await expect(page.locator("#s1 .role")).toHaveText(/on his feast/i);
 });
 
-test("evening: Auto switches to Sepia at 19:00 and back at 06:00", async ({ page }) => {
+test("default: Auto stays Light in the evening (owner: Light is the default)", async ({ page }) => {
+  await page.clock.install({ time: new Date(2026, 10, 28, 21, 30) });
+  await page.goto("about/");
+  await ready(page);
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+});
+
+test("evening (opt-in): Auto switches to Sepia at 19:00 and back at 06:00", async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("neptic-fathers:eveningTheme", JSON.stringify("sepia")));
   await page.clock.install({ time: new Date(2026, 10, 28, 19, 30) });
   await page.goto("about/");
   await ready(page);

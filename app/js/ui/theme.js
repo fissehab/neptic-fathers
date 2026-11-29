@@ -1,6 +1,6 @@
 // Applies the colour theme and text size to <html> (DESIGN §2.3, §2.4,
 // Addendum F). Auto follows the system; when the system is light, it switches
-// to the evening theme (Sepia by default) from approximate local sunset to
+// to the evening theme (off by default; Sepia or Dark if chosen) from approximate local sunset to
 // sunrise, computed from the date and the device's time zone (core/sun.js).
 // The window is cached under "neptic-fathers:sun" so the boot script in
 // index.html applies the same rule before first paint.
