@@ -67,18 +67,44 @@ test("first launch without data and without a connection shows the calm connect 
   await expect(page.locator(".day-title")).toBeVisible();
 });
 
-test("Settings offers the install guide only when the app is not installed", async ({ page }) => {
+test("About is the one place to install: guide link, one-tap Install when offered, hidden once installed", async ({ page }) => {
   await page.goto("settings/");
   await page.waitForSelector("main h1");
-  const link = page.getByRole("link", { name: "Install guide" });
-  await expect(link).toBeVisible();
-  await expect(link).toHaveAttribute("href", "guide/");
-  // As an installed app (display-mode: standalone) the section is hidden.
+  await expect(page.getByRole("link", { name: "Install guide" })).toHaveCount(0);   // no duplicate in Settings
+  await page.goto("about/");
+  await page.waitForSelector("main h1");
+  const card = page.locator(".about-card", { has: page.getByRole("heading", { name: "Install it" }) });
+  await expect(card.getByRole("link", { name: "Install guide" })).toHaveAttribute("href", "guide/");
+  await expect(card.getByRole("button", { name: "Install the app" })).toHaveCount(0);
+  // Chrome/Edge offer the install dialog: the card gains a one-tap Install button.
+  await page.evaluate(() => {
+    const e = new Event("beforeinstallprompt", { cancelable: true });
+    e.prompt = async () => {}; e.userChoice = Promise.resolve({ outcome: "dismissed" });
+    window.dispatchEvent(e);
+  });
+  await expect(card.getByRole("button", { name: "Install the app" })).toBeVisible();
+  // As an installed app (display-mode: standalone) the card is gone.
   await page.addInitScript(() => {
     const mm = window.matchMedia.bind(window);
     window.matchMedia = (q) => (q.includes("display-mode: standalone") ? { matches: true, media: q, addEventListener() {}, removeEventListener() {} } : mm(q));
   });
   await page.reload();
   await page.waitForSelector("main h1");
-  await expect(page.getByRole("heading", { name: "Install the app" })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Install it" })).toHaveCount(0);
+});
+
+test("inside Facebook's browser: Today says how to open it in Safari or Chrome, and About offers Copy link", async ({ browser }) => {
+  const ctx = await browser.newContext({ baseURL: test.info().project.use.baseURL, serviceWorkers: "block",
+    userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 [FBAN/FBIOS;FBAV/480.0]" });
+  const page = await ctx.newPage();
+  await page.goto("");
+  await page.waitForSelector("main h1");
+  const note = page.locator(".in-app-note");
+  await expect(note).toContainText("Open it in Safari or Chrome");
+  await expect(note.getByRole("button", { name: "Copy link" })).toBeVisible();
+  await page.goto("about/");
+  await page.waitForSelector("main h1");
+  await expect(page.locator(".install-control")).toContainText("inside another app");
+  await expect(page.locator(".install-control").getByRole("button", { name: "Copy link" })).toBeVisible();
+  await ctx.close();
 });

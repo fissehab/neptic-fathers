@@ -14,7 +14,7 @@ import * as pathsStore from "../../store/paths.js";
 import { localDate, shiftDate } from "../../store/db.js";
 import * as settings from "../../store/settings.js";
 import * as guide from "../guide.js";
-import { installHint, canPrompt, promptInstall, onInstallChange } from "../install.js";
+import { installHint, canPrompt, promptInstall, onInstallChange, isInAppBrowser, isStandalone, IN_APP_TEXT } from "../install.js";
 
 const BLOCKS = ["s1", "s2", "s3"];
 
@@ -24,7 +24,7 @@ export function renderDay(day, { today = false, now = new Date(), pathId = null 
   const target = { kind: "day", id: day.id, today };
   const units = unitsFor(target, "full") || {};
   const art = h("article", { class: "day", "data-day": day.id });
-  if (today) { const intro = firstRunIntro(); if (intro) art.append(intro); }
+  if (today) { const intro = inAppNotice() || firstRunIntro(); if (intro) art.append(intro); }
 
   // 1. Date line, or "A day on <theme>".
   const themeLabel = store.themeLabel(day.theme);
@@ -162,6 +162,21 @@ export function renderDay(day, { today = false, now = new Date(), pathId = null 
     cleanup = () => io.disconnect();
   }
   return { el: art, side, target, title: day.title, cleanup };
+}
+
+// Inside Facebook, Instagram, WhatsApp and the like the app cannot be installed (nor kept): say how to
+// open it in the real browser, with a Copy link button. Closed for the rest of the visit.
+function inAppNotice() {
+  if (!isInAppBrowser() || isStandalone()) return null;
+  try { if (sessionStorage.getItem("neptic-fathers:inAppClosed")) return null; } catch { /* storage blocked */ }
+  const copy = h("button", { type: "button", class: "linkish" }, "Copy link");
+  copy.addEventListener("click", async () => {
+    const url = new URL(document.baseURI).href;
+    try { await navigator.clipboard.writeText(url); copy.textContent = "Link copied"; }
+    catch { copy.textContent = url.replace(/^https?:\/\//, ""); }
+  });
+  return guidanceCard("first-run in-app-note", "Open in your browser", [h("p", null, IN_APP_TEXT, " ", copy)],
+    () => { try { sessionStorage.setItem("neptic-fathers:inAppClosed", "1"); } catch { /* storage blocked */ } }, "Close this note");
 }
 
 // The first-run note (ux M1): what the app is, once. Guidance is rationed to

@@ -2,6 +2,7 @@
 
 import { h } from "../dom.js";
 import { ctx, href, pageTitle } from "../blocks.js";
+import { installControl, isStandalone } from "../install.js";
 
 // site_text.about may be a string, a list of paragraphs, or a list of
 // {title, paragraphs} sections (written by the commentary stream).
@@ -10,7 +11,7 @@ function siteSections(value) {
   if (typeof value === "string") return [{ title: null, paragraphs: value.split(/\n\s*\n/) }];
   if (Array.isArray(value)) {
     if (value.every((x) => typeof x === "string")) return [{ title: null, paragraphs: value }];
-    return value.map((s) => ({ title: s.title || s.heading || null, paragraphs: [].concat(s.paragraphs || s.text || []), links: [].concat(s.links || []), wide: !!s.wide }));
+    return value.map((s) => ({ title: s.title || s.heading || null, paragraphs: [].concat(s.paragraphs || s.text || []), links: [].concat(s.links || []), wide: !!s.wide, install: !!s.install }));
   }
   if (typeof value === "object") return siteSections(value.sections || value.paragraphs || Object.values(value).filter((x) => typeof x === "string"));
   return [];
@@ -19,6 +20,7 @@ function siteSections(value) {
 // Each section is a card with a blue heading (as in LexiMaster's About page).
 function sectionsInto(el, sections) {
   for (const s of sections) {
+    if (s.install && isStandalone()) continue;   // already installed: no install card
     // A long section spans the page, its paragraphs side by side on a wide screen.
     const wide = s.wide && s.paragraphs.length > 1;
     const card = h("section", { class: wide ? "about-card about-wide" : "about-card" });
@@ -26,7 +28,9 @@ function sectionsInto(el, sections) {
     const body = wide ? h("div", { class: "about-cols" }) : card;
     for (const p of s.paragraphs) body.append(h("p", null, p));
     if (wide) card.append(body);
-    // Optional buttons (e.g. the install guide, the code on GitHub). External links open in a new tab.
+    // The install section: one-tap Install where the browser offers it, else the steps; always the guide.
+    if (s.install) { card.append(installControl()); el.append(card); continue; }
+    // Optional buttons (e.g. the code on GitHub). External links open in a new tab.
     const links = (s.links || []).filter((l) => l && l.label && l.href);
     if (links.length) {
       card.append(h("p", { class: "about-links" }, ...links.map((l) => {
@@ -56,6 +60,7 @@ export function renderAbout() {
       { title: "The neptic Fathers", paragraphs: ["The monks and teachers whose writings on watchfulness, prayer and purity of heart were gathered above all in the Philokalia. Each day this app sets three of their sayings side by side on one theme."] },
       { title: "Our words and theirs", paragraphs: ["The ‘For Meditation’ notes are written for this app as aids to reflection; only the quoted sayings are the words of the Fathers."] },
       { title: "Privacy", paragraphs: ["There is no account and no tracking. Your journal, favorites and history stay on this device and are never uploaded."] },
+      { title: "Install it", paragraphs: ["The app installs from the browser, with no app store and no sign-up, and then works offline."], install: true },
     ]);
   }
   el.append(grid);
@@ -68,26 +73,45 @@ export function renderCredits() {
   const el = h("div", { class: "prose" });
   el.append(pageTitle("Credits"));
   el.append(h("p", { class: "warning" }, "Please buy the full books. The excerpts here are short by design: they are an invitation to read the Fathers whole, in the translations named below."));
-  el.append(h("h2", null, "Translations quoted"));
+  el.append(h("h2", null, "The books quoted"));
+  // One row per printed book (translation), named once with its translator and publisher; the texts quoted
+  // from it are listed underneath (the Philokalia has many, most books one).
   const works = store ? [...store.works.values()] : [];
-  const rows = h("ul", { class: "rows" });
-  let pageNote = false;
-  for (const w of works.sort((a, b) => a.title.localeCompare(b.title))) {
+  const used = new Set(store ? [...store.sayings.values()].map((x) => x.work) : []);
+  const books = new Map();
+  for (const w of works) {
     const t = store.translations.get(w.translation);
     if (!t) continue;
+    if (!books.has(t.id)) books.set(t.id, { t, works: [] });
+    books.get(t.id).works.push(w);
+  }
+  const workLink = (w, cls) => {
+    // One bad record degrades its own link (plain text), never the whole page.
+    try { return h("a", { class: cls, href: href("work", { id: w.id }) }, w.title); }
+    catch { return h("span", { class: cls }, w.title); }
+  };
+  const rows = h("ul", { class: "rows book-rows" });
+  let pageNote = false;
+  for (const { t, works: ws } of [...books.values()].sort((a, b) => (a.t.title || "").replace(/^The /, "").localeCompare((b.t.title || "").replace(/^The /, "")))) {
     if (t.page_note) pageNote = true;
+    const shown = ws.filter((w) => used.has(w.id)).length ? ws.filter((w) => used.has(w.id)) : ws;
+    shown.sort((a, b) => a.title.localeCompare(b.title));
     const parts = [t.translator && `Translated by ${t.translator}`, t.publisher, t.year && String(t.year)].filter(Boolean).join(", ");
-    // One bad record degrades its own row (plain text), never the whole page.
-    let link;
-    try { link = h("a", { class: "row-title", href: href("work", { id: w.id }) }, w.title); }
-    catch { link = h("span", { class: "row-title" }, w.title); }
-    rows.append(h("li", null, h("div", { class: "row" },
-      link,
+    const single = shown.length === 1;
+    const row = h("div", { class: "row" },
+      // The book's own title; a book quoted in one text links straight to that text's page.
+      single ? workLink({ ...shown[0], title: t.title || shown[0].title }, "row-title") : h("span", { class: "row-title" }, t.title || shown[0].title),
       h("span", { class: "row-meta" }, parts),
       h("span", { class: "row-meta" }, t.status === "public-domain" ? "Public domain" : "In copyright; quoted in short excerpts with thanks"),
-      t.note ? h("span", { class: "row-meta" }, t.note) : null)));
+      t.note ? h("span", { class: "row-meta" }, t.note) : null);
+    if (!single) {
+      row.append(h("details", { class: "book-texts" },
+        h("summary", null, `${shown.length} texts quoted`),
+        h("ul", null, ...shown.map((w) => h("li", null, workLink(w, "book-text"))))));
+    }
+    rows.append(h("li", null, row));
   }
-  el.append(works.length ? rows : h("p", { class: "note" }, "The list of translations appears once the readings are downloaded."));
+  el.append(books.size ? rows : h("p", { class: "note" }, "The list of books appears once the readings are downloaded."));
   if (pageNote || works.some((w) => /arena|unseen|ladder/i.test(w.id))) {
     el.append(h("p", { class: "note" }, "For The Arena and Unseen Warfare, page numbers count pages in the digital edition used for this app; printed editions differ, so use the chapter. The Ladder of Divine Ascent is cited by step and paragraph; its “PDF p.” counts pages of the digital copy used here, not the 1959 printed edition."));
   }

@@ -109,8 +109,8 @@ for (const theme of ["light", "sepia", "dark"]) {
   });
 }
 
-test("the Install guide buttons open the static guide page, not the app's 404", async ({ page }) => {
-  for (const from of ["settings/"]) {   // the fixture About has no buttons; the real one uses the same link
+test("the Install guide button opens the static guide page, not the app's 404", async ({ page }) => {
+  for (const from of ["about/"]) {
     await page.goto(from);
     await ready(page);
     await page.locator('main a.btn[href="guide/"]').first().click();

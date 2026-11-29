@@ -26,7 +26,7 @@ const NOT_FOUND = "This page isn't here";
 test("/credits/ and every fixture /work/<id>/ render", async ({ page }) => {
   await page.goto("credits/");
   await expect(page.locator("main h1")).toHaveText("Credits");
-  const works = await page.locator("main .rows a.row-title").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+  const works = await page.locator("main .rows a.row-title, main .rows a.book-text").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
   expect(works.length).toBeGreaterThan(0);
   for (const href of works) {
     await page.goto(href);
@@ -44,7 +44,10 @@ test("with the real content: /credits/ and every /work/<id>/ (underscore IDs inc
   expect(ids.some((id) => id.includes("_"))).toBe(true);
   await page.goto("credits/");
   await expect(page.locator("main h1")).toHaveText("Credits");
-  await expect(page.locator(`main a[href="work/mark_counsels/"]`)).toHaveCount(1);
+  // One row per book (20), the texts quoted from a book listed under it; works with no sayings are not listed.
+  await expect(page.locator("main .book-rows > li")).toHaveCount(new Set(content.works.filter((w) => content.sayings.some((s) => s.work === w.id)).map((w) => w.translation)).size);
+  await expect(page.locator(`main a[href="work/mark-svs-law/"]`)).toHaveCount(1);
+  await expect(page.locator(`main a[href="work/mark_counsels/"]`)).toHaveCount(0);
   for (const id of ids) {
     await page.goto(`work/${id}/`);
     await expect(page.locator("main h1"), id).toHaveText(content.works.find((w) => w.id === id).title);

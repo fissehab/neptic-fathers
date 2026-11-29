@@ -67,28 +67,12 @@ export function renderSettings() {
   // ---- reminder
   el.append(reminderControls());
 
-  // ---- install (only while the app is not installed)
-  if (!isInstalled()) {
-    el.append(h("section", { class: "settings-install", "aria-labelledby": "install-title" },
-      h("h2", { class: "section-title", id: "install-title" }, "Install the app"),
-      h("p", { class: "note" }, "Install The Neptic Fathers on this device to open it with one tap, read offline and keep your journal safe. The guide shows each step for iPhone, iPad, Android, Mac and Windows."),
-      h("p", null, h("a", { class: "btn", href: "guide/" }, "Install guide"))));
-  }
-
   // ---- data
   el.append(h("h2", { class: "section-title" }, "Your data"), dataControls());
 
   el.append(h("p", { class: "meta" }, `Version ${ctx.store && ctx.store.version ? ctx.store.version : "—"}`));
   el.append(h("p", { class: "day-links settings-links" }, h("a", { href: href("about") }, "About ›"), h("a", { href: href("credits") }, "Credits ›")));
   return { el, title: "Settings" };
-}
-
-// True when running as an installed app (home screen, dock or app window).
-function isInstalled() {
-  try {
-    return (window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: window-controls-overlay)").matches))
-      || window.navigator.standalone === true;
-  } catch { return false; }
 }
 
 function reminderControls() {

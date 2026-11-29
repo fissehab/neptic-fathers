@@ -147,6 +147,10 @@ main {
 .about-card .about-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 4px; }
 .about-cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px 32px; }
 .about-foot { margin: 20px 0 0; }
+.install-control { display: flex; flex-direction: column; gap: 10px; margin-top: auto; padding-top: 4px; }
+.install-control p { margin: 0; }
+.install-note { color: var(--ink-2); font: 400 var(--fs-meta)/1.55 var(--font-ui); }
+.install-btns { display: flex; flex-wrap: wrap; gap: 10px; }
 .prose h2 { color: var(--theme-word); }
 @media (max-width: 480px) { .about-card { padding: 16px 16px 18px; } }
 @media (min-width: 1100px) {
@@ -445,6 +449,11 @@ fieldset .choice input:not(:checked):hover + span { background: color-mix(in srg
 /* ------------------------------------------------------------ lists */
 
 .rows { list-style: none; margin: 0; padding: 0; }
+.book-texts { margin-top: 6px; font: 400 var(--fs-meta)/1.5 var(--font-ui); }
+.book-texts summary { cursor: pointer; color: var(--accent); min-height: 32px; display: flex; align-items: center; }
+.book-texts ul { margin: 4px 0 6px; padding-left: 18px; columns: 2 16rem; column-gap: 24px; }
+.book-texts li { break-inside: avoid; padding: 2px 0; }
+.book-texts a { color: var(--ink-2); }
 .rows > li { border-bottom: 1px solid var(--rule); }
 .row { display: flex; flex-direction: column; gap: 2px; padding: 14px 4px; min-height: var(--tap); color: var(--ink); text-decoration: none; }
 a.row:hover .row-title { text-decoration: underline; }

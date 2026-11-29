@@ -1,5 +1,9 @@
 // Install help (ux M1, M9): keeps the browser's deferred install prompt
-// (Chrome, Edge, Android) and says how to install elsewhere (iOS Safari).
+// (Chrome, Edge, Android) and says how to install elsewhere (iOS Safari, or
+// out of an in-app browser). installControl() is the one control the About
+// card uses; the Today tip uses the same checks.
+
+import { h } from "./dom.js";
 
 let deferred = null;
 const listeners = new Set();
@@ -15,7 +19,8 @@ export function initInstall() {
 
 export function isStandalone() {
   try {
-    return (matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
+    return (window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: window-controls-overlay)").matches))
+      || navigator.standalone === true;
   } catch { return false; }
 }
 
@@ -45,4 +50,47 @@ export function installHint() {
   if (isStandalone()) return null;
   if (isIos()) return "To keep it on your Home Screen, tap Share, then Add to Home Screen.";
   return "To keep it like an app, choose Install from your browser’s menu.";
+}
+
+/** True inside the built-in browser of Facebook, Instagram, Messenger, WhatsApp and the like, which cannot install apps. */
+export function isInAppBrowser() {
+  const ua = navigator.userAgent || "";
+  return /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Messenger|WhatsApp|MicroMessenger|Line\/|Snapchat|TikTok|musical_ly|Bytedance/i.test(ua);
+}
+
+export const IN_APP_TEXT = "You are reading this inside another app, which cannot install it. Open it in Safari or Chrome: tap ••• or the menu, then Open in browser (or Open in Safari).";
+
+function copyLinkButton() {
+  const btn = h("button", { type: "button", class: "btn" }, "Copy link");
+  btn.addEventListener("click", async () => {
+    const url = new URL(document.baseURI).href;
+    try { await navigator.clipboard.writeText(url); btn.textContent = "Link copied"; }
+    catch { btn.textContent = url.replace(/^https?:\/\//, ""); }
+  });
+  return btn;
+}
+
+/** The install control: one-tap Install where the browser offers it, the iPhone steps, or the way out of an
+ *  in-app browser; always with the guide. Re-renders when the install state changes; empty when installed. */
+export function installControl({ guideHref = "guide/" } = {}) {
+  const box = h("div", { class: "install-control" });
+  const guideLink = () => h("a", { class: "btn", href: guideHref }, "Install guide");
+  const render = () => {
+    if (isStandalone()) { box.replaceChildren(); box.hidden = true; return; }
+    box.hidden = false;
+    if (isInAppBrowser()) {
+      box.replaceChildren(h("p", { class: "install-note" }, IN_APP_TEXT), h("p", { class: "install-btns" }, copyLinkButton(), guideLink()));
+    } else if (canPrompt()) {
+      box.replaceChildren(h("p", { class: "install-btns" },
+        h("button", { type: "button", class: "btn btn-primary", on: { click: () => promptInstall() } }, "Install the app"), guideLink()));
+    } else if (isIos()) {
+      box.replaceChildren(h("p", { class: "install-note" }, "On iPhone or iPad: open it in Safari, tap Share, then Add to Home Screen, then Add."),
+        h("p", { class: "install-btns" }, guideLink()));
+    } else {
+      box.replaceChildren(h("p", { class: "install-btns" }, guideLink()));
+    }
+  };
+  render();
+  onInstallChange(render);
+  return box;
 }

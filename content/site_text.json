@@ -61,12 +61,7 @@
         "paragraphs": [
           "The app installs like any other app on a phone, tablet or computer, with no app store and no sign-up, and then works offline. The guide shows each step for iPhone, iPad, Android, Mac and Windows."
         ],
-        "links": [
-          {
-            "label": "Install guide",
-            "href": "guide/"
-          }
-        ]
+        "install": true
       },
       {
         "title": "The code",
