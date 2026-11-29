@@ -20,7 +20,7 @@ Notes:
 - The site is static, at `https://fissehab.github.io/neptic-fathers/`, served from the `gh-pages` branch. There is no server, account or analytics, and no request goes to any other site.
 - The service worker (`sw.js`, scope `./`) precaches the shell and the readings, so every page, including `/d/<id>/` and `/s/<id>/`, opens offline. A new version waits and takes over only at a calm moment (a cold start, or a quiet screen), so a reading is never swapped mid-way. Caches and storage all start with `neptic-fathers`, because the `fissehab.github.io` origin is shared with other projects.
 - Free reminders use Periodic Background Sync, which only installed Chromium apps have. Exact-time reminders, and any reminder on iPhone, need a push server; DESIGN §10 has the proposal awaiting the owner's approval.
-- Manual cross-device checks are in [`docs/test_matrix.md`](docs/test_matrix.md). The install guide is at [`/guide/`](guide/index.html).
+- Manual cross-device checks are in [`docs/test_matrix.md`](docs/test_matrix.md). The install guide is at [`/guide/`](guide/index.html), with a PDF and PowerPoint that `make guide` rebuilds (tools/guide/).
 
 ## Build
 

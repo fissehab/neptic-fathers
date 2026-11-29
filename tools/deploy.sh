@@ -40,11 +40,12 @@ PYEOF
 
 # 4. never publish the books or anything that looks like them.
 #    source_books/ and work/ are checked in the code history only: the gh-pages branch
-#    legitimately holds the site's own /work/<id>/ book pages. PDFs and EPUBs are refused anywhere.
-if { git log --exclude='refs/heads/gh-pages' --exclude='refs/remotes/*/gh-pages' --all --oneline -- ':(top)source_books' ':(top)work'; git log --all --oneline -- '*.pdf' '*.epub'; } | grep -q .; then
+#    legitimately holds the site's own /work/<id>/ book pages. PDFs and EPUBs are refused anywhere, except
+#    the install guide, guide/Neptic-Fathers-Install-Guide.pdf (its text is leak-guarded in step 3).
+if { git log --exclude='refs/heads/gh-pages' --exclude='refs/remotes/*/gh-pages' --all --oneline -- ':(top)source_books' ':(top)work'; git log --all --oneline -- '*.pdf' '*.epub' ':(exclude)guide/Neptic-Fathers-Install-Guide.pdf'; } | grep -q .; then
   echo "deploy: git history contains source_books/, work/, a PDF or an EPUB; refusing" >&2; exit 1
 fi
-bad=$(find site -type f \( -iname '*.pdf' -o -iname '*.epub' -o -size +5119k \) | head -5)
+bad=$(find site -type f \( \( -iname '*.pdf' ! -path site/guide/Neptic-Fathers-Install-Guide.pdf \) -o -iname '*.epub' -o -size +5119k \) | head -5)
 [ -z "$bad" ] || { echo "deploy: refusing to publish: $bad" >&2; exit 1; }
 if grep -rIl "holybooks.com" site >/dev/null 2>&1; then
   echo "deploy: 'holybooks.com' found in site/; refusing" >&2; exit 1

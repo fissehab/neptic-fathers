@@ -3,6 +3,26 @@
   "about": {
     "sections": [
       {
+        "title": "Who I am",
+        "paragraphs": [
+          "I’m Fisseha. I work in data science and artificial intelligence. I studied civil engineering, then earned a master’s in environmental science at the University of Connecticut and a master’s and PhD in atmospheric physics at Johns Hopkins University. Theology has been a parallel path: I hold a master’s in theology from Agora University and am now pursuing a Doctor of Theology (ThD) there, with a particular love for Christian asceticism and mysticism."
+        ]
+      },
+      {
+        "title": "Why I made this",
+        "paragraphs": [
+          "I have read many of these books more than once, and each time the Fathers have spoken to me anew. But a book goes back on the shelf, and the noise of the day soon crowds out what I read. I made this app for myself first: so that every day I can stay close to their wisdom, read a few of their words slowly, sit with them in meditation, and, by God’s grace, carry them into my day and grow a little in the spiritual life.",
+          "If it helps you in the same way, glory to God for it. Please pray for me."
+        ]
+      },
+      {
+        "title": "What’s inside",
+        "paragraphs": [
+          "Each day brings one theme and three sayings of the Fathers, from three different voices: the teaching, a deepening, and a word for practice. A short note places them, a meditation draws them together, and a question carries them into the day. There are 147 such days, drawn from twenty books: the Philokalia, St Isaac the Syrian, St John of the Ladder, the Sayings of the Desert Fathers, St John Cassian, the homilies attributed to St Macarius, St Mark the Monk, Abba Isaiah, Abba Zosimas, St Silouan, St Theophan the Recluse, St Ignatius Brianchaninov, Unseen Warfare, Fr Matthew the Poor and Pope Shenouda III.",
+          "You can browse by theme, saint, book and Scripture, follow short reading paths, ask the Fathers about a struggle, listen to a day read aloud, keep a private journal, and share a saying or save it as an image. Every saying is checked word for word against the printed book it comes from, and every Scripture quotation against the Septuagint or the Revised Standard Version. On the feast days of many of the quoted saints, the day opens with their own words."
+        ]
+      },
+      {
         "title": "Nepsis",
         "paragraphs": [
           "“Neptic” comes from the Greek word nepsis (NEP-sis), which means watchfulness or sobriety. In the Fathers it names the clear, wakeful attention of the heart: keeping watch over the thoughts as they come, refusing what would lead away from God, and turning again and again to Him in prayer."
@@ -28,9 +48,34 @@
         ]
       },
       {
-        "title": "Privacy",
+        "title": "Free for everyone",
         "paragraphs": [
-          "There is no account and no tracking. Your favorites, journal and reading history stay on this device."
+          "The Neptic Fathers is free for everyone, with no ads, no subscriptions and nothing to buy. There is no account and no tracking: your favorites, journal and reading history stay on your own device and are never uploaded.",
+          "If it helps you, share it with someone who might need it today."
+        ]
+      },
+      {
+        "title": "Install it",
+        "paragraphs": [
+          "The app installs like any other app on a phone, tablet or computer, with no app store and no sign-up, and then works offline. The guide shows each step for iPhone, iPad, Android, Mac and Windows."
+        ],
+        "links": [
+          {
+            "label": "Install guide",
+            "href": "guide/"
+          }
+        ]
+      },
+      {
+        "title": "The code",
+        "paragraphs": [
+          "All of the app’s code is open on GitHub, so anyone can read it and see exactly how each part works."
+        ],
+        "links": [
+          {
+            "label": "See the code on GitHub",
+            "href": "https://github.com/fissehab/neptic-fathers"
+          }
         ]
       }
     ]

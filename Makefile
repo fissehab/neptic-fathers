@@ -7,7 +7,7 @@ OG       ?= 1
 export OG
 
 .PHONY: help setup hooks ingest verify-quotes psalm-map check check-js validate lint ledger leak test test-py \
-        test-js test-tz e2e site serve reports snapshot release deploy
+        test-js test-tz e2e site serve reports snapshot release deploy guide guide-shots
 
 help: ## List the targets
 	@grep -E "^[a-z-]+:.*## " $(MAKEFILE_LIST) | sed -E "s/:.*## /\t/"
@@ -78,6 +78,12 @@ site: ## Build the static site into site/ (OG=0 skips OG images)
 
 serve: ## Serve site/ at http://localhost:$(PORT)/neptic-fathers/
 	$(PY) tools/build_site.py --serve --port $(PORT)
+
+guide: ## Install guide: deck -> slide PNGs (work/guide/slides) -> guide/*.pdf, guide/*.pptx, guide/index.html (needs site/icons)
+	$(PY) tools/guide/build_guide.py
+
+guide-shots: ## Retake the live-app screenshots for the install guide, then rebuild it
+	$(PY) tools/guide/build_guide.py --shots
 
 e2e: ## Playwright end-to-end tests, Chromium and WebKit: the built fixture site (pytest) and the front-end specs
 	$(PY) -m pytest tests/e2e -q -p no:cacheprovider

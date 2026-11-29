@@ -76,7 +76,7 @@ function noteRow(store, n) {
 }
 
 export const ASK_CHIPS = ["anger", "despair", "can't pray", "pride", "judging others", "distracted thoughts", "sadness", "fear"];
-export const DISCLAIMER = "These are passages from the Fathers, not advice. This app does not replace a spiritual father or confession.";
+export const DISCLAIMER = "This app does not replace a spiritual father or confession.";
 
 export const HELPLINE_URL = "https://findahelpline.com";
 

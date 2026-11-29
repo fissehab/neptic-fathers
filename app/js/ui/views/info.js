@@ -10,7 +10,7 @@ function siteSections(value) {
   if (typeof value === "string") return [{ title: null, paragraphs: value.split(/\n\s*\n/) }];
   if (Array.isArray(value)) {
     if (value.every((x) => typeof x === "string")) return [{ title: null, paragraphs: value }];
-    return value.map((s) => ({ title: s.title || s.heading || null, paragraphs: [].concat(s.paragraphs || s.text || []) }));
+    return value.map((s) => ({ title: s.title || s.heading || null, paragraphs: [].concat(s.paragraphs || s.text || []), links: [].concat(s.links || []) }));
   }
   if (typeof value === "object") return siteSections(value.sections || value.paragraphs || Object.values(value).filter((x) => typeof x === "string"));
   return [];
@@ -20,6 +20,16 @@ function sectionsInto(el, sections) {
   for (const s of sections) {
     if (s.title) el.append(h("h2", null, s.title));
     for (const p of s.paragraphs) el.append(h("p", null, p));
+    // Optional buttons (e.g. the install guide, the code on GitHub). External links open in a new tab.
+    const links = (s.links || []).filter((l) => l && l.label && l.href);
+    if (links.length) {
+      el.append(h("p", { class: "about-links" }, ...links.map((l) => {
+        let external = false;
+        try { external = new URL(l.href, location.href).origin !== location.origin; } catch { external = false; }
+        return h("a", Object.assign({ class: "btn", href: l.href }, external ? { target: "_blank", rel: "noopener noreferrer" } : {}),
+          l.label, external ? h("span", { class: "nf-sr" }, " (opens in a new tab)") : null);
+      })));
+    }
   }
 }
 

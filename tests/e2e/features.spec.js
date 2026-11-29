@@ -5,7 +5,7 @@ import { ready } from "./helpers.js";
 test("Ask: days first (at most 3), then at most 6 sayings with at most 2 per Father, and the note always visible", async ({ page }) => {
   await page.goto("ask/");
   await ready(page);
-  await expect(page.locator(".disclaimer")).toHaveText("These are passages from the Fathers, not advice. This app does not replace a spiritual father or confession.");
+  await expect(page.locator(".disclaimer")).toHaveText("This app does not replace a spiritual father or confession.");
   await page.getByLabel("A struggle or topic").fill("humility prayer watchfulness love");
   await page.getByRole("button", { name: "Ask" }).click();
   await expect(page).toHaveURL(/ask\/\?q=/);
@@ -65,4 +65,20 @@ test("first launch without data and without a connection shows the calm connect 
   await page.unroute("**/data/**");
   await page.getByRole("button", { name: "Try again" }).click();
   await expect(page.locator(".day-title")).toBeVisible();
+});
+
+test("Settings offers the install guide only when the app is not installed", async ({ page }) => {
+  await page.goto("settings/");
+  await page.waitForSelector("main h1");
+  const link = page.getByRole("link", { name: "Install guide" });
+  await expect(link).toBeVisible();
+  await expect(link).toHaveAttribute("href", "guide/");
+  // As an installed app (display-mode: standalone) the section is hidden.
+  await page.addInitScript(() => {
+    const mm = window.matchMedia.bind(window);
+    window.matchMedia = (q) => (q.includes("display-mode: standalone") ? { matches: true, media: q, addEventListener() {}, removeEventListener() {} } : mm(q));
+  });
+  await page.reload();
+  await page.waitForSelector("main h1");
+  await expect(page.getByRole("heading", { name: "Install the app" })).toHaveCount(0);
 });

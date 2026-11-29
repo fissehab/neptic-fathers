@@ -11,7 +11,10 @@ Full guard (local; needs work/corpus from `make ingest`):
      excerpts), or when the same 12 words are public-domain Scripture in vendor/scripture/.
   The copyrighted RSV (the local work/scripture/rsv_nt.json, when present) is guarded the same way:
   its 12-word shingles pass only inside the RSV quotations of content/days (tr "rsv").
-Reduced guard (--reduced; CI, no books): no PDF or EPUB anywhere in the repository, no
+The install guide is scanned through its text: guide/Neptic-Fathers-Install-Guide.pdf (pdftotext;
+the only PDF allowed) and any .pptx (slides, notes and alt text).
+Reduced guard (--reduced; CI, no books): no PDF or EPUB anywhere in the repository (except the
+install guide PDF), no
 file of 5 MB or more, no "holybooks.com", rejected sayings carry no text, and verification
 entries carry no text.
 
@@ -45,6 +48,34 @@ TEXT_EXT = {".html", ".htm", ".json", ".js", ".mjs", ".css", ".md", ".txt", ".py
 HOLYBOOKS_OK = {"tools/books.toml", "tools/leak_guard.py", "docs/DESIGN.md", "tools/deploy.sh"}
 # Files that legitimately hold public-domain Scripture or the verified excerpts themselves.
 ALLOWED_PATHS = ("vendor/scripture/",)
+# The one PDF that may be published: the install guide (tools/guide/build_guide.py). Its text layer
+# (pdftotext) is scanned like any other file; every other PDF or EPUB is still refused.
+GUIDE_PDF = "guide/Neptic-Fathers-Install-Guide.pdf"
+GUIDE_PDF_PATHS = {GUIDE_PDF, "site/" + GUIDE_PDF}
+
+
+def is_guide_pdf(rel: str) -> bool:
+    return rel in GUIDE_PDF_PATHS
+
+
+def pdf_text(path: Path) -> str:
+    res = subprocess.run(["pdftotext", "-q", str(path), "-"], capture_output=True, text=True)
+    if res.returncode != 0:
+        raise SystemExit(f"pdftotext failed on {path}: {res.stderr[:200]}")
+    return res.stdout
+
+
+def pptx_text(path: Path) -> str:
+    """The text of a PowerPoint file: slides, notes and the pictures' alt text (descr)."""
+    import zipfile
+    out = []
+    with zipfile.ZipFile(path) as z:
+        for n in sorted(z.namelist()):
+            if n.startswith(("ppt/slides/slide", "ppt/notesSlides/")) and n.endswith(".xml"):
+                x = z.read(n).decode("utf-8", "replace")
+                out += [html.unescape(m) for m in re.findall(r'descr="([^"]*)"', x)]
+                out.append(html.unescape(re.sub(r"<[^>]+>", " ", x)))
+    return "\n".join(out)
 
 
 def h64(words: list[str]) -> int:
@@ -245,6 +276,8 @@ def in_scripture(words: list[str]) -> bool:
 
 
 def file_text(path: Path) -> str | None:
+    if path.suffix.lower() == ".pptx":
+        return pptx_text(path)
     if path.suffix.lower() not in TEXT_EXT:
         return None
     try:
@@ -301,7 +334,7 @@ def reduced() -> list[str]:
     problems = []
     for p in tracked_files():
         rel = p.relative_to(ROOT).as_posix()
-        if p.suffix.lower() in (".pdf", ".epub"):
+        if p.suffix.lower() in (".pdf", ".epub") and not is_guide_pdf(rel):
             problems.append(f"{rel}: PDF/EPUB files are never committed")
         if rel.startswith(("source_books/", "work/")):
             problems.append(f"{rel}: source_books/ and work/ are never committed")
@@ -351,6 +384,9 @@ def main(argv=None) -> int:
         except ValueError:
             rel = str(p)
         if any(part in SKIP_DIRS for part in Path(rel).parts) or rel.startswith(ALLOWED_PATHS):
+            continue
+        if p.suffix.lower() == ".pdf" and is_guide_pdf(rel):
+            targets.append((rel, pdf_text(p)))
             continue
         if p.suffix.lower() in (".pdf", ".epub"):
             targets.append((rel, ""))

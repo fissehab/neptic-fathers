@@ -9,7 +9,7 @@ cd "$(git rev-parse --show-toplevel)"
 PY=${PY:-.venv/bin/python}
 zero=0000000000000000000000000000000000000000
 
-if { git log --exclude='refs/heads/gh-pages' --exclude='refs/remotes/*/gh-pages' --all --oneline -- ':(top)source_books' ':(top)work'; git log --all --oneline -- '*.pdf' '*.epub'; } | grep -q .; then
+if { git log --exclude='refs/heads/gh-pages' --exclude='refs/remotes/*/gh-pages' --all --oneline -- ':(top)source_books' ':(top)work'; git log --all --oneline -- '*.pdf' '*.epub' ':(exclude)guide/Neptic-Fathers-Install-Guide.pdf'; } | grep -q .; then
   echo "pre-push: history contains source_books/, work/, a PDF or an EPUB; push refused" >&2; exit 1
 fi
 case "$(git config user.email || true)" in

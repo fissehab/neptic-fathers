@@ -271,7 +271,7 @@ def test_norm_words():
     assert va.norm_words("Psalm 50:17, the 21st day; 1,000 honours") == \
         ["psalm", "fifty", "seventeen", "the", "twenty", "first", "day", "one", "thousand", "honors"]
     assert va.norm_words("The heart’s stillness — twenty-one realised") == \
-        ["the", "heart", "stillness", "twenty", "one", "realized"]
+        ["the", "heart", "stilness", "twenty", "one", "realized"]
     assert va.norm_words("St. John") == ["saint", "john"]
     assert va.norm_words("in 1890") == ["in", "eighteen", "ninety"]
     assert va.number_words(1905) == "nineteen oh five" and va.ordinal_words(22) == "twenty-second"
@@ -385,3 +385,11 @@ def test_years_for_the_recorded_voice():
     assert at.expand_years("in 1905, 1800 and 2010") == "in nineteen oh five, eighteen hundred and twenty ten"
     assert at.expand_years("Psalm 118:1150, page 12345") == "Psalm 118:1150, page 12345"
     assert va.norm_words("verses 5-6") == ["verses", "five", "to", "six"]
+
+
+def test_numerals_spelling_variants_and_long_names():
+    assert va.norm_words("Conference III, chapter v") == ["conference", "three", "chapter", "five"]
+    assert va.wer_stats(va.norm_words("the conquest of vainglory"), va.norm_words("the conquest of vanglary"))["errors"] == 0
+    names = {"zorbaxanikov"}
+    st = va.wer_stats(va.norm_words("Saint Zorbaxanikov said"), va.norm_words("Saint Zor back sa nikov said"), names)
+    assert st["errors"] == 0, st["ops"]

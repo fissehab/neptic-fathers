@@ -6,3 +6,7 @@ referencing==0.37.0
 playwright==1.64.1
 Pillow==13.0.0
 -r requirements-test.txt
+# The install guide (tools/guide/; make guide): PowerPoint, QR code, QR decoding check
+python-pptx==1.0.2
+qrcode==8.2
+opencv-python-headless==5.1.0.95

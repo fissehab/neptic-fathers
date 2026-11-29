@@ -41,6 +41,7 @@ RESULTS = at.TTS_DIR / "verify_results.json"
 REPORT = at.TTS_DIR / "verify_report.md"
 ACCEPT = at.TTS_DIR / "verify_accept.json"
 AUDIT = at.TTS_DIR / "verify_pron.json"
+ASR_CACHE = at.TTS_DIR / "asr_cache.json"
 WHISPER_MODEL = os.environ.get("NF_WHISPER_MODEL", "small.en")
 
 WER_MAX = 0.03            # word error rate above which a file is flagged ...
@@ -106,7 +107,7 @@ _EQUIV = [{"shalt", "shall"}, {"wilt", "will"}, {"hath", "has"}, {"hast", "has"}
           {"dost", "do"}, {"saith", "says"}, {"canst", "can"}, {"wast", "was"}, {"didst", "did"},
           # "1 Timothy" is transcribed with a digit; the voice says "First Timothy"
           {"first", "one"}, {"second", "two"}, {"third", "three"}]
-_EQUIV_MAP = {w: frozenset(s) for s in _EQUIV for w in s}
+
 
 
 def canon(word: str) -> str:
@@ -118,10 +119,20 @@ def canon(word: str) -> str:
     w = re.sub(r"is(e|ed|es|ing|ation|ations)$", lambda m: "iz" + m.group(1), w) if len(w) > 5 else w
     w = re.sub(r"(?<=[aeiou])ll(ed|ing|er)$", lambda m: "l" + m.group(1), w)
     w = re.sub(r"tre$", "ter", w) if len(w) > 4 else w
+    w = w.replace("ll", "l")                  # tranquillity/tranquility, fulfil/fulfill
     return w
 
 
+_ROMAN = {"ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9, "x": 10, "xi": 11,
+          "xii": 12, "xiii": 13, "xiv": 14, "xv": 15, "xvi": 16, "xvii": 17, "xviii": 18, "xix": 19, "xx": 20}
+
+
+_EQUIV_MAP = {canon(w): frozenset(canon(x) for x in s) for s in _EQUIV for w in s}
+
+
 def _num_token(tok: str) -> str:
+    if tok in _ROMAN:                        # "Conference III" may be transcribed as a numeral
+        return number_words(_ROMAN[tok])
     m = re.fullmatch(r"(\d+)(st|nd|rd|th)", tok)
     if m:
         return ordinal_words(int(m.group(1)))
@@ -212,18 +223,21 @@ def align(ref: list[str], hyp: list[str], names: set[str] = frozenset()) -> list
                     op, k = "ok", 0
                 elif r in names and sounds_alike(r, h):
                     op, k = "name", 0
+                elif len(r) >= 6 and close_name(r, h):
+                    op, k = "near", 0      # a spelling variant of a long word ("vainglory"/"vanglary")
                 else:
                     op, k = "sub", 1
                 if c + k < cost[i + 1][j + 1]:
                     cost[i + 1][j + 1] = c + k
                     back[i + 1][j + 1] = (op, i, j)
-            if i < n and j + 1 < m:
-                joined = hyp[j] + hyp[j + 1]
-                if joined == ref[i] or phonetic_key(joined) == phonetic_key(ref[i]) or \
-                        (ref[i] in names and close_name(ref[i], joined)):
-                    if c < cost[i + 1][j + 2]:
-                        cost[i + 1][j + 2] = c
-                        back[i + 1][j + 2] = ("ok2", i, j)
+            for k in range(2, 5 if (i < n and ref[i] in names) else 3):
+                if i < n and j + k - 1 < m:
+                    joined = "".join(hyp[j:j + k])
+                    if joined == ref[i] or phonetic_key(joined) == phonetic_key(ref[i]) or \
+                            (ref[i] in names and close_name(ref[i], joined)):
+                        if c < cost[i + 1][j + k]:
+                            cost[i + 1][j + k] = c
+                            back[i + 1][j + k] = ("ok2", i, (j, k))
             if i + 1 < n and j < m and (ref[i] + ref[i + 1] == hyp[j] or
                                         phonetic_key(ref[i] + ref[i + 1]) == phonetic_key(hyp[j]) or
                                         ((ref[i] in names or ref[i + 1] in names)
@@ -242,8 +256,8 @@ def align(ref: list[str], hyp: list[str], names: set[str] = frozenset()) -> list
     while i or j:
         op, a, b = back[i][j]
         if op == "ok2":
-            ops.append((op, a, (b, b + 1)))
-            i, j = a, b
+            ops.append((op, a, tuple(range(b[0], b[0] + b[1]))))
+            i, j = a, b[0]
         elif op == "ok2r":
             ops.append((op, (a, a + 1), b))
             i, j = a, b
@@ -348,7 +362,7 @@ def cue_drift(ops: list[tuple], seg_of: list[int], word_times: list[float], cues
         first_ref.setdefault(s, i)
     heard = {}
     for o in ops:
-        if o[0] in ("ok", "name", "ok2", "sub"):
+        if o[0] in ("ok", "name", "near", "ok2", "sub"):
             j = o[2][0] if isinstance(o[2], tuple) else o[2]
             heard[o[1]] = word_times[j]
         elif o[0] == "ok2r":
@@ -417,17 +431,62 @@ class Transcriber:
             self.m = WhisperModel(model, device="cpu", compute_type="int8", download_root=root)
             self.device = "cpu"
 
-    def __call__(self, samples16k) -> tuple[str, list[str], list[float]]:
+    def raw(self, samples16k) -> dict:
+        """The transcript as Whisper gives it: {"text", "words": [raw word], "times": [start s]}."""
         segs, _ = self.m.transcribe(samples16k, beam_size=5, language="en", word_timestamps=True,
                                     condition_on_previous_text=False, vad_filter=False)
         text, words, times = [], [], []
         for s in segs:
             text.append(s.text.strip())
             for w in (s.words or []):
-                for nw in norm_words(w.word):
-                    words.append(nw)
-                    times.append(float(w.start))
-        return " ".join(text), words, times
+                words.append(w.word)
+                times.append(round(float(w.start), 2))
+        return {"text": " ".join(text), "words": words, "times": times}
+
+    def __call__(self, samples16k) -> tuple[str, list[str], list[float]]:
+        return normalised(self.raw(samples16k))
+
+
+def normalised(raw: dict) -> tuple[str, list[str], list[float]]:
+    """(text, normalised words, the start time of each)."""
+    words, times = [], []
+    for w, t in zip(raw["words"], raw["times"]):
+        for nw in norm_words(w):
+            words.append(nw)
+            times.append(t)
+    return raw["text"], words, times
+
+
+class AsrCache:
+    """Transcripts by file SHA-256 (work/tts/asr_cache.json), so that re-checking a file whose audio is
+    unchanged, after a threshold or normalisation change, needs no new transcription."""
+
+    def __init__(self, path: Path, model: str):
+        self.path, self.model = path, model
+        self.data = json.loads(path.read_text()) if path.exists() else {}
+        self.tr = None
+        self.dirty = 0
+
+    @property
+    def device(self):
+        return self.tr.device if self.tr else "cached"
+
+    def get(self, sha: str, samples_fn) -> tuple[str, list[str], list[float]]:
+        key = f"{self.model}:{sha}"
+        if key not in self.data:
+            self.tr = self.tr or Transcriber(self.model)
+            self.data[key] = self.tr.raw(samples_fn())
+            self.dirty += 1
+            if self.dirty % 10 == 0:
+                self.save()
+        return normalised(self.data[key])
+
+    def __call__(self, samples16k):       # for clips that are not files (the audit)
+        self.tr = self.tr or Transcriber(self.model)
+        return self.tr(samples16k)
+
+    def save(self):
+        self.path.write_text(json.dumps(self.data, ensure_ascii=False))
 
 
 def verify_file(unit: dict, entry: dict, out_dir: Path, transcribe, names: set[str]) -> dict:
@@ -465,12 +524,16 @@ def verify_file(unit: dict, entry: dict, out_dir: Path, transcribe, names: set[s
     ref, seg_of = reference(unit)
     res["speech_seconds"] = round(max(0.1, entry["duration"] - gaps_total(unit)), 2)
     res["rate_wps"] = round(len(ref) / res["speech_seconds"], 3)
-    x16 = decode(path, 16000)
-    text, hyp, times = transcribe(x16)
+    if isinstance(transcribe, AsrCache):
+        text, hyp, times = transcribe.get(sha, lambda: decode(path, 16000))
+    else:
+        text, hyp, times = transcribe(decode(path, 16000))
     st = wer_stats(ref, hyp, names)
     res.update({k: v for k, v in st.items() if k != "ops"})
     res["transcript"] = text
-    res["names_heard"] = sorted({f"{ref[o[1]]}~{hyp[o[2]]}" for o in st["ops"] if o[0] == "name"})
+    res["names_heard"] = sorted({f"{ref[o[1]]}~{hyp[o[2]] if isinstance(o[2], int) else ''.join(hyp[j] for j in o[2])}"
+                                 for o in st["ops"] if o[0] in ("name", "near")
+                                 or (o[0] == "ok2" and ref[o[1]] in names)})
     res["spans"] = error_spans(ref, hyp, st["ops"])
     if st["wer"] > WER_MAX and st["errors"] >= MIN_ERRORS:
         p.append(f"WER {st['wer']:.1%} ({st['errors']} errors in {st['ref_words']} words)")
@@ -768,7 +831,7 @@ def main(argv=None) -> int:
     print(f"verify_audio: {len(files)} files in the manifest, {len(todo)} to check "
           f"({len(missing_units)} units have no file, {len(orphans)} orphan entries)")
     results = {k: v for k, v in prev.items() if k in units_by and k in files}
-    tr = Transcriber(a.model) if todo else None
+    tr = AsrCache(ASR_CACHE, a.model)
     for n, u in enumerate(todo, 1):
         results[u["id"]] = verify_file(u, files[u["id"]], a.out, tr, names)
         if n % 25 == 0 or n == len(todo):
@@ -785,7 +848,6 @@ def main(argv=None) -> int:
     fixed = 0
     if not a.no_fix and flagged_first:
         import gen_audio
-        tr = tr or Transcriber(a.model)
         for rid in flagged_first:
             r = results[rid]
             u = units_by[rid]
@@ -843,6 +905,7 @@ def main(argv=None) -> int:
     if audit is not None:
         summary["pron_entries_misheard"] = f"{sum(1 for x in audit if not x['ok_spoken'])} of {len(audit)}"
         summary["_audit"] = audit
+    tr.save()
     sugg = suggest(results, units_by, names, pron_terms)
     a.results.write_text(json.dumps(results, ensure_ascii=False, indent=1))
     write_report(results, units_by, summary, sugg, a.report)
