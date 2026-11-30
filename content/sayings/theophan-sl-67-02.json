@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-67-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 67,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 67"
+  },
+  "excerpt": {
+    "text": "Go to sleep, and then, after waking up a little earlier, get out of bed as soon as possible and engage in sweet conversation with the Lord. Start the morning in the right way, and the entire day will go well.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 277,
+      "pdf": 279,
+      "scheme": "printed",
+      "printed_end": 277
+    }
+  },
+  "source_note": null,
+  "teaching": "Rise promptly and begin the morning in conversation with the Lord, and the whole day will go well.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "morning-prayer",
+    "morning-offering"
+  ],
+  "day_themes": [
+    "remembrance-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

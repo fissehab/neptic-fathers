@@ -1,0 +1,60 @@
+{
+  "id": "macarius-paraphrase-027",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 27,
+    "paragraph": null,
+    "abba": null,
+    "label": "27"
+  },
+  "excerpt": {
+    "text": "God’s will is done on earth as in heaven when, in the way indicated, we do not disparage one another, and when not only are we without jealousy but we are united one to another in simplicity and in mutual love, peace and joy, and regard our brother’s progress as our own and his failure as our loss.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 295,
+      "pdf": 830,
+      "scheme": "printed",
+      "printed_end": 295
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "God's will is done on earth when we never disparage one another and count a brother's progress as ours and his failure as our loss.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "community",
+    "not-envying"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

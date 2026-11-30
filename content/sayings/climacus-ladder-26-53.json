@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-26-53",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 53,
+    "abba": null,
+    "label": "Step 26.53"
+  },
+  "excerpt": {
+    "text": "When we see one of our athletes in Christ in bodily suffering and infirmity, let us not maliciously seek to learn the explanation of his illness, but rather with simple and genuine love let us try to heal him as though he were part of our own body, and as a fellow warrior wounded in the fray.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 95,
+      "pdf": 95,
+      "scheme": "pdf-edition",
+      "printed_end": 95
+    }
+  },
+  "source_note": null,
+  "teaching": "When a brother is ill, do not pry into the cause, but care for him with simple love as for your own body.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion",
+    "community"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

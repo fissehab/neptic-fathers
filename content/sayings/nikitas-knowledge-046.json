@@ -1,0 +1,60 @@
+{
+  "id": "nikitas-knowledge-046",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 3,
+    "number": 46,
+    "paragraph": null,
+    "abba": null,
+    "label": "46"
+  },
+  "excerpt": {
+    "text": "The Spirit is light, life and peace. If consequently you are illumined by the Spirit your own life is imbued with peace and serenity.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 152,
+      "pdf": 981,
+      "scheme": "printed",
+      "printed_end": 152
+    }
+  },
+  "source_note": null,
+  "teaching": "The Spirit is light, life and peace; one illumined by the Spirit has a life filled with peace and serenity.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "stillness",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "peace-within",
+    "indwelling-grace"
+  ],
+  "day_themes": [
+    "inner-peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

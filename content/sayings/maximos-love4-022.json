@@ -1,0 +1,62 @@
+{
+  "id": "maximos-love4-022",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 22,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.22"
+  },
+  "excerpt": {
+    "text": "Has a brother been the occasion of some trial for you and has your resentment led you to hatred? Do not let yourself be overcome by this hatred, but conquer it with love. You will succeed in this by praying to God sincerely for your brother and by accepting his apology; or else by conciliating him with an apology yourself, by regarding yourself as responsible for the trial and by patiently waiting until the cloud has passed.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 102,
+      "pdf": 332,
+      "scheme": "printed",
+      "printed_end": 103
+    }
+  },
+  "source_note": null,
+  "teaching": "Conquer hatred for a brother with love: pray for him, accept or offer an apology, and wait for the cloud to pass.",
+  "senses": {
+    "hatred": "hatred-of-neighbour"
+  },
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "reconciliation",
+    "healing-rancor"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "reconciliation"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

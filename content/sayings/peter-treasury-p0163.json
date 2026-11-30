@@ -1,0 +1,58 @@
+{
+  "id": "peter-treasury-p0163",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "A Short Discourse on the Acquisition of the Virtues and on Abstinence from the Passions"
+  },
+  "excerpt": {
+    "text": "To heal a person is the greatest thing one can do and excels all other virtue, because among the virtues there is nothing higher or more perfect than love for one’s neighbor. The sign of this love is not just that one does not keep for oneself anything of which another has need, but also that, as the Lord enjoins, one should joyfully endure death for his sake (cf. John 15:13), looking on it as a debt we have to pay.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 163,
+      "pdf": 723,
+      "scheme": "printed",
+      "printed_end": 163
+    }
+  },
+  "source_note": null,
+  "teaching": "Love for neighbour is the highest virtue: giving what he needs and even dying for him gladly.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "perfect-love",
+    "love-before-all"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -178,7 +178,9 @@ def crossref(root: Path) -> tuple[list[str], list[str]]:
         for t in d.get("seasons") or []:
             if season_recs and t not in season_ids:
                 errors.append(f"day {did}: season '{t}' is not in seasons.json")
-        for sl in d.get("sayings") or []:
+        # a withdrawn day keeps its record for the schedule's history; its sayings may since have been withdrawn
+        # and their files removed (copyrighted text is never kept for a saying that is not published)
+        for sl in (d.get("sayings") or []) if d.get("status") != "withdrawn" else []:
             if isinstance(sl, dict) and sl.get("id") not in say_ids:
                 errors.append(f"day {did}: saying '{sl.get('id')}' does not exist")
 

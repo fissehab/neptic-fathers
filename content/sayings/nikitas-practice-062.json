@@ -1,0 +1,61 @@
+{
+  "id": "nikitas-practice-062",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-practice",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 1,
+    "number": 62,
+    "paragraph": null,
+    "abba": null,
+    "label": "62"
+  },
+  "excerpt": {
+    "text": "Do not keep company with those who enkindle in you suspicions about your fellow beings, for such suspicions are false, destructive and utterly deceitful. They are ploys through which the demons try to engulf the souls of those progressing in virtue. For there is only one way in which the demons can thrust them into the pit of perdition and active sin, and that is by persuading them to harbor evil suspicions about the outward behavior and inner state of their neighbor.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 95,
+      "pdf": 937,
+      "scheme": "printed",
+      "printed_end": 95
+    }
+  },
+  "source_note": null,
+  "teaching": "Avoid those who stir up suspicion of others; evil suspicion of a neighbour is the demons' chief snare for the progressing.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "devil-tactics",
+    "thoughts"
+  ],
+  "day_themes": [
+    "not-judging",
+    "enemy-tactics"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

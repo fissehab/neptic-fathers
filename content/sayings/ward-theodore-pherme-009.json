@@ -1,0 +1,59 @@
+{
+  "id": "ward-theodore-pherme-009",
+  "status": "published",
+  "use": "main",
+  "saint": "theodore-pherme",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": null,
+    "abba": "theodore-pherme",
+    "label": "Theodore of Pherme 9"
+  },
+  "excerpt": {
+    "text": "A brother came to Abba Theodore and began to converse with him about things which he had never yet put into practice. So the old man said to him, 'You have not yet found a ship nor put your cargo aboard it and before you have sailed, you have already arrived at the city. Do the work first; then you will have the speed you are making now.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 75,
+      "pdf": 109,
+      "scheme": "printed",
+      "printed_end": 75
+    }
+  },
+  "source_note": null,
+  "teaching": "Do the work before speaking of it; talk without practice is arriving before setting sail.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "knowledge-through-practice",
+    "effort"
+  ],
+  "day_themes": [
+    "grace-and-effort"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -21,14 +21,34 @@
     "own_words_ratio": 1.5,
     "commentary_quote_max_words": 40,
     "author_caps": {
-      "shenouda-iii": 25,
-      "evagrios": 4,
+      "shenouda-iii": 80,
+      "evagrios": 30,
       "zosimas": 4,
-      "theophan-recluse": 40,
-      "antony-attributed": 2,
-      "maximos-confessor": 12
+      "theophan-recluse": 150,
+      "antony-attributed": 10,
+      "maximos-confessor": 60
     },
-    "work_caps": {}
+    "work_caps": {},
+    "five_sayings": {
+      "_note": "Book-level limits for the five-saying release (DESIGN Addendum H; owner seeking publishers' permission). They apply once any live day has five sayings. Day-level limits are in tools/day_rules.py.",
+      "book_percent": {
+        "warn": 6.0,
+        "fail": 10.0
+      },
+      "father_share_percent": 12,
+      "dropped_rules": [
+        "avg_words_max",
+        "ward_per_abba",
+        "max_per_unit",
+        "spacing_words"
+      ],
+      "book_percent_overrides": {
+        "thaddeus": {
+          "warn": 10.0,
+          "fail": 17.0
+        }
+      }
+    }
   },
   "translations": [
     {
@@ -50,7 +70,7 @@
       "year": "1984",
       "status": "copyrighted",
       "limits": {
-        "max_ocr_sayings": 22
+        "max_ocr_sayings": 200
       },
       "credit": "tr. Holy Transfiguration Monastery"
     },
@@ -63,7 +83,6 @@
       "year": "1959",
       "status": "copyrighted",
       "limits": {
-        "max_sayings": 26,
         "count_min": 22,
         "avg_words_max": 60,
         "commentary_quote": false
@@ -90,14 +109,9 @@
       "year": "rev. ed. 1984",
       "status": "copyrighted",
       "limits": {
-        "max_per_abba": 4,
-        "max_per_abba_except": {
-          "anthony": 6,
-          "antony": 6,
-          "antony-great": 6,
-          "poemen": 6
-        },
-        "no_consecutive_numbers": true,
+        "max_per_abba": 50,
+        "max_per_abba_except": {},
+        "no_consecutive_numbers": false,
         "avg_words_max": 43
       },
       "status_note": "The owner’s copy is the revised edition of 1984 (first published 1975 by Cistercian Publications and A. R. Mowbray); all page numbers refer to it.",
@@ -194,7 +208,6 @@
       "year": "1997",
       "status": "copyrighted",
       "limits": {
-        "max_sayings": 4,
         "author_quota_group": "shenouda-iii"
       },
       "credit": "tr. Younan"
@@ -208,7 +221,6 @@
       "year": "n.d.",
       "status": "copyrighted",
       "limits": {
-        "max_sayings": 4,
         "author_quota_group": "shenouda-iii"
       },
       "credit": null
@@ -222,7 +234,6 @@
       "year": "1997",
       "status": "copyrighted",
       "limits": {
-        "max_sayings": 4,
         "author_quota_group": "shenouda-iii"
       },
       "credit": null
@@ -246,7 +257,6 @@
       "year": "2020",
       "status": "copyrighted",
       "limits": {
-        "max_sayings": 15,
         "author_quota_group": "theophan-recluse"
       },
       "credit": "ed. Sts Nicodemus & Theophan"
@@ -283,6 +293,16 @@
       "year": "2009 (first published 2002)",
       "status": "copyrighted",
       "credit": "tr. Chryssavgis & Penkett"
+    },
+    {
+      "id": "thaddeus-smiljanic-2009",
+      "book": "thaddeus",
+      "title": "Our Thoughts Determine Our Lives: The Life and Teachings of Elder Thaddeus of Vitovnica",
+      "translator": "Ana Smiljanic",
+      "publisher": "St Herman of Alaska Brotherhood",
+      "year": "2009",
+      "status": "copyrighted",
+      "credit": "tr. Ana Smiljanic"
     }
   ]
 }

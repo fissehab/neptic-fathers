@@ -1,0 +1,59 @@
+{
+  "id": "isaac-hom-064-14",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 64,
+    "paragraph": 14,
+    "abba": null,
+    "label": "64"
+  },
+  "excerpt": {
+    "text": "Let us always pray this prayer to the Lord: O Christ, the Fullness of truth, let Thy truth dawn in our hearts that we may know to walk in Thy way according to Thy will!",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 309,
+      "pdf": 413,
+      "scheme": "printed",
+      "printed_end": 309
+    }
+  },
+  "source_note": null,
+  "teaching": "A short prayer asks Christ, the Fullness of truth, to let His truth dawn in our hearts.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "petition",
+    "will-of-god"
+  ],
+  "day_themes": [
+    "prayer-of-the-heart",
+    "unceasing-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

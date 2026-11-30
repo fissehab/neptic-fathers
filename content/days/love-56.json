@@ -1,0 +1,140 @@
+{
+  "id": "love-56",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Brother at the Door Is the Lord",
+  "theme": "love",
+  "day_theme": "love-of-neighbour",
+  "sayings": [
+    {
+      "id": "ward-apollo-003",
+      "role": "core"
+    },
+    {
+      "id": "theodoros-century-084",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-048-13",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-63-03",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0158",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "The abba of the opening words is Apollo of Scetis, a rough shepherd who became a monk after a terrible crime and spent the rest of his life in prayer for forgiveness; his sayings are kept in the alphabetical collection of the Sayings of the Desert Fathers. St Theodoros the Great Ascetic, perhaps a ninth-century bishop of Edessa, writes in A Century of Spiritual Texts in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, speaks in his Ascetical Homilies. St Theophan the Recluse (1815–1894), a Russian bishop and recluse, writes in letters gathered as The Spiritual Life and How to Be Attuned to It to a young woman living in society, counselling her how to behave among people now that she has given her heart to God. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. Stillness, or hesychia, is the inner quiet in which a monk prays.",
+  "meditation": {
+    "meanings": {
+      "ward-apollo-003": "We bow before the brothers who come because in them we bow before God, for to see one's brother is to see the Lord, as Abraham and Lot teach by their welcome of their guests.",
+      "theodoros-century-084": "A visit from a brother is not an irksome interruption of our stillness but a favour to us, and we should welcome him cheerfully as one to whom we are indebted, as Abraham did.",
+      "isaac-hom-048-13": "Love of neighbour and conversation with spiritual brothers are beautiful and sweet, so long as their cares do not draw us away from the love of God and our conversation with Him.",
+      "theophan-sl-63-03": "We should be polite, good-humoured and cheerful with everyone, without oddity of manner and never gloomy, while keeping away from idle laughter and empty talk.",
+      "thaddeus-p0158": "Love, joy and peace are divine gifts with a power of their own, so that a few kind and peaceful words from a joyful person can be like sunrise to one who is sad."
+    },
+    "paragraphs": [
+      "Abba Apollo teaches the brethren to bow down before the guest who comes, for it is not before him but before God that they prostrate themselves: when you see your brother, you see the Lord your God. He learned it, he says, from Abraham, and from Lot, who begged the angels to rest awhile. St Theodoros the Great Ascetic draws out what this asks of one who loves quiet. A visit is not an irksome interruption of our stillness, lest we cut ourselves off from the law of love; nor do we receive the brother as though we were doing him a favour. The favour is ours, and being in his debt we beg him cheerfully to stay, as Abraham did. St Isaac adds the condition that keeps such love true. How beautiful is the love of neighbour, and how sweet the conversation of spiritual brothers, if only its cares do not distract us from the love of God and our conversation with Him. St Theophan is not writing about guests but about a young woman's bearing among people; yet his counsel describes the face that such a welcome wears from day to day: no oddity and no gloom, but courtesy, good humour and cheerfulness with everyone, without idle laughter or empty talk. Elder Thaddeus shows why that face matters. Love, joy and peace are divine gifts that can work wonders by themselves: when a joyful person speaks a few kind and peaceful words to a sorrowful one, it is as though the sun had risen for him.",
+      "The scene both desert voices recall is the oak of Mamre, where Scripture says that God appeared to Abraham as he sat at the door of his tent: [[s1]]. Abba Apollo's words rest on Christ's own, who says that He Himself is welcomed in the stranger: [[s2]]. The one at the door is never only a visitor.",
+      "Our guests are seldom pilgrims. They are family coming home tired, a neighbour who calls at a bad moment, a colleague who needs ten minutes we had not planned to give. The Fathers ask us to receive them as the Lord's visit and not as an interruption, with a face that is kind rather than burdened. Sometimes a few peaceful words are all the hospitality a person needs."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 18:2",
+        "tr": "brenton",
+        "quote": "he lifted up his eyes and beheld, and lo! three men stood before him; and having seen them he ran to meet them from the door of his tent, and did obeisance to the ground",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 25:35",
+        "tr": "rsv",
+        "quote": "I was a stranger and you welcomed me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Who is likely to interrupt me today, and how will I receive that person as I would receive the Lord?",
+  "coherence": {
+    "agreement": "When a brother comes we receive the Lord and are ourselves the ones favoured; such love is beautiful if it keeps us with God, it shows itself in a cheerful, kindly manner with all, and a few kind words from a joyful heart can bring sunrise to the sorrowful.",
+    "roles": {
+      "core": "Abba Apollo gives the core: bow before the brother who comes, for in him you see the Lord, as Abraham and Lot received their guests.",
+      "deepening": "St Theodoros deepens it: a visit is not an interruption of stillness; we should receive the brother as though we were the ones receiving a favour.",
+      "illumination": "St Isaac lights it from another side: love of neighbour and sweet conversation with brothers are beautiful, if only together with them we keep our conversation with God.",
+      "application": "St Theophan gives the practice: be polite, good-humoured and cheerful with everyone, without idle talk, and never gloomy.",
+      "encouragement": "Elder Thaddeus encourages: love, joy and peace are divine gifts; a joyous person's few kind words make the sun rise for the sorrowful."
+    },
+    "no_distortion": "'Love' is love of neighbour in all five, held within love of God (Isaac); 'stillness' in Theodoros is the hesychast's quiet; Thaddeus's 'silence' is the peace a person exudes.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on receiving and meeting others with love.",
+        "agreement": "No tension; Isaac's caution keeps Apollo's and Theodoros's hospitality rooted in God.",
+        "progression": "Christ in the guest, the guest as gift, the balance, the manner, the fruit.",
+        "voices": "Five Fathers; desert, Sinai, Syriac, Russian and modern voices.",
+        "fit": "42-81 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Receiving the brother as the Lord; Theophan's counsel (be polite, cheerful, no idle laughter) is general demeanour from a letter, not hospitality.",
+        "agreement": "Isaac's caveat (keep conversation with God) qualifies without contradicting.",
+        "progression": "Apollo and Theodoros build well; application is the weak link.",
+        "voices": "5 different Fathers, 5 era buckets",
+        "fit": "42-81 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept, marginally; a concrete hospitality counsel would serve better than Theophan.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with correction. Ward Apollo 1-3 read (PDF 70-71): 'the same abba' of saying 3 follows Apollo of Scetis (saying 2, the shepherd who killed a pregnant woman and spent his life praying for pardon); context correct. Theophan Letter 63 read on PDF 266: the counsel (no idiosyncrasies, courteous and cheerful, never gloomy) is to a young woman about her bearing in society while she changes her habits gradually; it is not about guests, and the meditation says so plainly ('St Theophan is not writing about guests but about a young woman's bearing among people'), using it only as the everyday face of love toward all. That is within what the saying supports; the set holds (welcome, its condition in Isaac, cheerful bearing, the power of kind words). Theodoros (perhaps 9th c. Edessa), Isaac, Thaddeus (p158 saying 20) correct. Gen 18:2 Brenton (with 18:1, the Lord appearing at Mamre) and Mt 25:35 RSV checked. Changed 'In the Gospel Christ makes Abba Apollo's words His own' (inverts the order) to 'Abba Apollo's words rest on Christ's own, who says that He Himself is welcomed in the stranger'.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W12",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T12",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

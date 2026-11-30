@@ -1,0 +1,59 @@
+{
+  "id": "nikitas-nature-077",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-nature",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 2,
+    "number": 77,
+    "paragraph": null,
+    "abba": null,
+    "label": "77"
+  },
+  "excerpt": {
+    "text": "The mystery of prayer is not consummated at a certain specific time or place. For if you restrict prayer to particular times or places, you will waste the rest of the time in vain pursuits. Prayer may be defined as the intellect's unceasing intercourse with God. Its task is to engage the soul totally in things divine, its fulfillment - to adapt the words of St Paul (cf. 1 Cor. 6:17) - lies in so wedding the mind to God that it becomes one spirit with Him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 129,
+      "pdf": 963,
+      "scheme": "printed",
+      "printed_end": 129
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is not bound to times or places: it is the intellect's unceasing converse with God, uniting the mind to Him.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "constant-prayer",
+    "union-with-god"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

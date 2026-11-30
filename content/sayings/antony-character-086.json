@@ -1,0 +1,61 @@
+{
+  "id": "antony-character-086",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-attributed",
+  "speaker": null,
+  "work": "antony-character",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 86,
+    "paragraph": null,
+    "abba": null,
+    "label": "86"
+  },
+  "excerpt": {
+    "text": "When meditating on divine realities, be full of goodness, free from envy, devout, self-restrained, gentle, as generous as possible, kindly, peaceable, and so on. For to conform to God through such qualities, and not to judge anyone or to say that he is wicked and has sinned, is to render the soul inviolate. One should search out one's own faults and scrutinize one's own way of life, to see whether it conforms to God. What concern is it of ours if another man is wicked?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 342,
+      "pdf": 239,
+      "scheme": "printed",
+      "printed_end": 342
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not judge others as wicked; search out your own faults and conform your life to God.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "not-judging",
+    "own-sins"
+  ],
+  "day_themes": [
+    "not-judging",
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

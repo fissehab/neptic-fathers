@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-37-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 37,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 37"
+  },
+  "excerpt": {
+    "text": "Our entire lives, in all of their parts and details, must be devoted to God. The general rule is that everything you do should be done according to Divine will and for the sake of pleasing God, in praise of His Most Holy Name.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 170,
+      "pdf": 172,
+      "scheme": "printed",
+      "printed_end": 170
+    }
+  },
+  "source_note": null,
+  "teaching": "Every part and detail of our life should be done according to God's will and to please Him.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "will-of-god",
+    "right-intention"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "obedience-to-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-004-04",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 4,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "When a man overcomes justice by mercy, he is crowned, though not with crowns awarded under the Law to the righteous, but with the crowns of the perfect who are under the Gospel.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 30,
+      "pdf": 146,
+      "scheme": "printed",
+      "printed_end": 30
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever overcomes strict justice by mercy receives the crown of the Gospel's perfect.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "forgiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

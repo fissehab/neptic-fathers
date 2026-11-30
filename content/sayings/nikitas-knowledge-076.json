@@ -1,0 +1,61 @@
+{
+  "id": "nikitas-knowledge-076",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 3,
+    "number": 76,
+    "paragraph": null,
+    "abba": null,
+    "label": "76"
+  },
+  "excerpt": {
+    "text": "We know ourselves to be participants in the Holy Spirit when we offer to God fruits worthy of the Spirit: love for God with all our soul and genuine love for our fellow beings; joy of heart issuing from a clear conscience; peace of soul as a result of dispassion and humility; generosity in our thoughts, long-suffering in affliction and times of trial, kindness and restraint in our behavior, deep-rooted unwavering faith in God, gentleness springing from humble-mindedness and compunction, and complete control of the senses.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 164,
+      "pdf": 990,
+      "scheme": "printed",
+      "printed_end": 164
+    }
+  },
+  "source_note": null,
+  "teaching": "We share in the Spirit when we bear His fruits: love for God and neighbour, joy, peace, patience, kindness, faith and gentleness.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "love",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "fruits-of-the-spirit",
+    "virtues-chain"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

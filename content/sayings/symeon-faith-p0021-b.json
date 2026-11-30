@@ -1,0 +1,61 @@
+{
+  "id": "symeon-faith-p0021-b",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-faith",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Faith"
+  },
+  "excerpt": {
+    "text": "I grieve, I exhaust my heart, I pine for you when I bring to mind that we have a Lord so bountiful and compassionate that simply if we have faith in Him He grants us gifts beyond our imagination - gifts we have never heard or thought of and that 'man's heart has not grasped' (1 Cor. 2:9).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 21,
+      "pdf": 885,
+      "scheme": "printed",
+      "printed_end": 21
+    }
+  },
+  "source_note": null,
+  "teaching": "Symeon grieves that we ignore a Lord who gives undreamed-of gifts to anyone who simply believes.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "thanksgiving",
+    "love"
+  ],
+  "subthemes": [
+    "gods-kindness",
+    "faith-and-trust"
+  ],
+  "day_themes": [
+    "faith",
+    "mercy-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

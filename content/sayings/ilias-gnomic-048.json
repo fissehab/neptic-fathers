@@ -1,0 +1,61 @@
+{
+  "id": "ilias-gnomic-048",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 48,
+    "paragraph": null,
+    "abba": null,
+    "label": "48"
+  },
+  "excerpt": {
+    "text": "It is best not to go astray at all. Second best is not to hide your error through shame, or be shameless about it, but to humble yourself and, when reproved, to reprove yourself likewise, gladly accepting the punishment. If you do not do this, everything you offer to God is valueless.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 39,
+      "pdf": 623,
+      "scheme": "printed",
+      "printed_end": 39
+    }
+  },
+  "source_note": null,
+  "teaching": "Best is not to sin; next best is to hide no fault, humbly accept reproof and reprove ourselves.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "openness-confession"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "seeing-ones-sins"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": "Expletive 'It is ...': no outside referent; the sentence states its own subject.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

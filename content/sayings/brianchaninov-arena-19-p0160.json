@@ -1,0 +1,59 @@
+{
+  "id": "brianchaninov-arena-19-p0160",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 19"
+  },
+  "excerpt": {
+    "text": "At first we must force ourselves to pray. Soon prayer begins to afford consolation, and this consolation lightens the coercion and encourages us to force ourselves. But we need to force ourselves to pray throughout our life, and few indeed are the ascetics who, on account of the abundant consolation of grace, never need to force themselves.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 160,
+      "pdf": 160,
+      "scheme": "pdf-edition",
+      "printed_end": 160
+    }
+  },
+  "source_note": null,
+  "teaching": "We must force ourselves to pray, at first and throughout life, though consolation soon lightens the effort.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "self-compulsion",
+    "labor-of-prayer"
+  ],
+  "day_themes": [
+    "perseverance-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

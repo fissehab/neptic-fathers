@@ -164,7 +164,7 @@ def test_books_toml_declares_all_usable_books():
     from common import load_books
     books = load_books()
     usable = [k for k, b in books.items() if not b.get("refuse")]
-    assert len(usable) == 20
+    assert len(usable) == 21  # thaddeus added 2026-11-29
     for k in ("philokalia", "isaac", "ladder", "matthew", "ward", "cassian", "macarius", "silouan", "chryssavgis",
               "shen_rep", "shen_spirit", "shen_wars", "shen_disc", "shen_thanks", "shen_faith", "arena",
               "unseen_warfare", "theophan_spiritual_life", "mark_counsels", "isaiah_scetis"):

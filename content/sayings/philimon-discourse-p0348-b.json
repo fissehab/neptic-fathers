@@ -1,0 +1,60 @@
+{
+  "id": "philimon-discourse-p0348-b",
+  "status": "published",
+  "use": "main",
+  "saint": "philimon",
+  "speaker": null,
+  "work": "philimon-discourse",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 2,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "A Discourse on Abba Philimon"
+  },
+  "excerpt": {
+    "text": "Before going to sleep, say many prayers in your heart, fight against evil thoughts and don’t be deluded by the devil’s demands; then God will receive you into His presence. If you possibly can, sleep only after reciting the psalms and after inward meditation. Don’t be caught off your guard, letting your mind admit strange thoughts; but lie down meditating on the thought of your prayer, so that when you sleep it may be conjoined with you and when you awake it may commune with you (cf. Prov. 6:22).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 348,
+      "pdf": 583,
+      "scheme": "printed",
+      "printed_end": 348
+    }
+  },
+  "source_note": null,
+  "teaching": "Before sleep, pray much, resist evil thoughts and fall asleep meditating on your prayer, so it stays with you and wakes with you.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "constant-prayer",
+    "evening-thanksgiving"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

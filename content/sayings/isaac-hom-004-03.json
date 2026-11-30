@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-004-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 3,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "He who is bound by possessions is a slave of the passions. Do not imagine that merely the possession of gold and silver is possessiveness; rather, it is the acquisition of anything whatever which your will clings to.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 30,
+      "pdf": 146,
+      "scheme": "printed",
+      "printed_end": 30
+    }
+  },
+  "source_note": null,
+  "teaching": "Possessiveness is not only gold and silver but any thing the will clings to, and it enslaves us to the passions.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "asceticism"
+  ],
+  "subthemes": [
+    "attachment",
+    "avarice"
+  ],
+  "day_themes": [
+    "renunciation",
+    "dispassion"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

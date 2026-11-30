@@ -1,0 +1,62 @@
+{
+  "id": "ilias-gnomic-036",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 36,
+    "paragraph": null,
+    "abba": null,
+    "label": "36"
+  },
+  "excerpt": {
+    "text": "If someone is rightly offended with you, but you repent before he calls on you to do so, you lose nothing; but if you repent only after you have been asked to, you forfeit half the harvest. If you never cause estrangement by giving offence to others, you recover all the seed that you sowed; but if you always put the blame on yourself, you gain in addition more than you originally laid out.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 38,
+      "pdf": 622,
+      "scheme": "printed",
+      "printed_end": 38
+    }
+  },
+  "source_note": null,
+  "teaching": "Repent before you are asked and you lose nothing; always blame yourself and you gain more than you sowed.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "reconciliation"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

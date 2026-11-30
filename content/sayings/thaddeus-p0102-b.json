@@ -1,0 +1,60 @@
+{
+  "id": "thaddeus-p0102-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 7, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "When we pray, we must do so from the heart, for God is the Lord of the heart. He is the center of the life of every living being. He is the moving Power of life, and we ought not look for Him anywhere else. He is here, waiting for us to accept Him and to put our trust in Him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 102,
+      "pdf": 102,
+      "scheme": "pdf-edition",
+      "printed_end": 102
+    }
+  },
+  "source_note": null,
+  "teaching": "We must pray from the heart, for God is Lord of the heart and waits there for us to receive and trust Him.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "god-within"
+  ],
+  "day_themes": [
+    "the-heart",
+    "prayer-of-the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

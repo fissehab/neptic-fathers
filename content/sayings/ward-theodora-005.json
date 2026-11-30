@@ -1,0 +1,63 @@
+{
+  "id": "ward-theodora-005",
+  "status": "published",
+  "use": "main",
+  "saint": "theodora",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": "theodora",
+    "label": "Theodora 5"
+  },
+  "excerpt": {
+    "text": "The same amma said that a teacher ought to be a stranger to the desire for domination, vain-glory, and pride; one should not be able to fool him by flattery, nor blind him by gifts, nor conquer him by the stomach, nor dominate him by anger; but he should be patient, gentle and humble as far as possible; he must be tested and without partisanship, full of concern, and a lover of souls.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 83,
+      "pdf": 117,
+      "scheme": "printed",
+      "printed_end": 84
+    }
+  },
+  "source_note": null,
+  "teaching": "A spiritual teacher must be free of ambition, flattery and passion, and be gentle and a lover of souls.",
+  "senses": {
+    "anger": "anger-passion",
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "spiritual-guidance",
+    "gentleness"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "vainglory"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

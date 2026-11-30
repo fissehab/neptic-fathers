@@ -1,0 +1,61 @@
+{
+  "id": "isaiah-disc-26-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": null,
+    "abba": null,
+    "label": "26"
+  },
+  "excerpt": {
+    "text": "All these drive the soul away from the memory of God: anger, faintheartedness, and the wish to teach empty words. Patience and gentleness, on the other hand, lead to love.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 212,
+      "pdf": 214,
+      "scheme": "printed",
+      "printed_end": 212
+    }
+  },
+  "source_note": null,
+  "teaching": "Anger, faintheartedness and the urge to teach empty words drive away the memory of God; patience and gentleness lead to love.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "anger",
+    "gentleness"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

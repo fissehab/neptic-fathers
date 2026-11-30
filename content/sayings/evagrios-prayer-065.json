@@ -1,0 +1,61 @@
+{
+  "id": "evagrios-prayer-065",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 65,
+    "paragraph": null,
+    "abba": null,
+    "label": "65"
+  },
+  "excerpt": {
+    "text": "Whoever loves true prayer and yet becomes angry or resentful is his own enemy. He is like a man who wants to see clearly and yet inflicts damage on his own eyes.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 63,
+      "pdf": 34,
+      "scheme": "printed",
+      "printed_end": 63
+    }
+  },
+  "source_note": null,
+  "teaching": "Loving prayer while keeping anger or resentment is like wanting clear sight while wounding one's own eyes.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "resentment",
+    "anger"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-051-09",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 9,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "If you give something to one in need, let the cheerfulness of your face precede your gift, and comfort his sorrow with kind words. When you do this, by your gift the gladness of his mind surpasses even the needs of his body.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 246,
+      "pdf": 350,
+      "scheme": "printed",
+      "printed_end": 246
+    }
+  },
+  "source_note": null,
+  "teaching": "Give with a cheerful face and kind words, so the needy man's heart is gladdened even more than his body.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "almsgiving",
+    "gentleness"
+  ],
+  "day_themes": [
+    "almsgiving",
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 38.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

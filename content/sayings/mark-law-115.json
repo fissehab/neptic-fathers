@@ -1,0 +1,60 @@
+{
+  "id": "mark-law-115",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 115,
+    "paragraph": null,
+    "abba": null,
+    "label": "115"
+  },
+  "excerpt": {
+    "text": "The person who sensibly prays patiently endures whatever happens to him, whereas the person who remembers the wrongs done to him has not yet offered pure prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 103,
+      "pdf": 105,
+      "scheme": "printed",
+      "printed_end": 103
+    }
+  },
+  "source_note": null,
+  "teaching": "One who prays rightly endures all patiently; one who remembers wrongs has not yet offered pure prayer.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "resentment",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "remembrance-of-wrongs",
+    "pure-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

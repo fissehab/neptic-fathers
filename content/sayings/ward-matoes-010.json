@@ -1,0 +1,62 @@
+{
+  "id": "ward-matoes-010",
+  "status": "published",
+  "use": "main",
+  "saint": "paphnutius-cephalas",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": null,
+    "abba": "matoes",
+    "label": "Matoes 10"
+  },
+  "excerpt": {
+    "text": "Abba Matoes said that three old men went to Abba Paph- nutius, he who is called Cephalus, to ask a word of him. The old man said to them, 'What do you want me to say to you? A spiritual word, or a bodily word?' They said, 'A spiritual word.' The old man said to them, 'Go, and choose trials rather than quietness, dishonour rather than glory, and to give rather than to receive.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 144,
+      "pdf": 178,
+      "scheme": "printed",
+      "printed_end": 144
+    }
+  },
+  "source_note": null,
+  "teaching": "Choose trials over ease, dishonour over glory, and giving over receiving.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "asceticism"
+  ],
+  "subthemes": [
+    "glory-through-suffering",
+    "detachment"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "bearing-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

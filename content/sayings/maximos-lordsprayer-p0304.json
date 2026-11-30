@@ -1,0 +1,61 @@
+{
+  "id": "maximos-lordsprayer-p0304",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-lordsprayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 2,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Lord's Prayer"
+  },
+  "excerpt": {
+    "text": "When we pray, let our aim be this mystery of deification, which shows us what we were once like and what the self-emptying of the only-begotten Son through the flesh has now made us; which shows us, that is, the depths to which we were dragged down by the weight of sin, and the heights to which we have been raised by His compassionate hand. In this way we shall come to have greater love for Him who has prepared this salvation for us with such wisdom.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 304,
+      "pdf": 536,
+      "scheme": "printed",
+      "printed_end": 304
+    }
+  },
+  "source_note": null,
+  "teaching": "In prayer, keep in view the mystery of deification: how far we fell and how high Christ has raised us.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "why-we-pray",
+    "incarnation"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

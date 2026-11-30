@@ -1,0 +1,138 @@
+{
+  "id": "humility-37",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Praise the Potter, Not the Pot",
+  "theme": "humility",
+  "day_theme": "humility-before-god",
+  "sayings": [
+    {
+      "id": "macarius-paraphrase-086",
+      "role": "core"
+    },
+    {
+      "id": "palamas-xenia-036",
+      "role": "deepening"
+    },
+    {
+      "id": "peter-discourses-p0240",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-25-02",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-069-06",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "The Homilies that bear the name of St Macarius the Egyptian, probably written by an unknown monk of the late fourth or early fifth century in Syria or Mesopotamia, speak here through the paraphrase made by St Symeon Metaphrastis and kept in the Philokalia. St Gregory Palamas (1296-1359), Archbishop of Thessalonica and defender of the prayer of the hesychasts, writes in a letter To the Most Reverend Nun Xenia. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses. St Theophan the Recluse (1815-1894), a Russian bishop who lived his last decades in seclusion, writes in The Spiritual Life and How to Be Attuned to It. St Isaac the Syrian, a seventh-century bishop of Nineveh, writes in his Ascetical Homilies. A mutable creature is one that can change and does not hold its being from itself; grace is God's own gift and working in us.",
+  "meditation": {
+    "meanings": {
+      "macarius-paraphrase-086": "Even what we have received from God is not our own, so we should ascribe every blessing to God and every evil to our own weakness.",
+      "palamas-xenia-036": "If we regard each virtue as God's gift and not our own achievement, we will grow more humble and keep our inward eyes fixed on God night and day.",
+      "peter-discourses-p0240": "A creature that knows it is changeable cannot think highly of itself, for as we praise the potter and not the pot, every good belongs to the Creator.",
+      "theophan-sl-25-02": "When we see good things in ourselves we should not take credit for them but attribute them to the grace of God, which remakes our nature and gives much of itself.",
+      "isaac-hom-069-06": "Our standing firm is not in our own power or virtue but belongs to grace, which carries us on the palm of her hand."
+    },
+    "paragraphs": [
+      "The Homilies of St Macarius open the day with a call to understanding. Even what you have received from God is not your own, since it was given you by another, and, should He think fit, it may be taken away again; so attribute every blessing to God and every evil to your own weakness. St Gregory Palamas shows what this does in the soul. The one who regards each virtue as a gift, and not as a personal achievement, will not grow conceited about it; he will grow more humble, and night and day will fix the eyes of his mind on God, as a handmaid's eyes are on the hands of her mistress. St Peter of Damaskos gives an image from the workshop. The one who knows he is a changeable creature will never think highly of himself. You do not praise a pot because it has made itself useful; you praise its maker. And when it is broken, you blame whoever broke it, not its maker. Peter and Macarius agree: the good is God's, and the breaking is ours. St Theophan brings this to the moment when we notice good in ourselves, as we do once we have grown a little. Then we are tempted to grow conceited or to take the credit; instead, all the good within us should be attributed to the grace of God, which remakes everything natural in us and gives much directly from itself. St Isaac ends with tenderness. To stand is not within your power, nor does it belong to your virtue; it belongs to grace herself, who carries you upon the palm of her hand, so that you need not be alarmed.",
+      "The prophet Jeremiah was sent to watch a potter at his wheel, and heard the Lord say of His people: [[s1]]. To be clay in such hands is not a humiliation but a safety. The psalmist knew from experience the upholding mercy of Isaac's image: [[s2]].",
+      "When a piece of work goes well, a child turns out kindly, or an illness is borne with patience, the first thought may be of our own effort. A simple thanksgiving, said there and then, returns the good to the One who gave it, and keeps the heart light."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jer 18:6",
+        "tr": "brenton",
+        "quote": "behold, as the clay of the potter are ye in my hands",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 93:18-19",
+        "tr": "brenton",
+        "quote": "If I said, My foot has been moved; thy mercy, O Lord, helped me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What good thing in my life today will I deliberately thank God for, instead of crediting myself?",
+  "coherence": {
+    "agreement": "Every good we have is God's gift and every evil our weakness; seeing virtue as gift keeps us humble with our eyes on God, as we praise the potter not the pot, so we ascribe all good to grace, which carries us on the palm of her hand.",
+    "roles": {
+      "core": "The Macarian paraphrase states it: what you have received is not your own; attribute every blessing to God and every evil to your weakness.",
+      "deepening": "St Gregory Palamas goes deeper: regard each virtue as a gift, not your achievement, and you will grow humbler with your eyes on God.",
+      "illumination": "St Peter illuminates it: we do not praise a pot for being useful but its maker.",
+      "application": "St Theophan applies it: when we see good in ourselves, attribute it to God's grace, not to ourselves.",
+      "encouragement": "St Isaac encourages: to stand is not in your power; grace carries you on the palm of her hand, so do not be alarmed."
+    },
+    "no_distortion": "'Grace' is God's gift throughout; Macarius's 'evil to your own weakness' is not a denial of freedom but humble self-attribution.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five ascribe every good to God.",
+        "agreement": "Consistent.",
+        "progression": "Statement, deepening, image, practice, consolation.",
+        "voices": "5 different Fathers; 4 era buckets (byzantine-neptic, egyptian-desert, russian-athonite, syriac).",
+        "fit": "Sayings of comparable tone, 272 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All ascribe every good to God.",
+        "agreement": "Consonant.",
+        "progression": "Principle, rejoicing without conceit, Peter's pot and potter, Theophan's counsel, Isaac's grace that carries us: a real build.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 40-65 words, 272 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Macarian paraphrase 86 (credited as Homilies bearing Macarius's name, Symeon Metaphrastis), Palamas to Xenia 36, Peter of Damaskos Discourse X (source page PDF 783 read: the pot's breaking depends on its own free will, so 'the breaking is ours' is supported), Theophan Letter 25, Isaac Hom. 69. Verses checked: Jer 18:6 Brenton, Ps 93:18-19 Brenton. Changed: 'The Homilies of St Macarius begin with understanding' (wrongly suggests the work begins so) to 'open the day with a call to understanding'; 'knew the hand of Isaac's image' to 'knew from experience the upholding mercy of Isaac's image'.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

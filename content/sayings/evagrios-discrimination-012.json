@@ -1,0 +1,62 @@
+{
+  "id": "evagrios-discrimination-012",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-discrimination",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "12"
+  },
+  "excerpt": {
+    "text": "The intellect of the solitary is hard for the demon to catch, for it shelters in the land of gentleness. There is scarcely any other virtue which the demons fear as much as gentleness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 46,
+      "pdf": 23,
+      "scheme": "printed",
+      "printed_end": 46
+    }
+  },
+  "source_note": null,
+  "teaching": "Demons fear gentleness above almost every virtue; the gentle intellect is hard to catch.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "gentleness"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "gentleness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

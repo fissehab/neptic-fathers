@@ -1,0 +1,63 @@
+{
+  "id": "isaac-hom-051-28-b",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 28,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "Why, O man, do you hate the sinner? Could it be because he is not so righteous as you? But where is your righteousness when you have no love? Why do you not shed tears over him? But you persecute him.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 250,
+      "pdf": 354,
+      "scheme": "printed",
+      "printed_end": 250
+    }
+  },
+  "source_note": null,
+  "teaching": "Righteousness without love is empty; weep for the sinner instead of hating him.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "compassion",
+    "not-judging"
+  ],
+  "day_themes": [
+    "love-of-sinners",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

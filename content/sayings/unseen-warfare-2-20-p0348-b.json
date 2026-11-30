@@ -1,0 +1,58 @@
+{
+  "id": "unseen-warfare-2-20-p0348-b",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 20,
+    "paragraph": null,
+    "abba": null,
+    "label": "II.20"
+  },
+  "excerpt": {
+    "text": "When you take up the Bible, do not try to read page upon page, but meditate on each word. Pause on words which cause you to go deeply into yourself, or make you sorrowful, or fill you with spiritual joy and love. It is a sign that God is coming near to you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 348,
+      "pdf": 348,
+      "scheme": "pdf-edition",
+      "printed_end": 348
+    }
+  },
+  "source_note": null,
+  "teaching": "Read Scripture slowly, pausing on words that move the heart, for there God draws near.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "reading",
+    "nearness-of-god"
+  ],
+  "day_themes": [
+    "attentiveness"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 38.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

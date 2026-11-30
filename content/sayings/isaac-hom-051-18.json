@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-051-18",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 18,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "The Son of God endured the Cross, therefore let us sinners boldy rely on repentance. If the form of repentance averted God’s wrath from Ahaab, surely our sincere repentance will not now be unprofitable to us. If a form of humility turned aside Divine wrath from him who was insincere, how much more will it from us who sincerely grieve over our falls? Sorrow of mind suffices to take the place of all bodily labour.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 248,
+      "pdf": 352,
+      "scheme": "printed",
+      "printed_end": 248
+    }
+  },
+  "source_note": null,
+  "teaching": "Since God's wrath turned from Ahab's show of repentance, our sincere grief over sin will surely not be in vain.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "repentance-and-hope",
+    "contrition"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "repentance-as-sacrifice"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

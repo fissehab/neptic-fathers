@@ -1,0 +1,59 @@
+{
+  "id": "isaiah-disc-04-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "Force yourself to repeat many prayers, for prayer is the light of your soul. Every day ponder your mistakes. And, if you pray about them, God will forgive you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 53,
+      "pdf": 55,
+      "scheme": "printed",
+      "printed_end": 53
+    }
+  },
+  "source_note": null,
+  "teaching": "Force yourself to pray much, for prayer is the soul's light; examine your faults daily and God will forgive.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "labor-of-prayer",
+    "self-examination-in-prayer"
+  ],
+  "day_themes": [
+    "perseverance-in-prayer",
+    "seeing-ones-sins"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

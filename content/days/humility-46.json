@@ -1,0 +1,140 @@
+{
+  "id": "humility-46",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Only Humility Passes Through the Snares",
+  "theme": "humility",
+  "day_theme": "humility-before-god",
+  "sayings": [
+    {
+      "id": "ward-anthony-007",
+      "role": "core"
+    },
+    {
+      "id": "maximos-love3-087",
+      "role": "deepening"
+    },
+    {
+      "id": "thalassios-love4-036",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-002-08",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0296",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Antony the Great (died 356), the father of Egyptian monasticism, tells of a vision in the Sayings of the Desert Fathers. St Maximos the Confessor (died 662), a monk who suffered exile for the Orthodox faith, writes in his Four Hundred Texts on Love in the Philokalia. St Thalassios the Libyan, a seventh-century abbot in Libya and friend of St Maximos, writes On Love, Self-control and Life in accordance with the Intellect, also in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh, writes in his Ascetical Homilies; his aliens are the hostile spirits. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, speaks in the notes gathered by his disciple. The snares are the traps of the enemy, the devil. Tears here are tears of compunction: the heart pierced with sorrow for sin and with longing for God.",
+  "meditation": {
+    "meanings": {
+      "ward-anthony-007": "Antony saw the snares the enemy spreads over the world and asked what could pass through them, and a voice answered that humility can.",
+      "maximos-love3-087": "Humility is constant prayer with tears, whose ceaseless calling on God keeps us from trusting our own strength and setting ourselves above others.",
+      "thalassios-love4-036": "Prayer with tears and scorning no one destroy pride, and so do the chastisements that come upon us against our will.",
+      "isaac-hom-002-08": "If we always lay bare our weakness before God, we shall not be overcome by the enemy when we find ourselves alone, for we shall not be far from our Helper.",
+      "silouan-p0296": "When the soul loses humility she loses grace, love and prayer, but when she grows humble the Lord gives her grace to pray for her enemies and weep for the whole world."
+    },
+    "paragraphs": [
+      "St Antony tells what he once saw. The snares the enemy spreads over the world lay before him, and he said with a groan: what can get through such snares? A voice answered him: humility. Not strength, not cleverness, not even great labours, but the low and simple way. St Maximos explains what this humility is. It consists in constant prayer with tears and suffering, for this ceaseless calling upon God for help prevents us from growing confident in our own strength and wisdom and from putting ourselves above others, which are the diseases of pride. St Thalassios adds a further light: prayer with tears and scorning no one destroy pride, and so do the chastisements that come against our will. Not only the humility we choose, but the humbling we did not choose, can be a mercy. St Isaac turns this into a practice. Always lay bare your weakness before God, and you will not be put to the test by the hostile powers when you find yourself alone and far from your Helper; the one who shows God his weakness is never far from Him. St Silouan describes both roads. When the soul loses humility she loses grace and love for God together, and ardent prayer goes out. When she grows humble, the Lord gives her His grace, and then she prays for her enemies as for herself and sheds tears for the whole world.",
+      "The psalmist, giving thanks for deliverance, says why he passed through the snares: [[s1]]. And to the Apostle Paul, who had asked three times to be freed from his weakness, the Lord answered with the words that stand behind Isaac's counsel: [[s2]].",
+      "Most of us do not choose to be humbled; it comes unasked, through failure, weakness or a hard word. Thalassios says that even what comes against our will can break the hold of pride. To bring it to God as it is, without pretending to be stronger than we are, is already the prayer that Maximos and Isaac describe."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 114:6",
+        "tr": "brenton",
+        "quote": "The Lord preserves the simple: I was brought low, and he delivered me.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "2 Cor 12:9",
+        "tr": "rsv",
+        "quote": "My grace is sufficient for you, for my power is made perfect in weakness",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What weakness am I hiding today that I could lay bare before God in a few honest words?",
+  "coherence": {
+    "agreement": "Humility alone passes through the enemy's snares; it is constant prayer with tears that keeps us from trusting our own strength, prayer and scorning no one destroy pride, so we lay bare our weakness before God, and the humble are given grace to pray for the whole world.",
+    "roles": {
+      "core": "St Antony states it: seeing the snares spread over the world he asked what could get through, and heard, Humility.",
+      "deepening": "St Maximos deepens it: humility is constant prayer with tears, which keeps us from trusting our own strength and setting ourselves above others.",
+      "illumination": "St Thalassios lights another side: prayer with tears and scorning no one destroy pride, and so do the chastisements we do not choose.",
+      "application": "St Isaac applies it: always lay bare your weakness before God and you will not be found far from your Helper.",
+      "encouragement": "St Silouan encourages: when the soul grows humble the Lord gives grace, and she prays for her enemies and weeps for the whole world."
+    },
+    "no_distortion": "'World' in Antony and Silouan is creation and mankind (world-creation); 'tears' in Maximos, Thalassios and Silouan are tears of compunction.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five make humble prayer the way through the enemy's snares.",
+        "agreement": "Consistent.",
+        "progression": "Vision, definition, angle, practice, promise; Thalassios's angle is a maxim, not a story.",
+        "voices": "5 different Fathers; 4 era buckets (byzantine-neptic, egyptian-desert, modern, syriac).",
+        "fit": "Sayings of comparable tone, 181 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All say humility, kept by prayer, passes the snares.",
+        "agreement": "Tears are compunction throughout.",
+        "progression": "Antony's vision, Maximos's humility as prayer with tears, Thalassios, Isaac's practice, Silouan's grace: a true arc.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; Thalassios 19 words; 181 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Antony 7, Maximos Love 3.87, Thalassios 4.36, Isaac Hom. 2, Silouan. Verses checked: Ps 114:6 Brenton, 2 Cor 12:9 RSV. Changed: closing paragraph listed 'illness ... a child's trouble' as what humbles and destroys pride beside Thalassios's 'chastisements', which could wound the sick or parents of a suffering child; now 'it comes unasked, through failure, weakness or a hard word. Thalassios says that even what comes against our will can break the hold of pride.'",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

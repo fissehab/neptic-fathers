@@ -1,0 +1,61 @@
+{
+  "id": "diadochos-knowledge-027",
+  "status": "published",
+  "use": "main",
+  "saint": "diadochos",
+  "speaker": null,
+  "work": "diadochos-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 27,
+    "paragraph": null,
+    "abba": null,
+    "label": "27"
+  },
+  "excerpt": {
+    "text": "Very few men can accurately recognize all their own faults; indeed, only those can do this whose intellect is never torn away from the remembrance of God. Our bodily eyes, when healthy, can see everything, even gnats and mosquitoes flying about in the air; but when they are clouded by some discharge, they see large objects only indistinctly and small things not at all.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 260,
+      "pdf": 182,
+      "scheme": "printed",
+      "printed_end": 260
+    }
+  },
+  "source_note": null,
+  "teaching": "Only an intellect that never leaves the remembrance of God sees all its own faults, as healthy eyes see gnats.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "repentance",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "self-knowledge",
+    "remembrance-of-god"
+  ],
+  "day_themes": [
+    "seeing-ones-sins",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

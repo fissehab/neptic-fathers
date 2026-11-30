@@ -1,0 +1,61 @@
+{
+  "id": "thaddeus-p0100-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 7, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "I prayed all the time, and it often happened that although I might have been engaged in conversation with another person, I still heard the words of the Jesus Prayer which came from my heart on their own. I felt indescribable joy, and there was nothing that could make me angry. Thoughts about the things of this world had no place in my heart as I was in a state of Grace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 100,
+      "pdf": 100,
+      "scheme": "pdf-edition",
+      "printed_end": 100
+    }
+  },
+  "source_note": null,
+  "teaching": "In grace, the Jesus Prayer sounded from his heart even while he talked with others, bringing joy and freedom from anger.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "constant-prayer",
+    "joy"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "prayer-of-the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

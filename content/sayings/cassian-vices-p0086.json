@@ -1,0 +1,62 @@
+{
+  "id": "cassian-vices-p0086",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": null,
+  "work": "cassian-vices",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Anger"
+  },
+  "excerpt": {
+    "text": "The blood of a man who has been slain by the sword can be seen by men, but blood shed by the hatred in the mind is seen by God, who rewards each man with punishment or a crown not only for his acts but for his thoughts and intentions as well.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 86,
+      "pdf": 52,
+      "scheme": "printed",
+      "printed_end": 86
+    }
+  },
+  "source_note": null,
+  "teaching": "God sees the blood shed by hatred in the mind and judges our thoughts as well as our acts.",
+  "senses": {
+    "hatred": "hatred-of-neighbour"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "god-sees",
+    "sin-begins-in-thought"
+  ],
+  "day_themes": [
+    "the-heart",
+    "god-sees"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

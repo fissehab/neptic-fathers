@@ -1,0 +1,60 @@
+{
+  "id": "nikitas-knowledge-087",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 3,
+    "number": 87,
+    "paragraph": null,
+    "abba": null,
+    "label": "87"
+  },
+  "excerpt": {
+    "text": "If you possess love, you feel no jealousy or envy. You are not boastful, carried away by reckless pride. Nor do you put on airs with anyone. Nor do you act shamefully towards your fellow beings. You seek, not simply what is to your own advantage, but what also benefits your fellow beings. You are not quickly provoked by those who are angry with you. You are not resentful if wrong is done to you, nor do you rejoice if your friends act unjustly, though you do rejoice with them over the truth of their righteousness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 168,
+      "pdf": 994,
+      "scheme": "printed",
+      "printed_end": 168
+    }
+  },
+  "source_note": null,
+  "teaching": "Love shows itself in freedom from envy, boasting and resentment, in seeking others' good and rejoicing in the truth.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "perfect-love",
+    "not-envying"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

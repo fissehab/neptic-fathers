@@ -1,0 +1,59 @@
+{
+  "id": "thaddeus-p0066",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "The Holy Fathers tell us to let our attention be on the Lord immediately upon waking, to let our thoughts be united with Him during the entire day, and to remember Him at every moment.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 66,
+      "pdf": 66,
+      "scheme": "pdf-edition",
+      "printed_end": 66
+    }
+  },
+  "source_note": null,
+  "teaching": "The Fathers teach us to turn our attention to the Lord on waking and to remember Him all day long.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "morning-prayer",
+    "memory"
+  ],
+  "day_themes": [
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-003-24",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": 24,
+    "abba": null,
+    "label": "3"
+  },
+  "excerpt": {
+    "text": "If you should beseech God for a thing and He is slow to hearken to you speedily, do not grieve, for you are not wiser than God. This happens to you either because you are not worthy to obtain your request, or because the pathways of your heart do not accord with your petitions (but rather the contrary), or because you have not yet reached the measure wherein you could receive the gift you ask for.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 24,
+      "pdf": 140,
+      "scheme": "printed",
+      "printed_end": 24
+    }
+  },
+  "source_note": null,
+  "teaching": "When God delays an answer to prayer, do not grieve: He is wiser, and we may not yet be ready for the gift.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "unanswered-prayer",
+    "trust-in-god"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "dryness-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "macarius-paraphrase-129",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 129,
+    "paragraph": null,
+    "abba": null,
+    "label": "129"
+  },
+  "excerpt": {
+    "text": "For one of the tricks of the devil is to make us listless at times of affliction, so that we give up our hope in the Lord. God never allows a soul that hopes in Him to be so oppressed by trials that it is put to utter confusion. As St Paul writes: 'God is to be trusted not to let us be tried beyond our strength, but with the trial He will provide a way out, so that we are able to bear it' (1 Cor. 10:13).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 342,
+      "pdf": 869,
+      "scheme": "printed",
+      "printed_end": 342
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "The devil makes us listless in affliction to destroy hope, but God never lets one who hopes in Him be tried beyond strength.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "repentance"
+  ],
+  "subthemes": [
+    "trust-in-god",
+    "trials"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "faith-in-battle"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": "Begins with 'For', the true start of the sentence; it names its own subject and needs no antecedent.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

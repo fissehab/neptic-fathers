@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-005-09",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 9,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "The man who endures accusations against himself with humility has arrived at perfection, and he is marvelled at by the holy angels, for there is no other virtue so great and so hard to achieve.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 43,
+      "pdf": 159,
+      "scheme": "printed",
+      "printed_end": 43
+    }
+  },
+  "source_note": null,
+  "teaching": "Enduring accusations humbly is perfection itself, the greatest and hardest of virtues.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "bearing-wrongs",
+    "patience"
+  ],
+  "day_themes": [
+    "bearing-wrongs",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

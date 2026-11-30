@@ -1,0 +1,64 @@
+{
+  "id": "chryssavgis-ammonas-p0168",
+  "status": "published",
+  "use": "main",
+  "saint": "ammonas",
+  "speaker": null,
+  "work": "chryssavgis",
+  "translation": "chryssavgis-2003",
+  "ref": {
+    "kind": "reflection",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 1,
+    "abba": "ammonas",
+    "label": "Ammonas, quoted in Zosimas, Reflections 5"
+  },
+  "excerpt": {
+    "text": "‘Pay close attention to yourself. Then, if someone should afflict you in any matter whatsoever, you will be silent. You will not say anything at all until your heart is softened through unceasing prayer. Afterward, you are able to console your brother.’",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 128,
+      "pdf": 168,
+      "scheme": "printed",
+      "printed_end": 128
+    }
+  },
+  "source_note": "Abba Ammonas, as quoted by Abba Zosimas, Reflections 5 (section V, paragraph a), as translated in J. Chryssavgis, In the Heart of the Desert, p. 128",
+  "teaching": "When wronged, keep watch over yourself and stay silent until prayer softens your heart; then console your brother.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "application",
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "stillness",
+    "love"
+  ],
+  "subthemes": [
+    "guarding-the-tongue",
+    "bearing-affliction"
+  ],
+  "day_themes": [
+    "silence",
+    "bearing-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ward-poemen-147",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 147,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 147"
+  },
+  "excerpt": {
+    "text": "A brother asked Abba Poemen, 'Is it better to speak or to be silent?' The old man said to him, 'The man who speaks for God's sake does well; but he who is silent for God's sake also does well.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 188,
+      "pdf": 222,
+      "scheme": "printed",
+      "printed_end": 188
+    }
+  },
+  "source_note": null,
+  "teaching": "Both speech and silence are good when done for God's sake.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "stillness",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "right-intention",
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "silence",
+    "discernment"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

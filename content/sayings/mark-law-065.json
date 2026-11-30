@@ -1,0 +1,60 @@
+{
+  "id": "mark-law-065",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-law",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 65,
+    "paragraph": null,
+    "abba": null,
+    "label": "65-66"
+  },
+  "excerpt": {
+    "text": "To accept an affliction for God's sake is a genuine act of holiness; for true love is tested by adversities.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 114,
+      "pdf": 73,
+      "scheme": "printed",
+      "printed_end": 114
+    }
+  },
+  "source_note": null,
+  "teaching": "Accepting affliction for God's sake is true holiness, for adversity tests love.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "love"
+  ],
+  "subthemes": [
+    "bearing-affliction",
+    "trials-as-gifts"
+  ],
+  "day_themes": [
+    "patience",
+    "trials-as-gifts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ward-arsenius-005",
+  "status": "published",
+  "use": "main",
+  "saint": "arsenius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": "arsenius",
+    "label": "Arsenius 5"
+  },
+  "excerpt": {
+    "text": "Someone said to blessed Arsenius, 'How is it that we, with all our education and our wide knowledge get no-where, while these Egyptian peasants acquire so many virtues?' Abba Arsenius said to him, 'We indeed get nothing from our secular education, but these Egyptian peasants acquire the virtues by hard work.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 10,
+      "pdf": 44,
+      "scheme": "printed",
+      "printed_end": 10
+    }
+  },
+  "source_note": null,
+  "teaching": "Virtue is gained by hard work, not by secular learning.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "asceticism"
+  ],
+  "subthemes": [
+    "knowledge-through-practice",
+    "effort"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "humility-of-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

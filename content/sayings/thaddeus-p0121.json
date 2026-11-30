@@ -1,0 +1,60 @@
+{
+  "id": "thaddeus-p0121",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 10,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 10, “On Spiritual Struggle”"
+  },
+  "excerpt": {
+    "text": "Every judge in the world can be bribed, but the judgment of God, our conscience, cannot be bribed. It can only be renewed through repentance.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 121,
+      "pdf": 121,
+      "scheme": "pdf-edition",
+      "printed_end": 121
+    }
+  },
+  "source_note": null,
+  "teaching": "Any judge can be bribed, but our conscience, God's judgment within, cannot; it is renewed only through repentance.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "judgment"
+  ],
+  "day_themes": [
+    "lifelong-repentance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

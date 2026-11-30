@@ -1,0 +1,59 @@
+{
+  "id": "mark-fasting-04",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-fasting",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "The proud person does not know himself; if he knew himself and his own folly and weakness, he would not be proud.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 170,
+      "pdf": 172,
+      "scheme": "printed",
+      "printed_end": 170
+    }
+  },
+  "source_note": null,
+  "teaching": "The proud do not know themselves; if they knew their folly and weakness, they would not be proud.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-knowledge",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

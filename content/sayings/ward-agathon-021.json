@@ -1,0 +1,61 @@
+{
+  "id": "ward-agathon-021",
+  "status": "published",
+  "use": "main",
+  "saint": "agathon",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 21,
+    "paragraph": null,
+    "abba": "agathon",
+    "label": "Agathon 21"
+  },
+  "excerpt": {
+    "text": "A brother asked Abba Agathon about fornication. He an- swered, 'Go, cast your weakness before God and you shall find rest.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 23,
+      "pdf": 57,
+      "scheme": "printed",
+      "printed_end": 23
+    }
+  },
+  "source_note": null,
+  "teaching": "Against lust, cast your weakness before God and you will find rest.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "prayer"
+  ],
+  "subthemes": [
+    "surrender-to-god",
+    "crying-to-god"
+  ],
+  "day_themes": [
+    "chastity"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0448",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 18,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XVIII, “Adam’s Lament”"
+  },
+  "excerpt": {
+    "text": "Adam, father of all mankind, in paradise knew the sweetness of the love of God; and so when for his sin he was driven forth from the garden of Eden, and was widowed of the love of God, he suffered grievously and lamented with a mighty moan. And the whole desert rang with his lamentations. His soul was racked as he thought: ‘I have grieved my beloved Lord.” He sorrowed less after paradise and the beauty thereof — he sorrowed that he was bereft of the love of God, which insatiably, at every instant, draws the soul to Him.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 448,
+      "pdf": 458,
+      "scheme": "printed",
+      "printed_end": 448
+    }
+  },
+  "source_note": null,
+  "teaching": "Adam grieved less for lost paradise than for the lost love of God, and lamented until the desert rang.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "repentance",
+    "love"
+  ],
+  "subthemes": [
+    "mourning",
+    "longing-for-god"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "love-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "matthew-prayer-p0015",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Introduction to the Second Edition"
+  },
+  "excerpt": {
+    "text": "Whoever persists in surrendering himself to God by praying without growing weary receives in the end more than he desired. He even receives more than he deserves. Everyone who lives by prayer in the end gathers and gains for himself an immense trust in God, so powerful and so certain that it can almost be seen and touched.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 15,
+      "pdf": 13,
+      "scheme": "printed",
+      "printed_end": 15
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever keeps surrendering to God in tireless prayer receives more than he desired or deserved, and gains an almost tangible trust in God.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "trust-in-god",
+    "perseverance-in-prayer"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "unceasing-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

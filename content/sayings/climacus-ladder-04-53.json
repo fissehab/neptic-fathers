@@ -1,0 +1,62 @@
+{
+  "id": "climacus-ladder-04-53",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 53,
+    "abba": null,
+    "label": "Step 4.53"
+  },
+  "excerpt": {
+    "text": "By resolving to make one’s confession, the soul is thereby held from sinning as by a bridle. For what we do not confess, that we do fearlessly as though in the dark.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 20,
+      "pdf": 20,
+      "scheme": "pdf-edition",
+      "printed_end": 20
+    }
+  },
+  "source_note": null,
+  "teaching": "The resolve to confess restrains the soul from sin, while what we hide we do without fear.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "confession-of-thoughts",
+    "openness-confession"
+  ],
+  "day_themes": [
+    "confession",
+    "fear-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

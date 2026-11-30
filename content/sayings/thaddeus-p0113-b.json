@@ -1,0 +1,64 @@
+{
+  "id": "thaddeus-p0113-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 9, “On the Fallen World”"
+  },
+  "excerpt": {
+    "text": "We are too engrossed in things of this world and thus become spiritually impoverished, because one cannot sit on two chairs. One cannot drink both from the Cup of the Savior and from the cup of the adversary. We must decide whom we will serve: God or the things of this world. One cannot serve God and mammon at the same time.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 113,
+      "pdf": 113,
+      "scheme": "pdf-edition",
+      "printed_end": 113
+    }
+  },
+  "source_note": null,
+  "teaching": "We cannot sit on two chairs: we must choose whether to serve God or the things of this world.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "deepening",
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "asceticism"
+  ],
+  "subthemes": [
+    "attachment",
+    "single-focus"
+  ],
+  "day_themes": [
+    "renunciation",
+    "single-mindedness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

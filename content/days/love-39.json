@@ -1,0 +1,138 @@
+{
+  "id": "love-39",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Wrongs Done to Us as Occasions of Grace",
+  "theme": "love",
+  "day_theme": "forgiveness",
+  "sayings": [
+    {
+      "id": "mark-mind-04",
+      "role": "core"
+    },
+    {
+      "id": "brianchaninov-arena-40-p0295",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0081-b",
+      "role": "illumination"
+    },
+    {
+      "id": "ilias-gnomic-027",
+      "role": "application"
+    },
+    {
+      "id": "palamas-xenia-046",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Mark the Monk, an ascetic writer of the early fifth century, writes in The Mind's Advice to Its Own Soul, where the mind speaks to its own soul as dear soul. St Ignatius Brianchaninov (1807–1867), a Russian bishop, writes in The Arena, his counsels for those beginning the monastic life. Elder Thaddeus of Vitovnica (1914–2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, compiled the short sayings of A Gnomic Anthology in the Philokalia. St Gregory Palamas (1296–1359), monk of Mount Athos and archbishop of Thessalonica, writes to the nun Xenia on the passions and the virtues; in that passage he speaks of one who bears afflictions humbly, seeing them as a cleansing of the soul. God's permission, in St Ignatius, means His providence: He allows what He does not will, and turns it to our good.",
+  "meditation": {
+    "meanings": {
+      "mark-mind-04": "We should always aim to rejoice, not foolishly but with purpose, when people wrong us, because we have found a cause to forgive them and so to receive forgiveness for our own sins.",
+      "brianchaninov-arena-40-p0295": "The sorrows people cause us come only with God's permission and for our real good, so that we may have occasion to forgive our neighbours and receive forgiveness of our own sins.",
+      "thaddeus-p0081-b": "We must suffer much in our hearts until we learn humility, for the Lord lets us feel the pain so that what is foul in us can come out, and we who have so often offended others cannot refuse to forgive.",
+      "ilias-gnomic-027": "The truly merciful person is not one who gives away what he does not need, but one who forgives those who deprive him of what he needs.",
+      "palamas-xenia-046": "One who bears afflictions humbly will not only forgive those who afflict him but will be grateful to them and pray for them as for benefactors."
+    },
+    "paragraphs": [
+      "St Mark asks for something that sounds at first impossible: to rejoice, and not be saddened, when people wrong us. He is careful to say how. Not simple-mindedly, nor without purpose, but because in the wrong we have found a cause for forgiving the one who sinned against us, and so for receiving forgiveness for our own sins. St Ignatius gives the ground of that joy. The sorrows people cause us never come except with God's permission, for our essential good; were they not needed, God would never allow them. They are given so that we may have occasion to forgive our neighbours and so be forgiven. Elder Thaddeus shows what this costs from the inside. We must suffer much in our hearts until we learn humility; the Lord stands at our side and lets us feel the pain so that all that is foul can come out. And when we protest that some offence cannot be forgiven, he asks how we could refuse, being the same as those who wrong us, and having so often offended others ourselves. Ilias the Presbyter gives the measure: the truly merciful person is not the one who gives away what he can spare, but the one who forgives those who deprive him of what he needs. St Gregory Palamas shows where this road leads. The soul that bears affliction humbly will not only forgive those who afflict it, but will be grateful to them and pray for them as for its benefactors.",
+      "Joseph, sold into slavery by his brothers, said this to them when at last they stood before him in fear: [[s1]]. He did not pretend that they had meant him well. He saw that God had used their evil for good, and he went on to provide for the very men who had sold him. The psalmist came to the same sight through his own afflictions: [[s2]].",
+      "Most of the wrongs done to us are small: a colleague takes the credit, a relative is unfair, someone takes what we needed. St Mark's purpose can be found even there. The moment of the wrong is the moment to say inwardly, I forgive, and Lord, forgive me. It changes nothing outwardly. It changes what the wrong does to us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 50:20",
+        "tr": "brenton",
+        "quote": "Ye took counsel against me for evil, but God took counsel for me for good",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 118:71",
+        "tr": "brenton",
+        "quote": "It is good for me that thou hast afflicted me; that I might learn thine ordinances",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I am wronged today, can I take it as a chance to forgive, and pray for the one who did it?",
+  "coherence": {
+    "agreement": "The wrongs others do us come by God's permission as occasions to forgive and be forgiven, so we may even rejoice in them, forgive those who take what we need, and pray for them as benefactors.",
+    "roles": {
+      "core": "St Mark gives the teaching: rejoice when wronged, because you have found cause to forgive and be forgiven.",
+      "deepening": "St Ignatius gives the reason: sorrows caused by people come only with God's permission, for this very good.",
+      "illumination": "Elder Thaddeus lights it with a hard image: the Lord lets us feel the pain so the stench can come out; how can we not forgive, who have offended so often?",
+      "application": "St Ilias gives the measure: the truly merciful forgives those who deprive him of what he needs.",
+      "encouragement": "St Gregory Palamas encourages: you will not only forgive but be grateful and pray for them as benefactors."
+    },
+    "no_distortion": "God's 'permission' in Brianchaninov is providence for our good, not God willing the sin; 'merciful' in Ilias is forgiving mercy.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on wrongs as occasions of forgiveness.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, reason, image, measure, promise.",
+        "voices": "Egypt, Russia, modern, two Byzantines.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: wrongs as occasion to forgive and be forgiven.",
+        "agreement": "Consonant.",
+        "progression": "Mark, Ignatius's providence, Thaddeus, Ilias, Palamas's gratitude: builds, though Mark's 'To do this' and Palamas's 'Not only will you' depend on context.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 25-75 words, 251 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Palamas to Xenia 46 read in setting (afflictions accepted as cleansing; forgive and pray for afflicters as benefactors) - context note accurate. Brianchaninov's 'permission' rightly glossed as providence (God allows what He does not will and turns it to good) - the patristic distinction; it does not make God the author of the wrong. Closing paragraph keeps to ordinary wrongs, so the set does not read as counsel to remain under abuse. No changes. Verses: Gen 50:20 Brenton (Joseph, after Jacob's death, provides for his brothers 50:21); Ps 118:71 Brenton (119:71) - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

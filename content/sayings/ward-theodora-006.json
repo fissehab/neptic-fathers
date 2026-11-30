@@ -1,0 +1,63 @@
+{
+  "id": "ward-theodora-006",
+  "status": "published",
+  "use": "main",
+  "saint": "theodora",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": "theodora",
+    "label": "Theodora 6"
+  },
+  "excerpt": {
+    "text": "She also said that neither asceticism, nor vigils nor any kind of suffering are able to save, only true humility can do that. There was an anchorite who was able to banish the demons; and he asked them, 'What makes you go away? Is it fasting?' They replied, 'We do not eat or drink.' 'Is it vigils?' They replied, 'We do not sleep.' 'Is it separation from the world?' 'We live in the deserts.' 'What power sends you away then?' They said, 'Nothing can overcome us, but only humility.' 'Do you see how humility is victorious over the demons?'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 84,
+      "pdf": 118,
+      "scheme": "printed",
+      "printed_end": 84
+    }
+  },
+  "source_note": null,
+  "teaching": "Only true humility, not ascetic feats, overcomes the demons and saves.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "safety-of-humility",
+    "austerity-without-humility"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "enemy-tactics"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

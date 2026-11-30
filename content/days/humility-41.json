@@ -1,0 +1,140 @@
+{
+  "id": "humility-41",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Pride, the Flame That Always Rises",
+  "theme": "humility",
+  "day_theme": "pride-and-humility",
+  "sayings": [
+    {
+      "id": "isaac-hom-005-03",
+      "role": "core"
+    },
+    {
+      "id": "symeon-practical-028",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-23-14",
+      "role": "illumination"
+    },
+    {
+      "id": "philimon-discourse-p0350",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-042-13",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who returned to a life of stillness, speaks twice from his Ascetical Homilies, at the beginning and at the end of the day. St Symeon the New Theologian (949-1022), abbot of the monastery of St Mamas in Constantinople, writes in his One Hundred and Fifty-Three Practical and Theological Texts in the Philokalia. St John Climacus, the seventh-century abbot of Sinai, tells a story in Step 23 of The Ladder of Divine Ascent, on pride. Abba Philimon, an Egyptian anchorite of uncertain date, perhaps of the sixth or seventh century, counsels a brother in A Discourse on Abba Philimon, also in the Philokalia. Pride, for the Fathers, is the passion that sets the self above others and above God; humility is the truth about ourselves before Him, received as His gift.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-005-03": "Keeping our weakness in mind keeps us cautious, for God loathes a proud heart and a scornful mind more than men loathe poverty, and honours the humbled soul as men honour wealth.",
+      "symeon-practical-028": "Like a flame that always rises however the wood is turned, the proud heart cannot humble itself, swelling at help, raging at correction and exulting without bounds at praise.",
+      "climacus-ladder-23-14": "When a proud brother protested to a wise elder that he was not proud, the elder said that nothing could prove his pride more clearly.",
+      "philimon-discourse-p0350": "Do not count yourself above a brother because you have gained some virtue, for that is the beginning of pride, and do nothing simply to win the esteem of others.",
+      "isaac-hom-042-13": "Whoever enters the realm of humility with his whole soul is given patience, then lightness and consolation in affliction, then growing love of God and joy in the Holy Spirit."
+    },
+    "paragraphs": [
+      "St Isaac begins by reversing the world's values. Among men poverty is loathed and wealth honoured; but with God far more loathsome is a soul whose heart is proud and whose mind is scornful, and what He honours is the soul that has come to humility. To bear our weakness constantly in mind keeps us within the bounds of caution. St Symeon the New Theologian shows why pride is so hard to cure. Like a flame that always rises, whichever way the wood is turned, the arrogant heart cannot humble itself: the more one says to help him, the more he swells; corrected, he reacts violently; praised, his exultation knows no bounds. St John Climacus tells of a learned elder who admonished a proud brother, only to hear him say, Excuse me, Father, I am not proud; and the elder answered that he could have given no clearer proof of the passion. Pride hides even from the one who has it. Abba Philimon gives two guards. Should you achieve some virtue, do not think yourself above your brother, as if you had succeeded where he was negligent, for this is the beginning of pride; and do nothing simply to gain the esteem or goodwill of others. Then St Isaac returns with a frank word and a great promise. You have never sought humility with your whole soul, he says; but if you wish, enter its realm. In proportion to your humility you are given patience in your woes; patience lightens the burden and brings consolation; consolation increases your love of God; and love magnifies your joy in the Holy Spirit.",
+      "The Lord ends the parable of the Pharisee and the tax collector with St Isaac's reversal: [[s1]]. The psalmist sings the same: [[s2]]. The Pharisee was proud not of his vices but of his fasting and his tithes, which is why Abba Philimon's warning is for those who are trying hardest.",
+      "In a family or an office the flame rises quietly: in an inward comparison when someone else is late or careless, in a small sting when our work goes unnoticed. St Isaac does not ask us to manufacture humility, only to seek it with the whole soul, beginning by keeping our own weakness in mind."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Luke 18:14",
+        "tr": "rsv",
+        "quote": "every one who exalts himself will be humbled, but he who humbles himself will be exalted",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 137:6",
+        "tr": "brenton",
+        "quote": "For the Lord is high, and yet regards the lowly; and he knows high things from afar off",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I compare myself with someone today, will I remember my own weakness and ask God for humility instead?",
+  "coherence": {
+    "agreement": "God loathes a proud heart and honours the humble; pride, like flame, always rises and is betrayed even by 'I am not proud'; so never think yourself above a brother or act for esteem, and whoever enters the realm of humility finds patience, consolation, love and joy.",
+    "roles": {
+      "core": "St Isaac states it: with God a proud heart is more loathsome than poverty is to men, and the soul that has come to humility is honoured.",
+      "deepening": "St Symeon deepens it: as flame rises however the wood is turned, the arrogant heart cannot humble itself; admonition and praise both inflate it.",
+      "illumination": "Climacus illuminates it: the brother who said 'I am not proud' gave the clearest proof of his pride.",
+      "application": "St Philimon gives the practice: when you achieve a virtue, do not think yourself above your negligent brother, and do nothing to win others' esteem.",
+      "encouragement": "St Isaac encourages the proud: you have never sought humility with your whole soul, but enter its realm, and in proportion come patience, consolation, love and joy."
+    },
+    "no_distortion": "'Pride' is the same passion throughout; Isaac's 'humility' in both sayings is the same virtue.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five expose pride and open the way to humility.",
+        "agreement": "Consistent.",
+        "progression": "Statement, image, story, practice, promise; St Isaac appears twice, at either end.",
+        "voices": "4 different Fathers; 4 era buckets (byzantine-neptic, egyptian-desert, sinai-palestine, syriac).",
+        "fit": "Sayings of comparable tone, 304 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on pride and the way into humility.",
+        "agreement": "Consonant.",
+        "progression": "Rebuilt: Isaac's close 'enter into its realm' now gives the hope the day lacked.",
+        "voices": "Four Fathers (Isaac twice).",
+        "fit": "304 words; Isaac 95."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Symeon NT practical 28 is within texts 1-118, so correctly the New Theologian (949-1022, St Mamas). Isaac Hom. 5 and 42, Ladder 23.14, Philimon (uncertain date, perhaps 6th-7th c.) correct. The Pharisee was proud of fasting and tithes (Luke 18:12): correct. Verses checked: Luke 18:14 (RSV), Ps 137:6 (Brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W11",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T11",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

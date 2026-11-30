@@ -1,0 +1,61 @@
+{
+  "id": "diadochos-knowledge-022",
+  "status": "published",
+  "use": "main",
+  "saint": "diadochos",
+  "speaker": null,
+  "work": "diadochos-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 22,
+    "paragraph": null,
+    "abba": null,
+    "label": "22"
+  },
+  "excerpt": {
+    "text": "The deep waters of faith seem turbulent when we peer into them too curiously; but when contemplated in a spirit of simplicity, they are calm. The depths of faith are like the waters of Lethe, making us forget all evil; they will not reveal themselves to the scrutiny of meddlesome reasoning. Let us therefore sail these waters with simplicity of mind, and so reach the harbor of God's will.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 258,
+      "pdf": 181,
+      "scheme": "printed",
+      "printed_end": 258
+    }
+  },
+  "source_note": null,
+  "teaching": "Faith grows calm when approached in simplicity, not with meddling curiosity.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "prayer"
+  ],
+  "subthemes": [
+    "simplicity",
+    "steadfast-faith"
+  ],
+  "day_themes": [
+    "faith",
+    "simplicity"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

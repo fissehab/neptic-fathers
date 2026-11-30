@@ -1,0 +1,140 @@
+{
+  "id": "prayer-55",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "In Prayer God Gives Himself",
+  "theme": "prayer",
+  "day_theme": "love-of-god",
+  "sayings": [
+    {
+      "id": "maximos-love2-001",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0024",
+      "role": "deepening"
+    },
+    {
+      "id": "mark-works-117",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-034-03",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0357",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Maximos the Confessor (died 662), monk and defender of the faith, writes in his Four Hundred Texts on Love in the Philokalia. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, speaks in Orthodox Prayer Life. St Mark the Monk, an ascetic writer of the early fifth century, gives his image in On Those Who Think They Are Made Righteous by Works, also in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who returned to a life of stillness, counsels in his Ascetical Homilies. St Silouan the Athonite (1866-1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, speaks in the writings gathered by his disciple Archimandrite Sophrony. For the Fathers the intellect is not cleverness but the eye of the soul, by which we attend to God; the world here means the attachments that draw it away.",
+  "meditation": {
+    "meanings": {
+      "maximos-love2-001": "True love of God and undistracted prayer belong together, so that an intellect fixed on any worldly thing neither prays purely nor truly loves.",
+      "matthew-prayer-p0024": "God's love is not a feeling but the gift of Himself, and in prayer He offers us union with Him, so that He becomes wholly ours and we wholly His.",
+      "mark-works-117": "Grace becomes for each person what he lacks: food to the hungry, drink to the thirsty, rest to the weary, assurance to the one who prays and consolation to the mourner.",
+      "isaac-hom-034-03": "We should ask God to give us a spiritual yearning, for when it comes it sets us apart from the world and the world apart from us.",
+      "silouan-p0357": "Whoever hates sin and evil thoughts and prays fervently day and night will be given grace to know the Lord's love through the Holy Spirit, on earth and in paradise."
+    },
+    "paragraphs": [
+      "St Maximos binds together two things we often keep apart. He who truly loves God prays without distraction, and he who prays without distraction truly loves God; but an intellect fastened on any worldly thing has not yet given itself to either. Fr Matthew shows why the two are one. For God, love is not an emotion but a self-offering, and prayer is the place where He offers us Himself, so that He may become wholly ours and we wholly His. Prayer, then, is not first our effort to reach God but our answer to One who has already come to us. St Mark shows what this gift becomes for each of us: to the hungry it is food, to the thirsty a reviving drink, to the cold a garment, to the weary rest, to the one who prays assurance, to the mourner consolation. Grace meets each need as the need is. St Isaac tells us what to ask for when our love is cold: that God give us to feel spiritual aspiration and yearning, for when it comes we stand aloof from the world and the world from us. And St Silouan sends us out with a promise. Hate sin and evil thoughts, pray fervently day and night, and the Lord will give His grace; we shall know Him through the Holy Spirit here, and in paradise we shall know Him in the same Spirit.",
+      "The psalmist's longing is the very yearning St Isaac tells us to seek: [[s1]]. Such thirst is already the beginning of love, and it does not begin with us. The Apostle John says where it comes from: [[s2]]. Fr Matthew's word rests on this. God offered Himself first, and all our prayer, even the halting and distracted prayer of an ordinary day, is an answer to that offering.",
+      "In a day of work, household cares and news, the mind will fasten on many worldly things, as St Maximos's word makes plain. But we can ask, at the start of the day and in the middle of it, for the yearning St Isaac speaks of, and trust that the Lord who gave Himself before we sought Him will be food, rest and consolation as each hour requires."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 41:1",
+        "tr": "brenton",
+        "quote": "As the hart earnestly desires the fountains of water, so my soul earnestly longs for thee, O God",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 John 4:19",
+        "tr": "rsv",
+        "quote": "We love, because he first loved us",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When my mind fastens on worldly things in prayer today, will I simply ask God to give me a yearning for Him?",
+  "coherence": {
+    "agreement": "Love of God and undistracted prayer go together, and in prayer God offers Himself to be wholly ours; to the hungry, the weary and the mourner His grace is everything, so we ask for spiritual yearning and pray fervently, and we shall know His love by the Holy Spirit.",
+    "roles": {
+      "core": "Maximos gives the teaching: whoever truly loves God prays without distraction, and whoever prays so truly loves Him.",
+      "deepening": "Matthew deepens it: God's love is self-offering; in prayer He offers Himself, that He may be wholly ours and we wholly His.",
+      "illumination": "Mark gives the image: to the hungry grace is food, to the thirsty drink, to the cold a garment, to the one who prays assurance.",
+      "application": "Isaac gives the practice: ask God to give you spiritual yearning, and you will stand apart from the world.",
+      "encouragement": "Silouan encourages: hate sin, pray fervently, and you will know the Lord's love through the Holy Spirit, here and in paradise."
+    },
+    "no_distortion": "'World' in Maximos and Isaac is the passions' world (worldly attachment), the same sense in both.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about love of God in prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, deeper, image, practice, promise.",
+        "voices": "5 different Fathers (maximos-confessor, matthew-poor, mark-monk, isaac-syrian, silouan); 4 era buckets (byzantine-neptic, egyptian-desert, modern, syriac).",
+        "fit": "Sayings of 35–63 words, 228 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on prayer and love of God.",
+        "agreement": "Consistent.",
+        "progression": "Love and undistracted prayer; God gives Himself; grace as food; entreat for yearning; know His love. Builds; Mark's illumination is generic.",
+        "voices": "5 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "35-63 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted, fixed in place. Five sayings read in full (Maximos Love 2.1, Matthew Orthodox Prayer Life p. 22, Mark Works 117, Isaac Hom. 34, Silouan p. 367); they sit well together. Dates and works in the context note correct. Fixed: the meditation said Isaac asks 'not for feelings first', but Isaac says 'Entreat God to give you to feel spiritual aspiration and yearning'; now follows his words. 'St Maximos does not pretend otherwise' (a view not in his saying) became 'as St Maximos's word makes plain'. Silouan's conditional promise is his own and framed as grace given, not earned. Verses read in full: Ps 41:1 (brenton); 1 John 4:19 (rsv).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

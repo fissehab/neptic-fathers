@@ -1,0 +1,58 @@
+{
+  "id": "brianchaninov-arena-34-p0249-b",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 34,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 34"
+  },
+  "excerpt": {
+    "text": "Vigilance is inseparable from unceasing prayer. It is born of prayer, and it gives birth to prayer. From this natural birth one of another, these two virtues are joined in inseparable union.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 249,
+      "pdf": 249,
+      "scheme": "pdf-edition",
+      "printed_end": 249
+    }
+  },
+  "source_note": null,
+  "teaching": "Vigilance and unceasing prayer are inseparable: each is born of the other.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "watchfulness-and-prayer"
+  ],
+  "day_themes": [
+    "nepsis",
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

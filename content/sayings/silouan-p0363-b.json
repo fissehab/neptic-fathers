@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0363-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IX, “On Love”"
+  },
+  "excerpt": {
+    "text": "The Lord loves us, and gently, without reproach, receives us, just as the father in the Gospel story did not reproach his prodigal son but called his servants to bring a new robe, and put a precious ring on his finger and shoes on his feet, and told them to kill the fatted calf, and be merry; and in nothing did he condemn his son. O, how gently and patiently in our turn must we set our brother right, that there may be rejoicing in the soul over his return!",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 363,
+      "pdf": 373,
+      "scheme": "printed",
+      "printed_end": 364
+    }
+  },
+  "source_note": null,
+  "teaching": "As the father received the prodigal without reproach, so we must correct our brother gently and patiently.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "prodigal-son",
+    "correction-without-anger"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "love-of-sinners"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

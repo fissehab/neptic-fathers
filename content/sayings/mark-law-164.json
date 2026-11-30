@@ -1,0 +1,60 @@
+{
+  "id": "mark-law-164",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 164,
+    "paragraph": null,
+    "abba": null,
+    "label": "164"
+  },
+  "excerpt": {
+    "text": "Take care of your thoughts, and you will not be wearied with temptations; but if you stop doing this, patiently endure whatever happens to you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 107,
+      "pdf": 109,
+      "scheme": "printed",
+      "printed_end": 107
+    }
+  },
+  "source_note": null,
+  "teaching": "Guard your thoughts and you will be spared temptations; if you neglect this, bear patiently what comes.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "thoughts",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

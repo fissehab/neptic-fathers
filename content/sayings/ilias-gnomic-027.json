@@ -1,0 +1,60 @@
+{
+  "id": "ilias-gnomic-027",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 27,
+    "paragraph": null,
+    "abba": null,
+    "label": "27"
+  },
+  "excerpt": {
+    "text": "A truly merciful person is not one that deliberately gives away superfluous things, but one that forgives those who deprive him of what he needs.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 37,
+      "pdf": 621,
+      "scheme": "printed",
+      "printed_end": 37
+    }
+  },
+  "source_note": null,
+  "teaching": "True mercy is not giving away what we can spare but forgiving those who take from us what we need.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "mercy-cleanses",
+    "forbearance"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "almsgiving"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

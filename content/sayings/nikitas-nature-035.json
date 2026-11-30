@@ -1,0 +1,58 @@
+{
+  "id": "nikitas-nature-035",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-nature",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 2,
+    "number": 35,
+    "paragraph": null,
+    "abba": null,
+    "label": "35"
+  },
+  "excerpt": {
+    "text": "'Know thyself: this is true humility, the humility that teaches us to be inwardly humble and makes our heart contrite. Such humility you must cultivate and guard. For if you do not yet know yourself you cannot know what humility is, and have not yet embarked truly on the task of cultivating and guarding. To know oneself is the goal of the practice of the virtues.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 116,
+      "pdf": 953,
+      "scheme": "printed",
+      "printed_end": 116
+    }
+  },
+  "source_note": null,
+  "teaching": "True humility is knowing oneself, which makes the heart contrite; to know oneself is the goal of practising the virtues.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-knowledge",
+    "contrition"
+  ],
+  "day_themes": [
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

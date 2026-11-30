@@ -1,0 +1,62 @@
+{
+  "id": "theophan-sl-28-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 28"
+  },
+  "excerpt": {
+    "text": "Divine grace makes no distinction as to who a person was before desiring it, but awaits only the desire. It begins its action immediately, as in the case of the Great Martyr St. Katherine who was pure, and in that of St. Mary of Egypt, who was formerly profligate.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 136,
+      "pdf": 138,
+      "scheme": "printed",
+      "printed_end": 136
+    }
+  },
+  "source_note": null,
+  "teaching": "Grace does not ask what we were before; it waits only for our desire and acts at once.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "grace",
+    "repentance-and-hope"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "grace-and-free-will"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

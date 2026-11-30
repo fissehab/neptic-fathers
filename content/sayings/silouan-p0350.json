@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0350",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VII, “On Repentance”"
+  },
+  "excerpt": {
+    "text": "The Lord is quick to forgive the sins of the merciful. The merciful man bears no ill-will. He will suffer injury or the loss of his goods with unconcern, for he knows the mercy of God, and no one can take the Lord’s mercy from us: it comes from on high; it is of God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 350,
+      "pdf": 360,
+      "scheme": "printed",
+      "printed_end": 350
+    }
+  },
+  "source_note": null,
+  "teaching": "God readily forgives the merciful, who bear no ill-will and lose goods calmly, knowing His mercy cannot be taken away.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "mercy-of-god",
+    "non-retaliation"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

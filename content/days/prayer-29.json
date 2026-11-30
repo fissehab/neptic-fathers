@@ -1,0 +1,140 @@
+{
+  "id": "prayer-29",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Name a Child Learns to Say",
+  "theme": "prayer",
+  "day_theme": "jesus-prayer",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-23-p0176",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-28-10",
+      "role": "deepening"
+    },
+    {
+      "id": "diadochos-knowledge-061",
+      "role": "illumination"
+    },
+    {
+      "id": "silouan-p0295",
+      "role": "application"
+    },
+    {
+      "id": "hesychios-watchfulness-041",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "nativity-fast"
+  ],
+  "context_note": "St Ignatius Brianchaninov (1807–1867), a Russian bishop, writes on the Jesus Prayer in The Arena, his counsel for monks. St John Climacus, a seventh-century abbot of Sinai, speaks in the step on prayer of his Ladder of Divine Ascent. St Diadochos, bishop of Photiki in north-western Greece in the fifth century, writes in his hundred texts On Spiritual Knowledge and Discrimination, in the Philokalia, here of the soul freed from the passions. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks in writings gathered by Archimandrite Sophrony. St Hesychios the Priest, a monk of Sinai of uncertain date, writes On Watchfulness and Holiness. The Jesus Prayer is the short invocation Lord Jesus Christ, Son of God, have mercy on me. Psalmody is the chanting of the psalms; fantasy here means the wandering images the mind makes when it is not gathered.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-23-p0176": "In the Jesus Prayer the mind is gathered to the single thought of the sinner's forgiveness by Jesus, and though outwardly dry it is most fruitful, for its power comes from His all-holy Name.",
+      "climacus-ladder-28-10": "We should not use many words in prayer, for one word of the publican and one cry of the thief were enough, and brevity gathers the mind where many words scatter it.",
+      "diadochos-knowledge-061": "Grace itself repeats the words Lord Jesus with the soul, as a mother teaches her child to say father, until the habit of calling on Him remains even in sleep.",
+      "silouan-p0295": "If we cannot yet pray in the heart, we should say the words of the prayer with our lips and keep our mind on them, and in time the Lord will give interior prayer.",
+      "hesychios-watchfulness-041": "As rain softens the earth the more it falls, so the holy Name of Christ gladdens the heart the more we call upon it."
+    },
+    "paragraphs": [
+      "St Ignatius Brianchaninov sets the Jesus Prayer beside the psalms. In psalmody the variety of thoughts draws the mind this way and that; in the Jesus Prayer it is concentrated on one thought alone, the sinner's forgiveness by Jesus. Outwardly this is the driest of activities, yet it proves the most fruitful, because its power and worth come from the all-holy Name of the Lord Jesus Christ. St John Climacus explains why so few words suffice. Do not try to say much when you pray, lest the mind be distracted in searching for words: one word of the publican moved God to mercy, and one cry of faith saved the thief; many words lead the mind into fantasy, but brevity makes for concentration. St Diadochos describes how the Name takes root once the soul is free of the passions. Grace itself shares the soul's meditation and repeats with it the words Lord Jesus, as a mother teaches her child to say father, until the child calls for his father even in his sleep. St Silouan gives the beginner's way. If you wish to pray in your heart and cannot, say the words with your lips and keep your mind on them, and in time the Lord will give interior prayer without distraction. St Hesychios ends with gladness: as rain falling again and again softens the earth, so the holy Name of Christ gladdens the earth of our heart the more we call upon it.",
+      "The publican St John remembers stood far off in the temple and said only this: [[s1]]. It is one of the shortest prayers in the Gospel, and the Lord said that he went home justified. The psalmist, speaking of the King who was to come, used an image close to that of St Hesychios: [[s2]]. The Church has long heard in these words the quiet coming of Christ into the world. Without pressing the likeness, we may say that His Name, called upon again and again, comes into the heart in a like quiet way, until the hard ground grows soft."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 18:13",
+        "tr": "rsv",
+        "quote": "God, be merciful to me a sinner!",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 71:6",
+        "tr": "brenton",
+        "quote": "He shall come down as rain upon a fleece; and as drops falling upon the earth",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Will I say the Name of Jesus slowly today, with my lips if not yet my heart, and keep my mind on it?",
+  "coherence": {
+    "agreement": "The Jesus Prayer gathers the mind into one short cry, whose power is the Name of Jesus; grace teaches it to the soul as a mother teaches her child, and said simply with attention it softens and gladdens the heart.",
+    "roles": {
+      "core": "Ignatius gives the teaching: the Jesus Prayer concentrates the mind on the one thought of forgiveness by Jesus, and its power is in His Name.",
+      "deepening": "Climacus explains why brevity matters: one word of the publican and one cry of the thief were enough; many words scatter the mind.",
+      "illumination": "Diadochos gives the image: grace repeats 'Lord Jesus' with the soul as a mother teaches her child to say 'father'.",
+      "application": "Silouan gives the practice for beginners: if you cannot pray in the heart, say the words with your lips and keep your mind on them.",
+      "encouragement": "Hesychios encourages: as rain softens the earth, the holy Name gladdens our heart the more we call on it."
+    },
+    "no_distortion": "No ambiguous term is shared; 'the Name' is the same Name of Jesus in all five.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five teach the Jesus Prayer as a short, simple invocation.",
+        "agreement": "No tension.",
+        "progression": "Definition, reason, image, beginner's practice, promise.",
+        "voices": "5 different Fathers (ignatius-brianchaninov, john-climacus, diadochos, silouan, hesychios); 4 era buckets (byzantine-neptic, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 29–84 words, 273 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on the Jesus Prayer and the power of the Name.",
+        "agreement": "Fully consistent.",
+        "progression": "Single thought on the Name, brevity, mother teaching the child, say it with the lips first, rain softening the heart. Excellent arc.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "29-84 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Arena ch. 23, Ladder 28.10, Diadochos 61 (source read: the soul 'now' has grace to share its meditation once freed from the passions), Silouan, Hesychios 41. Verses checked: Lk 18:13 RSV (and 18:14 'justified'), Ps 71:6 Brenton. Changed: (1) context note and meditation now say Diadochos speaks of the soul freed from the passions, supplying what his 'now' points back to; (2) Ps 71:6 kept modest as flagged: 'the very image of St Hesychios' became 'an image close to that of St Hesychios', the traditional Christological reading is stated as the Church's hearing, and the link to the Name is marked as our own likeness ('Without pressing the likeness, we may say...').",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

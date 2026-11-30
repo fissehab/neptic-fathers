@@ -1,0 +1,147 @@
+{
+  "id": "repentance-51",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "When First Zeal Grows Cold",
+  "theme": "repentance",
+  "day_theme": "fervour",
+  "sayings": [
+    {
+      "id": "climacus-ladder-01-11",
+      "role": "core"
+    },
+    {
+      "id": "nikitas-practice-005",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-wars-p0077",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-025-07",
+      "role": "application"
+    },
+    {
+      "id": "unseen-warfare-1-20-p0096",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "apostles-fast"
+  ],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in the first step of his Ladder of Divine Ascent, on renunciation of the world. Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, writes On the Practice of the Virtues in the Philokalia. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria, writes in The Wars of the Devil. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, speaks in the twenty-fifth of his Ascetical Homilies. Unseen Warfare is the Orthodox reworking of a book by the Italian priest Lorenzo Scupoli, adapted by St Nicodemus the Hagiorite and revised by St Theophan the Recluse. Zeal here is fervour for the life with God; consolation, in St Isaac, is the comfort God gives the soul in its labour.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-01-11": "A firm beginning is a lasting help, for a soul that later grows slack can be spurred on and given new wings by the memory of its first zeal.",
+      "nikitas-practice-005": "Being troubled by unclean thoughts does not put us on the devil's side, but when through slackness we neglect meditation and prayer and let the mind fill with murky images, we are ranked among those who wallow in sensual pleasures, even if not actively doing evil.",
+      "shenouda-wars-p0077": "If we fall on the spiritual way we should not despair but rise and go on, knowing that the devil fights us only because our steps trouble him.",
+      "isaac-hom-025-07": "We should seek the small consolation that comes in time through toil, so as to be worthy of the great consolation, and not despise small things lest we lose great ones.",
+      "unseen-warfare-1-20-p0096": "Each time we cast off carelessness and compel ourselves to the labour we owe, the angels ready a crown of victory for us."
+    },
+    "paragraphs": [
+      "St John Climacus speaks to beginners. A firm beginning, he says, will help us later, when we grow slack: a soul strong at first that then relaxes is spurred on by the memory of its former zeal, and so new wings are often obtained. The fervour of our first turning to God is not lost when it cools; it can be remembered, and the remembering lifts. Nikitas Stithatos marks where the danger truly lies. To be troubled by unclean thoughts does not mean we are already of the devil's party. The danger is slackness itself: when the mind fills with murky images and the practice of the virtues lapses because we have grown lax in meditation and prayer, then, even without actively doing evil, we are ranked among those who wallow in sensual pleasures. Pope Shenouda speaks to the one who has fallen in this way. Do not think you cannot walk, and do not despair; rise and go on. The devil envies your steps; were you not making progress in the spiritual work, he would not fight you. St Isaac shows how fervour is rebuilt, not all at once but by small things: pursue the small consolation that comes in time from toil, that you may be worthy of the great one, and do not despise small things lest you lose great ones. Unseen Warfare ends with a promise for every small return: each time we cast aside carelessness and compel ourselves to the labour we owe, the angels ready a crown of victory for us.",
+      "The risen Lord spoke to a church that had laboured and endured, and still had one thing against it: [[s1]]. St John's counsel answers it: the memory of the love we had at first is where its return begins. And for the one who has fallen, the psalm speaks as Pope Shenouda does: [[s2]]. We do not rise by our own strength; the hand that lifts us is the Lord's.",
+      "Many of us remember a time when prayer came easily and church was a joy, and we wonder where it went. The Fathers do not ask us to manufacture the old feeling. They ask us to remember it, to rise after each fall without despair, and to do one small thing today: a short prayer before work, a bow before an icon at night. A crown is prepared for such small labours."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Rev 2:4",
+        "tr": "rsv",
+        "quote": "But I have this against you, that you have abandoned the love you had at first",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 36:24",
+        "tr": "brenton",
+        "quote": "When he falls, he shall not be ruined: for the Lord supports his hand",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What small act of prayer did I once keep and have let go, and will I take it up again today?",
+  "coherence": {
+    "agreement": "A soul that grows slack is spurred on by the memory of its first zeal; laxity in prayer, not the mere coming of thoughts, ranks us with the careless; if we fall we rise, and seek the small consolations of toil, for each time we cast off carelessness a crown is prepared.",
+    "roles": {
+      "core": "St John Climacus gives the core: a firm beginning helps when we later grow slack, for the memory of former zeal spurs the soul and gives it new wings.",
+      "deepening": "St Nikitas shows where cooling comes from: troubling thoughts do not make us the devil's, but a slack life and lapsed prayer and meditation do.",
+      "illumination": "Pope Shenouda lights it from the battle: if you fall, rise and go on; the devil would not fight you if your spiritual work were not real.",
+      "application": "St Isaac gives the practice: pursue the small consolation that comes with toil, and do not despise small things lest you lose great ones.",
+      "encouragement": "Unseen Warfare encourages: each time we cast aside carelessness and compel ourselves, the angels make ready a crown of victory."
+    },
+    "no_distortion": "'Zeal' is fervour for the spiritual life in Climacus, the opposite of Nikitas's slackness; Unseen Warfare's 'world' is the world's wealth, set below one lifting of the mind to God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on slackness and renewing fervour.",
+        "agreement": "None bends another.",
+        "progression": "Remedy of memory, cause of cooling, rising after falls, small steps, crown.",
+        "voices": "Five Fathers; Sinai, Byzantine, modern, Syriac and Russian.",
+        "fit": "47-75 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Recovering lost zeal; Shenouda (rise after a fall) is near rather than on cooling.",
+        "agreement": "No tension.",
+        "progression": "Nikitas gives the cause (laxity in prayer), Isaac the practice (do not despise small things), Unseen Warfare the crown.",
+        "voices": "5 different Fathers, 5 era buckets",
+        "fit": "47-75 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept, marginally.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with correction. Marginal set checked: all five concern the cooling and renewal of first fervour (Ladder 1.11 memory of first zeal; Nikitas 5 slackness as the real danger; Shenouda rise after a fall; Isaac Hom. 25 small consolations from toil; Unseen Warfare I.20 worth of one act), and the meditation keeps to what each says; it holds. Nikitas 5 says that the slack are 'ranked among those who deliberately crawl in sensual pleasures'; the meditation's 'ranked among the careless' and the meaning's 'careless lovers of pleasure' softened him, now 'ranked among those who wallow in sensual pleasures' in both. Note for the editor: the Unseen Warfare saying text has the typo 'singe' for 'single' (saying text not changed). Rev 2:4 RSV (with 2:2-3) and Ps 36:24 Brenton checked and fit.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W12",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T12",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      },
+      {
+        "stage": "edit",
+        "by": "lead",
+        "state": "Unseen Warfare excerpt trimmed to its second sentence (source typo 'singe' in the first); meditation sentence adjusted",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

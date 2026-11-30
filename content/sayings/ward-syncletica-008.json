@@ -1,0 +1,62 @@
+{
+  "id": "ward-syncletica-008",
+  "status": "published",
+  "use": "main",
+  "saint": "syncletica",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": null,
+    "abba": "syncletica",
+    "label": "Syncletica 8"
+  },
+  "excerpt": {
+    "text": "Truly fasting and sleeping on the ground are set before us because of our sensuality. If illness then weakens this sensuality the reason for these practices is superfluous. For this is the great asceticism: to control oneself in illness and to sing hymns of thanksgiving to God.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 232,
+      "pdf": 266,
+      "scheme": "printed",
+      "printed_end": 232
+    }
+  },
+  "source_note": null,
+  "teaching": "In illness, the great asceticism is self-control and hymns of thanks to God.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application",
+    "core"
+  ],
+  "themes": [
+    "asceticism",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "purpose-of-ascesis",
+    "involuntary-suffering"
+  ],
+  "day_themes": [
+    "thanks-in-affliction",
+    "purpose-of-ascesis"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

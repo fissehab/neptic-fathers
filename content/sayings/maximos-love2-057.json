@@ -1,0 +1,61 @@
+{
+  "id": "maximos-love2-057",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 2,
+    "number": 57,
+    "paragraph": null,
+    "abba": null,
+    "label": "2.57"
+  },
+  "excerpt": {
+    "text": "If as a result of some constraint or bodily condition, such as illness or the like, we find we cannot practice the bodily virtues mentioned above, we are forgiven by the Lord because He knows the reasons. But if we fail to practice the virtues of the soul, we shall not have a single excuse, for it is always within our power to practice them.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 75,
+      "pdf": 304,
+      "scheme": "printed",
+      "printed_end": 75
+    }
+  },
+  "source_note": null,
+  "teaching": "Illness may excuse bodily ascesis, but the virtues of the soul are always within our power.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "asceticism"
+  ],
+  "subthemes": [
+    "virtue",
+    "inner-man"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "balance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

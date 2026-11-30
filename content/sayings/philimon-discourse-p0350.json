@@ -1,0 +1,60 @@
+{
+  "id": "philimon-discourse-p0350",
+  "status": "published",
+  "use": "main",
+  "saint": "philimon",
+  "speaker": null,
+  "work": "philimon-discourse",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 2,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "A Discourse on Abba Philimon"
+  },
+  "excerpt": {
+    "text": "Should you achieve some virtue, do not regard yourself as superior to your brother, thinking that you have succeeded whereas he has been negligent; for this is the beginning of pride. Be extremely careful not to do anything simply in order to gain the esteem or goodwill of others.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 350,
+      "pdf": 585,
+      "scheme": "printed",
+      "printed_end": 350
+    }
+  },
+  "source_note": null,
+  "teaching": "Never think yourself better than a brother because of some virtue, and do nothing to win others' esteem: this is pride's beginning.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "not-comparing",
+    "people-pleasing"
+  ],
+  "day_themes": [
+    "pride-and-humility",
+    "vainglory"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

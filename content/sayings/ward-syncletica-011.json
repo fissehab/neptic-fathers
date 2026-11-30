@@ -1,0 +1,61 @@
+{
+  "id": "ward-syncletica-011",
+  "status": "published",
+  "use": "main",
+  "saint": "syncletica",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 11,
+    "paragraph": null,
+    "abba": "syncletica",
+    "label": "Syncletica 11"
+  },
+  "excerpt": {
+    "text": "She also said, 'Imitate the publican, and you will not be condemned with the Pharisee. Choose the meekness of Moses and you will find your heart which is a rock changed into a spring of water.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 233,
+      "pdf": 267,
+      "scheme": "printed",
+      "printed_end": 233
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility and meekness turn the stony heart into a spring of water.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "gentleness",
+    "hardness-of-heart"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "pride-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

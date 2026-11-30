@@ -1,0 +1,60 @@
+{
+  "id": "matthew-prayer-p0215",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 12: Tears"
+  },
+  "excerpt": {
+    "text": "When, in bewilderment, the tongue fails, the heart speaks, and the eyes utter tears. But who can interpret this language? It is the totality of sentiments dissolved in a drop. It is a tongue that speaks in all languages. It is the language of a soul suffused with the most sincere feelings. It is the consolation of the oppressed, the country of the homeless, the father of the fatherless, and the comfort of the weary. It is the expiation of sins, the sign of regret, the covenant of redemption.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 215,
+      "pdf": 213,
+      "scheme": "printed",
+      "printed_end": 215
+    }
+  },
+  "source_note": null,
+  "teaching": "When words fail, the heart speaks through tears, a language of the soul that consoles the oppressed and signs repentance.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "tears"
+  ],
+  "day_themes": [
+    "tears-and-mourning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "mark-works-66",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-works",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 66,
+    "paragraph": null,
+    "abba": null,
+    "label": "66"
+  },
+  "excerpt": {
+    "text": "When, through some kind of sensual pleasure, the heart is moved away from where it practices industriousness and diligence, then, like a very heavy rock that has come loose and is rolling downhill, it becomes hard to control.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 120,
+      "pdf": 122,
+      "scheme": "printed",
+      "printed_end": 121
+    }
+  },
+  "source_note": null,
+  "teaching": "A heart drawn from diligence by sensual pleasure becomes, like a loosened boulder rolling downhill, hard to stop.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "heart",
+    "force-of-habit"
+  ],
+  "day_themes": [
+    "guarding-the-heart",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

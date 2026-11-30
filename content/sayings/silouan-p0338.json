@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0338",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VI, “On the Will of God and on Freedom”"
+  },
+  "excerpt": {
+    "text": "When the Mother of God stood at the foot of the Cross, the depth of her grief was inconceivable, for she loved her Son more than anyone can imagine. And we know that the greater the love, the greater the suffering. By the laws of human nature the Mother of God could not possibly have borne her affliction but she had submitted herself to the will of God, and the Holy Spirit sustained her and gave her strength to bear this affliction.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 338,
+      "pdf": 348,
+      "scheme": "printed",
+      "printed_end": 338
+    }
+  },
+  "source_note": null,
+  "teaching": "The Mother of God bore her immense grief at the Cross because she submitted to God's will and the Spirit strengthened her.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "will-of-god",
+    "bearing-affliction"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "patience"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ward-syncletica-014",
+  "status": "published",
+  "use": "main",
+  "saint": "syncletica",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 14,
+    "paragraph": null,
+    "abba": "syncletica",
+    "label": "Syncletica 14"
+  },
+  "excerpt": {
+    "text": "She also said, 'Those who are great athletes must contend against stronger enemies.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 233,
+      "pdf": 267,
+      "scheme": "printed",
+      "printed_end": 233
+    }
+  },
+  "source_note": null,
+  "teaching": "Great strugglers must face stronger enemies.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "temptation",
+    "fruit-of-suffering"
+  ],
+  "day_themes": [
+    "use-of-temptations"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 27.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

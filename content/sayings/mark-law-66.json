@@ -1,0 +1,58 @@
+{
+  "id": "mark-law-66",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 66,
+    "paragraph": null,
+    "abba": null,
+    "label": "66"
+  },
+  "excerpt": {
+    "text": "Do not say you have acquired virtue unless you have suffered affliction, for virtue is not tested through ease and comfort.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 98,
+      "pdf": 100,
+      "scheme": "printed",
+      "printed_end": 98
+    }
+  },
+  "source_note": null,
+  "teaching": "Claim no virtue until you have suffered affliction, for virtue is not tested in ease.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "trials",
+    "virtue"
+  ],
+  "day_themes": [
+    "use-of-temptations"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

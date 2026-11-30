@@ -41,6 +41,9 @@ from pathlib import Path
 from typing import Any, Iterable
 from urllib.parse import urlparse
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import day_rules  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 APP_DIR = ROOT / "app"
 APP_NAME = "The Neptic Fathers"
@@ -52,8 +55,7 @@ MAX_DESCRIPTION_SENTENCE = 150
 MAX_SHARED_SAYING_WORDS = 120
 RENDER_ORIGIN = "https://nf-build.invalid"
 CODE_VERSION = "og-2-palette"  # bump to invalidate the OG cache when this file's drawing rules change
-CODE_FILES = ("templates/og.html", "js/core/cardlayout.js", "js/ui/card.js", "js/ui/share.js")
-ROLE_LABELS = {"core": ("I", "The teaching"), "deepening": ("II", "Going deeper"), "application": ("III", "In practice")}
+CODE_FILES = ("templates/og.html", "js/core/cardlayout.js", "js/core/roles.js", "js/ui/card.js", "js/ui/share.js")
 MIME = {".js": "text/javascript", ".mjs": "text/javascript", ".html": "text/html", ".css": "text/css",
         ".woff2": "font/woff2", ".woff": "font/woff", ".ttf": "font/ttf", ".otf": "font/otf",
         ".json": "application/json", ".png": "image/png", ".svg": "image/svg+xml"}
@@ -785,12 +787,14 @@ def day_content(day: dict, reg: Registries) -> str:
         f'<p class="nf-dateline">A day on {esc(theme.lower())}</p>',
         f'<p class="nf-theme-label"><a href="theme/{esc(theme_id)}/">{esc(theme)}</a></p>',
         f'<h1 class="nf-day-title">{esc(day.get("title", ""))}</h1>',
-        f'<p class="nf-voices">Three voices: {esc(", ".join(names))}</p>',
-        '<section class="nf-sayings" aria-label="The three sayings">',
+        f'<p class="nf-voices">{day_rules.count_word(len(recs)).capitalize()} voices: {esc(", ".join(names))}</p>',
+        f'<section class="nf-sayings" aria-label="The {day_rules.count_word(len(recs))} sayings">',
     ]
+    order = day_rules.role_order(len(recs))
     for i, (ref, s) in enumerate(zip(day.get("sayings") or [], recs)):
-        role = (ref.get("role") if isinstance(ref, dict) else None) or ("core", "deepening", "application")[min(i, 2)]
-        numeral, label = ROLE_LABELS.get(role, (("I", "II", "III")[min(i, 2)], role.title()))
+        role = (ref.get("role") if isinstance(ref, dict) else None) or order[min(i, len(order) - 1)]
+        numeral, label = day_rules.role_label(role, len(recs))
+        numeral = numeral or day_rules.NUMERALS[min(i, day_rules.MAX_SAYINGS - 1)]
         if i == 0 and day.get("feast_for"):
             label += " · on his feast"
         hid = f"nf-saying-{i + 1}"
@@ -820,8 +824,9 @@ def saying_content(s: dict, reg: Registries) -> str:
     if day:
         theme_id = day.get("theme") or ""
         others = [o for o in day_sayings(day, reg) if o.get("id") != s.get("id")]
-        links = " and ".join(f'<a href="s/{esc(o["id"])}/">{esc(display_name(o, reg))}</a>' for o in others)
-        h.append(f'<p class="nf-voices">One of three voices on '
+        parts = [f'<a href="s/{esc(o["id"])}/">{esc(display_name(o, reg))}</a>' for o in others]
+        links = " and ".join(parts) if len(parts) <= 2 else ", ".join(parts[:-1]) + " and " + parts[-1]
+        h.append(f'<p class="nf-voices">One of {day_rules.count_word(len(others) + 1)} voices on '
                  f'<a href="theme/{esc(theme_id)}/">{esc(theme_label(theme_id, reg).lower())}</a>'
                  f'{": " + links if links else ""}.</p>')
         h.append(f'<p class="nf-day-link"><a href="d/{esc(day["id"])}/">Read the whole day and its meditation</a></p>')
@@ -1050,14 +1055,19 @@ def build(items: Iterable[dict], registries: Registries | dict | None = None, *,
     return results
 
 
-SITE_CARD_INPUT = {
-    "themeLabel": "Daily wisdom on watchfulness and purity of heart",
-    "title": APP_NAME,
-    "names": ["One theme and three sayings of the Fathers, every day"],
-    "appName": "",
-}
-SITE_CARD_ALT = (f"{APP_NAME}: daily wisdom on watchfulness and purity of heart. "
-                 "One theme and three sayings of the Fathers, every day.")
+def site_card_input(n: int = 3) -> dict:
+    """The site card's words for days of n sayings (three, or five from the five-saying release)."""
+    return {"themeLabel": "Daily wisdom on watchfulness and purity of heart", "title": APP_NAME,
+            "names": [f"One theme and {day_rules.count_word(n)} sayings of the Fathers, every day"], "appName": ""}
+
+
+def site_card_alt(n: int = 3) -> str:
+    return (f"{APP_NAME}: daily wisdom on watchfulness and purity of heart. "
+            f"One theme and {day_rules.count_word(n)} sayings of the Fathers, every day.")
+
+
+SITE_CARD_INPUT = site_card_input(3)
+SITE_CARD_ALT = site_card_alt(3)
 
 
 def site_card(registries: Registries | dict | None = None, *, out_dir: Path | str = ROOT / "site",
@@ -1072,7 +1082,8 @@ def site_card(registries: Registries | dict | None = None, *, out_dir: Path | st
     og_dir.mkdir(parents=True, exist_ok=True)
     cache_dir.mkdir(parents=True, exist_ok=True)
     host = urlparse(reg.base_url)
-    inp = dict(SITE_CARD_INPUT, link=(host.netloc + host.path).rstrip("/") + "/")
+    n = day_rules.predominant_count(reg.days.values())
+    inp = dict(site_card_input(n), link=(host.netloc + host.path).rstrip("/") + "/")
     with _Session(reg, app_dir) as session:
         key = hashlib.sha256((_code_hash(app_dir, session.fonts) + session.font_status + "site" +
                               json.dumps(inp, sort_keys=True)).encode()).hexdigest()[:24]
@@ -1100,7 +1111,7 @@ def site_card(registries: Registries | dict | None = None, *, out_dir: Path | st
             stale.unlink()
     (og_dir / name).write_bytes(data)
     return {"path": f"og/{name}", "url": f"{reg.base_url}og/{name}", "width": OG_W, "height": OG_H,
-            "bytes": len(data), "mode": "site", "alt": SITE_CARD_ALT}
+            "bytes": len(data), "mode": "site", "alt": site_card_alt(n)}
 
 
 # ---------------------------------------------------------------------------

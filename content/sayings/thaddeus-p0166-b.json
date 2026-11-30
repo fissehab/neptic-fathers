@@ -1,0 +1,61 @@
+{
+  "id": "thaddeus-p0166-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 16, “Collected Sayings of Elder Thaddeus”"
+  },
+  "excerpt": {
+    "text": "Until a person is illumined by the Holy Spirit, fear is always present. Afterwards there is no fear. Such a soul has compassion for everyone; he understands that all creation suffers because of the Fall of man. Such a person is always ready to weep for all and to pray for all.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 166,
+      "pdf": 166,
+      "scheme": "pdf-edition",
+      "printed_end": 166
+    }
+  },
+  "source_note": null,
+  "teaching": "A soul illumined by the Spirit loses fear, has compassion for all creation suffering from the Fall, and weeps and prays for all.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion-for-creation",
+    "prayer-for-the-world"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "thaddeus-p0069-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "Here is what the Holy Fathers say about thoughts: “If thoughts that take away our peace assail us, know that they are from hell.” Such thoughts must not be accepted. They must be banished immediately. We must struggle for our own good and strive for peace to take root in our souls—peace, joy, and Divine love.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 69,
+      "pdf": 69,
+      "scheme": "pdf-edition",
+      "printed_end": 69
+    }
+  },
+  "source_note": null,
+  "teaching": "Thoughts that take away our peace come from hell and must be banished at once, so that peace, joy and divine love take root.",
+  "senses": {
+    "hell": "eternal-torment"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "rejecting-thoughts",
+    "thoughts"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

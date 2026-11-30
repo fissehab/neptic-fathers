@@ -1,0 +1,60 @@
+{
+  "id": "mark-works-180",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-works",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 180,
+    "paragraph": null,
+    "abba": null,
+    "label": "180"
+  },
+  "excerpt": {
+    "text": "The person who loves pleasure is saddened by criticism and hardships, while the person who loves God is saddened by praise and abundance.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 134,
+      "pdf": 136,
+      "scheme": "printed",
+      "printed_end": 134
+    }
+  },
+  "source_note": null,
+  "teaching": "The lover of pleasure grieves at criticism and hardship; the lover of God grieves at praise and abundance.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "divine-love",
+    "prosperity-and-adversity"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "vainglory"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "isaiah-guarding-011",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah-guarding",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 11,
+    "paragraph": null,
+    "abba": null,
+    "label": "11"
+  },
+  "excerpt": {
+    "text": "The demons cunningly withdraw for a time in the hope that we will cease to guard our heart, thinking we have now attained peace; then they suddenly attack our unhappy soul and seize it like a sparrow.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 24,
+      "pdf": 8,
+      "scheme": "printed",
+      "printed_end": 24
+    }
+  },
+  "source_note": null,
+  "teaching": "Demons withdraw for a time so we stop guarding the heart, then strike suddenly.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "devil-tactics",
+    "guarding-the-heart"
+  ],
+  "day_themes": [
+    "guarding-the-heart",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

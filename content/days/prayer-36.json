@@ -1,0 +1,140 @@
+{
+  "id": "prayer-36",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Few Words and a Child's Heart",
+  "theme": "prayer",
+  "day_theme": "simplicity",
+  "sayings": [
+    {
+      "id": "climacus-ladder-28-09",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-072-02",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0098",
+      "role": "illumination"
+    },
+    {
+      "id": "brianchaninov-arena-22-p0172",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0157",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St John Climacus, seventh-century abbot of Sinai, writes in the step on prayer of The Ladder of Divine Ascent. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in his Ascetical Homilies. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and much-sought spiritual father, speaks twice today, from the talks gathered as Our Thoughts Determine Our Lives. St Ignatius Brianchaninov (1807-1867), a Russian bishop and ascetic writer, gives counsel in The Arena, written for monks. When Isaac warns against speaking before God with knowledge, he means cleverness and the display of learning, not the knowledge of God. The lisping of children is the halting speech of the very young.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-28-09": "Do not use elaborate words in prayer, for the simple lisping of children has often won the heart of the heavenly Father.",
+      "isaac-hom-072-02": "Come before God in prayer lowly and small, like a lisping child, speaking not with cleverness but with a child's mind, so as to receive a father's care.",
+      "thaddeus-p0098": "God does not need our prayers, we do; in prayer we speak with our Father, who understands and loves us beyond every human love.",
+      "brianchaninov-arena-22-p0172": "The essence of prayer lies not in the number of prayers read but in reading them with attention and the sympathy of the heart, so that they leave a deep impression on the soul.",
+      "thaddeus-p0157": "Nothing is greater than to be one with God our Father, and since we have no strength of our own, we must come to Him as openhearted children, from the heart."
+    },
+    "paragraphs": [
+      "St John Climacus warns against being over-sophisticated in the words we use at prayer, for the simple and unadorned lisping of children has often won the heart of their heavenly Father. St Isaac goes deeper, into the posture of the heart behind the words. When we fall down before God, we are to become in thought like an ant, like the creeping things of the earth, like a tiny lisping child; we are not to say anything before Him as those who know, but to draw near with a child's manner of thought, that we may be counted worthy of the care that fathers have for their small children. Elder Thaddeus shows why this is no mere sentiment. God does not need our prayers; we do. In prayer we talk to Him as we talk to one another, for He is our Father, and no relative or friend on earth understands and loves us as He does. St Ignatius brings this to the daily rule of prayer: its essence is not the quantity of prayers read but reading them with attention and with the sympathy of the heart, so that a deep impression is left on the soul. Elder Thaddeus speaks again at the end, gathering it into hope. What more could we wish than to be one with our God and Father? Having no strength of our own, we learn in the brief time of our lives to come to Him as innocent, openhearted children, from the heart.",
+      "The Lord Himself gave thanks for this way of knowing God: [[s1]]. The babes are not the careless but those who receive as children receive, without pretence. The Psalmist adds his own witness: [[s2]]. The simple, in the Scriptures and in these Fathers, are not those with nothing to say, but those who hide nothing from their Father.",
+      "A tired parent at the end of the day, a worker on a short break, someone in a hospital bed may feel they have no words fit for God. These Fathers say that such poverty is no barrier. A child does not compose speeches for its father; it comes, and says what is in its heart."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 11:25",
+        "tr": "rsv",
+        "quote": "thou hast hidden these things from the wise and understanding and revealed them to babes",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 114:6",
+        "tr": "brenton",
+        "quote": "The Lord preserves the simple: I was brought low, and he delivered me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I pray today, will I set aside fine words and speak to God simply, as a child speaks to his father?",
+  "coherence": {
+    "agreement": "We should not be over-sophisticated in prayer, because God is our Father and has a father's care for little children; we speak to Him simply as to one who loves us, with attention and heart rather than many words, and come to Him openhearted.",
+    "roles": {
+      "core": "Climacus gives the teaching: do not be over-sophisticated in your words, for the simple lisping of children has often won the Father's heart.",
+      "deepening": "Isaac gives the reason: draw near with a child's manner of thought, not with knowledge, that you may receive the providence fathers have for their small children.",
+      "illumination": "Thaddeus lights it from the Father's side: we talk to God as we talk to one another, for no friend on earth understands and loves us as He does.",
+      "application": "Ignatius gives the practice: the essence of prayer is not the number of prayers read, but reading them with attention and the heart's sympathy.",
+      "encouragement": "Thaddeus encourages: we have no strength of our own, but we may approach our Father as innocent, openhearted children."
+    },
+    "no_distortion": "'Knowledge' in Isaac is learning or cleverness, not knowledge of God; 'children' means simplicity before God in every saying that uses it.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about simple, childlike prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, reason, the Father's love, practice, hope.",
+        "voices": "4 different Fathers (john-climacus, isaac-syrian, thaddeus-vitovnica, ignatius-brianchaninov); 4 era buckets (modern, russian-athonite, sinai-palestine, syriac).",
+        "fit": "Sayings of 28–70 words, 266 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on simple, childlike prayer.",
+        "agreement": "No tension.",
+        "progression": "Thaddeus's illumination is a statement, not an image; Ignatius gives the practice.",
+        "voices": "4 different Fathers, 4 era buckets; one Father appears twice",
+        "fit": "28-70 words; Thaddeus twice."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Ladder 28.9, Isaac Hom. 72 ('knowledge' = cleverness, rightly glossed), Thaddeus twice (non-adjacent; allowed), Arena ch.22. Mt 11:25 (RSV) and Ps 114:6 (Brenton) verified. The hospital-bed example comforts and does not wound.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

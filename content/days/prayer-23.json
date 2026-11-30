@@ -1,0 +1,138 @@
+{
+  "id": "prayer-23",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "A Whole Life Becoming Prayer",
+  "theme": "prayer",
+  "day_theme": "unceasing-prayer",
+  "sayings": [
+    {
+      "id": "cassian-conf-10-07",
+      "role": "core"
+    },
+    {
+      "id": "nikitas-nature-077",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-04-102",
+      "role": "illumination"
+    },
+    {
+      "id": "peter-treasury-p0173",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0099",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Isaac, an elder of Scetis, teaches on unceasing prayer in the tenth of St John Cassian's Conferences, which Cassian wrote in Gaul in the early fifth century from what he had learned in Egypt. Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, writes On the Inner Nature of Things in the Philokalia. St John Climacus, a seventh-century abbot of Sinai, speaks in the step on obedience of his Ladder of Divine Ascent. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Treasury of Divine Knowledge. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. The intellect, in these writers, is the nous: not reasoning, but the eye of the soul by which a person turns to God.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-10-07": "The end of all perfection is that the mind, freed from carnal desires, be lifted daily towards spiritual things until the whole life and every thought of the heart become one continuous prayer.",
+      "nikitas-nature-077": "Prayer is not confined to particular times or places but is the intellect's unceasing communion with God, uniting the mind to Him so that it becomes one spirit with Him.",
+      "climacus-ladder-04-102": "The servant of the Lord stands among people with his body while his mind knocks at heaven in prayer.",
+      "peter-treasury-p0173": "When light, sky, earth and sea, our clothing and our very life become for us occasions of glorifying the Giver, we are praying unceasingly.",
+      "thaddeus-p0099": "Because we are only visitors in this life we should abide in prayer always, for prayer is the breathing of the soul, drawing life from the Lord who guards and nourishes all."
+    },
+    "paragraphs": [
+      "Abba Isaac names the end towards which all labour is directed: that the mind, cleansed of carnal desires, be lifted day by day towards spiritual things, until the whole life and all the thoughts of the heart become one continuous prayer. Nikitas Stithatos explains why prayer cannot be kept to certain hours. If we restrict it to particular times and places, the rest of our time runs away in vain pursuits; prayer is the intellect's unceasing converse with God, and its fulfilment is that the mind, wedded to God, becomes one spirit with Him. St John Climacus shows what this looks like in someone who lives among others: his body stands before men, but his mind knocks at heaven. St Peter of Damaskos opens a way into it for anyone. The light, the sky, the earth and the sea, the clothes we put on, are all gifts; when each becomes an occasion for glorifying the One who gave it, we are praying without ceasing. Elder Thaddeus gathers it into one image. We are only visitors in this life, and prayer is the breathing of the soul; it draws life from the Lord, who guards, protects and nourishes every creature.",
+      "St Paul's command, which these Fathers spent their lives unfolding, is only two words in our Bible: [[s1]]. It is not a counsel for a few, but the shape every Christian life is meant to take. St Peter's way of glorifying God through what is seen is the psalmist's own: [[s2]]. Wonder at creation is already the beginning of prayer, for it turns the eye from the gift to the Giver.",
+      "Most of our hours are not spent in church, and the Fathers do not ask us to leave our work. They ask us to let the morning light, a meal, a coat pulled on against the cold, the face of someone we love, become small occasions of thanks. Breath by breath, the scattered day can be gathered back to God."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Thess 5:17",
+        "tr": "rsv",
+        "quote": "pray constantly",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 103:24",
+        "tr": "brenton",
+        "quote": "How great are thy works, O Lord! in wisdom hast thou wrought them all",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which ordinary gift today, light, food, clothing or a face I love, will I turn into a word of thanks to God?",
+  "coherence": {
+    "agreement": "Unceasing prayer is not a matter of set times but of the whole life and every thought turned to God: standing before people while knocking at heaven, glorifying God in every gift, as the soul breathes.",
+    "roles": {
+      "core": "Cassian states the goal: that the whole life and all the thoughts of the heart become one continuous prayer.",
+      "deepening": "Nikitas deepens it: prayer is not confined to a time or place, but is the intellect's unceasing communion with God, uniting it to Him as one spirit.",
+      "illumination": "Climacus gives the image: the servant of the Lord stands bodily before men while his mind knocks at heaven.",
+      "application": "Peter gives the practice: in the light, the sky, the clothes we put on, glorify the Giver, and everything becomes unceasing prayer.",
+      "encouragement": "Thaddeus encourages: prayer is the breathing of the soul, drawing life from the Lord who guards and nurtures all."
+    },
+    "no_distortion": "'Carnal desires' in Cassian are the passions (desire as lust), not the longing for God; 'body' in Climacus is simply the body standing among people.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five teach unceasing prayer.",
+        "agreement": "No tension.",
+        "progression": "Goal, definition, image, everyday practice, the soul's breath.",
+        "voices": "5 different Fathers (isaac-cassian, nikitas-stithatos, john-climacus, peter-damaskos, thaddeus-vitovnica); 4 era buckets (byzantine-neptic, egyptian-desert, modern, sinai-palestine).",
+        "fit": "Sayings of 21–85 words, 269 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on the whole life becoming unceasing prayer.",
+        "agreement": "Cassian's end, Nikitas's definition and Peter's practice agree.",
+        "progression": "End, definition, image, practice (glorify God in each thing), the breathing of the soul; Thaddeus's encouragement is half exhortation but holds.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "21-85 words; Climacus very short beside Nikitas, acceptable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Cassian 10.7 (Abba Isaac), Nikitas 77, Ladder 4.102 (step on obedience, correct), Peter (Treasury), Thaddeus sit well on unceasing prayer. Verses checked: 1 Thess 5:17 RSV, Ps 103:24 Brenton. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

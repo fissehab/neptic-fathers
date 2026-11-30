@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-38-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 38,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 38"
+  },
+  "excerpt": {
+    "text": "Everything is simple. Begin gradually and you will be able to do everything. Even if you are not able to do everything as you would like, do what you are able to do. The Lord is not strict about minor details. He values diligence and purpose. He will accept your effort to reexamine and remake yourself entirely as a finished deed. Just do not give up the effort, but keep going until you reach the end.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 173,
+      "pdf": 175,
+      "scheme": "printed",
+      "printed_end": 173
+    }
+  },
+  "source_note": null,
+  "teaching": "Begin gradually and do what you can; the Lord values diligence and accepts sincere effort that does not give up.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "effort",
+    "never-giving-up"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

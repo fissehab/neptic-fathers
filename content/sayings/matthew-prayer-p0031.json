@@ -1,0 +1,59 @@
+{
+  "id": "matthew-prayer-p0031",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 1: A Definition of Prayer and Its Efficacy"
+  },
+  "excerpt": {
+    "text": "Without prayer, man loses the meaning of his existence and the purpose of his creation. Oh that we should always remember that God ever seeks our worship! It is as if he awaits the hour of our prayer.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 31,
+      "pdf": 29,
+      "scheme": "printed",
+      "printed_end": 31
+    }
+  },
+  "source_note": null,
+  "teaching": "Without prayer we lose the meaning of our existence; God seeks our worship as though He awaits the hour of our prayer.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "why-we-pray"
+  ],
+  "day_themes": [
+    "love-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

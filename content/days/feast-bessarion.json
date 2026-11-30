@@ -2,83 +2,103 @@
   "id": "feast-bessarion",
   "status": "published",
   "kind": "feast",
-  "title": "All Eye",
-  "theme": "watchfulness",
-  "day_theme": "nepsis",
+  "title": "I Too Am a Sinner",
+  "theme": "humility",
+  "day_theme": "not-judging",
   "sayings": [
     {
-      "id": "ward-bessarion-011",
+      "id": "ward-bessarion-007",
       "role": "core"
     },
     {
-      "id": "cassian-conf-01-22",
+      "id": "climacus-ladder-10-05",
       "role": "deepening"
     },
     {
-      "id": "philotheos-watchfulness-025",
+      "id": "ward-xanthias-001",
+      "role": "illumination"
+    },
+    {
+      "id": "shenouda-spirit-p0071",
       "role": "application"
+    },
+    {
+      "id": "isaac-hom-056-06",
+      "role": "encouragement"
     }
   ],
   "feast_for": "bessarion",
   "holy_week_position": null,
   "seasons": [],
-  "context_note": "St Bessarion, an Egyptian desert Father of the fourth and fifth centuries remembered for his wandering life, his poverty and his wonders, spoke this saying at the point of death; it is preserved in the Sayings of the Desert Fathers. Abba Moses of Scetis teaches on guarding the heart in the first of St John Cassian's Conferences, written down for the monks of Gaul. St Philotheos of Sinai, a monk of uncertain date, perhaps of the ninth or tenth century, wrote the Forty Texts on Watchfulness found in the third volume of the Philokalia. Nepsis is the Greek word for this watchfulness.",
+  "context_note": "Abba Bessarion, an Egyptian monk of the late fourth and early fifth centuries, lived as a wanderer with no fixed dwelling and was remembered by his disciple Doulas for his poverty and his wonders; later tradition makes him a disciple of St Antony and St Macarius, though the details are uncertain. His saying is in the Sayings of the Desert Fathers. St John Climacus, the seventh-century abbot of Sinai, writes in Step 10 of The Ladder of Divine Ascent, on slander. Abba Xanthias, a monk of Scetis of the same era, speaks in the same Sayings. Pope Shenouda III (†2012), the 117th Pope of Alexandria, writes in The Spiritual Man. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies of those who by the gift of Christ have overcome the world. To be sent out of the church was a penance that kept a brother from the assembly for a time.",
   "meditation": {
     "meanings": {
-      "ward-bessarion-011": "The monk should be like the Cherubim and Seraphim, all eye, wholly watchful.",
-      "cassian-conf-01-22": "We must search every chamber of the heart and trace whatever enters, lest a passion leave its track there through carelessness about our thoughts.",
-      "philotheos-watchfulness-025": "Watchfulness and prayer purify one another: attention sees what enters, and the invoked name of Jesus disperses the enemies."
+      "ward-bessarion-007": "When a sinning brother was sent out of the church, Abba Bessarion went out with him, confessing that he too was a sinner.",
+      "climacus-ladder-10-05": "To overcome slander, blame not the one who falls but the demon who suggests the sin, for no one truly wants to sin against God, though we all sin without being forced.",
+      "ward-xanthias-001": "The thief was justified by one word and Judas lost everything in one night, so no one should boast of his works, for all who trust in themselves fall.",
+      "shenouda-spirit-p0071": "The spiritual man does not judge his weak brother but pities him and prays for him, knowing that grace and gifts are not given to all alike.",
+      "isaac-hom-056-06": "Do not doubt that others, by the gift of Christ, have risen above what you cannot, measuring them by your own weakness; begin with hope, and He who implants these things will help you."
     },
     "paragraphs": [
-      "Dying, St Bessarion left his disciples a single image: the monk should be like the Cherubim and the Seraphim, all eye. This is nepsis, the watchfulness of the heart, held up as the angels' own way of being. Abba Moses shows what such watching involves. We are to search every inner chamber of the heart and trace the footprints of whatever comes in, lest some beast of the mind, a lion or a dragon, pass through and leave a track that shows others the way in, because we were careless about our thoughts. St Philotheos then joins this watching to prayer. Attention perceives what is entering and in some measure closes the door against it; calling on the Lord Jesus Christ disperses the enemies together with their fantasies. Watchfulness purifies prayer, and prayer purifies watchfulness.",
-      "The Scriptures show the living creatures before the throne of God as St Bessarion pictured the monk: [[s1]]. They are full of eyes all round and within, and they never cease to glorify God; their watching and their praise are one act. This is what St Philotheos asks of us: attention that turns at once into the invocation of Christ, so that seeing the thought and calling on the Lord become a single movement of the heart. On the feast of St Bessarion, who lived as a pilgrim owning nothing, we are invited to a small but real share in his vigilance."
+      "On the feast of St Bessarion we see a brother who had sinned being turned out of the church by the priest, and the old man rising to go out with him, saying, I too am a sinner. St John Climacus shows the inner work behind that gesture. Whoever wants to overcome the spirit of slander should not ascribe the blame to the person who falls, but to the demon who suggests the sin; for no one really wants to sin against God, even though we all sin without being forced. Abba Xanthias shows why no one stands secure. The thief on the cross was justified by a single word, while Judas, counted among the apostles, lost all his labour in a single night; so let no one boast of his good works, for all who trust in themselves fall. Pope Shenouda III shows what stands in the place of judging. The spiritual man does not judge his weak brother but prays for him, pities him and asks the Lord's help for him, knowing that not everyone has received the same measure of grace, and that gifts are not all the same. St Isaac guards against the opposite error. Speaking of those who by the gift of Christ have overcome the world, he forbids the weak to disbelieve them: do not judge the deeds of all by your own state, nor weigh their discipline by the standard of your own weakness. Pope Shenouda keeps the strong from despising the weak; St Isaac keeps the weak from doubting the strong. Begin with hope, he says, and you will receive help from Him who implants these things in you.",
+      "St Paul gives in a sentence the warning of Abba Xanthias: [[s1]]. The Psalmist gives the prayer that stands behind St Bessarion's words, a prayer no one can make while condemning a brother: [[s2]]. To go out with the one who has fallen is not to approve his sin; it is to stand where each of us stands before God.",
+      "We are seldom asked to leave a church beside a penitent. But we are often present when someone is put out: the colleague everyone speaks against, the relative whose failure the family discusses, the neighbour whose name is in the news. To keep silent, to pray for that person and to say inwardly, I too am a sinner, is to walk out beside him."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Rev 4:8",
+        "ref": "1 Cor 10:12",
         "tr": "rsv",
-        "quote": "full of eyes all round and within, and day and night they never cease to sing, “Holy, holy, holy, is the Lord God Almighty, who was and is and is to come!”",
+        "quote": "Therefore let any one who thinks that he stands take heed lest he fall",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 142:2",
+        "tr": "brenton",
+        "quote": "And enter not into judgment with thy servant, for in thy sight shall no man living be justified",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "When a thought enters my heart today, will I notice it at once and answer it by calling on the name of Jesus?",
+  "question": "When someone's fall is spoken of today, will I stand beside that person in prayer, as one sinner beside another?",
   "coherence": {
-    "agreement": "The monk must be all eye: we must search every chamber of the heart for the tracks of whatever enters, and watchfulness must be joined to the invocation of Jesus that drives them off.",
+    "agreement": "Instead of judging the fallen we stand beside him as fellow sinners: the enemy is to blame, no one is secure in himself, we pray for the weak instead of condemning him, and whoever stops measuring others by himself and begins with hope receives God's aid.",
     "roles": {
-      "core": "St Bessarion's dying word gives the core: be like the Cherubim, all eye.",
-      "deepening": "Abba Moses in Cassian shows what the eye must do: search every inner chamber of the heart and trace the footprints of whatever enters, lest some beast slip in.",
-      "application": "St Philotheos gives the practice: join watchfulness and prayer, calling on Jesus to repel what attention detects."
+      "core": "St Bessarion on his feast: when a sinning brother was put out of the church, he went out with him, saying, I too am a sinner.",
+      "deepening": "St John Climacus gives the inner reason: blame the demon who suggests the sin, not the person who falls, for no one really wants to sin against God.",
+      "illumination": "Abba Xanthias lights it from the Cross: the thief was justified by one word and Judas lost all in one night, so let no one trust in himself.",
+      "application": "Pope Shenouda gives the counsel: the spiritual man does not judge his weak brother but pities him and prays for him, knowing that gifts and graces differ.",
+      "encouragement": "St Isaac gives the promise: do not judge others by your own state or weakness; begin with hope, and you will receive aid from Him who plants these things in you."
     },
-    "no_distortion": "'Watch' is nepsis, inner vigilance (watch-nepsis), in all three, not waiting for the end times.",
+    "no_distortion": "'Sinner' is the confession of a humble heart, not a denial of Bessarion's holiness; Climacus does not excuse sin but turns blame from the person to the demon; 'judge' in Shenouda and Isaac is condemning another, not discernment of right and wrong.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
-      "fit": 4,
+      "voices": 5,
+      "fit": 5,
       "why": {
-        "same_teaching": "All three are about inner vigilance of the heart.",
-        "agreement": "Moses and Philotheos unfold Bessarion's image without adding anything foreign.",
-        "progression": "Image, what the watchful eye does, how to repel what it finds.",
-        "voices": "Desert and Sinai voices: two buckets.",
-        "fit": "Bessarion's line is very short beside two fuller texts."
+        "same_teaching": "All five are about refusing to condemn the fallen.",
+        "agreement": "Bessarion's 'I too' is explained by Climacus and Xanthias, practised in Shenouda's prayer and sealed by Isaac's promise.",
+        "progression": "Teaching, reason, example, practice, promise of aid.",
+        "voices": "Egypt (two), Sinai, modern Egypt and Syria.",
+        "fit": "Even lengths; 260 words."
       }
     },
     "reviewer": {
       "same_teaching": 5,
       "agreement": 5,
-      "progression": 5,
-      "voices": 4,
+      "progression": 4,
+      "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three are about nepsis, the inner watch.",
-        "agreement": "Bessarion's 'all eye', Moses's searching of the heart and Philotheos's watchfulness joined to prayer agree.",
-        "progression": "Ideal, then method (track whatever enters), then practice (watchfulness with the Jesus Prayer).",
-        "voices": "Three different Fathers (bessarion, moses-cassian, philotheos-sinai); 2 era buckets (egyptian-desert, sinai-palestine).",
-        "fit": "Bessarion is very short; Cassian is long and wordy."
+        "same_teaching": "All on not condemning the fallen: Bessarion's 'I, too, am a sinner' leads.",
+        "agreement": "Consonant; 'judge' is condemning throughout, and no_distortion keeps Climacus from excusing sin.",
+        "progression": "Rebuilt: feast core, Climacus (blame the demon), Xanthias (thief and Judas), Shenouda's practice (pray for the weak brother), Isaac's close ('begin with hope, and you will receive aid') now gives a promise.",
+        "voices": "Five Fathers, four buckets; saint's saying first, feast-eligible; one modern, not the core.",
+        "fit": "Even tone; 28-73 words, 260 in all."
       }
     }
   },
@@ -86,41 +106,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Bessarion 11, Cassian Conf. 1.22 and Philotheos 25 read in context. Life facts (wanderer, poverty, wonders) agree with Ward (Bessarion 12, wonders in 1-5) and saints.json. Rev 4:8 verified; joining Bessarion's Cherubim and Seraphim to the living creatures 'full of eyes' is sound. fix round 1 re-check (2026-11-28, theological-reviewer-A): Rev 4:8 RSV (full of eyes all round and within; never cease to sing); meditation adjusted (all round and within) and fits. Feast wording only shows on the feast. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (Bessarion 7; Mesori 25). Life (wanderer, Doulas, later tradition of Antony/Macarius uncertain) matches saints.json. The flagged Isaac Hom. 56 saying read in context (Holy Transfiguration Monastery translation, p.277-278): Isaac is rebuking those who, measuring others by their own weakness, will not believe that by the gift of Christ some have overcome the world; 'begin with hope' is hope to receive the same aid. It is a different kind of judging from condemning the fallen, but an honest fit with not judging, if said so: the meditation already said 'in another way'; I made the contrast explicit and complementary (Shenouda keeps the strong from despising the weak; Isaac keeps the weak from doubting the strong) and corrected the meaning to Isaac's sense. Climacus 10.5 (blame the demon), Xanthias 1 (thief and Judas), Shenouda Spiritual Man p.71: faithful. Verses: 1 Cor 10:12 (RSV), Ps 142:2 (Brenton).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": false
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theological-reviewer-A",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest"
+        "by": "T6",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
       }
     ]
   },

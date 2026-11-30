@@ -1,0 +1,140 @@
+{
+  "id": "asceticism-24",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Ascesis Is the Soil, Not the Fruit",
+  "theme": "asceticism",
+  "day_theme": "purpose-of-ascesis",
+  "sayings": [
+    {
+      "id": "peter-discourses-p0238",
+      "role": "core"
+    },
+    {
+      "id": "brianchaninov-arena-35-p0259",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-poemen-203",
+      "role": "illumination"
+    },
+    {
+      "id": "palamas-xenia-042",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0118",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses. St Ignatius Brianchaninov (1807-1867), a Russian bishop and ascetic writer, gives counsel in The Arena, written for monks. Abba Poemen, the fifth-century elder of Scetis and later of Terenuthis, speaks in the Sayings of the Desert Fathers. St Gregory Palamas (1296-1359), monk of Mount Athos, defender of the hesychasts and archbishop of Thessalonica, writes to the nun Xenia. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius, writes in Orthodox Prayer Life. Ascesis, or ascetic practice, is the discipline of the Christian life: fasting, vigil, prostrations, labour and the like. The intellect is the soul's highest power, by which it turns to God; the carnal passions are the disordered desires of the flesh.",
+  "meditation": {
+    "meanings": {
+      "peter-discourses-p0238": "Ascetic practice is not the real task but its preparation, not the fruit but the soil that, with time, labour and God's help, bears the fruit of purity of intellect and union with God.",
+      "brianchaninov-arena-35-p0259": "Bodily ascetic practices are indispensable instruments for acquiring the virtues, but to mistake them for virtues leads to self-deception.",
+      "ward-poemen-203": "One who could fast for six days but then lost his temper shows that fasting is of little worth if anger is not cast out.",
+      "palamas-xenia-042": "The carnal passions begin in the intellect, so healing must begin there through prayer and humility, for fasting and hardship alone are like slashing at a fire from above.",
+      "matthew-prayer-p0118": "No austerity, however severe, can erase a single sin without love for God and the help of free grace, for forgiveness comes only through the blood of Christ."
+    },
+    "paragraphs": [
+      "St Peter of Damaskos sets ascetic practice in its place. It is a good thing, but only with the right goal in mind: not the real task but a preparation for it, not the fruit but the earth that can, with time, labour and the help of God, bear the trees from which the fruit will come, the fruit that is purity of intellect and union with God. St Ignatius gives the same warning. We give bodily ascetic practices all due value, as instruments indispensable for acquiring the virtues, but we must not take the instruments for the virtues themselves, or we fall into self-deception and deprive ourselves of progress. Abba Poemen shows the danger in a single story. He heard of someone who had gone all week without eating and then lost his temper; he could do without food for six days, the old man said, but he could not cast out anger. St Gregory Palamas shows where healing must begin. The carnal passions arise first in the passion-charged intellect, so the cure starts there; a raging fire is not put out by slashing at it from above, but dies when the fuel is pulled away from below. If we do not cut off the inner flow of evil thoughts by prayer and humility, but fight them merely with fasting and bodily hardship, we labour in vain. Fr Matthew ends by turning us from ourselves to Christ. The most austere asceticism can never erase a single sin when it is without love for God and without free grace; that is attainable only by the blood of Christ. His warning carries its own hope: what our labours could never do, Christ has done, and gives freely.",
+      "The Apostle gives St Ignatius's measure in a single line: [[s1]]. And the prophet calls for the fast that Abba Poemen and St Gregory mean, the fast of the heart: [[s2]]. Fasting remains, and none of these Fathers sets it aside; but it serves the turning of the heart to a merciful God.",
+      "In ordinary life we can fall into the same trap as Abba Poemen's faster: keeping the fast carefully while snapping at those who prepare the meal, or counting prostrations while nursing a grudge. His story is not a reason to fast less, but a reminder of why we fast at all."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Tim 4:8",
+        "tr": "rsv",
+        "quote": "while bodily training is of some value, godliness is of value in every way",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Joel 2:13",
+        "tr": "brenton",
+        "quote": "rend your hearts, and not your garments, and turn to the Lord your God: for he is merciful and compassionate",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Alongside whatever discipline I keep today, will I ask God to heal the anger or passion that the discipline alone cannot reach?",
+  "coherence": {
+    "agreement": "Ascetic practice is the soil, not the fruit: it is a means to purity and union with God, never a virtue in itself; fasting without the inner work leaves anger untouched, so the passions are fought at their root by prayer and humility, and what no austerity can do, Christ's grace does.",
+    "roles": {
+      "core": "St Peter of Damaskos states it: ascetic practice is not the real task but the earth from which, with God's help, the fruit of purity and union grows.",
+      "deepening": "St Ignatius Brianchaninov deepens it: value bodily practices as instruments, but do not mistake them for virtues, or we deceive ourselves.",
+      "illumination": "Abba Poemen lights it with a story: a man fasted six days and then lost his temper; he could do without food but could not cast out anger.",
+      "application": "St Gregory Palamas gives the practice: cut off the inner flow of evil thoughts by prayer and humility, not by fasting and hardship alone, as one pulls the fuel from under a fire.",
+      "encouragement": "Matthew the Poor encourages: no austerity can erase a single sin; forgiveness is given freely by the blood of Christ."
+    },
+    "no_distortion": "'Anger' in Poemen is the passion; Palamas does not dismiss fasting but sets it beneath prayer and humility, as Peter and Brianchaninov set ascesis beneath its goal.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on ascesis as a means to an inner end.",
+        "agreement": "Consistent.",
+        "progression": "Principle, warning, story, practice, grace.",
+        "voices": "Five Fathers; Byzantine, Russian, Egyptian, modern buckets; one modern.",
+        "fit": "Palamas longer; others even."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on ascesis as means, not end.",
+        "agreement": "No tension.",
+        "progression": "Strong core, deepening, Poemen story and Palamas's practice; Matthew's close is more caution than hope.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "37-91 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged (writer's flag checked). Matthew's 'only by the blood of Christ' is given as his own words: forgiveness is Christ's free gift, which our labours could never earn. No penal-substitution or satisfaction framing is added. Peter of Damaskos IX, Arena ch.35, Poemen 203, Palamas to Xenia 42 (1296-1359, correct). 'Fasting remains' guards against antinomian reading. 1 Tim 4:8 (RSV), Joel 2:13 (Brenton) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "climacus-ladder-09-05",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 5,
+    "abba": null,
+    "label": "Step 9.5"
+  },
+  "excerpt": {
+    "text": "He who has obtained love has banished revenge; but he who nurses enmities stores up for himself endless sufferings.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 47,
+      "pdf": 47,
+      "scheme": "pdf-edition",
+      "printed_end": 47
+    }
+  },
+  "source_note": null,
+  "teaching": "Love banishes revenge, while nursing enmity stores up endless suffering.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "rancor-excludes-love",
+    "healing-rancor"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

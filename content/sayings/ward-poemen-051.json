@@ -1,0 +1,60 @@
+{
+  "id": "ward-poemen-051",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 51"
+  },
+  "excerpt": {
+    "text": "A brother said to Abba Poemen, 'If I give my brother a little bread or something else, the demons tarnish these gifts saying it was only done to please men.' The old man said to him, 'Even if it is to please men, we must give the brother what he needs.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 173,
+      "pdf": 207,
+      "scheme": "printed",
+      "printed_end": 174
+    }
+  },
+  "source_note": null,
+  "teaching": "Give your brother what he needs even if vainglory mixes into the motive.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "people-pleasing",
+    "compassion"
+  ],
+  "day_themes": [
+    "almsgiving"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "brianchaninov-arena-25-p0185",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 25"
+  },
+  "excerpt": {
+    "text": "Do you happen to have a moment free? Do not waste it in idleness! Do not waste it by using it for some impracticable and fatuous castle-building, or for some vain and trivial employment! Use it for the practice of the Jesus Prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 185,
+      "pdf": 185,
+      "scheme": "pdf-edition",
+      "printed_end": 185
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not waste free moments in idleness or daydreams; use them for the Jesus Prayer.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "name-of-jesus",
+    "idle-talk"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

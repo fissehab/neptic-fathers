@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0063",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "Our starting point is always wrong. Instead of beginning with ourselves, we always want to change others first and ourselves last. If everyone were to begin first with themselves, then there would be peace all around!",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 63,
+      "pdf": 63,
+      "scheme": "pdf-edition",
+      "printed_end": 63
+    }
+  },
+  "source_note": null,
+  "teaching": "We must begin by changing ourselves rather than others; if everyone did so, there would be peace everywhere.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "own-sins"
+  ],
+  "day_themes": [
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

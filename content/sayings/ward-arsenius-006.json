@@ -1,0 +1,60 @@
+{
+  "id": "ward-arsenius-006",
+  "status": "published",
+  "use": "main",
+  "saint": "arsenius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": "arsenius",
+    "label": "Arsenius 6"
+  },
+  "excerpt": {
+    "text": "One day Abba Arsenius consulted an old Egyptian monk about his own thoughts. Someone noticed this and said to him, 'Abba Arsenius, how is it that you with such a good Latin and Greek education, ask this peasant about your thoughts?' He replied, 'I have indeed been taught Latin and Greek, but I do not know even the alphabet of this peasant.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 10,
+      "pdf": 44,
+      "scheme": "printed",
+      "printed_end": 10
+    }
+  },
+  "source_note": null,
+  "teaching": "Learning is nothing beside the spiritual wisdom of a humble, unlettered elder.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "openness-to-elders",
+    "humility-and-knowledge-of-god"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "pride-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

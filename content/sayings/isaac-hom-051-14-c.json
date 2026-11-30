@@ -1,0 +1,63 @@
+{
+  "id": "isaac-hom-051-14-c",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 14,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "Rejoice with the joyous and weep with those who weep; for this is the sign of limpid purity. Suffer with those who are ill and mourn with sinners; with those who repent, rejoice. Be every man’s friend, but in your mind remain alone. Be a partaker in the sufferings of all men, but keep your body distant from all.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 247,
+      "pdf": 351,
+      "scheme": "printed",
+      "printed_end": 247
+    }
+  },
+  "source_note": null,
+  "teaching": "Share the joys and griefs of all, befriend everyone, yet remain inwardly alone.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love",
+    "stillness"
+  ],
+  "subthemes": [
+    "compassion",
+    "inner-stillness"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "solitude"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "isaac-hom-064-21",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 64,
+    "paragraph": 21,
+    "abba": null,
+    "label": "64"
+  },
+  "excerpt": {
+    "text": "Deem me worthy, my Lord, to behold Thy mercy in my soul before I depart this world, and at that hour to sense within me comfort along with those who in good hope have gone forth from this world. Open my heart, O my God, by Thy grace and purify me from communion with sin. Make smooth in my heart the path of repentance, my God and my Lord, my hope and my boast, my strong refuge, by Whom mine eyes are illumined, and give me understanding through Thy truth.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 311,
+      "pdf": 415,
+      "scheme": "printed",
+      "printed_end": 311
+    }
+  },
+  "source_note": null,
+  "teaching": "A prayer for mercy, purity and the path of repentance before our departure from this world.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "repentance"
+  ],
+  "subthemes": [
+    "petition",
+    "cleansing-the-heart"
+  ],
+  "day_themes": [
+    "remembrance-of-death",
+    "lifelong-repentance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

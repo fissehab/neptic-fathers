@@ -1,0 +1,141 @@
+{
+  "id": "passions-virtues-37",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Nothing can prevent faith",
+  "theme": "passions-virtues",
+  "day_theme": "faith",
+  "sayings": [
+    {
+      "id": "symeon-faith-p0016",
+      "role": "core"
+    },
+    {
+      "id": "theophan-sl-46-01",
+      "role": "deepening"
+    },
+    {
+      "id": "symeon-faith-p0016-b",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0069",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0290",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal",
+    "apostles-fast"
+  ],
+  "context_note": "St Symeon the New Theologian (949–1022), abbot of the monastery of St Mamas in Constantinople, opens his discourse On Faith in the Philokalia by telling his monks how the Lord saved him, though he had not fasted or kept vigils, because he believed; the teaching that nothing can prevent faith follows directly. St Theophan the Recluse (1815–1894), the Russian bishop who spent his last decades in seclusion, writes in his letters of guidance, The Spiritual Life and How to Be Attuned to It. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, pleads with his readers in writings gathered by his disciple Archimandrite Sophrony. Faith here is not a set of opinions but trust: the living reliance of the whole heart on God.",
+  "meditation": {
+    "meanings": {
+      "symeon-faith-p0016": "Many things hinder humility, but nothing prevents faith, for if we desire it with all our heart it becomes active in us at once, being God's gift and part of our nature, though also left to our free will.",
+      "theophan-sl-46-01": "Trust in God is the foundation of the spiritual life; what we seek in faith will come in the Lord's time, so we must be patient and steadfast in the way we have begun.",
+      "symeon-faith-p0016-b": "St Symeon makes God's mercy known: without fasting, vigils or sleeping on the ground, he humbled himself and believed, and the Lord saved him and accepted him.",
+      "thaddeus-p0069": "We trust the Lord far less than we trust a friend, and much of our suffering comes from this lack of trust.",
+      "silouan-p0290": "St Silouan begs us to believe the Gospels and the witness of the Church, for then we shall taste the blessedness of paradise even here, since the kingdom of God is within us."
+    },
+    "paragraphs": [
+      "St Symeon the New Theologian sets humility and faith side by side. Many things stand in the way of our acquiring humility, but nothing prevents us from having faith: if we want it with all our heart it will at once become active in us, since it is God's gift to us and belongs to our nature, though it is also subject to our free will. Faith is not our achievement: God gives it, and our freedom welcomes it or turns from it. St Theophan adds what faith must learn as it waits. Trust in God is the foundation of the spiritual life, but nothing happens all of a sudden. Everything sought with faith will come, when the Lord is ready to grant it; meanwhile we are to be patient and remain steadfast in the ways we have begun. Faith itself, St Symeon says, may begin at once; what it asks for, St Theophan adds, comes in its own time. St Symeon then speaks of himself, so that God's mercy may be known to all. He did not fast, or keep vigils, or sleep on bare ground; he humbled himself, he did no more than believe, and the Lord accepted him. Elder Thaddeus holds up a mirror. We have very little trust in the Lord; if we trusted Him even as much as we trust a friend whom we ask to do something for us, much of the turmoil we and our country suffer would not be. St Silouan ends with an entreaty: believe the Gospels and the witness of the Holy Church, and while still here on earth you will savour the blessedness of paradise, for the kingdom of God is within us, and with the love of God the soul knows paradise.",
+      "The psalmist invites us to the tasting St Silouan promises: [[s1]]. It is a gift received by trust, not earned by feats, as St Symeon learned. And for the long waiting of which St Theophan speaks, another psalm gives the whole of faith in a single sentence: [[s2]].",
+      "Elder Thaddeus's comparison is a fair test for an ordinary day. We ask a friend to collect a parcel or look in on a child, and we stop worrying about it; we ask God for help, and go on worrying as before. Today we might bring one worry to Him as simply as we would to a friend, and leave it with Him."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 33:8",
+        "tr": "brenton",
+        "quote": "Taste and see that the Lord is good: blessed is the man who hopes in him",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 36:5",
+        "tr": "brenton",
+        "quote": "Disclose thy way to the Lord, and hope in him; and he shall bring it to pass",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What one worry will I hand over to the Lord today, as simply as I would ask a trusted friend?",
+  "coherence": {
+    "agreement": "Nothing prevents faith if we want it with our whole heart; it is God's gift, and simple trust receives His mercy and paradise.",
+    "roles": {
+      "core": "St Symeon gives the core: many things stand in the way of humility, but nothing prevents faith, God's gift ready in us.",
+      "deepening": "St Theophan deepens it: trust is the foundation of the spiritual life; all sought in faith will come in its time.",
+      "illumination": "St Symeon lights it from his own life: I neither fasted nor kept vigil, but believed, and the Lord accepted me.",
+      "application": "Elder Thaddeus gives the practice: trust the Lord at least as much as a friend.",
+      "encouragement": "St Silouan encourages: believe the Gospel and you will taste paradise here, for the Kingdom is within."
+    },
+    "no_distortion": "'Faith' throughout is trust in God, not a set of opinions.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about faith.",
+        "agreement": "Consistent.",
+        "progression": "Principle, foundation, testimony, practice, hope.",
+        "voices": "Four Fathers (Symeon twice, not adjacent), three buckets.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Nothing prevents faith.",
+        "agreement": "Consonant.",
+        "progression": "Symeon, Theophan, Symeon's 'I did no more than believe', Thaddeus, Silouan's paradise.",
+        "voices": "Four Fathers (Symeon twice), two moderns adjacent.",
+        "fit": "299 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Ps 33:8, Ps 36:5 (Brenton) fit. Symeon On Faith is the New Theologian (not the Studite texts 119-152). Symeon On Faith (PDF 881) read: his own story precedes the teaching, as the context says. Added that faith is God's gift which our freedom welcomes, ruling out a Pelagian reading of \"subject to free will\". Thaddeus (PDF 69) speaks of the chaos of minds and country from mistrust; reworded so it cannot be read as blaming the sick or suffering for their suffering. Fixed in place.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ward-syncletica-025",
+  "status": "published",
+  "use": "main",
+  "saint": "syncletica",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": null,
+    "abba": "syncletica",
+    "label": "Syncletica 25"
+  },
+  "excerpt": {
+    "text": "She also said, 'Here below we are not exempt from temptations. For Scripture says, \"Let him who thinks that he stands take heed lest he fall.\"",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 235,
+      "pdf": 269,
+      "scheme": "printed",
+      "printed_end": 235
+    }
+  },
+  "source_note": null,
+  "teaching": "No one here is exempt from temptation; whoever thinks he stands must take heed.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "temptation",
+    "self-distrust"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "vigilance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

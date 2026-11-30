@@ -1,0 +1,62 @@
+{
+  "id": "ward-sisoes-038",
+  "status": "published",
+  "use": "main",
+  "saint": "sisoes",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 38,
+    "paragraph": null,
+    "abba": "sisoes",
+    "label": "Sisoes 38"
+  },
+  "excerpt": {
+    "text": "A brother asked Abba Sisoes, 'What shall I do, abba, for I have fallen?' The old man said to him, 'Get up again.' The brother said, 'I have got up again, but I have fallen again.' The old man said, 'Get up again and again.' So then the brother said, 'How many times?' The old man said, 'Until you are taken up either in virtue or in sin. For a man presents himself to judgement in the state in which he is found.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 219,
+      "pdf": 253,
+      "scheme": "printed",
+      "printed_end": 220
+    }
+  },
+  "source_note": null,
+  "teaching": "However often you fall, get up again, until the end.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "repentance",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "rising-after-falls",
+    "never-giving-up"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "daily-new-beginning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

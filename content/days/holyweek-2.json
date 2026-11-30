@@ -2,21 +2,29 @@
   "id": "holyweek-2",
   "status": "published",
   "kind": "holy-week",
-  "title": "Keeping Awake in Holy Week",
+  "title": "Holy Monday: Found Watching When the Bridegroom Comes",
   "theme": "watchfulness",
-  "day_theme": "nepsis",
+  "day_theme": "vigilance",
   "sayings": [
     {
-      "id": "theophan-sl-54-01",
+      "id": "climacus-ladder-06-24",
       "role": "core"
     },
     {
-      "id": "isaiah-disc-08-01",
+      "id": "isaiah-disc-08-05",
       "role": "deepening"
     },
     {
-      "id": "macarius-paraphrase-046",
+      "id": "ward-sisoes-038",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-67-01",
       "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0177",
+      "role": "encouragement"
     }
   ],
   "feast_for": null,
@@ -24,70 +32,75 @@
   "seasons": [
     "great-lent"
   ],
-  "context_note": "St Theophan the Recluse, a nineteenth-century Russian bishop who spent his last decades in seclusion, explains the words used for the inner watch in one of the letters of The Spiritual Life, written to a young woman under his guidance. Abba Isaiah of Scetis, a fifth-century Egyptian monk who later lived near Gaza, speaks of himself in his Ascetic Discourses. The Paraphrase of the Spiritual Homilies attributed to St Macarius of Egypt, made by St Symeon Metaphrastis in the tenth century and included in the third volume of the Philokalia, speaks of the soul's need to watch.",
+  "context_note": "St John Climacus, the seventh-century abbot of Sinai, speaks in Step 6 of The Ladder of Divine Ascent, on the remembrance of death. Abba Isaiah of Scetis, a fifth-century Egyptian monk who later lived as a recluse near Gaza, warns in his Ascetic Discourses. Abba Sisoes, one of several desert monks of that name, answers a brother in the Sayings of the Desert Fathers. St Theophan the Recluse (†1894), a Russian bishop who spent his last decades in seclusion, writes in a letter of The Spiritual Life of the little prayer, his name for the Jesus Prayer. Fr Matthew the Poor (†2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. In the Orthodox services of the first days of Holy Week the Church sings of the Bridegroom who comes at midnight, and the Coptic Church gathers through the day and night for the hours of the Pascha.",
   "meditation": {
     "meanings": {
-      "theophan-sl-54-01": "To watch is to keep soul and body alert, to be sober is to set the heart on nothing but God, and to take heed is to let nothing bad appear in the heart.",
-      "isaiah-disc-08-01": "Like a sparrow held by the leg, the soul that seems free can be pulled down at any moment, so no one should be carefree until his last breath.",
-      "macarius-paraphrase-046": "The soul must watch so that not even for the twinkling of an eye is it taken captive, for as an animal caught by one limb is wholly held, so is the soul."
+      "climacus-ladder-06-24": "We cannot spend today devoutly unless we treat it as the last day of our life.",
+      "isaiah-disc-08-05": "The fear of God is like a vessel kept for use: if, when the hour of need comes, we are found in vain talk, anger or vanity, we do not find it and our toil is in vain.",
+      "ward-sisoes-038": "However often we fall we must get up again, to the very end, because each of us comes to judgement in the state in which he is found.",
+      "theophan-sl-67-01": "The Jesus Prayer is a great treasure when we stand attentively in the heart with it, keeping the remembrance of the Lord with reverent fear rather than only repeating words.",
+      "matthew-prayer-p0177": "By faith we keep walking the way of God even when we see nothing, sure that the heavenly Jerusalem waits at its end like a bride for her bridegroom."
     },
     "paragraphs": [
-      "On this first weekday of Holy Week, St Theophan explains the words of the inner watch. To be vigilant is not to sleep or yield to negligence but to keep soul and body alert; to be sober is to put the heart into nothing except God, since every other attachment makes the soul drunk; to take heed is to watch carefully so that nothing evil appears in the heart. Abba Isaiah shows why this watch never ends in this life. He likens himself to a little sparrow held by the leg by a child: when the grip loosens it flies upward, thinking itself free, and then it is pulled down again. So no one should be carefree until his last breath. The Macarian Paraphrase then asks for watchfulness at every instant. Not even for the twinkling of an eye should the soul be taken captive, for an animal caught in a trap by one part is held entirely.",
-      "Later this week, on the night of His betrayal, in the garden of Gethsemane, the Lord will find His disciples sleeping and will say to them: [[s1]]. Their failure that night was not a lack of love but drowsiness, and the Fathers hear the Lord's word as spoken to every soul. The Song of Songs gives the image of the watchful soul: [[s2]]. The body may rest, but the heart stays awake to the One who knocks. In these holy days, the question is about one daily moment of watchfulness."
+      "On this Holy Monday the Church begins to sing of the Bridegroom who comes in the middle of the night, and of the servant whom He finds watching. St John Climacus puts that watch into one plain rule: it is impossible to spend the present day devoutly unless we regard it as the last of our whole life. Abba Isaiah shows why the watch cannot be put off. The fear of God is like a vessel kept for use; if, when the time of need comes, a man is found in idle talk, anger or arrogance, in people-pleasing or the search for a reputation, he does not find it, and all his toil is in vain. Abba Sisoes shows that the one found watching is not the one who has never fallen. To a brother who has fallen again and again he says only: get up again, and again, until you are taken up, for each of us comes to judgement in the state in which he is found. St Theophan gives the means of being found awake: the little prayer, the Jesus Prayer, said not as words repeated without end but by standing attentively in the heart with the remembrance of the Lord and with reverent fear. Fr Matthew the Poor gives the hope that carries us on. By faith we can keep going even when we see nothing, for at the end of the way lies the heavenly Jerusalem, prepared as a bride for her bridegroom.",
+      "In these last days before His Passion the Lord told the parable of the wise and foolish virgins, and ended it with the word on which the Bridegroom hymn rests: [[s1]]. Not knowing the hour is not a threat but a call to live each hour toward Him. The Psalmist gives the prayer of one who keeps the day as his last: [[s2]].",
+      "In the world this watch is kept in small hours: the first minute after waking, the walk to the bus, the pause before a hard conversation at home. To say there, quietly, Lord Jesus Christ, have mercy on me, and to rise at once after a fall without arguing with ourselves, is to be found as the Bridegroom wishes to find us."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Matt 26:41",
+        "ref": "Matt 25:13",
         "tr": "rsv",
-        "quote": "Watch and pray that you may not enter into temptation; the spirit indeed is willing, but the flesh is weak",
+        "quote": "Watch therefore, for you know neither the day nor the hour",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Song 5:2",
+        "ref": "Ps 38:4",
         "tr": "brenton",
-        "quote": "I sleep, but my heart is awake: the voice of my kinsman knocks at the door",
+        "quote": "O Lord, make me to know mine end, and the number of my days, what it is; that I may know what I lack",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "During these holy days, when will I pause each day to watch over my heart and keep it awake for Christ?",
+  "question": "If today were my last, at what moment would I most need to rise again and call on the Lord?",
   "coherence": {
-    "agreement": "Watchfulness means keeping soul and body awake and the heart attached to God alone; no one is ever safe from the passions in this life, so the soul must watch at every moment.",
+    "agreement": "Since the Bridegroom comes at an hour we do not know, we live this day as our last, keep the fear of God ready for the hour of need, rise at once when we fall, and keep watch in the heart with prayer, walking by faith toward the wedding feast.",
     "roles": {
-      "core": "St Theophan defines the core: to watch and be sober is to keep soul and body alert and give the heart to nothing but God.",
-      "deepening": "Abba Isaiah gives the reason: like a sparrow held by the leg, we are never free until our last breath.",
-      "application": "St Makarios applies it: watch every moment, for an animal caught by one limb is wholly taken."
+      "core": "St John Climacus states it: today can be lived devoutly only if we hold it as the last day of our life.",
+      "deepening": "Abba Isaiah shows what is at stake: the fear of God that is not found at the hour of need, because we were found in idle talk or vanity, makes all our toil vain, like lamps without oil.",
+      "illumination": "Abba Sisoes gives the image of the Bridegroom's coming: get up again and again, for a man presents himself to judgement in the state in which he is found.",
+      "application": "St Theophan gives the practice of keeping watch: stand attentively in the heart with the short prayer, keeping remembrance of the Lord with reverent fear.",
+      "encouragement": "St Matthew the Poor encourages: by faith we keep walking even in the dark, for at the end lies the heavenly Jerusalem prepared like a bride for her Bridegroom."
     },
-    "no_distortion": "'Watch' is inner vigilance (watch-nepsis) in all three; Theophan's 'body' is to be kept alert, not treated as an enemy.",
+    "no_distortion": "'Fear of God' in Isaiah and Theophan is reverent awe that keeps the soul awake, not terror; Sisoes's 'judgement' is the meeting with God at death; Matthew's 'bride' is the heavenly city of Rev 21:2, as in the Bridegroom hymn.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
+      "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three teach constant inner vigilance, fitting the Bridegroom services.",
-        "agreement": "They agree; Isaiah and Makarios both stress that the danger lasts all life.",
-        "progression": "Definition, reason, practice.",
-        "voices": "Russian and desert voices: two buckets.",
-        "fit": "Theophan is a definition, the other two images; similar length."
+        "same_teaching": "All five are about being found ready when the Lord comes.",
+        "agreement": "Last day, ready fear, the state we are found in, holy awe, and God's will to save agree completely.",
+        "progression": "Statement, stakes, image, practice, comfort.",
+        "voices": "Sinai, Egypt (two different Fathers), Russia and modern Egypt.",
+        "fit": "Isaiah and Sisoes are long beside the short Climacus; 291 words in all."
       }
     },
     "reviewer": {
       "same_teaching": 5,
       "agreement": 5,
-      "progression": 5,
-      "voices": 4,
+      "progression": 4,
+      "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three are about nepsis.",
-        "agreement": "Consistent: none of the three is bent by its neighbours.",
-        "progression": "Definitions, then 'never carefree until the last breath', then 'not even for the twinkling of an eye'.",
-        "voices": "Three different Fathers (theophan-recluse, isaiah-scetis, macarius-homilies); 2 era buckets (egyptian-desert, russian-athonite).",
-        "fit": "Comparable length."
+        "same_teaching": "All on being found ready, fitting Holy Monday's watch for the Bridegroom.",
+        "agreement": "Consistent; fear is fear of God.",
+        "progression": "Today as the last; found in vain talk at the hour of need; Sisoes: presented in the state in which he is found; the little prayer with reverence (link to watching is indirect); the heavenly Jerusalem as bride.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "23-89 words; Climacus short beside Isaiah."
       }
     }
   },
@@ -95,41 +108,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theophan Letter 54, Isaiah Disc. 8 and Macarian Paraphrase 46 read in context. Position 2 is Holy Monday, so 'this first weekday of Holy Week' is correct. Matt 26:41 and Song 5:2 (Brenton) verified. Fixed in place: Gethsemane is on Thursday night, so 'At the end of this week' became 'Later this week, on the night of His betrayal'. fix round 1 re-check (2026-11-28, theological-reviewer-A): Matt 26:41 RSV. Holy Week wording (first weekday, later this week) is safe: holyweek-n is only ever scheduled on its Holy Week day. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Liturgy: Bridegroom hymn ('Behold, the Bridegroom comes at midnight') sung at the Matins of the first days of Holy Week; the Coptic 'hours of the Pascha' through day and night of Pascha week: correct. Corrected the context note: it gave Sisoes the Great's life (Antony's mountain, †c. 429), but saints.json records that ward-sisoes-038's speaker is uncertain since several monks bore the name; now 'Abba Sisoes, one of several desert monks of that name'. Isaiah 8 (vessel of the fear of God), Climacus 6.24, Theophan Letter 67 ('little prayer' = Jesus Prayer), Matthew the Poor p.177 (modern, encouragement slot, not core): meanings faithful. Sisoes's 'presents himself to judgement in the state in which he is found' handled as a call to rise, not a threat; the meditation says so. Verses: Matt 25:13 (RSV), Ps 38:4 (Brenton; 39:4 KJV).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": true
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theological-reviewer-A",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest"
+        "by": "T6",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
       }
     ]
   },

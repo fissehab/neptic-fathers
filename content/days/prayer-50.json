@@ -1,0 +1,140 @@
+{
+  "id": "prayer-50",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Like a Beggar Before the King",
+  "theme": "prayer",
+  "day_theme": "humility-in-prayer",
+  "sayings": [
+    {
+      "id": "macarius-paraphrase-022",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-1-49-p0246",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-07-43",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0159",
+      "role": "application"
+    },
+    {
+      "id": "ward-arsenius-003",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "The Paraphrase of the homilies of St Macarius, made by St Symeon Metaphrastis in the tenth century and preserved in the Philokalia, gives the teaching of the homilies read under St Macarius's name. Unseen Warfare is the Orthodox reworking of a book by the Italian priest Lorenzo Scupoli, adapted by St Nicodemus the Hagiorite and revised by St Theophan the Recluse. St John Climacus, a seventh-century abbot of Sinai, writes in the step on mourning of his Ladder of Divine Ascent. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. St Arsenius the Great (about 354–449), who left the imperial court for the desert of Scetis, appears in the Sayings of the Desert Fathers. Violence, in St John's phrase, means the holy boldness of humble, persistent entreaty, not force; psalmody is the chanting of the psalms.",
+  "meditation": {
+    "meanings": {
+      "macarius-paraphrase-022": "Unless humility, love, simplicity and goodness govern our prayer, it is only a pretence of prayer and profits nothing, and the same is true of every ascetic labour.",
+      "unseen-warfare-1-49-p0246": "One can put together a clever prayer, but it will be only words and ideas, without the spirit of prayer.",
+      "climacus-ladder-07-43": "As shameless beggars with clever words move the hearts of kings, so those poor in virtue, with humble and stumbling words cried persistently from a desperate heart, move the compassion of the Heavenly King.",
+      "thaddeus-p0159": "Elder Thaddeus prays as one who has no strength and has grown old in evil, asking the mighty Lord to make him innocent, simple, meek and humble.",
+      "ward-arsenius-003": "Harassed by demons, Abba Arsenius prayed that God would not leave him, confessing that he had done nothing good and asking to make a beginning of good by God's goodness."
+    },
+    "paragraphs": [
+      "St Macarius sets the measure. Unless humility and love, simplicity and goodness govern our prayer, it is not prayer but a pretence of prayer, and cannot profit us at all; and the same holds for every labour undertaken for virtue, whether fasting, vigil, psalmody or service. Unseen Warfare names one form of that pretence. You can put together a clever prayer for God, but it will not be true prayer, only a collection of words and ideas without the spirit of prayer. St John Climacus, in his step on mourning, sets two scenes side by side. He has seen beggars with clever words soon move even the hearts of kings to compassion; and he has seen people poor and needy in virtue, with words not clever but humble, vague and stumbling, call shamelessly and persistently from the depths of a desperate heart upon the Heavenly King, and by their violence force His compassion. Elder Thaddeus gives such a prayer in his own words. O Lord, I have no strength, I did not learn from my youth, I have grown old doing evil and the wickedness in me has grown old too; but Thou, O Lord, art mighty and powerful; teach me to be innocent, simple, meek and humble. St Arsenius, once at home in the imperial court, shows the same poverty under attack. Harassed by demons in his cell, he was overheard praying: O God, do not leave me; I have done nothing good in Your sight, but according to Your goodness, let me now make a beginning of good.",
+      "The psalmist promises that such prayer is heard: [[s1]]. God does not wait for eloquence; He has regard to the lowly. Another psalm gives words close to St Arsenius's own, spoken by one who had been in distress: [[s2]]. The Fathers have heard in it the turning that God's right hand works in a soul, a beginning given from above. Abba Arsenius, honoured by emperors and by the desert, asked only to begin, and that humility is itself the beginning.",
+      "We need not polish our words before God. A parent praying over a sick child, someone who has failed again in the same way, an elderly person who feels the day is late: each can pray as Elder Thaddeus prayed, plainly, from weakness, and trust the compassion of the King."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 101:17",
+        "tr": "brenton",
+        "quote": "He has had regard to the prayer of the lowly, and has not despised their petition",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 76:10",
+        "tr": "brenton",
+        "quote": "And I said, Now I have begun; this is the change of the right hand of the Most High",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Will I speak to God today in plain, humble words about my real weakness, without trying to sound good?",
+  "coherence": {
+    "agreement": "Prayer without humility profits nothing and clever words lack its spirit; humble, stumbling, persistent prayer from a desperate heart moves God as beggars move kings, so we pray as the weak who ask only to make a beginning.",
+    "roles": {
+      "core": "Macarius gives the teaching: unless humility, love and simplicity regulate prayer it is a pretence and profits nothing.",
+      "deepening": "Unseen Warfare deepens it: one can compose a clever prayer, but it is only words and ideas without the spirit of prayer.",
+      "illumination": "Climacus gives the image: as beggars move kings, the poor in virtue with humble, stumbling words force the compassion of the Heavenly King.",
+      "application": "Thaddeus gives a prayer to make our own: 'I have no strength; Thou art mighty; teach me to be simple, meek and humble.'",
+      "encouragement": "Arsenius encourages: assailed by demons he prayed, 'I have done nothing good, but in Your goodness let me now make a beginning.'"
+    },
+    "no_distortion": "No ambiguous term shared; 'humble' throughout means lowliness before God in prayer.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about humility in prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, why clever words fail, image, prayer, hope.",
+        "voices": "5 different Fathers (macarius-homilies, nicodemus-hagiorite, john-climacus, thaddeus-vitovnica, arsenius-great); 4 era buckets (egyptian-desert, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 35–64 words, 270 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on humility in prayer.",
+        "agreement": "Consistent.",
+        "progression": "Without humility prayer is pretence; clever prayer is not prayer; the stumbling beggar; Thaddeus's prayer to use; Arsenius's beginning. Excellent.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "35-64 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Macarius Paraphrase 22, Unseen Warfare I.49, Ladder 7.43 (step on mourning, correct; 'violence' explained in context note), Thaddeus, Arsenius 3. Verses checked: Ps 101:17 (file 101:18) Brenton, Ps 76:10 (file 76:11) Brenton read with 76:2-12 (the psalmist's distress, then the turning). Changed, as flagged: the meditation claimed 'the psalmist, like St Arsenius, knew that every true turning to God is a new beginning given from above'; now Ps 76:10 is introduced as words close to St Arsenius's own, spoken by one who had been in distress, and the reading of 'the change of the right hand' as God's turning of the soul is stated as the Fathers' hearing of it. 'God is not moved by eloquence but by need' became 'God does not wait for eloquence; He has regard to the lowly' (the verse's own terms).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0133",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 12, “On Inner Peace”"
+  },
+  "excerpt": {
+    "text": "You must strive to have peace in your homes. Peace starts with each one of us. When we have peace in us, we spread it around to others.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 133,
+      "pdf": 133,
+      "scheme": "pdf-edition",
+      "printed_end": 133
+    }
+  },
+  "source_note": null,
+  "teaching": "Peace in the home begins with each of us; when we have peace within, we spread it to others.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "peace-within"
+  ],
+  "day_themes": [
+    "inner-peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-005-04",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 4,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "Whenever you wish to make a beginning in some good work, first prepare yourself for the temptations that will come upon you, and do not doubt the truth. For it is the enemy's custom, whenever he sees a man beginning a good mode of life with fervent faith, to confront him with diverse and fearful temptations, so that he should be afraid, his good intention should be chilled, and he should lack the fervour to undertake that God-pleasing work.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 42,
+      "pdf": 158,
+      "scheme": "printed",
+      "printed_end": 42
+    }
+  },
+  "source_note": null,
+  "teaching": "Before beginning any good work, prepare for the temptations the enemy will raise to frighten you away.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "enemy-tactics",
+    "courage-and-perseverance"
+  ],
+  "day_themes": [
+    "enemy-tactics",
+    "courage-and-perseverance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

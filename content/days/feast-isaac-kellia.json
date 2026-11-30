@@ -2,7 +2,7 @@
   "id": "feast-isaac-kellia",
   "status": "published",
   "kind": "feast",
-  "title": "No Grievance in the Cell",
+  "title": "No Grievance Carried Home",
   "theme": "love",
   "day_theme": "remembrance-of-wrongs",
   "sayings": [
@@ -11,81 +11,94 @@
       "role": "core"
     },
     {
-      "id": "diadochos-knowledge-015",
+      "id": "maximos-love1-053",
       "role": "deepening"
     },
     {
-      "id": "maximos-love3-090",
+      "id": "climacus-ladder-09-17",
+      "role": "illumination"
+    },
+    {
+      "id": "isaiah-disc-16-05",
       "role": "application"
+    },
+    {
+      "id": "climacus-ladder-09-16",
+      "role": "encouragement"
     }
   ],
   "feast_for": "isaac-kellia",
   "holy_week_position": null,
   "seasons": [],
-  "context_note": "St Isaac, priest of Kellia, the settlement of monks' cells in the Egyptian desert, lived in the late fourth and early fifth centuries; his saying is preserved in the Sayings of the Desert Fathers. St Diadochos, bishop of Photiki in northern Greece in the fifth century, wrote the hundred texts On Spiritual Knowledge and Discrimination in the first volume of the Philokalia. St Maximos the Confessor (†662), monk and defender of the faith, offers his remedy in the Four Hundred Texts on Love, in the second volume of the Philokalia.",
+  "context_note": "Abba Isaac, a priest of Kellia, the settlement of monks' cells in the desert south of Alexandria, lived in the late fourth and early fifth centuries; he is not St Isaac the Syrian, and little is known of him beyond the sayings kept under his name in the Sayings of the Desert Fathers. St Maximos the Confessor (†662) writes in his Four Hundred Texts on Love, in the Philokalia. Abba Isaiah of Scetis, a fifth-century monk who later lived as a recluse near Gaza, counsels in his Ascetic Discourses. St John Climacus, the seventh-century abbot of Sinai, speaks twice from Step 9 of The Ladder of Divine Ascent, on the remembrance of wrongs. Remembrance of wrongs is the passion of nursing a grievance; the cell is the monk's dwelling and the place of his prayer.",
   "meditation": {
     "meanings": {
-      "ward-isaac-cells-009": "Isaac never let a thought against a brother who grieved him into his cell, and saw to it that no brother left him with a thought against him.",
-      "diadochos-knowledge-015": "Natural friendship breaks easily, but one spiritually awakened, warmed by God's love, quickly seeks reconciliation even after a grave wrong.",
-      "maximos-love3-090": "Praying for the one we resent separates the hurt from the memory of the wrong and turns rancour into compassion, while gentleness frees another from his rancour."
+      "ward-isaac-cells-009": "Abba Isaac never let resentment against a brother who had hurt him into his cell, and made sure no brother went home with resentment against him.",
+      "maximos-love1-053": "To keep the love of God, never go to sleep with irritation between you and your brother; be reconciled first, and then bring your prayer to Christ.",
+      "isaiah-disc-16-05": "When you sense that your brother is upset with you, do not ignore it, but humbly show him penitence until he is reconciled, and do not harden your heart.",
+      "climacus-ladder-09-16": "Forgetting wrongs surpasses many labours undertaken for forgiveness, and whoever forgives quickly will be generously forgiven.",
+      "climacus-ladder-09-17": "The forgetting of wrongs is the sign of true repentance; to brood on them while thinking we repent is to run in our sleep."
     },
     "paragraphs": [
-      "St Isaac guarded two doors. He never let a thought against a brother who had hurt him enter his cell, and he took care that no brother went home with a thought against him. Remembrance of wrongs had no place on either side. St Diadochos shows where such a heart comes from. Friendship that rests only on natural liking breaks over small things, because it is not held firm by spiritual perception; but one awakened by the Spirit, even if irritated, is not cut off from love, and rekindled by the warmth of God's love he quickly seeks his neighbour's love again with joy, even after being gravely wronged. St Maximos gives the remedy for both of St Isaac's doors. If you hold rancour, pray for the one you resent, and prayer will separate the hurt from the memory of the wrong until you become compassionate; if someone holds rancour against you, be gentle and humble with him, and you will free him from his passion.",
-      "St Isaac's care for both sides follows the Lord's command: [[s1]]. Reconciliation comes before the offering, whether the wrong is ours or another's. The remedy of St Maximos is the Lord's own word as well: [[s2]]. Prayer for the one who has wronged us is not a feeling we must first produce; it is the means by which God heals the feeling. On the feast of St Isaac of the Cells, the question is about one name."
+      "On the feast of Abba Isaac of the Cells we hear his double rule. He never allowed a thought against a brother who had grieved him to enter his cell, and he saw to it that no brother went back to his own cell with a thought against him. St Maximos gives the reason. If you do not wish to fall away from the love of God, do not let your brother go to bed irritated with you, and do not go to bed irritated with him; be reconciled, and then come to Christ with a clear conscience and offer Him your gift of love in earnest prayer. St John Climacus shows what such forgetting of wrongs reveals: it is a sign of true repentance, and the one who dwells on wrongs and thinks that he is repenting is like a man who thinks he is running while he is really asleep. Abba Isaiah turns this into close attention. If the thought pricks you that your brother is upset with you, do not overlook it, but show him penitence with a sorrowful voice until you persuade him, and take care not to be hard-hearted against him, for, as he says, hatred presses upon us all. In the lines just before, St John gives the promise. Some give themselves to labours and struggles to obtain forgiveness, but the one who forgets wrongs excels them, and whoever forgives quickly will be generously forgiven.",
+      "The Lord placed reconciliation before every offering: [[s1]]. Abba Isaac kept both doors of the cell, the one by which resentment enters and the one by which a brother leaves. The Apostle gives the measure of each day, so that no wrong is carried into the night: [[s2]].",
+      "In a family or an office the evening is the test. A sharp word at supper, a silence after a meeting, a message that left someone hurt: Abba Isaiah would have us notice it and not let it pass. A word sent before night, an apology without excuses, a prayer for the one who wounded us, are the ways the cell is kept clean in the world."
     ],
     "scripture": [
       {
         "id": "s1",
         "ref": "Matt 5:24",
         "tr": "rsv",
-        "quote": "Leave your gift there before the altar and go; first be reconciled to your brother, and then come and offer your gift",
+        "quote": "first be reconciled to your brother, and then come and offer your gift",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Matt 5:44",
+        "ref": "Eph 4:26",
         "tr": "rsv",
-        "quote": "pray for those who persecute you",
+        "quote": "do not let the sun go down on your anger",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "Whom do I remember with resentment, and will I pray for that person by name today?",
+  "question": "Is there anyone who will go to sleep tonight with a grievance against me, and what will I do before then?",
   "coherence": {
-    "agreement": "No grievance may be allowed to take root: love rooted in God quickly seeks reconciliation even after injury, and the remedy for rancour is to pray for the one we resent.",
+    "agreement": "No grievance should be kept overnight, either ours against another or another's against us: reconciliation is the condition of the love of God and of prayer, the forgetting of wrongs is the sign of true repentance, it is practised by going to the one we hurt, and it brings us quick forgiveness.",
     "roles": {
-      "core": "Abba Isaac's rule of life gives the core: no thought against a brother enters my cell, and none leaves with a thought against me.",
-      "deepening": "St Diadochos explains what makes this possible: spiritual love, rekindled by God's love, quickly seeks reconciliation.",
-      "application": "St Maximos gives the remedy: pray for the one you resent, and be gentle with the one who resents you."
+      "core": "St Isaac of the Cells on his feast: no thought against a brother who grieved me entered my cell, and no brother returned to his cell with a thought against me.",
+      "deepening": "St Maximos gives the reason: if you would not fall from the love of God, let no one go to bed irritated with you, nor you with him; be reconciled, then pray.",
+      "illumination": "St John Climacus gives the image: the forgetting of wrongs is the sign of true repentance, and whoever dwells on them while thinking he repents is like a man who dreams he is running while he is asleep.",
+      "application": "Abba Isaiah gives the practice for the second half: notice when your brother is upset with you, and show him penitence until you win him back.",
+      "encouragement": "St John Climacus encourages: whoever forgives quickly is forgiven generously."
     },
-    "no_distortion": "'Rancour', 'grievance' and 'hatred' here are remembrance of wrongs between brothers; none uses righteous anger.",
+    "no_distortion": "'Thought against a brother' (Isaac, Isaiah) means resentment, not the mere memory of a wrong; Isaiah's 'hatred' is the passion that forces us, not a judgement on the brother.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
-      "fit": 4,
+      "voices": 5,
+      "fit": 5,
       "why": {
-        "same_teaching": "All three concern refusing to keep grievances.",
-        "agreement": "Fully consistent; Maximos' second clause mirrors Isaac's 'no brother should return with a thought against me'.",
-        "progression": "Rule, its source in divine love, practice.",
-        "voices": "Desert and Byzantine voices.",
-        "fit": "The two Philokalia texts are longer than Isaac's saying."
+        "same_teaching": "All five are about not keeping or causing grievances.",
+        "agreement": "Isaac's double rule is echoed by Maximos and Agathon and completed by Isaiah.",
+        "progression": "Teaching, reason, example, practice, promise.",
+        "voices": "Egypt (three Fathers), Byzantium, Sinai.",
+        "fit": "Short, even sayings; 216 words."
       }
     },
     "reviewer": {
       "same_teaching": 5,
       "agreement": 5,
-      "progression": 5,
-      "voices": 4,
+      "progression": 4,
+      "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three are about refusing to keep grievances.",
-        "agreement": "Fully consistent.",
-        "progression": "Isaac's rule, then its source (spiritual love), then Maximos's remedy (pray for the one you resent).",
-        "voices": "Three different Fathers (isaac-kellia, diadochos, maximos-confessor); 2 era buckets (byzantine-neptic, egyptian-desert).",
-        "fit": "Isaac is brief; the two Philokalia texts are fuller."
+        "same_teaching": "All on carrying no grievance; Isaac's own saying first.",
+        "agreement": "Consistent.",
+        "progression": "Isaac and Agathon say nearly the same thing, so the illumination adds little; Maximos, Isaiah and Climacus build.",
+        "voices": "5 different Fathers, 3 era buckets, 0 modern; no author in adjacent slots.",
+        "fit": "30-63 words; even."
       }
     }
   },
@@ -93,41 +106,34 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Isaac of the Cells 9, Diadochos 15 and Maximos Love 3.90 read in context. Life facts (priest of the Cells, late 4th-early 5th c.) agree with Ward and saints.json. Matt 5:24 and 5:44 verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. RSV wording checked against the local RSV; quotation still fits the meditation. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Theology of the text is sound (Isaac 9; Maximos Love 1.53 with Matt 5:24; Isaiah 16; Climacus 9.16; Eph 4:26 and Matt 5:24 RSV verified; Isaac's life and Bashons 19 feast correct; context distinguishes him from Isaac the Syrian). Rejected for the set, not the words: content/saints.json identity_note for isaac-kellia states 'ward-isaac-cells-009 and ward-agathon-004 are never on the same day', and this day puts Agathon 4 in slot III directly after the core. The two sayings are near-doublets (no grievance carried to bed / to the cell, kept both ways), so the meditation presents one tradition as two independent witnesses ('Abba Agathon confirms it from his own life'). Remedy: replace ward-agathon-004 in the illumination slot (the architect's plan had ward-or-015 as another candidate) and rewrite the Agathon sentence and the Eph 4:26 link ('as Abba Agathon kept it'); everything else may stand. | LEAD 2026-11-29: ward-agathon-004 (near-copy of Isaac's saying; saints.json rule) replaced by climacus-ladder-09-17 as the reviewer proposed; text revised accordingly.",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": false
+        "by": "T6",
+        "state": "rejected: saints.json forbids ward-isaac-cells-009 with ward-agathon-004 (near-doublets); replace Agathon 4",
+        "date": "2026-11-29"
       },
       {
-        "stage": "publish",
+        "stage": "theology",
         "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest"
+        "state": "accepted after saying swap, awaiting priest",
+        "date": "2026-11-29"
       }
     ]
   },

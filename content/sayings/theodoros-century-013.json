@@ -1,0 +1,64 @@
+{
+  "id": "theodoros-century-013",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 13,
+    "paragraph": null,
+    "abba": null,
+    "label": "13"
+  },
+  "excerpt": {
+    "text": "Self-control together with humility withers passionate desire, love calms inflamed anger, and intense prayer together with mindfulness of God concentrates distracted thoughts. Thus the tripartite soul is purified.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 16,
+      "pdf": 252,
+      "scheme": "printed",
+      "printed_end": 16
+    }
+  },
+  "source_note": null,
+  "teaching": "Self-control with humility, love, and prayer with remembrance of God heal the three powers of the soul.",
+  "senses": {
+    "anger": "anger-passion",
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "passions-virtues",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "three-powers-healed",
+    "virtues-together"
+  ],
+  "day_themes": [
+    "purity-of-heart",
+    "anger-and-meekness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

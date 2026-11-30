@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0446",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XVII, “Concerning Intrusive Thoughts and Delusions”"
+  },
+  "excerpt": {
+    "text": "Just as people go in and out of a house, so may thoughts proceeding from devils come and go again if you do not accept them.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 446,
+      "pdf": 456,
+      "scheme": "printed",
+      "printed_end": 446
+    }
+  },
+  "source_note": null,
+  "teaching": "Thoughts from the demons may come and go like people through a house, so long as you do not accept them.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "non-consent",
+    "thoughts-and-provocations"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

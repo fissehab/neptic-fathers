@@ -1,0 +1,61 @@
+{
+  "id": "ward-poemen-086",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 86,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 86"
+  },
+  "excerpt": {
+    "text": "A brother asked Abba Poemen, 'If a brother is involved in a sin and is converted, will God forgive him?' The old man said to him, 'Will not God, who has commanded men to act thus, do as much himself and even more? For God commanded Peter to forgive till seventy times seven.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 179,
+      "pdf": 213,
+      "scheme": "printed",
+      "printed_end": 179
+    }
+  },
+  "source_note": null,
+  "teaching": "God, who commands us to forgive, forgives the repentant sinner even more.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "repentance",
+    "love"
+  ],
+  "subthemes": [
+    "mercy-of-god",
+    "assurance"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "forgiveness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

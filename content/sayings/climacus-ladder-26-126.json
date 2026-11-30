@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-26-126",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 126,
+    "abba": null,
+    "label": "Step 26.126"
+  },
+  "excerpt": {
+    "text": "The man who despairs of himself when he hears of the supernatural virtues of the saints is most unreasonable. On the contrary, they teach you supremely one of two things: either they rouse you to emulation by their holy courage, or they lead you by way of thrice-holy humility to deep self-contempt and realization of your inherent weakness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 101,
+      "pdf": 101,
+      "scheme": "pdf-edition",
+      "printed_end": 101
+    }
+  },
+  "source_note": null,
+  "teaching": "The saints' great virtues should spur us to imitation or to humble awareness of our weakness, never to despair.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "saints",
+    "against-despair"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

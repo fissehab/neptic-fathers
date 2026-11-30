@@ -1,0 +1,138 @@
+{
+  "id": "prayer-47",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Thy Will Be Done on Earth",
+  "theme": "prayer",
+  "day_theme": "surrender-to-gods-will",
+  "sayings": [
+    {
+      "id": "cassian-conf-09-20",
+      "role": "core"
+    },
+    {
+      "id": "ward-mius-001",
+      "role": "deepening"
+    },
+    {
+      "id": "peter-discourses-p0269",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0088",
+      "role": "application"
+    },
+    {
+      "id": "shenouda-faith-p0065",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Isaac, an elder of Scetis, expounds the Lord's Prayer in the ninth of St John Cassian's Conferences, which Cassian wrote in Gaul in the early fifth century from what he had learned in Egypt. Abba Mius, a monk of Belos in Egypt of the fourth or fifth century, speaks in the Sayings of the Desert Fathers. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses in the Philokalia. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. Pope Shenouda III (1923–2012), 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, writes in The Life of Faith. A visible guide, in St Peter's words, is a spiritual father whom one can consult in person.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-09-20": "No prayer is greater than to ask that God's will be done on earth as in heaven, for it asks that people on earth, like the angels, may do not their own will but His.",
+      "ward-mius-001": "Obedience answers obedience: when someone obeys God, God grants his request.",
+      "peter-discourses-p0269": "Even without a visible guide we have Christ, so we should ask Him in prayer from the heart about everything, trusting that His answer will show itself in our thoughts and actions.",
+      "thaddeus-p0088": "When we bring our own cares and those of others to the Lord from the heart, He takes the burden from us and we are at once lighter and at peace.",
+      "shenouda-faith-p0065": "The believer can rest in God's embrace, handing all his troubles over to Him and trusting that God will bring out of them what is best."
+    },
+    "paragraphs": [
+      "Abba Isaac, expounding the Lord's Prayer, says there can be no grander prayer than to wish that earthly things be made equal with heavenly. To pray that God's will be done on earth as it is in heaven is to ask that people may be like angels, and that as God's will is ever fulfilled by the angels in heaven, so all who are on earth may do not their own will but His. Abba Mius of Belos speaks of the boldness of those who do God's will: obedience responds to obedience; when someone obeys God, God obeys his request. St Peter of Damaskos shows how to seek God's will concretely. If we had a visible guide, we would ask him about everything and carry out what he said; but even when we have none, we have Christ. We should put our questions to Him through prayer from the heart, hoping in faith that His answer will show itself in our thoughts and actions. Elder Thaddeus describes the relief that comes from such prayer. When we bring our cares, and the troubles of others, to the Lord from the heart, He takes the burden from us and we feel lighter at once; we had been entangled in the net of our own thoughts, and now we are at peace, for we have given everything over to Him. Pope Shenouda III gives the picture of the believer who has learned this. He can sleep in God's embrace and rest; he yields his life and all his troubles to God and will not trouble himself with them, confident that God will bring the best out of them.",
+      "In Gethsemane the Lord Himself prayed the prayer Abba Isaac calls the grandest of all, and prayed it in agony: [[s1]]. In His true humanity Christ shows our nature's sinless shrinking from death, yet His human will is wholly one with the Father's. What in Him is perfect accord is for us the pattern of surrender. The psalmist turns it into an invitation: [[s2]]. To cast our care on Him is not to stop caring, but to place what we care for in hands stronger than ours.",
+      "A diagnosis, a child far from home, a job that may not last: we can lie awake turning these over, or bring them to God by name, as Elder Thaddeus counsels, and leave them there. The habit of handing things over is how the believer learns to rest."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 22:42",
+        "tr": "rsv",
+        "quote": "Father, if thou art willing, remove this cup from me; nevertheless not my will, but thine, be done",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 54:22",
+        "tr": "brenton",
+        "quote": "Cast thy care upon the Lord, and he shall sustain thee",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which worry will I name before God today and deliberately hand over to Him, asking only that His will be done?",
+  "coherence": {
+    "agreement": "No prayer is greater than 'Thy will be done': we ask that we may do His will as the angels do, God answers the one who obeys Him, Christ is there to ask in every matter, and handing Him our cares we rest in His embrace.",
+    "roles": {
+      "core": "Cassian gives the teaching: there is no grander prayer than that earth be like heaven, that men do not their own will but God's.",
+      "deepening": "Abba Mius gives its inner law: obedience responds to obedience; when someone obeys God, God hears his request.",
+      "illumination": "Peter lights it from another side: even without a visible guide we have Christ, and may ask Him in prayer what His will is.",
+      "application": "Thaddeus gives the practice: bring all your cares and others' to the Lord, and having given them over, you feel lighter at once.",
+      "encouragement": "Shenouda encourages: the believer sleeps in God's embrace, handing over his troubles in confidence that God will do the best."
+    },
+    "no_distortion": "'Obedience' in Mius is obedience to God, not to an elder; Peter's 'guide' is a spiritual father, and he points us to Christ.",
+    "curator": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about seeking and surrendering to God's will in prayer; Peter's guidance angle is a little wider.",
+        "agreement": "No tension.",
+        "progression": "Clear five steps; Peter's illumination is an angle rather than a story.",
+        "voices": "5 different Fathers (isaac-cassian, mius, peter-damaskos, thaddeus-vitovnica, shenouda-iii); 3 era buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Sayings of 17–74 words, 293 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Cassian and Peter are on doing God's will; Thaddeus and Shenouda on handing our cares to God, a neighbouring sense of surrender.",
+        "agreement": "Mius's 'God obeys his request' sits a little oddly beside 'Thy will be done' but is not a contradiction.",
+        "progression": "Will done on earth; obedience answered; ask Christ as guide; give Him the burden; sleep in God's embrace. Builds.",
+        "voices": "5 different Fathers, 3 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "17-74 words; Mius very short."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Cassian 9.20 (Abba Isaac on the Lord's Prayer), Mius 1, Peter Discourse XXIV, Thaddeus, Shenouda III (Life of Faith). Christology checked carefully as flagged: 'Christ does not hide His shrinking from the cup; He hands it to the Father' could suggest a human will that had to be surrendered against the Father's; now 'In His true humanity Christ shows our nature's sinless shrinking from death, yet His human will is wholly one with the Father's. What in Him is perfect accord is for us the pattern of surrender' (two natural wills, the human freely following the divine; the natural shrinking is blameless, after St Maximos and St John of Damascus). Mius's 'God obeys his request' was introduced as 'the hidden law of this prayer', a mechanical framing; now 'speaks of the boldness of those who do God's will'. Two sentences on Thaddeus and Shenouda shortened to stay within 420 words without changing their sense. Verses checked: Lk 22:42 RSV, Ps 54:22 (file 54:23) Brenton.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "macarius-hom-04-27",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 27,
+    "abba": null,
+    "label": "4.27"
+  },
+  "excerpt": {
+    "text": "Only let us to the best of our power withdraw ourselves from evil preoccupations, and hate bad pursuits and the deceits of the world, and turn our backs upon wicked and vain thoughts, and ever cleave to Him with all our might, and He readily gives us His help.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 36,
+      "pdf": 92,
+      "scheme": "mason",
+      "printed_end": 36
+    }
+  },
+  "source_note": null,
+  "teaching": "Withdraw as far as you can from evil pursuits and vain thoughts, cleave to God with all your might, and He readily helps.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "renunciation",
+    "grace"
+  ],
+  "day_themes": [
+    "grace-and-effort"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

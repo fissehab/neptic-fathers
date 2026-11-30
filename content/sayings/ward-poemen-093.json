@@ -1,0 +1,63 @@
+{
+  "id": "ward-poemen-093",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 93,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 93"
+  },
+  "excerpt": {
+    "text": "The old man said to him, 'Do not be unhappy, my child, but every time this thought comes to you say, \"It is no affair of mine, may your blasphemy remain upon you, Satan, for my soul does not want it.\" Now everything that the soul does not desire, does not long remain,' and the brother went away healed.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 180,
+      "pdf": 214,
+      "scheme": "printed",
+      "printed_end": 180
+    }
+  },
+  "source_note": null,
+  "teaching": "Refuse blasphemous thoughts as not your own; what the soul does not want does not stay.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "application",
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "rejecting-thoughts",
+    "non-consent"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

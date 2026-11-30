@@ -1,11 +1,12 @@
 // Today and /d/<id>/ (DESIGN §2.2, 02_ui_ux §2–3), top to bottom: date or
-// "A day on <theme>", the theme label and title, "Three voices", the day
-// actions, the three sayings (I/II/III), then context, For Meditation (our
+// "A day on <theme>", the theme label and title, "Three voices" (or "Five
+// voices"), the day actions, the sayings (I-III or I-V), then context, For Meditation (our
 // words, clearly separated), For Today, the journal and the links.
 
 import { h, icon, ornament } from "../dom.js";
 import { ctx, href, dayThemeWords, sayingHeading, sayingFigure, sayingActions, favButton, openShare, prepareShare, themeCardAvailable, dayRow } from "../blocks.js";
-import { longDate, SEASON_LABELS, ROLE_ORDER, displayRef, TR_LABEL, credit } from "../format.js";
+import { longDate, SEASON_LABELS, roleOrder, displayRef, TR_LABEL, credit } from "../format.js";
+import { NUMERALS, countWordCap, sayingBlocks } from "../../core/roles.js";
 import { credit as citeCredit } from "../../core/citation.js";
 import { journalSection } from "../journal.js";
 import { services, audio, unitsFor, seasonsOn } from "../services.js";
@@ -16,15 +17,13 @@ import * as settings from "../../store/settings.js";
 import * as guide from "../guide.js";
 import { installHint, canPrompt, promptInstall, onInstallChange, isInAppBrowser, isStandalone, IN_APP_TEXT } from "../install.js";
 
-const BLOCKS = ["s1", "s2", "s3"];
-
 export function renderDay(day, { today = false, now = new Date(), pathId = null } = {}) {
   const store = ctx.store;
   const date = localDate(now);
   const target = { kind: "day", id: day.id, today };
   const units = unitsFor(target, "full") || {};
   const art = h("article", { class: "day", "data-day": day.id });
-  if (today) { const intro = inAppNotice() || firstRunIntro(); if (intro) art.append(intro); }
+  if (today) { const intro = inAppNotice() || firstRunIntro((day.sayings || []).length); if (intro) art.append(intro); }
 
   // 1. Date line, or "A day on <theme>".
   const themeLabel = store.themeLabel(day.theme);
@@ -54,9 +53,11 @@ export function renderDay(day, { today = false, now = new Date(), pathId = null 
   themeHead.append(title);
   art.append(themeHead);
 
-  // 3. Three voices.
+  // 3. Three (or five) voices.
   const sayings = orderSayings(store.sayingsOfDay(day));
-  const voices = h("p", { class: "voices" }, "Three voices: ");
+  const count = sayings.length;
+  const BLOCKS = sayingBlocks(count);
+  const voices = h("p", { class: "voices" }, `${countWordCap(count)} voices: `);
   sayings.forEach(({ saying }, i) => {
     if (i) voices.append(" · ");
     voices.append(h("a", { href: `#s${i + 1}` }, store.displayName(saying)));
@@ -74,7 +75,7 @@ export function renderDay(day, { today = false, now = new Date(), pathId = null 
   art.append(actions);
   prepareShare({ kind: "day", id: day.id });
 
-  // 5–6. The three sayings, separated by space and the gilt ornament.
+  // 5–6. The sayings, separated by space and the gilt ornament.
   const section = h("div", { class: "sayings" });
   const themeWords = dayThemeWords(day);
   const feast = day.kind === "feast" && Boolean(day.feast_for);
@@ -84,7 +85,7 @@ export function renderDay(day, { today = false, now = new Date(), pathId = null 
     const isFeastCore = feast && i === 0 && (saying.speaker || saying.saint) === day.feast_for;
     const headId = `s${i + 1}-h`;
     const a = h("article", { class: "saying-block", id: `s${i + 1}`, "aria-labelledby": headId, "data-block": block });
-    a.append(sayingHeading(saying, { position: i + 1, role: role || ROLE_ORDER[i], feast: isFeastCore, id: headId }));
+    a.append(sayingHeading(saying, { position: i + 1, count, role: role || roleOrder(count)[i], feast: isFeastCore, id: headId }));
     a.append(sayingFigure(saying, { block, units: units[block], themeWords }));
     a.append(sayingActions(saying));
     section.append(a);
@@ -181,10 +182,10 @@ function inAppNotice() {
 
 // The first-run note (ux M1): what the app is, once. Guidance is rationed to
 // one piece a day (Addendum F); the install tip comes on a later day.
-function firstRunIntro() {
+function firstRunIntro(count = 3) {
   if (!settings.get("introDismissed") && guide.claim("intro")) {
     return guidanceCard("first-run", "About this app",
-      [h("p", null, "Each morning: one theme and three sayings of the Fathers, with a short meditation. It works offline, and what you save stays on this device.")],
+      [h("p", null, `Each morning: one theme and ${countWordCap(count).toLowerCase()} sayings of the Fathers, with a short meditation. It works offline, and what you save stays on this device.`)],
       () => settings.set("introDismissed", true), "Close the introduction");
   }
   if (settings.get("introDismissed") || guide.wasShown("intro")) {
@@ -223,10 +224,12 @@ function markLead(el, block, units) {
   return el;
 }
 
-// I, II, III in role order (core, deepening, application).
+// I, II, III (or I-V) in role order: core, deepening, application, or
+// core, deepening, illumination, application, encouragement.
 function orderSayings(list) {
   if (!list.every((x) => x.role)) return list;
-  return [...list].sort((a, b) => ROLE_ORDER.indexOf(a.role) - ROLE_ORDER.indexOf(b.role));
+  const order = roleOrder(list.length);
+  return [...list].sort((a, b) => order.indexOf(a.role) - order.indexOf(b.role));
 }
 
 function blockText(block, text, units) {
@@ -340,9 +343,8 @@ function marginIndex(day, sayings) {
   const nav = h("nav", { class: "margin-index", "aria-label": "On this page" });
   const ol = h("ol");
   ol.append(h("li", null, h("a", { href: "#day-title" }, h("span", { class: "n" }, ""), store.themeLabel(day.theme))));
-  ["I", "II", "III"].forEach((n, i) => {
-    const s = sayings[i];
-    if (!s) return;
+  sayings.forEach((s, i) => {
+    const n = NUMERALS[i];
     const c = credit(store, s.saying);
     const label = `${c.name}${c.descriptorShort ? ` · ${c.descriptorShort}` : ""}`;
     ol.append(h("li", null, h("a", { href: `#s${i + 1}` }, h("span", { class: "n" }, n), label)));

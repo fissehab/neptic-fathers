@@ -1,0 +1,140 @@
+{
+  "id": "humility-32",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "What Humility Is, and Is Not",
+  "theme": "humility",
+  "day_theme": "humility-of-heart",
+  "sayings": [
+    {
+      "id": "gregorys-commandments-115",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-051-05",
+      "role": "deepening"
+    },
+    {
+      "id": "nikitas-nature-024",
+      "role": "illumination"
+    },
+    {
+      "id": "matthew-prayer-p0146-b",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0363-c",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Gregory of Sinai (died 1346), who learned the prayer of the heart on Crete and taught it on Mount Athos and later at Paroria in Thrace, writes in On Commandments and Doctrines in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, writes in On the Inner Nature of Things, also in the Philokalia. Fr Matthew the Poor (1919-2006), a Coptic Orthodox monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, writes in the notes gathered by his disciple. Contrition is a heart broken and softened by sorrow for sin before God; self-abasement here means a lowly spirit, not a show of lowliness.",
+  "meditation": {
+    "meanings": {
+      "gregorys-commandments-115": "Humility is not forced self-criticism but a divine gift, which begins in thinking oneself lower than all and is perfected in ascribing every achievement to God.",
+      "isaac-hom-051-05": "Humility may spring from the fear of God, bringing restraint and a contrite heart, or from the fervent love of God, bringing joy and an open heart.",
+      "nikitas-nature-024": "Humility is not found in a gaunt look or ragged clothes but in a contrite heart and a lowly spirit.",
+      "matthew-prayer-p0146-b": "The saints did not seek humility as an ornament; they became contrite by finding their true selves in God's light, and to call ourselves sinners without feeling it leads us astray.",
+      "silouan-p0363-c": "If we humble our hearts, we shall see the Lord's mercy and know our Creator while still on earth, and our souls will never have their fill of love."
+    },
+    "paragraphs": [
+      "St Gregory of Sinai begins by clearing away a mistake. The humble person does not have to force himself to think humbly, nor does he keep finding fault with himself; such efforts may give an occasion for humility or be its outward form, but humility itself is a grace and a divine gift. The fathers, he says, speak of two kinds: to regard oneself as lower than everyone, which is the beginning, and to ascribe all one's achievement to God, which is the consummation. St Isaac speaks of two roots. One man is humbled by the fear of God, and he has modesty, ordered senses and a heart always contrite; another is humbled by joy in the fervent love of God, and his heart is open and cannot be held down. Nikitas Stithatos turns to the outward signs that people mistake for the virtue: a gaunt neck, unkempt hair, ragged clothes. Humility comes instead from a contrite heart and a lowly spirit. Fr Matthew explains how the saints came to it. They did not seek humility for its beauty, as an ornament; it was finding their lost selves in God's light that led them to contrition. To claim to be a sinner without feeling it in the depths of the heart leads us away from true humility. St Silouan, writing before the face of his God, gives the promise: humble your hearts, and while still on this earth you will see the mercy of the Lord.",
+      "The Psalm the Church sings gives Gregory's second humility its voice: [[s1]]. And another Psalm gives the promise that Nikitas, Matthew and Silouan each touch: [[s2]]. The nearness of God is not earned by a lowly appearance; it is given to the heart that has seen itself in His light.",
+      "It is possible to speak humbly at church and at home, to dress plainly and to call ourselves sinners, and still to be untouched within. The Fathers do not ask for a new manner. They ask us to stand quietly before God, and to let Him show us who we are."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 113:9",
+        "tr": "brenton",
+        "quote": "Not to us, O Lord, not to us, but to thy name give glory, because of thy mercy and thy truth",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 33:18",
+        "tr": "brenton",
+        "quote": "The Lord is near to them that are of a contrite heart; and will save the lowly in spirit",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is there any way I try to look humble today that has nothing to do with my heart before God?",
+  "coherence": {
+    "agreement": "Humility is a divine gift that ascribes all to God, not forced self-criticism, shabby clothes or words about being a sinner; it grows from holy fear or from joyful love of God and from finding our true selves in His light, and the humble heart sees God's mercy.",
+    "roles": {
+      "core": "St Gregory of Sinai states it: humility is a grace, not forced humble thoughts; it begins in counting oneself below all and is completed in ascribing all to God.",
+      "deepening": "St Isaac goes deeper: there is a humility born of the fear of God, modest and contrite, and one born of fervent love, open and exuberant.",
+      "illumination": "St Nikitas lights it from outside: humility is not a scraggy neck and ragged clothes but a contrite heart.",
+      "application": "Fr Matthew applies it: do not claim to be a sinner without feeling it; humility comes from finding our lost selves in God's light.",
+      "encouragement": "St Silouan encourages: humble your hearts and even on earth you will see the Lord's mercy and never have your fill of love."
+    },
+    "no_distortion": "'Humility' throughout is the inward virtue; Gregory's 'finding fault with himself' is forced self-criticism, which Matthew also warns against; Isaac's 'fear' is the fear of God (fear-of-god).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five define true humility against its imitations.",
+        "agreement": "Consistent; Gregory and Matthew meet on forced humility.",
+        "progression": "Definition, its two sources, outward counterfeit, practice, promise.",
+        "voices": "5 different Fathers; 3 era buckets (byzantine-neptic, modern, syriac).",
+        "fit": "Sayings of comparable tone, 341 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All define true humility of heart.",
+        "agreement": "Gregory's 'does not keep finding fault with himself' sits well with Matthew's warning against claimed humility; no tension.",
+        "progression": "Definition, two kinds, outward counterfeit, Matthew's warning (counsel more than practice), Silouan's promise.",
+        "voices": "Five Fathers, four buckets; two moderns.",
+        "fit": "Tone even but long: 341 words, three sayings over 80."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Gregory of Sinai (Commandments 115: humility a divine gift, two degrees), Isaac Hom. 51 (fear/joy), Nikitas (Inner Nature 24), Matthew the Poor, Silouan. Gregory's warning against forced self-criticism and Matthew's against unfelt claims to be a sinner agree. Verses checked: Ps 113:9 Brenton (Ps 115:1 KJV), Ps 33:18 Brenton. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

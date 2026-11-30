@@ -1,0 +1,62 @@
+{
+  "id": "evagrios-prayer-005",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "5-6"
+  },
+  "excerpt": {
+    "text": "First pray for the gift of tears, so that through sorrowing you may tame what is savage in your soul. And having confessed your transgressions to the Lord, you will obtain forgiveness from Him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 58,
+      "pdf": 30,
+      "scheme": "printed",
+      "printed_end": 58
+    }
+  },
+  "source_note": null,
+  "teaching": "Pray first for tears, to tame what is savage in the soul, and confess your sins to receive forgiveness.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "repentance"
+  ],
+  "subthemes": [
+    "tears",
+    "confession"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "confession"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

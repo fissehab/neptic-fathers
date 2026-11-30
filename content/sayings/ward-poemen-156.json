@@ -1,0 +1,59 @@
+{
+  "id": "ward-poemen-156",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 156,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 156"
+  },
+  "excerpt": {
+    "text": "Abba Bitimius asked Abba Poemen, 'If someone has a griev- ance against me, and I ask his pardon but cannot convince him, what is to be done?' The old man said to him, 'Take two other brothers with you and ask his pardon. If he is not satisfied, take five others. If he is still not satisfied by them, take a priest. If even so he is not satisfied, then pray to God without anxiety, that he may himself satisfy him and do not worry about it.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 189,
+      "pdf": 223,
+      "scheme": "printed",
+      "printed_end": 189
+    }
+  },
+  "source_note": null,
+  "teaching": "Seek reconciliation patiently and with help, then leave the unreconciled brother to God in peace.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "reconciliation",
+    "freedom-from-cares"
+  ],
+  "day_themes": [
+    "forgiveness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

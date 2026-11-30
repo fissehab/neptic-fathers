@@ -1,0 +1,138 @@
+{
+  "id": "asceticism-26",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Grace and Effort Together",
+  "theme": "asceticism",
+  "day_theme": "grace-and-effort",
+  "sayings": [
+    {
+      "id": "peter-discourses-p0237",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-26-164",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-004-17",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-2-02-p0274",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0322",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses; his saying begins with For because he has just compared the soul to a garden, which the gardener tills in vain without the sun, rain and wind of divine providence. St John Climacus, seventh-century abbot of Sinai, writes in the step on discernment of The Ladder of Divine Ascent. St Isaac the Syrian, a seventh-century bishop of Nineveh, writes in his Ascetical Homilies. Unseen Warfare, the Orthodox reworking of an Italian book on the spiritual combat by St Nicodemus the Hagiorite and St Theophan the Recluse, gives this counsel to one who has just received Holy Communion and offers God his resolve to fight his sin. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, speaks in writings published by Archimandrite Sophrony. Grace is the free gift of God's own life and help, which always goes before our effort and makes it fruitful.",
+  "meditation": {
+    "meanings": {
+      "peter-discourses-p0237": "Nothing good happens without help from above, yet grace is given to those who resolve to act, for in this life free will and grace, struggle and reward go together in pairs.",
+      "climacus-ladder-26-164": "God judges our intentions yet in His love asks us to act as far as we can, and greater still is the one who humbly attempts what is beyond his strength.",
+      "isaac-hom-004-17": "As wet wood will not catch fire, divine fervour cannot be kindled in a heart that loves ease.",
+      "unseen-warfare-2-02-p0274": "Without all the effort we can give we receive no help from God, yet relying on our own effort alone we fail, for success comes only with God's aid.",
+      "silouan-p0322": "God in His love has given us the Holy Spirit, who teaches all good and gives strength against sin, and we must hold fast to His grace, for without it we are blind."
+    },
+    "paragraphs": [
+      "St Peter of Damaskos has just compared the soul to a garden: the gardener tills and keeps it, but without the sun, rain and wind of divine providence all his effort is in vain. For nothing good can come about without help from above; yet help from above and grace are granted only to those who have resolved to act, and in this life all things go in pairs: practice and spiritual knowledge, free will and grace, fear and hope, struggle and reward. St John Climacus shows how God weighs our part. He is the judge of our intentions, but in His love He also requires us to act as far as we are able; great is he who leaves undone nothing within his power, and greater still he who humbly attempts what is beyond it. St Isaac gives the image of what hinders grace: a fire cannot be lit with wet wood, nor can divine fervour be kindled in a heart that loves ease. Unseen Warfare, speaking to one who has just received Holy Communion, holds the two sides together. If we do not use all the effort we can to overcome a passion, we will not receive God's aid; yet if we fight with all readiness and zeal but depend merely on our own efforts, we will fail. Labour with all care, but know that success comes only with God's help. St Silouan ends in thanksgiving. God so loved us that He gave us the Holy Spirit, who teaches us all good things and gives us strength to vanquish sin; the Lord in His mercy gives us grace, and we must hold fast to it, lest we lose it, for without grace man is spiritually blind.",
+      "The Apostle gives the order of the two: [[s1]]. Our willing and our working are truly ours, yet even they are His gift at work in us. And the Psalmist gives St Peter's garden its foundation: [[s2]]. Labour without God is vain; yet God does not build without our consent, and the resolve He Himself awakens He meets, as St Peter says, with His grace.",
+      "Ordinary life gives this teaching its daily form. We pray for patience with a difficult child and must still keep our voice gentle; we ask God's help before an examination and must still sit down to study. St Isaac's wet wood is the heart that wants the fire without the labour; Unseen Warfare's warning is for the heart that labours and forgets that the fire comes from God."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Phil 2:13",
+        "tr": "rsv",
+        "quote": "God is at work in you, both to will and to work for his good pleasure",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 126:1",
+        "tr": "brenton",
+        "quote": "Except the Lord build the house, they that build labour in vain",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In the task I find hardest today, will I give it all my effort while asking God for the help that alone brings success?",
+  "coherence": {
+    "agreement": "Nothing good happens without grace, yet grace is given to those who resolve to act; God asks us to do all we can, fervour does not kindle in a heart that loves ease, so we labour with all care while knowing success comes from God, and hold fast to the grace He gives.",
+    "roles": {
+      "core": "St Peter of Damaskos states it: nothing good comes without help from above, yet grace is given only to those who resolve to act; free will and grace go in pairs.",
+      "deepening": "St John Climacus deepens it: God judges intentions, yet in love requires us to act as far as we are able, and greater still is humbly attempting what is beyond us.",
+      "illumination": "St Isaac lights it with an image: fire cannot be lit with wet wood, nor divine fervour kindled in a heart that loves ease.",
+      "application": "Unseen Warfare gives the practice: use every effort against your passion, labour with all care, but know that success comes only with God's help.",
+      "encouragement": "St Silouan encourages: God so loved us that He gave the Holy Spirit, who teaches all good and gives strength to vanquish sin; let us hold fast to this grace."
+    },
+    "no_distortion": "'Fear' in Peter is the fear of God, paired with hope; 'grace' is God's help throughout, never earned yet never given apart from our resolve.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on the synergy of grace and effort.",
+        "agreement": "Consistent.",
+        "progression": "Synergy, our part, image, practice, the grace that strengthens.",
+        "voices": "Five Fathers; Byzantine, Sinai, Syriac, Russian, modern buckets.",
+        "fit": "Isaac short; others similar."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on grace and effort together.",
+        "agreement": "No tension.",
+        "progression": "Pairs, intention and act, wet wood, labour yet rely on God, grace given.",
+        "voices": "5 different Fathers, 5 era buckets",
+        "fit": "21-62 words; Peter opens 'For', Unseen Warfare 'Because'."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted with one correction (writer's flag checked). Peter of Damaskos read in context (Philokalia PDF 781: garden, providence as sun and rain, 'as St John Chrysostom says'); context note accurate. Unseen Warfare II.2 context verified (PDF 274: after Communion, and the same passage names the Spirit's grace that 'motivated and readied you'). Context note's 'grace always goes before our effort' and the Phil 2:13 gloss ('even our willing and working are His gift at work in us') keep the set Orthodox. The paragraph ended 'grace, as St Peter says, is given to those who have resolved to build', which leaves grace as a reward for our resolve; changed to 'yet God does not build without our consent, and the resolve He Himself awakens He meets, as St Peter says, with His grace.' Ladder 26.164, Isaac Hom. 4, Silouan checked. Phil 2:13 (RSV), Ps 126:1 (Brenton) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

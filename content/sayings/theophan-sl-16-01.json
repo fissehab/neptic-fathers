@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-16-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 16"
+  },
+  "excerpt": {
+    "text": "Do whatever falls to your hands, in your circle and in your situation —and believe that this is and will be your true work; nothing more from you is required. It is a great error to think that you must undertake important and great labors, whether for heaven, or, as the progressives think, in order to make one’s contribution to humanity. That is not necessary at all. It is necessary only to do everything in accordance with the Lord’s commandments.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 88,
+      "pdf": 90,
+      "scheme": "printed",
+      "printed_end": 88
+    }
+  },
+  "source_note": null,
+  "teaching": "Our true work is whatever duty lies at hand, done according to the Lord's commandments, not grand undertakings.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "small-things",
+    "gospel-commandments"
+  ],
+  "day_themes": [
+    "simplicity",
+    "obedience-to-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,137 @@
+{
+  "id": "prayer-44",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "God Hides So That We Seek Him",
+  "theme": "prayer",
+  "day_theme": "dryness-in-prayer",
+  "sayings": [
+    {
+      "id": "macarius-hom-27-12",
+      "role": "core"
+    },
+    {
+      "id": "evagrios-prayer-029",
+      "role": "deepening"
+    },
+    {
+      "id": "karpathos-monks-070",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-2-07-p0301",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0235",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "The Spiritual Homilies that bear the name of St Macarius the Egyptian, probably written in Syria or Mesopotamia in the late fourth or early fifth century, speak in the twenty-seventh homily of grace given and withdrawn. Evagrios the Solitary (died 399), a monk of the Egyptian desert, writes in his texts On Prayer. St John of Karpathos, probably a seventh-century bishop of that Greek island, writes to encourage monks in India. Unseen Warfare is the Orthodox reworking of a book by the Italian priest Lorenzo Scupoli, adapted by St Nicodemus the Hagiorite and revised by St Theophan the Recluse. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius, writes in Orthodox Prayer Life. Tabor is the mountain of Christ's Transfiguration and Golgotha the hill of His Crucifixion; aridity is the loss of felt sweetness in prayer, not the absence of God.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-27-12": "God sometimes shows a treasure to those who seek Him and then shuts the door, withdrawing His grace of set purpose so that they may seek Him more earnestly.",
+      "evagrios-prayer-029": "Prayer sometimes comes easily and sometimes not at all despite great effort, so that we may exert ourselves more and, having received the gift, keep it safe.",
+      "karpathos-monks-070": "One who grumbles and gives up when grace is withdrawn, instead of seeking it again through steadfast prayer, is like a beggar offended that he was given alms at the palace but not invited to dine with the king.",
+      "unseen-warfare-2-07-p0301": "We should follow the Lord willingly not only to Tabor but to Golgotha, in darkness, persecution and inner trouble as well as in light and spiritual delight.",
+      "matthew-prayer-p0235": "Aridity is hard but nourishing food, and if we bear it patiently and trust God's promises it raises us to the stature of mature sons, with a love that gives without asking anything for itself."
+    },
+    "paragraphs": [
+      "St Macarius describes something many who seek God have known. The door was opened to them, they saw a treasure and entered it; and in the midst of their joy He shut the doors on them, and they began to cry aloud and to seek the more. Grace withdraws of set purpose, he says, that we may seek more earnestly; the treasure was shown to encourage us to seek after it. Evagrios observes the same in ordinary prayer. Sometimes we pray well as soon as we begin, and sometimes, in spite of great exertion, we do not reach our goal; this is to make us exert ourselves still more, so that, having gained the gift of prayer, we keep it safe. St John of Karpathos warns against the wrong response. When grace is withdrawn, a man may grow confused and grumble, and instead of seeking through steadfast prayer to recover his assurance, he loses patience and gives up. He is like a beggar who receives alms from the palace and feels put out because he was not asked inside to dine with the king. Unseen Warfare gives the right response: follow the Lord willingly not only to Mount Tabor but to Golgotha as well, not only when you feel divine light and spiritual delight, but also when darkness, persecution and inner distress assail you. Fr Matthew the Poor ends with what such a time can bring about. Aridity is a food hard to digest but very nourishing; if we bear it patiently, do not let our spirits flag, and simply trust in the truth of God's promises, we shall be raised to the stature of mature sons, and come to know a love that does not seek its own pleasure but is content to give.",
+      "The psalmist speaks the seeking St Macarius describes: [[s1]]. In the very next breath he pleads that the Face he seeks not be turned away from him, and still he goes on seeking. The Lord made such following the condition of discipleship: [[s2]]. The way to Golgotha and the way to Tabor are one road, and Christ walks it with those who follow Him."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 26:8",
+        "tr": "brenton",
+        "quote": "My heart said to thee, I have diligently sought thy face: thy face, O Lord, I will seek",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 9:23",
+        "tr": "rsv",
+        "quote": "If any man would come after me, let him deny himself and take up his cross daily and follow me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When God seems hidden today, will I keep seeking Him in prayer instead of grumbling or giving up?",
+  "coherence": {
+    "agreement": "Grace sometimes withdraws its felt sweetness of set purpose, that we may seek more earnestly and keep the gift; instead of grumbling like a beggar refused a seat at the king's table, we follow Christ to Golgotha as to Tabor, and aridity borne in trust makes us mature sons.",
+    "roles": {
+      "core": "Macarius gives the teaching: grace withdraws of set purpose, that we may seek more earnestly the treasure once shown.",
+      "deepening": "Evagrios deepens it: prayer sometimes comes hard despite effort, so that we exert ourselves more and keep the gift safe.",
+      "illumination": "John of Karpathos gives the image: the one who grumbles when grace withdraws is like a beggar annoyed not to be asked in to dine with the king.",
+      "application": "Unseen Warfare gives the practice: follow the Lord willingly not only to Tabor but to Golgotha, in darkness as in light.",
+      "encouragement": "Matthew encourages: aridity is hard but nourishing food; borne with trust it raises us to a love that gives without asking."
+    },
+    "no_distortion": "All five speak of the withdrawal of felt grace, not of God's real absence; no ambiguous term is mixed.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about God's withdrawal of consolation.",
+        "agreement": "No tension.",
+        "progression": "Purpose, reason, image, practice, fruit.",
+        "voices": "5 different Fathers (macarius-homilies, evagrios, john-karpathos, nicodemus-hagiorite, matthew-poor); 4 era buckets (byzantine-neptic, egyptian-desert, modern, russian-athonite).",
+        "fit": "Sayings of 46–98 words, 366 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on grace withdrawn so that we seek.",
+        "agreement": "Consistent.",
+        "progression": "Treasure shown and hidden; to make you exert yourself; the beggar at the palace; Tabor and Golgotha; aridity as nourishing food. Excellent.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "46-98 words; Matthew long."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Macarius Hom. 27.12, Evagrios On Prayer 29, John of Karpathos 70, Unseen Warfare II.7, Matthew the Poor ch. 14. All speak of withdrawn felt grace, not God's absence (context note says so). Verses checked: Ps 26:8 Brenton (26:9 'turn not thy face' for 'very next breath', correct), Lk 9:23 RSV. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

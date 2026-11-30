@@ -1,0 +1,62 @@
+{
+  "id": "isaac-hom-064-36",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 64,
+    "paragraph": 36,
+    "abba": null,
+    "label": "64"
+  },
+  "excerpt": {
+    "text": "The man who is conscious of his sins is greater than he who profits the whole world by the sight of his countenance. The man who sighs over his soul for but one hour is greater than he who raises the dead by his prayer while dwelling amid many men. The man who is deemed worthy to see himself is greater than he who is deemed worthy to see the angels, for the latter has communion through his bodily eyes, but the former through the eyes of his soul.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 317,
+      "pdf": 421,
+      "scheme": "printed",
+      "printed_end": 317
+    }
+  },
+  "source_note": null,
+  "teaching": "Knowing one's own sins and seeing oneself truly is greater than working miracles or seeing angels.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "self-knowledge",
+    "humility-over-miracles"
+  ],
+  "day_themes": [
+    "seeing-ones-sins",
+    "tears-and-mourning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-22-10",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 22,
+    "paragraph": 10,
+    "abba": null,
+    "label": "Step 22.10"
+  },
+  "excerpt": {
+    "text": "God often hides from our eyes even those perfections that we have obtained. But he who praises us or, rather, misleads us, opens our eyes by his praise, and as soon as our eyes are opened, our treasure vanishes.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 73,
+      "pdf": 73,
+      "scheme": "pdf-edition",
+      "printed_end": 73
+    }
+  },
+  "source_note": null,
+  "teaching": "God hides our virtues from us, but praise opens our eyes to them and the treasure vanishes.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "hidden-virtue",
+    "people-pleasing"
+  ],
+  "day_themes": [
+    "vainglory",
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "matthew-prayer-p0118",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, Introduction: guidelines for the practice of asceticism"
+  },
+  "excerpt": {
+    "text": "The most austere asceticism can never erase even a single sin. It cannot atone for the slightest transgression we may have committed. Such is the case if that austerity is devoid of love toward God or of the intercession of free grace. For this is only attainable by the blood of Christ.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 118,
+      "pdf": 116,
+      "scheme": "printed",
+      "printed_end": 118
+    }
+  },
+  "source_note": null,
+  "teaching": "No austerity, however severe, can erase a single sin; only Christ's blood and God's free grace forgive, and ascesis without love is empty.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "austerity-without-humility",
+    "grace"
+  ],
+  "day_themes": [
+    "purpose-of-ascesis"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

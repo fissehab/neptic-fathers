@@ -79,7 +79,7 @@ The wireframes, type and colour tokens, icon and responsive rules are those of `
 1. The date and season or feast line ("Feast of St …").
 2. A label with the primary theme (linking to the theme page), then the day **title** as h1.
 3. "Three voices: …", hidden below 360 px.
-4. Day actions: [Listen ▾ Sayings only / Full lesson] [♡ Save day] [↗ Share day].
+4. Day actions: [Listen ▾ Full lesson / Sayings only] [♡ Save day] [↗ Share day].
 5. The three sayings, each in full:
    - a muted role label (**I · THE TEACHING**, **II · GOING DEEPER**, **III · IN PRACTICE**; on a feast, "I · THE TEACHING · on his feast");
    - an optional muted attribution prefix ("Attributed to", "As recounted by St John Cassian", "From Unseen Warfare, edited by");
@@ -1606,7 +1606,7 @@ The owner added three more books (see SOURCES.md rows 19–21 and work/CONTEXT.m
 Owner-approved changes to the defaults; nothing new is sent off the device.
 1. **Seasonal evening theme.** Under Auto, a dark system stays dark. Otherwise the evening theme runs from approximate local sunset to sunrise, computed with the NOAA approximation (`app/js/core/sun.js`) from the date and the device's time zone only (no geolocation, network or permission). The zone maps to a representative city in a built-in table of about 160 IANA zones; unknown zones use the UTC offset × 15° for longitude and ±40° latitude, the hemisphere taken from the zone name. Results are clamped (sunset 15:00–22:30, sunrise 03:30–09:30); polar day or night, and a sunset after midnight, fall back to 19:00–06:00. `ui/theme.js` computes the window once a day and caches it under `neptic-fathers:sun` (`{d, set, rise}` in minutes), which the boot script in `index.html` reads before first paint; the theme re-applies at the next boundary and when `prefers-color-scheme` changes.
 2. **The device's text size.** On the first run only, and never over an explicit choice, a default text size of 18 px or more starts the app at 112.5 % (125 % from 20 px). The browser's default rem and, on Apple devices, the Dynamic Type body size are read. When the browser's own default was large, `neptic-fathers:osText` makes the five sizes absolute (16 px base) so text is not scaled twice.
-3. **Listen mode per context.** The default stays "Sayings only". A mode chosen from a day view (its menu, or Settings › Listen plays) is stored as `neptic-fathers:audio.mode.day` and offered first on days; single-saying listening is separate.
+3. **Listen mode per context.** The default is "Full lesson" (changed from "Sayings only", owner decision 2026-11-30). A mode chosen from a day view (its menu, or Settings › Listen plays) is stored as `neptic-fathers:audio.mode.day` and offered first on days; single-saying listening is separate.
 4. **Reading position.** The scroll offset of each day is kept in sessionStorage and in an LRU of the last 10 days (`neptic-fathers:readpos`); returning to a day restores it instantly (no smooth scroll, so reduced motion is respected). A day opened for the first time starts at the top.
 5. **A quieter first week.** At most one piece of guidance per calendar day (the introduction, the install tip, "Ready to read offline"), each shown once, ever; the others wait for later days (`neptic-fathers:guide`). The introduction no longer carries the install tip; that comes on a later day.
 
@@ -1617,4 +1617,54 @@ Owner-approved changes to the defaults; nothing new is sent off the device.
 The recorded Listen audio adds an `audio` record (file, SHA-256, duration, cues) to every saying and day part.
 Those records are measured on their own, as the gzipped size they add to the content file, against an allowance
 of 80 KB; the reading data keeps its own budget (50 KB + 2.5 KB a day) and the first-install budget still
-applies to the total. With 718 recordings the records take about 72 KB.
+applies to the total. With 718 recordings the records take about 72 KB. For the five-saying release (1,890 recordings, about 180 KB)
+the allowance is 200 KB (owner decision 2026-11-30).
+
+## Addendum H (owner decision, 2026-11-29): five sayings a day
+
+The owner chose to move from three sayings a day to **five**: about 1,500 sayings in about 300 days, every day
+rebuilt, every own-words text rewritten (context, the meditation "Written for this app as an aid to reflection",
+the For Today question), every recording regenerated, the theology review kept. The full rules are in
+`work/bulk/FIVE_SPEC.md`; this addendum records what the code does.
+
+**Slots, in order.** I · The teaching (`core`), II · Going deeper (`deepening`), III · Further light
+(`illumination`: a story, image or example), IV · In practice (`application`), V · Take heart (`encouragement`:
+hope and consolation). On a feast, saying I reads "I · The teaching · on his/her feast" as before.
+
+**Transition.** Until the rebuild is complete the code accepts both shapes and branches on the number of
+sayings. The label comes from the role and the numeral from the role's place in that day's order, so `application`
+is "III · In practice" on a three-saying day and "IV · In practice" on a five-saying day. The roles, labels and
+numerals live in `app/js/core/roles.js` (app) and `tools/day_rules.py` (tools, with every numeric day limit);
+a test keeps the two in step. Three-saying days keep exactly their old rules.
+
+**Day rules (five-saying day, `tools/lint_days.py`).** Exactly five slots in the order above; at least four
+different Fathers by canonical ID and never the same Father in adjacent slots; at most three Philokalia sayings;
+at most two modern (20th-century) authors, never the core; Shenouda III and Matthew the Poor never together;
+moses-cassian and moses-black never together; Unseen Warfare at most once, never the core, never with The Arena or
+St Theophan; at least three era buckets. Words: sayings together 150–450 (each saying ≤ 100 copyrighted, ≤ 120
+public domain, as before), context 80–170, meditation 260–420 in 2–3 paragraphs, question 10–25 words ending in
+"?", the whole day 650–1,000. Own words ≥ 1.0 × the copyrighted words quoted that day (1.5 × on a three-saying
+day). `meditation.meanings` has one entry per saying and `coherence.roles` names the five roles. The coherence
+floor (both judges ≥ 4 on every sub-score) and the ambiguous-senses rule are unchanged; "progression" judges the
+five-step arc.
+
+**Book level (`tools/quote_ledger.py`, `content/translations.json` `policy.five_sayings`).** Once any live day
+has five sayings, the per-book cap is warn 6 %, fail 10 % of body words (the owner is seeking the publishers'
+permission), the per-Father share is at most 12 % of sayings, and the Ward/Ladder average-length, Ward per-Abba,
+per-chapter and spacing rules are not applied. Per-saying length rules, per-translation and author caps stay.
+
+**Schema.** `schema/day.schema.json` accepts a three-slot or a five-slot `sayings` array (roles fixed by
+position), `coherence.roles` with three or five keys, and up to three meditation paragraphs; the role enum
+(`_defs`) has the five roles.
+
+**Screens and sharing.** "Five voices: …" under the title; the margin index runs I–V; the screen-reader heading
+reads "Saying n of 5"; the saying view says "One of five voices on <theme>" with the other four linked. The day
+share text carries all five sayings (never the meditation); the theme card takes three or five sayings at one
+shared size (with five it rarely fits at 44 px and is then simply not offered); the pre-rendered /d/ and /s/ pages
+and the site card follow the day's count.
+
+**Audio.** Blocks s1..s5 (`speechtext.js`); the day leads are "The first saying" … "The fifth saying", with the
+same 1.5 s between sayings and before the notes. A saying's own recording does not depend on its position, so
+the existing saying recordings are reused unchanged; the recorded playlist and the player labels cover s4, s5.
+
+**Budgets.** A five-saying day has a reading-data allowance of 4 KB gzipped (2.5 KB for a three-saying day).

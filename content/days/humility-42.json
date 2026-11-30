@@ -1,0 +1,138 @@
+{
+  "id": "humility-42",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Hidden Faces of Pride",
+  "theme": "humility",
+  "day_theme": "pride-and-humility",
+  "sayings": [
+    {
+      "id": "climacus-ladder-23-03",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-rep-p0213",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0306-c",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-31-04",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-057-11-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Climacus, abbot of Mount Sinai in the seventh century, writes on pride in The Ladder of Divine Ascent. Pope Shenouda III (1923-2012), the 117th Pope of Alexandria, writes in The Life of Repentance and Purity. St Silouan the Athonite (1866-1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, speaks in the notes gathered by his disciple Archimandrite Sophrony. St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, gives counsel in letters gathered as The Spiritual Life and How to Be Attuned to It. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. Pride, for the Fathers, is the root passion: the self set in the place of God, so that all things, even good deeds and prayer, are turned toward oneself. Contrition is a heart broken and softened by sorrow before God.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-23-03": "Pride often feeds on gratitude itself, so that a person may thank God with the lips while magnifying himself in his thoughts, like the Pharisee.",
+      "shenouda-rep-p0213": "Pride hardens the heart by setting the self before God and others, while the humble heart is contrite, and seeing ourselves as dust leads to repentance and grace.",
+      "silouan-p0306-c": "No books can bring a proud soul to know the Lord, for pride shuts out the grace of the Holy Spirit, through whom alone God is known.",
+      "theophan-sl-31-04": "The proud and the humble do many of the same outward deeds, and the difference lies in intention, which we must learn to turn from self toward God and self-reproach.",
+      "isaac-hom-057-11-b": "A proud thought passing through the mind, or a time of being overcome, is not yet the passion of pride, which is pride that abides and is loved; in the first case contrition is still possible."
+    },
+    "paragraphs": [
+      "St John Climacus shows how cunning this passion is. It does not begin by shamelessly advising us to deny God; it often finds its food in gratitude. He has seen people who thank God with their mouth but in their minds magnify themselves, as the Pharisee did when he said, God, I thank Thee. Pope Shenouda follows pride inward to its effect. It hardens the heart. The proud person thinks of himself and his honour, sets neither God nor people before himself, and to carry out his will would do anything; so his heart grows hard. The humble person has a contrite heart before God and obeys, and if a man could see himself as dust, he would be led to repentance, the hardness would leave him, and grace would come instead. St Silouan names the deepest loss. The Lord does not show Himself to the proud soul; all the books in the world will not help her to know Him, for her pride will not make way for the grace of the Holy Spirit, and God is known only through the Spirit. St Theophan gives the practical turn. The proud do outwardly most of the same things as the humble, but with a different direction; our work is to redirect our intentions from pride to self-reproach and to act accordingly. This must be learned, he says: learn, learn. St Isaac gives a word of mercy for those who notice proud thoughts in themselves. A proud thought passing through the mind is not yet pride, nor is a time of being overcome; pride is what abides. In the first case there can still be contrition.",
+      "The Psalm gives Shenouda's remedy in God's own tenderness: [[s1]]. To remember that we are dust is not to despise ourselves; it is to be known and pitied by the One who made us. And the Gospel sets beside the Pharisee of Climacus's warning the man whose whole prayer was a cry for mercy: [[s2]].",
+      "Pride does not always look like boasting. It can look like quiet satisfaction that we are not as careless as a neighbour, or a prayer that is really a review of our own goodness. Isaac's word is a comfort here: to notice such a thought, and to be sorry, is already the beginning of its cure."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 102:14",
+        "tr": "brenton",
+        "quote": "For he knows our frame: remember that we are dust",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 18:13",
+        "tr": "rsv",
+        "quote": "But the tax collector, standing far off, would not even lift up his eyes to heaven, but beat his breast, saying, ‘God, be merciful to me a sinner!’",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I thank God today, will my prayer be about His goodness rather than quietly about my own?",
+  "coherence": {
+    "agreement": "Pride hides even in thanksgiving and outward good deeds; it hardens the heart and closes it to God, so we redirect our intentions toward self-reproach, knowing that a passing proud thought is not yet pride and there is room for contrition.",
+    "roles": {
+      "core": "Climacus states it: pride often feeds on gratitude, thanking God with the mouth while magnifying oneself, like the Pharisee.",
+      "deepening": "Pope Shenouda deepens it: pride hardens the heart; seeing oneself as dust leads to repentance and grace.",
+      "illumination": "St Silouan lights it from another side: all the books in the world will not help the proud soul know the Lord.",
+      "application": "St Theophan applies it: the proud do the same deeds as others with different intentions; redirect yours to self-reproach, and learn.",
+      "encouragement": "St Isaac encourages: a passing proud thought is not pride; only pride that settles knows no contrition."
+    },
+    "no_distortion": "'Pride' is the same passion throughout; Silouan's 'world' is creation (world-creation).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five describe pride's hidden working.",
+        "agreement": "Consistent.",
+        "progression": "Disguise, hardening, blindness, practice, reassurance.",
+        "voices": "5 different Fathers; 4 era buckets (modern, russian-athonite, sinai-palestine, syriac).",
+        "fit": "Sayings of comparable tone, 340 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All expose hidden pride.",
+        "agreement": "Consonant.",
+        "progression": "Climacus's Pharisee, Shenouda's hardened heart, Silouan, Theophan's redirecting intentions build; Isaac's encouragement consoles (a passing thought is not pride) but ends grimly.",
+        "voices": "Five Fathers, three buckets; two moderns.",
+        "fit": "340 words, Shenouda 96 and Theophan 88; Climacus's 'this pit'/'this passion' is a dangling referent."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Ladder 23.3, Shenouda (Life of Repentance and Purity), Silouan, Theophan Letter 31, Isaac Hom. 57 (a passing proud thought is not yet the passion). Verses checked: Ps 102:14 Brenton, Lk 18:13 RSV. Changed: garbled meaning for Isaac rewritten ('is not yet the passion of pride, which is pride that abides and is loved'); the publican's 'thanksgiving was only a cry for mercy' (he gave no thanks) to 'whose whole prayer was a cry for mercy'.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

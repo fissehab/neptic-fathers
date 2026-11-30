@@ -155,8 +155,8 @@ self.addEventListener("fetch", (event) => {
 /* Morning reminder (DESIGN 5.12), free option only. Where Periodic Background Sync exists the app
  * registers "daily-lesson". The worker reads {enabled, time} from IndexedDB "neptic-fathers", store
  * "kv", key "reminder" ({key, value: {enabled, time}}). After that time, if nothing was shown today
- * (no row for today in the "history" store), it shows today's theme plus the shortest of the three
- * sayings in full when it is 250 characters or less, otherwise the theme and the three names. The day
+ * (no row for today in the "history" store), it shows today's theme plus the shortest of the day's
+ * sayings (three or five) in full when it is 250 characters or less, otherwise the theme and the names. The day
  * comes from the same schedule module, content_hash and snapshot as the page (sw-core.js, built from
  * app/js/core/schedule.js and coptic.js). A saying is never cut. Tapping opens
  * ./today/?day=<id>&date=<date> in this app's own window (never another app on the shared origin). */

@@ -1,0 +1,140 @@
+{
+  "id": "watchfulness-45",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Wandering Mind and the Gathered Heart",
+  "theme": "watchfulness",
+  "day_theme": "wandering-thoughts",
+  "sayings": [
+    {
+      "id": "theophan-sl-06-01",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-001-10",
+      "role": "deepening"
+    },
+    {
+      "id": "thalassios-love3-024",
+      "role": "illumination"
+    },
+    {
+      "id": "climacus-ladder-04-36",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0159-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Theophan the Recluse (1815–1894), a Russian bishop and recluse, writes in The Spiritual Life, his letters to a young woman. St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh before withdrawing into stillness, writes in the first of his Ascetical Homilies. St Thalassios, a seventh-century abbot in Libya and a friend of St Maximos the Confessor, writes in his texts On Love, Self-control and Life in accordance with the Intellect, in the Philokalia. St John Climacus, abbot of Sinai in the seventh century, writes in The Ladder of Divine Ascent. Elder Thaddeus of Vitovnica (1914–2003), a Serbian abbot, speaks in Our Thoughts Determine Our Lives. Hesychia, given here as mental quiet, is the inner stillness in which the heart rests in God; the nous is the intellect, the eye of the soul by which it knows God; the fear of God is the reverence with which the spiritual life begins.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-06-01": "Thoughts that race forward, back and sideways without stopping are not reasoning but wandering and scattering, the opposite of what the mind is meant to be.",
+      "isaac-hom-001-10": "True life begins with the fear of God, but the fear of God will not dwell in a soul distracted by outward things.",
+      "thalassios-love3-024": "It is easy to give up material things if we wish, but only with great effort can we give up our thoughts about them.",
+      "climacus-ladder-04-36": "We should set unsleeping guards at the gate of the heart, keep the mind quiet amid bodily activity and the soul unmoved amid commotion, and wrestle with the unruly tongue seventy times seven in the day.",
+      "thaddeus-p0159-b": "Since the spiritual life is the life of the mind and its thoughts, we must attend closely to our thoughts and pray to the Lord day and night to cleanse us and give us strength to say no to evil suggestions."
+    },
+    "paragraphs": [
+      "St Theophan describes what anyone can observe in himself. Thoughts rise one after another, form a line, cross each other, race a few steps forward, go back, run sideways, and never stop for anything. This, he says, is not reasoning but the wandering and scattering of thoughts, the very opposite of what our intellectual faculty is meant to be. St Isaac shows what is at stake. The beginning of a person's true life is the fear of God, and the fear of God does not consent to dwell in a soul distracted over outward things. St Thalassios sheds light on why the struggle is so long. It is not hard to give up material things if we wish to; but only with great effort can we give up our thoughts about them. St John Climacus gives the practice. Set strict and unsleeping guards at the gate of your heart; control your wandering mind in your distracted body; amid the movements of your limbs practise inner stillness, and in the midst of commotion be unmoved in soul; curb your tongue, and wrestle with this tyrant seventy times seven in the day. Elder Thaddeus ends with consolation and a way. The spiritual life is the life of the mind and its thoughts, so we attend closely to the thoughts we breed, and pray to the Lord day and night to deliver us from evil, to cleanse us, and to give us strength to say no to the suggestions of the evil spirits.",
+      "The psalmist asks for the gathered heart St Isaac describes, a heart that rejoices in the fear of God: [[s1]]. And he names the way a scattered mind is healed, not first by emptying it but by turning all of it toward God: [[s2]]. The wandering mind is gathered little by little, by attention, by love and by asking.",
+      "Few of us live in a cell, and St John Climacus speaks to us as much as to monks: in the midst of commotion, be unmoved in soul. A crowded train, a busy kitchen, an office full of ringing phones can all be places to practise it. We will be scattered many times. Each return, with a short prayer, is the wrestling he means."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 85:11",
+        "tr": "brenton",
+        "quote": "Guide me, O Lord, in thy way, and I will walk in thy truth: let my heart rejoice, that I may fear thy name.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 118:10",
+        "tr": "brenton",
+        "quote": "With my whole heart have I diligently sought thee: cast me not away from thy commandments.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I notice my thoughts scattering today, will I gather them with a short prayer and return to the task before me?",
+  "coherence": {
+    "agreement": "The wandering of thoughts is the opposite of what the mind is made for; the fear of God cannot dwell in a distracted soul, thoughts are harder to leave than things, so we set guards at the heart's gate and pray day and night for strength.",
+    "roles": {
+      "core": "St Theophan gives the teaching: thoughts that race forward, back and sideways are not reasoning but wandering, the opposite of what the mind is for.",
+      "deepening": "St Isaac deepens it: true life begins with the fear of God, which will not dwell in a soul distracted by outward things.",
+      "illumination": "St Thalassios illumines it: it is easy to give up material things, but only with great effort the thoughts about them.",
+      "application": "St John Climacus gives the practice: set unsleeping guards at the gate of the heart, keep inner quiet amid bodily movement and wrestle seventy times seven.",
+      "encouragement": "Elder Thaddeus encourages: the spiritual life is the life of the mind; pray day and night to the Lord to cleanse us and give us strength to say no."
+    },
+    "no_distortion": "'Fear' in Isaac is the fear of God; 'body' in Climacus is the body at work, not an enemy; 'thoughts' are distractions throughout.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about the scattered mind and gathering it.",
+        "agreement": "Consistent.",
+        "progression": "Description, cost, contrast, practice, prayer for strength.",
+        "voices": "5 different Fathers (theophan-recluse, isaac-syrian, thalassios, john-climacus, thaddeus-vitovnica); 5 era buckets (byzantine-neptic, modern, russian-athonite, sinai-palestine, syriac).",
+        "fit": "240 words in all; tone is comparable, lengths vary somewhat."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on the wandering mind.",
+        "agreement": "No tension.",
+        "progression": "Encouragement is more instruction than hope.",
+        "voices": "5 different Fathers, 5 era buckets",
+        "fit": "30-64 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked Theophan, Isaac Hom. 1, Thalassios, Climacus Step 4, Thaddeus; nous and hesychia glossed. Verses checked: Ps 85:11, Ps 118:10 (Brenton; LXX 'rejoice' reading). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

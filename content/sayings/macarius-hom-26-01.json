@@ -1,0 +1,58 @@
+{
+  "id": "macarius-hom-26-01",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 1,
+    "abba": null,
+    "label": "26.1"
+  },
+  "excerpt": {
+    "text": "Do not regard lightly the immaterial substance of the soul, beloved one. The immortal soul is a precious vessel. See how great the heaven and the earth are, and God was not satisfied with them, but only with thee. Consider thy dignity and thy nobility, that to thy succour the Lord came in person, not by the medium of angels, to recall thee who wert lost, thee who wert wounded, and to restore to thee the primal fashioning of the pure Adam.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 185,
+      "pdf": 241,
+      "scheme": "mason",
+      "printed_end": 185
+    }
+  },
+  "source_note": null,
+  "teaching": "The soul is so precious that the Lord Himself came to restore it to the first beauty of Adam.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "image-of-god",
+    "incarnation"
+  ],
+  "day_themes": [
+    "return-to-the-image"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

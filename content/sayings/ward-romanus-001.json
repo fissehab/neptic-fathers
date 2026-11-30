@@ -1,0 +1,62 @@
+{
+  "id": "ward-romanus-001",
+  "status": "published",
+  "use": "main",
+  "saint": "romanus",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "romanus",
+    "label": "Romanus 1"
+  },
+  "excerpt": {
+    "text": "When Abba Romanus was at the point of death, his disciples gathered round him and said, 'How ought we to conduct ourselves?' The old man said to them, 'I do not think I have ever told one of you to do something, without having first made the decision not to get angry, if what I said were not done; and so we have lived in peace all our days.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 211,
+      "pdf": 245,
+      "scheme": "printed",
+      "printed_end": 211
+    }
+  },
+  "source_note": null,
+  "teaching": "A superior keeps peace by resolving beforehand not to be angry if his word is not followed.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "passions-virtues",
+    "love"
+  ],
+  "subthemes": [
+    "correction-without-anger",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

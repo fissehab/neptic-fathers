@@ -1,0 +1,64 @@
+{
+  "id": "symeon-practical-100",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-practical",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 100,
+    "paragraph": null,
+    "abba": null,
+    "label": "100"
+  },
+  "excerpt": {
+    "text": "As the soul is more precious than the body, so man endowed with intelligence excels the whole world. When you contemplate the grandeur of the created things with which the world is filled, do not think that they are more precious than you are; but keeping in mind the grace that has been given you, and aware of the value of your deiform soul, celebrate the God who has honored you above all visible things.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 46,
+      "pdf": 903,
+      "scheme": "printed",
+      "printed_end": 46
+    }
+  },
+  "source_note": null,
+  "teaching": "Man's soul is worth more than the whole visible world; remember the grace you have received and praise God who honoured you.",
+  "senses": {
+    "world": "world-creation",
+    "body": "body-temple"
+  },
+  "roles": [
+    "core",
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "image-of-god",
+    "thanksgiving-and-praise"
+  ],
+  "day_themes": [
+    "thanks-for-all-good",
+    "return-to-the-image"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

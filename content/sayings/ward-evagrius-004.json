@@ -1,0 +1,59 @@
+{
+  "id": "ward-evagrius-004",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": "evagrius",
+    "label": "Evagrius 4"
+  },
+  "excerpt": {
+    "text": "He also said, 'Always keep your death in mind and do not forget the eternal judgement, then there will be no fault in your soul'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 64,
+      "pdf": 98,
+      "scheme": "printed",
+      "printed_end": 64
+    }
+  },
+  "source_note": null,
+  "teaching": "Keep your death and the judgement always in mind, and your soul will be kept from fault.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "memory",
+    "judgment"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": "'He also said' is Ward's formula for the Abba of this section, whom the name line names; the pronoun does not point to anything else, and the saying is complete in itself.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

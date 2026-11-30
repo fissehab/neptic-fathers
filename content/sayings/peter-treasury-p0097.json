@@ -1,0 +1,60 @@
+{
+  "id": "peter-treasury-p0097",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Seven Commandments"
+  },
+  "excerpt": {
+    "text": "Not that it is necessary, of course, to have property in order to show mercy. Possessions, rather, are a great weakness. Indeed, it is better to have nothing to give and still to be full of sympathy for all. And if we do have something to give to those in need, we should ourselves be detached from the things of this life, and yet feel deeply involved with our fellow men.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 97,
+      "pdf": 668,
+      "scheme": "printed",
+      "printed_end": 97
+    }
+  },
+  "source_note": null,
+  "teaching": "Mercy needs no property: better to have nothing yet feel for everyone, and to give with detachment yet deep involvement in others.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion",
+    "detachment"
+  ],
+  "day_themes": [
+    "almsgiving",
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

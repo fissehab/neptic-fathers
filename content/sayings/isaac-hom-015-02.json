@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-015-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 2,
+    "abba": null,
+    "label": "15"
+  },
+  "excerpt": {
+    "text": "Lo, Heaven is within you (if indeed you are pure), and within it you will see both the angels in their light and their Master with them and in them. The man who is justly praised is not harmed thereby; but if praise seems sweet to him, he labours without recompense. The treasure of the humble is within him, and this is the Lord.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 84,
+      "pdf": 200,
+      "scheme": "printed",
+      "printed_end": 84
+    }
+  },
+  "source_note": null,
+  "teaching": "Heaven and the Lord dwell within the pure and humble heart; praise harms only the one who savours it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "humility"
+  ],
+  "subthemes": [
+    "the-heart-as-heaven",
+    "christ-within"
+  ],
+  "day_themes": [
+    "seeking-god-within",
+    "vainglory"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

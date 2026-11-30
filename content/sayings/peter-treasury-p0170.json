@@ -1,0 +1,61 @@
+{
+  "id": "peter-treasury-p0170",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Great Benefit of True Repentance"
+  },
+  "excerpt": {
+    "text": "It is always possible to make a new start by means of repentance. ‘You fell,’ it is written, ‘now arise’ (cf. Prov. 24:16). And if you fall again, then rise again, without despairing at all of your salvation, no matter what happens. So long as you do not surrender yourself willingly to the enemy, your patient endurance, combined with self-reproach, will suffice for your salvation.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 170,
+      "pdf": 729,
+      "scheme": "printed",
+      "printed_end": 170
+    }
+  },
+  "source_note": null,
+  "teaching": "Repentance always allows a new start: if you fall, rise; if you fall again, rise again, and never despair of salvation.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "rising-after-falls",
+    "never-giving-up"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "daily-new-beginning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": "Expletive 'It is ...': no outside referent; the sentence states its own subject.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

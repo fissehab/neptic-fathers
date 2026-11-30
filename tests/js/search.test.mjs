@@ -73,7 +73,8 @@ test("ask: everyday phrases, synonyms, opposites and typos", () => {
   assert.ok(cant.matched.some((m) => m.label === "Prayer in dryness"));
 
   const anger = ask("anger", { askIndex, content });
-  assert.equal(anger.days[0].id, "feast-abba-alpha");
+  // both love-of-enemies days; the ordinary (five-saying) day leads the feast
+  assert.deepEqual(anger.days.map((d) => d.id), ["love-01", "feast-abba-alpha"]);
 
   const typo = ask("humilty", { askIndex, content });
   assert.ok(typo.days.length > 0 && typo.days.every((d) => d.id.startsWith("humility-")));

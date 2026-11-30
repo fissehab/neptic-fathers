@@ -1,0 +1,60 @@
+{
+  "id": "mark-works-198",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-works-pk",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 198,
+    "paragraph": null,
+    "abba": null,
+    "label": "198"
+  },
+  "excerpt": {
+    "text": "When tested by some trial you should try to find out not why or through whom it came, but only how to endure it gratefully, without distress or rancor.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 142,
+      "pdf": 97,
+      "scheme": "printed",
+      "printed_end": 142
+    }
+  },
+  "source_note": null,
+  "teaching": "In a trial, ask not why or through whom it came, but how to bear it gratefully.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "trials-not-blaming",
+    "thanks-in-affliction"
+  ],
+  "day_themes": [
+    "patience",
+    "thanks-in-affliction"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

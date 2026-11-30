@@ -1,0 +1,141 @@
+{
+  "id": "love-24",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "One Love for God and for Every Person",
+  "theme": "love",
+  "day_theme": "love-of-neighbour",
+  "sayings": [
+    {
+      "id": "maximos-love1-013",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0107",
+      "role": "deepening"
+    },
+    {
+      "id": "nikitas-knowledge-076",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-poemen-160",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0428",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal",
+    "apostles-fast"
+  ],
+  "context_note": "St Maximos the Confessor (died 662), a monk who suffered exile for the Orthodox faith, writes in his Four Hundred Texts on Love in the Philokalia. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, writes On Spiritual Knowledge, Love and the Perfection of Living, also in the Philokalia. Abba Poemen, a fifth-century elder of Scetis, gives a short word in the Sayings of the Desert Fathers. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, writes in the notes gathered by his disciple. Dispassion is freedom from the tyranny of the passions; compunction is a heart pierced by sorrow for sin and by love for God; the fear of the Lord is reverent awe before Him.",
+  "meditation": {
+    "meanings": {
+      "maximos-love1-013": "The one who loves God cannot help loving every person as himself, grieving over their passions and rejoicing beyond measure when they amend.",
+      "thaddeus-p0107": "We can be good only by uniting ourselves with God, the Source of life, who gives us strength to love both ourselves and our neighbour.",
+      "nikitas-knowledge-076": "We know we share in the Holy Spirit when we offer God His fruits: love for Him and for others, joy, peace, patience, kindness, faith and gentleness.",
+      "ward-poemen-160": "The three most helpful things of all are the fear of the Lord, prayer and doing good to one's neighbour.",
+      "silouan-p0428": "God's commandments are light only where there is love, so we must guard love, for it can be recovered only through much weeping and prayer."
+    },
+    "paragraphs": [
+      "St Maximos gives the teaching as something that cannot be otherwise. The one who loves God cannot help loving every man as himself. He is grieved by the passions of those not yet purified, and when they amend, his delight knows no bounds. Love for God and love for our neighbour are not two loves competing for one heart. Elder Thaddeus explains where such love comes from. We can all be good if we unite ourselves with all our hearts to God, the Source of life; He will give us strength to love both ourselves and our neighbour, and without God it is not possible even to love oneself. Nikitas Stithatos describes what this love looks like when the Spirit is present. We know that we share in the Holy Spirit when we offer God the fruits worthy of Him: love for God with all our soul and genuine love for our fellow beings, joy of heart from a clear conscience, peace from humility, long-suffering in trial, kindness and restraint, faith in God and gentleness. Abba Poemen gathers it into three things, the most helpful of all: the fear of the Lord, prayer, and doing good to one's neighbour. God and neighbour stand side by side in a single sentence. St Silouan gives the encouragement and the warning together. The commandments of God are light, but only where there is love; without love everything is difficult. So preserve love and do not lose it, for though it can be recovered, it costs much weeping and prayer.",
+      "The Apostle Paul names the fruit that Nikitas describes: [[s1]]. And St John gives the order in which all this happens, which is Thaddeus's teaching in a single line: [[s2]]. We do not begin by loving; we begin by being loved.",
+      "In a family it is easy to think that love depends on our own patience, and to feel it run out by the end of the day. Thaddeus points to the Source. A short prayer, turned to God before we turn again to those at home, is the place where love is given back to us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gal 5:22",
+        "tr": "rsv",
+        "quote": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness,",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 John 4:19",
+        "tr": "rsv",
+        "quote": "We love, because he first loved us.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before I speak to the people closest to me today, will I first turn to God and ask Him for love?",
+  "coherence": {
+    "agreement": "Love of God and love of neighbour are one love: whoever loves God loves every person, and the strength to do so comes from union with God, so love must be guarded as the Spirit's first fruit.",
+    "roles": {
+      "core": "St Maximos gives the teaching: the one who loves God cannot help loving every man as himself.",
+      "deepening": "Elder Thaddeus gives its source: only united with God do we receive strength to love ourselves and our neighbour.",
+      "illumination": "St Nikitas lights it from another side: the fruits that show we share the Spirit begin with love of God and genuine love of others.",
+      "application": "Abba Poemen puts it in practice: fear of the Lord, prayer and doing good to one's neighbour are the three most helpful things.",
+      "encouragement": "St Silouan encourages: where love is, the commandments are light; guard it, for life without it is hard."
+    },
+    "no_distortion": "'Fear of the Lord' in Poemen is reverent fear of God; 'love' in all five is the one charity toward God and neighbour.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "One teaching: the two loves are one.",
+        "agreement": "No strain between them.",
+        "progression": "Statement, source, sign, practice, counsel; Silouan's close is part warning.",
+        "voices": "Byzantine, Egyptian and two modern voices.",
+        "fit": "Nikitas is a long list beside short sayings."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Love of God and neighbour as one; Nikitas's list of the Spirit's fruits is wider than the theme.",
+        "agreement": "Consonant.",
+        "progression": "Maximos, Thaddeus, Nikitas (a list, not an image), Poemen's three things, Silouan's 'preserve love'.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 23-86 words, 257 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Maximos Love 1.13, Thaddeus, Nikitas (Spiritual Knowledge 76), Poemen 160, Silouan. Verses checked: Gal 5:22 RSV, 1 Jn 4:19 RSV. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

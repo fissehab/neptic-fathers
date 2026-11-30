@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-04-67",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 67,
+    "abba": null,
+    "label": "Step 4.67"
+  },
+  "excerpt": {
+    "text": "Let us not be surprised if even after confession we are still attacked; for it is better to struggle with thoughts than with conceit.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 22,
+      "pdf": 22,
+      "scheme": "pdf-edition",
+      "printed_end": 22
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not be surprised by attacks even after confession; better to struggle with thoughts than with conceit.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "humility"
+  ],
+  "subthemes": [
+    "thoughts",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

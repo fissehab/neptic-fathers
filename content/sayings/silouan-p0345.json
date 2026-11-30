@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0345",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VII, “On Repentance”"
+  },
+  "excerpt": {
+    "text": "Do not murmur, O children of God, because you find life difficult. Only wrestle with sin and entreat help from the Lord, and He will hearken, for He is full of compassion and loves us.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 345,
+      "pdf": 355,
+      "scheme": "printed",
+      "printed_end": 345
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not complain that life is hard; only fight sin and ask the Lord's help, and He will hear you.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "repentance"
+  ],
+  "subthemes": [
+    "never-giving-up",
+    "crying-to-god"
+  ],
+  "day_themes": [
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

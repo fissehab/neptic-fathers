@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0310",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. III, “On Humility”"
+  },
+  "excerpt": {
+    "text": "There is no better way than to live in humility and love. The soul then knows a great peace within her, and will not set herself above her neighbour. If we love our enemies, there will be no place in our souls for pride, for in Christ-like love no one ranks above another. Pride like a burning fire consumes all that is good, whereas the humility of Christ passes description and is sweet.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 310,
+      "pdf": 320,
+      "scheme": "printed",
+      "printed_end": 310
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility and love are the best way: whoever loves his enemies leaves no room for pride, which burns up all good.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "humility-toward-neighbor"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "pride-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

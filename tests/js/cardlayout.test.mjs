@@ -187,10 +187,28 @@ test("theme card is disabled when the three do not fit at 44 px", () => {
   assert.deepEqual(themeFit(themeInput(60, 70, 65), measure), { portrait: false });
 });
 
-test("theme card needs exactly three sayings", () => {
+test("theme card needs three or five sayings", () => {
   const input = themeInput(10, 10, 10);
   input.sayings.pop();
   assert.equal(layoutTheme(input, measure).ok, false);
+  const four = themeInput(5, 5, 5);
+  four.sayings.push({ text: synth(5, 40), attribution: "— Abba Test3, Synthetic Work, 4" });
+  assert.equal(layoutTheme(four, measure).reason, "needs-three-or-five-sayings");
+});
+
+test("theme card with five short sayings: one size, five attributions, four ornaments, 'Five sayings'", () => {
+  const input = themeInput(5, 6, 5);
+  input.sayings.push({ text: synth(6, 31), attribution: "— Abba Test3, Synthetic Work, 4" },
+    { text: synth(5, 32), attribution: "— Abba Test4, Synthetic Work, 5" });
+  const r = layoutTheme(input, measure);
+  assert.equal(r.ok, true, r.reason);
+  assert.equal(r.lines.length, 5);
+  const texts = r.ops.filter((o) => o.t === "text").map((o) => o.text);
+  assert.ok(texts.includes("Five sayings of the Fathers"));
+  assert.ok(texts.includes("— Abba Test4, Synthetic Work, 5"));
+  const sizes = new Set(r.ops.filter((o) => o.t === "text" && o.font.family === "saying").map((o) => o.font.size));
+  assert.equal(sizes.size, 1);
+  for (const o of r.ops.filter((o) => o.t === "text")) assert.ok(o.y <= FORMATS.theme.h - FORMATS.theme.margin);
 });
 
 test("theme card fit is monotone in total length", () => {

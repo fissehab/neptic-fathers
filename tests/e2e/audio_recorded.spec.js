@@ -117,6 +117,8 @@ async function setup(page) {
 
 test("a fully recorded day plays through RecordedProvider and the highlighting advances", async ({ page }) => {
   test.setTimeout(60000);
+  // the full lesson is the default; this test listens in Sayings only mode
+  await page.addInitScript(() => { try { localStorage.setItem("neptic-fathers:audio.mode.day", "sayings"); } catch {} });
   const ctx = await setup(page);
   const play = page.locator(".day-actions [data-listen-play]");
   await expect(play).toBeEnabled();

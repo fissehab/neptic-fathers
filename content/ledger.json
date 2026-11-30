@@ -3,83 +3,83 @@
     {
       "book": "arena",
       "body_words": 94851,
-      "sayings": 20,
-      "saying_words": 1260,
+      "sayings": 42,
+      "saying_words": 2604,
       "commentary_words": 0,
-      "union_words": 1260,
-      "percent": 1.328,
-      "headroom_words": 637,
+      "union_words": 2604,
+      "percent": 2.745,
+      "headroom_words": 6881,
       "status": "ok",
-      "largest_span": 84
+      "largest_span": 98
     },
     {
       "book": "cassian",
       "body_words": 203887,
-      "sayings": 39,
-      "saying_words": 2584,
+      "sayings": 27,
+      "saying_words": 1678,
       "commentary_words": 0,
-      "union_words": 2585,
-      "percent": 1.268,
+      "union_words": 1678,
+      "percent": 0.823,
       "headroom_words": null,
       "status": "PD (no cap)",
-      "largest_span": 111
+      "largest_span": 101
     },
     {
       "book": "chryssavgis",
       "body_words": 48154,
-      "sayings": 4,
-      "saying_words": 205,
+      "sayings": 3,
+      "saying_words": 166,
       "commentary_words": 0,
-      "union_words": 205,
-      "percent": 0.426,
-      "headroom_words": 758,
+      "union_words": 166,
+      "percent": 0.345,
+      "headroom_words": 4649,
       "status": "ok",
       "largest_span": 63
     },
     {
       "book": "isaac",
-      "body_words": 156948,
-      "sayings": 35,
-      "saying_words": 1694,
+      "body_words": 156589,
+      "sayings": 121,
+      "saying_words": 6255,
       "commentary_words": 0,
-      "union_words": 1694,
-      "percent": 1.079,
-      "headroom_words": 1444,
+      "union_words": 6256,
+      "percent": 3.995,
+      "headroom_words": 9402,
       "status": "ok",
-      "largest_span": 77
+      "largest_span": 95
     },
     {
       "book": "isaiah_scetis",
       "body_words": 61069,
-      "sayings": 16,
-      "saying_words": 805,
+      "sayings": 30,
+      "saying_words": 1580,
       "commentary_words": 0,
-      "union_words": 805,
-      "percent": 1.318,
-      "headroom_words": 416,
+      "union_words": 1580,
+      "percent": 2.587,
+      "headroom_words": 4526,
       "status": "ok",
-      "largest_span": 78
+      "largest_span": 89
     },
     {
       "book": "ladder",
       "body_words": 81178,
-      "sayings": 23,
-      "saying_words": 1054,
+      "sayings": 105,
+      "saying_words": 4921,
       "commentary_words": 0,
-      "union_words": 1054,
-      "percent": 1.298,
-      "headroom_words": 569,
-      "status": "ok",
-      "largest_span": 66
+      "union_words": 4921,
+      "percent": 6.062,
+      "headroom_words": 3196,
+      "status": "warn",
+      "largest_span": 99
     },
     {
       "book": "macarius",
       "body_words": 100339,
-      "sayings": 36,
-      "saying_words": 2249,
+      "sayings": 44,
+      "saying_words": 2863,
       "commentary_words": 0,
-      "union_words": 2251,
-      "percent": 2.243,
+      "union_words": 2864,
+      "percent": 2.854,
       "headroom_words": null,
       "status": "PD (no cap)",
       "largest_span": 115
@@ -87,1199 +87,2072 @@
     {
       "book": "mark_counsels",
       "body_words": 74868,
-      "sayings": 14,
-      "saying_words": 592,
+      "sayings": 43,
+      "saying_words": 1613,
       "commentary_words": 0,
-      "union_words": 592,
-      "percent": 0.791,
-      "headroom_words": 905,
+      "union_words": 1613,
+      "percent": 2.154,
+      "headroom_words": 5873,
       "status": "ok",
-      "largest_span": 82
+      "largest_span": 90
     },
     {
       "book": "matthew",
       "body_words": 82864,
-      "sayings": 14,
-      "saying_words": 916,
+      "sayings": 46,
+      "saying_words": 2940,
       "commentary_words": 0,
-      "union_words": 915,
-      "percent": 1.104,
-      "headroom_words": 742,
+      "union_words": 2940,
+      "percent": 3.548,
+      "headroom_words": 5346,
       "status": "ok",
-      "largest_span": 80
+      "largest_span": 98
     },
     {
       "book": "philokalia",
       "body_words": 587433,
-      "sayings": 118,
-      "saying_words": 6779,
+      "sayings": 355,
+      "saying_words": 20391,
       "commentary_words": 0,
-      "union_words": 6779,
-      "percent": 1.154,
-      "headroom_words": 4969,
+      "union_words": 20391,
+      "percent": 3.471,
+      "headroom_words": 38352,
       "status": "ok",
-      "largest_span": 94
+      "largest_span": 100
     },
     {
       "book": "shen_disc",
       "body_words": 13665,
-      "sayings": 1,
-      "saying_words": 63,
+      "sayings": 5,
+      "saying_words": 299,
       "commentary_words": 0,
-      "union_words": 63,
-      "percent": 0.461,
-      "headroom_words": 210,
+      "union_words": 299,
+      "percent": 2.188,
+      "headroom_words": 1067,
       "status": "ok",
-      "largest_span": 63
+      "largest_span": 83
     },
     {
       "book": "shen_faith",
       "body_words": 34302,
-      "sayings": 3,
-      "saying_words": 146,
+      "sayings": 4,
+      "saying_words": 222,
       "commentary_words": 0,
-      "union_words": 146,
-      "percent": 0.426,
-      "headroom_words": 540,
+      "union_words": 222,
+      "percent": 0.647,
+      "headroom_words": 3208,
       "status": "ok",
-      "largest_span": 54
+      "largest_span": 68
     },
     {
       "book": "shen_rep",
       "body_words": 111175,
-      "sayings": 5,
-      "saying_words": 335,
+      "sayings": 15,
+      "saying_words": 1094,
       "commentary_words": 0,
-      "union_words": 335,
-      "percent": 0.301,
-      "headroom_words": 1888,
+      "union_words": 1094,
+      "percent": 0.984,
+      "headroom_words": 10023,
       "status": "ok",
-      "largest_span": 74
+      "largest_span": 96
     },
     {
       "book": "shen_spirit",
       "body_words": 60199,
-      "sayings": 2,
-      "saying_words": 136,
+      "sayings": 12,
+      "saying_words": 753,
       "commentary_words": 0,
-      "union_words": 136,
-      "percent": 0.226,
-      "headroom_words": 1067,
+      "union_words": 753,
+      "percent": 1.251,
+      "headroom_words": 5266,
       "status": "ok",
-      "largest_span": 76
+      "largest_span": 95
     },
     {
       "book": "shen_thanks",
       "body_words": 16038,
-      "sayings": 3,
-      "saying_words": 154,
+      "sayings": 8,
+      "saying_words": 477,
       "commentary_words": 0,
-      "union_words": 154,
-      "percent": 0.96,
-      "headroom_words": 166,
-      "status": "ok",
-      "largest_span": 62
-    },
-    {
-      "book": "shen_wars",
-      "body_words": 42788,
-      "sayings": 4,
-      "saying_words": 304,
-      "commentary_words": 0,
-      "union_words": 304,
-      "percent": 0.71,
-      "headroom_words": 551,
-      "status": "ok",
-      "largest_span": 80
-    },
-    {
-      "book": "silouan",
-      "body_words": 156587,
-      "sayings": 25,
-      "saying_words": 1582,
-      "commentary_words": 0,
-      "union_words": 1582,
-      "percent": 1.01,
-      "headroom_words": 1549,
+      "union_words": 477,
+      "percent": 2.974,
+      "headroom_words": 1126,
       "status": "ok",
       "largest_span": 88
     },
     {
+      "book": "shen_wars",
+      "body_words": 42788,
+      "sayings": 3,
+      "saying_words": 211,
+      "commentary_words": 0,
+      "union_words": 211,
+      "percent": 0.493,
+      "headroom_words": 4067,
+      "status": "ok",
+      "largest_span": 75
+    },
+    {
+      "book": "silouan",
+      "body_words": 156587,
+      "sayings": 84,
+      "saying_words": 5023,
+      "commentary_words": 0,
+      "union_words": 5022,
+      "percent": 3.207,
+      "headroom_words": 10636,
+      "status": "ok",
+      "largest_span": 99
+    },
+    {
+      "book": "thaddeus",
+      "body_words": 59818,
+      "sayings": 137,
+      "saying_words": 7430,
+      "commentary_words": 0,
+      "union_words": 7430,
+      "percent": 12.421,
+      "headroom_words": 2739,
+      "status": "warn",
+      "largest_span": 92
+    },
+    {
       "book": "theophan_spiritual_life",
       "body_words": 93839,
-      "sayings": 22,
-      "saying_words": 1288,
+      "sayings": 74,
+      "saying_words": 4118,
       "commentary_words": 0,
-      "union_words": 1288,
-      "percent": 1.373,
-      "headroom_words": 588,
+      "union_words": 4116,
+      "percent": 4.386,
+      "headroom_words": 5267,
       "status": "ok",
       "largest_span": 91
     },
     {
       "book": "unseen_warfare",
       "body_words": 83153,
-      "sayings": 12,
-      "saying_words": 722,
+      "sayings": 46,
+      "saying_words": 2545,
       "commentary_words": 0,
-      "union_words": 722,
-      "percent": 0.868,
-      "headroom_words": 941,
+      "union_words": 2545,
+      "percent": 3.061,
+      "headroom_words": 5770,
       "status": "ok",
-      "largest_span": 87
+      "largest_span": 100
     },
     {
       "book": "ward",
       "body_words": 93496,
-      "sayings": 45,
-      "saying_words": 1852,
+      "sayings": 146,
+      "saying_words": 6886,
       "commentary_words": 0,
-      "union_words": 1852,
-      "percent": 1.981,
-      "headroom_words": 17,
+      "union_words": 6888,
+      "percent": 7.367,
+      "headroom_words": 2461,
       "status": "warn",
-      "largest_span": 97
+      "largest_span": 99
     }
   ],
   "days": [
     {
-      "id": "asceticism-01",
-      "saying_words": 174,
-      "copyrighted_words": 103,
-      "rsv_words": 10,
-      "own_words": 390
-    },
-    {
-      "id": "asceticism-02",
-      "saying_words": 185,
-      "copyrighted_words": 156,
-      "rsv_words": 31,
-      "own_words": 366
-    },
-    {
-      "id": "asceticism-03",
-      "saying_words": 174,
-      "copyrighted_words": 191,
+      "id": "asceticism-21",
+      "saying_words": 279,
+      "copyrighted_words": 296,
       "rsv_words": 17,
-      "own_words": 361
+      "own_words": 512
     },
     {
-      "id": "asceticism-04",
-      "saying_words": 176,
-      "copyrighted_words": 151,
-      "rsv_words": 22,
-      "own_words": 347
+      "id": "asceticism-22",
+      "saying_words": 237,
+      "copyrighted_words": 250,
+      "rsv_words": 13,
+      "own_words": 503
     },
     {
-      "id": "asceticism-05",
-      "saying_words": 177,
-      "copyrighted_words": 186,
-      "rsv_words": 9,
-      "own_words": 342
+      "id": "asceticism-24",
+      "saying_words": 300,
+      "copyrighted_words": 314,
+      "rsv_words": 14,
+      "own_words": 552
     },
     {
-      "id": "asceticism-06",
-      "saying_words": 210,
-      "copyrighted_words": 153,
-      "rsv_words": 30,
-      "own_words": 327
+      "id": "asceticism-25",
+      "saying_words": 282,
+      "copyrighted_words": 307,
+      "rsv_words": 25,
+      "own_words": 540
     },
     {
-      "id": "asceticism-07",
-      "saying_words": 153,
-      "copyrighted_words": 149,
+      "id": "asceticism-26",
+      "saying_words": 243,
+      "copyrighted_words": 259,
+      "rsv_words": 16,
+      "own_words": 609
+    },
+    {
+      "id": "asceticism-27",
+      "saying_words": 293,
+      "copyrighted_words": 325,
+      "rsv_words": 32,
+      "own_words": 580
+    },
+    {
+      "id": "asceticism-28",
+      "saying_words": 203,
+      "copyrighted_words": 216,
+      "rsv_words": 13,
+      "own_words": 513
+    },
+    {
+      "id": "asceticism-29",
+      "saying_words": 317,
+      "copyrighted_words": 330,
+      "rsv_words": 13,
+      "own_words": 558
+    },
+    {
+      "id": "asceticism-30",
+      "saying_words": 291,
+      "copyrighted_words": 316,
+      "rsv_words": 25,
+      "own_words": 547
+    },
+    {
+      "id": "asceticism-31",
+      "saying_words": 308,
+      "copyrighted_words": 319,
+      "rsv_words": 11,
+      "own_words": 558
+    },
+    {
+      "id": "asceticism-32",
+      "saying_words": 247,
+      "copyrighted_words": 198,
+      "rsv_words": 13,
+      "own_words": 527
+    },
+    {
+      "id": "asceticism-34",
+      "saying_words": 353,
+      "copyrighted_words": 379,
       "rsv_words": 26,
-      "own_words": 353
+      "own_words": 556
     },
     {
-      "id": "asceticism-08",
-      "saying_words": 137,
-      "copyrighted_words": 72,
-      "rsv_words": 31,
-      "own_words": 370
-    },
-    {
-      "id": "asceticism-09",
-      "saying_words": 147,
-      "copyrighted_words": 130,
-      "rsv_words": 27,
-      "own_words": 378
-    },
-    {
-      "id": "asceticism-10",
-      "saying_words": 188,
-      "copyrighted_words": 161,
-      "rsv_words": 35,
-      "own_words": 366
-    },
-    {
-      "id": "asceticism-11",
-      "saying_words": 143,
-      "copyrighted_words": 137,
-      "rsv_words": 20,
-      "own_words": 376
+      "id": "asceticism-35",
+      "saying_words": 326,
+      "copyrighted_words": 363,
+      "rsv_words": 37,
+      "own_words": 539
     },
     {
       "id": "feast-antony-great",
-      "saying_words": 164,
-      "copyrighted_words": 178,
-      "rsv_words": 14,
-      "own_words": 363
+      "saying_words": 252,
+      "copyrighted_words": 286,
+      "rsv_words": 34,
+      "own_words": 521
     },
     {
       "id": "feast-arsenius-great",
-      "saying_words": 155,
-      "copyrighted_words": 155,
-      "rsv_words": 0,
-      "own_words": 350
+      "saying_words": 180,
+      "copyrighted_words": 193,
+      "rsv_words": 13,
+      "own_words": 501
     },
     {
       "id": "feast-bessarion",
-      "saying_words": 164,
-      "copyrighted_words": 119,
-      "rsv_words": 32,
-      "own_words": 361
+      "saying_words": 260,
+      "copyrighted_words": 274,
+      "rsv_words": 14,
+      "own_words": 581
     },
     {
       "id": "feast-epiphanius-cyprus",
-      "saying_words": 181,
-      "copyrighted_words": 183,
-      "rsv_words": 2,
-      "own_words": 331
+      "saying_words": 253,
+      "copyrighted_words": 283,
+      "rsv_words": 30,
+      "own_words": 499
     },
     {
       "id": "feast-isaac-kellia",
-      "saying_words": 192,
-      "copyrighted_words": 220,
-      "rsv_words": 28,
-      "own_words": 347
+      "saying_words": 222,
+      "copyrighted_words": 245,
+      "rsv_words": 23,
+      "own_words": 513
     },
     {
       "id": "feast-john-dwarf",
-      "saying_words": 146,
-      "copyrighted_words": 81,
-      "rsv_words": 14,
-      "own_words": 370
+      "saying_words": 201,
+      "copyrighted_words": 225,
+      "rsv_words": 24,
+      "own_words": 486
     },
     {
       "id": "feast-macarius-alexandria",
-      "saying_words": 183,
-      "copyrighted_words": 220,
-      "rsv_words": 37,
-      "own_words": 330
+      "saying_words": 276,
+      "copyrighted_words": 305,
+      "rsv_words": 29,
+      "own_words": 561
     },
     {
       "id": "feast-macarius-great",
-      "saying_words": 160,
-      "copyrighted_words": 198,
-      "rsv_words": 38,
-      "own_words": 357
+      "saying_words": 370,
+      "copyrighted_words": 388,
+      "rsv_words": 18,
+      "own_words": 589
     },
     {
       "id": "feast-moses-black",
-      "saying_words": 206,
-      "copyrighted_words": 244,
-      "rsv_words": 38,
-      "own_words": 371
+      "saying_words": 320,
+      "copyrighted_words": 345,
+      "rsv_words": 25,
+      "own_words": 545
     },
     {
       "id": "feast-poemen",
-      "saying_words": 161,
-      "copyrighted_words": 168,
-      "rsv_words": 7,
-      "own_words": 342
+      "saying_words": 270,
+      "copyrighted_words": 291,
+      "rsv_words": 21,
+      "own_words": 548
     },
     {
       "id": "feast-sarah",
-      "saying_words": 134,
-      "copyrighted_words": 157,
-      "rsv_words": 23,
-      "own_words": 368
+      "saying_words": 271,
+      "copyrighted_words": 295,
+      "rsv_words": 24,
+      "own_words": 506
     },
     {
       "id": "feast-silvanus",
-      "saying_words": 168,
-      "copyrighted_words": 168,
-      "rsv_words": 0,
-      "own_words": 345
+      "saying_words": 258,
+      "copyrighted_words": 269,
+      "rsv_words": 11,
+      "own_words": 553
     },
     {
       "id": "feast-theodora",
-      "saying_words": 155,
-      "copyrighted_words": 165,
-      "rsv_words": 10,
-      "own_words": 359
+      "saying_words": 288,
+      "copyrighted_words": 304,
+      "rsv_words": 16,
+      "own_words": 511
     },
     {
       "id": "feast-theophilus-alexandria",
-      "saying_words": 159,
-      "copyrighted_words": 175,
-      "rsv_words": 16,
-      "own_words": 361
+      "saying_words": 289,
+      "copyrighted_words": 302,
+      "rsv_words": 13,
+      "own_words": 541
     },
     {
       "id": "holyweek-1",
-      "saying_words": 136,
-      "copyrighted_words": 149,
-      "rsv_words": 13,
-      "own_words": 384
+      "saying_words": 255,
+      "copyrighted_words": 228,
+      "rsv_words": 45,
+      "own_words": 586
     },
     {
       "id": "holyweek-2",
-      "saying_words": 202,
-      "copyrighted_words": 222,
-      "rsv_words": 20,
-      "own_words": 366
+      "saying_words": 291,
+      "copyrighted_words": 302,
+      "rsv_words": 11,
+      "own_words": 551
     },
     {
       "id": "holyweek-3",
-      "saying_words": 158,
-      "copyrighted_words": 169,
-      "rsv_words": 11,
-      "own_words": 362
+      "saying_words": 216,
+      "copyrighted_words": 234,
+      "rsv_words": 18,
+      "own_words": 524
     },
     {
       "id": "holyweek-4",
-      "saying_words": 162,
-      "copyrighted_words": 169,
-      "rsv_words": 7,
-      "own_words": 346
+      "saying_words": 303,
+      "copyrighted_words": 314,
+      "rsv_words": 11,
+      "own_words": 565
     },
     {
       "id": "holyweek-5",
-      "saying_words": 140,
-      "copyrighted_words": 115,
-      "rsv_words": 35,
-      "own_words": 368
+      "saying_words": 364,
+      "copyrighted_words": 324,
+      "rsv_words": 20,
+      "own_words": 544
     },
     {
       "id": "holyweek-6",
-      "saying_words": 176,
-      "copyrighted_words": 142,
-      "rsv_words": 33,
-      "own_words": 344
+      "saying_words": 321,
+      "copyrighted_words": 289,
+      "rsv_words": 35,
+      "own_words": 602
     },
     {
       "id": "holyweek-7",
-      "saying_words": 176,
-      "copyrighted_words": 189,
-      "rsv_words": 13,
-      "own_words": 358
-    },
-    {
-      "id": "humility-01",
-      "saying_words": 130,
-      "copyrighted_words": 159,
-      "rsv_words": 29,
-      "own_words": 380
-    },
-    {
-      "id": "humility-02",
-      "saying_words": 185,
-      "copyrighted_words": 141,
-      "rsv_words": 19,
-      "own_words": 343
-    },
-    {
-      "id": "humility-03",
-      "saying_words": 173,
-      "copyrighted_words": 164,
-      "rsv_words": 22,
-      "own_words": 342
-    },
-    {
-      "id": "humility-04",
-      "saying_words": 142,
-      "copyrighted_words": 81,
-      "rsv_words": 16,
-      "own_words": 370
-    },
-    {
-      "id": "humility-05",
-      "saying_words": 175,
-      "copyrighted_words": 107,
-      "rsv_words": 11,
-      "own_words": 336
-    },
-    {
-      "id": "humility-06",
-      "saying_words": 154,
-      "copyrighted_words": 170,
-      "rsv_words": 16,
-      "own_words": 366
-    },
-    {
-      "id": "humility-07",
-      "saying_words": 196,
-      "copyrighted_words": 117,
-      "rsv_words": 18,
-      "own_words": 368
-    },
-    {
-      "id": "humility-08",
-      "saying_words": 130,
-      "copyrighted_words": 152,
-      "rsv_words": 22,
-      "own_words": 383
-    },
-    {
-      "id": "humility-09",
-      "saying_words": 118,
-      "copyrighted_words": 118,
+      "saying_words": 326,
+      "copyrighted_words": 326,
       "rsv_words": 0,
-      "own_words": 404
+      "own_words": 554
     },
     {
-      "id": "humility-10",
-      "saying_words": 165,
-      "copyrighted_words": 98,
+      "id": "humility-21",
+      "saying_words": 233,
+      "copyrighted_words": 255,
       "rsv_words": 22,
-      "own_words": 367
+      "own_words": 519
     },
     {
-      "id": "humility-11",
-      "saying_words": 195,
-      "copyrighted_words": 136,
-      "rsv_words": 50,
-      "own_words": 375
-    },
-    {
-      "id": "love-01",
-      "saying_words": 183,
-      "copyrighted_words": 209,
-      "rsv_words": 26,
-      "own_words": 363
-    },
-    {
-      "id": "love-02",
-      "saying_words": 110,
-      "copyrighted_words": 133,
-      "rsv_words": 23,
-      "own_words": 401
-    },
-    {
-      "id": "love-03",
-      "saying_words": 207,
-      "copyrighted_words": 218,
-      "rsv_words": 11,
-      "own_words": 364
-    },
-    {
-      "id": "love-04",
-      "saying_words": 159,
-      "copyrighted_words": 141,
-      "rsv_words": 29,
-      "own_words": 349
-    },
-    {
-      "id": "love-05",
-      "saying_words": 91,
-      "copyrighted_words": 108,
-      "rsv_words": 17,
-      "own_words": 414
-    },
-    {
-      "id": "love-06",
-      "saying_words": 157,
-      "copyrighted_words": 127,
-      "rsv_words": 32,
-      "own_words": 382
-    },
-    {
-      "id": "love-07",
-      "saying_words": 193,
-      "copyrighted_words": 241,
-      "rsv_words": 48,
-      "own_words": 374
-    },
-    {
-      "id": "love-08",
-      "saying_words": 175,
-      "copyrighted_words": 188,
-      "rsv_words": 13,
-      "own_words": 391
-    },
-    {
-      "id": "love-09",
-      "saying_words": 145,
-      "copyrighted_words": 101,
+      "id": "humility-22",
+      "saying_words": 292,
+      "copyrighted_words": 314,
       "rsv_words": 22,
-      "own_words": 373
+      "own_words": 521
     },
     {
-      "id": "love-10",
-      "saying_words": 149,
-      "copyrighted_words": 86,
-      "rsv_words": 27,
-      "own_words": 379
+      "id": "humility-23",
+      "saying_words": 283,
+      "copyrighted_words": 308,
+      "rsv_words": 25,
+      "own_words": 557
     },
     {
-      "id": "love-11",
-      "saying_words": 177,
-      "copyrighted_words": 74,
-      "rsv_words": 12,
-      "own_words": 348
+      "id": "humility-24",
+      "saying_words": 314,
+      "copyrighted_words": 338,
+      "rsv_words": 24,
+      "own_words": 560
     },
     {
-      "id": "love-12",
-      "saying_words": 165,
-      "copyrighted_words": 200,
-      "rsv_words": 35,
-      "own_words": 379
+      "id": "humility-25",
+      "saying_words": 246,
+      "copyrighted_words": 261,
+      "rsv_words": 15,
+      "own_words": 535
     },
     {
-      "id": "love-14",
-      "saying_words": 143,
-      "copyrighted_words": 195,
-      "rsv_words": 52,
-      "own_words": 357
-    },
-    {
-      "id": "love-15",
-      "saying_words": 178,
-      "copyrighted_words": 124,
+      "id": "humility-27",
+      "saying_words": 197,
+      "copyrighted_words": 204,
       "rsv_words": 7,
-      "own_words": 387
+      "own_words": 543
+    },
+    {
+      "id": "humility-28",
+      "saying_words": 203,
+      "copyrighted_words": 249,
+      "rsv_words": 46,
+      "own_words": 527
+    },
+    {
+      "id": "humility-29",
+      "saying_words": 238,
+      "copyrighted_words": 263,
+      "rsv_words": 25,
+      "own_words": 495
+    },
+    {
+      "id": "humility-30",
+      "saying_words": 224,
+      "copyrighted_words": 242,
+      "rsv_words": 18,
+      "own_words": 514
+    },
+    {
+      "id": "humility-31",
+      "saying_words": 245,
+      "copyrighted_words": 263,
+      "rsv_words": 18,
+      "own_words": 500
+    },
+    {
+      "id": "humility-32",
+      "saying_words": 341,
+      "copyrighted_words": 341,
+      "rsv_words": 0,
+      "own_words": 522
+    },
+    {
+      "id": "humility-33",
+      "saying_words": 187,
+      "copyrighted_words": 206,
+      "rsv_words": 19,
+      "own_words": 505
+    },
+    {
+      "id": "humility-34",
+      "saying_words": 210,
+      "copyrighted_words": 210,
+      "rsv_words": 0,
+      "own_words": 541
+    },
+    {
+      "id": "humility-35",
+      "saying_words": 278,
+      "copyrighted_words": 303,
+      "rsv_words": 25,
+      "own_words": 542
+    },
+    {
+      "id": "humility-36",
+      "saying_words": 278,
+      "copyrighted_words": 303,
+      "rsv_words": 25,
+      "own_words": 500
+    },
+    {
+      "id": "humility-37",
+      "saying_words": 272,
+      "copyrighted_words": 272,
+      "rsv_words": 0,
+      "own_words": 548
+    },
+    {
+      "id": "humility-38",
+      "saying_words": 286,
+      "copyrighted_words": 298,
+      "rsv_words": 12,
+      "own_words": 589
+    },
+    {
+      "id": "humility-39",
+      "saying_words": 298,
+      "copyrighted_words": 319,
+      "rsv_words": 21,
+      "own_words": 589
+    },
+    {
+      "id": "humility-40",
+      "saying_words": 246,
+      "copyrighted_words": 239,
+      "rsv_words": 24,
+      "own_words": 531
+    },
+    {
+      "id": "humility-41",
+      "saying_words": 304,
+      "copyrighted_words": 320,
+      "rsv_words": 16,
+      "own_words": 536
+    },
+    {
+      "id": "humility-42",
+      "saying_words": 340,
+      "copyrighted_words": 368,
+      "rsv_words": 28,
+      "own_words": 560
+    },
+    {
+      "id": "humility-43",
+      "saying_words": 255,
+      "copyrighted_words": 268,
+      "rsv_words": 13,
+      "own_words": 537
+    },
+    {
+      "id": "humility-44",
+      "saying_words": 277,
+      "copyrighted_words": 289,
+      "rsv_words": 12,
+      "own_words": 527
+    },
+    {
+      "id": "humility-46",
+      "saying_words": 181,
+      "copyrighted_words": 195,
+      "rsv_words": 14,
+      "own_words": 502
+    },
+    {
+      "id": "humility-47",
+      "saying_words": 222,
+      "copyrighted_words": 241,
+      "rsv_words": 19,
+      "own_words": 490
+    },
+    {
+      "id": "humility-48",
+      "saying_words": 239,
+      "copyrighted_words": 257,
+      "rsv_words": 18,
+      "own_words": 537
+    },
+    {
+      "id": "humility-50",
+      "saying_words": 227,
+      "copyrighted_words": 158,
+      "rsv_words": 0,
+      "own_words": 509
+    },
+    {
+      "id": "humility-51",
+      "saying_words": 272,
+      "copyrighted_words": 272,
+      "rsv_words": 0,
+      "own_words": 546
+    },
+    {
+      "id": "humility-52",
+      "saying_words": 269,
+      "copyrighted_words": 294,
+      "rsv_words": 25,
+      "own_words": 516
+    },
+    {
+      "id": "humility-53",
+      "saying_words": 251,
+      "copyrighted_words": 251,
+      "rsv_words": 0,
+      "own_words": 539
+    },
+    {
+      "id": "humility-54",
+      "saying_words": 328,
+      "copyrighted_words": 328,
+      "rsv_words": 0,
+      "own_words": 530
+    },
+    {
+      "id": "humility-56",
+      "saying_words": 256,
+      "copyrighted_words": 281,
+      "rsv_words": 25,
+      "own_words": 507
+    },
+    {
+      "id": "humility-57",
+      "saying_words": 203,
+      "copyrighted_words": 233,
+      "rsv_words": 30,
+      "own_words": 562
+    },
+    {
+      "id": "humility-58",
+      "saying_words": 254,
+      "copyrighted_words": 213,
+      "rsv_words": 25,
+      "own_words": 551
+    },
+    {
+      "id": "love-21",
+      "saying_words": 310,
+      "copyrighted_words": 245,
+      "rsv_words": 18,
+      "own_words": 545
+    },
+    {
+      "id": "love-23",
+      "saying_words": 290,
+      "copyrighted_words": 338,
+      "rsv_words": 48,
+      "own_words": 531
+    },
+    {
+      "id": "love-24",
+      "saying_words": 257,
+      "copyrighted_words": 278,
+      "rsv_words": 21,
+      "own_words": 524
+    },
+    {
+      "id": "love-25",
+      "saying_words": 274,
+      "copyrighted_words": 289,
+      "rsv_words": 15,
+      "own_words": 522
+    },
+    {
+      "id": "love-26",
+      "saying_words": 327,
+      "copyrighted_words": 362,
+      "rsv_words": 35,
+      "own_words": 553
+    },
+    {
+      "id": "love-27",
+      "saying_words": 215,
+      "copyrighted_words": 226,
+      "rsv_words": 11,
+      "own_words": 542
+    },
+    {
+      "id": "love-28",
+      "saying_words": 251,
+      "copyrighted_words": 260,
+      "rsv_words": 9,
+      "own_words": 505
+    },
+    {
+      "id": "love-29",
+      "saying_words": 303,
+      "copyrighted_words": 272,
+      "rsv_words": 7,
+      "own_words": 595
+    },
+    {
+      "id": "love-30",
+      "saying_words": 219,
+      "copyrighted_words": 238,
+      "rsv_words": 19,
+      "own_words": 595
+    },
+    {
+      "id": "love-31",
+      "saying_words": 258,
+      "copyrighted_words": 258,
+      "rsv_words": 0,
+      "own_words": 557
+    },
+    {
+      "id": "love-32",
+      "saying_words": 315,
+      "copyrighted_words": 270,
+      "rsv_words": 23,
+      "own_words": 577
+    },
+    {
+      "id": "love-33",
+      "saying_words": 274,
+      "copyrighted_words": 240,
+      "rsv_words": 32,
+      "own_words": 554
+    },
+    {
+      "id": "love-35",
+      "saying_words": 271,
+      "copyrighted_words": 282,
+      "rsv_words": 11,
+      "own_words": 584
+    },
+    {
+      "id": "love-36",
+      "saying_words": 234,
+      "copyrighted_words": 203,
+      "rsv_words": 16,
+      "own_words": 580
+    },
+    {
+      "id": "love-37",
+      "saying_words": 265,
+      "copyrighted_words": 272,
+      "rsv_words": 7,
+      "own_words": 555
+    },
+    {
+      "id": "love-38",
+      "saying_words": 305,
+      "copyrighted_words": 327,
+      "rsv_words": 22,
+      "own_words": 534
+    },
+    {
+      "id": "love-39",
+      "saying_words": 251,
+      "copyrighted_words": 251,
+      "rsv_words": 0,
+      "own_words": 553
+    },
+    {
+      "id": "love-40",
+      "saying_words": 223,
+      "copyrighted_words": 233,
+      "rsv_words": 10,
+      "own_words": 555
+    },
+    {
+      "id": "love-41",
+      "saying_words": 186,
+      "copyrighted_words": 190,
+      "rsv_words": 4,
+      "own_words": 562
+    },
+    {
+      "id": "love-42",
+      "saying_words": 262,
+      "copyrighted_words": 273,
+      "rsv_words": 11,
+      "own_words": 567
+    },
+    {
+      "id": "love-43",
+      "saying_words": 275,
+      "copyrighted_words": 290,
+      "rsv_words": 15,
+      "own_words": 578
+    },
+    {
+      "id": "love-44",
+      "saying_words": 274,
+      "copyrighted_words": 231,
+      "rsv_words": 10,
+      "own_words": 555
+    },
+    {
+      "id": "love-45",
+      "saying_words": 267,
+      "copyrighted_words": 302,
+      "rsv_words": 35,
+      "own_words": 538
+    },
+    {
+      "id": "love-46",
+      "saying_words": 380,
+      "copyrighted_words": 398,
+      "rsv_words": 18,
+      "own_words": 559
+    },
+    {
+      "id": "love-47",
+      "saying_words": 281,
+      "copyrighted_words": 311,
+      "rsv_words": 30,
+      "own_words": 563
+    },
+    {
+      "id": "love-48",
+      "saying_words": 252,
+      "copyrighted_words": 268,
+      "rsv_words": 16,
+      "own_words": 555
+    },
+    {
+      "id": "love-49",
+      "saying_words": 259,
+      "copyrighted_words": 200,
+      "rsv_words": 12,
+      "own_words": 556
+    },
+    {
+      "id": "love-50",
+      "saying_words": 236,
+      "copyrighted_words": 262,
+      "rsv_words": 26,
+      "own_words": 549
+    },
+    {
+      "id": "love-51",
+      "saying_words": 376,
+      "copyrighted_words": 386,
+      "rsv_words": 10,
+      "own_words": 572
+    },
+    {
+      "id": "love-52",
+      "saying_words": 242,
+      "copyrighted_words": 208,
+      "rsv_words": 14,
+      "own_words": 532
+    },
+    {
+      "id": "love-53",
+      "saying_words": 255,
+      "copyrighted_words": 255,
+      "rsv_words": 0,
+      "own_words": 566
+    },
+    {
+      "id": "love-55",
+      "saying_words": 241,
+      "copyrighted_words": 256,
+      "rsv_words": 15,
+      "own_words": 565
+    },
+    {
+      "id": "love-56",
+      "saying_words": 320,
+      "copyrighted_words": 328,
+      "rsv_words": 8,
+      "own_words": 568
+    },
+    {
+      "id": "love-58",
+      "saying_words": 317,
+      "copyrighted_words": 230,
+      "rsv_words": 11,
+      "own_words": 554
     },
     {
       "id": "pascha",
-      "saying_words": 128,
-      "copyrighted_words": 147,
+      "saying_words": 272,
+      "copyrighted_words": 291,
       "rsv_words": 19,
-      "own_words": 404
+      "own_words": 588
     },
     {
-      "id": "passions-virtues-01",
-      "saying_words": 170,
-      "copyrighted_words": 225,
-      "rsv_words": 55,
-      "own_words": 364
-    },
-    {
-      "id": "passions-virtues-02",
-      "saying_words": 201,
-      "copyrighted_words": 243,
-      "rsv_words": 42,
-      "own_words": 371
-    },
-    {
-      "id": "passions-virtues-03",
-      "saying_words": 160,
-      "copyrighted_words": 111,
-      "rsv_words": 12,
-      "own_words": 349
-    },
-    {
-      "id": "passions-virtues-04",
-      "saying_words": 148,
-      "copyrighted_words": 173,
-      "rsv_words": 25,
-      "own_words": 369
-    },
-    {
-      "id": "passions-virtues-05",
-      "saying_words": 153,
-      "copyrighted_words": 64,
-      "rsv_words": 0,
-      "own_words": 359
-    },
-    {
-      "id": "passions-virtues-06",
-      "saying_words": 164,
-      "copyrighted_words": 184,
-      "rsv_words": 20,
-      "own_words": 353
-    },
-    {
-      "id": "passions-virtues-07",
-      "saying_words": 188,
-      "copyrighted_words": 218,
-      "rsv_words": 30,
-      "own_words": 367
-    },
-    {
-      "id": "passions-virtues-08",
+      "id": "passions-virtues-21",
       "saying_words": 210,
-      "copyrighted_words": 223,
-      "rsv_words": 13,
-      "own_words": 388
+      "copyrighted_words": 210,
+      "rsv_words": 0,
+      "own_words": 519
     },
     {
-      "id": "passions-virtues-09",
-      "saying_words": 178,
-      "copyrighted_words": 182,
-      "rsv_words": 4,
-      "own_words": 388
-    },
-    {
-      "id": "passions-virtues-10",
-      "saying_words": 209,
-      "copyrighted_words": 133,
+      "id": "passions-virtues-22",
+      "saying_words": 238,
+      "copyrighted_words": 263,
       "rsv_words": 25,
-      "own_words": 391
+      "own_words": 512
     },
     {
-      "id": "prayer-01",
-      "saying_words": 165,
-      "copyrighted_words": 177,
-      "rsv_words": 12,
-      "own_words": 369
+      "id": "passions-virtues-23",
+      "saying_words": 189,
+      "copyrighted_words": 214,
+      "rsv_words": 25,
+      "own_words": 529
     },
     {
-      "id": "prayer-02",
-      "saying_words": 176,
-      "copyrighted_words": 186,
-      "rsv_words": 10,
-      "own_words": 370
+      "id": "passions-virtues-24",
+      "saying_words": 327,
+      "copyrighted_words": 243,
+      "rsv_words": 5,
+      "own_words": 535
     },
     {
-      "id": "prayer-03",
-      "saying_words": 173,
-      "copyrighted_words": 140,
-      "rsv_words": 9,
-      "own_words": 371
+      "id": "passions-virtues-25",
+      "saying_words": 221,
+      "copyrighted_words": 244,
+      "rsv_words": 23,
+      "own_words": 516
     },
     {
-      "id": "prayer-04",
-      "saying_words": 200,
-      "copyrighted_words": 121,
-      "rsv_words": 10,
-      "own_words": 397
+      "id": "passions-virtues-26",
+      "saying_words": 233,
+      "copyrighted_words": 244,
+      "rsv_words": 11,
+      "own_words": 553
     },
     {
-      "id": "prayer-05",
-      "saying_words": 115,
-      "copyrighted_words": 139,
-      "rsv_words": 24,
-      "own_words": 400
+      "id": "passions-virtues-28",
+      "saying_words": 322,
+      "copyrighted_words": 240,
+      "rsv_words": 19,
+      "own_words": 569
     },
     {
-      "id": "prayer-06",
-      "saying_words": 185,
-      "copyrighted_words": 213,
-      "rsv_words": 28,
-      "own_words": 355
+      "id": "passions-virtues-29",
+      "saying_words": 300,
+      "copyrighted_words": 327,
+      "rsv_words": 27,
+      "own_words": 572
     },
     {
-      "id": "prayer-07",
-      "saying_words": 182,
-      "copyrighted_words": 145,
-      "rsv_words": 2,
-      "own_words": 373
+      "id": "passions-virtues-30",
+      "saying_words": 233,
+      "copyrighted_words": 266,
+      "rsv_words": 33,
+      "own_words": 537
     },
     {
-      "id": "prayer-08",
-      "saying_words": 136,
-      "copyrighted_words": 178,
-      "rsv_words": 42,
-      "own_words": 381
+      "id": "passions-virtues-31",
+      "saying_words": 269,
+      "copyrighted_words": 287,
+      "rsv_words": 18,
+      "own_words": 559
     },
     {
-      "id": "prayer-09",
-      "saying_words": 166,
-      "copyrighted_words": 145,
-      "rsv_words": 10,
-      "own_words": 381
+      "id": "passions-virtues-32",
+      "saying_words": 276,
+      "copyrighted_words": 287,
+      "rsv_words": 11,
+      "own_words": 556
     },
     {
-      "id": "prayer-10",
-      "saying_words": 191,
-      "copyrighted_words": 106,
-      "rsv_words": 0,
-      "own_words": 343
-    },
-    {
-      "id": "prayer-11",
-      "saying_words": 188,
-      "copyrighted_words": 108,
-      "rsv_words": 0,
-      "own_words": 369
-    },
-    {
-      "id": "prayer-12",
-      "saying_words": 188,
-      "copyrighted_words": 156,
+      "id": "passions-virtues-33",
+      "saying_words": 271,
+      "copyrighted_words": 240,
       "rsv_words": 21,
-      "own_words": 336
+      "own_words": 609
     },
     {
-      "id": "prayer-13",
-      "saying_words": 174,
-      "copyrighted_words": 113,
-      "rsv_words": 14,
-      "own_words": 376
+      "id": "passions-virtues-34",
+      "saying_words": 278,
+      "copyrighted_words": 286,
+      "rsv_words": 8,
+      "own_words": 543
     },
     {
-      "id": "prayer-14",
-      "saying_words": 190,
-      "copyrighted_words": 197,
-      "rsv_words": 7,
-      "own_words": 347
+      "id": "passions-virtues-35",
+      "saying_words": 308,
+      "copyrighted_words": 330,
+      "rsv_words": 22,
+      "own_words": 596
     },
     {
-      "id": "prayer-15",
-      "saying_words": 205,
-      "copyrighted_words": 172,
-      "rsv_words": 35,
-      "own_words": 342
+      "id": "passions-virtues-36",
+      "saying_words": 310,
+      "copyrighted_words": 328,
+      "rsv_words": 18,
+      "own_words": 582
     },
     {
-      "id": "prayer-16",
-      "saying_words": 139,
-      "copyrighted_words": 149,
-      "rsv_words": 10,
-      "own_words": 370
+      "id": "passions-virtues-37",
+      "saying_words": 299,
+      "copyrighted_words": 299,
+      "rsv_words": 0,
+      "own_words": 570
     },
     {
-      "id": "prayer-17",
-      "saying_words": 175,
-      "copyrighted_words": 127,
-      "rsv_words": 20,
-      "own_words": 362
+      "id": "passions-virtues-39",
+      "saying_words": 311,
+      "copyrighted_words": 311,
+      "rsv_words": 0,
+      "own_words": 578
     },
     {
-      "id": "purity-of-heart-01",
-      "saying_words": 116,
-      "copyrighted_words": 133,
+      "id": "passions-virtues-40",
+      "saying_words": 309,
+      "copyrighted_words": 233,
+      "rsv_words": 11,
+      "own_words": 561
+    },
+    {
+      "id": "passions-virtues-41",
+      "saying_words": 210,
+      "copyrighted_words": 233,
+      "rsv_words": 23,
+      "own_words": 516
+    },
+    {
+      "id": "passions-virtues-42",
+      "saying_words": 235,
+      "copyrighted_words": 235,
+      "rsv_words": 0,
+      "own_words": 596
+    },
+    {
+      "id": "passions-virtues-44",
+      "saying_words": 251,
+      "copyrighted_words": 268,
       "rsv_words": 17,
-      "own_words": 402
+      "own_words": 603
     },
     {
-      "id": "purity-of-heart-02",
-      "saying_words": 139,
-      "copyrighted_words": 123,
-      "rsv_words": 11,
-      "own_words": 384
+      "id": "passions-virtues-45",
+      "saying_words": 279,
+      "copyrighted_words": 255,
+      "rsv_words": 34,
+      "own_words": 554
     },
     {
-      "id": "purity-of-heart-03",
-      "saying_words": 193,
-      "copyrighted_words": 155,
-      "rsv_words": 11,
-      "own_words": 355
-    },
-    {
-      "id": "purity-of-heart-04",
-      "saying_words": 202,
-      "copyrighted_words": 75,
+      "id": "passions-virtues-46",
+      "saying_words": 249,
+      "copyrighted_words": 274,
       "rsv_words": 25,
-      "own_words": 357
+      "own_words": 545
     },
     {
-      "id": "purity-of-heart-05",
-      "saying_words": 187,
-      "copyrighted_words": 193,
-      "rsv_words": 47,
-      "own_words": 367
+      "id": "prayer-21",
+      "saying_words": 277,
+      "copyrighted_words": 287,
+      "rsv_words": 10,
+      "own_words": 575
     },
     {
-      "id": "purity-of-heart-06",
-      "saying_words": 178,
+      "id": "prayer-22",
+      "saying_words": 304,
+      "copyrighted_words": 336,
+      "rsv_words": 32,
+      "own_words": 570
+    },
+    {
+      "id": "prayer-23",
+      "saying_words": 269,
+      "copyrighted_words": 232,
+      "rsv_words": 2,
+      "own_words": 494
+    },
+    {
+      "id": "prayer-24",
+      "saying_words": 255,
+      "copyrighted_words": 179,
+      "rsv_words": 8,
+      "own_words": 509
+    },
+    {
+      "id": "prayer-25",
+      "saying_words": 305,
+      "copyrighted_words": 232,
+      "rsv_words": 0,
+      "own_words": 513
+    },
+    {
+      "id": "prayer-26",
+      "saying_words": 243,
+      "copyrighted_words": 253,
+      "rsv_words": 10,
+      "own_words": 481
+    },
+    {
+      "id": "prayer-27",
+      "saying_words": 377,
+      "copyrighted_words": 292,
+      "rsv_words": 0,
+      "own_words": 533
+    },
+    {
+      "id": "prayer-28",
+      "saying_words": 379,
+      "copyrighted_words": 327,
+      "rsv_words": 0,
+      "own_words": 549
+    },
+    {
+      "id": "prayer-29",
+      "saying_words": 273,
+      "copyrighted_words": 280,
+      "rsv_words": 7,
+      "own_words": 515
+    },
+    {
+      "id": "prayer-30",
+      "saying_words": 242,
+      "copyrighted_words": 183,
+      "rsv_words": 7,
+      "own_words": 513
+    },
+    {
+      "id": "prayer-31",
+      "saying_words": 318,
+      "copyrighted_words": 318,
+      "rsv_words": 0,
+      "own_words": 552
+    },
+    {
+      "id": "prayer-32",
+      "saying_words": 172,
+      "copyrighted_words": 196,
+      "rsv_words": 24,
+      "own_words": 527
+    },
+    {
+      "id": "prayer-33",
+      "saying_words": 231,
+      "copyrighted_words": 170,
+      "rsv_words": 14,
+      "own_words": 503
+    },
+    {
+      "id": "prayer-34",
+      "saying_words": 294,
+      "copyrighted_words": 292,
+      "rsv_words": 24,
+      "own_words": 527
+    },
+    {
+      "id": "prayer-35",
+      "saying_words": 246,
+      "copyrighted_words": 204,
+      "rsv_words": 0,
+      "own_words": 514
+    },
+    {
+      "id": "prayer-36",
+      "saying_words": 266,
+      "copyrighted_words": 281,
+      "rsv_words": 15,
+      "own_words": 505
+    },
+    {
+      "id": "prayer-37",
+      "saying_words": 222,
+      "copyrighted_words": 191,
+      "rsv_words": 22,
+      "own_words": 509
+    },
+    {
+      "id": "prayer-38",
+      "saying_words": 330,
+      "copyrighted_words": 361,
+      "rsv_words": 31,
+      "own_words": 508
+    },
+    {
+      "id": "prayer-39",
+      "saying_words": 277,
+      "copyrighted_words": 294,
+      "rsv_words": 17,
+      "own_words": 540
+    },
+    {
+      "id": "prayer-40",
+      "saying_words": 303,
+      "copyrighted_words": 318,
+      "rsv_words": 15,
+      "own_words": 530
+    },
+    {
+      "id": "prayer-41",
+      "saying_words": 278,
+      "copyrighted_words": 287,
+      "rsv_words": 9,
+      "own_words": 563
+    },
+    {
+      "id": "prayer-42",
+      "saying_words": 261,
+      "copyrighted_words": 269,
+      "rsv_words": 8,
+      "own_words": 544
+    },
+    {
+      "id": "prayer-43",
+      "saying_words": 258,
+      "copyrighted_words": 216,
+      "rsv_words": 0,
+      "own_words": 580
+    },
+    {
+      "id": "prayer-44",
+      "saying_words": 366,
+      "copyrighted_words": 297,
+      "rsv_words": 20,
+      "own_words": 524
+    },
+    {
+      "id": "prayer-45",
+      "saying_words": 317,
+      "copyrighted_words": 325,
+      "rsv_words": 8,
+      "own_words": 570
+    },
+    {
+      "id": "prayer-46",
+      "saying_words": 301,
+      "copyrighted_words": 309,
+      "rsv_words": 8,
+      "own_words": 530
+    },
+    {
+      "id": "prayer-47",
+      "saying_words": 293,
+      "copyrighted_words": 237,
+      "rsv_words": 18,
+      "own_words": 562
+    },
+    {
+      "id": "prayer-48",
+      "saying_words": 255,
+      "copyrighted_words": 266,
+      "rsv_words": 11,
+      "own_words": 550
+    },
+    {
+      "id": "prayer-49",
+      "saying_words": 295,
+      "copyrighted_words": 317,
+      "rsv_words": 22,
+      "own_words": 587
+    },
+    {
+      "id": "prayer-50",
+      "saying_words": 270,
+      "copyrighted_words": 270,
+      "rsv_words": 0,
+      "own_words": 552
+    },
+    {
+      "id": "prayer-51",
+      "saying_words": 238,
+      "copyrighted_words": 270,
+      "rsv_words": 32,
+      "own_words": 498
+    },
+    {
+      "id": "prayer-52",
+      "saying_words": 292,
+      "copyrighted_words": 238,
+      "rsv_words": 11,
+      "own_words": 532
+    },
+    {
+      "id": "prayer-53",
+      "saying_words": 272,
+      "copyrighted_words": 272,
+      "rsv_words": 0,
+      "own_words": 549
+    },
+    {
+      "id": "prayer-54",
+      "saying_words": 394,
+      "copyrighted_words": 279,
+      "rsv_words": 0,
+      "own_words": 555
+    },
+    {
+      "id": "prayer-55",
+      "saying_words": 228,
+      "copyrighted_words": 235,
+      "rsv_words": 7,
+      "own_words": 550
+    },
+    {
+      "id": "prayer-56",
+      "saying_words": 244,
+      "copyrighted_words": 197,
+      "rsv_words": 32,
+      "own_words": 508
+    },
+    {
+      "id": "prayer-57",
+      "saying_words": 301,
+      "copyrighted_words": 303,
+      "rsv_words": 2,
+      "own_words": 522
+    },
+    {
+      "id": "prayer-59",
+      "saying_words": 252,
+      "copyrighted_words": 272,
+      "rsv_words": 20,
+      "own_words": 540
+    },
+    {
+      "id": "prayer-60",
+      "saying_words": 280,
+      "copyrighted_words": 300,
+      "rsv_words": 20,
+      "own_words": 523
+    },
+    {
+      "id": "purity-of-heart-21",
+      "saying_words": 211,
       "copyrighted_words": 189,
       "rsv_words": 11,
-      "own_words": 343
+      "own_words": 554
     },
     {
-      "id": "purity-of-heart-07",
-      "saying_words": 189,
-      "copyrighted_words": 75,
+      "id": "purity-of-heart-22",
+      "saying_words": 289,
+      "copyrighted_words": 273,
       "rsv_words": 11,
-      "own_words": 326
+      "own_words": 587
     },
     {
-      "id": "purity-of-heart-08",
-      "saying_words": 157,
-      "copyrighted_words": 157,
-      "rsv_words": 0,
-      "own_words": 359
-    },
-    {
-      "id": "purity-of-heart-09",
-      "saying_words": 187,
-      "copyrighted_words": 202,
-      "rsv_words": 15,
-      "own_words": 345
-    },
-    {
-      "id": "purity-of-heart-10",
-      "saying_words": 154,
-      "copyrighted_words": 190,
-      "rsv_words": 36,
-      "own_words": 359
-    },
-    {
-      "id": "repentance-01",
-      "saying_words": 140,
-      "copyrighted_words": 151,
-      "rsv_words": 11,
-      "own_words": 390
-    },
-    {
-      "id": "repentance-02",
-      "saying_words": 135,
-      "copyrighted_words": 144,
-      "rsv_words": 9,
-      "own_words": 375
-    },
-    {
-      "id": "repentance-03",
-      "saying_words": 190,
-      "copyrighted_words": 133,
-      "rsv_words": 21,
-      "own_words": 359
-    },
-    {
-      "id": "repentance-04",
-      "saying_words": 205,
-      "copyrighted_words": 240,
-      "rsv_words": 35,
-      "own_words": 363
-    },
-    {
-      "id": "repentance-05",
-      "saying_words": 149,
-      "copyrighted_words": 157,
-      "rsv_words": 8,
-      "own_words": 362
-    },
-    {
-      "id": "repentance-06",
-      "saying_words": 168,
-      "copyrighted_words": 131,
+      "id": "purity-of-heart-24",
+      "saying_words": 291,
+      "copyrighted_words": 223,
       "rsv_words": 16,
-      "own_words": 358
+      "own_words": 549
     },
     {
-      "id": "repentance-07",
-      "saying_words": 133,
-      "copyrighted_words": 143,
+      "id": "purity-of-heart-25",
+      "saying_words": 326,
+      "copyrighted_words": 296,
+      "rsv_words": 0,
+      "own_words": 567
+    },
+    {
+      "id": "purity-of-heart-26",
+      "saying_words": 260,
+      "copyrighted_words": 224,
+      "rsv_words": 11,
+      "own_words": 517
+    },
+    {
+      "id": "purity-of-heart-27",
+      "saying_words": 362,
+      "copyrighted_words": 304,
+      "rsv_words": 24,
+      "own_words": 585
+    },
+    {
+      "id": "purity-of-heart-28",
+      "saying_words": 365,
+      "copyrighted_words": 224,
+      "rsv_words": 32,
+      "own_words": 550
+    },
+    {
+      "id": "purity-of-heart-30",
+      "saying_words": 246,
+      "copyrighted_words": 246,
+      "rsv_words": 0,
+      "own_words": 518
+    },
+    {
+      "id": "purity-of-heart-31",
+      "saying_words": 262,
+      "copyrighted_words": 209,
+      "rsv_words": 0,
+      "own_words": 521
+    },
+    {
+      "id": "purity-of-heart-32",
+      "saying_words": 202,
+      "copyrighted_words": 202,
+      "rsv_words": 0,
+      "own_words": 538
+    },
+    {
+      "id": "purity-of-heart-33",
+      "saying_words": 286,
+      "copyrighted_words": 286,
+      "rsv_words": 0,
+      "own_words": 541
+    },
+    {
+      "id": "purity-of-heart-35",
+      "saying_words": 241,
+      "copyrighted_words": 266,
+      "rsv_words": 25,
+      "own_words": 555
+    },
+    {
+      "id": "purity-of-heart-36",
+      "saying_words": 326,
+      "copyrighted_words": 337,
+      "rsv_words": 11,
+      "own_words": 591
+    },
+    {
+      "id": "repentance-21",
+      "saying_words": 277,
+      "copyrighted_words": 287,
       "rsv_words": 10,
-      "own_words": 372
+      "own_words": 545
     },
     {
-      "id": "repentance-08",
-      "saying_words": 154,
-      "copyrighted_words": 105,
-      "rsv_words": 11,
-      "own_words": 359
+      "id": "repentance-23",
+      "saying_words": 321,
+      "copyrighted_words": 330,
+      "rsv_words": 9,
+      "own_words": 573
     },
     {
-      "id": "repentance-09",
-      "saying_words": 196,
-      "copyrighted_words": 127,
-      "rsv_words": 19,
-      "own_words": 342
+      "id": "repentance-25",
+      "saying_words": 247,
+      "copyrighted_words": 247,
+      "rsv_words": 0,
+      "own_words": 552
     },
     {
-      "id": "repentance-10",
-      "saying_words": 129,
-      "copyrighted_words": 145,
+      "id": "repentance-26",
+      "saying_words": 280,
+      "copyrighted_words": 215,
+      "rsv_words": 13,
+      "own_words": 505
+    },
+    {
+      "id": "repentance-27",
+      "saying_words": 323,
+      "copyrighted_words": 263,
+      "rsv_words": 0,
+      "own_words": 586
+    },
+    {
+      "id": "repentance-28",
+      "saying_words": 260,
+      "copyrighted_words": 273,
+      "rsv_words": 13,
+      "own_words": 510
+    },
+    {
+      "id": "repentance-29",
+      "saying_words": 324,
+      "copyrighted_words": 303,
+      "rsv_words": 22,
+      "own_words": 542
+    },
+    {
+      "id": "repentance-30",
+      "saying_words": 289,
+      "copyrighted_words": 311,
+      "rsv_words": 22,
+      "own_words": 565
+    },
+    {
+      "id": "repentance-31",
+      "saying_words": 253,
+      "copyrighted_words": 269,
       "rsv_words": 16,
-      "own_words": 382
+      "own_words": 537
     },
     {
-      "id": "repentance-11",
-      "saying_words": 199,
-      "copyrighted_words": 199,
+      "id": "repentance-32",
+      "saying_words": 309,
+      "copyrighted_words": 319,
+      "rsv_words": 10,
+      "own_words": 525
+    },
+    {
+      "id": "repentance-33",
+      "saying_words": 308,
+      "copyrighted_words": 308,
       "rsv_words": 0,
-      "own_words": 340
+      "own_words": 577
     },
     {
-      "id": "repentance-12",
-      "saying_words": 149,
-      "copyrighted_words": 149,
+      "id": "repentance-34",
+      "saying_words": 265,
+      "copyrighted_words": 265,
+      "rsv_words": 0,
+      "own_words": 541
+    },
+    {
+      "id": "repentance-35",
+      "saying_words": 278,
+      "copyrighted_words": 303,
       "rsv_words": 25,
-      "own_words": 362
+      "own_words": 505
     },
     {
-      "id": "repentance-13",
-      "saying_words": 156,
-      "copyrighted_words": 100,
-      "rsv_words": 24,
-      "own_words": 406
+      "id": "repentance-36",
+      "saying_words": 271,
+      "copyrighted_words": 235,
+      "rsv_words": 17,
+      "own_words": 535
     },
     {
-      "id": "repentance-14",
-      "saying_words": 122,
-      "copyrighted_words": 143,
-      "rsv_words": 21,
-      "own_words": 407
+      "id": "repentance-38",
+      "saying_words": 280,
+      "copyrighted_words": 299,
+      "rsv_words": 19,
+      "own_words": 536
     },
     {
-      "id": "repentance-15",
-      "saying_words": 203,
-      "copyrighted_words": 169,
-      "rsv_words": 28,
-      "own_words": 385
+      "id": "repentance-39",
+      "saying_words": 230,
+      "copyrighted_words": 235,
+      "rsv_words": 5,
+      "own_words": 515
     },
     {
-      "id": "repentance-16",
-      "saying_words": 190,
-      "copyrighted_words": 202,
-      "rsv_words": 12,
-      "own_words": 336
+      "id": "repentance-40",
+      "saying_words": 283,
+      "copyrighted_words": 299,
+      "rsv_words": 16,
+      "own_words": 564
     },
     {
-      "id": "repentance-17",
-      "saying_words": 209,
-      "copyrighted_words": 220,
-      "rsv_words": 11,
-      "own_words": 369
+      "id": "repentance-41",
+      "saying_words": 175,
+      "copyrighted_words": 175,
+      "rsv_words": 0,
+      "own_words": 514
     },
     {
-      "id": "spiritual-warfare-01",
-      "saying_words": 168,
-      "copyrighted_words": 138,
-      "rsv_words": 24,
-      "own_words": 376
+      "id": "repentance-42",
+      "saying_words": 365,
+      "copyrighted_words": 394,
+      "rsv_words": 29,
+      "own_words": 591
     },
     {
-      "id": "spiritual-warfare-02",
-      "saying_words": 172,
-      "copyrighted_words": 120,
+      "id": "repentance-44",
+      "saying_words": 272,
+      "copyrighted_words": 279,
+      "rsv_words": 7,
+      "own_words": 603
+    },
+    {
+      "id": "repentance-46",
+      "saying_words": 328,
+      "copyrighted_words": 328,
+      "rsv_words": 0,
+      "own_words": 581
+    },
+    {
+      "id": "repentance-47",
+      "saying_words": 244,
+      "copyrighted_words": 266,
+      "rsv_words": 22,
+      "own_words": 505
+    },
+    {
+      "id": "repentance-48",
+      "saying_words": 296,
+      "copyrighted_words": 318,
+      "rsv_words": 22,
+      "own_words": 560
+    },
+    {
+      "id": "repentance-49",
+      "saying_words": 344,
+      "copyrighted_words": 344,
+      "rsv_words": 0,
+      "own_words": 553
+    },
+    {
+      "id": "repentance-50",
+      "saying_words": 336,
+      "copyrighted_words": 351,
       "rsv_words": 15,
-      "own_words": 376
+      "own_words": 587
     },
     {
-      "id": "spiritual-warfare-03",
-      "saying_words": 195,
-      "copyrighted_words": 141,
-      "rsv_words": 14,
-      "own_words": 372
+      "id": "repentance-51",
+      "saying_words": 289,
+      "copyrighted_words": 305,
+      "rsv_words": 16,
+      "own_words": 566
     },
     {
-      "id": "spiritual-warfare-04",
-      "saying_words": 166,
-      "copyrighted_words": 188,
+      "id": "repentance-52",
+      "saying_words": 233,
+      "copyrighted_words": 255,
       "rsv_words": 22,
-      "own_words": 369
+      "own_words": 587
     },
     {
-      "id": "spiritual-warfare-05",
-      "saying_words": 151,
-      "copyrighted_words": 112,
-      "rsv_words": 37,
-      "own_words": 397
+      "id": "spiritual-warfare-21",
+      "saying_words": 278,
+      "copyrighted_words": 291,
+      "rsv_words": 13,
+      "own_words": 578
     },
     {
-      "id": "spiritual-warfare-06",
-      "saying_words": 179,
-      "copyrighted_words": 124,
-      "rsv_words": 0,
-      "own_words": 382
+      "id": "spiritual-warfare-22",
+      "saying_words": 277,
+      "copyrighted_words": 287,
+      "rsv_words": 10,
+      "own_words": 534
     },
     {
-      "id": "spiritual-warfare-07",
-      "saying_words": 192,
-      "copyrighted_words": 192,
-      "rsv_words": 0,
-      "own_words": 383
-    },
-    {
-      "id": "stillness-01",
-      "saying_words": 168,
-      "copyrighted_words": 65,
+      "id": "spiritual-warfare-23",
+      "saying_words": 340,
+      "copyrighted_words": 348,
       "rsv_words": 8,
-      "own_words": 346
+      "own_words": 501
     },
     {
-      "id": "stillness-02",
-      "saying_words": 159,
-      "copyrighted_words": 181,
-      "rsv_words": 22,
-      "own_words": 369
+      "id": "spiritual-warfare-24",
+      "saying_words": 277,
+      "copyrighted_words": 296,
+      "rsv_words": 19,
+      "own_words": 509
     },
     {
-      "id": "stillness-03",
-      "saying_words": 196,
-      "copyrighted_words": 135,
-      "rsv_words": 25,
-      "own_words": 364
+      "id": "spiritual-warfare-25",
+      "saying_words": 282,
+      "copyrighted_words": 300,
+      "rsv_words": 18,
+      "own_words": 515
     },
     {
-      "id": "stillness-04",
-      "saying_words": 171,
-      "copyrighted_words": 116,
-      "rsv_words": 12,
-      "own_words": 361
+      "id": "spiritual-warfare-26",
+      "saying_words": 295,
+      "copyrighted_words": 209,
+      "rsv_words": 26,
+      "own_words": 533
     },
     {
-      "id": "stillness-05",
-      "saying_words": 196,
+      "id": "spiritual-warfare-27",
+      "saying_words": 219,
+      "copyrighted_words": 239,
+      "rsv_words": 20,
+      "own_words": 533
+    },
+    {
+      "id": "spiritual-warfare-28",
+      "saying_words": 277,
+      "copyrighted_words": 145,
+      "rsv_words": 15,
+      "own_words": 532
+    },
+    {
+      "id": "spiritual-warfare-29",
+      "saying_words": 298,
+      "copyrighted_words": 298,
+      "rsv_words": 0,
+      "own_words": 543
+    },
+    {
+      "id": "spiritual-warfare-30",
+      "saying_words": 279,
+      "copyrighted_words": 249,
+      "rsv_words": 24,
+      "own_words": 542
+    },
+    {
+      "id": "spiritual-warfare-31",
+      "saying_words": 326,
+      "copyrighted_words": 252,
+      "rsv_words": 0,
+      "own_words": 477
+    },
+    {
+      "id": "spiritual-warfare-32",
+      "saying_words": 320,
+      "copyrighted_words": 327,
+      "rsv_words": 7,
+      "own_words": 537
+    },
+    {
+      "id": "spiritual-warfare-33",
+      "saying_words": 297,
+      "copyrighted_words": 297,
+      "rsv_words": 0,
+      "own_words": 590
+    },
+    {
+      "id": "spiritual-warfare-35",
+      "saying_words": 245,
       "copyrighted_words": 196,
       "rsv_words": 0,
-      "own_words": 346
+      "own_words": 523
     },
     {
-      "id": "stillness-06",
-      "saying_words": 180,
-      "copyrighted_words": 207,
-      "rsv_words": 27,
-      "own_words": 362
-    },
-    {
-      "id": "stillness-07",
-      "saying_words": 134,
-      "copyrighted_words": 134,
+      "id": "spiritual-warfare-36",
+      "saying_words": 372,
+      "copyrighted_words": 372,
       "rsv_words": 0,
-      "own_words": 383
+      "own_words": 550
     },
     {
-      "id": "stillness-08",
-      "saying_words": 194,
-      "copyrighted_words": 128,
+      "id": "spiritual-warfare-37",
+      "saying_words": 331,
+      "copyrighted_words": 363,
+      "rsv_words": 32,
+      "own_words": 555
+    },
+    {
+      "id": "spiritual-warfare-38",
+      "saying_words": 275,
+      "copyrighted_words": 289,
+      "rsv_words": 14,
+      "own_words": 566
+    },
+    {
+      "id": "spiritual-warfare-39",
+      "saying_words": 185,
+      "copyrighted_words": 195,
+      "rsv_words": 10,
+      "own_words": 547
+    },
+    {
+      "id": "spiritual-warfare-40",
+      "saying_words": 259,
+      "copyrighted_words": 274,
+      "rsv_words": 15,
+      "own_words": 547
+    },
+    {
+      "id": "spiritual-warfare-41",
+      "saying_words": 225,
+      "copyrighted_words": 233,
+      "rsv_words": 8,
+      "own_words": 542
+    },
+    {
+      "id": "spiritual-warfare-42",
+      "saying_words": 252,
+      "copyrighted_words": 252,
+      "rsv_words": 0,
+      "own_words": 555
+    },
+    {
+      "id": "stillness-21",
+      "saying_words": 246,
+      "copyrighted_words": 183,
+      "rsv_words": 23,
+      "own_words": 535
+    },
+    {
+      "id": "stillness-22",
+      "saying_words": 336,
+      "copyrighted_words": 349,
+      "rsv_words": 13,
+      "own_words": 581
+    },
+    {
+      "id": "stillness-23",
+      "saying_words": 271,
+      "copyrighted_words": 231,
       "rsv_words": 21,
-      "own_words": 348
+      "own_words": 584
     },
     {
-      "id": "stillness-09",
-      "saying_words": 161,
-      "copyrighted_words": 189,
-      "rsv_words": 28,
-      "own_words": 358
+      "id": "stillness-24",
+      "saying_words": 292,
+      "copyrighted_words": 314,
+      "rsv_words": 22,
+      "own_words": 499
     },
     {
-      "id": "thanksgiving-01",
-      "saying_words": 186,
+      "id": "stillness-25",
+      "saying_words": 270,
+      "copyrighted_words": 283,
+      "rsv_words": 13,
+      "own_words": 526
+    },
+    {
+      "id": "stillness-26",
+      "saying_words": 238,
+      "copyrighted_words": 238,
+      "rsv_words": 0,
+      "own_words": 507
+    },
+    {
+      "id": "stillness-27",
+      "saying_words": 227,
+      "copyrighted_words": 239,
+      "rsv_words": 12,
+      "own_words": 531
+    },
+    {
+      "id": "stillness-28",
+      "saying_words": 306,
+      "copyrighted_words": 306,
+      "rsv_words": 0,
+      "own_words": 569
+    },
+    {
+      "id": "stillness-29",
+      "saying_words": 289,
+      "copyrighted_words": 229,
+      "rsv_words": 12,
+      "own_words": 531
+    },
+    {
+      "id": "stillness-30",
+      "saying_words": 199,
       "copyrighted_words": 220,
-      "rsv_words": 34,
-      "own_words": 361
+      "rsv_words": 21,
+      "own_words": 501
     },
     {
-      "id": "thanksgiving-02",
-      "saying_words": 130,
-      "copyrighted_words": 93,
+      "id": "stillness-32",
+      "saying_words": 253,
+      "copyrighted_words": 207,
+      "rsv_words": 7,
+      "own_words": 530
+    },
+    {
+      "id": "stillness-33",
+      "saying_words": 236,
+      "copyrighted_words": 250,
+      "rsv_words": 14,
+      "own_words": 593
+    },
+    {
+      "id": "stillness-34",
+      "saying_words": 294,
+      "copyrighted_words": 160,
+      "rsv_words": 21,
+      "own_words": 530
+    },
+    {
+      "id": "thanksgiving-21",
+      "saying_words": 231,
+      "copyrighted_words": 188,
+      "rsv_words": 18,
+      "own_words": 508
+    },
+    {
+      "id": "thanksgiving-22",
+      "saying_words": 295,
+      "copyrighted_words": 309,
+      "rsv_words": 14,
+      "own_words": 557
+    },
+    {
+      "id": "thanksgiving-23",
+      "saying_words": 249,
+      "copyrighted_words": 266,
+      "rsv_words": 17,
+      "own_words": 503
+    },
+    {
+      "id": "thanksgiving-24",
+      "saying_words": 300,
+      "copyrighted_words": 300,
+      "rsv_words": 0,
+      "own_words": 521
+    },
+    {
+      "id": "thanksgiving-25",
+      "saying_words": 290,
+      "copyrighted_words": 302,
+      "rsv_words": 12,
+      "own_words": 591
+    },
+    {
+      "id": "thanksgiving-26",
+      "saying_words": 287,
+      "copyrighted_words": 287,
+      "rsv_words": 0,
+      "own_words": 550
+    },
+    {
+      "id": "thanksgiving-27",
+      "saying_words": 198,
+      "copyrighted_words": 198,
+      "rsv_words": 0,
+      "own_words": 506
+    },
+    {
+      "id": "thanksgiving-28",
+      "saying_words": 262,
+      "copyrighted_words": 288,
       "rsv_words": 26,
-      "own_words": 393
+      "own_words": 587
     },
     {
-      "id": "thanksgiving-03",
-      "saying_words": 154,
-      "copyrighted_words": 173,
-      "rsv_words": 19,
-      "own_words": 377
+      "id": "watchfulness-21",
+      "saying_words": 303,
+      "copyrighted_words": 313,
+      "rsv_words": 10,
+      "own_words": 536
     },
     {
-      "id": "thanksgiving-04",
-      "saying_words": 189,
-      "copyrighted_words": 189,
+      "id": "watchfulness-22",
+      "saying_words": 262,
+      "copyrighted_words": 240,
+      "rsv_words": 31,
+      "own_words": 529
+    },
+    {
+      "id": "watchfulness-23",
+      "saying_words": 247,
+      "copyrighted_words": 247,
       "rsv_words": 0,
-      "own_words": 344
+      "own_words": 558
     },
     {
-      "id": "thanksgiving-05",
-      "saying_words": 171,
-      "copyrighted_words": 189,
-      "rsv_words": 18,
-      "own_words": 362
+      "id": "watchfulness-24",
+      "saying_words": 303,
+      "copyrighted_words": 303,
+      "rsv_words": 0,
+      "own_words": 557
     },
     {
-      "id": "watchfulness-01",
-      "saying_words": 134,
-      "copyrighted_words": 101,
+      "id": "watchfulness-26",
+      "saying_words": 287,
+      "copyrighted_words": 269,
+      "rsv_words": 34,
+      "own_words": 516
+    },
+    {
+      "id": "watchfulness-28",
+      "saying_words": 218,
+      "copyrighted_words": 231,
+      "rsv_words": 13,
+      "own_words": 519
+    },
+    {
+      "id": "watchfulness-29",
+      "saying_words": 271,
+      "copyrighted_words": 187,
+      "rsv_words": 19,
+      "own_words": 533
+    },
+    {
+      "id": "watchfulness-30",
+      "saying_words": 302,
+      "copyrighted_words": 302,
+      "rsv_words": 0,
+      "own_words": 550
+    },
+    {
+      "id": "watchfulness-32",
+      "saying_words": 254,
+      "copyrighted_words": 285,
+      "rsv_words": 31,
+      "own_words": 538
+    },
+    {
+      "id": "watchfulness-33",
+      "saying_words": 283,
+      "copyrighted_words": 222,
       "rsv_words": 20,
-      "own_words": 367
+      "own_words": 563
     },
     {
-      "id": "watchfulness-02",
-      "saying_words": 162,
-      "copyrighted_words": 213,
-      "rsv_words": 51,
-      "own_words": 363
-    },
-    {
-      "id": "watchfulness-03",
-      "saying_words": 159,
-      "copyrighted_words": 194,
-      "rsv_words": 35,
-      "own_words": 363
-    },
-    {
-      "id": "watchfulness-04",
-      "saying_words": 194,
-      "copyrighted_words": 116,
-      "rsv_words": 19,
-      "own_words": 389
-    },
-    {
-      "id": "watchfulness-05",
-      "saying_words": 162,
-      "copyrighted_words": 181,
-      "rsv_words": 19,
-      "own_words": 376
-    },
-    {
-      "id": "watchfulness-06",
-      "saying_words": 200,
-      "copyrighted_words": 142,
+      "id": "watchfulness-34",
+      "saying_words": 213,
+      "copyrighted_words": 226,
       "rsv_words": 13,
-      "own_words": 372
+      "own_words": 515
     },
     {
-      "id": "watchfulness-07",
-      "saying_words": 186,
-      "copyrighted_words": 161,
-      "rsv_words": 27,
-      "own_words": 372
-    },
-    {
-      "id": "watchfulness-08",
-      "saying_words": 192,
-      "copyrighted_words": 205,
-      "rsv_words": 13,
-      "own_words": 378
-    },
-    {
-      "id": "watchfulness-09",
-      "saying_words": 210,
-      "copyrighted_words": 138,
+      "id": "watchfulness-35",
+      "saying_words": 321,
+      "copyrighted_words": 321,
       "rsv_words": 0,
-      "own_words": 365
+      "own_words": 548
     },
     {
-      "id": "watchfulness-10",
-      "saying_words": 145,
-      "copyrighted_words": 172,
-      "rsv_words": 27,
-      "own_words": 389
-    },
-    {
-      "id": "watchfulness-11",
-      "saying_words": 140,
-      "copyrighted_words": 44,
+      "id": "watchfulness-36",
+      "saying_words": 319,
+      "copyrighted_words": 330,
       "rsv_words": 11,
-      "own_words": 380
+      "own_words": 527
     },
     {
-      "id": "watchfulness-12",
-      "saying_words": 181,
-      "copyrighted_words": 194,
-      "rsv_words": 13,
-      "own_words": 365
+      "id": "watchfulness-37",
+      "saying_words": 348,
+      "copyrighted_words": 367,
+      "rsv_words": 19,
+      "own_words": 557
     },
     {
-      "id": "watchfulness-13",
-      "saying_words": 141,
-      "copyrighted_words": 108,
-      "rsv_words": 25,
-      "own_words": 372
+      "id": "watchfulness-38",
+      "saying_words": 215,
+      "copyrighted_words": 168,
+      "rsv_words": 0,
+      "own_words": 541
     },
     {
-      "id": "watchfulness-14",
-      "saying_words": 179,
-      "copyrighted_words": 131,
-      "rsv_words": 18,
-      "own_words": 370
+      "id": "watchfulness-39",
+      "saying_words": 297,
+      "copyrighted_words": 297,
+      "rsv_words": 0,
+      "own_words": 527
+    },
+    {
+      "id": "watchfulness-40",
+      "saying_words": 321,
+      "copyrighted_words": 345,
+      "rsv_words": 24,
+      "own_words": 546
+    },
+    {
+      "id": "watchfulness-41",
+      "saying_words": 275,
+      "copyrighted_words": 228,
+      "rsv_words": 0,
+      "own_words": 546
+    },
+    {
+      "id": "watchfulness-42",
+      "saying_words": 253,
+      "copyrighted_words": 247,
+      "rsv_words": 20,
+      "own_words": 515
+    },
+    {
+      "id": "watchfulness-43",
+      "saying_words": 294,
+      "copyrighted_words": 294,
+      "rsv_words": 0,
+      "own_words": 547
+    },
+    {
+      "id": "watchfulness-44",
+      "saying_words": 242,
+      "copyrighted_words": 258,
+      "rsv_words": 16,
+      "own_words": 556
+    },
+    {
+      "id": "watchfulness-45",
+      "saying_words": 240,
+      "copyrighted_words": 240,
+      "rsv_words": 0,
+      "own_words": 553
+    },
+    {
+      "id": "watchfulness-46",
+      "saying_words": 319,
+      "copyrighted_words": 319,
+      "rsv_words": 0,
+      "own_words": 573
     }
   ],
   "zosimas": {
-    "words": 205,
+    "words": 124,
     "section_words": 15692,
-    "percent": 1.306
+    "percent": 0.79
   },
   "counts": {
-    "sayings": 441,
+    "sayings": 1350,
     "commentary": 0,
-    "days": 147
+    "days": 270
   }
 }

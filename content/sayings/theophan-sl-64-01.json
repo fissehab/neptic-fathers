@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-64-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 64,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 64"
+  },
+  "excerpt": {
+    "text": "Always, however, in the future, each time you find yourself alone, renew as quickly as possible the conviction that the Lord and your Guardian Angel are with you, and rush to take advantage of these chance moments of solitude for undistracted sojourning with the Lord and sweet conversation with Him. Solitude in this spirit is sweet.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 265,
+      "pdf": 267,
+      "scheme": "printed",
+      "printed_end": 265
+    }
+  },
+  "source_note": null,
+  "teaching": "When alone, recall that the Lord and your angel are near and use solitude for sweet conversation with Him.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "presence-of-god",
+    "inner-chamber"
+  ],
+  "day_themes": [
+    "solitude",
+    "remembrance-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

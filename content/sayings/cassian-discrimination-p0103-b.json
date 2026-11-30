@@ -1,0 +1,62 @@
+{
+  "id": "cassian-discrimination-p0103-b",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "theonas",
+  "work": "cassian-discrimination",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Holy Fathers of Sketis and on Discrimination"
+  },
+  "excerpt": {
+    "text": "My child, your confession has freed you, although I was silent. You have slain the demon that was wounding you because of your silence, by expressing openly what you were keeping to yourself. Until this moment you ensured that he would be your master by not opposing or rebuking him. From now on, however, he will no longer find room in you, since he has been brought out of your heart into the open.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 103,
+      "pdf": 64,
+      "scheme": "printed",
+      "printed_end": 104
+    }
+  },
+  "source_note": "The elder is named Abba Theonas in St John Cassian's Conference 2.11; the Philokalia's version calls him only 'the old man'.",
+  "teaching": "Open confession of a hidden fault slays the demon that ruled through our silence.",
+  "senses": {
+    "silence": "silence-sullen"
+  },
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "confession-of-thoughts",
+    "openness-confession"
+  ],
+  "day_themes": [
+    "confession",
+    "revealing-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "thalassios-love1-078",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 78,
+    "paragraph": null,
+    "abba": null,
+    "label": "1.78"
+  },
+  "excerpt": {
+    "text": "He who does not envy the spiritually mature and is merciful to the wicked has attained an equal love for all.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 311,
+      "pdf": 544,
+      "scheme": "printed",
+      "printed_end": 311
+    }
+  },
+  "source_note": null,
+  "teaching": "One who neither envies the mature nor despises the wicked has reached equal love for all.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "not-envying",
+    "perfect-love"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "love-of-sinners"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

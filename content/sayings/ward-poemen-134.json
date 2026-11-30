@@ -1,0 +1,58 @@
+{
+  "id": "ward-poemen-134",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 134,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 134"
+  },
+  "excerpt": {
+    "text": "He also said, groaning, 'All the virtues come to this house except one and without that virtue it is hard for a man to stand.' Then they asked him what virtue was, and he said, 'For a man to blame himself.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 186,
+      "pdf": 220,
+      "scheme": "printed",
+      "printed_end": 186
+    }
+  },
+  "source_note": null,
+  "teaching": "Without self-blame it is hard for a man to stand.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-accusation"
+  ],
+  "day_themes": [
+    "self-reproach"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": "'He also said' is Ward's formula for the Abba of this section, whom the name line names; the pronoun does not point to anything else, and the saying is complete in itself.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

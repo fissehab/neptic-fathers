@@ -1,0 +1,61 @@
+{
+  "id": "ward-zeno-007",
+  "status": "published",
+  "use": "main",
+  "saint": "zeno",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": "zeno",
+    "label": "Zeno 7"
+  },
+  "excerpt": {
+    "text": "Abba Zeno said, 'If a man wants God to hear his prayer quickly, then before he prays for anything else, even his own soul, when he stands and stretches out his hands towards God, he must pray with all his heart for his enemies. Through this action God will hear everything that he asks.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 67,
+      "pdf": 101,
+      "scheme": "printed",
+      "printed_end": 67
+    }
+  },
+  "source_note": null,
+  "teaching": "Before praying for anything else, pray from the heart for your enemies, and God will hear you.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "prayer-for-others",
+    "forgiveness-and-prayer"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "forgiveness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 38.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

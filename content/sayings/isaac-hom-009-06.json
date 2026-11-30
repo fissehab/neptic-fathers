@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-009-06",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": "martinian",
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 6,
+    "abba": null,
+    "label": "9"
+  },
+  "excerpt": {
+    "text": "Do not grow faint-hearted because of the continuing and obdurate fierceness of the battle; do not become hesistant because of the long duration of your struggle; do not grow lax, neither be afraid of the hosts of your enemies; and if for a season you should perhaps stumble and sin, do not fall into the pit of despair.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 73,
+      "pdf": 189,
+      "scheme": "printed",
+      "printed_end": 73
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not lose heart in a long and fierce struggle, and if you fall, never fall into despair.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "repentance"
+  ],
+  "subthemes": [
+    "never-giving-up",
+    "against-despair"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

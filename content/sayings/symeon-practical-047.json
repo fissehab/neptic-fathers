@@ -1,0 +1,60 @@
+{
+  "id": "symeon-practical-047",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-practical",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 47,
+    "paragraph": null,
+    "abba": null,
+    "label": "47"
+  },
+  "excerpt": {
+    "text": "When this happens you should sit down in a solitary place by yourself, collect yourself, concentrate your thoughts and give good counsel to your soul, saying: 'Why, my soul, are you dejected, and why do you trouble me? Put your hope in God, for I will give thanks to Him; for my salvation lies not in my actions but in God (cf. Ps. 42:5).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 33,
+      "pdf": 894,
+      "scheme": "printed",
+      "printed_end": 33
+    }
+  },
+  "source_note": null,
+  "teaching": "When thoughts say you cannot be saved, sit alone, recollect yourself and tell your soul to hope in God, not in its deeds.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "against-despair",
+    "gathering-the-mind"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

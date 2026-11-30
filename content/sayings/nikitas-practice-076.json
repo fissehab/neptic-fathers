@@ -1,0 +1,64 @@
+{
+  "id": "nikitas-practice-076",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-practice",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 1,
+    "number": 76,
+    "paragraph": null,
+    "abba": null,
+    "label": "76"
+  },
+  "excerpt": {
+    "text": "To become a monk does not mean to abandon men and the world, but to renounce the will of the flesh, to be destitute of the passions. If it was once said to a great spiritual master, 'Flee men and you will be saved', it was said in precisely this spirit; for even after he fled, he dwelt among men and lived in inhabited regions along with his disciples. But because he so assiduously fled in a spiritual sense at the same time as he fled visibly, he suffered no harm from being with other men.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 99,
+      "pdf": 940,
+      "scheme": "printed",
+      "printed_end": 99
+    }
+  },
+  "source_note": null,
+  "teaching": "Becoming a monk means renouncing the will of the flesh and the passions, not merely fleeing people and places.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "core",
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "asceticism",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "inner-renunciation",
+    "withdrawal"
+  ],
+  "day_themes": [
+    "renunciation",
+    "purpose-of-ascesis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-04-115",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 115,
+    "abba": null,
+    "label": "Step 4.115"
+  },
+  "excerpt": {
+    "text": "It is impossible for those who learn a craft whole-heartedly not to make daily advance in it. But some know their progress, while others by divine providence are ignorant of it. A good banker never fails in the evening to reckon the day’s profit or loss. But he cannot know this clearly unless he enters it every hour in his notebook. For the hourly account brings to light the daily account.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 27,
+      "pdf": 27,
+      "scheme": "pdf-edition",
+      "printed_end": 27
+    }
+  },
+  "source_note": null,
+  "teaching": "Like a banker keeping hourly accounts, examine yourself constantly to advance daily.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "self-observation",
+    "heart-examination"
+  ],
+  "day_themes": [
+    "attentiveness",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.8/40).",
+    "code": null,
+    "lint_override": "Expletive 'It is impossible for those who ...': no outside referent; the sentence names its own subject.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

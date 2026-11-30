@@ -1,0 +1,63 @@
+{
+  "id": "theophan-sl-29-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 29,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 29"
+  },
+  "excerpt": {
+    "text": "Everyone wants to go to Heaven, but not everyone has the desire to labor toward this end. I am saying this because it is not enough merely to desire. You need to resolve firmly to achieve without fail that which you desire.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 138,
+      "pdf": 140,
+      "scheme": "printed",
+      "printed_end": 138
+    }
+  },
+  "source_note": null,
+  "teaching": "Wishing for heaven is not enough; we must firmly resolve to labor until we attain it.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "effort",
+    "zeal"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "grace-and-effort"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

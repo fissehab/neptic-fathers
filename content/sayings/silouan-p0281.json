@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0281",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. I, “Yearning for God”"
+  },
+  "excerpt": {
+    "text": "Therefore, brethren, with all your might preserve the peace of God which is freely given to us, and when any man vexes us, if needs be let us constrain ourselves to love him, and the Lord, seeing our pains, will help us with His grace.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 281,
+      "pdf": 291,
+      "scheme": "printed",
+      "printed_end": 281
+    }
+  },
+  "source_note": null,
+  "teaching": "Guard the peace God gives; when someone vexes you, force yourself to love him, and the Lord will help.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "stillness"
+  ],
+  "subthemes": [
+    "peace-of-soul",
+    "self-compulsion"
+  ],
+  "day_themes": [
+    "inner-peace",
+    "love-of-enemies"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

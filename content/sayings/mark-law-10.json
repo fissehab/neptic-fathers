@@ -1,0 +1,58 @@
+{
+  "id": "mark-law-10",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": null,
+    "abba": null,
+    "label": "10"
+  },
+  "excerpt": {
+    "text": "Do not try to resolve a tangled situation with contentiousness, but rather with what the spiritual law calls for: patience and prayer and unwavering hope.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 93,
+      "pdf": 95,
+      "scheme": "printed",
+      "printed_end": 93
+    }
+  },
+  "source_note": null,
+  "teaching": "Resolve tangled situations not by contention but by patience, prayer and steadfast hope.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "patience-in-trials",
+    "hope"
+  ],
+  "day_themes": [
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

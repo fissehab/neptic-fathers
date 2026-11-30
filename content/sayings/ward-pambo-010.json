@@ -1,0 +1,59 @@
+{
+  "id": "ward-pambo-010",
+  "status": "published",
+  "use": "main",
+  "saint": "pambo",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": null,
+    "abba": "pambo",
+    "label": "Pambo 10"
+  },
+  "excerpt": {
+    "text": "Abba Pambo said, 'If you have a heart, you can be saved.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 197,
+      "pdf": 231,
+      "scheme": "printed",
+      "printed_end": 197
+    }
+  },
+  "source_note": null,
+  "teaching": "Salvation is open to anyone who has a heart.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "depth-of-the-heart"
+  ],
+  "day_themes": [
+    "the-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

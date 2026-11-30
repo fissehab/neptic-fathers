@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-30-12",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 30,
+    "paragraph": 12,
+    "abba": null,
+    "label": "Step 30.12"
+  },
+  "excerpt": {
+    "text": "Even a mother does not so cling to the babe at her breast as a son of love clings to the Lord at all times.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 127,
+      "pdf": 127,
+      "scheme": "pdf-edition",
+      "printed_end": 127
+    }
+  },
+  "source_note": null,
+  "teaching": "A son of love clings to the Lord more closely than a mother to her nursing child.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "divine-love",
+    "union-with-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

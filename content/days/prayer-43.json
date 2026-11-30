@@ -1,0 +1,140 @@
+{
+  "id": "prayer-43",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Where Dryness in Prayer Comes From",
+  "theme": "prayer",
+  "day_theme": "dryness-in-prayer",
+  "sayings": [
+    {
+      "id": "cassian-conf-04-03",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-020-03",
+      "role": "deepening"
+    },
+    {
+      "id": "ilias-gnomic-090",
+      "role": "illumination"
+    },
+    {
+      "id": "matthew-prayer-p0236",
+      "role": "application"
+    },
+    {
+      "id": "climacus-ladder-28-29",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Abba Daniel, a priest of Scetis and disciple of Abba Paphnutius, answers St John Cassian and his companion Germanus in the fourth of Cassian's Conferences, after they asked why a fervent mind suddenly grows dry. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the twentieth of his Ascetical Homilies. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, writes in his Gnomic Anthology in the Philokalia. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. St John Climacus, a seventh-century abbot of Sinai, writes in the step on prayer of his Ladder of Divine Ascent. Dryness, also called aridity, is the loss of felt consolation in prayer; it is not in itself a sin.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-04-03": "The Elders taught that dryness of mind has three causes: our own carelessness, the assaults of the devil, or the permission of the Lord.",
+      "isaac-hom-020-03": "God permits coldness and heaviness to train and test us, and if we rouse ourselves and make a little effort, grace returns at once with a new strength.",
+      "ilias-gnomic-090": "Sometimes prayer gives the intellect no refreshment, like a mother's breast without milk, and at other times the intellect rests in prayer like a child asleep in its mother's arms.",
+      "matthew-prayer-p0236": "Aridity takes away the comfort of prayer, not the power to pray, and the danger begins only when we stop praying because of it and start murmuring against God.",
+      "climacus-ladder-28-29": "Time spent in prayer is never wasted even when nothing seems to have been gained, for to cling to the Lord and remain in union with Him is the highest good."
+    },
+    "paragraphs": [
+      "Abba Daniel begins with discernment. The Elders taught that dryness of mind has a threefold cause: our own carelessness, the assaults of the devil, or the permission and allowance of the Lord. The point is not to fret over which it is, but to look at our lives honestly, without either alarm or excuse. St Isaac the Syrian takes up the third cause. God permits coldness and heaviness to come upon a man in order to train him and make trial of him; if he rouses himself with zeal and compels himself a little to shake them off, grace draws near again as before, and a different power comes upon him, bearing hidden within it every good. Ilias the Presbyter describes the two states with a mother's tenderness. Sometimes prayer brings the intellect no refreshment, as a mother's breasts that have ceased to give milk cannot solace her child; at other times the intellect in prayer is like a child sleeping contentedly in its mother's arms. In his saying prayer itself is the mother, and in both states the intellect is still in her keeping. Fr Matthew the Poor marks where the real danger lies. Aridity does not take away the power to pray or to persist in prayer; it takes away only the solace we had relied on. But if prayer ceases on the pretext of dryness, the spiritual life begins to ebb, and murmuring against God begins. St John Climacus gives the comfort. Do not say, after a long time at prayer, that nothing has been gained; you have already gained, for what higher good is there than to cling to the Lord and persevere in union with Him?",
+      "The psalmist prays out of exactly such a dry place, and his very thirst becomes his prayer: [[s1]]. Hands spread out towards God are prayer even when nothing seems to flow back. And he names the good that St John says is never lost: [[s2]]. To cling to God when there is no sweetness is still to cling to Him, and that is the highest good.",
+      "Dry seasons come to everyone: after a bereavement, in long illness, in the tiredness of caring for small children, or for no reason we can see. The counsel of the Fathers is humble and steady: keep your rule of prayer, even if it must be shortened, do not complain against God, and do not take the dryness as a sign that He has gone. Grace, St Isaac promises, will draw near again."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 142:6",
+        "tr": "brenton",
+        "quote": "I spread forth my hands to thee; my soul thirsts for thee, as a dry land",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 72:28",
+        "tr": "brenton",
+        "quote": "But it is good for me to cleave close to God, to put my trust in the Lord",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "If prayer feels dry today, will I keep my usual prayer anyway, without murmuring, simply to stay with the Lord?",
+  "coherence": {
+    "agreement": "Dryness in prayer comes from our carelessness, the enemy, or God's permission for our training; it takes away consolation but not the power to pray, and time spent in prayer that seems fruitless has still gained union with God.",
+    "roles": {
+      "core": "Abba Daniel (in Cassian) gives the teaching: dryness comes from carelessness, from the devil, or from the Lord's permission.",
+      "deepening": "Isaac deepens the third cause: God permits coldness to train us, and if we rouse ourselves a little, grace returns.",
+      "illumination": "Ilias gives the image: sometimes prayer is like a breast without milk, sometimes like a child asleep in its mother's arms.",
+      "application": "Matthew gives the practice: aridity takes the solace, not the power to pray; do not stop praying or begin to murmur.",
+      "encouragement": "Climacus encourages: do not say nothing has been gained; you have clung to the Lord."
+    },
+    "no_distortion": "'Dryness', 'coldness' and 'aridity' name the same lack of felt consolation in all five.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about dryness in prayer.",
+        "agreement": "No tension.",
+        "progression": "Causes, purpose, image, practice, consolation.",
+        "voices": "5 different Fathers (daniel-cassian, isaac-syrian, ilias-presbyter, matthew-poor, john-climacus); 5 era buckets (byzantine-neptic, egyptian-desert, modern, sinai-palestine, syriac).",
+        "fit": "Sayings of 40–68 words, 258 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on dryness in prayer.",
+        "agreement": "Consistent.",
+        "progression": "Three causes; God permits for training; the dry breast; aridity does not remove the power to pray (counsel more than practice); nothing is lost. Builds.",
+        "voices": "5 different Fathers, 5 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "40-68 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Cassian 4.3 (Abba Daniel, priest under Paphnutius, correct), Isaac Hom. 20, Ilias Gnomic 90 (source read with 89-91: prayer itself is the mother/bride in Ilias), Matthew the Poor ch. 14, Ladder 28.29. Changed: (1) as flagged, 'In both, the mother is the same' went beyond Ilias and invited reading the dry breast as God failing; now 'In his saying prayer itself is the mother, and in both states the intellect is still in her keeping'; (2) the pastoral paragraph named bereavement and long illness and then told the reader to 'examine yourself', which beside Abba Daniel's 'carelessness' could wound the grieving and sick; now: keep the rule, do not complain against God, and do not take the dryness as a sign that He has gone. Verses checked: Ps 142:6, Ps 72:28 Brenton.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

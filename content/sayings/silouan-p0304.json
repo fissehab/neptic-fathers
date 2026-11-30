@@ -1,0 +1,63 @@
+{
+  "id": "silouan-p0304",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. III, “On Humility”"
+  },
+  "excerpt": {
+    "text": "What must we do to have peace in soul and body? We must love every man like our own self, and at all times be prepared for death. When the soul is mindful of death she becomes humble and yields herself up to the will of God, desiring to live in peace and love with all men.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 304,
+      "pdf": 314,
+      "scheme": "printed",
+      "printed_end": 305
+    }
+  },
+  "source_note": null,
+  "teaching": "Peace of soul and body comes from loving all as oneself and staying ready for death, which humbles the soul.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "peace-of-soul",
+    "surrender-to-god"
+  ],
+  "day_themes": [
+    "remembrance-of-death",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

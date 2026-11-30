@@ -1,0 +1,140 @@
+{
+  "id": "stillness-27",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Four-Horse Chariot of Stillness",
+  "theme": "stillness",
+  "day_theme": "hesychia",
+  "sayings": [
+    {
+      "id": "evagrios-discrimination-014",
+      "role": "core"
+    },
+    {
+      "id": "peter-treasury-p0107",
+      "role": "deepening"
+    },
+    {
+      "id": "thalassios-love1-024",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-019-02",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0199",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "Evagrios the Solitary (died 399), a monk of Nitria and Kellia in Egypt and a disciple of the desert elders, writes in his text On Discrimination in the Philokalia. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge, also in the Philokalia. St Thalassios the Libyan, a seventh-century abbot and friend of St Maximos the Confessor, gives his image in On Love, Self-Control and Life in Accordance with the Intellect. St Isaac the Syrian, a seventh-century bishop of Nineveh who resigned to live in stillness, counsels in his Ascetical Homilies. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius, writes in Orthodox Prayer Life. Stillness, in Greek hesychia, is the quiet of body and soul gathered before God; the knowledge spoken of is knowledge of God, not book-learning.",
+  "meditation": {
+    "meanings": {
+      "evagrios-discrimination-014": "By sitting still with our attention fixed within, we advance in holiness and resist vice, and are raised to spiritual knowledge and a clearer vision of the Saviour's light.",
+      "peter-treasury-p0107": "Stillness gives birth to the knowledge of God and helps even the weakest, freeing them from the distractions, cares and encounters that darken the intellect.",
+      "thalassios-love1-024": "Stillness, prayer, love and self-control together are a four-horse chariot carrying the intellect to heaven.",
+      "isaac-hom-019-02": "Inner light, calm and collected senses cannot be had amid many concerns, so we should not multiply our occupations, and then our intellect and prayer will be free of turmoil.",
+      "matthew-prayer-p0199": "At the beginning of solitude we should not strain to feel holy or to see something divine, for God is not perceived by the senses; the only work of a retreat is to cease from work."
+    },
+    "paragraphs": [
+      "Evagrios begins with the simplest of instructions: let us sit still and keep our attention fixed within ourselves. In this way we advance in holiness and resist vice more strongly; awakened to spiritual knowledge we gain insight into many things, and ascending higher we receive a clearer vision of the light of our Saviour. St Peter of Damaskos explains why this matters for everyone, not only the strong. Stillness alone engenders knowledge of God, and it is of the greatest help even to the weakest and to those most subject to the passions, for it frees them from the cares and encounters that darken the intellect. St Thalassios gives a single image that keeps stillness from becoming mere withdrawal: stillness, prayer, love and self-control are a four-horse chariot bearing the intellect to heaven. Stillness runs in harness with love; it is never a way of escaping our neighbour. St Isaac adds the practical condition. Do not look for light in your soul without freedom from concerns, nor for calm when your senses are lax, nor for collected senses in the middle of engaging affairs; do not multiply your occupations, and you will not find turmoil in your intellect or your prayer. And Fr Matthew gives a gentle word to beginners. At the start of solitude do not exhaust yourself trying to feel holy or to see something divine, for God cannot be seen by flesh or perceived by the senses. The only work of a retreat is to cease from all work.",
+      "The psalm gives stillness its purpose in God's own voice: [[s1]]. It is not silence for its own sake but silence that knows Him. In the house of Martha and Mary, the Lord answered Martha, busy with much serving, in words close to St Isaac's counsel: [[s2]]. He did not rebuke her service; He named her anxiety about many things, and pointed to the good portion that Mary had chosen, sitting at His feet.",
+      "We cannot all keep a monk's stillness, but we can refuse to add one more occupation to a crowded day, and keep a short time each day when we sit still before God, without demanding to feel anything."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 45:10",
+        "tr": "brenton",
+        "quote": "Be still, and know that I am God",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 10:41-42",
+        "tr": "rsv",
+        "quote": "you are anxious and troubled about many things; one thing is needful",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which one occupation could I set aside today so as to sit still before God for a few minutes?",
+  "coherence": {
+    "agreement": "Stillness, sitting with attention gathered within, frees the intellect from cares and bears it with prayer, love and self-control toward the knowledge and light of God; we keep it by not multiplying occupations and by resting in God rather than straining.",
+    "roles": {
+      "core": "Evagrios states it: let us sit still with attention fixed within, and we shall advance in holiness and see more clearly the light of the Saviour.",
+      "deepening": "St Peter of Damaskos deepens it: stillness alone engenders knowledge of God, freeing even the weakest from the cares that darken the intellect.",
+      "illumination": "St Thalassios gives the image: stillness, prayer, love and self-control are a four-horse chariot bearing the intellect to heaven.",
+      "application": "St Isaac gives the practice: do not seek calm within while multiplying occupations; free yourself from concerns.",
+      "encouragement": "Matthew the Poor encourages: do not strain to feel holy; the only work of retreat is to cease from all work."
+    },
+    "no_distortion": "'Knowledge' in Evagrios and Peter is spiritual knowledge of God (gnosis), not learning; Matthew's 'silence' and 'retreat' are the same hesychia, not idleness.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on hesychia and its fruit.",
+        "agreement": "Consistent; Matthew's gentleness tempers the ascent without contradicting it.",
+        "progression": "Statement, cause, image, practice, release.",
+        "voices": "Five Fathers; Egyptian, Byzantine, Syriac, modern buckets; three Philokalia.",
+        "fit": "Thalassios is one line; others similar."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on hesychia.",
+        "agreement": "Consistent.",
+        "progression": "Sit still; stillness engenders knowledge; the four-horse chariot; do not multiply occupations; cease from work. Matthew's encouragement is counsel rather than hope.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "14-66 words; Thalassios very short, apt."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted, fixed in place. Evagrios Discrimination 14, Peter Treasury p. 676, Thalassios Love 1.24, Isaac Hom. 19, Matthew p. 197 read. Writer's flag (Martha): Luke 10:38 does not name Bethany, and the gloss 'the many cares that had crowded out the one thing needful' and 'what St Isaac says to us' went beyond the text. Now: in the house of Martha and Mary the Lord answered Martha, busy with much serving, in words close to St Isaac's counsel; He did not rebuke her service, named her anxiety about many things, and pointed to the good portion Mary had chosen at His feet (Lk 10:39-42). The note that stillness runs in harness with love keeps Peter's 'withdraw from human society' from reading as escape. Verses read in full: Ps 45:10 (brenton); Lk 10:41-42 (rsv).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "philotheos-watchfulness-006",
+  "status": "published",
+  "use": "main",
+  "saint": "philotheos-sinai",
+  "speaker": null,
+  "work": "philotheos-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "6"
+  },
+  "excerpt": {
+    "text": "The first gate of entry to the noetic Jerusalem - that is, to attentiveness of the intellect - is the deliberate silencing of your tongue, even though the intellect itself may not yet be still. The second gate is balanced self-control in food and drink. The third, is ceaseless mindfulness of death, for this purifies intellect and body.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 17,
+      "pdf": 607,
+      "scheme": "printed",
+      "printed_end": 17
+    }
+  },
+  "source_note": null,
+  "teaching": "The gates to attentiveness are silence of the tongue, measured eating and drinking, and constant mindfulness of death.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "watchfulness",
+    "asceticism"
+  ],
+  "subthemes": [
+    "guarding-the-tongue",
+    "remembrance-of-death"
+  ],
+  "day_themes": [
+    "attentiveness",
+    "remembrance-of-death"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

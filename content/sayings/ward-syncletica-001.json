@@ -1,0 +1,59 @@
+{
+  "id": "ward-syncletica-001",
+  "status": "published",
+  "use": "main",
+  "saint": "syncletica",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "syncletica",
+    "label": "Syncletica 1"
+  },
+  "excerpt": {
+    "text": "Amma Syncletica said, 'In the beginning there are a great many battles and a good deal of suffering for those who are advancing towards God and afterwards, ineffable joy.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 230,
+      "pdf": 264,
+      "scheme": "printed",
+      "printed_end": 231
+    }
+  },
+  "source_note": null,
+  "teaching": "Battles and suffering at the start of the way give way to unspeakable joy.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "love"
+  ],
+  "subthemes": [
+    "joy",
+    "glory-through-suffering"
+  ],
+  "day_themes": [
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

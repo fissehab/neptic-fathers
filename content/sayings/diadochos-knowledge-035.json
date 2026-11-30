@@ -1,0 +1,61 @@
+{
+  "id": "diadochos-knowledge-035",
+  "status": "published",
+  "use": "main",
+  "saint": "diadochos",
+  "speaker": null,
+  "work": "diadochos-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 35,
+    "paragraph": null,
+    "abba": null,
+    "label": "35"
+  },
+  "excerpt": {
+    "text": "Just as a rough sea naturally subsides when oil is poured upon it, so the soul readily grows calm when anointed with the grace of the Holy Spirit.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 263,
+      "pdf": 184,
+      "scheme": "printed",
+      "printed_end": 263
+    }
+  },
+  "source_note": null,
+  "teaching": "As oil calms a rough sea, the grace of the Spirit quiets the soul.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "stillness",
+    "prayer"
+  ],
+  "subthemes": [
+    "oil-of-grace",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "inner-peace",
+    "oil-of-grace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ward-poemen-092",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 92,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 92"
+  },
+  "excerpt": {
+    "text": "Some old men came to see Abba Poemen and said to him, 'When we see brothers who are dozing at the synaxis, shall we rouse them so that they will be watchful?' He said to them, 'For my part when I see a brother who is dozing, I put his head on my knees and let him rest.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 179,
+      "pdf": 213,
+      "scheme": "printed",
+      "printed_end": 180
+    }
+  },
+  "source_note": null,
+  "teaching": "Meet a brother's weakness with tenderness rather than rebuke.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion",
+    "gentleness"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "love-of-sinners"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

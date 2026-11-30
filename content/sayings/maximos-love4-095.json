@@ -1,0 +1,61 @@
+{
+  "id": "maximos-love4-095",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 95,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.95"
+  },
+  "excerpt": {
+    "text": "One should love every man from the soul, but one should place one’s hope only in God and serve Him with all one’s strength. For so long as He protects us against harm, all our friends treat us with respect and all our enemies are powerless to injure us. But once He abandons us, all our friends turn away from us while all our enemies prevail against us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 112,
+      "pdf": 343,
+      "scheme": "printed",
+      "printed_end": 112
+    }
+  },
+  "source_note": null,
+  "teaching": "Love everyone from the soul, but hope in God alone, for His protection decides friends and enemies.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "trust",
+    "surrender-to-god"
+  ],
+  "day_themes": [
+    "trust-in-god",
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

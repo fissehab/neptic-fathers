@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-26-59",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 59,
+    "abba": null,
+    "label": "Step 26.59"
+  },
+  "excerpt": {
+    "text": "We should not be distressed if in asking the Lord for something we remain for a time unheard. It would have pleased the Lord if all men in a single moment had become dispassionate, only His foresight told Him that this would not be for their good.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 95,
+      "pdf": 95,
+      "scheme": "pdf-edition",
+      "printed_end": 95
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not be distressed when prayer goes unheard for a time; God's foresight knows what is for our good.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "unanswered-prayer",
+    "providence"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "dryness-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

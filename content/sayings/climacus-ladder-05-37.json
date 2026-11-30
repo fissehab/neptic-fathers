@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-05-37",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 37,
+    "abba": null,
+    "label": "Step 5.37"
+  },
+  "excerpt": {
+    "text": "We must carefully consider whether our conscience has ceased to accuse us, not as a result of purity, but because it is immersed in evil. A sign of deliverance from our falls is the continual acknowledgment of our indebtedness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 35,
+      "pdf": 35,
+      "scheme": "pdf-edition",
+      "printed_end": 35
+    }
+  },
+  "source_note": null,
+  "teaching": "A quiet conscience may mean hardness rather than purity; the sign of deliverance is constant awareness of our debt.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "repentance"
+  ],
+  "subthemes": [
+    "hardness-of-heart",
+    "self-examination-in-prayer"
+  ],
+  "day_themes": [
+    "seeing-ones-sins",
+    "discernment"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

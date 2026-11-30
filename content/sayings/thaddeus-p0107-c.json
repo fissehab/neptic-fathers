@@ -1,0 +1,57 @@
+{
+  "id": "thaddeus-p0107-c",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 8, “On Love”"
+  },
+  "excerpt": {
+    "text": "Love is the most powerful means of defense there is. There are no weapons and no power that can measure themselves against love. Everything is defeated before love.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 107,
+      "pdf": 107,
+      "scheme": "pdf-edition",
+      "printed_end": 107
+    }
+  },
+  "source_note": null,
+  "teaching": "Love is the strongest defence; no weapon or power can stand against it, and everything is defeated before love.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-before-all"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ilias-gnomic-102",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 102,
+    "paragraph": null,
+    "abba": null,
+    "label": "102"
+  },
+  "excerpt": {
+    "text": "The key to the kingdom of heaven is prayer. He who uses this key as he should sees what blessings the kingdom holds in store for those who love it. He who has no communion with the kingdom gives his attention merely to worldly matters.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 45,
+      "pdf": 628,
+      "scheme": "printed",
+      "printed_end": 45
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is the key to the kingdom of heaven; whoever uses it rightly sees the blessings stored up for those who love God.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "praise-of-prayer",
+    "kingdom-of-heaven"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

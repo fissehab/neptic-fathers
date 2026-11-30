@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-15-32",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 32,
+    "abba": null,
+    "label": "Step 15.32"
+  },
+  "excerpt": {
+    "text": "I ask you to consider this question: who is greater, he who dies and rises again or he who does not die at all? Those who extol the latter are deceived, for Christ both died and rose. But he who extols the former urges that for the dying, or rather the falling, there is no cause whatever for despair.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 59,
+      "pdf": 59,
+      "scheme": "pdf-edition",
+      "printed_end": 59
+    }
+  },
+  "source_note": null,
+  "teaching": "Christ both died and rose, so for those who fall there is never cause for despair.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "rising-after-falls",
+    "against-despair"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "resurrection-joy"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

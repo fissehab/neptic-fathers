@@ -1,0 +1,64 @@
+{
+  "id": "silouan-p0312-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IV, “On Peace”"
+  },
+  "excerpt": {
+    "text": "All men desire peace but they do not know how to attain it. Paissius the Great, having lost his temper, begged the Lord to deliver him from irritability. The Lord appeared to him, and said, ‘Paissius, if thou dost wish to avoid anger - desire naught, neither judge nor hate any man, and then thou wilt have no anger.” Thus everyone who renounces his own will before God and other people will always be at peace in his soul; but the man who likes to have his own way will never know peace.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 312,
+      "pdf": 322,
+      "scheme": "printed",
+      "printed_end": 312
+    }
+  },
+  "source_note": null,
+  "teaching": "To be free of anger, desire nothing, judge and hate no one; renouncing one's own will brings peace.",
+  "senses": {
+    "anger": "anger-passion",
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "yielding-ones-will",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

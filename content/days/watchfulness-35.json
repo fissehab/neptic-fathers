@@ -1,0 +1,139 @@
+{
+  "id": "watchfulness-35",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "As If This Were the Only Day",
+  "theme": "watchfulness",
+  "day_theme": "remembrance-of-death",
+  "sayings": [
+    {
+      "id": "ward-evagrius-004",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0064-b",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-04-16",
+      "role": "illumination"
+    },
+    {
+      "id": "isaiah-disc-16-06",
+      "role": "application"
+    },
+    {
+      "id": "theophan-sl-17-01",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Evagrios (died 399), a deacon of Constantinople who became a monk in the Egyptian desert of Kellia, speaks in the Sayings of the Desert Fathers. Elder Thaddeus of Vitovnica (1914–2003), a Serbian abbot sought out by many for counsel, speaks in Our Thoughts Determine Our Lives. St John Climacus, abbot of Sinai in the seventh century, tells in The Ladder of Divine Ascent of a monastery he stayed in near Alexandria. Abba Isaiah (died about 490), a monk of Scetis who later lived as a recluse near Gaza, writes in his Ascetic Discourses. St Theophan the Recluse (1815–1894), a Russian bishop and recluse, writes in The Spiritual Life, his letters to a young woman. Recollection is the gathering of the mind into itself before God. The tears the Fathers praise are tears of compunction, sorrow for sin softened by the hope of mercy.",
+  "meditation": {
+    "meanings": {
+      "ward-evagrius-004": "Whoever always keeps his death in mind and does not forget the eternal judgment will have no fault in his soul.",
+      "thaddeus-p0064-b": "God reminds us of His presence in many ways, but we quickly forget Him, above all when things go well, and forget that we are here only a short time.",
+      "climacus-ladder-04-16": "The baker of a monastery gained constant recollection and tears because he never thought he was serving men but God, and the fire of his oven reminded him unceasingly of the fire to come.",
+      "isaiah-disc-16-06": "If each day before anything else we consider where we are and where we must go when we die, we will not neglect our souls, and thinking of the saints and of the punishment of sinners and taking counsel with our elders will keep us in peace.",
+      "theophan-sl-17-01": "This short life is given to prepare for the endless one, and each good work is a small deposit toward a capital whose interest will sustain us for all eternity."
+    },
+    "paragraphs": [
+      "Evagrios gives the teaching in a single sentence: always keep your death in mind and do not forget the eternal judgment, and there will be no fault in your soul. Elder Thaddeus says why we need telling. God reminds us of His presence in many ways, but we quickly forget, above all when things are going well; we forget that we are here only a short time and think we will be around for ever, until misfortune strikes and we cry, Lord, have mercy. St John Climacus tells of a man who did not forget. The baker of the community had gained constant recollection and tears in the midst of his work, and when pressed to say how, he answered that he had never thought he was serving men, but God; and judging himself unworthy of all rest, he was reminded unceasingly by the visible fire of the future flame. Abba Isaiah gives the practice: each day, before you do anything, consider where you are and where you must go when you die, and you will not neglect your soul for even a day. Think of the honour given to the saints, and their zeal will draw you little by little; ponder the punishment of sinners, and you will be guarded from evil; take counsel with your elders, and you will live in peace. St Theophan ends in hope. This life is short and the next has no end, yet in this short life we may lay in provisions for eternity, for each good work, done with God's help, is a small contribution to a capital that will keep us for ever.",
+      "The son of Sirach says what Evagrios says: [[s1]]. And the psalm gives the reason with great gentleness: [[s2]]. The flower is not despised for being brief; it is simply seen as it is. The same psalm turns at once to the mercy of the Lord upon those who fear Him, and it is that mercy which the short day is given to receive. Abba Isaiah's thought of the punishment of sinners belongs to the same hope. It stands beside the honour of the saints and the counsel of elders, a guard against evil and never a reason for despair, for the Judge we remember is the One who came to save."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Sir 7:36",
+        "tr": "brenton",
+        "quote": "Whatsoever thou takest in hand, remember the end, and thou shalt never do amiss.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 102:15-16",
+        "tr": "brenton",
+        "quote": "As for man, his days are as grass; as a flower of the field, so shall he flourish. For the wind passes over it, and it shall not be",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In the work I do today, can I remember, like the baker, that I am serving God and not only people?",
+  "coherence": {
+    "agreement": "Keeping death and judgment in mind keeps the soul from fault; we forget that we are here only a short time, but those who remember serve God in every task, begin each day thinking where they will go, and lay up treasure for eternity in this short life.",
+    "roles": {
+      "core": "Evagrius gives the teaching: always keep your death and the eternal judgment in mind and there will be no fault in your soul.",
+      "deepening": "Elder Thaddeus gives the cause of our negligence: we quickly forget God and forget we are here only a short time, especially when things go well.",
+      "illumination": "St John Climacus gives the story: the monastery baker, who served God rather than men, was reminded by the oven's fire of the fire to come and kept constant tears.",
+      "application": "Abba Isaiah gives the practice: each day before anything, consider where you will go when you die, think of the saints and keep counsel with your elders.",
+      "encouragement": "St Theophan encourages: this life is short, but each good work is a small deposit whose interest will keep us for all eternity."
+    },
+    "no_distortion": "'Remembrance of death' is sober readiness for judgment in all five; the baker's 'tears' are compunction; Theophan's 'capital' is an image of good works offered to God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about living each day in the light of death.",
+        "agreement": "Consistent.",
+        "progression": "Principle, our forgetting, a story, a morning practice, hope of eternal provision.",
+        "voices": "5 different Fathers (evagrios, thaddeus-vitovnica, john-climacus, isaiah-scetis, theophan-recluse); 4 era buckets (egyptian-desert, modern, russian-athonite, sinai-palestine).",
+        "fit": "321 words in all; tone is comparable, lengths vary somewhat."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on living as if this were the day of death.",
+        "agreement": "No tension.",
+        "progression": "The baker's story is a fine illumination.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "25-83 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Writer's flag (punishment of sinners) checked. Added to paragraph 2 that Abba Isaiah's thought of the punishment of sinners belongs to hope: it stands beside the honour of the saints and counsel of elders, a guard against evil and never a reason for despair, for the Judge is the One who came to save. Also added 'done with God's help' to Theophan's 'capital' image so good works are not read as self-earned merit. Dates checked (Evagrios d. 399, Kellia; Ladder monastery near Alexandria). Verses checked: Sir 7:36, Ps 102:15-16 (Brenton); Ps 102:17 (mercy) confirmed for the 'turns at once' remark.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

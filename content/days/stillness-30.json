@@ -1,0 +1,138 @@
+{
+  "id": "stillness-30",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Keeping Peace Among People",
+  "theme": "stillness",
+  "day_theme": "inner-peace",
+  "sayings": [
+    {
+      "id": "theophan-sl-37-01",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0133-b",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-051-14-c",
+      "role": "illumination"
+    },
+    {
+      "id": "silouan-p0318-b",
+      "role": "application"
+    },
+    {
+      "id": "nikitas-knowledge-046",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Theophan the Recluse (1815-1894), a Russian bishop and recluse, writes in letters gathered as The Spiritual Life and How to Be Attuned to It. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in his Ascetical Homilies. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, speaks in writings published by Archimandrite Sophrony. Nikitas Stithatos (born about 1005), a monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, writes On Spiritual Knowledge. Isaac's counsel to remain alone in mind and keep the body distant is given to a solitary; it means inner recollection, not coldness toward people. Limpid purity is a heart made clear and transparent.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-37-01": "Once we begin to act according to God's will in everything, we are filled with a clear, warm and joyous inner peace that is paradise for the soul.",
+      "thaddeus-p0133-b": "Peace acquired while living amid chaos is more stable and lasting than peace enjoyed in quiet surroundings.",
+      "isaac-hom-051-14-c": "Share the joys and sorrows of all and be every man's friend, yet remain inwardly alone and recollected.",
+      "silouan-p0318-b": "Guard the peace of the Holy Spirit and do not lose it over trifles; give peace to your brother, and the Lord will give you far more.",
+      "nikitas-knowledge-046": "The Spirit is light, life and peace, and one illumined by the Spirit has a life filled with peace and serenity."
+    },
+    "paragraphs": [
+      "St Theophan gives the root: once we begin to act according to the will of God in everything, we are filled with inner peace, a clear, warm, joyous peace that is paradise for the soul. Elder Thaddeus adds a surprising word for those who live among noise and people. Peace in quiet surroundings is real, but it is not as stable and lasting as the peace acquired while living in chaotic conditions. St Isaac shows what this peace looks like among others. Rejoice with the joyous and weep with those who weep, for this is the sign of limpid purity; suffer with the sick, mourn with sinners, rejoice with those who repent; be every man's friend, but in your mind remain alone; share the sufferings of all, but keep your body distant from all. His solitude of mind is not coldness but the inner recollection that lets love go out to everyone without the heart being scattered. St Silouan gives the rule for every day: guard the peace of the grace of the Holy Spirit in your soul and do not lose it over petty trifles. If you give peace to your brother, the Lord will give you incomparably more; if you injure him, affliction will befall your own soul. Nikitas Stithatos ends with the source of it all: the Spirit is light, life and peace, and one who is illumined by the Spirit has a life imbued with peace and serenity.",
+      "The Psalmist kept this peace among those who would not share it: [[s1]]. And the Lord gives a peace that does not depend on our surroundings, because it is His own: [[s2]].",
+      "Elder Thaddeus's word is a comfort for those who cannot choose quiet: parents of small children, carers, people in crowded homes and busy workplaces. The peace won there is not second best. It is kept, as St Silouan says, by refusing to lose it over trifles: the spilt cup, the late bus, the careless word, and by giving peace to the one beside us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 119:7",
+        "tr": "brenton",
+        "quote": "I was peaceable among them that hated peace",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jn 14:27",
+        "tr": "rsv",
+        "quote": "Peace I leave with you; my peace I give to you; not as the world gives do I give to you.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What small trifle is most likely to steal my peace today, and how will I give peace to my neighbour instead?",
+  "coherence": {
+    "agreement": "Inner peace comes from doing God's will in everything and is most lasting when won amid noise and people; we share every joy and sorrow while remaining inwardly with God, refuse to lose the Spirit's peace over trifles, and the Spirit fills such a life with serenity.",
+    "roles": {
+      "core": "St Theophan states it: act by God's will in everything and you will be filled with a clear, warm, joyful peace.",
+      "deepening": "Elder Thaddeus deepens it: peace acquired amid chaotic conditions is more stable and lasting than peace in quiet surroundings.",
+      "illumination": "St Isaac lights it with a picture of life among people: rejoice with the joyful, weep with those who weep, be every man's friend, but in your mind remain alone.",
+      "application": "St Silouan gives the practice: guard the peace of the Holy Spirit and do not lose it over petty trifles; give peace to your brother.",
+      "encouragement": "St Nikitas encourages: the Spirit is light, life and peace; illumined by Him, your life is imbued with peace and serenity."
+    },
+    "no_distortion": "'Peace' is inner peace from God throughout; Isaac's 'remain alone' and 'keep the body distant' mean inner recollection, not coldness toward people.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on keeping inner peace amid people and activity.",
+        "agreement": "Consistent; Isaac's inner solitude matches Thaddeus's peace amid chaos.",
+        "progression": "Statement, degree, picture, practice, promise; Isaac's saying is a counsel-picture rather than a story.",
+        "voices": "Five Fathers; Russian, modern, Syriac, Byzantine buckets; two modern.",
+        "fit": "Nikitas short; others similar."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Peace among people; Theophan's core is peace through God's will generally.",
+        "agreement": "No tension.",
+        "progression": "Peace in chaos, friend of all yet alone, give peace to your brother, peace of the Spirit.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "24-59 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Theophan Letter 37, Thaddeus, Isaac Hom. 51 (solitude of mind rightly glossed as recollection, not coldness), Silouan, Nikitas Stithatos (born c.1005, disciple of Symeon the New Theologian: correct). Ps 119:7 (Brenton), Jn 14:27 (RSV) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

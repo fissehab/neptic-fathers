@@ -1,0 +1,59 @@
+{
+  "id": "isaiah-disc-16-08",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "16"
+  },
+  "excerpt": {
+    "text": "Do not bind yourself to a particular way of life, and your thoughts will be at peace within you. Do not trust your own strength, and God's assistance will come to you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 124,
+      "pdf": 126,
+      "scheme": "printed",
+      "printed_end": 124
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not cling to a fixed way of life nor trust your own strength, and God's help and inner peace will come.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-distrust",
+    "stability"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "inner-peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cassian-conf-09-36",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "isaac-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 36,
+    "abba": null,
+    "label": "9.36 (Abba Isaac)"
+  },
+  "excerpt": {
+    "text": "Wherefore we ought to pray often but briefly, lest if we are long about it our crafty foe may succeed in implanting something in our heart.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 316,
+      "pdf": 336,
+      "scheme": "ccel",
+      "printed_end": 316
+    }
+  },
+  "source_note": null,
+  "teaching": "Pray often but briefly, lest the crafty enemy slip something into the heart during long prayers.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "monologic-prayer",
+    "devil-tactics"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

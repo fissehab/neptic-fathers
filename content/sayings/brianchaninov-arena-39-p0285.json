@@ -1,0 +1,61 @@
+{
+  "id": "brianchaninov-arena-39-p0285",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 39,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 39"
+  },
+  "excerpt": {
+    "text": "A tiny grain of dust gets into our eye and disturbs our sight. An apparently insignificant attachment or partiality deprives our mind of right understanding, harms and changes our thought and outlook. Fathers who were strong in spirit and body were afraid of the least sin, the least deviation from the teaching of the Gospel.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 285,
+      "pdf": 285,
+      "scheme": "pdf-edition",
+      "printed_end": 285
+    }
+  },
+  "source_note": null,
+  "teaching": "As a speck of dust spoils the eye, a small attachment clouds the mind, so the strong fathers feared even the least sin.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "attachment",
+    "small-things"
+  ],
+  "day_themes": [
+    "discernment"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

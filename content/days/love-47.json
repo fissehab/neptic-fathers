@@ -1,0 +1,141 @@
+{
+  "id": "love-47",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Mercy Needs No Property",
+  "theme": "love",
+  "day_theme": "almsgiving",
+  "sayings": [
+    {
+      "id": "peter-treasury-p0097",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-004-18-b",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-poemen-051",
+      "role": "illumination"
+    },
+    {
+      "id": "brianchaninov-arena-37-p0269",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-048-13-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "nativity-fast"
+  ],
+  "context_note": "St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge in the Philokalia. St Isaac the Syrian, a seventh-century monk who left the see of Nineveh after five months to live in stillness, speaks twice, from his fourth and forty-eighth Ascetical Homilies. Abba Poemen, the fifth-century elder of Scetis, answers a brother in the alphabetical collection of the Sayings of the Desert Fathers. St Ignatius Brianchaninov (1807–1867), a Russian bishop, writes in The Arena, his counsels for those beginning the monastic life. Voluntary poverty is the free choice to own little for God's sake. Knowledge, in St Isaac, is the spiritual knowledge of God given to a purified heart, not learning from books; the bonds of the body are the cares and attachments that tie the heart down.",
+  "meditation": {
+    "meanings": {
+      "peter-treasury-p0097": "Property is not needed to show mercy, for it is better to have nothing to give and be full of sympathy for all, and if we do give, we should be detached from things yet deeply involved with people.",
+      "isaac-hom-004-18-b": "Whatever we have beyond our daily needs we should give to the poor and then pray with boldness, for nothing brings the heart so near to God as almsgiving, and nothing brings such serenity as voluntary poverty.",
+      "ward-poemen-051": "Even if the demons say our gifts are made only to please people, we must still give our brother what he needs.",
+      "brianchaninov-arena-37-p0269": "Spiritual almsgiving means not returning evil for evil but repaying it with good, letting go of every insult and seeing such offences as blessings that cleanse us of sin.",
+      "isaac-hom-048-13-b": "As oil feeds a lamp, mercy feeds the knowledge of God in the soul, and love of neighbour is the key to divine gifts, opening the door of knowledge as the heart is freed from the bonds of the body."
+    },
+    "paragraphs": [
+      "St Peter of Damaskos begins by putting rich and poor on equal ground. It is not necessary to have property in order to show mercy; possessions are rather a great weakness. It is better to have nothing to give and still be full of sympathy for all; and if we do have something to give, we should be detached from the things of this life and yet deeply involved with our fellow men. St Isaac speaks to those who have more than they need. If you have something above your daily needs, give it to the poor, and then go boldly to your prayers, to converse with God as a son with his Father; nothing brings the heart so near to God as almsgiving, and nothing gives the mind such serenity as voluntary poverty. Abba Poemen answers a doubt that troubles generous people. A brother complained that whenever he gave a little bread, the demons whispered that he had done it only to please men. Even if it is to please men, the old man said, we must give the brother what he needs. A mixed motive is no reason to let a brother go without. St Ignatius describes an almsgiving that needs no money at all. Spiritual alms consist in not returning evil for evil but repaying evil with good, in bidding farewell to every insult, and in seeing such offences as real blessings that cleanse us. St Isaac returns at the end with a promise. As oil feeds the flame of a lamp, so mercy feeds knowledge in the soul; love of neighbour is the key that opens the heart to divine gifts.",
+      "The psalmist praises the man who fears the Lord in these words: [[s1]]. Nothing in the psalm measures how much he gave; it says only that he gave, and that his righteousness endures. The Lord makes the measure smaller still: [[s2]]. A cup of cold water needs no wealth. It needs only St Peter's sympathy, and the willingness, as Abba Poemen teaches, to give even while our motives are still being made pure.",
+      "Many people feel they have little to give: a pension that barely stretches, a student's budget, a household worn down by illness. St Peter and St Ignatius open a wide door. Sympathy, a patient answer, an insult let go, a kindness to someone who was unkind: these are alms too, and no one is too poor to give them."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 111:9",
+        "tr": "brenton",
+        "quote": "He has dispersed abroad; he has given to the poor; his righteousness endures for evermore",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 10:42",
+        "tr": "rsv",
+        "quote": "whoever gives to one of these little ones even a cup of cold water because he is a disciple, truly, I say to you, he shall not lose his reward",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What can I give today, from my pocket or from my patience, to someone who needs it?",
+  "coherence": {
+    "agreement": "Mercy is first a heart full of sympathy, which gives what it can, even with mixed motives, and when it has nothing gives the spiritual alms of repaying evil with good; such mercy brings the heart near to God and feeds knowledge.",
+    "roles": {
+      "core": "St Peter of Damaskos gives the teaching: mercy needs no property; better to have nothing and be full of sympathy for all.",
+      "deepening": "St Isaac deepens it: give your surplus and pray boldly, for nothing brings the heart so near God as almsgiving.",
+      "illumination": "Abba Poemen shows it: even if the demons say you give to please men, give the brother what he needs.",
+      "application": "St Ignatius gives the alms anyone can give: return good for evil and let insults go.",
+      "encouragement": "St Isaac encourages: as oil feeds a lamp, mercy feeds knowledge, and love of neighbour is the key to divine gifts."
+    },
+    "no_distortion": "'Knowledge' in Isaac is spiritual knowledge of God (gnosis); 'body' there is the body's bonds as a hindrance; almsgiving is both material and spiritual.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on mercy and almsgiving.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, reason, story, spiritual alms, promise.",
+        "voices": "Four Fathers, Isaac twice; four regions.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Mercy and almsgiving; Ignatius's 'spiritual almsgiving' is forgiveness, linked to Peter's mercy without property.",
+        "agreement": "Consonant; Isaac's body is adversary, unshared.",
+        "progression": "Peter, Isaac, Poemen's story, Ignatius, Isaac's oil and lamp.",
+        "voices": "Four Fathers (Isaac twice).",
+        "fit": "Even tone; 281 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Isaac Hom. 4 and 48 ('knowledge' = spiritual knowledge, glossed); Brianchaninov on spiritual almsgiving; Poemen on mixed motives. No changes. Verses: Ps 111:9 Brenton (112:9, the man who fears the Lord, v.1); Mt 10:42 RSV - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

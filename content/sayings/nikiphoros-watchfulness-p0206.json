@@ -1,0 +1,64 @@
+{
+  "id": "nikiphoros-watchfulness-p0206",
+  "status": "published",
+  "use": "main",
+  "saint": "nikiphoros-monk",
+  "speaker": null,
+  "work": "nikiphoros-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Watchfulness and the Guarding of the Heart"
+  },
+  "excerpt": {
+    "text": "Moreover, when your intellect is firmly established in your heart, it must not remain there silent and idle; it should constantly repeat and meditate on the prayer, 'Lord Jesus Christ, Son of God, have mercy on me', and should never stop doing this. For this prayer protects the intellect from distraction, renders it impregnable to diabolic attacks, and every day increases its love and desire for God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 206,
+      "pdf": 1019,
+      "scheme": "printed",
+      "printed_end": 206
+    }
+  },
+  "source_note": null,
+  "teaching": "Once the intellect rests in the heart it should ceaselessly repeat the Jesus Prayer, which guards it and deepens love for God.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "name-of-jesus",
+    "jesus-prayer-against-thoughts"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "prayer-of-the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

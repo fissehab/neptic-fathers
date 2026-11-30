@@ -1,0 +1,60 @@
+{
+  "id": "peter-treasury-p0207",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "A List of the Virtues"
+  },
+  "excerpt": {
+    "text": "We are punished for our lack of repentance, and not because we had to struggle against temptation; otherwise most of us could not receive forgiveness until we had attained total dispassion. But as St John Klimakos again observes, ‘It is not possible for all to achieve dispassion, yet all can be saved and reconciled with God.’",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 207,
+      "pdf": 758,
+      "scheme": "printed",
+      "printed_end": 207
+    }
+  },
+  "source_note": null,
+  "teaching": "We are punished for not repenting, not for being tempted; not all reach dispassion, but all can be saved.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "repentance-and-hope",
+    "temptation"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "dispassion"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

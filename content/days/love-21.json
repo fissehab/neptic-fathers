@@ -1,0 +1,140 @@
+{
+  "id": "love-21",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Love Comes Before Prayer and Stillness",
+  "theme": "love",
+  "day_theme": "love-before-all",
+  "sayings": [
+    {
+      "id": "isaac-hom-076-03",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-26-69",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-02-26",
+      "role": "illumination"
+    },
+    {
+      "id": "symeon-practical-143",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0077",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who lived as a solitary, writes in his Ascetical Homilies, answering a brother who asked why solitaries honour stillness above mercy. St John Climacus, abbot of Mount Sinai in the seventh century, writes on discernment in The Ladder of Divine Ascent. Abba Moses, an elder of Scetis whom St John Cassian heard late in the fourth century, speaks in the second of Cassian's Conferences. Text 143 of the One Hundred and Fifty-Three Practical and Theological Texts in the Philokalia is, as the editors of the English Philokalia note, from the pen of St Symeon the Studite (died 986 or 987), spiritual father of St Symeon the New Theologian. Elder Thaddeus of Vitovnica (1914-2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives; the ryassa is the long outer robe of an Orthodox monk. Stillness, hesychia, is the quiet of a life given to prayer; a rule is a monk's fixed order of prayer, fasting and seclusion.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-076-03": "No wise monk who has food and clothing could see his neighbour naked or sick and in need and prefer his rule of seclusion to love of his neighbour.",
+      "climacus-ladder-26-69": "When a brother comes to us at prayer and we must either stop praying or grieve him, love comes first, for prayer is one virtue but love embraces them all.",
+      "cassian-conf-02-26": "We must keep our measure of abstinence, yet out of love share the meal of a visiting brother, for to refuse to eat with him is to make ourselves strangers to Christ Himself.",
+      "symeon-practical-143": "We should be an example of every virtue, visit the sick and console the distressed, and never make our longing for prayer a pretext for turning away anyone who asks for help.",
+      "thaddeus-p0077": "The Lord does not require us to wear a monk's robe but to be good and kind."
+    },
+    "paragraphs": [
+      "St Isaac loved stillness as few have loved it, and for that reason his words carry weight. What wise monk, he asks, having food and clothing, could see his neighbour impoverished and naked and not give him whatever he has? Who, seeing another who bears the same flesh as his own wasted by illness and in need of help, would prefer his rule of seclusion to the love of his neighbour? Isaac does not abolish stillness; he says that when such a need is before us, God requires mercy in works. St John Climacus gives the reason. When we are standing at prayer and brothers come to us, we must either stop praying or grieve the brother by leaving him without an answer; and love is greater than prayer, because prayer is one virtue but love embraces all the virtues. Abba Moses applies the same discernment to fasting. Both duties are to be kept with equal care: our measure of abstinence, and courtesy to a brother who arrives. It is absurd, he says, to offer food to a brother, nay, to Christ Himself, and then not to share his meal. St Symeon the Studite repeats Climacus's very words. Visit the sick, console the distressed, and do not make your longing for prayer a pretext for turning away from anyone who asks for your help, for love is greater than prayer. Elder Thaddeus says it most simply of all: the Lord does not require us to wear a ryassa; He wants us to be good and kind.",
+      "The Lord spoke through the prophet Hosea a word that He Himself repeated in the Gospel: [[s1]]. Moses saw Christ in the brother at the door, and the Lord confirms it in His account of the last judgment: [[s2]].",
+      "For most of us the conflict is not between prayer and a brother at the cell door, but between our plans and the person who interrupts them: a child who needs us, an elderly parent's call, a neighbour's trouble. The Fathers do not tell us to give up prayer. They tell us that the one who comes is not an interruption of our life with God."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Hos 6:6",
+        "tr": "brenton",
+        "quote": "For I will have mercy rather than sacrifice",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 25:40",
+        "tr": "rsv",
+        "quote": "as you did it to one of the least of these my brethren, you did it to me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When someone interrupts my plans or my prayer today, will I receive that person with kindness?",
+  "coherence": {
+    "agreement": "When a neighbour in need meets us, love for him comes before our rule of stillness, our prayer and our fast, because love embraces all the virtues and the Lord asks above all that we be good and kind.",
+    "roles": {
+      "core": "St Isaac asks who, seeing a brother naked or sick, would prefer his rule of seclusion to the love of his neighbour: love comes first.",
+      "deepening": "St John Climacus gives the reason: prayer is one virtue, but love embraces them all, so a visiting brother is not to be grieved for the sake of prayer.",
+      "illumination": "Abba Moses in Cassian shows the same from the side of fasting: to refuse to eat with a visiting brother, who is Christ Himself, is absurd.",
+      "application": "St Symeon makes it a rule of life: visit the sick, console the distressed, and never make the longing for prayer a pretext for turning anyone away.",
+      "encouragement": "Elder Thaddeus sends us out with comfort: the Lord does not ask for a monk's robe, only that we be good and kind."
+    },
+    "no_distortion": "'Stillness' (Isaac) and 'prayer' (Climacus, Symeon) are valued, not dismissed; each Father speaks only of the moment when they would be preferred to a neighbour's real need. 'Love' throughout is active love of neighbour.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five set love of a needy neighbour before one's own spiritual rule.",
+        "agreement": "The fathers agree without strain; none belittles prayer or fasting.",
+        "progression": "Principle, reason, example, rule, consolation.",
+        "voices": "Five Fathers from Syria, Sinai, Egypt, Byzantium and modern Serbia.",
+        "fit": "Lengths vary; Thaddeus is very short but fits the close."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All put love of neighbour above one's rule of prayer and stillness.",
+        "agreement": "Consonant.",
+        "progression": "Isaac's question, Climacus's reason (love embraces all virtues), Moses's breaking the fast with a guest, Symeon's practice, Thaddeus's kindly close.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "310 words; Thaddeus 17 words beside four 66-83-word sayings."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Flagged for the Symeon credit. Text 143 is credited to symeon-studite; Philokalia IV introduction read (PDF 880-881): the editors say texts 119ff are 'from the pen of St Symeon the Studite' and note that 'Love is greater than prayer' (§143) quotes Climacus Step 26, so 'repeats Climacus's very words' is accurate and the two sayings do not duplicate a claim falsely. Isaac Hom. 76 read in context (PDF 480-481): an answer to a brother asking why solitaries honour stillness above mercy; 'God requires ... mercy with manifest works' is in the text. Cassian Conf. 2.26 (moses-cassian), Thaddeus. NODIST and the closing paragraph keep prayer and stillness valued. Verses checked: Hos 6:6 Brenton, Mt 25:40 RSV. Changed: context 'answering one who thought monks despised works of mercy' to Isaac's actual question; Cassian 'recorded about the year 400' (he wrote in the 420s) to 'heard late in the fourth century'; 'assigned by its editors' to 'as the editors of the English Philokalia note, from the pen of St Symeon the Studite'.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

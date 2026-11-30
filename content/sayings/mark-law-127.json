@@ -1,0 +1,60 @@
+{
+  "id": "mark-law-127",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 127,
+    "paragraph": null,
+    "abba": null,
+    "label": "127"
+  },
+  "excerpt": {
+    "text": "Let the person who seeks forgiveness for his sins love humility; the person who condemns someone else puts the seal on his own wickedness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 104,
+      "pdf": 106,
+      "scheme": "printed",
+      "printed_end": 104
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever seeks forgiveness should love humility; whoever condemns another seals his own wickedness.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "judgment",
+    "self-abasement"
+  ],
+  "day_themes": [
+    "not-judging",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

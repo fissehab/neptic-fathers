@@ -1,0 +1,58 @@
+{
+  "id": "macarius-hom-17-15",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": 15,
+    "abba": null,
+    "label": "17.15"
+  },
+  "excerpt": {
+    "text": "There is no man, Jew or Greek, that does not love purity, though they cannot be pure. We must go on seeking how and by what means the purity of the heart may be gained. Certainly no other way than through Him who was crucified for us. He is the way, the life, the truth, the door, the pearl, the living heavenly bread.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 149,
+      "pdf": 205,
+      "scheme": "mason",
+      "printed_end": 149
+    }
+  },
+  "source_note": null,
+  "teaching": "All love purity, yet purity of heart is gained only through Christ, who was crucified for us.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "cleansing-the-heart",
+    "need-for-christ"
+  ],
+  "day_themes": [
+    "pure-in-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

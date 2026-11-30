@@ -1,0 +1,140 @@
+{
+  "id": "asceticism-31",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "One String Is Enough to Hold the Bird",
+  "theme": "asceticism",
+  "day_theme": "renunciation",
+  "sayings": [
+    {
+      "id": "theoliptos-innerwork-p0177",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-004-03",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0125",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0113-b",
+      "role": "application"
+    },
+    {
+      "id": "peter-treasury-p0087-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theoliptos (died about 1322), metropolitan of Philadelphia in Asia Minor and a teacher of St Gregory Palamas, writes in On Inner Work in Christ in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, speaks in his Ascetical Homilies. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius in Egypt, gives his image in Orthodox Prayer Life. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge in the Philokalia. The world, as St Theoliptos himself defines it, is attachment to sensory things, not God's good creation; mammon is the Lord's word for wealth served as a master.",
+  "meditation": {
+    "meanings": {
+      "theoliptos-innerwork-p0177": "Flight from the world, meaning from attachment to sensory things, is rewarded by refuge in Christ, for detachment through knowledge of the truth makes us like Him and lets us buy the precious pearl, who is Christ Himself.",
+      "isaac-hom-004-03": "Whoever is bound by possessions is a slave of the passions, and possessiveness is not only owning gold and silver but clinging with the will to anything at all.",
+      "matthew-prayer-p0125": "A bird tied by a string cannot fly, and if it tries it is injured; so many souls could fly to God if they were not fastened to the things of this world.",
+      "thaddeus-p0113-b": "We cannot sit on two chairs or drink from two cups, so we must decide whether we will serve God or the things of this world.",
+      "peter-treasury-p0087-b": "Love of possessions lies in attachment, misuse or excess rather than in owning, for Abraham, Job and David had great wealth but held it as God's gift and used it to please Him."
+    },
+    "paragraphs": [
+      "St Theoliptos defines his terms before he gives his promise. By the world he means attachment to sensory things and worldly inclinations, and flight from that world is rewarded by refuge in Christ. If you detach yourself through knowledge of the truth, you are made like Christ and come to love Him so that you can let go of everything else, and buy the precious pearl, which is Christ Himself. St Isaac makes the attachment clear. He who is bound by possessions is a slave of the passions; and possessiveness is not only the owning of gold and silver, but the acquisition of anything at all to which your will clings. It can be a book, a place, a reputation. Fr Matthew gives the picture. If we tie a bird with a string, it cannot fly; if it tries while tied, its wing is broken and its body bruised, and even when it is untied it cannot fly. How many souls could fly towards God, he says, if they were not fastened to the things of this world. Elder Thaddeus asks for a decision. We are too engrossed in the things of this world and so grow spiritually poor, because no one can sit on two chairs or drink both from the Cup of the Saviour and from the cup of the adversary; we must decide whom we will serve. And St Peter of Damaskos ends with a careful and consoling distinction. Love of possessions lies not merely in owning many things but in attachment to them, or in their misuse or excess. Abraham, Job and David had great possessions but were not attached to them; they held them as a gift from God and sought to please Him all the more through their use.",
+      "The psalm sings of the moment when the string is cut: [[s1]]. Freedom from attachment is not achieved by the bird alone; the Lord breaks the snare. And the Lord's word shows why it matters so much what we cling to: [[s2]]. Where the will clings, the heart goes with it.",
+      "Most of us live with possessions and must; we have homes, work and families to care for. St Peter's word frees us from false guilt and also from false ease. The question is not how much we have, but whether we hold it as God's gift, ready to let it go."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 123:7",
+        "tr": "brenton",
+        "quote": "Our soul has been delivered as a sparrow from the snare of the fowlers: the snare is broken, and we are delivered",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 6:21",
+        "tr": "rsv",
+        "quote": "For where your treasure is, there will your heart be also",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What one thing does my will cling to most, and can I hold it today simply as a gift from God?",
+  "coherence": {
+    "agreement": "To flee the world is to be freed from attachment, whatever the will clings to, and to find refuge in Christ; one attachment is enough to hold the soul down, so we choose whom we serve, and we may hold what we have as a gift from God without being held by it.",
+    "roles": {
+      "core": "St Theoliptos states it: flight from the world, that is from attachment to sensory things, is rewarded with refuge in Christ, the precious pearl.",
+      "deepening": "St Isaac deepens it: possessiveness is not only gold and silver but anything whatever that the will clings to.",
+      "illumination": "Matthew the Poor lights it with an image: a bird tied by a string cannot fly, and if it tries, its wing is broken.",
+      "application": "Elder Thaddeus gives the practice: one cannot sit on two chairs; decide whether you will serve God or the things of this world.",
+      "encouragement": "St Peter of Damaskos encourages: Abraham, Job and David had great possessions but held them as God's gift, unattached."
+    },
+    "no_distortion": "'World' is the world of the passions and attachments throughout (Theoliptos defines it so), never creation; 'flight' is flight from temptation, not from people.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on detachment of the heart.",
+        "agreement": "Consistent; Peter's saints confirm that the issue is attachment, as Isaac says.",
+        "progression": "Principle, definition, image, decision, consolation.",
+        "voices": "Five Fathers; Byzantine, Syriac, modern buckets; two modern.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on renunciation of attachment.",
+        "agreement": "Consistent; world is the passions throughout.",
+        "progression": "Flight from the world; possessiveness; the tied bird; choose whom to serve; the saints held possessions without attachment (consoling rather than hopeful). Builds.",
+        "voices": "5 different Fathers, 3 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "38-70 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted, fixed in place. Theoliptos Inner Work, Isaac Hom. 4, Matthew p. 123, Thaddeus p. 113, Peter Treasury p. 660 read. The meditation listed 'a grievance' among things the will clings to, while the question asks the reader to hold that thing as a gift from God; a grievance is not God's gift, so the example is now 'a place'. Ps 123:7 and Mt 6:21 fit. Verses read in full: Ps 123:7 (brenton); Mt 6:21 (rsv).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

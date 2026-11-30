@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-63-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 63,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 63"
+  },
+  "excerpt": {
+    "text": "You write that you have a lot of troubles around the house. Do everything you are told with diligence. This is your duty. But busy yourself, do not be troubled. Troubles (cares) are accompanied by agitation of everything within, and this is something that is not proper.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 262,
+      "pdf": 264,
+      "scheme": "printed",
+      "printed_end": 262
+    }
+  },
+  "source_note": null,
+  "teaching": "Do your household duties diligently, but busy yourself without inner agitation and anxious care.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "freedom-from-cares",
+    "work-and-prayer"
+  ],
+  "day_themes": [
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

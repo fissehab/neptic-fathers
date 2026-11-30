@@ -1,0 +1,62 @@
+{
+  "id": "peter-treasury-p0087-b",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Book I, Introduction"
+  },
+  "excerpt": {
+    "text": "Love of possessions consists not merely in owning many things, but also in attachment to them, or in their misuse or excessive use. For many of the saints of old, such as Abraham, Job, David and many others, had extensive possessions, but they were not attached to them: they held them as a gift from God and sought to please Him all the more through their use of them.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 87,
+      "pdf": 660,
+      "scheme": "printed",
+      "printed_end": 87
+    }
+  },
+  "source_note": null,
+  "teaching": "Love of possessions lies in attachment and misuse, not ownership; Abraham, Job and David held their wealth as God's gift.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "passions-virtues",
+    "asceticism"
+  ],
+  "subthemes": [
+    "attachment",
+    "avarice"
+  ],
+  "day_themes": [
+    "renunciation",
+    "almsgiving"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

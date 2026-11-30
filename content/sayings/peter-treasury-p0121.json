@@ -1,0 +1,61 @@
+{
+  "id": "peter-treasury-p0121",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Third Stage of Contemplation"
+  },
+  "excerpt": {
+    "text": "That is why we should always be conscious of our own weakness and the power of God’s grace, and should neither lose hope if something happens to us, nor be emboldened to think that we are anything whatsoever. Rather we should always hope in God with humility.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 121,
+      "pdf": 687,
+      "scheme": "printed",
+      "printed_end": 121
+    }
+  },
+  "source_note": null,
+  "teaching": "Knowing our weakness and God's power, we should neither despair when we fall nor think ourselves anything, but hope humbly in God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "neither-presumption-nor-despair",
+    "self-distrust"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "humility-before-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

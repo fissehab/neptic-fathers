@@ -1,0 +1,140 @@
+{
+  "id": "asceticism-30",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Narrow Way, the Easy Yoke",
+  "theme": "asceticism",
+  "day_theme": "narrow-way",
+  "sayings": [
+    {
+      "id": "ward-ammonas-011",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-040-13",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-anthony-035",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-51-01",
+      "role": "application"
+    },
+    {
+      "id": "theodoros-century-089",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Abba Ammonas, a fourth-century disciple of St Antony the Great, answers a question in the alphabetical collection of the Sayings of the Desert Fathers, where St Antony (died 356), the father of Egyptian monasticism, also speaks. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, speaks in his Ascetical Homilies. St Theophan the Recluse (1815-1894), a Russian bishop and recluse, writes in his letters published as The Spiritual Life and How to Be Attuned to It. St Theodoros the Great Ascetic, often identified with a ninth-century bishop of Edessa, writes in A Century of Spiritual Texts in the Philokalia. The own will that Abba Ammonas asks us to strip off is self-will, the insistence on our own way against God's, not the free will by which we choose Him. The thoughts to be controlled are the logismoi, the suggestions that rise in the mind and draw it towards the passions.",
+  "meditation": {
+    "meanings": {
+      "ward-ammonas-011": "The narrow and hard way is to control our thoughts and strip ourselves of our own will for the sake of God.",
+      "isaac-hom-040-13": "Virtue is not a multitude of bodily works but a heart most wise in its hope, uniting a right aim with godly deeds.",
+      "ward-anthony-035": "As a smith decides what he will make before he hammers the iron, so we must decide which virtue we mean to forge, or we labour in vain.",
+      "theophan-sl-51-01": "We must stop sparing every labour except the labour of salvation, for merely thinking about and desiring salvation is not enough; being the most important matter, it is also the most difficult.",
+      "theodoros-century-089": "The way Christ called narrow He also called an easy yoke, for though it is steep to our nature, those who follow it wholeheartedly and in good hope find it full of delight."
+    },
+    "paragraphs": [
+      "Asked what the Lord meant by the narrow and hard way, Abba Ammonas answered without any outward description at all: it is to control your thoughts and to strip yourself of your own will, for the sake of God. The narrowness is within. St Isaac confirms that the way is a matter of the heart. Virtue is not the display of many and various works performed by the body, but a heart that is most wise in its hope and joins a right aim to godly works. St Antony gives the image of that right aim. Whoever hammers a lump of iron first decides what he will make of it, a scythe, a sword or an axe; so we ought to decide what virtue we want to forge, or we labour in vain. St Theophan turns the same thought on our habits. We spare no labour on any matter except salvation, imagining that we need only contemplate it and desire it and all is settled. It does not happen so. The matter of salvation is the most important of all, and for that very reason the most difficult. Then St Theodoros gives the encouragement that answers the difficulty. What Christ called the narrow way He also called an easy yoke and a light burden. How can these be the same? To our nature the path is harsh and steep; but those who pursue it wholeheartedly and with good hope find it attractive and full of delight, so that they eagerly follow the narrow way and prefer it to the broad one.",
+      "The Lord who called the way narrow also gave the invitation that St Theodoros remembers: [[s1]]. The yoke is His, and He walks under it with us. The psalmist tells how the narrow way becomes a joy: [[s2]]. The path does not grow wider; the heart is made larger by God, and then it runs.",
+      "We know how to work hard: for exams, for a job, for a house, for our children. St Theophan's question is a gentle one. Do we give the salvation of our souls even a part of that effort, with a clear aim, like a smith who knows what he is making?"
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 11:29",
+        "tr": "rsv",
+        "quote": "Take my yoke upon you, and learn from me; for I am gentle and lowly in heart, and you will find rest for your souls",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 118:32",
+        "tr": "brenton",
+        "quote": "I ran the way of thy commandments, when thou didst enlarge my heart",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What am I truly labouring for today, and will I give my salvation at least the care I give my work?",
+  "coherence": {
+    "agreement": "The narrow way is to govern the thoughts and give up our own will for God; virtue is a heart wise in hope with a clear aim, so we decide what we are labouring for and labour for salvation as for nothing else, and the hard way becomes an easy yoke.",
+    "roles": {
+      "core": "Abba Ammonas states it: the narrow and hard way is to control your thoughts and strip yourself of your own will for God.",
+      "deepening": "St Isaac deepens it: virtue is not many bodily works but a heart wise in hope that unites a right aim to godly works.",
+      "illumination": "St Antony lights it with an image: the smith decides first whether he is forging a scythe, a sword or an axe.",
+      "application": "St Theophan gives the practice: we spare no labour except for salvation; being the most important matter, it is the most difficult.",
+      "encouragement": "St Theodoros encourages: the narrow way, harsh to nature, becomes an easy yoke and a delight to those who follow it with good hope."
+    },
+    "no_distortion": "'Will' in Ammonas is self-will; Theophan's 'desire' for salvation is right longing, not passion; 'hope' in Isaac and Theodoros is the same hope in God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on the narrow way of purposeful labour.",
+        "agreement": "Consistent; Isaac's right aim and Antony's smith agree.",
+        "progression": "Definition, inner meaning, image, practice, promise.",
+        "voices": "Five Fathers; Egyptian, Syriac, Russian, Sinai buckets.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on the narrow way.",
+        "agreement": "Consistent.",
+        "progression": "Control thoughts and will; right aim; decide what to forge; labour for salvation; the easy yoke. Builds.",
+        "voices": "5 different Fathers, 4 era buckets, 0 modern; no author in adjacent slots.",
+        "fit": "36-93 words; comparable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Ward Ammonas 11, Isaac Hom. 40, Ward Anthony 35, Theophan Letter 51, Theodoros Century 89 read. Context note rightly distinguishes self-will from free will. Mt 11:29 and Ps 118:32 ('when thou didst enlarge my heart') answer Theophan's difficulty with grace, so the day does not read as self-effort alone. Verses read in full: Mt 11:29 (rsv); Ps 118:32 (brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

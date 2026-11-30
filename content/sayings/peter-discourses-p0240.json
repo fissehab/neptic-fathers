@@ -1,0 +1,60 @@
+{
+  "id": "peter-discourses-p0240",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-discourses",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "X: Humility"
+  },
+  "excerpt": {
+    "text": "Again, he who knows that he is a mutable creature will never maintain a high opinion of himself; he will recognize that anything he may have belongs to his Creator. You do not praise a pot on the grounds that it has made itself useful; you praise its maker. And when it is broken, you blame whoever broke it, not its maker.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 240,
+      "pdf": 783,
+      "scheme": "printed",
+      "printed_end": 240
+    }
+  },
+  "source_note": null,
+  "teaching": "A mutable creature cannot think highly of itself; as we praise the potter, not the pot, all good belongs to the Creator.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-abasement",
+    "humility-and-knowledge-of-god"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

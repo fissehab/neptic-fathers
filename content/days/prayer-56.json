@@ -1,0 +1,140 @@
+{
+  "id": "prayer-56",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Prayer Finds Christ Already Within",
+  "theme": "prayer",
+  "day_theme": "seeking-god-within",
+  "sayings": [
+    {
+      "id": "maximos-theology2-035",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0036",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-30-04",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-064-14",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0113",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Maximos the Confessor (died 662), monk and defender of the faith, writes in his Two Hundred Texts on Theology in the Philokalia. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, speaks twice today from Orthodox Prayer Life. The image of the painter comes from the Fifty Spiritual Homilies handed down under the name of St Macarius the Egyptian, the work of an unknown master of the late fourth or early fifth century. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, gives his short prayer in the Ascetical Homilies. The new man is St Paul's phrase for the life in Christ given in holy baptism; the Fathers teach that Christ dwells in the baptised, and that prayer uncovers what was given.",
+  "meditation": {
+    "meanings": {
+      "maximos-theology2-035": "We should not look for the Lord outside ourselves but seek Him within, through a faith that shows itself in action.",
+      "matthew-prayer-p0036": "Prayer does not draw Christ down from heaven but discovers Him already dwelling in us since baptism, standing at the door of the heart and knocking until we open.",
+      "macarius-hom-30-04": "As a painter can draw the king only while the king's face is turned towards him, so Christ paints His own heavenly image in those who believe Him and keep their gaze on Him.",
+      "isaac-hom-064-14": "We should always ask Christ, the fullness of truth, to make His truth dawn in our hearts so that we may know how to walk in His way.",
+      "matthew-prayer-p0113": "Prayer is the journey to a kingdom that is not far away but within us, and the journey's end is union with God."
+    },
+    "paragraphs": [
+      "St Maximos turns the search inward: those who seek the Lord should not look for Him outside themselves, but within, through faith made manifest in action. The last words matter. The inward search is no retreat from deeds; it is faith proving itself in them. Fr Matthew explains why the Lord is found within. We do not pull Christ down from heaven by our prayer. He has been pleased to dwell in our new man through baptism, and in prayer we discover Him standing within us at the door of our hearts, always knocking until we open. The homilies of St Macarius show what happens when we do open. A painter can draw the king's portrait easily while the king's face is turned towards him, and cannot draw when it is turned away; so Christ, the good artist, portrays His own image, a heavenly man, in those who believe Him and gaze on Him continually. Our part is to keep looking; the painting is His. St Isaac gives the prayer that keeps the eyes turned towards Him: O Christ, the fullness of truth, let Thy truth dawn in our hearts, that we may know how to walk in Thy way. And Fr Matthew ends with hope. Prayer is the journey to the kingdom, and its arrival is union with God; the kingdom is not far from us, but within us.",
+      "The knocking Christ of whom Fr Matthew speaks is the Lord's own word: [[s1]]. The One who knocks does not come to inspect the house but to come in and share its table. The psalmist names the steady gaze that the homily of St Macarius describes: [[s2]]. To seek His face is the whole of the inward search, and He who already dwells within has turned His face towards us first.",
+      "We often look for God somewhere else: in a quieter house, a better season, a holier place. These Fathers say He is nearer than that, within, at the door. A short prayer like St Isaac's, said between one task and the next, is enough to open it a little."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Rev 3:20",
+        "tr": "rsv",
+        "quote": "Behold, I stand at the door and knock; if any one hears my voice and opens the door, I will come in to him and eat with him, and he with me",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 26:8",
+        "tr": "brenton",
+        "quote": "My heart said to thee, I have diligently sought thy face: thy face, O Lord, I will seek",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When will I stop today, turn inward, and open the door of my heart to Christ who is knocking there?",
+  "coherence": {
+    "agreement": "We do not seek the Lord outside ourselves: Christ dwells within us since baptism and knocks at the heart's door; as we gaze on Him He paints His image in us, so we ask that His truth dawn in our hearts, for the kingdom is within us.",
+    "roles": {
+      "core": "Maximos gives the teaching: those who seek the Lord must seek Him within themselves, through faith shown in action.",
+      "deepening": "Matthew deepens it: we do not pull Christ down by prayer but discover Him dwelling in us since baptism, knocking at the door.",
+      "illumination": "Macarius gives the image: as a painter draws the king's portrait while the king faces him, Christ portrays His image in those who gaze on Him.",
+      "application": "Isaac gives a prayer to pray: 'O Christ, the fullness of truth, let Thy truth dawn in our hearts.'",
+      "encouragement": "Matthew encourages: prayer is the journey to the kingdom, and the kingdom is not far but within us."
+    },
+    "no_distortion": "No ambiguous term is shared; 'within' means the heart where Christ dwells in all five.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about finding Christ within through prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, deeper, image, prayer, promise.",
+        "voices": "4 different Fathers (maximos-confessor, matthew-poor, macarius-homilies, isaac-syrian); 4 era buckets (byzantine-neptic, egyptian-desert, modern, syriac).",
+        "fit": "Sayings of 24–79 words, 244 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on finding Christ within through prayer.",
+        "agreement": "Consistent.",
+        "progression": "Seek within; He knocks within; the painter gazing at the king; a prayer to use; the kingdom within. Builds.",
+        "voices": "4 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots; matthew-poor appears twice.",
+        "fit": "24-79 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Maximos Theology 2.35, Matthew pp. 34 and 111 (Matthew twice, slots 2 and 5, not adjacent), Macarius Hom. 30.4, Isaac Hom. 64 read. Macarian homilies described with appropriate caution; 'new man' and baptismal indwelling are sound Orthodox teaching and supported by Matthew's saying. Rev 3:20 and Ps 26:8 fit the inward search. Verses read in full: Rev 3:20 (rsv); Ps 26:8 (brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

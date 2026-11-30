@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-01-24",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": 24,
+    "abba": null,
+    "label": "Step 1.24"
+  },
+  "excerpt": {
+    "text": "Offer to Christ the labours of your youth, and in your old age you will rejoice in the wealth of dispassion. What is gathered in youth nourishes and comforts those who are tired out in old age. In our youth let us labour ardently and let us run vigilantly, for the hour of death is unknown.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 4,
+      "pdf": 4,
+      "scheme": "pdf-edition",
+      "printed_end": 4
+    }
+  },
+  "source_note": null,
+  "teaching": "Offer Christ the labours of youth, for they will nourish you in old age, and the hour of death is unknown.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "zeal",
+    "effort"
+  ],
+  "day_themes": [
+    "remembrance-of-death",
+    "fervour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

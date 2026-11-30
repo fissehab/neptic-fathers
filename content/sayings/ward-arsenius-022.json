@@ -1,0 +1,62 @@
+{
+  "id": "ward-arsenius-022",
+  "status": "published",
+  "use": "main",
+  "saint": "arsenius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 22,
+    "paragraph": null,
+    "abba": "arsenius",
+    "label": "Arsenius 22"
+  },
+  "excerpt": {
+    "text": "Abba Mark asked Abba Arsenius, 'Is it good to have nothing extra in the cell? I know a brother who had some vegetables and he has pulled them up.' Abba Arsenius replied, 'Undoubtedly that is good but it must be done according to a man's capacity. For if he does not have the strength for such a practice he will soon plant others.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 12,
+      "pdf": 46,
+      "scheme": "printed",
+      "printed_end": 12
+    }
+  },
+  "source_note": null,
+  "teaching": "Renunciation is good, but it must match one's strength, or it will soon be undone.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application",
+    "core"
+  ],
+  "themes": [
+    "asceticism",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "moderation",
+    "detachment"
+  ],
+  "day_themes": [
+    "discernment",
+    "renunciation"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

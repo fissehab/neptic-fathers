@@ -1,0 +1,59 @@
+{
+  "id": "thaddeus-p0070-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "While praying, a person should not have any thoughts, but rather become selfless. Even the Holy Fathers say this: “While at prayer, behave as though there were no one else in the world, just you and God.” When praying, we should not be preoccupied with ourselves, because in that case we are so absorbed in our own needs that we ourselves are detrimental to our prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 70,
+      "pdf": 70,
+      "scheme": "pdf-edition",
+      "printed_end": 70
+    }
+  },
+  "source_note": null,
+  "teaching": "At prayer we should forget ourselves and stand as though only we and God existed, not absorbed in our own needs.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "undistracted-prayer"
+  ],
+  "day_themes": [
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

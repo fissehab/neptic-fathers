@@ -1,0 +1,138 @@
+{
+  "id": "love-41",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Love Banishes Revenge",
+  "theme": "love",
+  "day_theme": "remembrance-of-wrongs",
+  "sayings": [
+    {
+      "id": "climacus-ladder-09-05",
+      "role": "core"
+    },
+    {
+      "id": "cassian-vices-p0086",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-nilus-001",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0136-b",
+      "role": "application"
+    },
+    {
+      "id": "peter-treasury-p0202-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Climacus, abbot of Sinai in the seventh century, writes in Step 9 of The Ladder of Divine Ascent, on remembrance of wrongs. St John Cassian (about 360–435), who spent years among the monks of Egypt before founding monasteries in Gaul, writes in On the Eight Vices, kept in the Philokalia. Abba Nilus of the Sayings of the Desert Fathers is usually identified with St Neilos the Ascetic, a monastic writer of Ankyra in Asia Minor who died about 430. Elder Thaddeus of Vitovnica (1914–2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge. The adversary, in Elder Thaddeus's words, may be the one who offends us or the enemy who stirs him up; either way, an insult taken to heart invites another.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-09-05": "Whoever has gained love has banished revenge, but whoever nurses enmity stores up endless suffering for himself.",
+      "cassian-vices-p0086": "Men see the blood shed by the sword, but God sees the blood shed by hatred in the mind, for He looks at our thoughts and intentions as well as our deeds.",
+      "ward-nilus-001": "Everything we do in revenge against a brother who has harmed us comes back to the mind at the time of prayer.",
+      "thaddeus-p0136-b": "We should not take insults to heart or keep turning them over, but let them pass and remain at peace, and then people will stop trying to offend us.",
+      "peter-treasury-p0202-b": "The more we pray for those who slander and accuse us, the more God calms those who are hostile to us and gives us peace as well."
+    },
+    "paragraphs": [
+      "St John Climacus states a law of the heart in a single line: he who has obtained love has banished revenge, but he who nurses enmities stores up for himself endless sufferings. St John Cassian shows that revenge need not use the hands. The blood of a man slain by the sword can be seen by men; the blood shed by hatred in the mind is seen by God, who looks not only at what we do but at what we think and intend. Abba Nilus tells us where such hidden revenge goes: everything we do in revenge against a brother who has harmed us will come back to the mind at the time of prayer. Whatever we have done to him, in deed or in thought, comes to stand between us and God just when we want to pray. Elder Thaddeus gives the practice. We are forever turning insults over in our minds, he says, when we should simply let them be and never take them to heart; when we do take them to heart, the adversary tries again, but when we let the insult bounce off and remain peaceful, people give up trying to offend us. St Peter of Damaskos adds the promise. The more we pray for those who slander and accuse us, the more God calms those who bear enmity towards us, and gives us peace as well, through our pure and persistent prayer.",
+      "The psalmist speaks to the hour when grudges grow strongest, the night: [[s1]]. In the dark we replay the injury; he asks us to use those hours for compunction instead, for looking honestly at our own hearts before God. St Paul gives the plain command: [[s2]]. To give up revenge is not to pretend no wrong was done. It is to leave the wrong with God, who sees the heart, and to keep our own hands and thoughts clean, so that when we stand to pray, nothing of our making stands between us and Him.",
+      "Revenge in ordinary life is rarely dramatic. It is a cold silence at dinner, a remark meant to sting, a story told to make someone look small. Abba Nilus's warning reaches all of these. Tonight, whatever comes back to mind at prayer can be given to God, and the person we were tempted to repay can be named before Him with a blessing."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 4:4",
+        "tr": "brenton",
+        "quote": "feel compunction upon your beds for what ye say in your hearts",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 12:19",
+        "tr": "rsv",
+        "quote": "Beloved, never avenge yourselves",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What small revenge am I tempted to take today, and can I turn it into a prayer for that person instead?",
+  "coherence": {
+    "agreement": "Love banishes revenge, for hatred is bloodshed in the mind seen by God and every revenge returns at prayer; let insults pass and pray for those who wrong us, and God gives peace.",
+    "roles": {
+      "core": "St John Climacus gives the teaching: whoever has love has banished revenge; whoever nurses enmity stores up suffering.",
+      "deepening": "St John Cassian deepens it: blood shed by hatred in the mind is seen by God, who judges thoughts as well as deeds.",
+      "illumination": "Abba Nilus shows its effect: what we do in revenge comes back to the mind at the time of prayer.",
+      "application": "Elder Thaddeus gives the practice: do not take insults to heart; let them bounce off and remain peaceful.",
+      "encouragement": "St Peter of Damaskos encourages: the more we pray for those who slander us, the more God gives peace to them and to us."
+    },
+    "no_distortion": "'Hatred' is hatred of a neighbour; revenge is retaliation in act or thought.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on revenge and its cure.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, inner cause, effect, practice, promise.",
+        "voices": "Sinai, Egypt, Byzantium, modern.",
+        "fit": "Short sayings; day is brief."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on love that banishes revenge.",
+        "agreement": "Cassian's hatred is of neighbour; consonant.",
+        "progression": "Climacus, Cassian, Nilus, Thaddeus's practice, Peter's peace through prayer.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 186 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Thaddeus p.136 read in setting: 'the adversary will try to do it again' is ambiguous (the offender or the enemy behind him); the context note had stated flatly that it is the devil 'who feeds on' offence - corrected to give both readings. Cassian's 'punishment or a crown' is his own; meditation keeps to God seeing the heart. Nilus/Neilos identification stated as 'usually'. Verses: Ps 4:4 Brenton; Rom 12:19 RSV (meditation's 'leave the wrong with God' matches the verse) - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

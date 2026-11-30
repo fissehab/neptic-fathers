@@ -1,0 +1,138 @@
+{
+  "id": "humility-53",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Humble Soul Stays Bright",
+  "theme": "humility",
+  "day_theme": "humility-of-heart",
+  "sayings": [
+    {
+      "id": "theophan-sl-15-03",
+      "role": "core"
+    },
+    {
+      "id": "mark-disputation-04",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-moses-instructions-003",
+      "role": "illumination"
+    },
+    {
+      "id": "mark-law-04",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0299",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, writes in letters gathered as The Spiritual Life and How to Be Attuned to It. St Mark the Monk, a fifth-century ascetic writer, speaks twice: first in A Monastic Superior's Disputation with an Attorney, a dialogue on the spiritual law, then in On the Spiritual Law itself. St Moses the Black, an Ethiopian robber who became a monk of Scetis and died about 407, answers a brother in the instructions recorded under his name in the Sayings of the Desert Fathers. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, writes in the notes gathered by his disciple. The law, for Mark, is the commandments of God; the dark forces in Theophan are the demons, who draw the soul into absorption with itself.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-15-03": "A humble soul is always bright, and darkness begins in the soul when it starts to think a great deal about itself.",
+      "mark-disputation-04": "Those who fall are those who neglect the essentials of the law, prayer and humble behaviour, which is why the devil's only aim is to lead us away from these two.",
+      "ward-moses-instructions-003": "God does not hear the monk who does not think in his heart that he is a sinner, and to think so means to be so occupied with one's own faults that one does not see a neighbour's.",
+      "mark-law-04": "The humble person who reads the Scriptures applies everything he reads to himself and not to someone else.",
+      "silouan-p0299": "To the humble life is smooth and joyous, and only to the humble does the Lord reveal Himself in the Holy Spirit, so that without humility we shall not see God."
+    },
+    "paragraphs": [
+      "St Theophan gives the teaching in two sentences: a humble soul is always bright, and the darkening of the soul begins when it starts to think a great deal about itself. Humility is not gloom; it is light, and self-absorption is the beginning of the dark. St Mark shows why the enemy works so hard against it. Those who keep the law do not fall; those who fall are those who neglect its essentials, which he names as prayer and humble behaviour. The devil does not mind us thinking about and doing all sorts of worldly things; his only desire is to lead us away from these two, for he knows that whatever is outside them, even if it seems good, can later be taken away. St Moses the Black explains what the humility of prayer is. If a monk does not think in his heart that he is a sinner, God will not hear him. Asked what this means, he answers: when someone is occupied with his own faults, he does not see those of his neighbour. This is not the self-absorption Theophan warns against; it is the opposite, attention to one's own sins before God that leaves no room for judging others. St Mark gives a practice for reading: the humble person who reads the Scriptures applies everything he reads to himself and not to someone else. St Silouan gives the promise. To the man who knows humility, life is smooth and joyous; only to the humble does the Lord reveal Himself in the Holy Spirit, and if we do not humble ourselves we shall not see God.",
+      "A Psalm shows the prayer of Moses's sinner, heard because it is poor: [[s1]]. And another shows the God of Silouan's promise, who is near the lowly and far from the proud: [[s2]]. The poor man of the Psalm, like the sinner of Moses, has nothing to offer but his need, and it is precisely that cry which God hears.",
+      "When we read the Gospel, listen to a sermon or hear a word of advice, it is natural to think of someone else who needs it. Mark's counsel can be kept in a single habit: to hear every word of Scripture as spoken first to me."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 33:6",
+        "tr": "brenton",
+        "quote": "This poor man cried, and the Lord hearkened to him, and delivered him out of all his afflictions.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 137:6",
+        "tr": "brenton",
+        "quote": "For the Lord is high, and yet regards the lowly; and he knows high things from afar off.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I read or hear the Gospel today, will I apply it first to myself and not to someone else?",
+  "coherence": {
+    "agreement": "A humble soul stays bright, while darkness begins in self-absorption; the enemy's only aim is to draw us from prayer and humble conduct; one who knows himself a sinner does not see his neighbour's faults and applies Scripture to himself, and to the humble life is joyous and God reveals Himself.",
+    "roles": {
+      "core": "St Theophan states it: a humble soul is always bright; darkening begins when it thinks much about itself.",
+      "deepening": "St Mark gives the cause: the devil's only desire is to lead us from prayer and humble behaviour; all else he can later take away.",
+      "illumination": "Abba Moses illuminates it: the one occupied with his own faults does not see his neighbour's, and God hears him.",
+      "application": "St Mark applies it: the humble man reading Scripture applies everything to himself, not to another.",
+      "encouragement": "St Silouan encourages: to the one who knows humility life is smooth and joyous, and the Lord reveals Himself to the humble."
+    },
+    "no_distortion": "Theophan's 'thinking about itself' is self-absorption, not Moses's self-accusation; Mark's 'worldly' is the passions (world-passions).",
+    "curator": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about the humble soul's light and its enemies.",
+        "agreement": "Theophan and Moses need the no_distortion note to sit together.",
+        "progression": "Statement, cause, light from Moses, practice, joy; two Mark sayings, separated; four authors.",
+        "voices": "4 different Fathers; 3 era buckets (egyptian-desert, modern, russian-athonite).",
+        "fit": "Sayings of comparable tone, 251 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Humility of heart; Mark's deepening wanders to the devil and worldly concerns.",
+        "agreement": "Consonant.",
+        "progression": "Theophan, Mark, Moses, Mark's Scripture practice, Silouan; builds, though Mark's 90 words dilute the line.",
+        "voices": "Four Fathers (Mark twice).",
+        "fit": "Mark 90 words beside 30-word core; 251 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Theophan Letter 15, Mark (Disputation 1.4; Law 4; two Mark sayings, not adjacent, noted in context), Moses the Black (Instructions 3), Silouan; the meditation distinguishes Theophan's self-absorption from Moses's self-accusation. Verses checked: Ps 33:6 Brenton, Ps 137:6 Brenton. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "isaiah-disc-29-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 29,
+    "paragraph": null,
+    "abba": null,
+    "label": "29"
+  },
+  "excerpt": {
+    "text": "Woe to us who, leaving prayerful meditation and divine reading, waste our days in distraction and gossip! Woe to us, for our hearts are so hardened that often, when we seek compunction and tears, we do not find them because of the excess of our careless attitude and indolence!",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 237,
+      "pdf": 239,
+      "scheme": "printed",
+      "printed_end": 237
+    }
+  },
+  "source_note": null,
+  "teaching": "Woe to us who waste our days in distraction and gossip until our hardened hearts can no longer find compunction and tears.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "hardness-of-heart",
+    "idle-talk"
+  ],
+  "day_themes": [
+    "tears-and-mourning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "thaddeus-p0063-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "Our life depends on the kind of thoughts we nurture. If our thoughts are peaceful, calm, meek, and kind, then that is what our life is like. If our attention is turned to the circumstances in which we live, we are drawn into a whirlpool of thoughts and can have neither peace nor tranquility.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 63,
+      "pdf": 63,
+      "scheme": "pdf-edition",
+      "printed_end": 63
+    }
+  },
+  "source_note": null,
+  "teaching": "Our life takes the shape of the thoughts we nurture; attention fixed on outward circumstances draws us into a whirlpool without peace.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "thoughts"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

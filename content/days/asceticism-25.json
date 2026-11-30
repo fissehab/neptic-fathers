@@ -1,0 +1,141 @@
+{
+  "id": "asceticism-25",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Within Your Strength",
+  "theme": "asceticism",
+  "day_theme": "discernment",
+  "sayings": [
+    {
+      "id": "ward-arsenius-022",
+      "role": "core"
+    },
+    {
+      "id": "isaiah-disc-04-03",
+      "role": "deepening"
+    },
+    {
+      "id": "mark-law-084",
+      "role": "illumination"
+    },
+    {
+      "id": "silouan-p0471",
+      "role": "application"
+    },
+    {
+      "id": "theophan-sl-38-01",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "apostles-fast"
+  ],
+  "context_note": "St Arsenius the Great (died about 449), who left the imperial court for the desert of Scetis, answers Abba Mark in the alphabetical collection of the Sayings of the Desert Fathers. Abba Isaiah of Scetis, who left Egypt for the region of Gaza and died about 490, writes in his Ascetic Discourses. St Mark the Monk, an ascetic writer of the early fifth century, speaks in On the Spiritual Law in the Philokalia. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, speaks of the monk's task of obedience, the work assigned to him in the monastery. St Theophan the Recluse (1815-1894), a Russian bishop and recluse, writes in his letters published as The Spiritual Life and How to Be Attuned to It. The cell is the monk's dwelling; discernment, the gift the Fathers prized most, is the wisdom to know the right measure.",
+  "meditation": {
+    "meanings": {
+      "ward-arsenius-022": "Giving up even small possessions is good, but only according to one's strength, for what is done beyond it is soon undone.",
+      "isaiah-disc-04-03": "We should not listen when the demons urge an ascetic discipline beyond our capacity, for they push us towards what we cannot achieve in order to make us fall.",
+      "mark-law-084": "We cannot excuse ourselves by ignorance, for if we did the good we already know, the next step would become clear, like passing from one room of a house to the next.",
+      "silouan-p0471": "A full stomach hinders pure prayer, yet excessive fasting must be avoided, lest we grow weak and fail in the task of obedience given us.",
+      "theophan-sl-38-01": "We should begin gradually and do what we are able, for the Lord values diligence and purpose over small details and will accept sincere effort as a finished deed, if only we do not give up."
+    },
+    "paragraphs": [
+      "Abba Mark asked St Arsenius whether it was good to have nothing extra in the cell, for he knew a brother who had pulled up his few vegetables. Arsenius answered that it was undoubtedly good, but it must be done according to a man's capacity; if he lacks the strength for such a practice, he will soon plant others. A renunciation beyond our strength does not last. Abba Isaiah uncovers what may lie behind such excess. If the demons persuade your heart to undertake a discipline beyond your capacity, do not listen, for they always rouse us towards what we cannot achieve, so that we fall into their hands. Zeal can be a temptation in disguise. St Mark the Monk gives the true way forward, which is neither excess nor excuse. Do not say you do not know what is right and so are not to blame; if you did all the good you do know, what you should do next would become clear, as if you were passing through a house from one room to another. St Silouan holds the balance at table: a full stomach hinders pure prayer, but excessive fasting must be avoided too, so as not to grow weak and become unable to fulfil one's obedience. And St Theophan speaks with great tenderness. Everything is simple: begin gradually and you will be able to do everything; even if you cannot do all you would like, do what you can. The Lord is not strict about details; He values diligence and purpose, and He will accept your effort to remake yourself as a finished deed. Only do not give up.",
+      "The Lord Himself told us to measure the work before beginning it: [[s1]]. Counting the cost is not timidity; it is how a tower gets finished. And the psalmist gives the deepest reason for St Theophan's gentleness: [[s2]]. The Lord who asks for our effort knows exactly what we are made of.",
+      "Our resolutions tend to come in bursts: a whole new rule of prayer, a strict fast, a complete change of habits, and then nothing. These Fathers suggest something humbler and more lasting: the next room of the house, the good we already know, kept steadily within our strength."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 14:28",
+        "tr": "rsv",
+        "quote": "For which of you, desiring to build a tower, does not first sit down and count the cost, whether he has enough to complete it?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 102:14",
+        "tr": "brenton",
+        "quote": "For he knows our frame: remember that we are dust",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What one small, steady step of effort can I truly keep today, instead of a great resolution I will soon drop?",
+  "coherence": {
+    "agreement": "Ascetic effort must match our strength: renunciation beyond our capacity is soon undone and is even urged by the demons to make us fall, so we do the good we know step by step, fast without disabling our work, and trust the Lord who accepts sincere effort.",
+    "roles": {
+      "core": "Abba Arsenius states it: renunciation is good but must match a man's capacity, or he will soon plant again what he pulled up.",
+      "deepening": "Abba Isaiah deepens it: the demons urge feats beyond our strength precisely so that we fall.",
+      "illumination": "St Mark lights it with an image: do the good you know and the next step becomes clear, like passing from room to room.",
+      "application": "St Silouan gives the practice: a full belly hinders prayer, but avoid fasting so hard that you cannot fulfil your work.",
+      "encouragement": "St Theophan encourages: begin gradually and do what you can; the Lord values diligence and accepts the sincere effort."
+    },
+    "no_distortion": "'Body' in Silouan is the body as hindrance when overfed, not an enemy to be destroyed; his 'obedience' is the monk's assigned task; Arsenius's 'capacity' and Theophan's 'what you are able' mean the same measure.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on measuring ascesis to one's strength.",
+        "agreement": "Consistent.",
+        "progression": "Principle, the enemy's trap, step-by-step image, practice, encouragement; Mark is about knowing the next step more than measure.",
+        "voices": "Five Fathers; three Egyptian, modern, Russian buckets.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on ascesis within one's strength; Mark's illumination (do the good you know, then the next becomes clear) is adjacent.",
+        "agreement": "Consistent.",
+        "progression": "Capacity; demons urge excess; step from room to room; neither full nor excessive fasting; begin gradually. Builds.",
+        "voices": "5 different Fathers, 3 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "41-76 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Ward Arsenius 22, Isaiah Disc. 4, Mark Spiritual Law 84, Silouan p. 481, Theophan Letter 38 read. Arsenius (d. c. 449) and Isaiah (d. c. 490) correct. Theophan's tenderness and Ps 102:14 balance Mark's 'do not excuse yourself'. Lk 14:28 fits. Verses read in full: Lk 14:28 (rsv); Ps 102:14 (brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

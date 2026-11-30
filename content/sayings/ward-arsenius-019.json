@@ -1,0 +1,60 @@
+{
+  "id": "ward-arsenius-019",
+  "status": "published",
+  "use": "main",
+  "saint": "arsenius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 19,
+    "paragraph": null,
+    "abba": "arsenius",
+    "label": "Arsenius 19"
+  },
+  "excerpt": {
+    "text": "Abba Daniel used to tell how when Abba Arsenius learned that all the varieties of fruit were ripe he would say, 'Bring me some.' He would taste a very little of each, just once, giving thanks to God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 11,
+      "pdf": 45,
+      "scheme": "printed",
+      "printed_end": 11
+    }
+  },
+  "source_note": null,
+  "teaching": "Even a small taste of good things can be received with thanks to God, without excess.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "thanksgiving",
+    "asceticism"
+  ],
+  "subthemes": [
+    "gratitude",
+    "moderation"
+  ],
+  "day_themes": [
+    "thanks-for-all-good"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

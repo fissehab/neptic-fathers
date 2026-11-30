@@ -1,0 +1,64 @@
+{
+  "id": "hesychios-watchfulness-090",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 90,
+    "paragraph": null,
+    "abba": null,
+    "label": "90"
+  },
+  "excerpt": {
+    "text": "The more closely attentive you are to your mind, the greater the longing with which you will pray to Jesus; and the more carelessly you examine your mind, the farther you will separate yourself from. Him. Just as close attentiveness brilliantly illumines the mind, so the lapse from watchfulness and from the sweet invocation Jesus will darken it completely.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 177,
+      "pdf": 123,
+      "scheme": "printed",
+      "printed_end": 177
+    }
+  },
+  "source_note": null,
+  "teaching": "Close attention to the mind deepens longing for Jesus in prayer; carelessness darkens it.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core",
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness",
+    "prayer"
+  ],
+  "subthemes": [
+    "attentiveness",
+    "jesus-prayer"
+  ],
+  "day_themes": [
+    "attentiveness",
+    "jesus-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

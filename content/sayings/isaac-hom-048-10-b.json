@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-048-10-b",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 48,
+    "paragraph": 10,
+    "abba": null,
+    "label": "48"
+  },
+  "excerpt": {
+    "text": "A heart which has received the heavenly seed is changed in its speech, changed in its thinking, changed in its way of life, changed in its senses. In all that pertains to him such a man is different from the rest of men, and he is like a man who slumbered and has arisen from sleep.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 233,
+      "pdf": 337,
+      "scheme": "printed",
+      "printed_end": 233
+    }
+  },
+  "source_note": null,
+  "teaching": "A heart that has received the heavenly seed is changed in speech, thought, life and senses, like one awakened.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "indwelling-grace",
+    "conversion"
+  ],
+  "day_themes": [
+    "return-to-the-image",
+    "christ-born-in-us"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

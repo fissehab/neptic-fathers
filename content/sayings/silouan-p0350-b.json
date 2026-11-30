@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0350-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VII, “On Repentance”"
+  },
+  "excerpt": {
+    "text": "O, how infirm is my spirit! A little wind can blow it out like a candle; but the spirit of the saints glowed with fire like the burning bush, fearless of the wind. Who will give me such fire that I know rest neither by day nor by night from love of God? The love of God is a consuming fire.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 350,
+      "pdf": 360,
+      "scheme": "printed",
+      "printed_end": 350
+    }
+  },
+  "source_note": null,
+  "teaching": "Silouan laments his feeble spirit beside the saints' fire and longs for a love of God that gives no rest.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "insatiable-longing",
+    "longing-for-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "fervour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

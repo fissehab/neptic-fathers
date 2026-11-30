@@ -32,7 +32,8 @@
     "obedience": "obedience-to-elder"
   },
   "roles": [
-    "application"
+    "application",
+    "core"
   ],
   "themes": [
     "prayer",

@@ -1,0 +1,138 @@
+{
+  "id": "passions-virtues-21",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Joseph and Job: trials rise, then fall",
+  "theme": "passions-virtues",
+  "day_theme": "patience-in-trials",
+  "sayings": [
+    {
+      "id": "mark-law-065",
+      "role": "core"
+    },
+    {
+      "id": "thalassios-love1-028",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-spirit-p0110",
+      "role": "illumination"
+    },
+    {
+      "id": "mark-works-185",
+      "role": "application"
+    },
+    {
+      "id": "ward-poemen-102",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Mark the Monk, a fifth-century ascetic writer, speaks twice today: first in his texts On the Spiritual Law in the Philokalia, then in his work Concerning Those Who Imagine That They Are Justified by Works. St Thalassios the Libyan, a seventh-century abbot in North Africa and a friend of St Maximos the Confessor, writes in his texts On Love, Self-control and Life in accordance with the Intellect. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria, writes in The Spiritual Man, recalling Joseph, sold by his brothers and cast into prison before he rose to rule Egypt, and Job, who lost everything before the Lord restored him twofold. Abba Poemen, the fifth-century elder of Scetis, answers a brother in the alphabetical collection of the Sayings of the Desert Fathers. Temptation here means chiefly trial and suffering endured, not enticement to sin.",
+  "meditation": {
+    "meanings": {
+      "mark-law-065": "To accept affliction for God's sake is true holiness, because genuine love is tested by adversity.",
+      "thalassios-love1-028": "We should endure patiently the painful things that befall us, for through them God in His providence is purifying us.",
+      "shenouda-spirit-p0110": "Problems are shaped like a pyramid, rising to a peak and then sloping down, as Joseph's trials rose to prison and fell to a throne, and Job's to the loss of everything and then a double blessing.",
+      "mark-works-185": "When a trial comes we should not ask why or through whom it came, but how to endure it patiently with thanksgiving and forgiveness.",
+      "ward-poemen-102": "Joseph and Job endured their temptations to the end and God glorified them, for temptations cannot destroy hope in God."
+    },
+    "paragraphs": [
+      "St Mark gives the teaching in a single line. To accept an affliction for God's sake is a genuine act of holiness, for true love is tested by adversities. St Thalassios shows what God is doing in the hidden depth of it: endure patiently the distressing and painful things that befall you, for through them God in His providence is purifying you. Pope Shenouda lights the same truth with a simple shape. Problems are like a pyramid; they rise until they reach a peak, and then slope down the other side. Joseph's rose until he lay in prison, then sloped down to the throne of Egypt; Job's rose until he had lost everything, then ended with the Lord giving him twice as much as before. St Mark turns this into a practice for the moment a trial arrives. Do not ask why it has come or through whom, but how you may endure it patiently, with thanksgiving and an attitude of forgiveness. Abba Poemen encourages a brother whose heart grew lukewarm at the first touch of suffering by pointing to the same two men. We admire Joseph, a youth of seventeen, for enduring his temptation to the end, and God glorified him; we see Job, who suffered to the end and lived in endurance. Temptations cannot destroy hope in God.",
+      "The psalmist tells Joseph's story as a story of God's hand: [[s1]]. Joseph did not see the slope beyond the peak while he sat in fetters, yet the word of the Lord was trying him like fire. When at last he stood before his brothers, he could say what St Thalassios teaches: [[s2]]. He forgave them, as St Mark counsels, because he had learned to look not at the people through whom the trial came but at the God who was at work in it.",
+      "In the middle of a hard time, a redundancy, a broken friendship, a family illness, we see only the rising slope. The Fathers do not promise that the climb will be short. They promise that God is in it, and that hope in Him cannot be destroyed."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 104:18-19",
+        "tr": "brenton",
+        "quote": "They hurt his feet with fetters; his soul passed into iron, until the time that his cause came on; the word of the Lord tried him as fire",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Gen 50:20",
+        "tr": "brenton",
+        "quote": "Ye took counsel against me for evil, but God took counsel for me for good",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In the trial I am facing now, can I stop asking who caused it and ask how to bear it with thanksgiving?",
+  "coherence": {
+    "agreement": "Affliction accepted for God's sake purifies and proves love, and like Joseph's and Job's it rises to a peak and then gives way to God's glory.",
+    "roles": {
+      "core": "St Mark gives the core: to accept affliction for God's sake is true holiness, for love is tested by adversity.",
+      "deepening": "St Thalassios deepens it: endure painful things patiently, for through them God is purifying you.",
+      "illumination": "Pope Shenouda's image: problems are a pyramid; Joseph's rose to prison and fell to a throne, Job's to loss and then a double blessing.",
+      "application": "St Mark gives the practice: ask not why or through whom a trial came, but how to bear it with thanksgiving and forgiveness.",
+      "encouragement": "Abba Poemen encourages a lukewarm brother with Joseph and Job: temptations cannot destroy hope in God."
+    },
+    "no_distortion": "'Temptation' in Poemen is trial endured, as in Mark and Thalassios.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about patience in trials.",
+        "agreement": "No tension.",
+        "progression": "Principle, purpose, image, practice, encouragement.",
+        "voices": "Four Fathers (Mark twice, not adjacent), three buckets.",
+        "fit": "Short sayings in good balance."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: patience in trials.",
+        "agreement": "Consonant.",
+        "progression": "Mark, Thalassios, Shenouda's Joseph and Job, Mark's practice, Poemen's Joseph and Job; illumination and encouragement use the same two examples.",
+        "voices": "Four Fathers (Mark twice).",
+        "fit": "Short, even; 210 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five sayings in full and checked each credited Father against the stage records; context note, meanings, meditation and question checked against the sayings. Shenouda, The Spiritual Man pdf 112 read (the pyramid of problems, Joseph and Job, Job 42:10); Thalassios (friend of Maximos, On Love, Self-control ...) and Mark's two works credited correctly. The pyramid is balanced by 'the Fathers do not promise that the climb will be short'. Changed: 'Temptation here means chiefly trial' (Joseph's temptation in Poemen 102 is not only suffering). Verses: Ps 104:18-19, Gen 50:20 (Brenton), fit.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W7",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T3",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

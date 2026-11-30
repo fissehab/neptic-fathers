@@ -1,0 +1,59 @@
+{
+  "id": "ward-poemen-058",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 58,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 58"
+  },
+  "excerpt": {
+    "text": "A brother came to see Abba Poemen in the second week of Lent and told him about his thoughts; he obtained peace, and said to him, 'I nearly did not come here today.' The old man asked him why. The brother said, 'I said to myself, \"Perhaps he will not let me in because it is Lent.\" ' Abba Poemen said to him, 'We have not been taught to close the wooden door but the door of our tongues.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 174,
+      "pdf": 208,
+      "scheme": "printed",
+      "printed_end": 175
+    }
+  },
+  "source_note": null,
+  "teaching": "The door to keep shut is that of the tongue, not the cell.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "stillness",
+    "love"
+  ],
+  "subthemes": [
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "silence"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

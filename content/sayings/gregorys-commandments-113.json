@@ -1,0 +1,61 @@
+{
+  "id": "gregorys-commandments-113",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-commandments",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 113,
+    "paragraph": null,
+    "abba": null,
+    "label": "113"
+  },
+  "excerpt": {
+    "text": "For beginners prayer is like a joyous fire kindled in the heart; for the perfect it is like a vigorous sweet-scented light.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 237,
+      "pdf": 1043,
+      "scheme": "printed",
+      "printed_end": 237
+    }
+  },
+  "source_note": null,
+  "teaching": "For beginners prayer is a joyful fire in the heart; for the perfect, a strong and fragrant light.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "warmth-of-heart",
+    "beginners-mind"
+  ],
+  "day_themes": [
+    "fire-of-prayer",
+    "prayer-of-the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": "Begins with 'For', the true start of the sentence; it names its own subject and needs no antecedent.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

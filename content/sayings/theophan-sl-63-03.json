@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-63-03",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 63,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 63"
+  },
+  "excerpt": {
+    "text": "In general, do not show idiosyncrasies in anything. Be polite, good-humored and cheerful with everyone, as always. Just refrain from laughter, merrymaking and any kind of idle speech. Even without this it is possible to be polite and cheerful and agreeable. Never be gloomy in any way.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 264,
+      "pdf": 266,
+      "scheme": "printed",
+      "printed_end": 264
+    }
+  },
+  "source_note": null,
+  "teaching": "Be polite, good-humored and cheerful with everyone, avoiding idle merriment, and never be gloomy.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "joy",
+    "idle-talk"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "simplicity"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

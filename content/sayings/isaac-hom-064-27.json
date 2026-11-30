@@ -1,0 +1,67 @@
+{
+  "id": "isaac-hom-064-27",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 64,
+    "paragraph": 27,
+    "abba": null,
+    "label": "64"
+  },
+  "excerpt": {
+    "text": "Instead of an avenger, be a deliverer. Instead of a faultfinder, be a soother. Instead of a betrayer, be a martyr. Instead of a chider, be a defender.",
+    "ocr": true,
+    "ocr_corrections": [
+      {
+        "source": "betrayer,18",
+        "excerpt": "betrayer,",
+        "pdf_page": 418,
+        "checked": "lead, page image (footnote callout 18, note on p. 314), 2026-11-29"
+      }
+    ],
+    "page": {
+      "printed": 313,
+      "pdf": 417,
+      "scheme": "printed",
+      "printed_end": 314
+    }
+  },
+  "source_note": null,
+  "teaching": "Be a deliverer, soother, martyr and defender rather than avenger, faultfinder, betrayer and chider.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "non-retaliation",
+    "compassion"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

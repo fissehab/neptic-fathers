@@ -1,0 +1,62 @@
+{
+  "id": "evagrios-prayer-012",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "12"
+  },
+  "excerpt": {
+    "text": "Whenever a temptation or a feeling of contentiousness comes over you, immediately arousing you to anger or to some senseless word, remember your prayer and how you will be judged about it, and at once the disorderly movement within you will subside.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 58,
+      "pdf": 31,
+      "scheme": "printed",
+      "printed_end": 58
+    }
+  },
+  "source_note": null,
+  "teaching": "When provoked to anger, remember your prayer and its judgment, and the disturbance will subside.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "anger",
+    "memory"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

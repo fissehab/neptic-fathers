@@ -1,0 +1,63 @@
+{
+  "id": "isaac-hom-074-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 74,
+    "paragraph": 3,
+    "abba": null,
+    "label": "74"
+  },
+  "excerpt": {
+    "text": "As a child, terrified by some frightening sight, runs to its parents, clutches the hem of their garments, and cries out to them, so too with the soul; for the more she is straitened and afflicted by fear arising from temptations, the more she hastens to cleave to God, crying out to Him with continual supplication.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 361,
+      "pdf": 465,
+      "scheme": "printed",
+      "printed_end": 361
+    }
+  },
+  "source_note": null,
+  "teaching": "Like a frightened child running to its parents, the afflicted soul clings to God in prayer.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "prayer"
+  ],
+  "subthemes": [
+    "crying-to-god",
+    "trials"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "thanks-in-affliction"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

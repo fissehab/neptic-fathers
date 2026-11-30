@@ -1,0 +1,58 @@
+{
+  "id": "shenouda-disc-p0028",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_disc",
+  "translation": "shenouda-disc-coepa-1997",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Lessons to Be Learned from Death"
+  },
+  "excerpt": {
+    "text": "I wish that you too would benefit every time you hear of a death, and from every funeral you attend, and that you would learn from those upon whom death has had a deep effect, and take from them a useful lesson in setting your priorities in life.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 28,
+      "pdf": 28,
+      "scheme": "printed",
+      "printed_end": 28
+    }
+  },
+  "source_note": null,
+  "teaching": "Let every death and funeral teach you, and learn from those it has changed how to set your priorities.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "eternal-life"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

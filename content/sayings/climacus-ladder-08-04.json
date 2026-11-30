@@ -1,0 +1,65 @@
+{
+  "id": "climacus-ladder-08-04",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": 4,
+    "abba": null,
+    "label": "Step 8.4"
+  },
+  "excerpt": {
+    "text": "The beginning of freedom from anger is silence of the lips when the heart is agitated; the middle is silence of the thoughts when there is a mere disturbance of soul; and the end is an imperturbable calm under the breath of unclean winds.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 44,
+      "pdf": 44,
+      "scheme": "pdf-edition",
+      "printed_end": 44
+    }
+  },
+  "source_note": null,
+  "teaching": "Freedom from anger begins with silent lips, grows to silent thoughts, and ends in unshaken calm.",
+  "senses": {
+    "anger": "anger-passion",
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "core",
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "stillness"
+  ],
+  "subthemes": [
+    "three-stages",
+    "anger"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "silence"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

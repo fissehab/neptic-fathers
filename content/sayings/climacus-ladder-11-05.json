@@ -1,0 +1,64 @@
+{
+  "id": "climacus-ladder-11-05",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 11,
+    "paragraph": 5,
+    "abba": null,
+    "label": "Step 11.5"
+  },
+  "excerpt": {
+    "text": "The friend of silence draws near to God, and by secretly conversing with Him, is enlightened by God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 50,
+      "pdf": 50,
+      "scheme": "pdf-edition",
+      "printed_end": 50
+    }
+  },
+  "source_note": null,
+  "teaching": "The friend of silence draws near to God and is enlightened in secret converse with Him.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "core",
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "stillness",
+    "prayer"
+  ],
+  "subthemes": [
+    "silent-prayer",
+    "nearness-of-god"
+  ],
+  "day_themes": [
+    "silence",
+    "hesychia"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

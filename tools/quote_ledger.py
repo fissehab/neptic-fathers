@@ -6,7 +6,8 @@ Per book it counts the UNION of verified source spans (main sayings and commenta
 quotations; a span is counted once; rejected candidates carry no text and count nothing)
 and checks:
   * per saying: copyrighted fail above 100 words, public domain above 120;
-  * per day: the three sayings together 90-210 words; own words >= 1.5 x the copyrighted
+  * per day (three-saying day; a five-saying day uses 150-450 and 1.0 x, tools/day_rules.py):
+    the three sayings together 90-210 words; own words >= 1.5 x the copyrighted
     words quoted that day (copyrighted sayings and commentary quotations, and the meditation's
     New Testament quotations, which are from the copyrighted RSV; Brenton is public domain);
   * per book (copyrighted): warn at 1.5%, fail above 2.0% of body words;
@@ -17,6 +18,10 @@ and checks:
   * small books and the Shenouda author quota (25), per-translation caps (Unseen Warfare 15,
     Chryssavgis 8), author caps (Evagrios 4, Zosimas 4), Isaac OCR sayings <= 22;
   * every published saying has a verification entry (so every surface reuses counted spans).
+Five-saying release (DESIGN Addendum H): once any live day has five sayings, policy.five_sayings in
+content/translations.json applies: per-book warn/fail percentages (6% / 10%), the per-Father share
+(12%), and the rules it lists in dropped_rules (Ward/Ladder average length, Ward per-Abba,
+per-chapter, spacing) are not applied.
 Writes content/ledger.json and docs/quotation_totals.md.
 
     .venv/bin/python tools/quote_ledger.py            # check and write
@@ -38,6 +43,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import DOCS, content_dir, write_json  # noqa: E402
+import day_rules  # noqa: E402
 import registry  # noqa: E402
 from registry import excerpt_words, own_words, rsv_quote_words  # noqa: E402
 
@@ -69,6 +75,11 @@ def build(c: registry.Content) -> dict:
         pol = {"saying_words": {"warn": 80, "fail": 100, "fail_pd": 120}, "day_saying_words": {"min": 90, "max": 210},
                "book_percent": {"warn": 1.5, "fail": 2.0}, "spacing_words": 1500, "max_per_unit": 3,
                "own_words_ratio": 1.5, "author_caps": {}}
+    five = day_rules.five_saying_release(c.days.values())
+    pol5 = (pol.get("five_sayings") or {}) if five else {}
+    dropped = set(pol5.get("dropped_rules") or [])
+    book_pct = pol5.get("book_percent") or pol["book_percent"]
+    father_share = pol5.get("father_share_percent") or pol.get("father_share_percent", 10)
     sayings = [s for s in c.sayings.values() if s.get("status") == "published"]
     per_book = defaultdict(lambda: {"sayings": 0, "saying_words": 0, "commentary_words": 0, "spans": [], "largest": 0,
                                     "ids": []})
@@ -122,8 +133,8 @@ def build(c: registry.Content) -> dict:
     total_main = sum(by_author.values())
     if total_main >= 100:
         for a, n in by_author.items():
-            if n > 0.10 * total_main:
-                errors.append(f"per-Father balance: {a} has {n} of {total_main} sayings (at most 10%)")
+            if n > father_share / 100 * total_main:
+                errors.append(f"per-Father balance: {a} has {n} of {total_main} sayings (at most {father_share:g}%)")
     for a, n in by_author.items():
         cap = (pol.get("author_caps") or {}).get(a)
         if cap and a not in by_group and n > cap:
@@ -138,7 +149,7 @@ def build(c: registry.Content) -> dict:
     for s in ward:
         ref = s.get("ref") or {}
         per_abba[ref.get("abba") or s.get("saint")].append(ref.get("number"))
-    for abba, nums in per_abba.items():
+    for abba, nums in (per_abba.items() if "ward_per_abba" not in dropped else ()):
         cap = (ward_lim.get("max_per_abba_except") or {}).get(abba, ward_lim.get("max_per_abba", 4))
         if len(nums) > cap:
             errors.append(f"Ward: {len(nums)} sayings of {abba} (at most {cap})")
@@ -157,7 +168,7 @@ def build(c: registry.Content) -> dict:
     for tid, t in c.translations.items():
         cap = (t.get("limits") or {}).get("avg_words_max")
         ts = [s for s in sayings if s.get("translation") == tid and s.get("use") == "main"]
-        if cap and ts:
+        if cap and ts and "avg_words_max" not in dropped:
             avg = sum(excerpt_words(s) for s in ts) / len(ts)
             if avg > cap:
                 errors.append(f"{t.get('book')}: published sayings average {avg:.1f} words (at most {cap})")
@@ -177,7 +188,7 @@ def build(c: registry.Content) -> dict:
         if ref.get("kind") in UNIT_KINDS and ref.get("number") is not None:
             units[(s.get("work"), ref["kind"], ref.get("volume"), ref.get("part"), ref["number"])] += 1
     for k, n in units.items():
-        if n > pol["max_per_unit"]:
+        if n > pol["max_per_unit"] and "max_per_unit" not in dropped:
             errors.append(f"{k[0]} {k[1]} {k[4]}: {n} sayings (at most {pol['max_per_unit']} per {k[1]})")
     # ---- per book totals and spacing
     rows = []
@@ -189,16 +200,17 @@ def build(c: registry.Content) -> dict:
         pd = any(t.get("book") == book and t.get("status") == "public-domain" for t in c.translations.values())
         pct = (100.0 * union / body) if body else None
         status = "ok"
+        bp_book = (pol5.get("book_percent_overrides") or {}).get(book) or book_pct if five else book_pct
         if not pd and pct is not None:
-            if pct > pol["book_percent"]["fail"]:
+            if pct > bp_book["fail"]:
                 status = "FAIL"
-                errors.append(f"{book}: {pct:.2f}% of body words quoted (fails above {pol['book_percent']['fail']}%)")
-            elif pct >= pol["book_percent"]["warn"]:
+                errors.append(f"{book}: {pct:.2f}% of body words quoted (fails above {bp_book['fail']}%)")
+            elif pct >= bp_book["warn"]:
                 status = "warn"
-                warnings.append(f"{book}: {pct:.2f}% of body words quoted (warning at {pol['book_percent']['warn']}%)")
+                warnings.append(f"{book}: {pct:.2f}% of body words quoted (warning at {bp_book['warn']}%)")
         if b["spans"] and body is None:
             errors.append(f"{book}: no body word count in book_stats.json (run `make ingest`)")
-        if not pd:
+        if not pd and "spacing_words" not in dropped:
             # Addendum B: no spacing rule inside apophthegmata collections (Ward; Zosimas' Reflections);
             # the per-Abba rules apply there instead
             sp = sorted(x for x in b["spans"] if book != "ward"
@@ -207,7 +219,7 @@ def build(c: registry.Content) -> dict:
                 if a2 - z1 < pol["spacing_words"]:
                     errors.append(f"{book}: {i1} and {i2} are {max(0, a2 - z1)} source words apart "
                                   f"(at least {pol['spacing_words']})")
-        headroom = (int(body * pol["book_percent"]["fail"] / 100) - union) if (body and not pd) else None
+        headroom = (int(body * bp_book["fail"] / 100) - union) if (body and not pd) else None
         rows.append({"book": book, "body_words": body, "sayings": b["sayings"], "saying_words": b["saying_words"],
                      "commentary_words": b["commentary_words"], "union_words": union,
                      "percent": round(pct, 3) if pct is not None else None, "headroom_words": headroom,
@@ -234,13 +246,15 @@ def build(c: registry.Content) -> dict:
         rsv = rsv_quote_words(d)
         cr += rsv
         own = own_words(d)
-        dw = pol["day_saying_words"]
-        if ss and not dw["min"] <= sw <= dw["max"]:
-            errors.append(f"day {d['id']}: sayings {sw} words ({dw['min']}-{dw['max']})")
-        if (d.get("status") != "draft" or own) and own < pol["own_words_ratio"] * cr:
-            errors.append(f"day {d['id']}: own words {own} < {pol['own_words_ratio']} x {cr} copyrighted words")
+        fmt = day_rules.day_format(len(ids), pol)
+        lo, hi = fmt["saying_words"]
+        ratio = fmt["own_words_ratio"]
+        if ss and not lo <= sw <= hi:
+            errors.append(f"day {d['id']}: sayings {sw} words ({lo}-{hi})")
+        if (d.get("status") != "draft" or own) and own < ratio * cr:
+            errors.append(f"day {d['id']}: own words {own} < {ratio} x {cr} copyrighted words")
         days_out.append({"id": d["id"], "saying_words": sw, "copyrighted_words": cr, "rsv_words": rsv, "own_words": own})
-    return {"errors": errors, "warnings": warnings, "books": rows, "days": sorted(days_out, key=lambda x: x["id"]),
+    return {"errors": errors, "warnings": warnings, "book_percent": book_pct, "books": rows, "days": sorted(days_out, key=lambda x: x["id"]),
             "zosimas": zosimas, "counts": {"sayings": sum(1 for s in sayings if s.get("use") == "main"),
                                            "commentary": sum(1 for s in sayings if s.get("use") == "commentary"),
                                            "days": len(days_out)}}
@@ -292,10 +306,11 @@ def ledger_json_text(led: dict) -> str:
 
 
 def render_report(led: dict) -> str:
+    bp = led.get("book_percent") or {"warn": 1.5, "fail": 2.0}
     lines = ["# Quotation totals", "",
              "Generated by `tools/quote_ledger.py` from `content/verification.json` and `content/book_stats.json`. "
              "Quoted words are the union of verified source spans per book (a span is counted once). "
-             "Limits: copyrighted books warn at 1.5% and fail above 2.0% of body words; Cassian (Gibson) and "
+             f"Limits: copyrighted books warn at {bp['warn']}% and fail above {bp['fail']}% of body words; Cassian (Gibson) and "
              "Macarius (Mason) are public domain and uncapped. This is a self-imposed fair-dealing policy, not legal advice.",
              "",
              f"Sayings: {led['counts']['sayings']} · commentary quotations: {led['counts']['commentary']} · days: {led['counts']['days']}",

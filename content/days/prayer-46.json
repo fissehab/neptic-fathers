@@ -1,0 +1,138 @@
+{
+  "id": "prayer-46",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "When God Delays the Answer",
+  "theme": "prayer",
+  "day_theme": "unanswered-prayer",
+  "sayings": [
+    {
+      "id": "isaiah-disc-04-02",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-003-24",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-26-59",
+      "role": "illumination"
+    },
+    {
+      "id": "evagrios-prayer-032",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0015",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Isaiah, a monk of Scetis who withdrew to the region of Gaza and died about 490, writes in his Ascetic Discourses. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. St John Climacus, seventh-century abbot of Sinai, speaks in the step on discernment of The Ladder of Divine Ascent. Evagrios the Solitary (died 399), a monk of the Egyptian desert, speaks from his own experience in his chapters On Prayer. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius in the Wadi el-Natrun, writes in Orthodox Prayer Life. Dispassion is the freedom from the rule of the passions that grace gives to those who struggle; Climacus means that God would gladly have given it to all at once, had that been for their good.",
+  "meditation": {
+    "meanings": {
+      "isaiah-disc-04-02": "If God does not remove a struggle we pray to be freed from, we should not lose heart, for He knows better than we do what is good for us.",
+      "isaac-hom-003-24": "When God is slow to answer, do not grieve, for we are not wiser than He; we may not yet be worthy, our hearts may run against our requests, or we may not yet be able to receive the gift.",
+      "climacus-ladder-26-59": "We should not be distressed when a prayer goes unheard for a time, for God's foresight knows that not every good thing given at once would be for our good.",
+      "evagrios-prayer-032": "Evagrios confesses that when he insisted in prayer on what he thought good and received it, he was often sorry, and wished he had asked for God's will instead.",
+      "matthew-prayer-p0015": "Whoever keeps surrendering himself to God in tireless prayer receives in the end more than he desired or deserved, and gains a trust in God almost tangible in its certainty."
+    },
+    "paragraphs": [
+      "Abba Isaiah begins with a word for anyone who has prayed to be freed from a particular struggle and found it still there: do not lose heart, for God knows better than you what is of benefit to you. St Isaac looks for the reasons. If God is slow to answer, do not grieve, for you are not wiser than He; perhaps we are not yet worthy of what we ask, or the pathways of our heart run contrary to our petitions, or we have not yet reached the measure in which we could receive the gift. St John Climacus widens the view to all mankind. It would have pleased the Lord had all become dispassionate in a single moment; only His foresight knew that this would not be for their good. Evagrios speaks from his own life. Often he persisted in asking for what he thought good, importuning the will of God instead of leaving it to Him to arrange things as He knew best; and when he obtained it, he was very sorry, because it did not turn out as he had thought, and he wished he had asked for God's will to be done. Fr Matthew ends with the promise. Whoever persists in surrendering himself to God, praying without growing weary, receives in the end more than he desired, more even than he deserves, and gathers a trust in God so certain that it can almost be seen and touched.",
+      "In Gethsemane the Lord Himself prayed as Evagrios learned to pray, laying His petition before the Father and then giving it into the Father's hands: [[s1]]. In that prayer every one of our unanswered prayers finds its place. The Psalmist gives the counsel for the time of waiting: [[s2]].",
+      "Many of us carry a prayer for years: for a child who has drifted, for healing, for work, for peace in a home. These Fathers do not tell us to stop asking. Abba Isaiah and St Isaac tell us not to lose heart; Evagrios teaches us to ask, each time, that God's will be done; and Fr Matthew promises that whoever goes on praying in this way receives, in the end, more than he asked."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 22:42",
+        "tr": "rsv",
+        "quote": "nevertheless not my will, but thine, be done",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 26:14",
+        "tr": "brenton",
+        "quote": "Wait on the Lord: be of good courage, and let thy heart be strengthened: yea, wait on the Lord",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is there a prayer I stopped praying because it seemed unheard, and will I offer it again today, asking for His will?",
+  "coherence": {
+    "agreement": "When prayer seems unheard we should not lose heart: God knows better what helps us and we may not yet be ready for the gift, His foresight withholds even good things for our good, so we learn to ask for His will rather than insist on our own, and whoever keeps surrendering receives more than he asked.",
+    "roles": {
+      "core": "Isaiah gives the teaching: if God does not remove a struggle you pray about, do not lose heart; He knows what benefits you.",
+      "deepening": "Isaac gives the reasons: we are not wiser than God; we may be unworthy, our heart may oppose our request, or we are not yet ready for the gift.",
+      "illumination": "Climacus lights it from God's side: the Lord would have been pleased for all to become dispassionate at once, but His foresight saw it was not for their good.",
+      "application": "Evagrios gives the counsel from his own experience: stop importuning God for what you think good, and ask that His will be done.",
+      "encouragement": "Matthew encourages: whoever persists in surrender in prayer receives more than he desired and gains an almost tangible trust."
+    },
+    "no_distortion": "'Desired' in Matthew is the soul's longing in prayer; 'dispassionate' in Climacus is freedom from the passions; all five mean by unanswered prayer a delay God permits for our good.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about unanswered prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, reasons, God's foresight, counsel to ask for His will, promise.",
+        "voices": "5 different Fathers (isaiah-scetis, isaac-syrian, john-climacus, evagrios, matthew-poor); 4 era buckets (egyptian-desert, modern, sinai-palestine, syriac).",
+        "fit": "Sayings of 40–80 words, 301 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on prayer that seems unanswered.",
+        "agreement": "No tension.",
+        "progression": "Climacus (illumination) is a statement while Evagrios's own experience (application) is the story; swapping them would build better.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "40-80 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept; consider swapping illumination and application.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Isaiah of Scetis 4, Isaac Hom. 3 (reasons for delay), Ladder 26.59, Evagrios 32, Matthew. Meditation keeps God's will central (Gethsemane) so Matthew's 'more than he desired' is not read as a promise of the thing asked; Isaac's 'not worthy' is balanced. Question invites renewed prayer 'asking for His will', gentle enough for the grieving. Lk 22:42 (RSV), Ps 26:14 (Brenton) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

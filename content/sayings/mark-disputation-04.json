@@ -1,0 +1,62 @@
+{
+  "id": "mark-disputation-04",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-disputation",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "1.4"
+  },
+  "excerpt": {
+    "text": "Those who keep the law do not fall. Rather, those who forsake it and neglect its essentials fall (by 'essentials' I mean prayer and humble behavior) , beguiled by self-conceit and worldly concerns. Because of this fact, the Devil also does not deter us from thinking about and doing all sorts of worldly things; his only desire is to lead us astray from prayer and humble behavior. He knows that everything outside of these two virtues, even if it seems good, will later be taken away by him at some point.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 225,
+      "pdf": 227,
+      "scheme": "printed",
+      "printed_end": 225
+    }
+  },
+  "source_note": null,
+  "teaching": "The devil cares only to draw us from prayer and humility, for without these all other good is lost.",
+  "senses": {
+    "world": "world-passions",
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "devil-tactics",
+    "prayer-and-love"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "enemy-tactics"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

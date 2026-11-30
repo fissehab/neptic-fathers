@@ -1,0 +1,60 @@
+{
+  "id": "maximos-love4-088",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 88,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.88"
+  },
+  "excerpt": {
+    "text": "Nothing pains the soul more than slander, whether directed against one’s faith or one’s manner of life. No one can be indifferent to it except those who like Susanna have their eyes firmly fixed on God (cf. Sus. verse 35). For only God has the power to rescue from peril, as He rescued her, to convince men of the truth, as He did in her case, and to encourage the soul with hope.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 111,
+      "pdf": 342,
+      "scheme": "printed",
+      "printed_end": 111
+    }
+  },
+  "source_note": null,
+  "teaching": "Only those whose eyes are fixed on God, like Susanna, can bear slander, for God alone rescues.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "trust",
+    "indifference-to-opinion"
+  ],
+  "day_themes": [
+    "trust-in-god",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

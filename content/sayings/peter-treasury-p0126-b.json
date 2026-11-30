@@ -1,0 +1,63 @@
+{
+  "id": "peter-treasury-p0126-b",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Fourth Stage of Contemplation"
+  },
+  "excerpt": {
+    "text": "It is not enough merely to find Christ through one’s reading, but one should also receive Him in oneself by imitating His way of life in the world. For he who seeks Christ, says St Maximos, should seek him not outside but inside himself.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 126,
+      "pdf": 692,
+      "scheme": "printed",
+      "printed_end": 126
+    }
+  },
+  "source_note": null,
+  "teaching": "Finding Christ in books is not enough; we must receive Him within ourselves by imitating His life.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "love"
+  ],
+  "subthemes": [
+    "christ-within",
+    "reading"
+  ],
+  "day_themes": [
+    "seeking-god-within",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": "Expletive 'It is ...': no outside referent; the sentence states its own subject.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

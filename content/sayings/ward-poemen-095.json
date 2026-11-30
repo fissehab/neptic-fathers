@@ -1,0 +1,59 @@
+{
+  "id": "ward-poemen-095",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 95,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 95"
+  },
+  "excerpt": {
+    "text": "Abba Poemen said, 'If a man accuses himself, he is protected on all sides.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 180,
+      "pdf": 214,
+      "scheme": "printed",
+      "printed_end": 180
+    }
+  },
+  "source_note": null,
+  "teaching": "The one who accuses himself is protected on every side.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "safety-of-humility"
+  ],
+  "day_themes": [
+    "self-reproach"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

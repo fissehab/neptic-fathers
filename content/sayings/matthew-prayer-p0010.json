@@ -1,0 +1,59 @@
+{
+  "id": "matthew-prayer-p0010",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Preface"
+  },
+  "excerpt": {
+    "text": "Whenever physical hunger turned cruel against me, I found my gratification in prayer. Whenever the biting cold of winter was unkind to me, I found my warmth in prayer. Whenever people were harsh to me (and their harshness was severe indeed) I found my comfort in prayer. In short, prayer became my food and my drink, my outfit and my armor whether by night or by day.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 10,
+      "pdf": 8,
+      "scheme": "printed",
+      "printed_end": 10
+    }
+  },
+  "source_note": null,
+  "teaching": "In hunger, cold and harshness from others, prayer became his food, warmth, comfort and armour, night and day.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "praise-of-prayer",
+    "constant-prayer"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

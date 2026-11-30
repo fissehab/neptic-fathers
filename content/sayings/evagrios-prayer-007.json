@@ -1,0 +1,64 @@
+{
+  "id": "evagrios-prayer-007",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "7"
+  },
+  "excerpt": {
+    "text": "If you do shed tears during your prayer, do not exalt yourself, thinking you are better than others. For your prayer has received help so that you can confess your sins readily and make your peace with the Lord through your tears. Therefore do not turn the remedy for passions into a passion, and so again provoke to anger Him who has given you this grace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 58,
+      "pdf": 31,
+      "scheme": "printed",
+      "printed_end": 58
+    }
+  },
+  "source_note": null,
+  "teaching": "Tears in prayer are a help to confess and make peace with God, not a reason to think oneself better.",
+  "senses": {
+    "tears": "tears-compunction",
+    "anger": "anger-righteous"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "tears",
+    "humility-in-prayer"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "humility-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

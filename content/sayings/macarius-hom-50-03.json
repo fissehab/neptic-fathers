@@ -1,0 +1,60 @@
+{
+  "id": "macarius-hom-50-03",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 50,
+    "paragraph": 3,
+    "abba": null,
+    "label": "50.3"
+  },
+  "excerpt": {
+    "text": "When you shall stretch out the hands of your mind, and your thoughts, towards heaven, and shall be minded to cleave to the Lord, Satan shall get the worst of it with your thoughts. And as at Jericho the walls fell by the power of God, so now also the walls of evil that hinder your mind, and the cities of Satan, and your enemies, shall be utterly destroyed by the power of God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 309,
+      "pdf": 365,
+      "scheme": "mason",
+      "printed_end": 309
+    }
+  },
+  "source_note": null,
+  "teaching": "When the mind stretches out to heaven and cleaves to the Lord, the walls of evil fall as Jericho's did.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "faith-and-trust",
+    "gazing-on-christ"
+  ],
+  "day_themes": [
+    "faith-in-battle"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

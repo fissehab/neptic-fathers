@@ -1,0 +1,60 @@
+{
+  "id": "macarius-paraphrase-147",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 147,
+    "paragraph": null,
+    "abba": null,
+    "label": "147"
+  },
+  "excerpt": {
+    "text": "The devil tries to disrupt our hope in Christ and our love for Him in a thousand ways. Inwardly he brings afflictions on the soul by means of the evil spirits, or he fills it with foul and immoral thoughts by stirring up its memory of former sins, so as to make it grow sluggish and to despair of ever attaining salvation. His aim is to cheat the soul into thinking that it generates these thoughts of its own accord and that they are not sown in it maliciously by an alien spirit.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 352,
+      "pdf": 877,
+      "scheme": "printed",
+      "printed_end": 352
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "The devil stirs foul thoughts and old sins to drive us to despair, deceiving us that these thoughts are our own.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "devil-tactics",
+    "thoughts"
+  ],
+  "day_themes": [
+    "enemy-tactics",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

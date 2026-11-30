@@ -1,0 +1,61 @@
+{
+  "id": "philotheos-watchfulness-029",
+  "status": "published",
+  "use": "main",
+  "saint": "philotheos-sinai",
+  "speaker": null,
+  "work": "philotheos-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 29,
+    "paragraph": null,
+    "abba": null,
+    "label": "29"
+  },
+  "excerpt": {
+    "text": "Smoke from wood kindling a fire troubles the eyes; but then the fire gives them light and gladdens them. Similarly, unceasing attentiveness is irksome; but when, invoked in prayer, Jesus draws near, He illumines the heart; for remembrance of Him confers on us spiritual enlightenment and the highest of all blessings.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 27,
+      "pdf": 614,
+      "scheme": "printed",
+      "printed_end": 27
+    }
+  },
+  "source_note": null,
+  "teaching": "Constant attentiveness is irksome at first like smoke, but when Jesus is invoked He draws near and fills the heart with light.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "name-of-jesus",
+    "attention"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

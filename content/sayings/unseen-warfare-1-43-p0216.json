@@ -1,0 +1,62 @@
+{
+  "id": "unseen-warfare-1-43-p0216",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 43,
+    "paragraph": null,
+    "abba": null,
+    "label": "I.43"
+  },
+  "excerpt": {
+    "text": "If you trust with all your heart that nothing can befall you save by the will of God, and if your only desire is to be actively doing the will of God, it is clear that no matter what befalls you, you will always have just what you want.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 216,
+      "pdf": 216,
+      "scheme": "pdf-edition",
+      "printed_end": 216
+    }
+  },
+  "source_note": null,
+  "teaching": "If we desire only God's will and trust that all comes by it, we always have what we want.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "deepening",
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "will-of-god",
+    "surrender-to-god"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

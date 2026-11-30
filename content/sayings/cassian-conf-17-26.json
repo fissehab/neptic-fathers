@@ -1,0 +1,60 @@
+{
+  "id": "cassian-conf-17-26",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "joseph-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": 26,
+    "abba": null,
+    "label": "17.26 (Abba Joseph)"
+  },
+  "excerpt": {
+    "text": "Finally we never remember that venerable and approved fathers were hard and unyielding in decisions of this sort, but as wax under the influence of heat, so they were modified by reason, and when sounder counsels prevailed, did not hesitate to give in to the better side. But those whom we have seen obstinately clinging to their determinations we have always set down as unreasonable and wanting in judgment.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 508,
+      "pdf": 528,
+      "scheme": "ccel",
+      "printed_end": 508
+    }
+  },
+  "source_note": null,
+  "teaching": "The holy fathers yielded like wax to sounder counsel; obstinate clinging to one's own decisions shows poor judgment.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "yielding-ones-will",
+    "discretion"
+  ],
+  "day_themes": [
+    "discernment",
+    "obedience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

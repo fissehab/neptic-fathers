@@ -1,0 +1,59 @@
+{
+  "id": "isaac-hom-054-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 54,
+    "paragraph": 2,
+    "abba": null,
+    "label": "54"
+  },
+  "excerpt": {
+    "text": "Accept without fail words spoken from experience, even if the speaker is unlearned; for the treasuries of the great kings of the earth do not despise the addition of a beggar’s obol, and by brooks great rivers are filled and their flow is made mighty.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 267,
+      "pdf": 371,
+      "scheme": "printed",
+      "printed_end": 267
+    }
+  },
+  "source_note": null,
+  "teaching": "Accept words born of experience even from the unlearned, as rivers are filled from brooks.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "obedience-to-counsel",
+    "humility-of-heart"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "discernment"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

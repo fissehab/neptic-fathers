@@ -1,0 +1,61 @@
+{
+  "id": "evagrios-prayer-032",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 32,
+    "paragraph": null,
+    "abba": null,
+    "label": "32"
+  },
+  "excerpt": {
+    "text": "Often when I have prayed I have asked for what I thought was good, and persisted in my petition, stupidly importuning the will of God, and not leaving it to Him to arrange things as He knows is best for me. But when I have obtained what I asked for, I have been very sorry that I did not ask for the will of God to be done; because the thing turned out not to be as I had thought.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 60,
+      "pdf": 32,
+      "scheme": "printed",
+      "printed_end": 60
+    }
+  },
+  "source_note": null,
+  "teaching": "Evagrios confesses that getting what he insisted on in prayer often grieved him; better to ask for God's will.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "will-of-god",
+    "unanswered-prayer"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "trust-in-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

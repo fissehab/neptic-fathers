@@ -1,0 +1,63 @@
+{
+  "id": "evagrios-prayer-031",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 31,
+    "paragraph": null,
+    "abba": null,
+    "label": "31"
+  },
+  "excerpt": {
+    "text": "Do not pray for the fulfillment of your wishes, for they may not accord with the will of God. But pray as you have been taught, saying: Thy will be done in me (cf. Luke 22:42). Always entreat Him in this way - that His will be done. For He desires what is good and profitable for you, whereas you do not always ask for this.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 60,
+      "pdf": 32,
+      "scheme": "printed",
+      "printed_end": 60
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not pray for your own wishes; ask that God's will be done in you, for He wants your good.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "will-of-god",
+    "petition"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "trust-in-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

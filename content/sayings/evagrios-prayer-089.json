@@ -1,0 +1,61 @@
+{
+  "id": "evagrios-prayer-089",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 89,
+    "paragraph": null,
+    "abba": null,
+    "label": "89"
+  },
+  "excerpt": {
+    "text": "You should wish for your affairs to turn out, not as you think best, but according to God's will. Then you will be undisturbed and thankful in your prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 66,
+      "pdf": 36,
+      "scheme": "printed",
+      "printed_end": 66
+    }
+  },
+  "source_note": null,
+  "teaching": "Want your affairs to go as God wills, not as you think best, and your prayer will be calm and thankful.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "surrender-to-gods-will",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "thanksgiving"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

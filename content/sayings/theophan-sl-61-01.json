@@ -1,0 +1,58 @@
+{
+  "id": "theophan-sl-61-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 61,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 61"
+  },
+  "excerpt": {
+    "text": "Make it a general rule to measure what is permissible by the influence that it exerts inwardly. You may permit yourself that which is constructive; do not permit that which disturbs in any form. Who in his right mind would knowingly drink from a glass into which poison has been poured?!",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 259,
+      "pdf": 261,
+      "scheme": "printed",
+      "printed_end": 259
+    }
+  },
+  "source_note": null,
+  "teaching": "Judge what is permissible by its inner effect: allow what builds up and refuse whatever disturbs.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "discerning-spirits",
+    "custody-of-senses"
+  ],
+  "day_themes": [
+    "discernment"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

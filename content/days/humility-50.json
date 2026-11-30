@@ -1,0 +1,140 @@
+{
+  "id": "humility-50",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Humility of Taking Counsel",
+  "theme": "humility",
+  "day_theme": "obedience-to-counsel",
+  "sayings": [
+    {
+      "id": "mark-law-129",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-1-09-p0041",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-17-26",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-054-02",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0171-c",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St Mark the Monk, a fifth-century ascetic writer, gives his counsel in On the Spiritual Law. Unseen Warfare, the book of St Nicodemus the Hagiorite revised by St Theophan the Recluse from a work of Lorenzo Scupoli, speaks of pride of the mind. Abba Joseph, a learned elder of the Nile Delta whom St John Cassian visited near Panephysis late in the fourth century, speaks in the seventeenth of Cassian's Conferences, on keeping and changing one's resolutions. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies; an obol was a small coin. Elder Thaddeus of Vitovnica (1914-2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives. A good yoke, in Unseen Warfare, is obedience to sound counsel, as to an elder or spiritual father, which bends a stubborn will.",
+  "meditation": {
+    "meanings": {
+      "mark-law-129": "If we wish to be saved, we should love what is spoken to us in truth and never carelessly turn away from criticism.",
+      "unseen-warfare-1-09-p0041": "A proud will can often be healed by submitting to a good yoke, but a mind convinced that its own opinion is better than everyone's is very hard to cure.",
+      "cassian-conf-17-26": "The approved fathers were never rigid in their decisions but yielded like wax to sounder counsel, while those who clung obstinately to their own resolutions were judged lacking in sense.",
+      "isaac-hom-054-02": "We should accept words spoken from experience even from the unlearned, as great rivers are filled by brooks.",
+      "thaddeus-p0171-c": "The Lord sometimes withholds the answer to our questions so that we may turn to others for advice and so humble ourselves."
+    },
+    "paragraphs": [
+      "St Mark the Monk joins salvation and correction in one sentence: if you wish to be saved, love what is spoken to you in truth, and never heedlessly turn away from criticism. Unseen Warfare explains why this is so hard. A prideful will, which the mind cannot see, can often be set right by submitting to a good yoke; but when the mind itself is fixed on the idea that its own opinion is better than everyone else's, who is able to cure it? The deepest pride is not in what we want but in what we are sure we know. Abba Joseph shows what the opposite looked like in the desert. The venerable and approved fathers were never hard and unyielding in their decisions; like wax under heat, they were softened by reason, and when sounder counsel prevailed they did not hesitate to give way. Those who clung obstinately to their own resolutions were always judged unreasonable. St Isaac adds that good counsel may come from unexpected mouths. Accept words spoken from experience, even if the speaker is unlearned; the treasuries of great kings do not despise a beggar's coin, and great rivers are filled by brooks. Elder Thaddeus finds a gentle providence in all this. Sometimes the Lord reveals answers to us in our thoughts, and sometimes He does not, so that we might turn to other people for advice and so humble ourselves.",
+      "A Psalm asks God for the very correction Mark tells us to love, and receives it as kindness: [[s1]]. And the book of Proverbs states plainly the difference Joseph saw in the desert: [[s2]]. The wise man is not the one who is never wrong, but the one who still listens; and the reproof of the righteous, received in humility, is a mercy and not an attack.",
+      "Asking for advice can feel like admitting failure: from a spouse, a colleague younger than we are, a priest or an old friend. Thaddeus suggests that God sometimes waits for us to ask. The humility of a question is often the way the answer comes."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 140:5",
+        "tr": "brenton",
+        "quote": "The righteous shall chasten me with mercy, and reprove me",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Prov 12:15",
+        "tr": "brenton",
+        "quote": "The ways of fools are right in their own eyes; but a wise man hearkens to counsels.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is there a correction I have resisted, or advice I have not asked for, that I could humbly seek today?",
+  "coherence": {
+    "agreement": "If you would be saved, love truthful words and do not turn from criticism; a mind sure of its own opinion is the hardest pride to cure, the fathers yielded like wax to sounder counsel, so accept words of experience even from the unlearned, for God withholds answers so that we humble ourselves by asking.",
+    "roles": {
+      "core": "St Mark states it: if you wish to be saved, love what is spoken to you in truth and never turn away from criticism.",
+      "deepening": "Unseen Warfare deepens it: a proud will can be yoked, but a mind sure its own opinion is best is almost beyond cure.",
+      "illumination": "Abba Joseph illuminates it: the approved fathers were like wax before heat, yielding at once to sounder counsel.",
+      "application": "St Isaac applies it: accept words spoken from experience, even from the unlearned, as rivers are filled by brooks.",
+      "encouragement": "Elder Thaddeus encourages: God sometimes withholds answers so that we turn to others for advice and so are humbled."
+    },
+    "no_distortion": "'Obedience' in Unseen Warfare is submission to a good yoke of counsel (obedience-to-elder); 'criticism' in Mark is truthful correction.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about humbly accepting counsel.",
+        "agreement": "Consistent.",
+        "progression": "Statement, cause, example, practice, encouragement.",
+        "voices": "5 different Fathers; 4 era buckets (egyptian-desert, modern, russian-athonite, syriac).",
+        "fit": "Sayings of comparable tone, 227 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All are about humbly taking counsel.",
+        "agreement": "Unseen Warfare's 'obedience' is to a good yoke/elder; consonant.",
+        "progression": "Core, prideful mind, Joseph's wax image, Isaac's practice, Thaddeus's mild consolation.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Even tone; 21-69 words, 227 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Mark Law 129, Unseen Warfare I.9, Cassian Conf. 17.26 (Abba Joseph as speaker; kept apart from Ward's Joseph of Panephysis as saints.json requires), Isaac Hom. 54, Thaddeus. Verses checked: Ps 140:5 Brenton, Prov 12:15 Brenton. Changed: Cassian's visit to Joseph 'about the year 400' to 'late in the fourth century'.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0427",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XVI, “Concerning Spiritual Warfare”"
+  },
+  "excerpt": {
+    "text": "Often a single sympathetic greeting will work a happy change in the soul; while, contrariwise, one unfriendly look — and grace and the love of God depart. When that happens, make haste to repent, that the peace of God may return to your soul.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 427,
+      "pdf": 437,
+      "scheme": "printed",
+      "printed_end": 427
+    }
+  },
+  "source_note": null,
+  "teaching": "One kind greeting can heal a soul, one unfriendly look can drive grace away; if it happens, repent quickly.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "gentleness",
+    "withdrawal-of-grace"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

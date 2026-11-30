@@ -1,0 +1,59 @@
+{
+  "id": "matthew-prayer-p0056",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 2: Degrees of Prayer"
+  },
+  "excerpt": {
+    "text": "The idea that the contemplative life consists in doing nothing but contemplating is certainly erroneous, for this means restricting it to hermits and ascetics. Rather, contemplation is a kind of prayer accessible to everybody. It is free from any restriction to a particular class of people. It is for the man of the world as it is for the monk, for the married as it is for the celibate, for the young as it is for the old.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 56,
+      "pdf": 54,
+      "scheme": "printed",
+      "printed_end": 56
+    }
+  },
+  "source_note": null,
+  "teaching": "Contemplation is not only for hermits: it is a prayer open to everyone, lay or monk, married or celibate, young or old.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "union-with-god"
+  ],
+  "day_themes": [
+    "pure-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

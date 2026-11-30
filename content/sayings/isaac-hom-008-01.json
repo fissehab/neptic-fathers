@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-008-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": 1,
+    "abba": null,
+    "label": "8"
+  },
+  "excerpt": {
+    "text": "Therefore, as long as the heart is not humbled, it cannot cease from wandering; for humility collects the heart.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 68,
+      "pdf": 184,
+      "scheme": "printed",
+      "printed_end": 68
+    }
+  },
+  "source_note": null,
+  "teaching": "Until the heart is humbled it keeps wandering, for humility gathers the heart.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "gathering-the-mind",
+    "wandering-thoughts"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

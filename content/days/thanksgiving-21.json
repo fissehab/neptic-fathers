@@ -1,0 +1,138 @@
+{
+  "id": "thanksgiving-21",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Bearing affliction with thanks",
+  "theme": "thanksgiving",
+  "day_theme": "thanks-in-affliction",
+  "sayings": [
+    {
+      "id": "ward-copres-002",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-thanks-p0070",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-conf-06-10",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-002-02",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0320",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Abba Copres, a monk of Scetis in the late fourth or fifth century whom Abba Poemen remembered giving thanks even when ill in bed, speaks in the Sayings of the Desert Fathers. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria, writes in The Life of Thanksgiving. Abba Theodore, an elder of the Kellia, speaks in the sixth of St John Cassian's Conferences, given after raiders had killed a number of monks; there he names Job and Joseph as men who were ambidextrous, able to use both hands as right hands, drawing the same profit from prosperity and from adversity. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the second of his Ascetical Homilies. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks in the writings gathered by Archimandrite Sophrony. Affliction means any suffering or trouble that comes upon us. Tribulation is hardship and distress.",
+  "meditation": {
+    "meanings": {
+      "ward-copres-002": "Blessed is the one who bears affliction with thankfulness.",
+      "shenouda-thanks-p0070": "Endurance bears distress without grumbling, but thanksgiving goes further and trusts that what has happened is good, and gives thanks to God for it.",
+      "cassian-conf-06-10": "We become ambidextrous when neither abundance nor want moves us to carelessness or despair, but, giving thanks in both, we draw the same profit from good and bad fortune.",
+      "isaac-hom-002-02": "Remembering those more virtuous than ourselves and the bitter sufferings of the afflicted and oppressed, we learn to give thanks for our own small troubles and bear them patiently and with joy.",
+      "silouan-p0320": "The Lord loves us and gives us the grace of the Holy Spirit, but to keep that grace we must love our enemies and give thanks to God for all our afflictions."
+    },
+    "paragraphs": [
+      "Abba Copres says it in a single line: blessed is he who bears affliction with thankfulness. Pope Shenouda explains why thanks is more than patience. There is a difference between the thankful person and one who is quiet and enduring. Endurance means that there is distress which we do not grumble about but bear patiently; thanksgiving means our confidence that this very thing is good, so that we give thanks to God for it. Abba Theodore, in St John Cassian's Conferences, offers an image for such a person. He is ambidextrous: neither abundance nor want can move him, for plenty does not entice him into a dangerous carelessness and need does not drag him into despair and complaint; giving thanks to God in either case alike, he draws one and the same advantage from good and bad fortune. St Isaac gives a way to learn this in practice. Keep in mind those who surpass you in virtue, so that you always see yourself as below their measure; and keep in mind the bitter tribulations of the afflicted and oppressed, so that you may give due thanks for your own small troubles and endure them patiently and with joy. St Silouan ends with the gift that thanksgiving protects. Blessed are we, he says, for the Lord loves us dearly and grants us the grace of the Holy Spirit, and in the Spirit lets us behold His glory; but to keep that grace we must love our enemies and give thanks to God for all our afflictions.",
+      "Job, whom Abba Theodore calls ambidextrous, spoke so on the day he lost everything: [[s1]]. St Paul, writing to the Philippians in his imprisonment, describes the same two-handed life: [[s2]].",
+      "Most afflictions are not dramatic: a delayed train, a cancelled plan, a test result to wait for, a child who will not sleep. St Isaac's counsel is practical. Think of someone carrying far more, pray for them, and then thank God for your own lighter load."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Job 1:21",
+        "tr": "brenton",
+        "quote": "the Lord gave, the Lord has taken away: as it seemed good to the Lord, so has it come to pass; blessed be the name of the Lord",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Phil 4:12",
+        "tr": "rsv",
+        "quote": "in any and all circumstances I have learned the secret of facing plenty and hunger, abundance and want",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In today's affliction, large or small, will I say thank you to God before I say anything else?",
+  "coherence": {
+    "agreement": "Affliction borne with thanks is blessed: thanksgiving goes beyond endurance to trust, making good and bad fortune alike profitable.",
+    "roles": {
+      "core": "Abba Copres states it: blessed is he who bears affliction with thankfulness.",
+      "deepening": "Pope Shenouda deepens it: endurance bears distress without grumbling; thanksgiving trusts it is for good.",
+      "illumination": "Abba Theodore gives the image of the ambidextrous man who gains the same profit from abundance and want.",
+      "application": "St Isaac gives the practice: remember the bitter tribulations of the afflicted, and give thanks for your small troubles.",
+      "encouragement": "St Silouan encourages: the Lord gives His grace, and we preserve it by thanking God for all our afflictions."
+    },
+    "no_distortion": "'Thanksgiving' is trust in God's goodness in trial; 'love our enemies' in Silouan accompanies it as the keeping of grace.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on thanks in affliction.",
+        "agreement": "Consistent.",
+        "progression": "Beatitude, degree, image, practice, promise.",
+        "voices": "5 Fathers (Abba Copres, Pope Shenouda III, Abba Theodore, St Isaac the Syrian, St Silouan the Athonite); 3 buckets (egyptian-desert, modern, syriac).",
+        "fit": "Five sayings of 231 words together, each 11-61 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on thanks in affliction.",
+        "agreement": "No tension.",
+        "progression": "Beatitude, thanks vs endurance, ambidextrous image, remember the afflicted, Silouan.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "11-61 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Five sayings read in full against pool and records (saint/speaker credits checked); context, meanings, meditation and question checked; verses checked in full: Job 1:21 (Brenton), Phil 4:12 (RSV). Copres 1 (Poemen on his thanks when ill) confirmed in Ward; Cassian Conf. 6.10 names Job and Joseph as ambidextrous, confirmed; Conf. 6 setting (monks killed by raiders) correct. No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W5",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T9",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

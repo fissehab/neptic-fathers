@@ -1,0 +1,63 @@
+{
+  "id": "climacus-ladder-04-62",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 62,
+    "abba": null,
+    "label": "Step 4.62"
+  },
+  "excerpt": {
+    "text": "Lay bare, lay bare your wound to the physician and, without being ashamed, say: ‘It is my wound, Father, it is my plague, caused by my own negligence, and not by anything else. No one is to blame for this, no man, no spirit, no body, nothing but my own carelessness.’",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 21,
+      "pdf": 21,
+      "scheme": "pdf-edition",
+      "printed_end": 21
+    }
+  },
+  "source_note": null,
+  "teaching": "Reveal your wound to your spiritual father without shame, blaming no one but your own negligence.",
+  "senses": {
+    "body": "body-adversary"
+  },
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "revealing-thoughts",
+    "self-accusation"
+  ],
+  "day_themes": [
+    "confession",
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

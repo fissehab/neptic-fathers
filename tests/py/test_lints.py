@@ -28,6 +28,8 @@ SAINTS = {"saints": [
      "tradition_bucket": "modern", "modern": True, "feast_core_allowed": False},
 ]}
 TRANS = json.loads((ROOT / "content" / "translations.json").read_text())
+# The three-saying release's limits (before the five-saying release raised them), for the cap tests.
+TRANS3 = json.loads((ROOT / "tests" / "fixtures" / "translations_three_saying.json").read_text())
 
 
 def content(tmp_path, sayings=(), days=(), **extra):
@@ -238,7 +240,7 @@ def test_ledger_caps(tmp_path):
                     "number": n, "paragraph": None, "abba": "poemen", "label": f"Abba Poemen {n}"}))
         ver[sid] = {"id": sid, "book": "ward", "w_start": i * 100, "w_end": i * 100 + 50}
     stats = {"books": {"ward": {"words_body": 10000, "words_total": 12000, "pages": 10}}}
-    c = content(tmp_path, sayings=ss, verification={"entries": ver}, book_stats=stats)
+    c = content(tmp_path, sayings=ss, verification={"entries": ver}, book_stats=stats, translations=TRANS3)
     led = quote_ledger.build(c)
     errs = " | ".join(led["errors"])
     assert "consecutive" in errs                 # Poemen 1 and 2
@@ -323,7 +325,7 @@ def test_shared_theophan_cap(tmp_path):
         sid = f"unseen-warfare-1-{i + 1:02d}-p{i + 10:04d}"
         ss.append(s(sid, "unseen_warfare", W(40), saint="abba-b", review_flag="catholic-origin"))
         ver[sid] = {"id": sid, "book": "unseen_warfare", "w_start": i * 2000, "w_end": i * 2000 + 40}
-    c = content(tmp_path, sayings=ss, verification={"entries": ver})
+    c = content(tmp_path, sayings=ss, verification={"entries": ver}, translations=TRANS3)
     errs = quote_ledger.build(c)["errors"]
     assert any("author quota theophan-recluse: 41" in e for e in errs)
     assert any("unseen-warfare-op-2020: 16 sayings (at most 15)" in e for e in errs)

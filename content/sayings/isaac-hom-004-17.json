@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-004-17",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 17,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "A fire cannot be ignited with wet wood, nor can the divine fervour be kindled in a heart which loves ease.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 36,
+      "pdf": 152,
+      "scheme": "printed",
+      "printed_end": 36
+    }
+  },
+  "source_note": null,
+  "teaching": "Divine fervour cannot be kindled in a heart that loves ease, as wet wood will not burn.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "fervour",
+    "effort"
+  ],
+  "day_themes": [
+    "fervour",
+    "narrow-way"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

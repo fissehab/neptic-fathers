@@ -1,0 +1,140 @@
+{
+  "id": "passions-virtues-46",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Meekness, Mother of Love",
+  "theme": "passions-virtues",
+  "day_theme": "anger-and-meekness",
+  "sayings": [
+    {
+      "id": "climacus-ladder-24-05",
+      "role": "core"
+    },
+    {
+      "id": "isaiah-disc-26-02",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0171-b",
+      "role": "illumination"
+    },
+    {
+      "id": "palamas-decalogue-007",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0082-c",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in the step on meekness of his Ladder of Divine Ascent, drawing on the Psalms and the prophet Isaiah. Abba Isaiah of Scetis (died about 490), who left Egypt to live as a recluse near Gaza, teaches in his Ascetic Discourses. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks twice, in Our Thoughts Determine Our Lives. St Gregory Palamas (1296–1359), the monk of Athos who became Archbishop of Thessalonica, writes in A New Testament Decalogue in the Philokalia, here on the commandment not to kill. Meekness is the gentleness that bears wrong without anger and without striking back; the memory of God is the soul's abiding awareness of Him in prayer.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-24-05": "Meekness upholds patience, gives birth to love and grounds discernment; it prepares us for forgiveness, gives boldness in prayer and makes the soul a dwelling of the Holy Spirit.",
+      "isaiah-disc-26-02": "Anger, faintheartedness and the wish to teach empty words drive the memory of God from the soul, while patience and gentleness lead to love.",
+      "thaddeus-p0171-b": "Insisting in an argument that the other is wrong only makes the atmosphere tense, wastes our time and disturbs our inner peace for nothing.",
+      "palamas-decalogue-007": "Since murder grows from a blow, a blow from an insult and an insult from anger, Christ teaches us to cut the chain at its root by not striking back at or reviling those who wrong us.",
+      "thaddeus-p0082-c": "God, who dwells in us and is a mystery to all, reveals Himself only to the meek and humble."
+    },
+    "paragraphs": [
+      "St John Climacus gathers the gifts of meekness into a single breath. It is the buttress of patience, the door, or rather the mother, of love, and the foundation of discernment; it prepares us for the forgiveness of sins, gives boldness in prayer, and makes the soul an abode of the Holy Spirit. Abba Isaiah of Scetis names what stands against it. Anger, faintheartedness and the wish to teach empty words drive the memory of God out of the soul; patience and gentleness lead to love. Between them the two Fathers show meekness and love as mother and child, and anger as what drives prayer away. Elder Thaddeus brings this to the most ordinary of battlefields, the argument. We go out of our way to convince the other that he is wrong; the air grows tense, he will not accept our correction, and we waste our time and disturb our inner peace for nothing. St Gregory Palamas, explaining the commandment against murder, shows how far such small beginnings can reach. Murder comes from a blow, a blow from an insult, an insult from anger, and anger from being wronged; so Christ cuts the chain at its first link, telling us not to stop the one who takes our coat from taking our shirt as well, and not to strike back or revile in return. Elder Thaddeus ends with what meekness opens. God is a mystery to all beings, and since He is in us, we are a mystery to ourselves; He reveals Himself only to the meek and humble.",
+      "St James gives the counsel that would stop St Gregory's chain before it begins: [[s1]]. Anger, however justified it feels, does not bring about what God wants; it only starts the chain. The psalm that tells us not to fret over those who prosper by wrongdoing sets beside that counsel a promise to the meek: [[s2]]. The peace Elder Thaddeus says we lose in arguing is the abundance the meek are promised.",
+      "Most of our anger is spent at home and at work, over small things: who was right about the time, the tone of a message, a remark at the table. The Fathers do not ask us to have no convictions. They ask us to stop at the first step: to let the other have the last word, to leave an argument unwon, and to keep the peace in which God makes Himself known."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jas 1:19-20",
+        "tr": "rsv",
+        "quote": "Let every man be quick to hear, slow to speak, slow to anger, for the anger of man does not work the righteousness of God",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 36:11",
+        "tr": "brenton",
+        "quote": "But the meek shall inherit the earth; and shall delight themselves in the abundance of peace",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In which disagreement today could I let the other person have the last word, for the sake of peace?",
+  "coherence": {
+    "agreement": "Meekness is the buttress of patience and the mother of love, while anger drives the memory of God from the soul; arguing to win only disturbs our peace; so we cut anger off at its first step and do not strike back, and God reveals Himself to the meek.",
+    "roles": {
+      "core": "St John Climacus gives the core: meekness is the buttress of patience, the mother of love, boldness in prayer and the dwelling of the Spirit.",
+      "deepening": "Abba Isaiah gives the contrast: anger and faintheartedness drive the soul from the memory of God, while patience and gentleness lead to love.",
+      "illumination": "Elder Thaddeus lights it from daily life: when we argue to convince another he is wrong, the air grows tense and we lose our peace for nothing.",
+      "application": "St Gregory Palamas gives the practice: anger grows from insult to blow to murder, so Christ bids us not strike back nor revile the one who reviles us.",
+      "encouragement": "Elder Thaddeus encourages: God reveals Himself only to the meek and humble."
+    },
+    "no_distortion": "'Anger' is the passion (anger-passion) in Isaiah and Palamas; 'meekness' and 'gentleness' are one virtue; Climacus's 'patience' is long-suffering with others.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on meekness against anger.",
+        "agreement": "Consistent.",
+        "progression": "Praise of meekness, its opposite, everyday scene, Christ's command, promise.",
+        "voices": "Four Fathers (Thaddeus twice, not adjacent); Sinai, desert, modern, Byzantine.",
+        "fit": "30-69 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on meekness against anger.",
+        "agreement": "No tension; anger is the passion throughout.",
+        "progression": "Mother of love, anger drives out memory of God, arguments, do not strike back, God shown to the meek.",
+        "voices": "4 different Fathers, 4 era buckets; one Father appears twice",
+        "fit": "30-69 words; Thaddeus twice."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with corrections. All five read; Ladder Step 24.5 (Ps 24:9 and Isa 66:2 behind it; context correct), Isaiah of Scetis (died c. 490, Gaza), Thaddeus twice (non-adjacent), Palamas text 7 read on PDF 1168 ('You shall not kill'). Work title corrected from 'Decalogue of the Christian Law' to the Philokalia's 'A New Testament Decalogue'. Ps 36:11 is not the close of the psalm: 'closes its counsel with a promise' changed to 'sets beside that counsel a promise'. Jas 1:19-20 RSV and Ps 36:11 Brenton checked and fit.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W12",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T12",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

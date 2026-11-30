@@ -1,0 +1,60 @@
+{
+  "id": "ward-poemen-084",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 84,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 84"
+  },
+  "excerpt": {
+    "text": "He also said, 'If you are silent, you will have peace wherever you live.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 178,
+      "pdf": 212,
+      "scheme": "printed",
+      "printed_end": 178
+    }
+  },
+  "source_note": null,
+  "teaching": "Keep silent and you will have peace wherever you live.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "peace-within",
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "silence",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": "'He also said' is Ward's formula for the Abba of this section, whom the name line names; the pronoun does not point to anything else, and the saying is complete in itself.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

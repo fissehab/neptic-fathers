@@ -1,0 +1,61 @@
+{
+  "id": "theodoros-century-084",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 84,
+    "paragraph": null,
+    "abba": null,
+    "label": "84"
+  },
+  "excerpt": {
+    "text": "When we receive visits from our brethren, we should not consider this an irksome interruption of our stillness, lest we cut ourselves off from the law of love. Nor should we receive them as if we were doing them a favor, but rather as if it is we ourselves who are receiving a favor; and because we are indebted to them, we should beg them cheerfully to enjoy our hospitality, as the patriarch Abraham has shown us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 32,
+      "pdf": 265,
+      "scheme": "printed",
+      "printed_end": 32
+    }
+  },
+  "source_note": null,
+  "teaching": "Receive visiting brethren gladly, not as an interruption, as if they were doing you the favour.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "stillness"
+  ],
+  "subthemes": [
+    "community",
+    "humility-toward-neighbor"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "love-before-all"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

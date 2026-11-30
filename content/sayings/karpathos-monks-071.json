@@ -1,0 +1,60 @@
+{
+  "id": "karpathos-monks-071",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-monks",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 71,
+    "paragraph": null,
+    "abba": null,
+    "label": "71"
+  },
+  "excerpt": {
+    "text": "'Blessed are those who have not seen, and yet have believed' (John 20:29). Blessed also are those who, when grace is withdrawn, find no consolation in themselves, but only continuing tribulation and thick darkness, and yet do not despair; but, strengthened by faith, they endure courageously, convinced that they do indeed see Him who is invisible.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 315,
+      "pdf": 219,
+      "scheme": "printed",
+      "printed_end": 315
+    }
+  },
+  "source_note": null,
+  "teaching": "Blessed are those who, when grace is withdrawn and darkness remains, still endure in faith without despair.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "withdrawal-of-grace",
+    "steadfast-faith"
+  ],
+  "day_themes": [
+    "faith",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

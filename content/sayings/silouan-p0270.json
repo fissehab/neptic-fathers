@@ -1,0 +1,58 @@
+{
+  "id": "silouan-p0270",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. I, “Yearning for God”"
+  },
+  "excerpt": {
+    "text": "The Lord gave the thief paradise. Thus will He give paradise to every sinner. With my sins I am worse than a noisome cur but I began to beseech God for forgiveness, and He granted me not only forgiveness but also the Holy Spirit, and in the Holy Spirit I knew God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 270,
+      "pdf": 280,
+      "scheme": "printed",
+      "printed_end": 270
+    }
+  },
+  "source_note": null,
+  "teaching": "As the Lord gave paradise to the thief, He forgives every sinner who asks, and gives the Holy Spirit besides.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "mercy-of-god",
+    "repentance-and-hope"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "brianchaninov-arena-48-p0361",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 48,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 48"
+  },
+  "excerpt": {
+    "text": "Without an extremely important reason, never abandon prayer, beloved brother! He who abandons prayer abandons his salvation; he who is careless about prayer is careless about his salvation; he who quits prayer renounces his salvation.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 361,
+      "pdf": 361,
+      "scheme": "pdf-edition",
+      "printed_end": 361
+    }
+  },
+  "source_note": null,
+  "teaching": "Never abandon prayer without grave reason, for to abandon prayer is to abandon salvation.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "perseverance-in-prayer"
+  ],
+  "day_themes": [
+    "perseverance-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

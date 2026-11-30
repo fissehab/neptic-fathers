@@ -1,0 +1,140 @@
+{
+  "id": "spiritual-warfare-36",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Faith in the dark night",
+  "theme": "spiritual-warfare",
+  "day_theme": "faith-in-battle",
+  "sayings": [
+    {
+      "id": "karpathos-monks-071",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0176",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-paraphrase-129",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0125-b",
+      "role": "application"
+    },
+    {
+      "id": "unseen-warfare-1-15-p0072",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "nineveh"
+  ],
+  "context_note": "St John of Karpathos, probably a seventh-century bishop, wrote his hundred texts in the Philokalia to encourage monks in India who had written to him. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life of the soul's journey toward God. The Paraphrase of the Macarian homilies made by St Symeon Metaphrastis in the tenth century, also in the Philokalia, here continues a teaching that whoever would imitate Christ must above all bear afflictions with patient endurance and hope, since God allows souls to be tested so that it may be revealed which truly love Him. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. Unseen Warfare is a book on spiritual combat reworked by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse. The withdrawal of grace is the Fathers' name for times when God's consolation is no longer felt.",
+  "meditation": {
+    "meanings": {
+      "karpathos-monks-071": "Blessed are those who, when grace is withdrawn and they find only darkness and tribulation, do not despair but endure by faith, convinced that they see Him who is invisible.",
+      "matthew-prayer-p0176": "On the way to God the soul will be overtaken by fear and doubt and left without human help, spiritual comfort or sign, so that its faith is tested and sight is denied.",
+      "macarius-paraphrase-129": "The devil tries to make us listless in affliction so that we give up hope, but God never lets a soul that hopes in Him be so oppressed that it is utterly confounded.",
+      "thaddeus-p0125-b": "God knows what we can bear and permits a temptation so that we may meet it with peace, and later the same temptation passes because we take no part in it.",
+      "unseen-warfare-1-15-p0072": "If the Lord delays full victory until the end of life, it is to help us, so long as we keep struggling and do not flee even when wounded."
+    },
+    "paragraphs": [
+      "St John of Karpathos extends the Lord's beatitude spoken to Thomas. Blessed are those who have not seen and yet have believed; and blessed also are those who, when grace is withdrawn, find no consolation in themselves but only continuing tribulation and thick darkness, and yet do not despair, but, strengthened by faith, endure courageously, convinced that they do indeed see Him who is invisible. Fr Matthew the Poor describes this darkness from within. After some distance on the way, the soul is overtaken by fear and doubt and asks, Am I truly heading for God? Where is He? It finds itself without help from any human being, without spiritual comfort or sign, without one word of promise; even common sense becomes its adversary. So faith is tested, and vision is denied. The Macarian Paraphrase shows who is at work in such despondency and Who sets its limit. One of the devil's tricks is to make us listless in affliction, so that we give up our hope in the Lord; but God never allows a soul that hopes in Him to be so oppressed by trials that it is put to utter confusion, and with the trial He provides the way out. Elder Thaddeus counsels how to meet the trial. God knows what we can bear, and permits a temptation so that we may confront it with peace; later, when it comes again, it goes away, because we no longer take part in it or let our thoughts wallow in it. And Unseen Warfare gives courage for a long fight. If the Lord delays complete victory, even to the last days of your life, He does it to help you, so long as you do not withdraw or stop struggling; if you are wounded, do not throw down your weapons and flee.",
+      "The psalmist knew Fr Matthew's question, for it was put to him every day: [[s1]]. His answer to himself is the faith St John of Karpathos blesses: [[s2]]. He does not yet feel God's help, but he hopes, and gives thanks in advance. To stand in the dark and still turn toward Him is already to see Him who is invisible."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 41:3",
+        "tr": "brenton",
+        "quote": "My tears have been bread to me day and night, while they daily said to me, Where is thy God?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 41:5",
+        "tr": "brenton",
+        "quote": "Wherefore art thou very sad, O my soul? and wherefore dost thou trouble me? hope in God; for I will give thanks to him",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When God seems absent today, will I keep praying and struggling in faith rather than laying down my weapons?",
+  "coherence": {
+    "agreement": "When grace is withdrawn and the soul sees only darkness, faith is tested, not lost; we meet the trial in peace, and God never lets those who hope in Him be overwhelmed.",
+    "roles": {
+      "core": "St John of Karpathos gives the core: blessed are those who, when grace is withdrawn and only darkness remains, endure by faith without despair.",
+      "deepening": "Fr Matthew describes the ordeal: fear, doubt, no human help and no sign of comfort; so faith is tested.",
+      "illumination": "St Macarius names the enemy's trick in it, to make us listless and give up hope, and recalls that God provides a way out.",
+      "application": "Elder Thaddeus gives the practice: God knows what we can bear and permits the trial so that we meet it in peace, without letting our thoughts wallow in it; then it passes.",
+      "encouragement": "Unseen Warfare encourages: if the Lord delays the victory to the end, He does it to help you, so long as you keep fighting."
+    },
+    "no_distortion": "'Fear' in Matthew is the passion of doubt on the way, not the fear of God; 'temptation' in Thaddeus is a permitted trial, as in the others.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about faith in spiritual darkness.",
+        "agreement": "Consistent.",
+        "progression": "Principle, description of the ordeal, the enemy's trick, a practice (meet it in peace), hope; the illumination is an explanation rather than a story.",
+        "voices": "Five Fathers, four buckets, two moderns, neither the core.",
+        "fit": "Matthew and Macarius are long; within the window."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on faith when grace is withdrawn.",
+        "agreement": "No tension.",
+        "progression": "Beatitude of unseen faith, the ordeal, God limits trials, confront with peace, the delayed victory; Macarius opens 'For'.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "57-93 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Karpathos 71 (Heb 11:27 'see Him who is invisible'), Matthew the Poor (1919-2006, Orthodox Prayer Life; fear = passion), Macarian Paraphrase by Symeon Metaphrastes (10th c.) with 1 Cor 10:13, Thaddeus, Unseen Warfare I.15 correct; 'withdrawal of grace' rightly defined as consolation no longer felt, not God's absence. Question gentle for those in darkness. Verses checked: Ps 41:3, 41:5 (Brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W11",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T11",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

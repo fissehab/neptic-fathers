@@ -1,0 +1,138 @@
+{
+  "id": "repentance-32",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Hope makes even prison pleasant",
+  "theme": "repentance",
+  "day_theme": "hope-against-despair",
+  "sayings": [
+    {
+      "id": "maximos-theology2-036",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-025-08",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0123",
+      "role": "illumination"
+    },
+    {
+      "id": "hesychios-watchfulness-135",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-025-10",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Maximos the Confessor (about 580–662), a monk who suffered for defending the faith that Christ has a human as well as a divine will, writes in his Two Hundred Texts on Theology in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, speaks twice from the twenty-fifth of his Ascetical Homilies. Elder Thaddeus of Vitovnica (1914–2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives. St Hesychios the Priest, linked by tradition with the monastery of the Burning Bush on Sinai and of uncertain date, writes in On Watchfulness and Holiness, where he recalls a prayer of David. Expectation, in St Isaac, means hope in God. Dejection is the heavy sorrow that destroys hope. The intellect, or nous, is the soul's power to know God.",
+  "meditation": {
+    "meanings": {
+      "maximos-theology2-036": "Neither the height of God's infinity nor the depth of our fall should make us despair, for God can come down to illumine us and can raise up the virtue that sin has killed in us.",
+      "isaac-hom-025-08": "We must beware of despair, because we serve not a tyrant but a kind Lord who takes nothing from us and has given us everything.",
+      "thaddeus-p0123": "Even when sincere effort is beset by worries, the Lord does not despise it, and if we leave our cares and our loved ones to Him, all will be well.",
+      "hesychios-watchfulness-135": "In trouble or despair we should do as David did and pour out our hearts to God, telling Him our needs just as they are, for He can make our troubles bearable and save us from destroying dejection.",
+      "isaac-hom-025-10": "No burden is more pleasant than labour borne with hope, no companion more desirable than hope, and even prison is pleasant to the one who lives there with hope."
+    },
+    "paragraphs": [
+      "St Maximos begins with the two distances that tempt us to despair: the height of God's infinity, and the depth of our fall through sin. Neither, he says, should make us lose heart. God can do both things: He can come down and illumine our intellect with spiritual knowledge, and He can raise up the virtue that sin has killed in us and exalt it with Himself. St Isaac gives the reason in one sentence. Beware of despair: you do not serve a tyrant, but a kind Lord, who takes nothing from you and has given you everything. Elder Thaddeus speaks honestly of the struggle that remains. Our efforts are sincere, yet a problem arises or a thought assails us, and we are beset with worries again. Still, the Lord sees our efforts and does not despise us; one day He will give us strength to be free of our cares, and meanwhile we must leave all our cares, and our lives and the lives of those we love, to Him, and all will be well. St Hesychios shows what to do in the hour of trouble: what David did, pour out our hearts to God and tell Him our needs and troubles just as they are. We confess them to Him because He can deal with us wisely, make our troubles easy to bear, and save us from the dejection that destroys. St Isaac returns at the end with a word of great sweetness. No burden is more pleasant than labour undertaken with hope, no companion more welcome than hope; even prison is pleasant to the one who dwells there with hope.",
+      "The prayer St Hesychios has in mind is David's from the cave: [[s1]]. And the Lord, who is the kind Master St Isaac describes, said of the service He asks of us: [[s2]].",
+      "Hope is most needed in the places that feel like prisons: a hospital ward, a job we cannot leave, a home where someone is ill, a long wait for news. The Fathers do not promise that the walls will fall at once. They teach us to tell God everything, plainly, and to keep labouring with hope, which makes even such places bearable."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 141:2",
+        "tr": "brenton",
+        "quote": "I will pour out before him my supplication: I will declare before him mine affliction",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 11:30",
+        "tr": "rsv",
+        "quote": "For my yoke is easy, and my burden is light",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What trouble have I been carrying alone, and will I tell it to God today just as it is?",
+  "coherence": {
+    "agreement": "Hope is grounded in who God is, kind and able to raise us; so in despair we pour out our hearts to Him, and hope lightens every burden.",
+    "roles": {
+      "core": "St Maximos states it: neither God's height nor the depth of our fall should make us despair, for He can raise the slain virtue.",
+      "deepening": "St Isaac gives the reason: you do not serve a tyrant but a kind Lord who gave you all.",
+      "illumination": "Elder Thaddeus shows it in ordinary life: our efforts falter, but the Lord sees them and does not despise us.",
+      "application": "St Hesychios gives the practice: in despair pour out your heart to God as David did, just as it is.",
+      "encouragement": "St Isaac encourages: no burden is lighter than labour borne with hope; even prison is pleasant with it."
+    },
+    "no_distortion": "'Expectation' in Isaac is hope in God; 'knowledge' in Maximos is spiritual knowledge.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about hope against despair.",
+        "agreement": "Consistent: hope rests on God's kindness and power.",
+        "progression": "Principle, reason, life, practice, promise.",
+        "voices": "4 Fathers (St Maximos the Confessor, St Isaac the Syrian, Elder Thaddeus of Vitovnica, St Hesychios the Priest); 4 buckets (byzantine-neptic, modern, sinai-palestine, syriac).",
+        "fit": "Five sayings of 309 words together, each 27-88 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Hope against despair; Thaddeus shifts to everyday worries and cares.",
+        "agreement": "No tension.",
+        "progression": "Maximos and Isaac give ground for hope, Hesychios gives the practice, Isaac closes; Thaddeus's illumination is not an image or story.",
+        "voices": "4 different Fathers, 4 era buckets; one Father appears twice",
+        "fit": "27-88 words; Isaac twice."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept, marginally.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Five sayings read in full against pool and records (saint/speaker credits checked); context, meanings, meditation and question checked; verses checked in full: Ps 141:2 (Brenton numbering; David in the cave per its title), Mt 11:30 (RSV). Hesychios cites Ps 142:2 Hebrew, same psalm. Fixed: para 3 listed 'a home where someone is ill or unkind' among prisons to bear with hope; 'or unkind' removed so it cannot read as counsel to endure mistreatment.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W5",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T9",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

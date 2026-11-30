@@ -1,0 +1,58 @@
+{
+  "id": "unseen-warfare-1-42-p0211",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 42,
+    "paragraph": null,
+    "abba": null,
+    "label": "I.42"
+  },
+  "excerpt": {
+    "text": "Stated another way, our perfection is not to suppose that we have achieved perfection, for the virtuous state is not standing still but ever pressing forward in virtue.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 211,
+      "pdf": 211,
+      "scheme": "pdf-edition",
+      "printed_end": 211
+    }
+  },
+  "source_note": null,
+  "teaching": "Our perfection lies in never supposing we are perfect, but in always pressing forward in virtue.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "no-standing-still",
+    "self-opinion"
+  ],
+  "day_themes": [
+    "humility-of-heart"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

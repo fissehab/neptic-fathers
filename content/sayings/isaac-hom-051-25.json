@@ -1,0 +1,63 @@
+{
+  "id": "isaac-hom-051-25",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 25,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "If a man readily and joyfully accepts a loss for the sake of God, he is inwardly pure. And if he does not look down upon any man because of his defects, in very truth he is free. If a man is not pleased with someone who honours him, nor displeased with someone who dishonours him, he is dead to the world and to this life.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 250,
+      "pdf": 354,
+      "scheme": "printed",
+      "printed_end": 250
+    }
+  },
+  "source_note": null,
+  "teaching": "Joyfully accepting loss, not despising others, and indifference to honour and dishonour mark one dead to the world.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "passions-virtues",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "indifference-to-opinion",
+    "detachment"
+  ],
+  "day_themes": [
+    "dispassion",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

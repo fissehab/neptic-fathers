@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-17-03",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 17"
+  },
+  "excerpt": {
+    "text": "By doing something for one person, we are doing it within the general mass of humanity. If each one of us did what was possible to do for whoever was standing right in front of our eyes, instead of goggling at the community of mankind, then all people, in aggregate, would at each moment be doing that which is needed by those in need, and, by satisfying their needs, would establish the welfare of all mankind, which is made up of haves and have-nots, the weak and the strong.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 93,
+      "pdf": 95,
+      "scheme": "printed",
+      "printed_end": 93
+    }
+  },
+  "source_note": null,
+  "teaching": "Instead of dreaming about mankind, do good to whoever stands before you; so the needs of all are met.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion",
+    "community"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

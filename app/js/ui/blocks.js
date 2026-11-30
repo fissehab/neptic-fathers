@@ -3,7 +3,7 @@
 // buttons, and the one-line day row used in lists.
 
 import { h, icon, sheet, toast } from "./dom.js";
-import { credit, translationCredit, possessive, sayingSnapshot, dashRanges } from "./format.js";
+import { credit, translationCredit, possessive, sayingSnapshot, dashRanges, roleInfo } from "./format.js";
 import { services, audio } from "./services.js";
 import * as favorites from "../store/favorites.js";
 import * as settings from "../store/settings.js";
@@ -79,15 +79,15 @@ export function favButton({ kind, id, snapshot, label, className = "icon-btn", t
 // ------------------------------------------------------------ a saying
 
 // The heading: role label (muted), attribution prefix, saint name, descriptor.
-export function sayingHeading(saying, { level = "h2", position = null, role = null, feast = false, link = true, id = null } = {}) {
+export function sayingHeading(saying, { level = "h2", position = null, count = 3, role = null, feast = false, link = true, id = null } = {}) {
   const store = ctx.store;
   const p = store.person(saying);
   const c = credit(store, saying);
   const name = c.name;
   const prefix = c.prefix;
-  const r = role && ROLE_TEXT[role];
+  const r = role && roleInfo(role, count);
   const spoken = [];
-  if (position) spoken.push(`Saying ${position} of 3${r ? `, ${r.spoken}` : ""}${feast ? ", on his feast" : ""}: `);
+  if (position) spoken.push(`Saying ${position} of ${count}${r ? `, ${r.spoken}` : ""}${feast ? ", on his feast" : ""}: `);
   const head = h(level, { class: "saying-head", id });
   if (spoken.length) head.append(h("span", { class: "sr-only" }, spoken.join("")));
   if (position && r) {
@@ -106,12 +106,6 @@ export function sayingHeading(saying, { level = "h2", position = null, role = nu
   }
   return head;
 }
-
-const ROLE_TEXT = {
-  core: { numeral: "I", label: "The teaching", spoken: "the teaching" },
-  deepening: { numeral: "II", label: "Going deeper", spoken: "going deeper" },
-  application: { numeral: "III", label: "In practice", spoken: "in practice" },
-};
 
 // <figure><blockquote cite><p>…</p></blockquote><figcaption>…</figcaption></figure>
 // With `units` (speechtext display units for this block) the words are
@@ -194,7 +188,7 @@ export function listSaying(saying, { showDay = true } = {}) {
   return art;
 }
 
-// One line for a day: title, then its three Fathers.
+// One line for a day: title, then its Fathers.
 export function dayRow(day, { meta = null, query = null } = {}) {
   const store = ctx.store;
   return h("a", { class: "row", href: href("day", { id: day.id }, query) },

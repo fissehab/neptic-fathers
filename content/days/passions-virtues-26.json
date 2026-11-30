@@ -1,0 +1,140 @@
+{
+  "id": "passions-virtues-26",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Anger in the dress of virtue",
+  "theme": "passions-virtues",
+  "day_theme": "anger-and-meekness",
+  "sayings": [
+    {
+      "id": "theophan-sl-55-01",
+      "role": "core"
+    },
+    {
+      "id": "zosimas-refl-13",
+      "role": "deepening"
+    },
+    {
+      "id": "theophan-sl-55-02",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-macarius-great-017",
+      "role": "application"
+    },
+    {
+      "id": "ward-romanus-001",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theophan the Recluse (1815–1894), the Russian bishop who spent his last decades in seclusion at the Vysha hermitage, writes in The Spiritual Life and How to Be Attuned to It, letters of guidance to a young woman; he has just said that when anger erupts openly everyone can see it is a passion, and now warns that it does not always come in that obvious form. Abba Zosimas, abbot of a monastery near Caesarea in Palestine around the year 500, speaks in his Reflections, written down by those who heard him. St Macarius the Great (died c. 390), first father of the monks of Scetis in Egypt, and Abba Romanus, an Egyptian desert monk of whom nothing else is known, speak in the Sayings of the Desert Fathers; Romanus's words are his last. The passions are the disordered movements of the soul, such as anger, pride and envy, that the Fathers seek to heal.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-55-01": "Anger does not always show itself openly but often disguises itself as righteous indignation, and every passion likewise dresses itself up as something good.",
+      "zosimas-refl-13": "The devil sometimes troubles us over nothing and sometimes supplies a reasonable excuse, so that we think our anger was justified, and great vigilance is needed to see through it.",
+      "theophan-sl-55-02": "Passion opposes every virtue and pushes us towards its contrary: pride instead of humility, irritation instead of meekness, envy instead of rejoicing, vengeance instead of forgiveness.",
+      "ward-macarius-great-017": "If we become angry while correcting another, we are satisfying our own passion, and we must not lose ourselves in trying to save someone else.",
+      "ward-romanus-001": "Abba Romanus never gave his disciples an instruction without first deciding not to be angry if it was not carried out, and so they lived in peace all their days."
+    },
+    "paragraphs": [
+      "St Theophan names a danger that is easy to miss. When anger flares openly, everyone can see that it is a passion; but often it comes dressed as righteous indignation, and every passion has the same habit of dressing itself up and posing as something comely. Abba Zosimas shows how the disguise is put on. Sometimes the devil troubles a man over nothing; at other times he proposes a reasonable excuse, so that one supposes one was justly angered for a good reason. That is why great vigilance and much prudence are needed, for the excuse is itself the disguise. St Theophan, in the same letter, shows what passion does to each virtue once the disguise is removed. Where we should be humble, passion teaches conceit; where we should be meek, it stirs irritation; where we should rejoice at another's good fortune, it stirs envy; where we should forgive, it provokes vengeance. St Macarius applies this where the disguise is most convincing, in the correction of another. If, in reproving someone, I am carried away by anger, I am satisfying my own passion, however right my words; and I must not lose myself in order to save him. Abba Romanus, dying, leaves the remedy in a single habit. He never told his disciples to do anything without first deciding not to be angry if it were not done, and so they lived in peace all their days.",
+      "The psalmist's counsel is as plain as Abba Romanus's resolve: [[s1]]. It does not first ask whether the anger is justified; it asks us to cease. St James answers the disguise directly, for even when our anger claims to defend what is right, [[s2]]. Righteous indignation, as St Theophan warns, is very often the mask, and the righteousness of God is not served by it.",
+      "The disguise is most convincing at home and at work, wherever we are responsible for others: a child who has not done what was asked, a colleague who has let a task slip. Before speaking we may do what Abba Romanus did, and decide first that we will not be angry if what we ask is not done, and only then ask. The words may be the same; the peace they leave behind will not."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 36:8",
+        "tr": "brenton",
+        "quote": "Cease from anger, and forsake wrath: fret not thyself so as to do evil",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jas 1:20",
+        "tr": "rsv",
+        "quote": "the anger of man does not work the righteousness of God",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before I correct anyone today, will I first decide, as Abba Romanus did, not to be angry if I am not obeyed?",
+  "coherence": {
+    "agreement": "Anger often hides as righteous zeal or a good reason, so we must see through the disguise and decide beforehand not to be angered.",
+    "roles": {
+      "core": "St Theophan gives the core: anger often appears as righteous indignation; every passion dresses up as something comely.",
+      "deepening": "Abba Zosimas deepens it: the devil supplies a reasonable excuse so that we think we were justly angered.",
+      "illumination": "St Theophan names the counterfeits: where we should be meek, passion incites irritation; where we should forgive, vengeance.",
+      "application": "Abba Macarius gives the practice: if correcting someone makes you angry, you are satisfying your passion; do not lose yourself to save another.",
+      "encouragement": "Abba Romanus' dying word encourages: he never gave a command without first resolving not to be angry, and so they lived in peace."
+    },
+    "no_distortion": "'Anger' throughout is the passion disguised as zeal; righteous anger in the proper sense is not invoked.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about anger hidden behind virtue.",
+        "agreement": "Consistent.",
+        "progression": "Principle, mechanism, list of counterfeits, practice, example; the third slot is a list more than a story.",
+        "voices": "Four Fathers (Theophan twice, not adjacent), four buckets.",
+        "fit": "Short sayings of similar length."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Anger disguised as righteous zeal: distinct angle.",
+        "agreement": "All anger is passion; consonant.",
+        "progression": "Theophan, Zosimas's 'reasonable excuse', Theophan's generic list of passions against virtues (not about disguise, a weak illumination), Macarius's reproof, Romanus's deathbed.",
+        "voices": "Four Fathers (Theophan twice); Zosimas under the Chryssavgis exception.",
+        "fit": "Even tone; 233 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Ps 36:8 (Brenton), Jas 1:20 (RSV) fit. Theophan Letter 55 context (\"anger erupts... evident to everyone\") verified. Theophan Letter 55 read at PDF 233: the list says passion is contrary to each virtue, not a counterfeit of it; meaning and meditation (\"lays the counterfeits side by side\") corrected. Fixed in place.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "peter-treasury-p0097-b",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Seven Commandments"
+  },
+  "excerpt": {
+    "text": "Through his brother, it is God Himself who has need of him, and in this way God has become his debtor. Although his needy brother can live without him giving what he is asked for, he himself can neither live nor be saved if he does not do what he can to show mercy. If he is not willing to show mercy to his own kind, how can he ask God to show mercy to him?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 97,
+      "pdf": 668,
+      "scheme": "printed",
+      "printed_end": 97
+    }
+  },
+  "source_note": null,
+  "teaching": "God asks for our help through the needy; the poor can live without our gift, but we cannot be saved without mercy.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "christ-in-the-poor",
+    "mercy-cleanses"
+  ],
+  "day_themes": [
+    "almsgiving",
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

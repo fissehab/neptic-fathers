@@ -1,0 +1,60 @@
+{
+  "id": "thaddeus-p0081-c",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 3, “On Humility”"
+  },
+  "excerpt": {
+    "text": "The Holy Fathers say that, unless we humble ourselves, the Lord will not stop humbling us. He will use someone in order to humble us. Someone will provoke our anger and do it until we learn to remain calm and peaceful when provoked.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 81,
+      "pdf": 81,
+      "scheme": "pdf-edition",
+      "printed_end": 81
+    }
+  },
+  "source_note": null,
+  "teaching": "If we do not humble ourselves, God will humble us through someone who provokes us until we learn to stay calm.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "trials"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "anger-and-meekness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -24,7 +24,23 @@
         "own_words_ratio": {"type": "number"},
         "commentary_quote_max_words": {"type": "integer"},
         "author_caps": {"type": "object", "additionalProperties": {"type": "integer"}},
-        "work_caps": {"type": "object", "additionalProperties": {"type": "integer"}}
+        "work_caps": {"type": "object", "additionalProperties": {"type": "integer"}},
+        "father_share_percent": {"type": "number"},
+        "five_sayings": {"type": "object", "additionalProperties": false,
+          "properties": {
+            "_note": {"type": "string"},
+            "book_percent": {"type": "object", "additionalProperties": false, "required": ["warn", "fail"],
+              "properties": {"warn": {"type": "number"}, "fail": {"type": "number"}}},
+            "father_share_percent": {"type": "number"},
+            "book_percent_overrides": {"type": "object", "description": "per-book {warn, fail} replacing book_percent for that book",
+              "additionalProperties": {"type": "object", "additionalProperties": false, "required": ["warn", "fail"],
+                "properties": {"warn": {"type": "number"}, "fail": {"type": "number"}}}},
+            "day_saying_words": {"type": "object", "additionalProperties": false, "required": ["min", "max"],
+              "properties": {"min": {"type": "integer"}, "max": {"type": "integer"}}},
+            "own_words_ratio": {"type": "number"},
+            "dropped_rules": {"type": "array", "uniqueItems": true,
+              "items": {"enum": ["avg_words_max", "ward_per_abba", "max_per_unit", "spacing_words"]}}
+          }}
       }
     },
     "translations": {"type": "array", "items": {

@@ -1,0 +1,62 @@
+{
+  "id": "theoliptos-innerwork-p0186",
+  "status": "published",
+  "use": "main",
+  "saint": "theoliptos",
+  "speaker": null,
+  "work": "theoliptos-innerwork",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Inner Work in Christ and the Monastic Profession"
+  },
+  "excerpt": {
+    "text": "When you work with the brethren, let your hands do the work while your lips keep silence, and let your intellect be mindful of God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 186,
+      "pdf": 1006,
+      "scheme": "printed",
+      "printed_end": 186
+    }
+  },
+  "source_note": null,
+  "teaching": "While working with others, let the hands work, the lips keep silence and the intellect remember God.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "stillness",
+    "prayer"
+  ],
+  "subthemes": [
+    "work-and-prayer",
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "silence",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

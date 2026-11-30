@@ -1,0 +1,61 @@
+{
+  "id": "brianchaninov-arena-15-p0140",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 15"
+  },
+  "excerpt": {
+    "text": "Speak well of those who speak evil of you. Pay good for evil. Pray for those who cause you various offenses, wrongs, temptations, persecutions. Whatever you do, on no account condemn anyone; do not even try to judge whether a person is good or bad, but keep your eyes on that one evil person for whom you must give an account before God—yourself.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 140,
+      "pdf": 140,
+      "scheme": "pdf-edition",
+      "printed_end": 140
+    }
+  },
+  "source_note": null,
+  "teaching": "Repay evil with good, pray for offenders, judge no one, and watch the one evil person you answer for: yourself.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "non-retaliation",
+    "own-sins"
+  ],
+  "day_themes": [
+    "not-judging",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 38.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

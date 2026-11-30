@@ -22,9 +22,10 @@
 // the page is hidden.
 
 import { displayUnits } from "../core/speechtext.js";
+import { SAYING_BLOCKS, NUMERALS } from "../core/roles.js";
 
 export const RATES = [0.7, 0.8, 0.9, 1.0, 1.1, 1.25];
-const NUMERAL = { s1: "I", s2: "II", s3: "III" };
+const NUMERAL = Object.fromEntries(SAYING_BLOCKS.map((b, i) => [b, NUMERALS[i]]));
 
 function fmtRate(r) {
   return `${Number(r).toFixed(2).replace(/0$/, "").replace(/\.0$/, ".0")}×`;
@@ -154,7 +155,7 @@ export function createListenUI({ player, doc = globalThis.document, win = global
 
   // ---- Listen controls ----------------------------------------------------
 
-  /** [Listen ▾ Sayings only / Full lesson] for a day; [Listen] for a saying. */
+  /** [Listen ▾ Full lesson / Sayings only] for a day; [Listen] for a saying. */
   function buildListenControl(target) {
     const wrap = el("div", { class: "listen", role: "group", "aria-label": "Listen", "data-listen-control": target.kind });
     const play = el("button", { type: "button", class: "listen-play", "data-listen-play": true, "data-glyph": true });

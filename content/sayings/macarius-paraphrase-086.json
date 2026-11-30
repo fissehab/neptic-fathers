@@ -1,0 +1,59 @@
+{
+  "id": "macarius-paraphrase-086",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 86,
+    "paragraph": null,
+    "abba": null,
+    "label": "86"
+  },
+  "excerpt": {
+    "text": "If you have understanding you will recognize that even what you have received from God is not your own, since you were given it by another; and should He think fit, it will certainly be taken away from you again. Attribute, therefore, every blessing to God and every evil to your own weakness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 323,
+      "pdf": 853,
+      "scheme": "printed",
+      "printed_end": 323
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "Even what we have received from God is not our own; ascribe every good to God and every evil to our weakness.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-abasement",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

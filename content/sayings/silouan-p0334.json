@@ -1,0 +1,63 @@
+{
+  "id": "silouan-p0334",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VI, “On the Will of God and on Freedom”"
+  },
+  "excerpt": {
+    "text": "The soul that has come to know God should in all things submit to His will, and live before Him in awe and love: in love, because the Lord is love; in awe, because we must go in fear of grieving God by some evil thought.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 334,
+      "pdf": 344,
+      "scheme": "printed",
+      "printed_end": 334
+    }
+  },
+  "source_note": null,
+  "teaching": "The soul that knows God submits to His will in love, because God is love, and in awe, fearing to grieve Him.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "will-of-god",
+    "fear-and-love-of-god"
+  ],
+  "day_themes": [
+    "fear-of-god",
+    "surrender-to-gods-will"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

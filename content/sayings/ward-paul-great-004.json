@@ -1,0 +1,59 @@
+{
+  "id": "ward-paul-great-004",
+  "status": "published",
+  "use": "main",
+  "saint": "paul-galatian",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": "paul-great",
+    "label": "Paul the Great 4"
+  },
+  "excerpt": {
+    "text": "Abba Paul said: 'Keep close to Jesus.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 205,
+      "pdf": 239,
+      "scheme": "printed",
+      "printed_end": 205
+    }
+  },
+  "source_note": null,
+  "teaching": "Keep close to Jesus.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "nearness-of-god"
+  ],
+  "day_themes": [
+    "love-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

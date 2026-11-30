@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-071-16",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 71,
+    "paragraph": 16,
+    "abba": null,
+    "label": "71"
+  },
+  "excerpt": {
+    "text": "A humble man is never rash, hasty, or perturbed, never has any hot and volatile thoughts, but at all times remains calm. Even if heaven were to fall and cleave to the earth, the humble man would not be dismayed. Not every quiet man is humble, but every humble man is quiet.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 349,
+      "pdf": 453,
+      "scheme": "printed",
+      "printed_end": 349
+    }
+  },
+  "source_note": null,
+  "teaching": "The humble man stays calm and undismayed in all things; every humble man is quiet.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "stillness"
+  ],
+  "subthemes": [
+    "equanimity",
+    "humility-of-heart"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

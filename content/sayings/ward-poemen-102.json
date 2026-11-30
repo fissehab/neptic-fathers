@@ -1,0 +1,60 @@
+{
+  "id": "ward-poemen-102",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 102,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 102"
+  },
+  "excerpt": {
+    "text": "A brother said to Abba Poemen, 'My heart becomes luke- warm when a little suffering comes my way.' The old man said to him, 'Do we not admire Joseph, a young man of seventeen, for enduring his temptation to the end? And God glorified him. Do we not also see Job, how he suffered to the end, and lived in endurance? Temptations cannot destroy hope in God.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 181,
+      "pdf": 215,
+      "scheme": "printed",
+      "printed_end": 181
+    }
+  },
+  "source_note": null,
+  "teaching": "Like Joseph and Job, endure to the end; temptations cannot destroy hope in God.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "repentance"
+  ],
+  "subthemes": [
+    "patience-in-trials",
+    "hope"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "perseverance-to-the-end"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

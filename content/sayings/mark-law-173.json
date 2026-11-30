@@ -1,0 +1,61 @@
+{
+  "id": "mark-law-173",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 173,
+    "paragraph": null,
+    "abba": null,
+    "label": "173"
+  },
+  "excerpt": {
+    "text": "The wiles that evil uses make up a tightly woven net; if the person who is partially caught in it becomes careless, he will be completely entangled.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 108,
+      "pdf": 110,
+      "scheme": "printed",
+      "printed_end": 108
+    }
+  },
+  "source_note": null,
+  "teaching": "The snares of evil form a tight net: one partly caught who grows careless becomes wholly entangled.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "devil-tactics",
+    "lukewarmness"
+  ],
+  "day_themes": [
+    "enemy-tactics",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,66 @@
+{
+  "id": "isaiah-guarding-006",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah-guarding",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "6"
+  },
+  "excerpt": {
+    "text": "If your heart comes to feel a natural hatred for sin, it has defeated the causes of sin and freed itself from them. Keep hell’s torments in mind; but know that your Helper is at hand. Do nothing that will grieve Him, but say to Him with tears: ‘Be merciful and deliver me, 0 Lord, for without Thy help I cannot escape from the hands of my enemies.’ Be attentive to your heart, and He will guard you from all evil.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 23,
+      "pdf": 8,
+      "scheme": "printed",
+      "printed_end": 23
+    }
+  },
+  "source_note": null,
+  "teaching": "A heart that truly hates sin is freed from its causes; remember judgment, but call on the Helper who is near.",
+  "senses": {
+    "tears": "tears-compunction",
+    "hell": "eternal-torment",
+    "hatred": "hatred-of-sin"
+  },
+  "roles": [
+    "core",
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "hatred-of-sin",
+    "crying-to-god"
+  ],
+  "day_themes": [
+    "hatred-of-sin",
+    "guarding-the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

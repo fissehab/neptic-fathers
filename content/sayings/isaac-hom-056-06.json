@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-056-06",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 56,
+    "paragraph": 6,
+    "abba": null,
+    "label": "56"
+  },
+  "excerpt": {
+    "text": "O man, do not judge the deeds of all men by your own state! Do not weigh their discipline by the standard of your own weakness! If you wish, begin with hope, and you will receive aid. Do not be incredulous, lest you should be abandoned by Him Who implants these things in you.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 278,
+      "pdf": 382,
+      "scheme": "printed",
+      "printed_end": 278
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not measure others by your own weakness; begin with hope and you will receive help.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "hope",
+    "not-comparing"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

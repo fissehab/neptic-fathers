@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-50-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 50,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 50"
+  },
+  "excerpt": {
+    "text": "Know that the secret mercies that God shows to each one of us are innumerable, for everything is from God. Acknowledge these mercies, then, and thank God with all your heart.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 217,
+      "pdf": 219,
+      "scheme": "printed",
+      "printed_end": 217
+    }
+  },
+  "source_note": null,
+  "teaching": "God's hidden mercies to each of us are countless; recognize them and thank Him with all your heart.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "mercy-of-god",
+    "gratitude"
+  ],
+  "day_themes": [
+    "thanks-for-all-good",
+    "thankful-remembrance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

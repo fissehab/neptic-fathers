@@ -1,0 +1,138 @@
+{
+  "id": "love-49",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Pity, Not Hatred, for the Lost",
+  "theme": "love",
+  "day_theme": "love-of-sinners",
+  "sayings": [
+    {
+      "id": "antony-character-083",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-051-28-b",
+      "role": "deepening"
+    },
+    {
+      "id": "ilias-gnomic-067",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-poemen-023",
+      "role": "application"
+    },
+    {
+      "id": "macarius-hom-08-06",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "The texts On the Character of Men and on the Virtuous Life are printed under St Antony the Great's name in the Philokalia, though they are probably by another hand. St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh, writes in the fifty-first of his Ascetical Homilies. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, compiled the short balanced sayings of A Gnomic Anthology. Abba Poemen, the much-loved fifth-century elder of Scetis, speaks in the alphabetical collection of the Sayings of the Desert Fathers. The Fifty Spiritual Homilies under the name of St Macarius the Egyptian, written about 400, are read here in A. J. Mason's translation; in that passage he describes grace at work in one who has signed himself with the cross in prayer. Greeks there means pagans, and a worldling is one who lives for this world alone.",
+  "meditation": {
+    "meanings": {
+      "antony-character-083": "We must not hate those who ignore the good way of life and true teaching, but pity them as crippled in discernment and blind in heart, since by taking evil for good they are destroyed by ignorance and do not know God.",
+      "isaac-hom-051-28-b": "Whoever hates a sinner for being less righteous should ask where his own righteousness is without love, and should weep over the sinner rather than persecute him.",
+      "ilias-gnomic-067": "Where mercy and truth prevail all is godlike, for truth judges no one without mercy, and mercy shows no compassion apart from truth.",
+      "ward-poemen-023": "If someone has sinned and denies it, we should not reprimand him, which discourages him, but tell him not to lose heart and to be on guard in future, and so stir his soul to repentance.",
+      "macarius-hom-08-06": "When grace acts it calms the whole person, so that the soul becomes like an innocent child that condemns no one, looks on all with a pure eye, and longs that all should worship and love God."
+    },
+    "paragraphs": [
+      "The texts printed under St Antony's name ask for a pity that sees clearly. We must not hate those who ignore the good way of life that conforms to God's will, nor those who pay no heed to true teaching; we must show them mercy, as people crippled in discernment and blind in heart and mind. Accepting evil as good, they are being destroyed by ignorance, and they do not know God. St Isaac turns the question back on the one who is tempted to hate. Why, O man, do you hate the sinner? Because he is not as righteous as you? But where is your righteousness when you have no love? Why do you not shed tears over him, instead of persecuting him? Ilias the Presbyter keeps this pity from becoming mere softness. Where mercy and truth prevail, everything is godlike; for truth judges no one without mercy, and mercy never shows compassion apart from truth. Abba Poemen shows what mercy joined to truth sounds like. If a man has sinned and denies it, do not reprimand him, for that will discourage him; tell him instead not to lose heart, but to be on his guard in future, and you will stir his soul to repentance. He does not pretend the sin did not happen; he refuses to crush the sinner. St Macarius shows what grace makes of a soul. Grace calms the heart and every member, so that for joy the soul seems like an innocent child; it condemns no one, pagan or Jew, sinner or worldling, but looks on all with a pure eye, and longs that all should worship and love God.",
+      "The psalmist saw the meeting of which Ilias speaks: [[s1]]. The Gospel shows how gently Christ holds the two together: [[s2]]. He does not snap the bent reed, nor pinch out the wick that is barely smoking. Abba Poemen's words to the brother who denied his sin have the same gentleness. They leave room for the flame to come back.",
+      "Many families have someone who has wandered: a child who no longer comes to church, a brother whose life has gone wrong. St Antony's pity and Abba Poemen's gentle word will help them more than argument. We can keep the truth, keep the door open, and keep praying."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 84:10",
+        "tr": "brenton",
+        "quote": "Mercy and truth are met together: righteousness and peace have kissed each other",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 12:20",
+        "tr": "rsv",
+        "quote": "he will not break a bruised reed or quench a smoldering wick",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is there someone whose wrong path I resent, and can I speak to them today with mercy as well as truth?",
+  "coherence": {
+    "agreement": "Those who have lost the way are to be pitied as blind, not hated, for righteousness without love is nothing and truth never judges without mercy; we encourage them gently, and grace makes the soul condemn no one.",
+    "roles": {
+      "core": "St Antony gives the teaching: do not hate those who ignore the good way; pity them as blind in heart.",
+      "deepening": "St Isaac deepens it: where is your righteousness if you have no love? Weep over the sinner instead.",
+      "illumination": "St Ilias lights it from another side: truth judges no one without mercy, and mercy is never apart from truth.",
+      "application": "Abba Poemen gives the practice: do not reprimand the sinner who denies it; say 'Do not lose heart'.",
+      "encouragement": "St Macarius encourages: grace makes the soul like an innocent child who condemns no one and wants all to love God."
+    },
+    "no_distortion": "'Tears' in Isaac are tears of compassion over a sinner; 'world' in Macarius is all people; 'desire' there is holy desire.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on mercy toward sinners.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, reason, principle, practice, grace; Ilias is a maxim, not a story.",
+        "voices": "Egypt, Syria, Byzantium; five Fathers.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: pity, not hatred, for sinners.",
+        "agreement": "Consonant.",
+        "progression": "Antony, Isaac, Ilias (abstract), Poemen's practice, Macarius's pure eye.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Even tone; 259 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Antony-attributed texts flagged; Macarius 8.6 ('Greeks' = pagans glossed); Ilias keeps mercy with truth so the set does not become indifference to sin. No changes. Verses: Ps 84:10 Brenton (85:10); Mt 12:20 RSV - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-47-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 47,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 47"
+  },
+  "excerpt": {
+    "text": "Prayer does not mean that we just recite prayers, but that we assimilate their content within ourselves, and pronounce them as if they came from our minds and hearts.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 204,
+      "pdf": 206,
+      "scheme": "printed",
+      "printed_end": 205
+    }
+  },
+  "source_note": null,
+  "teaching": "True prayer means making the content of the prayers our own and speaking them from mind and heart.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "attention",
+    "heart"
+  ],
+  "day_themes": [
+    "attention-in-prayer",
+    "prayer-of-the-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

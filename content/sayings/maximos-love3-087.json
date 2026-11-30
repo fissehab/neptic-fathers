@@ -1,0 +1,63 @@
+{
+  "id": "maximos-love3-087",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 3,
+    "number": 87,
+    "paragraph": null,
+    "abba": null,
+    "label": "3.87"
+  },
+  "excerpt": {
+    "text": "Humility consists in constant prayer combined with tears and suffering. For this ceaseless calling upon God for help prevents us from foolishly growing confident in our own strength and wisdom, and from putting ourselves above others. These are dangerous diseases of the passion of pride.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 97,
+      "pdf": 327,
+      "scheme": "printed",
+      "printed_end": 97
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility is constant prayer with tears, a ceaseless call on God that keeps us from self-trust.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "prayer"
+  ],
+  "subthemes": [
+    "crying-to-god",
+    "self-distrust"
+  ],
+  "day_themes": [
+    "humility-in-prayer",
+    "tears-and-mourning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

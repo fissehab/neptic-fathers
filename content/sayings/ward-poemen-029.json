@@ -1,0 +1,62 @@
+{
+  "id": "ward-poemen-029",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 29,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 29"
+  },
+  "excerpt": {
+    "text": "Abba Poemen said, 'If three men meet, of whom the first fully preserves interior peace, and the second gives thanks to God in illness, and the third serves with a pure mind, these three are doing the same work.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 171,
+      "pdf": 205,
+      "scheme": "printed",
+      "printed_end": 171
+    }
+  },
+  "source_note": null,
+  "teaching": "Inner peace, thanksgiving in illness and service with a pure mind are one work.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "stillness",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "peace-within",
+    "balance-of-virtues"
+  ],
+  "day_themes": [
+    "inner-peace",
+    "thanks-in-affliction"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

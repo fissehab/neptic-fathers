@@ -1,0 +1,57 @@
+{
+  "id": "thaddeus-p0088-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 4, “On Serving God and Neighbor”"
+  },
+  "excerpt": {
+    "text": "We truly must try to do everything as our conscience tells us, but we must not do anything in haste. It is when we are in a hurry that the enemy traps us. In haste we cannot be aware of whether we have said something to offend our fellow man or whether we have ignored him, because we have no time to think of him; we are too busy with the plans inside our head.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 88,
+      "pdf": 88,
+      "scheme": "pdf-edition",
+      "printed_end": 88
+    }
+  },
+  "source_note": null,
+  "teaching": "We should follow our conscience but never act in haste, for haste is where the enemy traps us and we forget our neighbour.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "haste"
+  ],
+  "day_themes": [
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,58 @@
+{
+  "id": "mark-repentance-04",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-repentance",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "Those of us who have sought forgiveness from God have often received it; on account of this forgiveness, evil no longer abides with us. But we do not consent to offer the same forgiveness to our neighbors.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 150,
+      "pdf": 152,
+      "scheme": "printed",
+      "printed_end": 150
+    }
+  },
+  "source_note": null,
+  "teaching": "We gladly receive God's forgiveness but refuse to give the same forgiveness to our neighbours.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "forgiveness-and-prayer",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "forgiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

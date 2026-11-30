@@ -1,0 +1,60 @@
+{
+  "id": "matthew-prayer-p0180",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 8: Struggle and Constraint"
+  },
+  "excerpt": {
+    "text": "However, the excessive dejection to which man may surrender after falling into a sin is actually a sign of pride and self-esteem. Man here regards his will with more respect than it really deserves. He thinks it outrageous that he should fall at all. He thinks his will is too great to stumble. So he keeps seeking comfort and solace in false encouragement from people or from a confessor to bind his wounds with the pride of his injured self.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 180,
+      "pdf": 178,
+      "scheme": "printed",
+      "printed_end": 180
+    }
+  },
+  "source_note": null,
+  "teaching": "Excessive dejection after a fall is pride: we thought our will too great to stumble and seek comfort for our wounded self.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "after-a-fall",
+    "dejection"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "pride-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

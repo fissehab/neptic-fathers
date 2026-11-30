@@ -1,0 +1,65 @@
+{
+  "id": "climacus-ladder-07-62",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": 62,
+    "abba": null,
+    "label": "Step 7.62"
+  },
+  "excerpt": {
+    "text": "Drive away the hell-dog that comes at the time of your deepest mourning, and suggests that God is not merciful or compassionate. For if you watch it, you will find that before the sin he calls God loving, compassionate and forgiving.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 43,
+      "pdf": 43,
+      "scheme": "pdf-edition",
+      "printed_end": 43
+    }
+  },
+  "source_note": null,
+  "teaching": "Drive off the thought that God is unmerciful; the same demon called Him forgiving before the sin.",
+  "senses": {
+    "watch": "watch-nepsis",
+    "hell": "hades-judgment"
+  },
+  "roles": [
+    "deepening",
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "repentance"
+  ],
+  "subthemes": [
+    "devil-tactics",
+    "against-despair"
+  ],
+  "day_themes": [
+    "enemy-tactics",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

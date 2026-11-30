@@ -1,0 +1,60 @@
+{
+  "id": "palamas-decalogue-010",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-decalogue",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 10,
+    "paragraph": null,
+    "abba": null,
+    "label": "10"
+  },
+  "excerpt": {
+    "text": "Should you find some lost article, you should keep it for its owner, even though he is hostilely disposed towards you; for in this way you will change him and will overcome evil with good, as Christ commands (cf. Rom. 12:21).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 330,
+      "pdf": 1169,
+      "scheme": "printed",
+      "printed_end": 330
+    }
+  },
+  "source_note": null,
+  "teaching": "Keep a lost thing safe for its owner even if he is hostile; so you will win him and overcome evil with good.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "winning-a-brother",
+    "non-retaliation"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

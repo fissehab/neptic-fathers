@@ -1,0 +1,140 @@
+{
+  "id": "humility-33",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Every Humble Man Is at Peace",
+  "theme": "humility",
+  "day_theme": "humility-of-heart",
+  "sayings": [
+    {
+      "id": "isaac-hom-071-16",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0082-b",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-008-01",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-poemen-081",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0302",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who left his see for a life of stillness, speaks twice today from his Ascetical Homilies. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives, recalling a saying of a holy Father Symeon. Abba Poemen, a fifth-century elder of Scetis and the Father most often quoted in the Sayings of the Desert Fathers, gives a short word in that collection. St Silouan the Athonite (1866-1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, writes in the notes gathered by his disciple Archimandrite Sophrony. The wandering of the heart is the Fathers' name for the scattering of attention among passing thoughts, which keeps the soul from being gathered before God. Humility of the mind is humility within, in the thoughts, as distinct from lowly outward behaviour.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-071-16": "The humble man is never hasty or perturbed but remains calm even if heaven fell to earth; not every quiet man is humble, but every humble man is quiet.",
+      "thaddeus-p0082-b": "Inner humility of the mind is harder to reach than outward humility and is a special gift, and the one who has it cannot be hurt by anything and is always at peace.",
+      "isaac-hom-008-01": "As long as the heart is not humbled it keeps wandering, for humility gathers the heart.",
+      "ward-poemen-081": "If we take little account of ourselves, we shall have peace wherever we live.",
+      "silouan-p0302": "We must ask the Lord for His humble Holy Spirit, for the lowly soul has great peace while the proud soul torments herself and is far from God."
+    },
+    "paragraphs": [
+      "St Isaac describes the humble man from outside. He is never rash, hasty or perturbed, and has no hot and volatile thoughts; even if heaven fell and clung to the earth, he would not be dismayed. Then he adds a careful distinction: not every quiet man is humble, but every humble man is quiet. A calm temperament is not yet the virtue. Elder Thaddeus makes the same distinction from within. Outward humility is easier; humility of the mind is a special gift, and, as a holy Father Symeon said, the one who has it cannot be hurt by anything in the world, but is always at peace. St Isaac speaks again, now of the inner cause: as long as the heart is not humbled it cannot stop wandering, for humility gathers the heart. The restlessness of our thoughts is not cured by technique but by lowliness. Abba Poemen gives the practice in one sentence: if you take little account of yourself, you will have peace wherever you live. Peace does not depend on the place, on a better house or a quieter neighbour. St Silouan turns the practice into prayer. How needful it is, he cries, to ask the Lord to give the soul His humble Holy Spirit. The lowly soul enjoys great peace, while the proud soul is a torment to herself and is far from God.",
+      "The Lord offers this rest in His own words, and names the humility from which it comes: [[s1]]. The rest is not found by escaping our circumstances but by learning from Him. The Psalm gives the same promise in its song of the meek: [[s2]]. The abundance of peace belongs to those who no longer need to be first.",
+      "Much of our unrest comes from taking great account of ourselves: of our plans, our rights, how we are treated in a shop or on the road or by our own family. Poemen's word is small enough to carry into any of these, and Silouan's prayer is short enough to say there."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 11:29",
+        "tr": "rsv",
+        "quote": "learn from me; for I am gentle and lowly in heart, and you will find rest for your souls",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 36:11",
+        "tr": "brenton",
+        "quote": "But the meek shall inherit the earth; and shall delight themselves in the abundance of peace",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What small thing that unsettles me today could I let pass by taking little account of myself?",
+  "coherence": {
+    "agreement": "The humble man is always calm, for inner humility cannot be hurt by anything and gathers the wandering heart; think little of yourself and you will have peace anywhere, and ask the Lord for His humble Spirit.",
+    "roles": {
+      "core": "St Isaac states it: the humble man is never hasty or perturbed; not every quiet man is humble, but every humble man is quiet.",
+      "deepening": "Elder Thaddeus goes deeper: outward humility is easier than humility of mind, a special gift which nothing in the world can hurt.",
+      "illumination": "St Isaac lights another side: until the heart is humbled it cannot stop wandering, for humility collects the heart.",
+      "application": "Abba Poemen gives the practice: take little account of yourself and you will have peace wherever you live.",
+      "encouragement": "St Silouan encourages: entreat the Lord for His humble Spirit; the lowly soul enjoys great peace."
+    },
+    "no_distortion": "'Peace' and 'quiet' throughout are inner stillness from humility; Thaddeus's 'world' is creation and circumstance.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five join humility and inner peace.",
+        "agreement": "Consistent.",
+        "progression": "Clear arc; two Isaac sayings, separated.",
+        "voices": "4 different Fathers; 3 era buckets (egyptian-desert, modern, syriac).",
+        "fit": "Sayings of comparable tone, 187 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All tie humility to inner peace.",
+        "agreement": "Consonant.",
+        "progression": "Core and deepening good; Isaac's 19-word illumination is not an image or story and moves to wandering; Poemen's application is a principle; Silouan's encouragement good.",
+        "voices": "Only four Fathers (Isaac twice) and two moderns; three buckets.",
+        "fit": "Short sayings, 17-52 words, 187 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Isaac twice (Hom. 71, 8; not adjacent, noted in context), Thaddeus (the 'holy Father Symeon' is left unidentified, correctly), Poemen 81, Silouan. Verses checked: Mt 11:29 RSV, Ps 36:11 Brenton. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

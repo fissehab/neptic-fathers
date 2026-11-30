@@ -1,0 +1,63 @@
+{
+  "id": "climacus-ladder-12-07",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 12,
+    "paragraph": 7,
+    "abba": null,
+    "label": "Step 12.7"
+  },
+  "excerpt": {
+    "text": "He who has obtained the fear of the Lord has forsaken lying, having within himself an incorruptible judge—his own conscience.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 51,
+      "pdf": 51,
+      "scheme": "pdf-edition",
+      "printed_end": 51
+    }
+  },
+  "source_note": null,
+  "teaching": "The fear of the Lord removes lying, for it gives us conscience as an incorruptible judge.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "fear-of-god",
+    "reverence"
+  ],
+  "day_themes": [
+    "fear-of-god",
+    "simplicity"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

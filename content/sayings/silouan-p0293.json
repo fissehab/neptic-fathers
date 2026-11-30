@@ -1,0 +1,62 @@
+{
+  "id": "silouan-p0293",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. II, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "O man, learn the humility of Christ and the Lord will give you to taste of the sweetness of prayer. And if you would pray purely, be humble and temperate, confess yourself throughly, and prayer will feel at home in you. Be obedient, submit with a good conscience to those in authority. Be content with all things, and your mind will be cleansed of vain thoughts. Remember that the Lord sees you, and be fearful lest anywise you offend your brother.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 293,
+      "pdf": 303,
+      "scheme": "printed",
+      "printed_end": 293
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility, temperance, confession, obedience and contentment make pure prayer at home in the soul.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "prayer-and-the-virtues",
+    "humility-in-prayer"
+  ],
+  "day_themes": [
+    "prayer-and-the-virtues",
+    "humility-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

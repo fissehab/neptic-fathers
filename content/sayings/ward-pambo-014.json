@@ -1,0 +1,59 @@
+{
+  "id": "ward-pambo-014",
+  "status": "published",
+  "use": "main",
+  "saint": "pambo",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 14,
+    "paragraph": null,
+    "abba": "pambo",
+    "label": "Pambo 14"
+  },
+  "excerpt": {
+    "text": "Abba Theodore of Pherme asked Abba Pambo, 'Give me a word.' With much difficulty he said to him, 'Theodore, go and have pity on all, for through pity, one finds freedom of speech before God.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 198,
+      "pdf": 232,
+      "scheme": "printed",
+      "printed_end": 198
+    }
+  },
+  "source_note": null,
+  "teaching": "Have pity on all, for mercy gives boldness before God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "almsgiving"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

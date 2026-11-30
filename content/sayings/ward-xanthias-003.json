@@ -1,0 +1,59 @@
+{
+  "id": "ward-xanthias-003",
+  "status": "published",
+  "use": "main",
+  "saint": "xanthias",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "xanthias",
+    "label": "Xanthias 3"
+  },
+  "excerpt": {
+    "text": "The same abba said, 'A dog is better than I am, for he has love and he does not judge.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 159,
+      "pdf": 193,
+      "scheme": "printed",
+      "printed_end": 159
+    }
+  },
+  "source_note": null,
+  "teaching": "Even a dog, which loves and does not judge, is better than a judging man.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-abasement"
+  ],
+  "day_themes": [
+    "not-judging",
+    "humility-of-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

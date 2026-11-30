@@ -1,0 +1,138 @@
+{
+  "id": "humility-29",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Untroubled When Wronged: The Touchstone",
+  "theme": "humility",
+  "day_theme": "bearing-wrongs",
+  "sayings": [
+    {
+      "id": "isaac-hom-006-09",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-22-17",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-john-dwarf-008",
+      "role": "illumination"
+    },
+    {
+      "id": "isaiah-disc-05-04",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0306",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who left his see to live in stillness, writes in his Ascetical Homilies. St John Climacus, abbot of Mount Sinai in the seventh century, writes in The Ladder of Divine Ascent. St John the Dwarf, a monk of Scetis in the Egyptian desert in the late fourth and fifth centuries, appears in the Sayings of the Desert Fathers, where a jealous elder insults him in front of the church. Abba Isaiah of Scetis, a fifth-century monk who later lived as a recluse near Gaza, speaks in his Ascetic Discourses. St Silouan the Athonite (1866-1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, wrote the notes gathered by his disciple Archimandrite Sophrony. Abba, father, was the title given to a desert elder; the brethren were the monks who came to him with their thoughts.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-006-09": "We test whether we are humble not by accusing ourselves but by whether we stay untroubled when others wrong us.",
+      "climacus-ladder-22-17": "Humility is shown not by speaking poorly of oneself but by keeping the same love for the very person who reproaches us.",
+      "ward-john-dwarf-008": "When an elder called him a vessel full of poison, John agreed and said that the inside, which the elder could not see, was worse still.",
+      "isaiah-disc-05-04": "We should bear a brother's narrow-minded words with joy, for if we examine ourselves before God's judgment we find that we are indeed sinners.",
+      "silouan-p0306": "Afflictions ruffle the humble heart only for a moment and then sink out of sight, like a stone thrown into the sea, because the Lord's strength is with it."
+    },
+    "paragraphs": [
+      "St Isaac sets a plain test. Others accuse themselves, and we may think we are humble because we can do the same; but humility is proved by something harder, by whether we are troubled when we suffer injustice. St John Climacus says the same with a smile: who will not put up with himself? The humble person is the one who keeps the same love for the very man who reproaches him. St John the Dwarf shows it in a living scene. Sitting before the church, he was helping the brethren with their thoughts when a jealous elder told him that his vessel was full of poison. John did not defend himself. He agreed, and added that if the elder could see the inside too, he would have still more to say. Abba Isaiah gives the practice: when a brother speaks to us out of narrow-mindedness, we are to bear it with joy, and if we examine our thoughts according to God's judgment, we will find that we are indeed sinners. St Silouan gives the promise. The soul of the humble man is like the sea; a stone thrown into it ruffles the surface for a moment and then sinks to the bottom, because the strength of the Lord is with him.",
+      "The Apostle Peter points to the Lord Himself, who was the first to bear wrong in this way: [[s1]]. The calm of the humble is not a hardness of heart; it rests on trust in God, who judges justly. The psalmist names the peace that lies beneath Silouan's image: [[s2]]. The stone still falls, but it finds nothing to break against, and it sinks.",
+      "A sharp word from a husband or wife, a colleague's unfair remark, a stranger's rudeness in a queue: these are the small stones of an ordinary day. The Fathers do not ask us to feel nothing. They ask us to keep loving the one who threw the stone, and to let it sink."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Pet 2:23",
+        "tr": "rsv",
+        "quote": "When he was reviled, he did not revile in return; when he suffered, he did not threaten; but he trusted to him who judges justly.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 118:165",
+        "tr": "brenton",
+        "quote": "Great peace have they that love thy law: and there is no stumbling-block to them",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When someone speaks unfairly of me today, will I keep the same love for that person as before?",
+  "coherence": {
+    "agreement": "Humility is proved not by speaking ill of ourselves but by staying untroubled and loving when wronged; John the Dwarf accepted insult knowing himself worse within, so we bear narrow words with joy, and the humble heart, like the sea, swallows the stone.",
+    "roles": {
+      "core": "St Isaac gives the touchstone: you reckon yourself humble but cannot bear accusation; test yourself by whether you are troubled when wronged.",
+      "deepening": "Climacus goes further: humility is not depreciating oneself but keeping the same love for the man who reproaches us.",
+      "illumination": "Abba John the Dwarf illuminates it: told his vessel was full of poison, he agreed and said the inside was worse still.",
+      "application": "Abba Isaiah gives the practice: endure with joy what a brother says from narrow-mindedness, and examine yourself before God.",
+      "encouragement": "St Silouan encourages: the humble soul is like the sea; a stone ruffles the surface and sinks, for the Lord's strength is with him."
+    },
+    "no_distortion": "'Humility' is the same virtue throughout; 'sinner' in Isaiah is honest self-knowledge before God, not despair.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five test humility by how we bear wrong.",
+        "agreement": "Consistent.",
+        "progression": "Test, higher degree, story, practice, image of peace.",
+        "voices": "5 different Fathers; 4 era buckets (egyptian-desert, modern, sinai-palestine, syriac).",
+        "fit": "Sayings of comparable tone, 238 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All test humility by bearing reproach without trouble.",
+        "agreement": "Fully consonant.",
+        "progression": "Isaac's touchstone, Climacus's further degree (love for the reproacher), John the Dwarf's story, Isaiah's practice, Silouan's sea image of hope.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; John the Dwarf at 79 words is long beside 32-word Climacus; 238 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Isaac Hom. 6, Ladder 22.17, John the Dwarf 8, Isaiah Disc. 5, Silouan (stone in the sea) agree; 'sinner' in Isaiah is self-knowledge, not despair. Verses checked: 1 Pet 2:23 RSV, Ps 118:165 Brenton. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

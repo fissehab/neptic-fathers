@@ -1,0 +1,140 @@
+{
+  "id": "asceticism-29",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Habit, Our Second Nature",
+  "theme": "asceticism",
+  "day_theme": "habit",
+  "sayings": [
+    {
+      "id": "isaac-hom-051-07",
+      "role": "core"
+    },
+    {
+      "id": "neilos-discourse-p0236",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-067-07",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-1-13-p0064",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0468",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, speaks twice today, from his Ascetical Homilies. St Neilos the Ascetic (died about 430), head of a monastery near Ankyra in Galatia, writes in his Ascetic Discourse in the Philokalia. Unseen Warfare is the Orthodox reworking of an Italian book on the spiritual combat, adapted by St Nicodemus the Hagiorite in 1796 and revised by St Theophan the Recluse in 1886. St Silouan the Athonite (1866-1938), a Russian monk of the monastery of St Panteleimon on Mount Athos, speaks in writings published by his disciple Archimandrite Sophrony. Habit, for the Fathers, is the strength that repeated acts give to a passion or a virtue; a second nature is a habit so settled that it acts like nature itself. Self-indulgence is the love of bodily pleasure and ease. The passions are disordered desires that hold the soul captive.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-051-07": "Fear habits more than enemies, for a habit grows by what we feed it: refused, it weakens, but indulged even once, it returns stronger.",
+      "neilos-discourse-p0236": "Habit hardens into a settled disposition and then into a second nature, which is very hard to change and quickly reasserts itself.",
+      "isaac-hom-067-07": "Passions denied their accustomed food howl like dogs at a butcher's door until the force of their old habit is spent.",
+      "unseen-warfare-1-13-p0064": "To acquire good habits we must do more good works than the evil ones that formed our bad habits, because sin within us helps the bad ones take root.",
+      "silouan-p0468": "Soul and mind acquire habits, and if we make prayer, love of neighbour and tears for the world our custom, God's grace will draw the soul to them."
+    },
+    "paragraphs": [
+      "St Isaac begins with a warning: fear habits more than enemies. Whoever nourishes a habit is like one who feeds a fire, for each grows by the fuel it is given; refuse a habit what it demands, and next time you will find it weaker; grant its desire just once, and next time its assault will be much stronger. St Neilos shows how far this goes. Habit leads to a settled disposition, and this becomes a second nature, which is hard to shift; though it may yield a little to pressure, it quickly reasserts itself. St Isaac speaks again, with an image from the market. The passions are like dogs used to licking blood at the butchers' shops; barred from what their habit feeds on, they stand before the doors and howl until the force of their old custom is spent. Their howling is not our defeat; it is the sound of a habit going hungry. Unseen Warfare gives the practical rule: to obtain good habits we must do more good works than the evil ones that built the bad habits, because bad habits take root far more readily, helped by the sin abiding in us, which is self-indulgence. St Silouan ends with hope. Soul and mind both acquire habits, and a man acts according to the habits he has formed; if he makes sin his habit, the devils further him, but if he acquires good habits, God helps him by His grace. Make it your custom to pray continually, to love your neighbour and to weep in prayer for the whole world, and you will find your soul drawn to prayer, to tears and to love.",
+      "The Apostle speaks of those whose very senses have been formed by long practice: [[s1]]. And the Psalmist pictures the one whose delight and daily meditation is the law of God: [[s2]]. A good habit, slowly rooted with God's help, becomes such a tree.",
+      "Habits are formed in the smallest repetitions: the first thing reached for on waking, the tone used with a husband or wife when tired, the evening hour that always goes the same way. St Silouan's hope is that the same law works for good. A short prayer said every morning, a kindness repeated, slowly become our custom, and grace draws us on."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Heb 5:14",
+        "tr": "rsv",
+        "quote": "those who have their faculties trained by practice to distinguish good from evil",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 1:3",
+        "tr": "brenton",
+        "quote": "he shall be as a tree planted by the brooks of waters, which shall yield its fruit in its season",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which small habit will I refuse to feed today, and which good one will I begin to practise in its place?",
+  "coherence": {
+    "agreement": "Habit grows by what we feed it and hardens into second nature; passions denied their food howl for a while until their custom is spent, so we starve the bad habit and do many more good works to root the good, and God's grace then draws the soul to prayer, tears and love.",
+    "roles": {
+      "core": "St Isaac states it: fear habits more than enemies; refuse a habit once and it weakens, feed it once and it grows stronger.",
+      "deepening": "St Neilos deepens it: habit becomes a set disposition, a second nature hard to alter.",
+      "illumination": "St Isaac lights it with an image: passions barred from their food howl like dogs at a butcher's door until the force of custom is spent.",
+      "application": "Unseen Warfare gives the practice: to gain a good habit, do more good works than the evil ones that formed the bad habit.",
+      "encouragement": "St Silouan encourages: make prayer, love and tears your custom, and God's grace will draw your soul to them."
+    },
+    "no_distortion": "'Fear' in Isaac is sober wariness of habit within the fear of God; his 'desire' is the habit's craving (passion); Silouan's 'tears' are compunction and 'the whole world' is creation.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on habit forming the soul.",
+        "agreement": "Consistent.",
+        "progression": "Principle, hardening, image, practice, promise.",
+        "voices": "Four Fathers (Isaac first and third, not adjacent); Syriac, Byzantine, Russian, modern buckets.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on habit.",
+        "agreement": "No tension.",
+        "progression": "Fear habit, second nature, dogs at the butcher's, outweigh with good works, good habits draw grace.",
+        "voices": "4 different Fathers, 4 era buckets; one Father appears twice",
+        "fit": "40-87 words; Isaac twice."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Isaac twice (Hom. 51, 67; non-adjacent), Neilos (d. c.430, Ankyra), Unseen Warfare I.13, Silouan (good habits helped by grace). Meditation keeps 'with God's help' throughout. Heb 5:14 (RSV), Ps 1:3 (Brenton) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

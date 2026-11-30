@@ -2,21 +2,29 @@
   "id": "holyweek-3",
   "status": "published",
   "kind": "holy-week",
-  "title": "Ready for the Unknown Hour",
-  "theme": "watchfulness",
-  "day_theme": "remembrance-of-death",
+  "title": "Holy Tuesday: Mercy, the Oil for the Lamps",
+  "theme": "love",
+  "day_theme": "oil-of-grace",
   "sayings": [
     {
-      "id": "brianchaninov-arena-02-p0054",
+      "id": "ward-pambo-014",
       "role": "core"
     },
     {
-      "id": "peter-treasury-p0077",
+      "id": "maximos-various4-081",
       "role": "deepening"
     },
     {
-      "id": "hesychios-watchfulness-155",
+      "id": "diadochos-knowledge-035",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-051-09",
       "role": "application"
+    },
+    {
+      "id": "peter-treasury-p0126",
+      "role": "encouragement"
     }
   ],
   "feast_for": null,
@@ -24,70 +32,75 @@
   "seasons": [
     "great-lent"
   ],
-  "context_note": "St Ignatius Brianchaninov (1807-1867), a Russian monk who later became a bishop, teaches in an early chapter of The Arena that Christians will be judged by the commandments of the Gospel; this exhortation closes that chapter. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, explains in the introduction to A Treasury of Divine Knowledge, in the Philokalia, why fallen man needs trials and repentance. St Hesychios the Priest, probably a monk of Sinai in the eighth or ninth century, wrote the short texts On Watchfulness and Holiness, also in the Philokalia. This is the Tuesday of Holy Week.",
+  "context_note": "Abba Pambo (†c. 373), a desert father of Nitria, answers Abba Theodore of Pherme in the Sayings of the Desert Fathers. St Maximos the Confessor (†662), monk and defender of the faith, speaks of the lamp in his Various Texts, in the Philokalia. St Diadochos, bishop of Photiki in northern Greece in the fifth century, wrote the hundred texts On Spiritual Knowledge and Discrimination, also in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, counsels the giver in his Ascetical Homilies. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge. Freedom of speech, parrhesia in Greek, is the confidence of a child before God. In the Orthodox services of Holy Tuesday the Church remembers the parable of the ten virgins, the wise who took oil with their lamps and the foolish who did not.",
   "meditation": {
     "meanings": {
-      "brianchaninov-arena-02-p0054": "Because the hour of death is unknown and judgment may come suddenly, we must become doers of the Gospel commandments now.",
-      "peter-treasury-p0077": "As the sick need surgery and cautery, so we need trials, the toils of repentance and the fear of death to regain the soul's health.",
-      "hesychios-watchfulness-155": "Remembering death displaces cares and vanities and is a source of almost every virtue, to be kept as constantly as our breathing."
+      "ward-pambo-014": "Have pity on everyone, for through pity one gains freedom of speech before God.",
+      "maximos-various4-081": "As a lamp needs oil, every spiritual gift needs inner deeds and thoughts that match it, or its light will not last.",
+      "diadochos-knowledge-035": "As oil calms a rough sea, the grace of the Holy Spirit calms the soul it anoints.",
+      "isaac-hom-051-09": "When you give, let a cheerful face and kind words come before the gift, so that the poor man's gladness of mind exceeds even the need of his body.",
+      "peter-treasury-p0126": "Very simple things, a cup of cold water, a piece of bread, the curbing of our own desires, are the means by which the kingdom of heaven is offered to us by grace."
     },
     "paragraphs": [
-      "St Ignatius gives the core plainly: when death will come is unknown, and we may be called to judgment when we least expect it; therefore we must take all care to become doers of the Gospel commandments, and blessed are those who have prepared for their passage to eternity. St Peter of Damaskos shows why the fear of death is given to us. Just as the sick need surgery and cautery to recover their health, so we need trials, the toils of repentance and the fear of death and punishment, to regain the soul's health that our folly has lost. This fear is the Physician's remedy, not a cause for despair. St Hesychios makes the remedy a constant practice. Remembering death displaces cares and vanities, helps us guard the intellect, and gives unceasing prayer, detachment and hatred of sin; it is a source of almost every virtue, to be kept, if possible, as constantly as our breathing.",
-      "In the days before His Passion the Lord told of the wise and foolish virgins, and ended with the words: [[s1]]. The wise were not those who knew the hour, but those who were ready whenever it came. The psalmist asks for the same sober knowledge: [[s2]]. To remember our end in this week is not gloom. It is to walk beside Christ toward His Cross, knowing that our days are numbered and that each one is given for repentance and for keeping His word."
+      "On Holy Tuesday the Church sets before us the wise virgins who took oil with their lamps, and the Fathers of this day tell us what that oil is. Abba Pambo, asked for a word and answering only with much difficulty, says to Abba Theodore: go and have pity on all, for through pity one finds freedom of speech before God. St Maximos explains why the lamp must be fed. A lamp cannot keep burning without oil, and no spiritual gift goes on shining unless it is sustained within by deeds and thoughts that match it. St Diadochos shows the oil from another side, as the grace of the Holy Spirit: as a rough sea grows calm when oil is poured on it, so the soul anointed with grace grows still. St Isaac brings the oil of mercy to the moment of giving. Let a cheerful face go before the gift, and kind words comfort the sorrow of the one in need, so that the gladness of his mind is greater even than the need of his body. St Peter of Damaskos gives the encouragement. What could be simpler than a cup of cold water or a piece of bread, or than holding back our own desires and petty thoughts? Yet through such things the kingdom of heaven is offered to us, by the grace of the One who said that it is within us.",
+      "In the same discourse as the parable of the virgins, the Lord told who receives what is given to the poor: [[s1]]. Nothing done for Him is too small to be seen. The Psalmist calls blessed the man [[s2]]. The foolish virgins could not borrow oil at midnight; the oil of these Fathers is gathered beforehand, day by day, in small things, by grace.",
+      "Most of us will not be asked for great alms today. We may be asked for a meal kept warm for someone late home, a patient answer to a tired colleague, a coin given with a look in the eye rather than a glance away. St Isaac would have the face go before the gift."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Mt 25:13",
+        "ref": "Matt 25:40",
         "tr": "rsv",
-        "quote": "Watch therefore, for you know neither the day nor the hour",
+        "quote": "as you did it to one of the least of these my brethren, you did it to me",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Ps 38:4",
+        "ref": "Ps 40:1",
         "tr": "brenton",
-        "quote": "O Lord, make me to know mine end, and the number of my days, what it is; that I may know what I lack",
+        "quote": "who thinks on the poor and needy: the Lord shall deliver him in an evil day",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "If the remembrance of death stayed as near to me as my breath today, what would I change first?",
+  "question": "To whom can I give something small today, with a cheerful face and a kind word going before the gift?",
   "coherence": {
-    "agreement": "Death and judgment come unannounced, so we keep the Gospel commandments now; the fear of death and the toils of repentance are God's surgery that restores the soul's health, so we keep death in mind as constantly as breathing.",
+    "agreement": "The oil that keeps our lamps burning for the Bridegroom is mercy fed by the grace of the Spirit: pity for all, gifts nourished by deeds, alms given with a glad face, and small kindnesses through which the kingdom is given.",
     "roles": {
-      "core": "St Ignatius gives the core of Holy Tuesday: the hour of death is unknown and we may be called to judgment when least expecting it, so become doers of the Gospel commandments now.",
-      "deepening": "St Peter of Damaskos deepens it: as the sick need surgery and cautery, so we need trials, toils of repentance and the fear of death and punishment to regain the health of soul.",
-      "application": "St Hesychios applies it: remember death always, as you breathe; it displaces cares and vanities and guards the intellect."
+      "core": "Abba Pambo gives the teaching of the wise virgins: have pity on all, for through pity one finds freedom of speech before God.",
+      "deepening": "St Maximos goes deeper: a lamp cannot burn without oil, and no spiritual gift keeps shining unless it is fed by inner deeds that match it.",
+      "illumination": "St Diadochos lights it from another side: as oil calms a rough sea, the soul grows calm when anointed with the grace of the Spirit.",
+      "application": "St Isaac gives the practice: when you give, let a cheerful face and kind words go before the gift.",
+      "encouragement": "St Peter of Damascus encourages: a cup of cold water or a piece of bread is simple, yet through such things the kingdom is offered."
     },
-    "no_distortion": "'Judgment' is the Last Judgment (judging-last-judgment); Peter's 'fear' is the beginner's fear of death and punishment, given as a remedy that leads on to the fear of God, not anxiety; Hesychios' 'hatred of sin' is hatred-of-sin.",
+    "no_distortion": "'Oil' is both mercy shown to others (Pambo, Isaac, Peter) and the grace that sustains it (Maximos, Diadochos); the Fathers keep them together, as grace received and grace lived. Pambo's 'freedom of speech' (parrhesia) is confidence before God, not a reward earned.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
       "voices": 5,
-      "fit": 4,
+      "fit": 5,
       "why": {
-        "same_teaching": "All three concern readiness for death and judgment.",
-        "agreement": "Consistent: Peter shows why the remembrance Ignatius urges and Hesychios practises heals rather than terrifies.",
-        "progression": "Warning, the healing purpose, daily practice.",
-        "voices": "Russian, Byzantine and Sinai voices.",
-        "fit": "Similar length and sober tone."
+        "same_teaching": "All five are about the oil of mercy and grace that keeps the lamp alight.",
+        "agreement": "Mercy and grace are shown as one oil; no saying pulls another away.",
+        "progression": "Teaching, reason, image, practice, promise.",
+        "voices": "Egypt, Byzantium (three different Fathers) and Syria.",
+        "fit": "Short, even sayings; 216 words."
       }
     },
     "reviewer": {
       "same_teaching": 4,
-      "agreement": 5,
+      "agreement": 4,
       "progression": 4,
       "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "Remembrance of death: Peter names 'fear of death and punishment' as one of the remedies the soul needs, among trials and toils.",
-        "agreement": "Consistent; Peter's fear is the salutary fear of God, not despair.",
-        "progression": "The hour is unknown, then why the thought of death heals, then keep it as constantly as breathing.",
-        "voices": "Three different Fathers (ignatius-brianchaninov, peter-damaskos, hesychios); 3 era buckets (byzantine-neptic, russian-athonite, sinai-palestine).",
-        "fit": "Comparable length and sober tone."
+        "same_teaching": "Holy Tuesday's virgins and their oil; Pambo, Isaac and Peter make the oil mercy, Maximos the inner life that feeds a gift, Diadochos the grace of the Spirit.",
+        "agreement": "'Oil' carries two meanings (mercy, grace) but the tradition holds both; no saying is bent.",
+        "progression": "Pity, lamp needing oil, oil on the sea, cheerful giving, the cup of cold water. Builds; Diadochos is held mainly by the word oil.",
+        "voices": "5 different Fathers, 3 era buckets, 0 modern; no author in adjacent slots.",
+        "fit": "28-56 words; even."
       }
     }
   },
@@ -95,54 +108,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer (re-review of recomposed set): accept (minimum 4).",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accept (Tuesday of Holy Week). Read Arena ch. 2 (private and general judgment by the Gospel) in full, Peter of Damaskos, Treasury, Introduction pp. 77-79, Hesychios 149-167, and Mt 25:1-13, Ps 38:4. The fear of death is set out as remedy, not despair, and Peter's context supports this directly: 'the Physician of our souls' sends suffering 'to help us', and we should thank Him for His compassion; elsewhere he insists no one should despair. Note for the record: in Peter's context this is the beginners' fear of punishment, which leads on through gratitude to the fear of God and love (p. 78); the commentary rightly calls it a remedy and does not equate it with perfect fear, so the coherence no_distortion label 'fear-of-god' is loose but does not reach the reader. The parable of the ten virgins fits Great Tuesday, when the Church reads it. Fixed in place (our words): 'shows why the thought of death is given to us' -> 'why the fear of death is given to us', since Peter speaks of the fear of death and punishment. fix round 1 re-check (2026-11-28): Mt 25:13 RSV checked; the shorter RSV verse still fits the parable sentence. Holy Week wording is fixed by position. Still accepted.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Liturgy: Holy Tuesday's parable of the ten virgins (Byzantine): correct. Pambo (†c. 373, Nitria) to Theodore of Pherme; Maximos 4.81 lamp/oil; Diadochos 35 oil on the sea = grace of the Spirit; Isaac Hom. 51 cheerful giving; Peter of Damaskos (probably 12th c.) on the cup of cold water: all faithful. The oil read as mercy is patristic (cf. Chrysostom); the meditation says it is gathered 'by grace', so no Pelagian reading. Parrhesia explained. Accepted unchanged. Verses: Matt 25:40 (RSV), Ps 40:1 (Brenton; 41:1 KJV).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
-        "date": "2026-11-28",
-        "by": "composer",
-        "change": "set recomposed after set review",
-        "previous_sayings": [
-          "brianchaninov-arena-02-p0054",
-          "macarius-hom-04-06",
-          "hesychios-watchfulness-155"
-        ],
-        "previous_selection_reason": "Set reviewer: reject. Macarius, Hom. 4.6 is not about death or readiness as cut (the readiness clause lies past the cut, and the excerpt ends mid-sentence). Repairable: see half1_proposals.json."
-      },
-      {
         "stage": "commentary",
-        "by": "commentary-writer-E",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theology-reviewer-E",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": [
-          "paragraphs[0]: 'St Peter of Damaskos shows why the thought of death is given to us.' -> 'St Peter of Damaskos shows why the fear of death is given to us.'"
-        ]
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theology-reviewer-B",
+        "by": "T6",
         "state": "accepted, awaiting priest",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ]
   },

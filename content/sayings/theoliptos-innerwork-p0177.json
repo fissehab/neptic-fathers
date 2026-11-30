@@ -1,0 +1,64 @@
+{
+  "id": "theoliptos-innerwork-p0177",
+  "status": "published",
+  "use": "main",
+  "saint": "theoliptos",
+  "speaker": null,
+  "work": "theoliptos-innerwork",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Inner Work in Christ and the Monastic Profession"
+  },
+  "excerpt": {
+    "text": "Flight from the world is rewarded by refuge in Christ. By 'world I mean here attachment to sensory things and to worldly proclivities. If you detach yourself from such things through knowledge of the truth you are assimilated to Christ, acquiring a love for Him that allows you to put aside all worldly matters and to purchase the precious pearl, that is to say, Christ Himself (cf. Matt 13:46).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 177,
+      "pdf": 999,
+      "scheme": "printed",
+      "printed_end": 177
+    }
+  },
+  "source_note": null,
+  "teaching": "Fleeing the world, meaning attachment to sensory things, finds refuge in Christ, the precious pearl.",
+  "senses": {
+    "flight": "flight-from-temptation",
+    "world": "world-passions",
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "asceticism",
+    "love"
+  ],
+  "subthemes": [
+    "detachment",
+    "inner-renunciation"
+  ],
+  "day_themes": [
+    "renunciation",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

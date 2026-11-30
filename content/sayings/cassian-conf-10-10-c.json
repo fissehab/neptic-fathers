@@ -1,0 +1,60 @@
+{
+  "id": "cassian-conf-10-10-c",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "isaac-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": 10,
+    "abba": null,
+    "label": "10.10 (Abba Isaac)"
+  },
+  "excerpt": {
+    "text": "Let sleep come upon you still considering this verse, till having been moulded by the constant use of it, you grow accustomed to repeat it even in your sleep. When you wake let it be the first thing to come into your mind, let it anticipate all your waking thoughts, let it when you rise from your bed send you down on your knees, and thence send you forth to all your work and business, and let it follow you about all day long.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 333,
+      "pdf": 353,
+      "scheme": "ccel",
+      "printed_end": 333
+    }
+  },
+  "source_note": null,
+  "teaching": "Let the short prayer accompany you into sleep, greet you on waking and follow you through all the day's work.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "monologic-prayer",
+    "constant-prayer"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

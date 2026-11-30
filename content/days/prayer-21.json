@@ -1,0 +1,140 @@
+{
+  "id": "prayer-21",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Why We Pray: To Be With the Beloved",
+  "theme": "prayer",
+  "day_theme": "why-we-pray",
+  "sayings": [
+    {
+      "id": "theodoros-century-094",
+      "role": "core"
+    },
+    {
+      "id": "peter-treasury-p0202",
+      "role": "deepening"
+    },
+    {
+      "id": "ilias-gnomic-102",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-48-01",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0031",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St Theodoros the Great Ascetic, whose Century of Spiritual Texts stands in the Philokalia, may be the ninth-century bishop of Edessa, though his identity is uncertain. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Treasury of Divine Knowledge. Ilias the Presbyter, a churchman of the eleventh or twelfth century, gathered his short sayings in A Gnomic Anthology. St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, writes in letters to a young woman gathered as The Spiritual Life and How to Be Attuned to It. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. Contrition, in St Peter, is the softening of the heart in sorrow for sin and in love for God.",
+  "meditation": {
+    "meanings": {
+      "theodoros-century-094": "We long to be near whatever we love, so whoever loves God longs to be with Him and speak with Him, and this comes to pass in pure prayer, which makes us akin to God.",
+      "peter-treasury-p0202": "We bring our particular requests to God not to tell Him what He already knows, but so that our own hearts may be brought to contrition.",
+      "ilias-gnomic-102": "Prayer is the key to the kingdom of heaven, and whoever uses it rightly sees the blessings kept for those who love it.",
+      "theophan-sl-48-01": "We prepare for the smallest tasks yet rush into prayer unprepared, as though it were something extra and not the most important thing of all.",
+      "matthew-prayer-p0031": "Without prayer we lose the meaning of our existence, and God Himself seeks our worship as though He were waiting for the hour of our prayer."
+    },
+    "paragraphs": [
+      "St Theodoros begins with something every heart knows. Whatever we love, we want to be near, continually and without interruption, and we turn away from whatever keeps us from it; so whoever loves God wants always to be with Him and to converse with Him, and this, he says, comes to pass in pure prayer, which makes us akin to God. St Peter of Damaskos guards this from a misunderstanding. When we bring God our particular requests, it is not to inform Him, for He already knows our hearts; we ask so that we ourselves may be brought to contrition. Even our petitions, then, are a way of drawing near. Ilias the Presbyter gives the image: prayer is the key to the kingdom of heaven, and whoever uses it as he should sees the blessings held in store for those who love it, while one who has no communion with the kingdom attends merely to worldly matters. St Theophan names what this asks of us by exposing what he calls a great little sin in all of us: we prepare for almost anything, however trivial, yet set about prayer on the spur of the moment and hurry through it, as though it were something extra and not the most important thing of all. Fr Matthew closes with a word of astonishing comfort. Without prayer we lose the meaning of our existence and the purpose of our creation; yet God Himself seeks our worship, as if He were waiting for the hour of our prayer.",
+      "The Psalmist knew the longing St Theodoros describes: [[s1]]. Prayer begins not in duty but in this thirst, and the thirst is already a turning toward God. The Lord Himself confirms St Peter's teaching when He tells His disciples not to pray with many empty words, for [[s2]]. We do not pray to tell God our news, but to be with Him and to be changed in His presence.",
+      "For most of us the time of prayer is squeezed between other things: the morning rush, the last tired minutes before sleep. St Theophan's word is less a reproach than an invitation. A moment of quiet before we begin, a lamp lit before an icon, the telephone set aside, a pause to remember before whom we are about to stand: such small preparations tell our own hearts that this is the meeting we were made for. And Fr Matthew assures us that, at that hour, we are awaited."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 41:2",
+        "tr": "brenton",
+        "quote": "My soul has thirsted for the living God: when shall I come and appear before God?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 6:8",
+        "tr": "rsv",
+        "quote": "your Father knows what you need before you ask him",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before I pray today, will I pause to remember before whom I stand, instead of hurrying through as though prayer were something extra?",
+  "coherence": {
+    "agreement": "We pray because love longs to be with the Beloved; our requests bring us to contrition, prayer is the key that opens the kingdom, so we should come to it prepared and unhurried, and God Himself awaits the hour of our prayer.",
+    "roles": {
+      "core": "Theodoros gives the reason: whoever loves God wants always to be with Him and converse with Him, and this is prayer.",
+      "deepening": "Peter goes to the inner purpose: we make requests not to inform God, who knows our hearts, but to be brought to contrition.",
+      "illumination": "Ilias gives the image: prayer is the key to the kingdom; used as it should be, it shows the blessings stored up for those who love it.",
+      "application": "Theophan gives the practice: we prepare for trifles yet rush into prayer; come to it prepared, as the most important thing of all.",
+      "encouragement": "Matthew sends us out with hope: God Himself seeks our worship, as if He awaited the hour of our prayer."
+    },
+    "no_distortion": "'Desire' in Theodoros is longing for God (divine eros); 'worldly matters' in Ilias means the passions' preoccupations, not creation.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five answer why we pray and so how we should come to it.",
+        "agreement": "No tension.",
+        "progression": "Reason, purpose, key image, preparation, God's own waiting.",
+        "voices": "5 different Fathers (theodoros-great-ascetic, peter-damaskos, ilias-presbyter, theophan-recluse, matthew-poor); 4 era buckets (byzantine-neptic, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 33–88 words, 277 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Why we pray; Peter's 'requests bring contrition' is a side reason beside the title's 'to be with the Beloved'.",
+        "agreement": "No tension.",
+        "progression": "Love seeks presence, prayer as key, prepare for prayer, God awaits us - builds.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "33-88 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Theodoros 94 (love seeks presence; pure prayer), Peter of Damaskos (requests bring us to contrition, not inform God), Ilias 102, Theophan Letter 48, Matthew ch.1 sit together without tension. Dates/works correct (Theodoros's identity rightly given as uncertain). Ps 41:2 (Brenton) and Mt 6:8 (RSV, context of empty phrases) verified; our use fits.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

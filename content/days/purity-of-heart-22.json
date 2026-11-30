@@ -1,0 +1,140 @@
+{
+  "id": "purity-of-heart-22",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Pure in Heart Shall See God",
+  "theme": "purity-of-heart",
+  "day_theme": "pure-in-heart-see-god",
+  "sayings": [
+    {
+      "id": "isaac-hom-015-01-b",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-28-05",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-15-60",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-sarah-005",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0138-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh before withdrawing into stillness, writes in his Ascetical Homilies. The Fifty Spiritual Homilies have come down under the name of St Macarius the Egyptian; their author was a monk of the late fourth or early fifth century. St John Climacus, abbot of Sinai in the seventh century, writes in the fifteenth step of The Ladder of Divine Ascent, on chastity. Amma Sarah, a Desert Mother of fourth- or fifth-century Egypt, speaks in the Sayings of the Desert Fathers. Fr Matthew the Poor (1919–2006), a Coptic Orthodox monk who renewed the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. The passions are disordered desires that cloud the heart. To see God, in these Fathers, is the inner vision of the purified heart, not bodily sight. The holy of holies was the inmost sanctuary of the Temple.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-015-01-b": "Whoever cleanses his heart from the passions and despises every distraction beholds the Lord at every moment and sees his Master within his heart.",
+      "macarius-hom-28-05": "There are eyes deeper within than these eyes and a hearing deeper than this hearing.",
+      "climacus-ladder-15-60": "A man who saw a beautiful body glorified the Creator and was moved to love of God and to tears, so that what would have destroyed another became his crown, a sign of an extraordinarily high purity.",
+      "ward-sarah-005": "Rather than pray that all should approve of her, Amma Sarah prayed that her heart might be pure toward all.",
+      "matthew-prayer-p0138-b": "The heart is man's holy of holies, made fit for God's indwelling, and to love God with all the heart is to give oneself to Him without reserve."
+    },
+    "paragraphs": [
+      "St Isaac gives the teaching as a cluster of promises. The one who cleanses his heart from the passions beholds the Lord at every moment; the one whose meditation is always on God drives the demons away; the one who gathers the vision of his intellect within himself sees there the radiance of the Father; the one who despises every distraction beholds his Master within his heart. St Macarius shows how such seeing is possible: there are eyes deeper within than these eyes, and a hearing deeper within than this hearing. Purity of heart is not blindness but the opening of these inner eyes. St John Climacus tells a story that shows how far this can go. A certain man, on seeing a beautiful body, at once glorified the Creator, and from that one look was moved to the love of God and to a fountain of tears; what would have been a cause of destruction for one became for another the cause of a crown. St John gives this as an extraordinarily high degree of purity, not as a rule for beginners; in the same step he counsels the rest of us to avoid by every means the sights that would harm us, and not to think ourselves stronger than David. Amma Sarah gives the practice, and it is for everyone. She would not pray that all should approve of her conduct, for then she would be a penitent at every door; she prayed rather that her heart might be pure toward all. Fr Matthew the Poor ends in consolation. The heart is man's holy of holies, made fit for the indwelling of God, and to love God with all one's heart is to give oneself to Him without reserve.",
+      "The whole day rests on the Lord's own Beatitude: [[s1]]. The vision is not promised to the clever or the strong, but to the pure. The psalm sung on the way up to God's holy hill asks the same question in the language of the Temple: [[s2]]. Fr Matthew's holy of holies and the psalmist's holy place meet here: God is beheld where the heart has been made clean.",
+      "Amma Sarah's prayer is a gift to anyone who lives among other people. In a family or a workplace we often pray, without quite saying so, to be approved of, understood and thought well of. She turns the prayer around: not that others think well of me, but that my heart be pure toward them."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 5:8",
+        "tr": "rsv",
+        "quote": "Blessed are the pure in heart, for they shall see God.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 23:3-4",
+        "tr": "brenton",
+        "quote": "Who shall go up to the mountain of the Lord, and who shall stand in his holy place? He that is innocent in his hands and pure in his heart",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Instead of seeking approval today, will I pray that my heart be pure toward each person I meet?",
+  "coherence": {
+    "agreement": "The one who cleanses his heart from the passions beholds the Lord within; there are inner eyes deeper than these, a pure heart sees beauty and glorifies the Creator, so we pray for a heart pure toward all, and the heart becomes the holy of holies where God dwells.",
+    "roles": {
+      "core": "St Isaac gives the teaching: the one who cleanses his heart from the passions beholds the Lord at every moment and sees his Master within.",
+      "deepening": "St Macarius deepens it: there are eyes deeper than these eyes and a hearing deeper than this hearing.",
+      "illumination": "St John Climacus illumines it: a man who saw a beautiful body glorified the Creator and was moved to tears and love of God; what harms one crowns another.",
+      "application": "Amma Sarah gives the practice: do not pray that all approve of you, but that your heart may be pure toward all.",
+      "encouragement": "Matthew the Poor encourages: the heart is man's holy of holies, made fit for God's indwelling when we love Him with all of it."
+    },
+    "no_distortion": "'Seeing God' is the inner vision of the purified heart, not bodily sight; Climacus's 'tears' are compunction and the 'body' is beheld as God's work.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about the pure heart that sees God.",
+        "agreement": "Consistent.",
+        "progression": "Promise, inner eyes, a story, a prayer, the dwelling.",
+        "voices": "5 different Fathers (isaac-syrian, macarius-homilies, john-climacus, sarah, matthew-poor); 4 era buckets (egyptian-desert, modern, sinai-palestine, syriac).",
+        "fit": "289 words in all; tone is comparable, lengths vary somewhat."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on the pure in heart seeing God.",
+        "agreement": "No tension.",
+        "progression": "Strong.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "27-93 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Writer's flag (Climacus 15.60, the man who glorified God at a beautiful body) checked against the Ladder page: the meditation already called it an extraordinary degree, not a rule for beginners; added that in the same step St John counsels the rest of us to avoid by every means the sights that would harm us and not to think ourselves stronger than David (Ladder 15.57, 15.65), so the story cannot be taken as licence. Fit for all readers with this. Verses checked: Mt 5:8 (RSV), Ps 23:3-4 (Brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

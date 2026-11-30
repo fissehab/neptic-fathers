@@ -1,0 +1,61 @@
+{
+  "id": "ward-poemen-126",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 126,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 126"
+  },
+  "excerpt": {
+    "text": "Abba Poemen was asked for whom this saying is suitable, 'Do not be anxious about tomorrow.' (Matt. 6.34) The old man said, 'It is said for the man who is tempted and has not much strength, so that he should not be worried, saying to himself, \"How long must I suffer this temptation?\" He should rather say every day to himself, \"Today.\"'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 185,
+      "pdf": 219,
+      "scheme": "printed",
+      "printed_end": 185
+    }
+  },
+  "source_note": null,
+  "teaching": "The tempted should not ask how long; they should bear it one day at a time.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "patience-in-trials",
+    "anxiety"
+  ],
+  "day_themes": [
+    "patience",
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

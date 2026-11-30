@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0440",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XVII, “Concerning Intrusive Thoughts and Delusions”"
+  },
+  "excerpt": {
+    "text": "The Lord would have the soul humble, without malice, lovingly forgiving all men; then He, too, will forgive with joy. The Lord loves all men and we must be like Him and love everyone, and if we are not able to, then we must ask and the Lord will not refuse but will help us with His grace.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 440,
+      "pdf": 450,
+      "scheme": "printed",
+      "printed_end": 440
+    }
+  },
+  "source_note": null,
+  "teaching": "God wants the soul humble and forgiving; if we cannot love everyone, we must ask and He will help us.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "forgiveness-and-prayer",
+    "grace"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "love-of-enemies"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

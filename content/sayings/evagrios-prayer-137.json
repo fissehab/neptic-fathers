@@ -1,0 +1,62 @@
+{
+  "id": "evagrios-prayer-137",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 137,
+    "paragraph": null,
+    "abba": null,
+    "label": "137"
+  },
+  "excerpt": {
+    "text": "If you do good to one person, you may be wronged by another and so feel injured, and say or do something stupid, thus dissipating by your bad action what you gained by your good action. This is just what the demons want; so always be attentive.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 70,
+      "pdf": 40,
+      "scheme": "printed",
+      "printed_end": 70
+    }
+  },
+  "source_note": null,
+  "teaching": "The demons try to make an injury undo the good we have done, so stay attentive.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "devil-tactics",
+    "bearing-wrongs"
+  ],
+  "day_themes": [
+    "attentiveness",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

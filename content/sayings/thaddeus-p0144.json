@@ -1,0 +1,57 @@
+{
+  "id": "thaddeus-p0144",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 14,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 14, “A Homily on the Dormition of the Mother of God”"
+  },
+  "excerpt": {
+    "text": "If anyone has hurt us—our parents, our brother or sister, a neighbor—then we must forgive them all from the heart, and when we have done so, the Lord will know. Our forgiveness must not be confined to words only. The Lord wants us to forgive from the heart. Our neighbor will then feel our forgiveness and no words will be necessary.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 144,
+      "pdf": 144,
+      "scheme": "pdf-edition",
+      "printed_end": 144
+    }
+  },
+  "source_note": null,
+  "teaching": "We must forgive from the heart, not only in words; the Lord knows it, and our neighbour will feel it without words.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "reconciliation"
+  ],
+  "day_themes": [
+    "forgiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

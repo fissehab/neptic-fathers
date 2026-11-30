@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0076",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 2, “On Family Life”"
+  },
+  "excerpt": {
+    "text": "It is of great significance if there is a person who truly prays in a family. Prayer attracts God’s Grace and all the members of the family feel it, even those whose hearts have grown cold. Pray always.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 76,
+      "pdf": 76,
+      "scheme": "pdf-edition",
+      "printed_end": 76
+    }
+  },
+  "source_note": null,
+  "teaching": "One person who truly prays draws God's grace upon the whole family, and even the cold-hearted feel it.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "prayer-for-others"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": "'It' is impersonal ('It is of great significance if ...'), not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "climacus-ladder-28-36",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": 36,
+    "abba": null,
+    "label": "Step 28.36"
+  },
+  "excerpt": {
+    "text": "Do not beg off when asked to pray for the soul of another, even though you have not yet obtained the gift of prayer; because the faith of the suppliant also frequently saves the one who prays for him with contrition.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 122,
+      "pdf": 122,
+      "scheme": "pdf-edition",
+      "printed_end": 122
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not refuse to pray for another even without the gift of prayer, for his faith may save you both.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "prayer-for-others",
+    "faith-and-trust"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "humility-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

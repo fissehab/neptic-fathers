@@ -1,0 +1,63 @@
+{
+  "id": "peter-treasury-p0126",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Fourth Stage of Contemplation"
+  },
+  "excerpt": {
+    "text": "What can be simpler than giving a glass of cold water or a piece of bread, or than refraining from one’s own desires and petty thoughts? Yet through such things the kingdom of heaven is offered to us, by the grace of Him who Said: ‘Behold, the kingdom of heaven is within you’ (Luke 17:21).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 126,
+      "pdf": 692,
+      "scheme": "printed",
+      "printed_end": 126
+    }
+  },
+  "source_note": null,
+  "teaching": "The kingdom of heaven is offered through the simplest acts: a cup of cold water, a piece of bread, a desire given up.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "love",
+    "asceticism"
+  ],
+  "subthemes": [
+    "small-things",
+    "kingdom-of-heaven"
+  ],
+  "day_themes": [
+    "almsgiving",
+    "habit"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

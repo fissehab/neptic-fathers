@@ -1,0 +1,61 @@
+{
+  "id": "palamas-xenia-032",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-xenia",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 32,
+    "paragraph": null,
+    "abba": null,
+    "label": "32"
+  },
+  "excerpt": {
+    "text": "The truth is that people are frightened of being poor because they have no faith in Him who promised to provide all things needful to those who seek the kingdom of God (cf. Matt. 6:33).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 305,
+      "pdf": 1151,
+      "scheme": "printed",
+      "printed_end": 305
+    }
+  },
+  "source_note": null,
+  "teaching": "Fear of poverty comes from lack of faith in Christ's promise to provide for those who seek God's kingdom.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "trust-in-god",
+    "poverty"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "faith"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

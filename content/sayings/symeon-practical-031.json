@@ -1,0 +1,61 @@
+{
+  "id": "symeon-practical-031",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-practical",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 31,
+    "paragraph": null,
+    "abba": null,
+    "label": "31"
+  },
+  "excerpt": {
+    "text": "A person who suffers bitterly when slighted or insulted should recognize from this that he still harbors the ancient serpent in his breast. If he quietly endures the insult or responds with great humility, he weakens the serpent and lessens its hold. But if he replies acrimoniously or brazenly, he gives it strength to pour its venom into his heart and to feed mercilessly on his guts.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 30,
+      "pdf": 891,
+      "scheme": "printed",
+      "printed_end": 30
+    }
+  },
+  "source_note": null,
+  "teaching": "Bitterness at insult shows the old serpent still lives in us; meek endurance weakens it, sharp replies feed it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "anger",
+    "non-retaliation"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

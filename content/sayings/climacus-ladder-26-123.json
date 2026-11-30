@@ -1,0 +1,64 @@
+{
+  "id": "climacus-ladder-26-123",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 123,
+    "abba": null,
+    "label": "Step 26.123"
+  },
+  "excerpt": {
+    "text": "I have seen those who were sick in soul and body who, because of the multitude of their sins, engaged in battles that were beyond them and which they could not continue. I say to such as these that God judges our repentance not by our labours but by our humility.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 101,
+      "pdf": 101,
+      "scheme": "pdf-edition",
+      "printed_end": 101
+    }
+  },
+  "source_note": null,
+  "teaching": "God judges our repentance not by our labours but by our humility.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "core",
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "austerity-without-humility",
+    "repentance-and-hope"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "lifelong-repentance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

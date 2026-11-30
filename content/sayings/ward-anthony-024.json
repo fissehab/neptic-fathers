@@ -1,0 +1,60 @@
+{
+  "id": "ward-anthony-024",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 24,
+    "paragraph": null,
+    "abba": "anthony",
+    "label": "Anthony 24"
+  },
+  "excerpt": {
+    "text": "It was revealed to Abba Anthony in his desert that there was one who was his equal in the city. He was a doctor by profession and whatever he had beyond his needs he gave to the poor, and every day he sang the Sanctus with the angels.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 6,
+      "pdf": 40,
+      "scheme": "printed",
+      "printed_end": 6
+    }
+  },
+  "source_note": null,
+  "teaching": "A layman who gives away all his surplus and praises God daily can equal a great hermit.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "hidden-virtue",
+    "christ-in-the-poor"
+  ],
+  "day_themes": [
+    "almsgiving",
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": "'It' is impersonal ('It was revealed', 'It happened that'), not a dangling pronoun; the Abba is named in the same sentence.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

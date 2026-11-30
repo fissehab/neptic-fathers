@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0147",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 15, “Repentance Is a Change of Life”"
+  },
+  "excerpt": {
+    "text": "For as long as we wallow in the remembrance of an insult we have suffered from a friend, a neighbor, or a relative, we will have neither peace nor rest. We must become free from such thoughts. This means that we must forgive from the heart. Everything must be forgiven. The peace we feel afterwards brings a sense of well-being, joy, and comfort not only to us but to all who surround us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 147,
+      "pdf": 147,
+      "scheme": "pdf-edition",
+      "printed_end": 147
+    }
+  },
+  "source_note": null,
+  "teaching": "Dwelling on insults leaves us no peace; we must forgive everything from the heart, and the peace that follows blesses all around us.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "healing-rancor"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.2/40).",
+    "code": null,
+    "lint_override": "'For' here is part of 'For as long as', a temporal phrase, not a connective to earlier text.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

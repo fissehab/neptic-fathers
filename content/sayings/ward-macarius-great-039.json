@@ -1,0 +1,59 @@
+{
+  "id": "ward-macarius-great-039",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 39,
+    "paragraph": null,
+    "abba": "macarius-great",
+    "label": "Macarius the Great 39"
+  },
+  "excerpt": {
+    "text": "'One evil word makes even the good evil, while one good word makes even the evil good.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 137,
+      "pdf": 171,
+      "scheme": "printed",
+      "printed_end": 137
+    }
+  },
+  "source_note": null,
+  "teaching": "A single word can turn good to evil or evil to good.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

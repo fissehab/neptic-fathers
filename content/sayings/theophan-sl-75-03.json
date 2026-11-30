@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-75-03",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 75,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 75"
+  },
+  "excerpt": {
+    "text": "No matter what the Lord sends, whether inwardly or outwardly, all is directed toward our cleansing and salvation. He Himself is close by and helps. He is close by you, too.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 300,
+      "pdf": 302,
+      "scheme": "printed",
+      "printed_end": 300
+    }
+  },
+  "source_note": null,
+  "teaching": "Everything the Lord sends serves our cleansing and salvation, and He Himself is near to help.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "providence",
+    "nearness-of-god"
+  ],
+  "day_themes": [
+    "trials-as-gifts",
+    "surrender-to-gods-will"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

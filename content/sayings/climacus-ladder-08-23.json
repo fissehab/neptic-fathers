@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-08-23",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": 23,
+    "abba": null,
+    "label": "Step 8.23"
+  },
+  "excerpt": {
+    "text": "The beginning of blessed patience is to accept dishonour with sorrow and bitterness of soul. The middle stage is to be free from pain in the midst of these things. But perfection (if it is possible) is to regard dishonour as praise. Let the first rejoice; let the second be strong; blessed is the third, for he exults in the Lord.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 46,
+      "pdf": 46,
+      "scheme": "pdf-edition",
+      "printed_end": 46
+    }
+  },
+  "source_note": null,
+  "teaching": "Patience grows from accepting dishonour with pain, to freedom from pain, to counting dishonour as praise.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "three-stages",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "patience",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

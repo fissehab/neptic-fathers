@@ -1,0 +1,62 @@
+{
+  "id": "karpathos-monks-065",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-monks",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 65,
+    "paragraph": null,
+    "abba": null,
+    "label": "65"
+  },
+  "excerpt": {
+    "text": "God, who watches over the contest, often allows us for some definite period of time to be trampled underfoot by our enemies; but it is the mark of a courageous and noble soul not to despair in adversity.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 313,
+      "pdf": 218,
+      "scheme": "printed",
+      "printed_end": 313
+    }
+  },
+  "source_note": null,
+  "teaching": "God may let enemies trample us for a time, but a noble soul does not despair.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "against-despair",
+    "never-giving-up"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

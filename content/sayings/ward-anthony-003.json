@@ -1,0 +1,60 @@
+{
+  "id": "ward-anthony-003",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "anthony",
+    "label": "Anthony 3"
+  },
+  "excerpt": {
+    "text": "Someone asked Abba Anthony, 'What must one do in order to please God?' The old man replied, 'Pay attention to what I tell you: whoever you may be, always have God before your eyes; whatever you do, do it according to the testimony of the holy Scriptures; in whatever place you live, do not easily leave it. Keep these three precepts and you will be saved.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 2,
+      "pdf": 36,
+      "scheme": "printed",
+      "printed_end": 2
+    }
+  },
+  "source_note": null,
+  "teaching": "To please God, keep him always before your eyes, live by Scripture, and stay where you are.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "commandments",
+    "stability"
+  ],
+  "day_themes": [
+    "attentiveness",
+    "keeping-the-cell"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

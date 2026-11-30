@@ -1,0 +1,59 @@
+{
+  "id": "isaac-hom-004-18",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 18,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "Do not separate the rich from the poor, nor try to discriminate the worthy from the unworthy, but let all men be equal in your eyes for a good deed.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 37,
+      "pdf": 153,
+      "scheme": "printed",
+      "printed_end": 37
+    }
+  },
+  "source_note": null,
+  "teaching": "Give to all alike, rich or poor, worthy or unworthy, without discriminating.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "almsgiving",
+    "compassion"
+  ],
+  "day_themes": [
+    "almsgiving",
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

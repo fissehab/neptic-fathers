@@ -1,0 +1,140 @@
+{
+  "id": "watchfulness-22",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Thoughts Will Come; Consent Is Ours",
+  "theme": "watchfulness",
+  "day_theme": "stages-of-a-thought",
+  "sayings": [
+    {
+      "id": "cassian-conf-01-17",
+      "role": "core"
+    },
+    {
+      "id": "mark-baptism-03",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-poemen-028",
+      "role": "illumination"
+    },
+    {
+      "id": "silouan-p0446",
+      "role": "application"
+    },
+    {
+      "id": "theophan-sl-31-01",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "Abba Moses, an elder of Scetis in the Egyptian desert, speaks in the first of the Conferences in which St John Cassian, early in the fifth century, set down what he had heard from the desert fathers. St Mark the Monk, an ascetic writer of the early fifth century, writes in his answers on holy baptism. Abba Poemen, the most often quoted elder of fifth-century Scetis, teaches in the Sayings of the Desert Fathers. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks in the book about him by his disciple Archimandrite Sophrony. St Theophan the Recluse (1815–1894), a Russian bishop who spent his last years in seclusion, answers a young woman in the letters of The Spiritual Life. A thought (in Greek logismos) means here a suggestion that presents itself to the mind, often with an image; the Fathers distinguish its first approach, which is no sin, from lingering with it and consenting to it.",
+  "meditation": {
+    "meanings": {
+      "cassian-conf-01-17": "The mind cannot avoid being approached by thoughts, but it lies in the power of every earnest person either to admit them or to reject them.",
+      "mark-baptism-03": "The assault of an evil thought is not a sin, and for those who defeat it is even a sign of God's love; the sin is the mind's friendly association with the thought.",
+      "ward-poemen-028": "We can no more prevent thoughts from arising than we can stop breathing, but we can resist them.",
+      "silouan-p0446": "Thoughts that come from the demons may come and go like people passing through a house, so long as we do not receive them.",
+      "theophan-sl-31-01": "Thoughts that wander against our will during prayer and reading are out of place but not a sin; the fault begins when we notice them and go on straying in them."
+    },
+    "paragraphs": [
+      "Abba Moses draws the line the whole day follows. The rising of thoughts does not entirely depend on us, for the mind cannot help being approached by them; but whether we admit them or reject them lies in our own power. St Mark puts it more sharply still: the assault of an evil thought is not a sin; the sin is the friendly association of the mind with it. He adds a word of comfort. For those who defeat it, the evil thought becomes a sign of God's love, not a sin. Abba Poemen teaches the same truth by a living lesson. To a brother frightened by his many thoughts he said, expand your chest and do not breathe in; and when the brother could not, the old man told him that no more could he prevent thoughts from arising, but he could resist them. St Silouan gives the practice: let such thoughts go in and out as people pass through a house, and simply do not take them in. St Theophan answers a fear many feel at prayer. No one is free from thoughts running every which way during reading and prayer; when they run off against our will there is no sin in it, though it is out of place. The fault begins only when we have noticed the straying and go on straying.",
+      "St James traces the steps that follow when the thought is welcomed instead: [[s1]]. The first approach is a lure; the conceiving is our consent. St Paul names the opposite work, the work of the watchful: [[s2]]. A thought taken captive is neither argued with nor feared. It is brought to Christ and left with Him.",
+      "This brings real peace to anyone who prays with a crowded mind, at the end of a long working day or beside a sick child's bed. The coming of thoughts is not a verdict on us. We need not chase each one out or examine it. We let it pass, turn again to the words of the prayer, and return as often as we wander."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jas 1:14-15",
+        "tr": "rsv",
+        "quote": "each person is tempted when he is lured and enticed by his own desire. Then desire when it has conceived gives birth to sin",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "2 Cor 10:5",
+        "tr": "rsv",
+        "quote": "take every thought captive to obey Christ",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When an unwelcome thought comes today, will I let it pass like a stranger at the door instead of inviting it in?",
+  "coherence": {
+    "agreement": "We cannot stop thoughts from arising, but admitting or rejecting them is in our power: the assault is not sin, only lingering with the thought is.",
+    "roles": {
+      "core": "Abba Moses in Cassian states it plainly: the mind cannot help being approached by thoughts, but admitting or rejecting them lies in our power.",
+      "deepening": "St Mark deepens it: the assault of an evil thought is no sin, and for those who defeat it a sign of God's love; the sin is the mind's friendly association with it.",
+      "illumination": "Abba Poemen illustrates with a living lesson: you can no more stop thoughts arising than stop breathing, but you can resist them.",
+      "application": "St Silouan gives the practice: let thoughts from the enemy come and go like people passing through a house, without receiving them.",
+      "encouragement": "St Theophan reassures: involuntary straying of thoughts in prayer and reading is no sin; the fault begins only when we notice it and keep straying."
+    },
+    "no_distortion": "'Thought' (logismos) means a suggestion arising in the mind in all five; 'sin' is consent or lingering, never the mere arising.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five distinguish the coming of a thought from our consent to it.",
+        "agreement": "Fully consistent; each Father places the fault in the same place.",
+        "progression": "Principle, its meaning, a story, a practice, a consolation for the anxious.",
+        "voices": "5 different Fathers (moses-cassian, mark-monk, poemen, silouan, theophan-recluse); 3 era buckets (egyptian-desert, modern, russian-athonite).",
+        "fit": "262 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on thoughts coming and consent being ours.",
+        "agreement": "No tension.",
+        "progression": "Silouan's application is an image rather than a practice, but the arc holds.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "26-71 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked: Abba Moses in Cassian Conf. 1; Mark's On Holy Baptism; Poemen; Silouan via Sophrony; Theophan letters. The five agree on the distinction between the approach of a thought (no sin) and consent; no saying misleads. Verses checked: Jas 1:14-15, 2 Cor 10:5 (RSV). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

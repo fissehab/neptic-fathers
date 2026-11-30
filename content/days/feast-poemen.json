@@ -2,90 +2,113 @@
   "id": "feast-poemen",
   "status": "published",
   "kind": "feast",
-  "title": "Covering a Brother's Fault",
-  "theme": "love",
-  "day_theme": "not-judging",
+  "title": "I Have Sinned, and the Sin Ceases",
+  "theme": "repentance",
+  "day_theme": "confession",
   "sayings": [
     {
-      "id": "ward-poemen-064",
+      "id": "ward-poemen-099",
       "role": "core"
     },
     {
-      "id": "ward-macarius-great-032",
+      "id": "isaac-hom-002-01",
       "role": "deepening"
     },
     {
-      "id": "isaac-hom-051-14",
+      "id": "ward-mius-003",
+      "role": "illumination"
+    },
+    {
+      "id": "theoliptos-innerwork-p0185",
       "role": "application"
+    },
+    {
+      "id": "silouan-p0460",
+      "role": "encouragement"
     }
   ],
   "feast_for": "poemen",
   "holy_week_position": null,
-  "seasons": [],
-  "context_note": "Abba Poemen, the fifth-century elder of Scetis and later of Terenuthis, is the Father most often quoted in the Sayings of the Desert Fathers; here a brother asks him whether to conceal another's sin. St Macarius the Great (†c. 390), founder of monastic life in Scetis, is remembered in another saying of the same collection for covering what he saw and heard. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, gives his counsel in the Ascetical Homilies.",
+  "seasons": [
+    "great-lent",
+    "nineveh"
+  ],
+  "context_note": "Abba Poemen, whose name means shepherd and whose feast this is, is the elder most often quoted in the Sayings of the Desert Fathers; a fifth-century monk of Scetis, he moved with his brothers to Terenuthis on the edge of the Delta after Scetis was laid waste. Here a brother tormented by his conscience comes to him. St Isaac the Syrian, a seventh-century bishop of Nineveh who returned to a life of stillness, writes in his Ascetical Homilies. Abba Mius of Belos, a Desert Father of the fourth or fifth century, answers a soldier in the same collection of sayings. St Theoliptos (about 1250-1322), Metropolitan of Philadelphia in Asia Minor, writes in On Inner Work in Christ, found in the Philokalia; a prostration is a bow to the ground in prayer, and the noetic invocation of Christ is the inner calling on His name. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, speaks in the writings gathered by his disciple Archimandrite Sophrony.",
   "meditation": {
     "meanings": {
-      "ward-poemen-064": "When we hide a brother's fault, God hides ours, and when we expose his, God exposes ours.",
-      "ward-macarius-great-032": "Macarius became like God on earth, for as God shelters the world, he covered the faults he saw and heard as though he had not.",
-      "isaac-hom-051-14": "Rebuke and revile no one; cover the falling man with your cloak and, if you cannot bear his sins, at least bear his shame without disgracing him."
+      "ward-poemen-099": "When a brother's conscience accuses him after a shameful fall, Poemen answers that the moment a man says, I have sinned, the sin ceases to hold him.",
+      "isaac-hom-002-01": "The sick who recognise and confess their ailment are near to healing, the heart that resists its physician increases its pain, and no sin is unpardonable except the one not repented of.",
+      "ward-mius-003": "As a man mends his torn cloak rather than throwing it away, so God cares for His creature and accepts his repentance.",
+      "theoliptos-innerwork-p0185": "In prostration, going down confesses our fall and rising signifies repentance and a new life, and joined with calling on Christ it obtains grace for soul and body.",
+      "silouan-p0460": "Thoughts that the Lord will not forgive come from the enemy, for His mercy passes our understanding."
     },
     "paragraphs": [
-      "Asked whether a brother's sin should be concealed, Abba Poemen answers with a law of the spiritual life. In the very moment we hide our brother's fault, God hides ours; in the moment we reveal it, God reveals ours too. St Macarius the Great shows what this looks like in a whole life. The Fathers said he became a god upon earth, because, just as God protects the world, he covered the faults he saw as though he had not seen them, and those he heard as though he had not heard. St Isaac gives the full counsel. Rebuke and revile no one, not even those who live very wickedly; spread your cloak over the one who is falling. If you cannot take his sins upon yourself and receive his punishment, at least bear his shame patiently and do not disgrace him. This is not indifference to sin, nor a denial of the correction owed by those responsible for others; it is a refusal to expose.",
-      "The Scriptures give an early picture of St Isaac's cloak. When Noah lay uncovered in his tent, two of his sons acted thus: [[s1]]. They would not even look upon their father's shame. The Apostle Peter gives the reason that runs through all three sayings: [[s2]]. Love covers, and the God who is love covers our sins in return. On the feast of Abba Poemen, the question is about what we say of others."
+      "On his feast Abba Poemen speaks to a brother whose conscience devours him after a shameful fall, asking again and again why he has fallen. The old man does not answer that question. He gives a way out of it: at the moment a man goes astray, if he says, I have sinned, immediately the sin ceases. Its hold is broken in the very act of confession. St Isaac gives the reason. A sick man who recognises his ailment is easily healed; one who confesses his pain draws near to the cure; but the patient who resists his physician only adds to his torment. There is no unpardonable sin, save the one not repented of. Abba Mius shows the Physician's heart with a question to a soldier. If you mend your torn cloak instead of throwing it away, will not God be equally careful of His own creature? St Theoliptos lets the body share in the confession. Going down in prostration is an image of our fall and a confession of our sinfulness; rising again signifies repentance and the promise of a life of virtue; and joined to the inner calling on Christ, it gains the grace of the God of souls and bodies. St Silouan closes the door on the last temptation. The thought that the Lord will not forgive us comes from the enemy, for the Lord is merciful beyond our understanding.",
+      "The Scriptures show how near this mercy is. When the prophet Nathan confronted David with his great sin, the king made no excuse, and the answer came at once: [[s1]]. Afterwards David sang of what he had learned: [[s2]]. The Apostle John gives the same promise to every Christian: [[s3]]. A conscience that only devours, with no word of mercy, has stopped short of confession; Abba Poemen bids us take the one step further and say to God, I have sinned.",
+      "This can be very simple: a single prostration before sleep with the name of Christ, a silent word in the middle of a busy day, or a confession made to our spiritual father. The torn cloak is not thrown away. It is mended, and worn again."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Gen 9:23",
+        "ref": "2 Kgdms 12:13",
         "tr": "brenton",
-        "quote": "Sem and Japheth having taken a garment, put it on both their backs and went backwards, and covered the nakedness of their father",
+        "quote": "I have sinned against the Lord. And Nathan said to David, And the Lord has put away thy sin",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "1 Pet 4:8",
+        "ref": "Ps 31:5",
+        "tr": "brenton",
+        "quote": "I said, I will confess mine iniquity to the Lord against myself; and thou forgavest the ungodliness of my heart",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
+        "ref": "1 John 1:9",
         "tr": "rsv",
-        "quote": "since love covers a multitude of sins",
+        "quote": "If we confess our sins, he is faithful and just, and will forgive our sins and cleanse us from all unrighteousness",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "When I learn of another's fault today, will I cover it with silence and prayer instead of speaking of it?",
+  "question": "When my conscience accuses me today, will I stop asking why I fell and simply say to God, I have sinned?",
   "coherence": {
-    "agreement": "Covering a brother's fault is godlike mercy: as we hide his fault God hides ours, as God covers the world so the saint covers what he sees, and so we spread our cloak over the one who falls.",
+    "agreement": "Confessing 'I have sinned' opens the way to healing: God mends the penitent like a torn cloak, we confess with body and soul in prostration and rise in repentance, and no despairing thought may doubt His mercy.",
     "roles": {
-      "core": "St Poemen gives the teaching: when we hide our brother's fault, God hides ours.",
-      "deepening": "St Macarius the Great shows its height: covering faults made him 'a god upon earth', like God who protects the world.",
-      "application": "St Isaac gives the practice: rebuke no one, spread your cloak over the falling man and bear his shame."
+      "core": "St Poemen on his feast: the moment one who has gone astray says, I have sinned, the sin ceases.",
+      "deepening": "St Isaac gives the reason: whoever recognizes and confesses his sickness is near its cure; no sin is unpardonable except the unrepented one.",
+      "illumination": "Abba Mius gives the image: if you mend a torn cloak instead of throwing it away, will not God take care of His creature?",
+      "application": "St Theoliptos gives a concrete practice of confession: in each prostration we fall, confessing our sinfulness, and rise, promising repentance, calling on Christ.",
+      "encouragement": "St Silouan consoles: the thought that God will not forgive is from the enemy, for His mercy passes our understanding."
     },
-    "no_distortion": "None of the three forbids correction by those responsible; 'conceal' and 'cover' mean refusing to expose or disgrace a brother.",
+    "no_distortion": "'Sin ceases' in Poemen means it loses its hold through confession, not that it was never committed; Theoliptos's 'body' is the body joining in prayer; Isaac's 'unrepented' sin is the only unforgiven one.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
+      "voices": 5,
       "fit": 5,
       "why": {
-        "same_teaching": "All three are about covering a brother's sin out of love.",
-        "agreement": "They agree without strain; Isaac's 'cover him' is the very image of the other two.",
-        "progression": "Principle, divine likeness, concrete conduct.",
-        "voices": "Two desert Fathers and St Isaac.",
-        "fit": "Equal length and gentle tone."
+        "same_teaching": "All five are about confession and forgiveness.",
+        "agreement": "Poemen's word, Isaac's physician, Mius's cloak, Theoliptos's prostration and Silouan's mercy agree.",
+        "progression": "Teaching, reason, image, practice, consolation.",
+        "voices": "Egypt (two), Syria, Byzantium, modern Athos.",
+        "fit": "Even lengths; 270 words."
       }
     },
     "reviewer": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
-      "fit": 5,
+      "voices": 5,
+      "fit": 4,
       "why": {
-        "same_teaching": "All three are about covering a brother's fault.",
-        "agreement": "Poemen, Macarius and Isaac say the same thing in three images.",
-        "progression": "Principle with its reward, then a saint's example, then a full counsel ('spread your cloak').",
-        "voices": "Three different Fathers (poemen, macarius-great, isaac-syrian); 2 era buckets (egyptian-desert, syriac).",
-        "fit": "Balanced length and tone."
+        "same_teaching": "All on confession: saying 'I have sinned'.",
+        "agreement": "Consonant.",
+        "progression": "Poemen's feast core, Isaac's physician, Mius's mended cloak, Theoliptos's prostration, Silouan against despair: excellent.",
+        "voices": "Five Fathers, three buckets; saint's saying first.",
+        "fit": "Even tone; 270 words."
       }
     }
   },
@@ -93,41 +116,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Poemen 64, Macarius the Great 32 and Isaac Hom. 51 read in context. Life facts (Scetis, then Terenuthis) agree with Ward's headnote and saints.json. Gen 9:23 (Brenton) and 1 Pet 4:8 verified. The day notes that covering is not denial of the correction owed by those responsible. fix round 1 re-check (2026-11-28): 1 Pet 4:8 RSV checked; 'Love covers' now matches. Still accepted.",
-      "date": "2026-11-28"
+      "notes": "Accepted after a small correction. Poemen (shepherd; 5th c., Scetis then Terenuthis after the devastation) correct; feast saint first. Isaac (7th c., Nineveh), Mius of Belos, Theoliptos (c. 1250-1322, Philadelphia; prostration and noetic invocation explained), Silouan correct. 'The sin ceases' kept as Poemen's word, read with Isaac's 'no unpardonable sin save the unrepented'. Question changed from 'stop arguing with it' (the brother was not arguing) to 'stop asking why I fell', which follows Poemen's answer to the conscience's 'Why have you fallen?'. Verses checked: 2 Kgdms 12:13, Ps 31:5 (Brenton), 1 John 1:9 (RSV). The line on a conscience that 'only devours' points to mercy and confession, not to blame; safe for the scrupulous.",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W11",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": false
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theology-reviewer-B",
+        "by": "T11",
         "state": "accepted, awaiting priest",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ]
   },

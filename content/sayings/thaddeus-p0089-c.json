@@ -1,0 +1,60 @@
+{
+  "id": "thaddeus-p0089-c",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 4, “On Serving God and Neighbor”"
+  },
+  "excerpt": {
+    "text": "He has given us everything, but we are always unsatisfied and gloomy. Instead of thanking and praising God for everything, we only express our thankfulness with our lips, and our hearts remain cold. Joy is thankfulness, and when we are joyful, that is the best expression of thanks we can offer the Lord, Who delivers us from sorrow and sin.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 89,
+      "pdf": 89,
+      "scheme": "pdf-edition",
+      "printed_end": 89
+    }
+  },
+  "source_note": null,
+  "teaching": "God has given us everything, yet we thank Him only with our lips; joy itself is the best thanksgiving.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "gratitude",
+    "joy"
+  ],
+  "day_themes": [
+    "thanks-for-all-good"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": "'He' is God, named in the next sentence ('thanking and praising God') and again as 'the Lord'.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ward-john-dwarf-008",
+  "status": "published",
+  "use": "main",
+  "saint": "john-dwarf",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": null,
+    "abba": "john-dwarf",
+    "label": "John the Dwarf 8"
+  },
+  "excerpt": {
+    "text": "One day when he was sitting in front of the church, the brethren were consulting him about their thoughts. One of the old men who saw it became a prey to jealousy and said to him, 'John, your vessel is full of poison.' Abba John said to him, 'That is very true, abba; and you have said that when you only see the outside, but if you were able to see the inside, too, what would you say then?'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 87,
+      "pdf": 121,
+      "scheme": "printed",
+      "printed_end": 87
+    }
+  },
+  "source_note": null,
+  "teaching": "Accept insult humbly, admitting that you are worse within than others can see.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-abasement",
+    "bearing-affliction"
+  ],
+  "day_themes": [
+    "bearing-wrongs",
+    "self-reproach"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

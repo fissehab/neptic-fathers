@@ -1,0 +1,138 @@
+{
+  "id": "watchfulness-28",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Defeat Begins in Small Things",
+  "theme": "watchfulness",
+  "day_theme": "vigilance",
+  "sayings": [
+    {
+      "id": "isaac-hom-040-08",
+      "role": "core"
+    },
+    {
+      "id": "brianchaninov-arena-26-p0417",
+      "role": "deepening"
+    },
+    {
+      "id": "mark-works-66",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-032-12",
+      "role": "application"
+    },
+    {
+      "id": "ward-poemen-111",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh before withdrawing to live in stillness, speaks twice today, both times from his Ascetical Homilies. St Ignatius Brianchaninov (1807–1867), a Russian bishop and monk, wrote The Arena as counsel for those beginning the monastic life. St Mark the Monk, an ascetic writer of the early fifth century, writes in his texts on those who imagine they are justified by works. Abba Poemen, the most often quoted elder of fifth-century Scetis in Egypt, speaks in the Sayings of the Desert Fathers. The enemy, in the Fathers' language, is the devil, who tempts us through thoughts; spiritual activity means prayer, reading, labour and watchfulness kept up faithfully. Watchfulness (in Greek nepsis) is the sober, wakeful attention of the heart that guards it from what would draw it away from God.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-040-08": "A person is overcome only when at the beginning he despises small matters and so gives the enemy ground to make war on him in great ones.",
+      "brianchaninov-arena-26-p0417": "Carelessness in small things soon becomes carelessness in everything, so whoever would be attentive in great duties must keep watch over himself even in the smallest actions.",
+      "mark-works-66": "When pleasure draws the heart away from its diligence, it becomes as hard to control as a heavy rock rolling downhill.",
+      "isaac-hom-032-12": "Every small desire should be set at naught, for a little patience in small matters disperses the danger of great ones.",
+      "ward-poemen-111": "As no fly can come near a pot while it is on the fire, so the enemy cannot overthrow one who lives in spiritual activity."
+    },
+    "paragraphs": [
+      "St Isaac observes that no one is overthrown all at once. A man is vanquished only when at the beginning he despises small matters, and so gives the enemy ground to make war on him in great ones. St Ignatius Brianchaninov describes how this happens: from carelessness in small and insignificant things we soon pass to carelessness in what is most important, and then in everything; so whoever would be attentive to his great duties must keep watch over himself even in his smallest actions. St Mark gives an image of how quickly it goes. When some pleasure draws the heart away from its diligence, it is like a heavy rock that has come loose on a hillside; once it is rolling, it is hard to stop. St Isaac then gives the practice: set every small desire at naught, so that you never have to reckon with the force of its burning, for a little patience in small matters disperses the danger of great ones. Abba Poemen gives the encouragement in an image from the desert kitchen. While the pot is on the fire, no fly or other creature can get near it; only when it has gone cold do they get inside. So long as a person lives in spiritual activity, the enemy finds no way to overthrow him.",
+      "The Lord gives the same rule in plain words: [[s1]]. Small things are not small to Him, because they are where faithfulness is learned. The psalmist describes the warmth that keeps the pot from cooling. He had resolved to guard his ways and his tongue, and had kept silence; and in that guarded quiet he could say: [[s2]]. This is the fire Abba Poemen means, kindled by meditation on God and kept burning by small faithfulness.",
+      "Our days are made almost wholly of small things: the tone of a reply, the second helping, the few minutes of prayer let slip because we are tired. None of them seems to matter much. The Fathers do not ask us to be anxious about them, only to take them seriously, and to keep the heart warm with a little prayer through the day."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 16:10",
+        "tr": "rsv",
+        "quote": "He who is faithful in a very little is faithful also in much",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 38:3",
+        "tr": "brenton",
+        "quote": "My heart grew hot within me, and a fire would kindle in my meditation",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which small thing I usually let slide, in word, food or prayer, will I keep faithfully today?",
+  "coherence": {
+    "agreement": "We are overcome in great things only after neglecting small ones; carelessness spreads from little to all, a heart that slips is hard to stop, so we refuse each small desire, and the soul kept warm by spiritual work stays safe.",
+    "roles": {
+      "core": "St Isaac gives the teaching: a man is vanquished only when at the beginning he despises small matters and gives the enemy ground for great ones.",
+      "deepening": "St Ignatius deepens it: carelessness in small things soon becomes carelessness in everything, so we must be attentive even in the smallest actions.",
+      "illumination": "St Mark gives the image: a heart drawn by pleasure from its diligence is like a heavy rock rolling downhill, hard to control.",
+      "application": "St Isaac gives the practice: set every small desire at naught; brief patience in small matters disperses the danger of great ones.",
+      "encouragement": "Abba Poemen encourages: as no fly comes near a pot on the fire, so the enemy cannot overthrow one who lives in spiritual activity."
+    },
+    "no_distortion": "'Small things' are small consents and negligences in all five; Isaac's 'desire' here is the pull of pleasure, consistent with Mark's 'sensual pleasure'.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about vigilance in small things.",
+        "agreement": "Consistent.",
+        "progression": "Principle, how it spreads, image, practice, the warm pot as promise.",
+        "voices": "4 different Fathers (isaac-syrian, ignatius-brianchaninov, mark-monk, poemen); 3 era buckets (egyptian-desert, russian-athonite, syriac).",
+        "fit": "218 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on defeat beginning in small things.",
+        "agreement": "No tension.",
+        "progression": "Principle, carelessness spreads, rolling rock, set small desires at naught, the hot pot.",
+        "voices": "4 different Fathers, 3 era buckets; one Father appears twice",
+        "fit": "31-68 words; Isaac twice."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked: Isaac twice (non-adjacent), Arena, Mark, Poemen; 'small things' not moralised, encouragement kept. Verses checked: Lk 16:10 (RSV), Ps 38:3 (Brenton). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

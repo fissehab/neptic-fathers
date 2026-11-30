@@ -1,0 +1,138 @@
+{
+  "id": "watchfulness-38",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Keeping Watch Over the Heart",
+  "theme": "watchfulness",
+  "day_theme": "the-heart",
+  "sayings": [
+    {
+      "id": "theophan-sl-54-01",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-05-37",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-15-32",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-024-03",
+      "role": "application"
+    },
+    {
+      "id": "ward-syncletica-001",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, explains in a letter of The Spiritual Life what it means to watch, to be sober and to take heed. St John Climacus, the seventh-century abbot of Sinai, writes in Step 5 of The Ladder of Divine Ascent, on repentance. The Fifty Spiritual Homilies handed down under the name of St Macarius the Egyptian, the work of a monk of the late fourth or early fifth century, describe the depths of the heart. St Isaac the Syrian, a seventh-century bishop of Nineveh, writes in his Ascetical Homilies. Amma Syncletica, a fourth-century Desert Mother of Alexandria, speaks in the Sayings of the Desert Fathers. The heart, for the Fathers, is not only the seat of feeling but the inner centre of the whole person, where a man meets God; the conscience is the inner judge that watchfulness keeps awake.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-54-01": "To watch is to stay alert in soul and body, to be sober is to set the heart on God alone, and to take heed is to see that nothing evil appears in the heart.",
+      "climacus-ladder-05-37": "When conscience stops accusing us we must ask whether this comes from purity or from immersion in evil, and a sign of deliverance is the continual acknowledgement of our debt.",
+      "macarius-hom-15-32": "The heart is an unfathomable depth with many rooms, where righteousness and unrighteousness, life and death, both have their work.",
+      "isaac-hom-024-03": "Blessed is the one who compares everything that happens to him with his own hidden state, seeks its cause and sees God who steers it.",
+      "ward-syncletica-001": "Those advancing toward God first meet many battles and much suffering, and afterwards ineffable joy."
+    },
+    "paragraphs": [
+      "St Theophan explains three words the Fathers use for the inner life. To watch and be vigilant is not to sleep or give oneself over to negligence, but to keep soul and body alert. To be sober is to set the heart on nothing but God, for other attachments make the soul drunk, so that it no longer knows what it is doing. To take heed is to watch carefully, so that nothing bad appears in the heart. St John Climacus warns that the silence of conscience can deceive. We must consider carefully whether our conscience has ceased to accuse us because we are pure, or because it is immersed in evil; a sign of deliverance from our falls is the continual acknowledgement of our indebtedness. The Macarian homily shows how much there is to watch. The heart contains an unfathomable depth, with reception rooms and bedchambers, doors and porches, many offices and passages; in it is the workshop of righteousness or of unrighteousness, in it is death and in it is life. St Isaac gives a way of reading our days from within: blessed is the man who compares every occurrence that befalls him with his own hidden, interior state, who seeks out its cause and beholds its Pilot. And Amma Syncletica gives the hope that makes the watching bearable. For those advancing towards God there are at first a great many battles and much suffering, and afterwards joy beyond words.",
+      "The Book of Proverbs gives the reason for all this watching, in words close to the Macarian homily: [[s1]]. Yet we do not watch alone. The psalmist hands the depths of his heart to the only One who can search them: [[s2]]. This prayer answers St John Climacus's warning about a silent conscience; we ask God to show us what we cannot see, and He who is the Pilot of every event does not leave the heart in the dark.",
+      "Ordinary days bring their own events: a delayed train, a sharp word, an unexpected kindness. St Isaac invites us to look at each of them twice, once as it happens and once within, asking what it shows of our heart and Who is guiding it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Prov 4:23",
+        "tr": "brenton",
+        "quote": "Keep thine heart with the utmost care; for out of these are the issues of life",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 138:23",
+        "tr": "brenton",
+        "quote": "Prove me, O God, and know my heart; examine me, and know my paths",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What happened to me today that I can bring into prayer, asking what it shows of my own heart?",
+  "coherence": {
+    "agreement": "To watch is to keep the heart awake and given to God alone; a quiet conscience may be numbness rather than purity, for the heart is a deep house where life and death both work, so we read every event against our hidden state, and the struggle of the beginning gives way to joy.",
+    "roles": {
+      "core": "St Theophan gives the teaching: to watch is to keep soul and body alert, to be sober is to set the heart on nothing but God, to take heed is to let nothing bad appear in the heart.",
+      "deepening": "St John Climacus deepens it: consider whether conscience has stopped accusing us from purity or because it is sunk in evil.",
+      "illumination": "St Macarius gives the image: the heart has unfathomable depth, rooms and passages, the workshop of righteousness or unrighteousness, death and life.",
+      "application": "St Isaac gives the practice: compare every occurrence with your hidden inner state, seek its cause and behold its Pilot.",
+      "encouragement": "Amma Syncletica encourages: those advancing toward God have many battles and much toil at first, and afterwards ineffable joy."
+    },
+    "no_distortion": "'Watch' in Theophan is nepsis; 'heart' is the inner centre of the person throughout; Climacus's 'conscience' is the inner judge that watchfulness keeps awake.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five concern attention to the inner heart.",
+        "agreement": "Consistent.",
+        "progression": "What watching is, a caution about false peace, the deep house, a daily practice, joy after labour; Syncletica's hope is general to the way.",
+        "voices": "5 different Fathers (theophan-recluse, john-climacus, macarius-homilies, isaac-syrian, syncletica); 4 era buckets (egyptian-desert, russian-athonite, sinai-palestine, syriac).",
+        "fit": "215 words in all; tone is comparable, lengths vary somewhat."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Watch over the heart; Climacus (a sleeping conscience) is near.",
+        "agreement": "No tension.",
+        "progression": "Definitions of watch, the dulled conscience, the heart's depth, read events within, joy after battles.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "26-74 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Theophan Letter 54, Ladder Step 5 (repentance), Macarian Hom. 15.32, Isaac Hom. 24, Syncletica 1 correct; heart and conscience defined. Verses checked: Prov 4:23, Ps 138:23 (Brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W11",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T11",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

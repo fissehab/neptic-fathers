@@ -1,0 +1,57 @@
+{
+  "id": "thaddeus-p0114",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 9, “On the Fallen World”"
+  },
+  "excerpt": {
+    "text": "We must begin with ourselves and not try to change others. The Holy Fathers say that we must correct ourselves—to work on our salvation and many around us will be saved. We must strive to always be kind, good, and quiet—at peace so that people will always feel peace and quietness in our presence.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 114,
+      "pdf": 114,
+      "scheme": "pdf-edition",
+      "printed_end": 114
+    }
+  },
+  "source_note": null,
+  "teaching": "We should correct ourselves rather than others; working on our own salvation saves many around us and brings them peace.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "own-sins"
+  ],
+  "day_themes": [
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

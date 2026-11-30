@@ -1,0 +1,58 @@
+{
+  "id": "macarius-hom-27-19",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 27,
+    "paragraph": 19,
+    "abba": null,
+    "label": "27.19"
+  },
+  "excerpt": {
+    "text": "Examine your mind, brethren; which are you in fellowship with? angels, or devils ? Whose temple are you ? a habitation of God, or of the devil ? With what treasure is your heart filled ? grace, or Satan?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 210,
+      "pdf": 266,
+      "scheme": "mason",
+      "printed_end": 210
+    }
+  },
+  "source_note": null,
+  "teaching": "Examine your heart: are you a temple of God or of the devil, filled with grace or with evil?",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "heart-examination",
+    "the-heart-as-temple"
+  ],
+  "day_themes": [
+    "the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

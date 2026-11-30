@@ -1,0 +1,62 @@
+{
+  "id": "theophan-sl-31-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 31,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 31"
+  },
+  "excerpt": {
+    "text": "Learn to think of God not only when you are standing at prayer, but also at every hour and at every minute, for He is everywhere. From this peace will pour into your heart, giving strength for daily business and a regulating of affairs. Your present desire of drawing closer to God will be completely realized in this way. Just as someone standing in the sunshine is warm, so too is the person who always remembers God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 148,
+      "pdf": 150,
+      "scheme": "printed",
+      "printed_end": 148
+    }
+  },
+  "source_note": null,
+  "teaching": "Remember God at every moment, not only at prayer; such remembrance brings peace and warmth like sunshine.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "presence-of-god",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "unceasing-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 38.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

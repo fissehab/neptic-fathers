@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0473",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XIX, “Reminiscences and Conversations”"
+  },
+  "excerpt": {
+    "text": "Maybe somebody will say that this only happens with saints but I tell you, the Lord loves the most sinful men, too, and bestows His mercy, should the soul but turn away from sin; and the Lord takes her in His embrace and brings her to the Father, and then all heaven rejoices over her.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 473,
+      "pdf": 483,
+      "scheme": "printed",
+      "printed_end": 473
+    }
+  },
+  "source_note": null,
+  "teaching": "The Lord loves even the worst sinners: when the soul turns from sin He embraces her and all heaven rejoices.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "return-to-the-father",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "love-of-sinners"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "peter-discourses-p0252",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-discourses",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "XIV: Dispassion"
+  },
+  "excerpt": {
+    "text": "When he is praised he is not filled with self-elation, nor when he is insulted is he afflicted. For he considers that what is pleasant comes to him by the grace of God and as an act of divine concession of which he is unworthy, while what is unpleasant comes as a trial: the former is given us by grace to encourage us in this world, while the latter is given us to increase our humility and our hope in the world to be.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 252,
+      "pdf": 793,
+      "scheme": "printed",
+      "printed_end": 252
+    }
+  },
+  "source_note": null,
+  "teaching": "The dispassionate are unmoved by praise or insult, taking pleasant things as unearned grace and painful ones as trials for humility.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "what-dispassion-is",
+    "equanimity"
+  ],
+  "day_themes": [
+    "dispassion",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-24-05",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 24,
+    "paragraph": 5,
+    "abba": null,
+    "label": "Step 24.5"
+  },
+  "excerpt": {
+    "text": "Meekness is the buttress of patience, the door, or rather, the mother of love, and the foundations of discernment, for it is said: The Lord will teach the meek His way. It prepares us for the forgiveness of sins; it is boldness in prayer, an abode of the Holy Spirit. But to whom shall I look? Even to him that is meek and quiet.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 81,
+      "pdf": 81,
+      "scheme": "pdf-edition",
+      "printed_end": 81
+    }
+  },
+  "source_note": null,
+  "teaching": "Meekness supports patience, mothers love, grounds discernment, prepares forgiveness and makes us a dwelling of the Spirit.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "passions-virtues",
+    "love"
+  ],
+  "subthemes": [
+    "gentleness",
+    "virtues-chain"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

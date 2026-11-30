@@ -1,0 +1,59 @@
+{
+  "id": "mark-law-04",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "When the person who is humble and does his work in a spiritual manner reads the Holy Scriptures, he will apply everything he reads to himself and not to someone else.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 92,
+      "pdf": 94,
+      "scheme": "printed",
+      "printed_end": 92
+    }
+  },
+  "source_note": null,
+  "teaching": "The humble person reading Scripture applies everything he reads to himself, not to others.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "reading",
+    "self-knowledge"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

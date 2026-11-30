@@ -1,0 +1,58 @@
+{
+  "id": "ward-sarah-006",
+  "status": "published",
+  "use": "main",
+  "saint": "sarah",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": "sarah",
+    "label": "Sarah 6"
+  },
+  "excerpt": {
+    "text": "She also said, 'I put out my foot to ascend the ladder, and I place death before my eyes before going up it.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 230,
+      "pdf": 264,
+      "scheme": "printed",
+      "printed_end": 230
+    }
+  },
+  "source_note": null,
+  "teaching": "Climb the ladder of virtue with death before your eyes.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "vigilance-to-the-end"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 26.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

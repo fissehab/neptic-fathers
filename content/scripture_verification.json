@@ -9,7 +9,8 @@
       ],
       "verified": [
         "478758dd94259a87208e060df1714ddc95dab82afbffd19769c0aa2214f75230",
-        "5847aab495fd710f6fb3efa4d49b88d070db83f2c625d04959addcc738cc5fad"
+        "5847aab495fd710f6fb3efa4d49b88d070db83f2c625d04959addcc738cc5fad",
+        "6ea169a2e3ec20427c6eba5870e30dca61a120f1281e2cca33a829a95cedc287"
       ]
     },
     "1 Cor 12:26": {
@@ -18,16 +19,9 @@
         "1CO 12:26"
       ],
       "verified": [
+        "2e27e0c58656785d227752dbd96294dd1b36e5116ba34015cb7d2c8e7a4cc0c6",
+        "7ef70b69020695d14e082356c9253a99cb982719be6ebde8f2dc5f8e04d5a321",
         "fd355e2b9ae7041a1c71a930ea82e17d48dfa8f064e3f44aa7745411162df7dc"
-      ]
-    },
-    "1 Cor 13:3": {
-      "sha256": "0036c26cb539621eb82d804942e0490d3ec301139c89f10e329a33ce3e14ab22",
-      "verses": [
-        "1CO 13:3"
-      ],
-      "verified": [
-        "88abb84d80b37dd558a2395598a7d84305802ae04b51dba8033ecccb77a63d1a"
       ]
     },
     "1 Cor 13:4": {
@@ -36,16 +30,8 @@
         "1CO 13:4"
       ],
       "verified": [
-        "5eba9f87c0254c9bde78ac649dca6565c305c95387b16315e27495907b8ea325"
-      ]
-    },
-    "1 Cor 13:8": {
-      "sha256": "fc2eaf5f352bc918bc4f496bf7444de7e406ea1b586fd5081e6ccedb5d56a6d9",
-      "verses": [
-        "1CO 13:8"
-      ],
-      "verified": [
-        "b6eb011fd4ec99d29adf897f11778db81c191cf11e38d7673231a6a62cb72707"
+        "5eba9f87c0254c9bde78ac649dca6565c305c95387b16315e27495907b8ea325",
+        "ac05878efd0a0a573229227db8d98c08626594138eb36cb654c70b7a039e5956"
       ]
     },
     "1 Cor 15:20": {
@@ -57,23 +43,13 @@
         "de7b85a4dd935cf24725d007f7bfc7f107c3c3ab940620b1812a49e8f52dd37d"
       ]
     },
-    "1 Cor 3:7": {
-      "sha256": "8970326308d675f94b1b6e004baaf99672a211f2c8af82c37b1f210e33240815",
+    "1 Cor 4:4": {
+      "sha256": "5f16662018c69b8549d0b903fcbc78aadbcc6543ba33098150bc75246383106b",
       "verses": [
-        "1CO 3:7"
-      ],
-      "verified": [
-        "c8bd450a9808f1b00d5f511eba3b0403c7838f9ed4ed8f608dceb8224e1f5ff0"
-      ]
-    },
-    "1 Cor 4:3-4": {
-      "sha256": "2ebf833a77bf4be3adb71b5b98f7217f1dc84635b8e89845b6ca3f51cdbc72b0",
-      "verses": [
-        "1CO 4:3",
         "1CO 4:4"
       ],
       "verified": [
-        "2bf3f6d3eed04c4241893d50655b51113b2117761785f75e082f6e313cabe9f3"
+        "f09a105c6a20978adab9fe1b855754cf68549348245e7ba649b71641ca0c3f02"
       ]
     },
     "1 Cor 8:12": {
@@ -101,7 +77,7 @@
         "1JO 2:10"
       ],
       "verified": [
-        "29005c85f746d50ab1a2602a758ab914160ff99e801203cd18fefe92f9f48f26"
+        "e959a06e274b06d8bcdebef74e0dddbf63d35b0548eca90b2d7afabbb2353f5b"
       ]
     },
     "1 John 4:1": {
@@ -119,7 +95,7 @@
         "1JO 4:18"
       ],
       "verified": [
-        "518dfd00c5c2aa22b8082b02a9244931f4a1983f51e29bf00d90ceae465413a7"
+        "e59f499d07501a9ca00c7b420e5a97315b6799d3466a9b403bae81e0df131d84"
       ]
     },
     "1 John 4:19": {
@@ -128,17 +104,26 @@
         "1JO 4:19"
       ],
       "verified": [
+        "5cce80ff6ae07082f02c2c60b9839764fac32e2fad8241a2ffd11f885972fdf2",
         "f7a4d2ae2e2c00566abdc013b59b452bfd3d4702c78d8df163fc379232ffed12"
       ]
     },
-    "1 Pet 2:21-23": {
-      "sha256": "c646a6eef1728b9d2036994a771359975035cdffb811adb1f9607ac4af45686b",
+    "1 Pet 2:21": {
+      "sha256": "52f4cbb81c262e8f002b20f3b317106caac36c83918dd516f5bb18b9b4b8613b",
       "verses": [
-        "1PE 2:21",
-        "1PE 2:22",
+        "1PE 2:21"
+      ],
+      "verified": [
+        "4bb4c901fbe1977198f45a1421a2f8a1e091287237dfe8e04eac5e49f6666688"
+      ]
+    },
+    "1 Pet 2:23": {
+      "sha256": "352d7bfb9141f45c14cfa8aef07610db073ef986bcafc5ba25de355f8f054d8d",
+      "verses": [
         "1PE 2:23"
       ],
       "verified": [
+        "636645174d76417f4ee519efa769effc42707821101a4d2090d7f4c79198ec64",
         "a7d31f3d98577c3c96b52066ac9b7a411c73a7b7a0eb1a0d40a1cf62c1eee38a"
       ]
     },
@@ -148,7 +133,7 @@
         "1PE 4:8"
       ],
       "verified": [
-        "ab426e340eba2f51d3d2b756f7c931ca0cefd631e59825a16533741d2b127001"
+        "cfb5500f6042bb005246f52bc324266eb424cdacc5847f8c4bf38dca449b8471"
       ]
     },
     "1 Pet 5:8": {
@@ -157,19 +142,8 @@
         "1PE 5:8"
       ],
       "verified": [
-        "156f6dc9771285fd1f61288980f26f6ce9ff1c9b0303705bbb2e425b48757e49"
-      ]
-    },
-    "1 Thess 5:16-18": {
-      "sha256": "a018e0061a3619f80bad3879fd140897510a48ebe3aab471186f7e907bc542f0",
-      "verses": [
-        "1TH 5:16",
-        "1TH 5:17",
-        "1TH 5:18"
-      ],
-      "verified": [
-        "09872edf251adb25aba9d979d66a42f580cc8a0577326cdea9ddcdd54c4280b1",
-        "cc8d4d532026571568e3f23a1034ecd5443557cb9f281951b619101434f6b3c2"
+        "156f6dc9771285fd1f61288980f26f6ce9ff1c9b0303705bbb2e425b48757e49",
+        "c43f4825950c37507e47b40128e184c931ca00d75f91d76029786015ab51dfb1"
       ]
     },
     "1 Thess 5:17": {
@@ -178,7 +152,16 @@
         "1TH 5:17"
       ],
       "verified": [
-        "aa050bf774faf137f5d15caeb89796809f670d93453e88a08b123592259535d4"
+        "8ad20703cc5186d1bd546e549b4046224e5c3cb510d9fcd9bcfb5413a5025278"
+      ]
+    },
+    "1 Thess 5:18": {
+      "sha256": "9ec4d6c1a08ca119a01507a08a499d2e72729a57a6fb79628a7c65a0e0446966",
+      "verses": [
+        "1TH 5:18"
+      ],
+      "verified": [
+        "09872edf251adb25aba9d979d66a42f580cc8a0577326cdea9ddcdd54c4280b1"
       ]
     },
     "1 Tim 1:15": {
@@ -196,7 +179,7 @@
         "1TI 4:8"
       ],
       "verified": [
-        "9d6b2614efa71263d6c38c98fd5a0ae1dbade5a889b3f7406dece4931c202a01"
+        "3419d51c8a588c6e3b455d672220586e62a4d36ec41b9ca6fcd51639d98efd04"
       ]
     },
     "1 Tim 6:8": {
@@ -205,7 +188,7 @@
         "1TI 6:8"
       ],
       "verified": [
-        "f815b47f21d627e7f0617e2a722f49d401f9d6613c7cc436f7f3333711078d2d"
+        "3fe9aadb743141d1f3318b541c5a18d19198110a956b962cc73cb231247d3598"
       ]
     },
     "2 Cor 10:12": {
@@ -214,7 +197,7 @@
         "2CO 10:12"
       ],
       "verified": [
-        "35d987a73db1af8bfdfe223210d5b29c6852824059e92d504ff4c0a5b5ac7dd8"
+        "1262795ad24e5048b103e623f30e0fb7ac86407e35377fee2a71a30d29b66bab"
       ]
     },
     "2 Cor 10:5": {
@@ -223,36 +206,17 @@
         "2CO 10:5"
       ],
       "verified": [
-        "fab4ac01490614e94531bb8b279f8b811a121f8e94ac130e2115354a606051c5"
+        "9319cf5c495341250fbfc8ad67be1153642944b5487fcf11a806d088cddf7282"
       ]
     },
-    "2 Cor 11:14": {
-      "sha256": "f2883b972900c01e2ccf7bf56608a6389ec0ec6d1375af06471bdc013be002b9",
+    "2 Cor 12:9": {
+      "sha256": "977183d6e363d18fe2c6f47ea0f5f7a058ec043c29dcc24d6a600a0e53bdb61b",
       "verses": [
-        "2CO 11:14"
-      ],
-      "verified": [
-        "60891d796e22003a758a531c027a6e63e9ee9d90ac92c480981f559184ef2c11"
-      ]
-    },
-    "2 Cor 12:7-9": {
-      "sha256": "0a26094a3f3cff85fd7481df8ee00cb5903bd37637d8d389a320eb48bafa175f",
-      "verses": [
-        "2CO 12:7",
-        "2CO 12:8",
         "2CO 12:9"
       ],
       "verified": [
+        "4271bff7932146013c11c91a2ee230d57518f94fc454a935f8537cf08c88a222",
         "c77b9ae88e4e855b7b9fe18c5320512b385599140cb38f1e8ae8d715e72154eb"
-      ]
-    },
-    "2 Cor 1:5": {
-      "sha256": "70d0734a236acb49bff5dbebd4e2b1a1e0c4817390c87a0947bb5e726b2d0ea4",
-      "verses": [
-        "2CO 1:5"
-      ],
-      "verified": [
-        "6f2d74c524df8e1580a79f1aa42169614fc803c7066a7949a1bd112289016eff"
       ]
     },
     "2 Cor 3:18": {
@@ -261,7 +225,7 @@
         "2CO 3:18"
       ],
       "verified": [
-        "07635870f11d20e8fd35517a6ab696bcb4917fec25f7280e3f6342d54fd361ce"
+        "6f7164f09905e1b0304beb2c279c2c3ab75aa5c8f8579059a4bd3c257992b2fb"
       ]
     },
     "2 Cor 6:10": {
@@ -270,7 +234,7 @@
         "2CO 6:10"
       ],
       "verified": [
-        "4b2b23e6b1f63f5d67255181f6dc9a039979e490ab0514c000701fc295e43ca7",
+        "4f7dd77cc90e380065b2510db80d20d3c52d6e1d2384c018ecf29c57b267a1e6",
         "8b2601c429687ad25ed6dc813c22778db3b4f04e87dba6e4b0ee6b288926d25a"
       ]
     },
@@ -280,6 +244,7 @@
         "2CO 6:2"
       ],
       "verified": [
+        "7390235677b22fa24b94df19a9a51fafca8999f7fd3aa71da7eadf70bf444fa6",
         "a4afe3ec55f627a09baa54be1a728dde43e8e1f9a28a7a8b43ae5d83d81e3286"
       ]
     },
@@ -298,25 +263,7 @@
         "2PE 1:4"
       ],
       "verified": [
-        "9cb5e36e0ba0f5b840be70ce3727b28c79541e3b46a461f53e05f445522fc366"
-      ]
-    },
-    "2 Pet 3:9": {
-      "sha256": "5fb7982a5e36f7238d0cc378fbf479d4dfddda09968d98f07718ffb16a04ea03",
-      "verses": [
-        "2PE 3:9"
-      ],
-      "verified": [
-        "cdff2eb6f0b526242b317ab3e4fc0c774ab1369b356ff41fc086a95791715fe7"
-      ]
-    },
-    "2 Tim 1:6": {
-      "sha256": "16ea18090de32a61ebbd67fb9ea7cad78b1227fbe528cef27e4d5185edecab05",
-      "verses": [
-        "2TI 1:6"
-      ],
-      "verified": [
-        "7bf7b3f4d6629f72b9c5a8eadbba3bab443e5a67c63f2df5e9b029732b5ac202"
+        "929b1974e7d4f59aaf6f891e9d74b7b291aad70e9d8ce5ad0cb8ef2a8d4ed18e"
       ]
     },
     "Acts 14:22": {
@@ -352,25 +299,7 @@
         "EPH 4:26"
       ],
       "verified": [
-        "bb83345b3622631309023bdbbe7c084e5abf56ce8b8748085a2e3c840cfb8481"
-      ]
-    },
-    "Eph 6:13": {
-      "sha256": "a3f05193eb9ef4b808150351d7e8c761417d6dce5e5e054b5019837fa5896098",
-      "verses": [
-        "EPH 6:13"
-      ],
-      "verified": [
-        "d81aa148dea9b3695be6160994458c0e52a7359d39a629c0f3f61f658aefa274"
-      ]
-    },
-    "Eph 6:18": {
-      "sha256": "510954df699214058ec7841ffaaae6b8f84c419d2f2687bf57dc1970f986166b",
-      "verses": [
-        "EPH 6:18"
-      ],
-      "verified": [
-        "23cc3c00b36b4e6791892e75137e5511f3f555a90b6186f8a9dcf4678b772f92"
+        "cb8c18d617379439302754158b6e2f3dc5e670d45420f7eb6c96f05e1bfda6a3"
       ]
     },
     "Gal 1:10": {
@@ -379,7 +308,7 @@
         "GAL 1:10"
       ],
       "verified": [
-        "2a0ed64a9abe1c5caa0d5189cd9dab6dbd66dbbcc7c6d6807dbf66f28e9fe864"
+        "aabce966994e3b992eb9478ae337891b2bc02d0c16a871e28ed65c6d3906d79f"
       ]
     },
     "Gal 5:22": {
@@ -388,25 +317,9 @@
         "GAL 5:22"
       ],
       "verified": [
-        "929d5698aba10f76f23cdf76af72e632b2653d81ed429ed3925f75d92a31daf8"
-      ]
-    },
-    "Gal 5:24": {
-      "sha256": "e059657f8ea30fe45ca6cd4db44d7b2986eea6fb8b152f67513043b4873c7fca",
-      "verses": [
-        "GAL 5:24"
-      ],
-      "verified": [
-        "e8ae662493e1661158e9ea9a6436a3c9c884a0c8a5e357de006ec52fd2b5002a"
-      ]
-    },
-    "Gal 5:6": {
-      "sha256": "62d9a9f2afe600578a8e542a8a3c3cf6a1fc95cdc71992af5e431ac9376ae5ae",
-      "verses": [
-        "GAL 5:6"
-      ],
-      "verified": [
-        "e0f6fa696742244fda8f9afc53c5778325f5f9570ecc5bf6026ab7b88cceb883"
+        "13b8541cbe5d97bd544d021f881fe86f56a05b857535e9da8914df98ae473870",
+        "a28484c0f8bc5d0901772eceabd7f536011cf98ec441921254d140e8be3d970d",
+        "e2113a99fa158cf896ee7ef6a414fb76e67a883b51614e3a12df086c62380bb8"
       ]
     },
     "Heb 12:11": {
@@ -415,7 +328,7 @@
         "HEB 12:11"
       ],
       "verified": [
-        "772430cc600d1f07db52295c889142fbeea318d9860f36007971a1a285993352",
+        "9f29effe3593e7794fb0896cd4a2d2ac5a1cdcdf1e05d14d1984aa0996d95d5a",
         "ebc411a144ab059a907a726ad4a41dd6bce7187c62ecd5ce9c456497f8927f6e"
       ]
     },
@@ -425,7 +338,7 @@
         "HEB 12:6"
       ],
       "verified": [
-        "599ab45c92a5189fbf5beead92da415735a2c29e01674de785d9c995edaa62f7"
+        "778c8b8af2bd166e31047cd82e7291372e136c352e441d96786376942fcf3cb3"
       ]
     },
     "Heb 13:7": {
@@ -443,7 +356,7 @@
         "HEB 4:13"
       ],
       "verified": [
-        "1cfa61caca7a0f39b2b48186a70142702bf9b7ff144ec9f023c6bcd242cfb50f"
+        "ded4c3f1acc1663a307709f4a878f88fb635c3e5ff9f952bdca922807245b5f9"
       ]
     },
     "Heb 5:14": {
@@ -452,7 +365,17 @@
         "HEB 5:14"
       ],
       "verified": [
-        "7a36fa68394f59668d95ce60af126b4644183f9b9bb78f45cef85c72534c60d7"
+        "291ac21e38569b3eecb308d1bc7ffaa71f876d7159efe29cd2debe0f7c009676",
+        "c9ef388fa344eb2f911408e74c0f640531821b4b44349b9c1f3d374794006488"
+      ]
+    },
+    "Jas 1:14": {
+      "sha256": "bf6c2ce52493541f4a1f0e76025c9c985ee0e29bb822b874f4b63810ebecd7a7",
+      "verses": [
+        "JAM 1:14"
+      ],
+      "verified": [
+        "743a5627400d8cc4c8d48ab2b327b7fed4ac9074cc0922a2aee1111a95ac922e"
       ]
     },
     "Jas 1:14-15": {
@@ -462,7 +385,17 @@
         "JAM 1:15"
       ],
       "verified": [
-        "d0453de038f37fbcbe0cb08fa922808074dbbf9fcd4e495859aa4f00a35ba369"
+        "4b6d269c809f58ffd403e60412a3770f59ecfc7b2abff4116c13b664ba7e2002",
+        "7e576997785f67a2d540555e03ea021647c956625a7d44f5159c961188c9da9c"
+      ]
+    },
+    "Jas 1:19": {
+      "sha256": "ebe2b5db2d028d335ffee78fee5d403cf90c3f2147784bee5d3ab3c65e1bb058",
+      "verses": [
+        "JAM 1:19"
+      ],
+      "verified": [
+        "9a709bd0498cfc11a67cc559ca8b2a01d441100bb59e0f6132b3fed885f66cf9"
       ]
     },
     "Jas 1:19-20": {
@@ -472,7 +405,17 @@
         "JAM 1:20"
       ],
       "verified": [
+        "0861a8ae35915db2ff99b40b417da538272db534e748a44217070f957864cf35",
         "82513fe9ad4b7fca2fb63a7a597318207afd82b578bdb244a3744abf1ab0a2aa"
+      ]
+    },
+    "Jas 1:20": {
+      "sha256": "353e12da200bfec4016c1edc6d9eb9197bf71d755c9c305263b7516729f46897",
+      "verses": [
+        "JAM 1:20"
+      ],
+      "verified": [
+        "02daae2e2b7f06ade9a1cd1c8d85ec671ebf2fbf9905c6e11a11986a60e27b74"
       ]
     },
     "Jas 1:22": {
@@ -481,7 +424,8 @@
         "JAM 1:22"
       ],
       "verified": [
-        "5d1314761f79db48b55feba304a07965dcf473524eda2eba6a87f9c568e4558a"
+        "5d1314761f79db48b55feba304a07965dcf473524eda2eba6a87f9c568e4558a",
+        "c12213824eff8aeb251d66ad8d63e03aa0cceb856c01a89e8ae38aa5dfaf7c5e"
       ]
     },
     "Jas 3:2": {
@@ -490,7 +434,7 @@
         "JAM 3:2"
       ],
       "verified": [
-        "30461a1c651124f7e829ae6d246ffa17f9202b7eaa8fcec3bedbb8e59cce77e3"
+        "87b892a8d5210587e7890ed422384f586e6203c0eef7a6be48371d9f38385d91"
       ]
     },
     "Jas 5:16": {
@@ -499,34 +443,54 @@
         "JAM 5:16"
       ],
       "verified": [
-        "9110eb4cf7780c11bb6933d2bcffe1335cf7b9be4c03f64215c47bed433bd118"
+        "ad7e04b865e94cd15aa624cfd70d4991cebbf0d1e624198fb8bbccf06f1ba903"
       ]
     },
-    "Jn 15:4": {
-      "sha256": "3de1eb2fdca13eba8ce7b4cc4564537183c33c18e1b8b52e2214b09c366bb4a5",
-      "verses": [
-        "JOH 15:4"
-      ],
-      "verified": [
-        "9eb554fc4b51e8e897de8202860f572e5553c8c1bab5f8359ac24a85d4c13b42"
-      ]
-    },
-    "John 12:24": {
+    "Jn 12:24": {
       "sha256": "b85ef9d100511f2ab6047185275c900761e8e03af011a91e780b49a27a67f67a",
       "verses": [
         "JOH 12:24"
       ],
       "verified": [
-        "120093b9577e79522ff259ed765138a2328abbb04e4dd20217d84c89cafa5b1d"
+        "041fd33e08990accbf8edcbfe854270381b9f60d2290d42e242e45f347547b55"
       ]
     },
-    "John 13:14": {
-      "sha256": "97f1155cd2d5dc59ce26a890d8dee94919c43314b23d6d6d131d73b8064f2248",
+    "Jn 14:27": {
+      "sha256": "51b86c160dbc3fad626536dc142452e0f705ff9e51ae63951f778b729cfabb0d",
       "verses": [
-        "JOH 13:14"
+        "JOH 14:27"
       ],
       "verified": [
-        "ea57ed34ecc73910aa933dcffd9c247aee4f76804fc8b820ec9462d2a76c5df0"
+        "a846b3cc97d811aaa60842c83bc0d2d107a85be7d57ab2cae560b4c633e92202",
+        "c7eea1435f10cda51a0f465f7d8b83ac3a3446b35481d348ee63ee724c365913"
+      ]
+    },
+    "Jn 15:13": {
+      "sha256": "ab5a72c64c65bfdab05c95f0ead9225437972a5939c7390ce3a3ff831accecd5",
+      "verses": [
+        "JOH 15:13"
+      ],
+      "verified": [
+        "5dbfcfe0b2b834e8baaaf0a118c733f657593b7eab21a1e26b26051d21fa0991"
+      ]
+    },
+    "Jn 15:5": {
+      "sha256": "792db4de70965b42ad56a400b62ce563db00cff7b0438f4c488a77f8301059e3",
+      "verses": [
+        "JOH 15:5"
+      ],
+      "verified": [
+        "77b9f11ecc8ee9c2450faf7815490bb71b7bc2aa9ddef956a70bb4558f581c39",
+        "d50cdd03965f02b74589b1ed11fca597a94dc40eb3cd4b4555782c02c74c737f"
+      ]
+    },
+    "Jn 5:44": {
+      "sha256": "a86a422416d480543bc187d709be196051b7bd3eb9cc4abee9390885b2968479",
+      "verses": [
+        "JOH 5:44"
+      ],
+      "verified": [
+        "b761fcc3ef975c9ecded22849c05b88b0ee1da8e1053ca0fabdfa343efab7b08"
       ]
     },
     "John 13:8": {
@@ -535,16 +499,7 @@
         "JOH 13:8"
       ],
       "verified": [
-        "817186741800ee8231dcb3e3f6439276077d0b476ba9505bc1559ada0f5f2ab2"
-      ]
-    },
-    "John 14:21": {
-      "sha256": "11d76a0a55d01ab4f0fa7f6bd355bb62045e03227e4b1619b54cdb7dc2cdfa7d",
-      "verses": [
-        "JOH 14:21"
-      ],
-      "verified": [
-        "24e3b2aca7be95f003a65f106cbea37f5d4394451e9a858f487da1b13381f18a"
+        "3a54fc0f70571e580b74671b13847e643405d8a66b88a8eccb278a7fc0ba35e6"
       ]
     },
     "John 14:27": {
@@ -553,7 +508,7 @@
         "JOH 14:27"
       ],
       "verified": [
-        "c4fdc3c46fbea63bc9b541dec3727b2a6257ba906131315d1c771fce09522313"
+        "f41db54ce2a461a88030e002adfeb1295101f712066c45e4b88937d803761b41"
       ]
     },
     "John 15:13": {
@@ -563,42 +518,6 @@
       ],
       "verified": [
         "88d797ed441fda9a823dd04c2ede629d54c01c4dcc956809dd2bbf8d9a5f45f1"
-      ]
-    },
-    "John 15:5": {
-      "sha256": "792db4de70965b42ad56a400b62ce563db00cff7b0438f4c488a77f8301059e3",
-      "verses": [
-        "JOH 15:5"
-      ],
-      "verified": [
-        "8d4a6a8a3bde27609147b7463428fe5ba363375a4d3f037de9e46cfaa89b5be7"
-      ]
-    },
-    "John 16:20": {
-      "sha256": "3de44e05ee319252f5c8a257a64a5023f5d25dc11371f9c467e66817cd033d00",
-      "verses": [
-        "JOH 16:20"
-      ],
-      "verified": [
-        "881172dce43c8ea3d3f1f621306a55af078ae398321f6ef9f290a45cadb44e98"
-      ]
-    },
-    "John 21:17": {
-      "sha256": "a385dbdf19d1a11e131e59cbb806b939843e75be15796f5e83bb4c05d727c78a",
-      "verses": [
-        "JOH 21:17"
-      ],
-      "verified": [
-        "a2cb4271afd8b645509e1f9dd5fb11472d07a8d6dc12532bafe4ac59e3125cb4"
-      ]
-    },
-    "John 5:44": {
-      "sha256": "a86a422416d480543bc187d709be196051b7bd3eb9cc4abee9390885b2968479",
-      "verses": [
-        "JOH 5:44"
-      ],
-      "verified": [
-        "b761fcc3ef975c9ecded22849c05b88b0ee1da8e1053ca0fabdfa343efab7b08"
       ]
     },
     "Lk 10:41-42": {
@@ -612,13 +531,13 @@
         "c7e0f0e9d3cbde730e04c171a8a7ba8b5a46d2ca9f589756302fffb527e6f969"
       ]
     },
-    "Lk 12:49": {
-      "sha256": "425ff3f4d39b517fd57f180dbee87730b1620b46223e4d1e9dad96f3595e669b",
+    "Lk 12:20": {
+      "sha256": "014ab50153883ea5c86299857ef93e92255ed6b98716e5836298ea3fdddcf770",
       "verses": [
-        "LUK 12:49"
+        "LUK 12:20"
       ],
       "verified": [
-        "10a79e7e32c37779ddbb46dd7e049b6b48b949c26517505ae3553653f6f8928a"
+        "29042099ac71615c3b9093da64cfc7c46d89c8af68f44791d3a1cf8ff56fcd62"
       ]
     },
     "Lk 14:28": {
@@ -627,7 +546,7 @@
         "LUK 14:28"
       ],
       "verified": [
-        "ca3a275738ddba0884ab85ff54bb4762e42ab15fc66f60123c74ca5d4e328502"
+        "0b58e6b1fdf2970a54948edfba196d18c87a8be3ccf94417087c94318a40a13b"
       ]
     },
     "Lk 15:20": {
@@ -636,7 +555,9 @@
         "LUK 15:20"
       ],
       "verified": [
-        "a1d81bbb9875f5f79af056b4ff3673691b964288abedd0fd9bfa598a2c40474e"
+        "8f071af9445e04d15a88665e3c9c00d3cdccf31dd8c02a9722046eb755ea842b",
+        "a1d81bbb9875f5f79af056b4ff3673691b964288abedd0fd9bfa598a2c40474e",
+        "c969ffe771c08ff01e026670fb446fe15950f7ef79431889a7586d9c108d3a1b"
       ]
     },
     "Lk 15:7": {
@@ -645,7 +566,16 @@
         "LUK 15:7"
       ],
       "verified": [
-        "ee645ae9c9128ae5a23c275ff177255871a5b880a0492ef212d4acbe19756ecf"
+        "7a8854183d7ba56457022b198885690a1fd72e32bbb6bec4afd3cb4d77ec566a"
+      ]
+    },
+    "Lk 16:10": {
+      "sha256": "1a3a686b87c21d165b0c5674f68403bd7c628e5f98d82d69410e78b4b98ac1d1",
+      "verses": [
+        "LUK 16:10"
+      ],
+      "verified": [
+        "4f41bb7ce22c164f88c70fae86736b383c6b13232f346c188b620daed58858ca"
       ]
     },
     "Lk 17:10": {
@@ -654,7 +584,7 @@
         "LUK 17:10"
       ],
       "verified": [
-        "5f587ac7d415c43286f4c39c8629585ab303b507513ddddc44d6bf02ed9ae7a7"
+        "e3b5d9da0fe71f24910b343b95fa0f9f3185b779149040bd4611e04c9bfb564a"
       ]
     },
     "Lk 18:1": {
@@ -663,18 +593,17 @@
         "LUK 18:1"
       ],
       "verified": [
-        "1e8ccbd5a7bde30315974c9c924ba4f2c776004b913a1b9924592fc9e2aefae4",
         "70967dc5ddefff6db5677a0d208a393bc28680c4d49355ea14b8912c59ef0e36"
       ]
     },
-    "Lk 18:13-14": {
-      "sha256": "46911c1f8a09bf33f44b23ba1da78f5fbe7ff6c5af4eb63a4958fd99e8948a5f",
+    "Lk 18:13": {
+      "sha256": "121d4b304ec2de999b9270afa8ea320d0989ee1ea01b989612e7753135b12013",
       "verses": [
-        "LUK 18:13",
-        "LUK 18:14"
+        "LUK 18:13"
       ],
       "verified": [
-        "c2584f81b2ae40a9adc610269423082b1d9748936f2d2f76b58e4356348ccefd"
+        "28f0956cdc225d0619690de1cf633e25471e6e4bd2e64f50eaa56985809dc07b",
+        "7d295c0439ee63972fa1318d5980d752f6a67a9e3e87a73fc7abd2547ea76fbc"
       ]
     },
     "Lk 18:14": {
@@ -692,16 +621,16 @@
         "LUK 18:38"
       ],
       "verified": [
-        "c5ddf07806bb16828bc07c5f9c9b336e800dbeb689ee51e4ccb6cf97407fea18"
+        "d3b7a55073c88f544b958e6377a877d670675c1b4a292f45cb9f73a321e68a01"
       ]
     },
-    "Lk 19:41": {
-      "sha256": "114e384983f04b43dcb70caee932d36c2aa2b417c33cde4d051a2b65e202df50",
+    "Lk 21:19": {
+      "sha256": "87c87afb186eeead65aaf137bbfaaa46ac2b7f95141c999271cdafad3b964fb0",
       "verses": [
-        "LUK 19:41"
+        "LUK 21:19"
       ],
       "verified": [
-        "f3d89e1871778238304207885cd2065f7053aa8f6342c329534953d98908eaf6"
+        "a7cfb79395221b854f2c25c96cbe8e9d2b0051ff61504a63b4151b9763833ac7"
       ]
     },
     "Lk 22:42": {
@@ -710,7 +639,8 @@
         "LUK 22:42"
       ],
       "verified": [
-        "d6882973ac604e01ce36b2cd066bab5e5624edef7ab780add8bebabfa510e9d6"
+        "d6882973ac604e01ce36b2cd066bab5e5624edef7ab780add8bebabfa510e9d6",
+        "de7e325387e153723e0ca621309ba37d5bb156405335d39475942aebd20f2eca"
       ]
     },
     "Lk 23:34": {
@@ -719,7 +649,8 @@
         "LUK 23:34"
       ],
       "verified": [
-        "3713045983c6b0db5861efd4c53b82c783e4dbfa3fbf34f0a239e5279df094f4"
+        "3713045983c6b0db5861efd4c53b82c783e4dbfa3fbf34f0a239e5279df094f4",
+        "8dd4a664e2beeb84c1ad0b80cda79fe388e62368ba5ede25358f34d1ae2978b3"
       ]
     },
     "Lk 24:32": {
@@ -728,17 +659,17 @@
         "LUK 24:32"
       ],
       "verified": [
-        "48d7e982332f4154ae9eaebd100b8bc35bd5aa79e3738d4c690f4fee60fd76d3"
+        "48d7e982332f4154ae9eaebd100b8bc35bd5aa79e3738d4c690f4fee60fd76d3",
+        "cc4ab1ae77e19629078d4c782ca62ec681b4a31cbb2dff27354c8fabf694249b"
       ]
     },
-    "Lk 7:47": {
-      "sha256": "f76e275bd27f920b7001c46ec09c3377de1c35ba670401f164419e22a78210c8",
+    "Lk 5:31": {
+      "sha256": "52c9c906fafd329b5e5abf2bb49f6de3019c1a5d716cf9f3d52b2a936eb49b21",
       "verses": [
-        "LUK 7:47"
+        "LUK 5:31"
       ],
       "verified": [
-        "565b31070da106203da1ee59030e8296eda9e4ac8e3f798fb19e70d4577192ce",
-        "7fcfcad81c29476ee9964c1ae89858623a23730e0164c1e6648caeab998f2e17"
+        "efc34a9c5b6762e61092930c7b1843156d20795443797c8e03a2d3845baab3d2"
       ]
     },
     "Lk 9:23": {
@@ -750,77 +681,40 @@
         "19bb91f31c6881e18a0d86670a863a80521db1a7ee05a0b677a98c9be07012e1"
       ]
     },
-    "Luke 10:41-42": {
-      "sha256": "a6fc2c36e6a974cc36f993f3149e0b1780dc730a6c87b48f5b45809182488756",
+    "Luke 18:14": {
+      "sha256": "3b09208dbaaf415b04ebe6070313a2d887c0f6f58539a16970b3bb1e90c9d0c7",
       "verses": [
-        "LUK 10:41",
-        "LUK 10:42"
+        "LUK 18:14"
       ],
       "verified": [
-        "a0d54cd40fcbb5ffc1b85609c2b9a780cbf834a06e509648617133ae3d265279"
+        "970bfaa570c158e04b198bed71136afa564e72ad5e95b535facf79fa0095b714"
       ]
     },
-    "Luke 12:20": {
-      "sha256": "014ab50153883ea5c86299857ef93e92255ed6b98716e5836298ea3fdddcf770",
+    "Luke 18:38": {
+      "sha256": "f32406ab871e36584ed3ca1359e900caa9d8a1d2a32881368a9c60f4b572135e",
       "verses": [
-        "LUK 12:20"
+        "LUK 18:38"
       ],
       "verified": [
-        "29042099ac71615c3b9093da64cfc7c46d89c8af68f44791d3a1cf8ff56fcd62"
+        "c5ddf07806bb16828bc07c5f9c9b336e800dbeb689ee51e4ccb6cf97407fea18"
       ]
     },
-    "Luke 16:10": {
-      "sha256": "1a3a686b87c21d165b0c5674f68403bd7c628e5f98d82d69410e78b4b98ac1d1",
+    "Luke 22:42": {
+      "sha256": "42c4c0f904fe7106ae86d40c225459bac6bb4f067cd64bdfa30117c3c2200452",
       "verses": [
-        "LUK 16:10"
+        "LUK 22:42"
       ],
       "verified": [
-        "5b2071ee03e41f77d59e2fdebd5b194923715d79ecbb439028e8f01d7bb7e876"
+        "d6882973ac604e01ce36b2cd066bab5e5624edef7ab780add8bebabfa510e9d6"
       ]
     },
-    "Luke 17:10": {
-      "sha256": "ec40b2df61f2243775dbde898aef68f7845cb2a81d90f423fb6044d66e61a7fe",
+    "Luke 23:34": {
+      "sha256": "ed7e1b9fb23aad02a33f7aa5903468a271df27a269b426bc20fde6124b59ffdc",
       "verses": [
-        "LUK 17:10"
+        "LUK 23:34"
       ],
       "verified": [
-        "e3b5d9da0fe71f24910b343b95fa0f9f3185b779149040bd4611e04c9bfb564a"
-      ]
-    },
-    "Luke 17:21": {
-      "sha256": "19383355d731e588fd76333c6bcca80f3ab0ffbaf6e69786ef2b89a6faea29a2",
-      "verses": [
-        "LUK 17:21"
-      ],
-      "verified": [
-        "f2216cb9678e3c4f8522312629e695670f5502565266d7131a5deac725fb1048"
-      ]
-    },
-    "Luke 18:12": {
-      "sha256": "1dd6d2394b8175e40f3a1dfc8bf919828daeb7754377b1b748338f2186fc47cb",
-      "verses": [
-        "LUK 18:12"
-      ],
-      "verified": [
-        "bf51f954e39cf9071b9841c5e4db325e76eeaea81a022251de13184e6cda606c"
-      ]
-    },
-    "Luke 18:13": {
-      "sha256": "121d4b304ec2de999b9270afa8ea320d0989ee1ea01b989612e7753135b12013",
-      "verses": [
-        "LUK 18:13"
-      ],
-      "verified": [
-        "28f0956cdc225d0619690de1cf633e25471e6e4bd2e64f50eaa56985809dc07b"
-      ]
-    },
-    "Luke 21:19": {
-      "sha256": "87c87afb186eeead65aaf137bbfaaa46ac2b7f95141c999271cdafad3b964fb0",
-      "verses": [
-        "LUK 21:19"
-      ],
-      "verified": [
-        "a7cfb79395221b854f2c25c96cbe8e9d2b0051ff61504a63b4151b9763833ac7"
+        "3713045983c6b0db5861efd4c53b82c783e4dbfa3fbf34f0a239e5279df094f4"
       ]
     },
     "Luke 23:41": {
@@ -832,49 +726,31 @@
         "26412c62a2508d0360cead24120805428cf4eaf4e4a3f56382ea4536fb0f58f0"
       ]
     },
-    "Luke 2:7": {
-      "sha256": "8307e03acb2194ebf8da9e2512216bfaef9c9f2f1be72bf55eecedfdb87b0145",
+    "Luke 7:47": {
+      "sha256": "f76e275bd27f920b7001c46ec09c3377de1c35ba670401f164419e22a78210c8",
       "verses": [
-        "LUK 2:7"
+        "LUK 7:47"
       ],
       "verified": [
-        "bf50023900a5e00165a53fee3f9b8c289791d31ea708e16ba64dd24120675685"
+        "b1b689c7eba593f525c42f5a7b06d051ae21ead035472d64fd6db47d1c94be0e"
       ]
     },
-    "Luke 5:31": {
-      "sha256": "52c9c906fafd329b5e5abf2bb49f6de3019c1a5d716cf9f3d52b2a936eb49b21",
+    "Matt 10:42": {
+      "sha256": "6ef2a926e90f8aeab76ea15a896ff21f13e928f532c0218a65a49b5b463f8070",
       "verses": [
-        "LUK 5:31"
+        "MAT 10:42"
       ],
       "verified": [
-        "efc34a9c5b6762e61092930c7b1843156d20795443797c8e03a2d3845baab3d2"
+        "8f404c0d081962b8fd729d75c97cfbe8d3249a347f3a96c327a317946b59674d"
       ]
     },
-    "Luke 9:23": {
-      "sha256": "cf784961590a9b44a3f8bf0d04f81d675d2b54e0f707eae305a6bc4275212385",
+    "Matt 11:25": {
+      "sha256": "2b877c5374a25d782ae5b22d85bd0f9c28862f6c49b1e105bc9fd991cd249706",
       "verses": [
-        "LUK 9:23"
+        "MAT 11:25"
       ],
       "verified": [
-        "19bb91f31c6881e18a0d86670a863a80521db1a7ee05a0b677a98c9be07012e1"
-      ]
-    },
-    "Mark 6:31": {
-      "sha256": "2b429bf6b1c351c792ea2934b058fac73383904b0d737a236810adbc1c037d82",
-      "verses": [
-        "MAR 6:31"
-      ],
-      "verified": [
-        "43dcdc00d0b68f1b088be504a67c03fa867a5af25463bcb3ecc0f1841a835d5f"
-      ]
-    },
-    "Matt 10:28": {
-      "sha256": "ad87bd0ee85981f74fa81424c694fd477cf01bdd0d20c61f2a3736444edc4f03",
-      "verses": [
-        "MAT 10:28"
-      ],
-      "verified": [
-        "3994ba6b16017b5291fdbdf69a7bb43d96d20cb76a09f6abb15f4e2a77c5260d"
+        "c26f68721633d77dd9fdd2f9d3c8e8da0a54f165492b4707299327ceca0a4d10"
       ]
     },
     "Matt 11:29": {
@@ -883,7 +759,6 @@
         "MAT 11:29"
       ],
       "verified": [
-        "0b2d5171c6ed3a9c6010ca745eff496cb5f8d62d875c8d07c2934fc5cdbf58f7",
         "c3c958d5687e66118cc4d20d1adce7b11ce16aea299b73fed707e97cb5fcc306"
       ]
     },
@@ -896,31 +771,22 @@
         "566c5d7b677bbc5a0661c9dd9ac75430ed6d0d4a6c09f6f9c1a2de6f76fc8310"
       ]
     },
-    "Matt 13:25": {
-      "sha256": "0fe4868ded3c204ea910fc84cd2dc88716f2623912814c6f1a8b7a19bc94960c",
+    "Matt 25:13": {
+      "sha256": "0eca006d246bc26d1a7ec59b45f306ff88516c4ff6f304f222db4e605b737fc7",
       "verses": [
-        "MAT 13:25"
+        "MAT 25:13"
       ],
       "verified": [
-        "3cec9f50ae8147fcd6c183d282284e74497a29f943c48856a57b21535851faca"
+        "d1ba992e0b16937ea29e3d46a0a13a04d011812793c2aa4769a410e9804f9486"
       ]
     },
-    "Matt 13:46": {
-      "sha256": "5850b5a02f0e4f271bff2208005a90318d0f4a81fe25c5dbff2e1bcc13330e88",
+    "Matt 25:40": {
+      "sha256": "9b28a58193b26b1c6c043524c2135b86936396a8ba71be386a34542065b04c62",
       "verses": [
-        "MAT 13:46"
+        "MAT 25:40"
       ],
       "verified": [
-        "a6fe9f0cf19c0b722afd7a9e446abd7cdde2a4f610ca3024481f7cbba5a7dfc4"
-      ]
-    },
-    "Matt 19:22": {
-      "sha256": "32ba3aa39d93f56c7943af6bff75aa544451a7fb6d5d8590994f4ad8c3ffa6fb",
-      "verses": [
-        "MAT 19:22"
-      ],
-      "verified": [
-        "79ffaa4a14f07a39d7dc44f9490f5fd2a44ca9f3a7924ca14644aacac0db9deb"
+        "0e23b858d36c2ada1d435d31c79e77df12fbd27d6a897d80ee0a6babd5aee7d3"
       ]
     },
     "Matt 26:41": {
@@ -929,25 +795,7 @@
         "MAT 26:41"
       ],
       "verified": [
-        "3753c1bf68fce5dad430d386a347673941a9ed2bb6d0e662fd323d46d0b1ff3f"
-      ]
-    },
-    "Matt 26:75": {
-      "sha256": "71796fb87f442b9c910580e09db4a7fe982c9e34fab8c00a01d2c3637fd40ca6",
-      "verses": [
-        "MAT 26:75"
-      ],
-      "verified": [
-        "523d8ba42c8545552e701c188cf7cea2b3c399122e3063dfcb697038de5f8648"
-      ]
-    },
-    "Matt 27:34": {
-      "sha256": "21f0c2ebe3f9a5c5f84bd7438e81969c0cc571e7ec1dc1b180491ef65cf899a4",
-      "verses": [
-        "MAT 27:34"
-      ],
-      "verified": [
-        "10de206ccdc01820aa899ee9a216a9a1f010d2db6a8f5ac1603b63e23d6d6efa"
+        "022032dc5ff685c8fc62ddae031cbdc02f7b260b88b1a1ddb7ce1fc6981de444"
       ]
     },
     "Matt 5:24": {
@@ -956,44 +804,34 @@
         "MAT 5:24"
       ],
       "verified": [
-        "6cae0802b53a2bb34f1f177a0a820ee5c43d193d1ed8cc3ee9a8e6e1222a0dcc"
+        "aa25ea94a2e73b047b5da35106491bb842c8b78af9967d498f8af1b82ae3dabd"
       ]
     },
-    "Matt 5:44": {
-      "sha256": "ec0a3285a903e05a6e2c9c880647d9e884c4cd28242ca12773dc5f82ec81044e",
+    "Matt 5:8": {
+      "sha256": "dc87f04e7a11c17954c94af78ac7690dede694f5403cbaee0eb55e5740c3e57e",
       "verses": [
-        "MAT 5:44"
+        "MAT 5:8"
       ],
       "verified": [
-        "8d031386bc8cc3fbe61a1f8e163e4606e7d1283d46a40fa05481de3c957d0620"
+        "729f3b0d0a15655f9544cdca50f6405ca14ac1b08ceeb4d57803d22c80e6fa52"
       ]
     },
-    "Matt 6:18": {
-      "sha256": "fdd4a5ecdba12d6d3b1524382c4abc302297d3148f0b79289c6cf040ff5acdec",
+    "Matt 6:8": {
+      "sha256": "359b53d5bf652ca5fae2604d9ab3cb90cae58a9091da0cb7595f56de13dfe922",
       "verses": [
-        "MAT 6:18"
-      ],
-      "verified": [
-        "9f250b4f9369a5466da17b29eb4d34576e449b1b07fb731619804a16a7db1d44"
-      ]
-    },
-    "Matt 6:6": {
-      "sha256": "c54aeedfad2dff5d797fe66c22b42670eac2f244890087b7c986fad70e352e5c",
-      "verses": [
-        "MAT 6:6"
-      ],
-      "verified": [
-        "716ff478467f53a39bb5a5cb7b85103e9847bd75e0dfb536c7221c619920551e"
-      ]
-    },
-    "Matt 6:7-8": {
-      "sha256": "1a0c162d639649dbf8f66a3fb767de6d9888d77e5126700c683557185fd569e4",
-      "verses": [
-        "MAT 6:7",
         "MAT 6:8"
       ],
       "verified": [
-        "dac2ab89def511694e86be36f5f1d75890337dd8716bea00274ff8b51198e49e"
+        "f3e5a61e7e6bc58406704273d817cadaa398ecc21e2cf06c33c594a1f9d695de"
+      ]
+    },
+    "Matt 7:1": {
+      "sha256": "7972f94c4270b5d3348579596e48aefcdb4dcee39234d4dca91e6e439048a725",
+      "verses": [
+        "MAT 7:1"
+      ],
+      "verified": [
+        "9cc349dfd9de93f174b794aaa801a5b34678046590ce7ae3b9c1c75321c44f9a"
       ]
     },
     "Matt 7:14": {
@@ -1002,7 +840,7 @@
         "MAT 7:14"
       ],
       "verified": [
-        "76e34ddaa30bf487e4a1d4236482af7a4e77873f5351733fbeca0b666487f1b0"
+        "83ff122d7c4684c75dc6b04f2ca1922c421d5ce2f83474434f4373a1054f13ef"
       ]
     },
     "Matt 7:3": {
@@ -1020,7 +858,8 @@
         "MAT 10:42"
       ],
       "verified": [
-        "8f404c0d081962b8fd729d75c97cfbe8d3249a347f3a96c327a317946b59674d"
+        "8f404c0d081962b8fd729d75c97cfbe8d3249a347f3a96c327a317946b59674d",
+        "9636f090fee0503964281e876d64239541d70bd4ecea4b3fb220e3c3a5a23e28"
       ]
     },
     "Mt 11:12": {
@@ -1038,7 +877,28 @@
         "MAT 11:25"
       ],
       "verified": [
+        "4be8c4bb11e77efd7be474a0301fc0a78829fac210be27a2fa46050d08286772",
         "c26f68721633d77dd9fdd2f9d3c8e8da0a54f165492b4707299327ceca0a4d10"
+      ]
+    },
+    "Mt 11:29": {
+      "sha256": "186c2e3762c8c0e5764b36d50670333a867339853f6417ffe6cf60e8e572c3e6",
+      "verses": [
+        "MAT 11:29"
+      ],
+      "verified": [
+        "0b2d5171c6ed3a9c6010ca745eff496cb5f8d62d875c8d07c2934fc5cdbf58f7",
+        "b6f08329f7008e0b5ee803127a97ef471351ad73f13360da873f3f917e8e1771",
+        "c3c958d5687e66118cc4d20d1adce7b11ce16aea299b73fed707e97cb5fcc306"
+      ]
+    },
+    "Mt 11:30": {
+      "sha256": "7876db326d37fdf363702b3301d184f64768d8f35b31fc14283487cd03412f2c",
+      "verses": [
+        "MAT 11:30"
+      ],
+      "verified": [
+        "566c5d7b677bbc5a0661c9dd9ac75430ed6d0d4a6c09f6f9c1a2de6f76fc8310"
       ]
     },
     "Mt 12:20": {
@@ -1047,25 +907,17 @@
         "MAT 12:20"
       ],
       "verified": [
-        "be0b34c538d7e5711b19e504b84dae34ae097532c28c09037d3c394f232ec4a2"
+        "0d3ffa9cfb0f883dac2b3b40836c4367c6ed70a97cdaa8af314d14c47d9b084b",
+        "2129e8834cee113390dabb59596ded195a1b76ed8dc35e8bc24099f2e5c1365b"
       ]
     },
-    "Mt 13:33": {
-      "sha256": "48b6ebeae9b45c542268c5ea0bb1e08626edd611a87c2d02a3bd06404adef432",
+    "Mt 13:25": {
+      "sha256": "0fe4868ded3c204ea910fc84cd2dc88716f2623912814c6f1a8b7a19bc94960c",
       "verses": [
-        "MAT 13:33"
+        "MAT 13:25"
       ],
       "verified": [
-        "b7ace5894a74187c93ce161a0cc65dcfb852934ee708d7f8dd2b35a553f38d6c"
-      ]
-    },
-    "Mt 15:19": {
-      "sha256": "f91c4e85342e93c382419f5b2ba39364e65c5181f053a05ff902f3f3e81a1c3a",
-      "verses": [
-        "MAT 15:19"
-      ],
-      "verified": [
-        "182cd3dbe0e6886ddaa7cba8709d50beccee9b99ed746897b04d6b1ce225e285"
+        "fb517a74b052ce2a98241d4201e5a75e0c6499f109e6dc9c2c08168baf083c9f"
       ]
     },
     "Mt 15:8": {
@@ -1083,7 +935,7 @@
         "MAT 18:33"
       ],
       "verified": [
-        "baf8c6de4e2469ffc902e773016e208fd6f077caf978a1fd1fe7cb3ba51745e0"
+        "780a9821d4d469f51dffb89bc53987e9f5069fc5e061db6b10e5c715c5387956"
       ]
     },
     "Mt 21:5": {
@@ -1095,41 +947,18 @@
         "6106b00d4afd3c03b8b8f3668cf6988fa096bf5c417494821d77a129de320f6e"
       ]
     },
-    "Mt 21:8": {
-      "sha256": "b76b91f59c7b1c144f659906ca078eac1a1a25bbba50d58c7cdb7595c2e3f5b8",
+    "Mt 25:35": {
+      "sha256": "7c9c786dfc9857391bf28cac7a335c074a68c1103089d73d177252820ea5c48b",
       "verses": [
-        "MAT 21:8"
+        "MAT 25:35"
       ],
       "verified": [
-        "7398407d34b70877f00e5135619804abf7d0f9df46b3044a5eedbd54c522c328"
+        "f45adc48a01f0d62711432752ba000836d776f4b795a9f38782cb749097d525c"
       ]
     },
-    "Mt 22:37": {
-      "sha256": "87399826aaad061a3922bebb455693d7eae298641c65d2876465e14f62f5c866",
+    "Mt 25:40": {
+      "sha256": "9b28a58193b26b1c6c043524c2135b86936396a8ba71be386a34542065b04c62",
       "verses": [
-        "MAT 22:37"
-      ],
-      "verified": [
-        "e78004f9017f0d4e7031df70277651d282d209ca4352da9394764f181eaad2bd"
-      ]
-    },
-    "Mt 25:13": {
-      "sha256": "0eca006d246bc26d1a7ec59b45f306ff88516c4ff6f304f222db4e605b737fc7",
-      "verses": [
-        "MAT 25:13"
-      ],
-      "verified": [
-        "d1ba992e0b16937ea29e3d46a0a13a04d011812793c2aa4769a410e9804f9486"
-      ]
-    },
-    "Mt 25:35-40": {
-      "sha256": "415023795a024e02bf3f3d6f8e4658127e531eefd20d31c214791fc57a8eaa30",
-      "verses": [
-        "MAT 25:35",
-        "MAT 25:36",
-        "MAT 25:37",
-        "MAT 25:38",
-        "MAT 25:39",
         "MAT 25:40"
       ],
       "verified": [
@@ -1142,8 +971,17 @@
         "MAT 26:41"
       ],
       "verified": [
-        "022032dc5ff685c8fc62ddae031cbdc02f7b260b88b1a1ddb7ce1fc6981de444",
-        "3753c1bf68fce5dad430d386a347673941a9ed2bb6d0e662fd323d46d0b1ff3f"
+        "3753c1bf68fce5dad430d386a347673941a9ed2bb6d0e662fd323d46d0b1ff3f",
+        "392c896049f9c4a9224bd5863bf3fa04770558fad14b1f47035a341dd234feaf"
+      ]
+    },
+    "Mt 26:75": {
+      "sha256": "71796fb87f442b9c910580e09db4a7fe982c9e34fab8c00a01d2c3637fd40ca6",
+      "verses": [
+        "MAT 26:75"
+      ],
+      "verified": [
+        "77d8b77b4dae77dc46558600e45001c7e8772f2cf68fcdf12bc14567e3933dae"
       ]
     },
     "Mt 4:17": {
@@ -1161,6 +999,7 @@
         "MAT 5:24"
       ],
       "verified": [
+        "2fe392af5fb8b733c03c18d2a34d157a2156ac2f3680c20c6e9bdbdd1d9e57f6",
         "aa25ea94a2e73b047b5da35106491bb842c8b78af9967d498f8af1b82ae3dabd"
       ]
     },
@@ -1188,7 +1027,7 @@
         "MAT 5:7"
       ],
       "verified": [
-        "1bc9c891bfe8c172e235e3c73590ba9d27a5b2fd17a43c9c5bb4c08fd474dba1"
+        "7ce00a04e954d99459bb94ae73dbe8e8318671d5d66ee59eab0f65dd09f51613"
       ]
     },
     "Mt 5:8": {
@@ -1197,16 +1036,8 @@
         "MAT 5:8"
       ],
       "verified": [
+        "1f279adc3c6c1f078219132f0ddc4c19f3c6838d297d45e40dc38f4b589b630e",
         "729f3b0d0a15655f9544cdca50f6405ca14ac1b08ceeb4d57803d22c80e6fa52"
-      ]
-    },
-    "Mt 6:1": {
-      "sha256": "575fa40d94b340089303d49170d24b423504b73437051aba06e2279f81a0113d",
-      "verses": [
-        "MAT 6:1"
-      ],
-      "verified": [
-        "615584526dceb6053114f86286c5cb9188344c85c25422232e9becdac187b8f9"
       ]
     },
     "Mt 6:18": {
@@ -1215,7 +1046,8 @@
         "MAT 6:18"
       ],
       "verified": [
-        "59467982d4280c4277fef57020bf8c643d2c280fcc5b1d3e631b3905207663b8"
+        "59467982d4280c4277fef57020bf8c643d2c280fcc5b1d3e631b3905207663b8",
+        "9f250b4f9369a5466da17b29eb4d34576e449b1b07fb731619804a16a7db1d44"
       ]
     },
     "Mt 6:21": {
@@ -1224,7 +1056,8 @@
         "MAT 6:21"
       ],
       "verified": [
-        "23bfa7299e53610fde12056159a7adb5e0e99db646ab15f20ff42f10f30d7906"
+        "23bfa7299e53610fde12056159a7adb5e0e99db646ab15f20ff42f10f30d7906",
+        "b3bd9d2d1858754a69b05b815d708a2a6dc64f61b94d3541abe7a1e91032e3ef"
       ]
     },
     "Mt 6:6": {
@@ -1233,7 +1066,17 @@
         "MAT 6:6"
       ],
       "verified": [
-        "716ff478467f53a39bb5a5cb7b85103e9847bd75e0dfb536c7221c619920551e"
+        "716ff478467f53a39bb5a5cb7b85103e9847bd75e0dfb536c7221c619920551e",
+        "78459c4be15ce89a24e372d8c58a4eb9bed6d5759ca14ffa696a337c6201e163"
+      ]
+    },
+    "Mt 6:7": {
+      "sha256": "18ca7c96724dff60ff04a81c3984769295cab7891f80b3c126472e2bed1e6dd4",
+      "verses": [
+        "MAT 6:7"
+      ],
+      "verified": [
+        "dbd6caac37a460a81907171fbba59a605fa84648581b55b8bb711647aa30e1b3"
       ]
     },
     "Mt 6:8": {
@@ -1245,23 +1088,13 @@
         "f3e5a61e7e6bc58406704273d817cadaa398ecc21e2cf06c33c594a1f9d695de"
       ]
     },
-    "Mt 7:1": {
-      "sha256": "7972f94c4270b5d3348579596e48aefcdb4dcee39234d4dca91e6e439048a725",
+    "Mt 7:24": {
+      "sha256": "525cffe4b757c6b20e9e241dbd9e4f9ccf320e1367d2c5bc8e898f654a530af3",
       "verses": [
-        "MAT 7:1"
+        "MAT 7:24"
       ],
       "verified": [
-        "9cc349dfd9de93f174b794aaa801a5b34678046590ce7ae3b9c1c75321c44f9a"
-      ]
-    },
-    "Mt 7:24-25": {
-      "sha256": "7d073d56dd5bebe837fb101e9ced742a26724009155dfd20376a103d69b2a23d",
-      "verses": [
-        "MAT 7:24",
-        "MAT 7:25"
-      ],
-      "verified": [
-        "be913ada90870648ec7eced16c68f98012bbc436073a330e0cf45694baeb801f"
+        "cc53bd1769f97a317c85140d151bb2d7a0472a711d38d63fc6a6c19c7c8a6740"
       ]
     },
     "Mt 7:3": {
@@ -1270,7 +1103,7 @@
         "MAT 7:3"
       ],
       "verified": [
-        "141c13a0279259cdb90e643a060f1cc043bb24292135c3903c9a06199f1d7f2b"
+        "6f2b4ab8f90fd710d8ca5a3d18be62866096647025c925ba12467fe7583fa6e7"
       ]
     },
     "Mt 7:7": {
@@ -1279,16 +1112,8 @@
         "MAT 7:7"
       ],
       "verified": [
+        "5fc103201ff4e6a5d668e9ec90f1e8b394be2d8eae013b6b014324480b1e6aac",
         "d1de08626879357ea8f8fd21e6bd7806a39b8ba05589441c218212e7a381fae6"
-      ]
-    },
-    "Mt 9:12": {
-      "sha256": "69e1a9b9130fee01c66929650c190834ccdad8068a61bf41041e89af117c6383",
-      "verses": [
-        "MAT 9:12"
-      ],
-      "verified": [
-        "efc34a9c5b6762e61092930c7b1843156d20795443797c8e03a2d3845baab3d2"
       ]
     },
     "Phil 2:13": {
@@ -1297,7 +1122,8 @@
         "PHI 2:13"
       ],
       "verified": [
-        "6902c602326f9562a87d77438255e0a480872c320d647beb70ba4291b36c4278"
+        "6902c602326f9562a87d77438255e0a480872c320d647beb70ba4291b36c4278",
+        "c866ef47fd73c8dcebefb77da07d952115f917d40b95330eaaa983ec26bce6cc"
       ]
     },
     "Phil 2:8": {
@@ -1306,7 +1132,7 @@
         "PHI 2:8"
       ],
       "verified": [
-        "2c5e80a2ce7ecd40ed02ee6c6482e22420bfb563c2407a21e724fdc03d701c3e"
+        "8bf3a59f7884a499dcfc77086955ad8d3eedfebaf310dae2af2ea1e3e9ac2a72"
       ]
     },
     "Phil 3:13": {
@@ -1325,7 +1151,7 @@
         "PHI 4:12"
       ],
       "verified": [
-        "070146e9438541127cd690b972f136982bedd6f6fd0e06b284ba7ddab7cdf812"
+        "88b64f0d53d9a356734f724faa6b20b3a68957e5d18ec8ef45c5b54163684892"
       ]
     },
     "Phil 4:8": {
@@ -1343,27 +1169,7 @@
         "REV 2:4"
       ],
       "verified": [
-        "b571144f337467849c2d0808a1ce7d4f2735a41e94c01863c82133640531c120",
         "e0dc647a73c6514b019b26c45f74184a662af5fd065d2568db158fb84d821920"
-      ]
-    },
-    "Rev 3:11": {
-      "sha256": "a33edeac3b521e963ffa5d5dc99d08d7a601a040c37c51a5d0c2219f7116c164",
-      "verses": [
-        "REV 3:11"
-      ],
-      "verified": [
-        "eb39f0045fc778d986f7907953af524186af3c8e984c50ddecf8a30ff87383b8"
-      ]
-    },
-    "Rev 3:15-16": {
-      "sha256": "62a86cc33bfa344dcb71c59c3463ac9fbae12b05e3baab14b1d1b532ee032325",
-      "verses": [
-        "REV 3:15",
-        "REV 3:16"
-      ],
-      "verified": [
-        "7725ba9e92ab11aaf04890b11a4f8ae080f41f4bcef81ed0475568e56a6e8462"
       ]
     },
     "Rev 3:20": {
@@ -1372,16 +1178,8 @@
         "REV 3:20"
       ],
       "verified": [
-        "9c5105f5b330efc304801753972d66fb4321abde3146965566599189d96f2fc7"
-      ]
-    },
-    "Rev 4:8": {
-      "sha256": "66cccc4ea0e4987bf75d57e39a1b76f0bab6ffa5220ae0e4a9f8a1cfd2b26dc1",
-      "verses": [
-        "REV 4:8"
-      ],
-      "verified": [
-        "c865679faaeca51621f27481c2299dd0dd1aae21ce9a06fd6f36ca6f3601fdc8"
+        "716949f5d2cf5982ea4e8c83570afa3f57c0ee3dace652afd36affd03579eba4",
+        "7e4070597b643c3fac3a3615ef22df6ee022968905a60fff133b4bfd334bbce0"
       ]
     },
     "Rom 10:13": {
@@ -1391,15 +1189,6 @@
       ],
       "verified": [
         "306f2adde1492ca07cae88156fffbd30727c17bf18ce42e9e2f757bae992d7ed"
-      ]
-    },
-    "Rom 10:8": {
-      "sha256": "9e223348cae66d00f544970117f3443482c9faf399d8553d7e94f1285c1249cb",
-      "verses": [
-        "ROM 10:8"
-      ],
-      "verified": [
-        "0891b656cac492607dfe319ecfdbaf80b1a3f6c1f879c71fb34e176b8de2e698"
       ]
     },
     "Rom 12:18": {
@@ -1417,7 +1206,7 @@
         "ROM 12:19"
       ],
       "verified": [
-        "d3f560639fe2d0d0bc20f61c2bd84241e2758a1ab06b0c944862f1d9d1a03fd0"
+        "164b2fcc7283467288c5c73036918844a1e24046459dbd63ba8d231697f582af"
       ]
     },
     "Rom 12:21": {
@@ -1426,16 +1215,8 @@
         "ROM 12:21"
       ],
       "verified": [
+        "425ceb22a47c890721a68ac99705e570c8637288a45bc4007b16ba2eb8c0cd0c",
         "cca5ddd74b515f04d663d88948c37a11fe55c1b3a1f1e296f096b7b21be7c3aa"
-      ]
-    },
-    "Rom 13:10": {
-      "sha256": "707408f9f42bdfdf875ac250c0f4489f0f92e52b61a97c368b7dc21a7fd12de5",
-      "verses": [
-        "ROM 13:10"
-      ],
-      "verified": [
-        "a983b2659cdb6134fafeeccb2131bb1d6a7d24f5907ca7e48b0d3d15256396f5"
       ]
     },
     "Rom 14:4": {
@@ -1463,25 +1244,16 @@
         "ROM 5:4"
       ],
       "verified": [
-        "eab62d9b1df1185eecaa8f36fe79ca8656770b897c321bae5a2a14238bd633b1"
+        "06b5af2da30d8e731f242d8e6a901d7df691ea7b4de5dbd5516acfe88d0a7d3d"
       ]
     },
-    "Rom 8:17": {
-      "sha256": "ad1be80793bbbbbdf3d2785445d27ab3efb5296218401a281a642bd1db5ef03d",
+    "Rom 5:4": {
+      "sha256": "cc24b269f154435dcb72a7e80ec83174c01a51536fb8dce72ea05f7b2d6c07b1",
       "verses": [
-        "ROM 8:17"
+        "ROM 5:4"
       ],
       "verified": [
-        "e282f1abd8bc92b7c0934a270fdc9aa207b44400a6eb2ca784062326b87bd877"
-      ]
-    },
-    "Titus 1:15": {
-      "sha256": "e9fdbc8b392eb402819c5ac8bf75692810b6333817f9b101847250afd5764329",
-      "verses": [
-        "TIT 1:15"
-      ],
-      "verified": [
-        "36ce155bd0fb27e6b5d5f66897b17cfad8be5afe40f5d8543312581af0ad7a90"
+        "af6c442a195a20597d7a4d0c6682000cf846956ab341cd8344baf9ecad287a9f"
       ]
     }
   }

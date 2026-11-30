@@ -1,0 +1,61 @@
+{
+  "id": "ward-poemen-111",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 111,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 111"
+  },
+  "excerpt": {
+    "text": "A brother said to Abba Poemen, 'Give me a word,' and he said to him, 'As long as the pot is on the fire, no fly nor any other animal can get near it, but as soon as it is cold, these creatures get inside. So it is for the monk; as long as he lives in spiritual activities, the enemy cannot find a means of overthrowing him.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 183,
+      "pdf": 217,
+      "scheme": "printed",
+      "printed_end": 183
+    }
+  },
+  "source_note": null,
+  "teaching": "A monk kept warm by spiritual activity gives the enemy no way in.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "devil-tactics",
+    "zeal"
+  ],
+  "day_themes": [
+    "vigilance",
+    "fervour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

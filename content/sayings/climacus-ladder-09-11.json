@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-09-11",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 11,
+    "abba": null,
+    "label": "Step 9.11"
+  },
+  "excerpt": {
+    "text": "When, after much struggling, you are still unable to extract this thorn, you should apologize to your enemy, even if only in word. Then perhaps you may be ashamed of your long-standing insincerity towards him, and, as your conscience stings you like fire, you may feel perfect love towards him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 48,
+      "pdf": 48,
+      "scheme": "pdf-edition",
+      "printed_end": 48
+    }
+  },
+  "source_note": null,
+  "teaching": "If you cannot uproot resentment, apologize to your enemy, even in word only, and love may follow.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "reconciliation",
+    "healing-rancor"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

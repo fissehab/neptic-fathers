@@ -1,0 +1,61 @@
+{
+  "id": "mark-works-117",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-works-pk",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 117,
+    "paragraph": null,
+    "abba": null,
+    "label": "117"
+  },
+  "excerpt": {
+    "text": "To him who hungers after Christ grace is food; to him who is thirsty, a reviving drink; to him who is cold, a garment; to him who is weary, rest; to him who prays, assurance; to him who mourns, consolation.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 134,
+      "pdf": 90,
+      "scheme": "printed",
+      "printed_end": 134
+    }
+  },
+  "source_note": null,
+  "teaching": "To one who hungers for Christ, grace becomes food, drink, clothing, rest, assurance and comfort.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "grace",
+    "need-for-christ"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "longing-for-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

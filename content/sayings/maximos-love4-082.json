@@ -1,0 +1,61 @@
+{
+  "id": "maximos-love4-082",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 82,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.82"
+  },
+  "excerpt": {
+    "text": "Strive as hard as you can to love every man. If you cannot yet do this, at least do not hate anybody. But even this is beyond your power unless you scorn worldly things.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 111,
+      "pdf": 341,
+      "scheme": "printed",
+      "printed_end": 111
+    }
+  },
+  "source_note": null,
+  "teaching": "Strive to love everyone; if you cannot, at least hate no one, which needs scorn of worldly things.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-before-all",
+    "detachment"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

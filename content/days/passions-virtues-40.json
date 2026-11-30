@@ -1,0 +1,138 @@
+{
+  "id": "passions-virtues-40",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Possessing things without being possessed",
+  "theme": "passions-virtues",
+  "day_theme": "avarice",
+  "sayings": [
+    {
+      "id": "palamas-xenia-031",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-05-06-b",
+      "role": "deepening"
+    },
+    {
+      "id": "brianchaninov-arena-39-p0285",
+      "role": "illumination"
+    },
+    {
+      "id": "shenouda-spirit-p0151",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-051-25",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Gregory Palamas (1296–1359), monk of Mount Athos and archbishop of Thessaloniki, writes to the nun Xenia in a letter of counsel kept in the Philokalia. The Fifty Spiritual Homilies, read in the Church under the name of St Macarius the Egyptian (fourth century), speak of what binds the soul. St Ignatius Brianchaninov (1807–1867), the Russian bishop who gathered the Fathers' teaching for monks of his own day, writes in The Arena. Pope Shenouda III (1923–2012), 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, writes in The Spiritual Man. St Isaac the Syrian, the seventh-century bishop of Nineveh who became a solitary, writes in the Ascetical Homilies. Providence is God's loving care and governance of all things, down to the smallest needs of each person; the world, in these sayings, means not God's creation but the things of this life loved apart from Him.",
+  "meditation": {
+    "meanings": {
+      "palamas-xenia-031": "It is unbelief in God's providence that makes the passions of possessiveness so hard to uproot, because it leads us to put our trust in riches.",
+      "macarius-hom-05-06-b": "Any attachment, small or great, that we do not fight becomes a fetter that weighs the mind down and keeps it from rising to God.",
+      "brianchaninov-arena-39-p0285": "As a speck of dust disturbs the eye, so an apparently small attachment darkens the mind, which is why the Fathers feared even the least sin.",
+      "shenouda-spirit-p0151": "We may possess material things as long as they do not possess us, keeping our heart free of their love and not mourning their loss, for they will not go with us on the last day.",
+      "isaac-hom-051-25": "Whoever accepts loss joyfully for God's sake is pure, whoever does not look down on others for their faults is free, and whoever is moved neither by honour nor by dishonour is dead to the world."
+    },
+    "paragraphs": [
+      "St Gregory Palamas goes to the root of the love of possessions. It is disbelief in God's providence that makes such passions so hard to eradicate, for that disbelief leads us to put our trust in material riches. The Homilies of St Macarius show how the bond works. Whether it is a little thing of the world or a great one, whatever ties a man keeps him down and does not let him rise; whatever passion he does not bravely war against becomes an object of his affection, and holds him fast, a hindrance and a fetter that keeps his mind from going up to God. St Ignatius adds that the size of the thing does not matter. A tiny grain of dust in the eye disturbs our sight, and an apparently insignificant attachment harms our understanding and changes our whole outlook; that is why the Fathers, strong in spirit and body, feared even the least sin. Pope Shenouda describes the freedom asked of those who live among things. You may possess the material, but do not let the material possess you; let it remain outside your heart, use it while inwardly free of its control and its love, and do not mourn the loss of anything worldly, for it will not accompany you on the last day. St Isaac shows the joy of that freedom. Whoever readily and joyfully accepts a loss for God's sake is inwardly pure; whoever does not look down on any man for his defects is truly free; and whoever is neither pleased by honour nor displeased by dishonour is dead to the world and to this life.",
+      "The psalmist does not forbid wealth, but he guards the heart against it, as Pope Shenouda does: [[s1]]. The Lord explains why the guard matters: [[s2]]. A heart tied to things, as St Macarius says, cannot rise; a heart whose treasure is God is free to use things and to let them go.",
+      "Most of us cannot leave everything, and are not asked to. We are asked to notice what holds us: the possession we keep checking on, worry about, or could not bear to lose. St Gregory's remedy is not first to give it away but to trust God's care more than its security. Then a loss, when it comes, can be borne with something of St Isaac's joy."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 61:10",
+        "tr": "brenton",
+        "quote": "if wealth should flow in, set not your heart upon it",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 6:21",
+        "tr": "rsv",
+        "quote": "For where your treasure is, there will your heart be also.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which thing I own would I find hardest to lose, and will I entrust it to God's providence today?",
+  "coherence": {
+    "agreement": "Love of possessions grows from disbelief in providence and chains the mind; we may use things while being inwardly free of them.",
+    "roles": {
+      "core": "St Gregory Palamas gives the core: disbelief in providence makes the passions of possession hard to uproot.",
+      "deepening": "St Macarius deepens it: any attachment, small or great, ties the man down and keeps his mind from rising to God.",
+      "illumination": "St Ignatius' image: a grain of dust in the eye disturbs sight, as a small attachment distorts the mind.",
+      "application": "Pope Shenouda gives the practice: you may possess the material, but do not let it possess you.",
+      "encouragement": "St Isaac encourages: whoever accepts a loss joyfully for God is inwardly pure and truly free."
+    },
+    "no_distortion": "'World' in Macarius, Shenouda and Isaac is the world of the passions; 'body' in Ignatius is the body as God's temple, held by strong Fathers.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about avarice and inner freedom.",
+        "agreement": "Consistent.",
+        "progression": "Principle, mechanism, image, practice, hope.",
+        "voices": "Five Fathers, five buckets, one modern.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Possessing without being possessed.",
+        "agreement": "World is passions throughout.",
+        "progression": "Palamas, Macarius, Ignatius's grain of dust, Shenouda's practice, Isaac (broadens to not judging).",
+        "voices": "Five Fathers, five buckets.",
+        "fit": "309 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Ps 61:10 (Brenton), Mt 6:21 (RSV) fit. Shenouda (1923-2012, 117th Pope) correct; \"world\" gloss sound. No change needed.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

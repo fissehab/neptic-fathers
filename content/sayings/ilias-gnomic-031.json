@@ -1,0 +1,60 @@
+{
+  "id": "ilias-gnomic-031",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 31,
+    "paragraph": null,
+    "abba": null,
+    "label": "31"
+  },
+  "excerpt": {
+    "text": "Do not be angry with a person who unwittingly operates on you like a surgeon. Look rather at the abomination he has removed and, blaming yourself, bless him because through God's grace he has been of such service to you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 37,
+      "pdf": 622,
+      "scheme": "printed",
+      "printed_end": 37
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not resent one who wounds you like a surgeon; blame yourself and bless him for removing what was rotten.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "affliction"
+  ],
+  "day_themes": [
+    "bearing-wrongs",
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

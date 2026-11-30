@@ -1,0 +1,60 @@
+{
+  "id": "gregorys-commandments-100",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-commandments",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 100,
+    "paragraph": null,
+    "abba": null,
+    "label": "100"
+  },
+  "excerpt": {
+    "text": "Like a bee one should extract from each of the virtues what is most profitable. In this way, by taking a small amount from all of them, one builds up from the practice of the virtues a great honeycomb overflowing with the soul-delighting honey of wisdom.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 233,
+      "pdf": 1040,
+      "scheme": "printed",
+      "printed_end": 233
+    }
+  },
+  "source_note": null,
+  "teaching": "Like a bee, take a little of what profits most from every virtue and build up a honeycomb of wisdom.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "virtues-together",
+    "wholeness-of-virtue"
+  ],
+  "day_themes": [
+    "habit"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

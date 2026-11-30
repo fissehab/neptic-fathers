@@ -1,0 +1,61 @@
+{
+  "id": "gregorys-prayer-004",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "So when thoughts invade you, in place of weapons call on the Lord Jesus frequently and persistently and then they will retreat; for they cannot bear the warmth produced in the heart by prayer and they flee as if scorched by fire.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 277,
+      "pdf": 1071,
+      "scheme": "printed",
+      "printed_end": 277
+    }
+  },
+  "source_note": null,
+  "teaching": "When thoughts invade, call on the Lord Jesus often and persistently; they flee the warmth of prayer as if scorched.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "jesus-prayer-against-thoughts",
+    "warmth-of-heart"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": "Opening 'So' is a light connective; the counsel names its own situation (when thoughts invade) and is complete.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

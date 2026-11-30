@@ -1,0 +1,61 @@
+{
+  "id": "symeon-practical-075",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-practical",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 75,
+    "paragraph": null,
+    "abba": null,
+    "label": "75"
+  },
+  "excerpt": {
+    "text": "Through repentance the filth of our foul actions is washed away. After this, we participate in the Holy Spirit, not automatically, but according to the faith, humility and inner disposition of the repentance in which our whole soul is engaged. In addition, we must also have received complete remission of our sins from our spiritual father. For this reason it is good to repent each day, in accordance with the commandment that tells us to do this; for the words, 'Repent, for the kingdom of heaven has drawn near' (Matt. 3:2), indicate that the act of repentance is unending.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 40,
+      "pdf": 899,
+      "scheme": "printed",
+      "printed_end": 40
+    }
+  },
+  "source_note": null,
+  "teaching": "Repentance washes away sin and opens us to the Spirit according to our humility; it should be renewed every day.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "confession-of-thoughts",
+    "sin-and-repentance"
+  ],
+  "day_themes": [
+    "lifelong-repentance",
+    "confession"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

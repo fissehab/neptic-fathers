@@ -1,0 +1,63 @@
+{
+  "id": "peter-discourses-p0222",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-discourses",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "V: Patient Endurance"
+  },
+  "excerpt": {
+    "text": "In short, patient endurance is required before anything can come about; and, once something has come about, it can be sustained and brought to perfection only through such endurance. If it is something good, this virtue assists and guards it; if something evil, it confers relief and strength of soul and does not permit the person being tempted to grow faint-hearted, thus experiencing a foretaste of hell. Patient endurance kills the despair that kills the soul; it teaches the soul to take comfort and not to grow listless in the face of its many battles and afflictions.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 222,
+      "pdf": 769,
+      "scheme": "printed",
+      "printed_end": 222
+    }
+  },
+  "source_note": null,
+  "teaching": "Nothing comes to be or reaches perfection without patient endurance, which guards the good and kills soul-destroying despair.",
+  "senses": {
+    "hell": "hell-despair"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "steadfastness",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "patience",
+    "courage-and-perseverance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

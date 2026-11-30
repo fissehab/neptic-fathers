@@ -1,0 +1,62 @@
+{
+  "id": "theognostos-practice-003",
+  "status": "published",
+  "use": "main",
+  "saint": "theognostos",
+  "speaker": null,
+  "work": "theognostos-practice",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "3"
+  },
+  "excerpt": {
+    "text": "The lower you descend, the higher you ascend; and when, like the psalmist, you regard yourself as nothing before the Lord (cf. Ps. 39:5), then imperceptibly you will grow great. And when you begin to realize that you have nothing and know nothing, then you will become rich in the Lord through practice of the virtues and spiritual knowledge.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 359,
+      "pdf": 591,
+      "scheme": "printed",
+      "printed_end": 359
+    }
+  },
+  "source_note": null,
+  "teaching": "The lower we descend in humility the higher we rise; knowing we have and know nothing makes us rich in God.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-abasement",
+    "poverty-of-spirit"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

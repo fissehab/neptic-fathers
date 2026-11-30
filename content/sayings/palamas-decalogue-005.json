@@ -1,0 +1,60 @@
+{
+  "id": "palamas-decalogue-005",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-decalogue",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "You should strive to have a spiritual father throughout your life and to confess to him every sin and every evil thought and to receive from him healing and remission.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 327,
+      "pdf": 1167,
+      "scheme": "printed",
+      "printed_end": 327
+    }
+  },
+  "source_note": null,
+  "teaching": "Have a spiritual father throughout life, confess to him every sin and evil thought, and receive healing and forgiveness.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "spiritual-guidance",
+    "confession-of-thoughts"
+  ],
+  "day_themes": [
+    "confession",
+    "obedience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

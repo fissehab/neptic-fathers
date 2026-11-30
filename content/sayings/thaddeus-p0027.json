@@ -1,0 +1,60 @@
+{
+  "id": "thaddeus-p0027",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "page",
+    "volume": null,
+    "part": 1,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part One, “The Life of Elder Thaddeus” (the Elder’s own words)"
+  },
+  "excerpt": {
+    "text": "If you wish to preserve this gift of Grace, you must pray to God all the time in order to block oppressive and dark thoughts from your mind and thus preserve the peace and joy which you feel when you are illumined by Grace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 27,
+      "pdf": 27,
+      "scheme": "pdf-edition",
+      "printed_end": 27
+    }
+  },
+  "source_note": null,
+  "teaching": "The gift of grace is kept by praying to God at all times, which blocks dark thoughts and preserves peace and joy.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "constant-prayer",
+    "grace"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

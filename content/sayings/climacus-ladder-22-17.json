@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-22-17",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 22,
+    "paragraph": 17,
+    "abba": null,
+    "label": "Step 22.17"
+  },
+  "excerpt": {
+    "text": "It is not he who depreciates himself who shows humility (for who will not put up with himself?) but he who maintains the same love for the very man who reproaches him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 74,
+      "pdf": 74,
+      "scheme": "pdf-edition",
+      "printed_end": 74
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility is not self-depreciation but keeping the same love for the one who reproaches us.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "false-humility",
+    "humility-toward-neighbor"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": "'It is not he who ... but he who' is a cleft construction; 'It' has no antecedent outside the excerpt.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

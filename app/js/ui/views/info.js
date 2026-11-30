@@ -57,7 +57,7 @@ export function renderAbout() {
     // Fallback when the content (site_text.about) is absent.
     sectionsInto(grid, [
       { title: "Nepsis", paragraphs: ["“Neptic” comes from the Greek nepsis: watchfulness, the sober attention of the heart that keeps guard over the thoughts and turns them to God in prayer."] },
-      { title: "The neptic Fathers", paragraphs: ["The monks and teachers whose writings on watchfulness, prayer and purity of heart were gathered above all in the Philokalia. Each day this app sets three of their sayings side by side on one theme."] },
+      { title: "The neptic Fathers", paragraphs: ["The monks and teachers whose writings on watchfulness, prayer and purity of heart were gathered above all in the Philokalia. Each day this app sets several of their sayings side by side on one theme."] },
       { title: "Our words and theirs", paragraphs: ["The ‘For Meditation’ notes are written for this app as aids to reflection; only the quoted sayings are the words of the Fathers."] },
       { title: "Privacy", paragraphs: ["There is no account and no tracking. Your journal, favorites and history stay on this device and are never uploaded."] },
       { title: "Install it", paragraphs: ["The app installs from the browser, with no app store and no sign-up, and then works offline."], install: true },

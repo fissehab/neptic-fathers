@@ -1,0 +1,140 @@
+{
+  "id": "prayer-33",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Attention, the Soul of Prayer",
+  "theme": "prayer",
+  "day_theme": "attention-in-prayer",
+  "sayings": [
+    {
+      "id": "evagrios-prayer-149",
+      "role": "core"
+    },
+    {
+      "id": "brianchaninov-arena-19-p0159",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-15-13",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0097-c",
+      "role": "application"
+    },
+    {
+      "id": "climacus-ladder-23-43",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Evagrios the Solitary (died 399), a monk of the Egyptian desert at Kellia, writes in his texts On Prayer, preserved in the Philokalia. St Ignatius Brianchaninov (1807–1867), a Russian bishop, writes on attention in The Arena, his book for monks. The Spiritual Homilies that bear the name of St Macarius the Egyptian, probably written in Syria or Mesopotamia in the late fourth or early fifth century, describe prayer through images of daily life. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. St John Climacus, a seventh-century abbot of Sinai, writes in the step of his Ladder of Divine Ascent that deals with pride and with unspeakable thoughts of blasphemy. Attention is the gathering of the whole mind upon God and the words of the prayer; vigilance is the watch kept over the heart, which the Fathers call nepsis.",
+  "meditation": {
+    "meanings": {
+      "evagrios-prayer-149": "Nothing is more essential to prayer than attentiveness, so whoever seeks prayer attentively will find it and should do all he can to acquire attention.",
+      "brianchaninov-arena-19-p0159": "With attention prayer becomes the praying person's own and bears abundant fruit; without it, prayer remains foreign to him and bears thorns and thistles.",
+      "macarius-hom-15-13": "At prayer we should look into the heart and see whether the mind is wholly occupied with the Lord, as a farmer with his farm or a merchant with his goods, or whether our thoughts are being pulled apart.",
+      "thaddeus-p0097-c": "We often pray only with body and lips while our attention is elsewhere, and so the Fathers teach that vigilance and attention must go before prayer.",
+      "climacus-ladder-23-43": "Unclean thoughts assail us at prayer, but if we keep praying to the end they withdraw, for they do not fight those who stand up to them."
+    },
+    "paragraphs": [
+      "Evagrios says it plainly: if you seek prayer attentively you will find it, for nothing is more essential to prayer than attentiveness; so do all you can to acquire it. St Ignatius Brianchaninov explains what is at stake. With attention, prayer becomes the inalienable possession of the one who prays; without it, prayer stays outside him, foreign to him. With attention it bears abundant fruit; without it, thorns and thistles. St Macarius teaches us to look. Go to prayer, observe your heart and mind, and see whether anything hinders your prayer: whether the mind is as wholly occupied with the Lord as the farmer is with his farm, the married man with his wife, the merchant with his goods, or whether you bend your knees while others pluck your thoughts apart. Elder Thaddeus names the common failure without harshness. We pray with our bodies and pronounce the words with our lips, while our being is somewhere else; that is why the Holy Fathers say that vigilance and attention should always go before prayer. St John Climacus gives encouragement for the hour when attention is hardest. Unclean and unspeakable thoughts assail us when we stand in prayer, but if we continue praying to the end they retire at once, for they do not fight those who stand up to them.",
+      "The Lord, taking up the words of the prophet, named the very division Elder Thaddeus describes: [[s1]]. Lips and heart can part company, and attention is what joins them again. The psalmist shows where attention rests when it is gathered: [[s2]]. Eyes turned towards the Lord are not only the remedy for distraction; they are also the protection St John promises, for the One we look to draws our feet out of the snare.",
+      "Most of us know the moment St Macarius describes: kneeling for evening prayers while the mind runs through tomorrow's appointments. It is no reason to stop. We begin again, gently, with the next word, and as St John promises, we stay to the end."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 15:8",
+        "tr": "rsv",
+        "quote": "This people honors me with their lips, but their heart is far from me",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 24:15",
+        "tr": "brenton",
+        "quote": "Mine eyes are continually to the Lord; for he shall draw my feet out of the snare",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I pray today, will I pause first, gather my attention, and keep it on each word to the end?",
+  "coherence": {
+    "agreement": "Nothing is more essential to prayer than attention: with it prayer bears fruit, without it thorns; we must look whether the mind is wholly with the Lord, set attention before prayer, and persevere until intruding thoughts withdraw.",
+    "roles": {
+      "core": "Evagrios gives the teaching: seek prayer attentively and you will find it, for nothing is more essential than attentiveness.",
+      "deepening": "Ignatius deepens it: with attention prayer becomes our own and bears fruit; without it it is foreign to us and bears thorns.",
+      "illumination": "Macarius gives the image: the mind should be as wholly occupied with the Lord as the farmer's with his farm or the merchant's with his goods.",
+      "application": "Thaddeus gives the practice: we often pray with lips while our being is elsewhere, so let vigilance and attention go before prayer.",
+      "encouragement": "Climacus encourages: unclean thoughts assail us at prayer, but if we keep praying to the end they retire."
+    },
+    "no_distortion": "'Attention' is the same in all five: the gathering of the mind on God and the words of prayer.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about attention in prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, why, image, practice, hope.",
+        "voices": "5 different Fathers (evagrios, ignatius-brianchaninov, macarius-homilies, thaddeus-vitovnica, john-climacus); 4 era buckets (egyptian-desert, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 26–75 words, 231 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on attention as the soul of prayer.",
+        "agreement": "Consistent.",
+        "progression": "Seek it; without it thorns; examine the heart as the husbandman his field; Thaddeus diagnoses more than prescribes, but 'attention before prayer' is a counsel; persevere and they retire.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "26-75 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Evagrios On Prayer 149, Arena ch. 19, Macarius Hom. 15.13, Thaddeus, Ladder 23.43 (step on pride and blasphemous thoughts, correct; the consolation is suitable for those troubled by such thoughts). Verses checked: Mt 15:8 RSV (Isaiah quoted by the Lord), Ps 24:15 Brenton. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "mark-law-98",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 98,
+    "paragraph": null,
+    "abba": null,
+    "label": "98"
+  },
+  "excerpt": {
+    "text": "People's approval is the root of shameful desire, just as being reproached for one's evil ways is the root of moderation-not when we hear reproach, but when we accept it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 101,
+      "pdf": 103,
+      "scheme": "printed",
+      "printed_end": 101
+    }
+  },
+  "source_note": null,
+  "teaching": "Human praise is the root of shameful desire, while reproach accepted is the root of moderation.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "people-pleasing",
+    "obedience-to-counsel"
+  ],
+  "day_themes": [
+    "vainglory"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

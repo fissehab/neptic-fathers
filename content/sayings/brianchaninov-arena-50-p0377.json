@@ -1,0 +1,62 @@
+{
+  "id": "brianchaninov-arena-50-p0377",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 50,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 50"
+  },
+  "excerpt": {
+    "text": "Our solitude is in God. In God, our mind and heart can find a safe and calm haven, where neither the waves nor the winds of the sea of life have any effect. Without this, the world that is hostile to God will accompany us into the densest forests, into the gorges of mountains, and into our caves, where it will make us its servants.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 377,
+      "pdf": 377,
+      "scheme": "pdf-edition",
+      "printed_end": 377
+    }
+  },
+  "source_note": null,
+  "teaching": "True solitude is in God; without Him the hostile world follows us even into the wilderness.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "rest-in-god",
+    "inner-stillness"
+  ],
+  "day_themes": [
+    "solitude",
+    "rest-in-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "maximos-various1-008",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-various",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "1.8"
+  },
+  "excerpt": {
+    "text": "The divine Logos, who once for all was born in the flesh, always in His compassion desires to be born in spirit in those who desire Him. He becomes an infant and moulds Himself in them through the virtues. He reveals as much of Himself as He knows the recipient can accept; He does not diminish the manifestation of His own greatness out of lack of generosity but estimates the receptive capacity of those who desire to see Him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 165,
+      "pdf": 401,
+      "scheme": "printed",
+      "printed_end": 166
+    }
+  },
+  "source_note": null,
+  "teaching": "The Word, born once in the flesh, longs to be born in spirit in those who desire Him, as far as each can receive.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "christ-born-in-the-heart",
+    "incarnation"
+  ],
+  "day_themes": [
+    "christ-born-in-us",
+    "longing-for-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "mark-law-045",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-law",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 45,
+    "paragraph": null,
+    "abba": null,
+    "label": "45"
+  },
+  "excerpt": {
+    "text": "By praying for those who wrong us we overthrow the devil; opposing them we are wounded by him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 113,
+      "pdf": 72,
+      "scheme": "printed",
+      "printed_end": 113
+    }
+  },
+  "source_note": null,
+  "teaching": "Praying for those who wrong us defeats the devil; fighting them lets him wound us.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "love-of-enemies",
+    "prayer-for-others"
+  ],
+  "day_themes": [
+    "forgiveness-and-prayer",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

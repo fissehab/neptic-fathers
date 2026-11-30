@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0299",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. III, “On Humility”"
+  },
+  "excerpt": {
+    "text": "To the man who knows humility life is smooth and joyous, and the heart finds all things pleasant. Only to the humble does the Lord reveal Himself in the Holy Spirit, and if we do not humble ourselves we shall not see God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 299,
+      "pdf": 309,
+      "scheme": "printed",
+      "printed_end": 299
+    }
+  },
+  "source_note": null,
+  "teaching": "The humble find life sweet, and God reveals Himself only to the humble; without humility we will not see Him.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-and-knowledge-of-god"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "humility-before-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

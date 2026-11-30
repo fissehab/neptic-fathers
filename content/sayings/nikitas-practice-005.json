@@ -1,0 +1,61 @@
+{
+  "id": "nikitas-practice-005",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-practice",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 1,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "To be troubled by unclean thoughts does not mean that we are already of the devil's party. But when the soul becomes slack, when the intellect, because of our dissolute and unruly life, is filled with turbid and obscure images, and when our practice of the virtues lapses because of our laxity in meditation and prayer, then, even if not actively engaged in evil, we are ranked among those who deliberately crawl in sensual pleasures.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 80,
+      "pdf": 925,
+      "scheme": "printed",
+      "printed_end": 80
+    }
+  },
+  "source_note": null,
+  "teaching": "Unclean thoughts do not make us the devil's; slackness in life, meditation and prayer does.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "thoughts",
+    "lukewarmness"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

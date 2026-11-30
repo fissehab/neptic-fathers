@@ -1,0 +1,140 @@
+{
+  "id": "prayer-25",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Morning and Evening: First-Fruits for God",
+  "theme": "prayer",
+  "day_theme": "morning-prayer",
+  "sayings": [
+    {
+      "id": "climacus-ladder-26-104",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-21-26",
+      "role": "deepening"
+    },
+    {
+      "id": "philimon-discourse-p0348-b",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0066",
+      "role": "application"
+    },
+    {
+      "id": "theophan-sl-67-02",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in the step on discernment of his Ladder of Divine Ascent. Abba Theonas, a married man who became a monk in Egypt, speaks in the twenty-first of St John Cassian's Conferences, where he explains the offering of firstfruits, the first of the harvest that the Law gave to God. Abba Philimon, an Egyptian anchorite and priest, probably of the sixth century, answers a brother troubled by vain fantasies in sleep in A Discourse on Abba Philimon in the Philokalia. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. St Theophan the Recluse (1815–1894), a Russian bishop, writes in letters gathered as The Spiritual Life and How to Be Attuned to It. The forerunner in St John's saying is a demon who lies in wait for the first thought on waking.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-26-104": "An evil spirit tries to defile our first thought on waking, so we should give the first-fruits of the day to the Lord, since the day belongs to whoever takes hold of it first.",
+      "cassian-conf-21-26": "Those who consecrate their first waking thoughts to God, before any thought of business, offer Him the firstfruits of their life through Christ the High Priest, in a figure of the daily resurrection.",
+      "philimon-discourse-p0348-b": "Before sleep we should pray much in the heart, resist evil thoughts and lie down meditating on prayer, so that it stays with us in sleep and speaks with us when we wake.",
+      "thaddeus-p0066": "The Fathers teach that our attention should turn to the Lord immediately on waking and stay united with Him through the whole day.",
+      "theophan-sl-67-02": "Rising a little early to converse with the Lord sets the morning right, and then the whole day goes well."
+    },
+    "paragraphs": [
+      "St John Climacus warns that the struggle of the day begins the moment we wake. An evil spirit he calls the forerunner tries to seize and defile our first thought; so give the first-fruits of your day to the Lord, for the whole day will belong to whoever gets the first start. An experienced monk told him that from his morning he knew the course of the whole day. Abba Theonas shows what this offering is. When we wake and, before admitting any thought of business, consecrate our first thoughts to God, we render Him the firstfruits of our life through the High Priest Jesus Christ, and each waking becomes a figure of the daily resurrection. Abba Philimon turns to the other edge of the day. Before sleep, pray much in the heart and resist evil thoughts; lie down meditating on your prayer, so that it sleeps with you and, when you wake, speaks with you. Elder Thaddeus repeats the teaching of the Fathers: let the attention be on the Lord at the moment of waking, and stay with Him through the day. St Theophan makes it as practical as possible. Go to sleep, wake a little earlier, rise promptly and spend that time in sweet conversation with the Lord; begin the morning rightly, and the whole day will go well.",
+      "The psalter is full of this morning offering: [[s1]]. It gives words for the night as well, spoken by one who knows that sleep itself is in God's keeping: [[s2]]. The prayer we fall asleep with, as Abba Philimon says, is the prayer we wake with, and the day that follows begins already given to God.",
+      "For a parent woken by a child, a worker with an early train, or someone who wakes already anxious, the first moment of the day is rarely quiet. Yet even there one turning of the heart is possible: the sign of the cross, a single sentence to God before reaching for the phone, and at night a few words of prayer in place of a last look at the news."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 5:4",
+        "tr": "brenton",
+        "quote": "In the morning thou shalt hear my voice: in the morning will I wait upon thee, and will look up",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 4:8",
+        "tr": "brenton",
+        "quote": "I will both lie down in peace and sleep: for thou, Lord, only hast caused me to dwell securely",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Tonight, what prayer will I fall asleep with, so that my first waking thought tomorrow belongs to God?",
+  "coherence": {
+    "agreement": "The first thoughts of the day belong to God as first-fruits, and the night is prepared by falling asleep in prayer; the one who begins the morning with the Lord finds the whole day goes well.",
+    "roles": {
+      "core": "Climacus gives the teaching: devote the first-fruits of the day to the Lord, for the day belongs to whoever starts it first.",
+      "deepening": "Theonas (in Cassian) deepens it: consecrating our first waking thoughts is an offering of first-fruits through Christ and a figure of daily resurrection.",
+      "illumination": "Philimon lights it from the evening side: fall asleep meditating on prayer so that it sleeps with you and talks with you when you wake.",
+      "application": "Thaddeus gives the practice: let the attention be on the Lord immediately on waking and stay with Him all day.",
+      "encouragement": "Theophan sends us out: rise a little earlier for sweet conversation with the Lord, and the whole day will go well."
+    },
+    "no_distortion": "Climacus's 'forerunner' spirit and Philimon's 'evil thoughts' are the same assault at the edges of sleep; no shared term changes meaning.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about consecrating waking and sleeping to God.",
+        "agreement": "No tension.",
+        "progression": "Teaching, meaning, evening angle, practice, promise.",
+        "voices": "5 different Fathers (john-climacus, theonas, philimon, thaddeus-vitovnica, theophan-recluse); 4 era buckets (egyptian-desert, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 35–90 words, 305 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on consecrating the first and last thoughts of the day.",
+        "agreement": "Morning first-fruits and evening prayer agree.",
+        "progression": "Forerunner demon, first-fruits as daily resurrection, prayer before sleep, attention on waking, rise early; Philimon's evening counsel sits slightly out of the morning sequence.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "35-90 words; Theonas's long Cassian sentence heavier in tone."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Ladder 26.104 (step on discernment, correct), Cassian 21.26 (Theonas, married layman turned monk, correct), Philimon discourse (pdf 583 read: the brother John asks about vain fantasies in sleep), Thaddeus, Theophan Letter 67. Verses checked: Ps 5:4, Ps 4:8 (file 4:9) Brenton. Changed: context note said Philimon was 'of uncertain date' and lived 'in a cave near Alexandria'; the Philokalia introduction says an Egyptian priest-anchorite probably of the sixth century, cave near the Lavra of the Romans; now 'an Egyptian anchorite and priest, probably of the sixth century, answers a brother troubled by vain fantasies in sleep'. Pastoral paragraph and question are gentle and season-neutral.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

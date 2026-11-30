@@ -1,0 +1,140 @@
+{
+  "id": "humility-28",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Change Yourself First",
+  "theme": "humility",
+  "day_theme": "self-reproach",
+  "sayings": [
+    {
+      "id": "mark-law-63",
+      "role": "core"
+    },
+    {
+      "id": "ilias-gnomic-036",
+      "role": "deepening"
+    },
+    {
+      "id": "neilos-discourse-p0215",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0114",
+      "role": "application"
+    },
+    {
+      "id": "theophan-sl-68-01",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Mark the Monk, a fifth-century ascetic writer, gives his counsel in On the Spiritual Law. Ilias the Presbyter, a Byzantine churchman of the eleventh or twelfth century, collected his short sayings in the Gnomic Anthology of the Philokalia. St Neilos the Ascetic, head of a monastery near Ankyra in Asia Minor, who died about 430, writes in his Ascetic Discourse. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, writes in letters gathered as The Spiritual Life and How to Be Attuned to It. The spiritual workshop is Mark's image for the inner life, where the soul's work is done. Self-reproach, a constant teaching of the Fathers, is taking the blame upon oneself before God rather than laying it on others.",
+  "meditation": {
+    "meanings": {
+      "mark-law-63": "If we attend to our own sins and not to our neighbour's, the inner work of the soul is kept safe from being plundered.",
+      "ilias-gnomic-036": "Repenting before we are asked keeps the whole harvest, and always putting the blame on ourselves gains more than we first sowed.",
+      "neilos-discourse-p0215": "The best answer to those who revile us is quietly to correct in ourselves the faults they blame, for the change puts them to shame.",
+      "thaddeus-p0114": "We are to begin with ourselves and not try to change others, for in working out our own salvation, kind and at peace, we help many around us to be saved.",
+      "theophan-sl-68-01": "When God justifies us in the conscience, the judgments others pass on us count for nothing."
+    },
+    "paragraphs": [
+      "St Mark the Monk gives the teaching in a single line: concern yourself with your own evils and not with those of your neighbour, and your spiritual workshop will not be ransacked. The mind that wanders over other people's faults leaves its own house unguarded. Ilias the Presbyter shows that turning the blame upon oneself is not a loss but a harvest. To repent before we are asked loses nothing; to repent only when asked forfeits half; but always to put the blame on ourselves gains more than we first laid out. St Neilos gives an example from daily life. When critics revile us, the best answer is not an argument but a quiet correction, in ourselves, of the very faults they name, and such a change puts them to shame. Elder Thaddeus draws the conclusion for all our relations: we must begin with ourselves and not try to change others; if we work on our own salvation and strive to be kind, good and at peace, many around us will be saved. St Theophan ends with consolation. Let everyone judge you; if God justifies you in the conscience, their judgments amount to nothing. Neilos and Theophan do not contradict each other: Neilos speaks of faults that are real, which we are to mend; Theophan of verdicts that God does not confirm.",
+      "The Lord asked a question that every one of these sayings repeats: [[s1]]. The log is our own, and only we can take it out. The Apostle Paul shows how Theophan's word is to be understood, for he did not trust even his own good opinion of himself: [[s2]]. The conscience is not our own verdict upon ourselves but the place where the verdict of God is heard, and it speaks most clearly to those who have stopped judging their neighbours.",
+      "In a home or a place of work, the first thought when something goes wrong is often whose fault it was. The Fathers do not ask us to pretend that others never fail. They ask us to look first at our own part, to mend it quietly, and to leave the rest with God, who sees it all."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 7:3",
+        "tr": "rsv",
+        "quote": "Why do you see the speck that is in your brother’s eye, but do not notice the log that is in your own eye?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Cor 4:4",
+        "tr": "rsv",
+        "quote": "I am not aware of anything against myself, but I am not thereby acquitted. It is the Lord who judges me.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I notice someone else's fault today, will I turn first to mending the same fault in myself?",
+  "coherence": {
+    "agreement": "Attend to your own evils rather than your neighbour's; always taking the blame yourself gains more than you sowed, correcting in yourself what critics blame puts them to shame, and beginning with ourselves brings peace to others, while God's verdict in the conscience outweighs all human judgment.",
+    "roles": {
+      "core": "St Mark states it: concern yourself with your own evils and not your neighbour's, and your spiritual workshop will not be ransacked.",
+      "deepening": "St Ilias deepens it: repenting before being asked keeps the harvest, and always putting the blame on yourself gains more than you laid out.",
+      "illumination": "St Neilos lights it with the case of critics: the best way to abash them is quietly to correct in ourselves what they blame.",
+      "application": "Elder Thaddeus applies it: begin with yourself, not with changing others; be kind and quiet, and many around you will be saved.",
+      "encouragement": "St Theophan encourages: let everyone judge you; if God justifies you in the conscience, their judgments amount to nothing."
+    },
+    "no_distortion": "'Blame' is self-accusation (Ilias); 'judge' in Theophan is others' criticism of us, not our condemning of them, and his 'justifies' is God's verdict in the conscience, not self-justification.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five turn correction toward oneself.",
+        "agreement": "Theophan's freedom from others' judgment rests on God's verdict, consistent with self-reproach.",
+        "progression": "Statement, gain, example, practice, consolation; illumination is an example rather than a story.",
+        "voices": "5 different Fathers; 4 era buckets (byzantine-neptic, egyptian-desert, modern, russian-athonite).",
+        "fit": "Sayings of comparable tone, 203 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All are about correcting oneself rather than others; Theophan's encouragement shifts to indifference to others' judgments.",
+        "agreement": "No real tension; Theophan's 'judge' is others judging us, not condemning by us, but it is not the same act as Mark's.",
+        "progression": "Core, Ilias's harvest reasoning, Neilos's example, Thaddeus's practice; the encouragement is consoling but slightly off-line.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Even tone; 18-74 words, 203 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Mark (Law 63), Ilias (Gnomic 36), Neilos, Thaddeus, Theophan (Letter 68) sit well: self-reproach toward one's own faults, God's verdict over men's. Meditation rightly distinguishes Neilos (real faults to mend) from Theophan (verdicts God does not confirm). Verses checked: Mt 7:3 RSV, 1 Cor 4:4 RSV. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

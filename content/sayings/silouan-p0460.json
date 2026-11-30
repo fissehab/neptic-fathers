@@ -1,0 +1,58 @@
+{
+  "id": "silouan-p0460",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XIX, “Reminiscences and Conversations”"
+  },
+  "excerpt": {
+    "text": "There are some who despair, thinking that the Lord will not forgive them their sins. Such thoughts are from the enemy. The Lord is so exceeding merciful that it passes our understanding.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 460,
+      "pdf": 470,
+      "scheme": "printed",
+      "printed_end": 460
+    }
+  },
+  "source_note": null,
+  "teaching": "The thought that God will not forgive comes from the enemy; His mercy is beyond our understanding.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "despair",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

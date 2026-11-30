@@ -1,0 +1,59 @@
+{
+  "id": "macarius-hom-06-03-b",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": 3,
+    "abba": null,
+    "label": "6.3"
+  },
+  "excerpt": {
+    "text": "A man's whole labour should be employed upon his thoughts ; he must cut away the bush of evil thoughts which besets him, and urge himself to God, and not let his thoughts carry him where they like, but collect them when they wander in any direction, distinguishing natural thoughts from bad ones.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 58,
+      "pdf": 114,
+      "scheme": "mason",
+      "printed_end": 58
+    }
+  },
+  "source_note": null,
+  "teaching": "Labor over your thoughts: cut away evil ones, gather them when they wander, and urge yourself toward God.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "weeding-thoughts",
+    "gathering-the-mind"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

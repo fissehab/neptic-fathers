@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0342",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VI, “On the Will of God and on Freedom”"
+  },
+  "excerpt": {
+    "text": "I weep and mourn with pity for mankind. Many people think to themselves, ‘I have sinned much - plundered and killed, used violence, slandered and led a wanton life; and done many other wrong things.” And shame keeps them from the path of repentance. But they forget that in God’s sight all their sins are as drops of water in the sea.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 342,
+      "pdf": 352,
+      "scheme": "printed",
+      "printed_end": 342
+    }
+  },
+  "source_note": null,
+  "teaching": "Shame over great sins keeps many from repentance, yet before God all their sins are like drops in the sea.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "mercy-of-god",
+    "despair"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

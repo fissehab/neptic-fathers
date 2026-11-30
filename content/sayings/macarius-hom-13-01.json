@@ -1,0 +1,59 @@
+{
+  "id": "macarius-hom-13-01",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 13,
+    "paragraph": 1,
+    "abba": null,
+    "label": "13.1"
+  },
+  "excerpt": {
+    "text": "When a man gives God his secret things, that is, his mind and thoughts, not occupying himself elsewhere, nor wandering away, but putting constraint upon himself, then the Lord deems him worthy of mysteries, in greater sanctity and purity, and gives him heavenly food and spiritual drink.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 99,
+      "pdf": 155,
+      "scheme": "mason",
+      "printed_end": 99
+    }
+  },
+  "source_note": null,
+  "teaching": "When we give God our mind and thoughts without wandering, He grants us mysteries and heavenly food.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "gathering-the-mind",
+    "self-compulsion"
+  ],
+  "day_themes": [
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

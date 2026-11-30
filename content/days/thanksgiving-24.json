@@ -1,0 +1,140 @@
+{
+  "id": "thanksgiving-24",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Thanksgiving morning and evening",
+  "theme": "thanksgiving",
+  "day_theme": "evening-thanksgiving",
+  "sayings": [
+    {
+      "id": "mark-nicolas-p0148",
+      "role": "core"
+    },
+    {
+      "id": "theophan-sl-44-02",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0116",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-arsenius-019",
+      "role": "application"
+    },
+    {
+      "id": "antony-character-170",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Mark the Monk, a fifth-century ascetic writer, writes in his Letter to Nicolas the Solitary in the Philokalia. St Theophan the Recluse (1815–1894), a Russian bishop who spent his last years in seclusion, writes in The Spiritual Life and How to Be Attuned to It. Elder Thaddeus of Vitovnica (1914–2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives. St Arsenius the Great (about 354–449), who left the imperial court for the desert of Scetis, is remembered here by his disciple Abba Daniel in the Sayings of the Desert Fathers. On the Character of Men and on the Virtuous Life is a collection of moral sayings printed under St Antony's name in the Philokalia, though its authorship is doubted. Providence is God's loving care governing all things. Forgetfulness, for the Fathers, is the soul's forgetting of God and His gifts, one of the roots of sin.",
+  "meditation": {
+    "meanings": {
+      "mark-nicolas-p0148": "We must keep calling to mind all the blessings God in His love has given us and still gives, lest forgetfulness and laziness make us ungrateful for the rest of our lives.",
+      "theophan-sl-44-02": "When we sense the joy of life we should thank the Lord, who on an earth full of grief because of our sins has still left a place for joy, so that we do not despair.",
+      "thaddeus-p0116": "The birds sing praises to the Lord from early morning without being told, while we frown and pout, and we should follow their example.",
+      "ward-arsenius-019": "When the fruits were ripe Abba Arsenius tasted a very little of each, once, giving thanks to God.",
+      "antony-character-170": "If we go to bed recalling God's blessings and providence with holy thoughts and joy, the soul keeps watch while the body sleeps and goes on glorifying God."
+    },
+    "paragraphs": [
+      "St Mark the Monk asks us to keep a memory that never sleeps: continually and unceasingly call to mind all the blessings which God in His love has bestowed on you in the past and still bestows for the salvation of your soul, and do not let forgetfulness or laziness make you pass the rest of your life uselessly and ungratefully. St Theophan finds such a blessing in something we rarely name: the joy of life. When we sense it, he says, we should thank the Lord that on earth, which is full of grief on account of our sins, He still left a place for joy, so that we would not fall into despair. Elder Thaddeus points to the birds. They begin their song of praise to the Lord at three in the morning and stop only to find food for their young; then they sing again. Nobody tells them to sing; they just do. And we, he says, are always frowning, always pouting; we should follow the example of the birds. Abba Daniel remembered how Abba Arsenius, when he learned that all the fruits were ripe, would ask for some, taste a very little of each, just once, and give thanks to God. The text On the Character of Men, which bears St Antony's name, closes the day. When you go to bed with a contented mind, recall the blessings and generous providence of God and be filled with holy thoughts and great joy; then, while the body sleeps, the soul keeps watch, and even in sleep you go on glorifying the God of all with the full strength of your soul.",
+      "The Psalter gives the shape of such a day: [[s1]]. And at its close the psalmist lies down just as the text on the Character of Men describes: [[s2]].",
+      "A thankful day need not be a pious performance. It can be a word of thanks on waking, a moment of real attention to the first strawberries or the first cup of coffee, and at night, instead of the phone, a quiet remembering of the day's mercies before sleep."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 91:1-2",
+        "tr": "brenton",
+        "quote": "It is a good thing to give thanks to the Lord, and to sing praises to thy name, O thou Most High; to proclaim thy mercy in the morning, and thy truth by night",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 4:8",
+        "tr": "brenton",
+        "quote": "I will both lie down in peace and sleep: for thou, Lord, only hast caused me to dwell securely",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Tonight before I sleep, will I recall three of today's blessings and thank God for each of them?",
+  "coherence": {
+    "agreement": "Thanksgiving fills the day from morning to night: remembering God's blessings, we thank Him for every joy and gift and fall asleep in praise.",
+    "roles": {
+      "core": "St Mark states it: continually call to mind God's blessings, lest life pass uselessly and ungratefully.",
+      "deepening": "St Theophan deepens it: when we feel the joy of life, thank the Lord who left a place for joy in a grieving world.",
+      "illumination": "Elder Thaddeus gives the image: the birds sing praise from early morning while we frown.",
+      "application": "Abba Arsenius gives the example: tasting a little of each ripe fruit, once, giving thanks to God.",
+      "encouragement": "St Antony encourages: go to bed recalling God's blessings, and your soul will glorify Him even in sleep."
+    },
+    "no_distortion": "'Watch' in Antony is the soul's wakefulness to God; 'silence' is holy stillness.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on daily thanksgiving.",
+        "agreement": "Consistent.",
+        "progression": "Principle, joy, image, example, promise.",
+        "voices": "5 Fathers (St Mark the Monk, St Theophan the Recluse, Elder Thaddeus of Vitovnica, St Arsenius the Great, St Antony the Great); 3 buckets (egyptian-desert, modern, russian-athonite).",
+        "fit": "Five sayings of 300 words together, each 38-83 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Thankful remembrance; only Antony is evening-specific and Thaddeus morning.",
+        "agreement": "No tension.",
+        "progression": "Recall blessings, joy as gift, birds, Arsenius tasting fruit, evening thanks.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "38-83 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Five sayings read in full against pool and records (saint/speaker credits checked); context, meanings, meditation and question checked; verses checked in full: Ps 91:1-2, Ps 4:8 (Brenton). Arsenius/Daniel, Antony Character authorship doubt stated. No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W5",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T9",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "peter-treasury-p0138",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Fifth Stage of Contemplation"
+  },
+  "excerpt": {
+    "text": "We should admit our own ignorance in all things, so that by searching and with distrust in our own opinions we may aspire to learn and, at a loss in spite of great knowledge, may realize our own ignorance through recognizing the infinite wisdom of God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 138,
+      "pdf": 702,
+      "scheme": "printed",
+      "printed_end": 138
+    }
+  },
+  "source_note": null,
+  "teaching": "Admit ignorance in all things and distrust your own opinions, so that you keep learning and see the boundless wisdom of God.",
+  "senses": {
+    "knowledge": "knowledge-learning"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-distrust",
+    "self-opinion"
+  ],
+  "day_themes": [
+    "humility-before-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

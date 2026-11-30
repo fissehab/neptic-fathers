@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-16-03",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 16"
+  },
+  "excerpt": {
+    "text": "Put yourself in God’s hands and pray that He put you in the place that He considers best, so that your fate does not hinder you, but instead helps you to attain that blessed life beyond the grave, without dreaming about some splendid lot. After you have made up your mind in this way, wait patiently for the time when God will speak to you. He will speak through the concurrence of circumstances and the will of your parents.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 90,
+      "pdf": 92,
+      "scheme": "printed",
+      "printed_end": 90
+    }
+  },
+  "source_note": null,
+  "teaching": "Put yourself in God's hands without dreaming of a splendid lot, then wait patiently for Him to speak through circumstances.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "surrender-to-god",
+    "providence"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "patience"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

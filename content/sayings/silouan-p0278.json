@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0278",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. I, “Yearning for God”"
+  },
+  "excerpt": {
+    "text": "Life is burdensome without love for God. The soul feels sombre and stale; but with the coming of love her joy passes description.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 278,
+      "pdf": 288,
+      "scheme": "printed",
+      "printed_end": 278
+    }
+  },
+  "source_note": null,
+  "teaching": "Without love for God life is heavy and dull; when that love comes, the soul's joy is beyond words.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "divine-love",
+    "joy"
+  ],
+  "day_themes": [
+    "love-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

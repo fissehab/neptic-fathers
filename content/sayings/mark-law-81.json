@@ -1,0 +1,60 @@
+{
+  "id": "mark-law-81",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 81,
+    "paragraph": null,
+    "abba": null,
+    "label": "81"
+  },
+  "excerpt": {
+    "text": "I have seen ignorant people work with humility, and they became wiser than those who are wise. Another ignorant person, when he heard these people being praised, did not imitate their humility, but rather prided himself on being ignorant and was gripped by arrogance.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 99,
+      "pdf": 101,
+      "scheme": "printed",
+      "printed_end": 99
+    }
+  },
+  "source_note": null,
+  "teaching": "The humble unlearned grow wiser than the wise, but one who prides himself on his ignorance falls into arrogance.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "false-humility",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

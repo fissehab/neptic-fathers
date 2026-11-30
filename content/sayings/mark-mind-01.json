@@ -1,0 +1,58 @@
+{
+  "id": "mark-mind-01",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-mind",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "1"
+  },
+  "excerpt": {
+    "text": "I am fully aware, dear soul, that both you and I, naturally influenced by ignorance, are prone to error and on account of this blame others for our sins, saying that the evil lies outside us. Sometimes we lay the blame on Adam, while at other times Satan, and other times other people. In doing so we imagine that we are waging war against others, while we are really waging war against ourselves.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 176,
+      "pdf": 178,
+      "scheme": "printed",
+      "printed_end": 176
+    }
+  },
+  "source_note": null,
+  "teaching": "Through ignorance we blame Adam, Satan or others for our sins, fighting others while we really fight ourselves.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "responsibility"
+  ],
+  "day_themes": [
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

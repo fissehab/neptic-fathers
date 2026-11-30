@@ -1,0 +1,58 @@
+{
+  "id": "ward-agathon-019",
+  "status": "published",
+  "use": "main",
+  "saint": "agathon",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 19,
+    "paragraph": null,
+    "abba": "agathon",
+    "label": "Agathon 19"
+  },
+  "excerpt": {
+    "text": "The same abba said, 'A man who is angry, even if he were to raise the dead, is not acceptable to God.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 23,
+      "pdf": 57,
+      "scheme": "printed",
+      "printed_end": 23
+    }
+  },
+  "source_note": null,
+  "teaching": "An angry man is not acceptable to God, even if he raised the dead.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "anger",
+    "humility-over-miracles"
+  ],
+  "day_themes": [
+    "anger-and-meekness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,140 @@
+{
+  "id": "stillness-21",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Our Rest Is in God Alone",
+  "theme": "stillness",
+  "day_theme": "kinship-with-god",
+  "sayings": [
+    {
+      "id": "macarius-hom-45-05",
+      "role": "core"
+    },
+    {
+      "id": "maximos-various5-068",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0358",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-sisoes-040",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0166",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "The first saying comes from the Fifty Spiritual Homilies handed down under the name of St Macarius the Egyptian, the work of an unknown master of the late fourth or early fifth century. St Maximos the Confessor (died 662), monk and defender of the faith, writes in his Various Texts in the Philokalia. St Silouan the Athonite (1866-1938), a Russian monk of the Monastery of St Panteleimon on Mount Athos, speaks in the writings gathered by his disciple Archimandrite Sophrony. Abba Sisoes, an elder of Scetis of the late fourth and early fifth centuries who later lived for many years on St Antony's mountain near the Red Sea, speaks in the alphabetical collection of the Sayings of the Desert Fathers. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. Rest here is not bodily ease but the soul's repose in God.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-45-05": "Though God governs all creation, He made His communion and His resting-place in man alone, and the wise soul, having searched all created things, finds rest only in the Lord.",
+      "maximos-various5-068": "It is better to belong to God than to ourselves, for His gifts are given to those who are His.",
+      "silouan-p0358": "The soul that knows the Lord senses her Creator's presence and dwells in Him in great peace and joy, like a beloved son come home after long years in a far country.",
+      "ward-sisoes-040": "We should seek God Himself, and not seek the place where He dwells.",
+      "thaddeus-p0166": "As we let go of worldly cares the Lord lets us feel that He is with us, and in Him, who is peace and joy, father, mother and friend, the soul has everything it needs."
+    },
+    "paragraphs": [
+      "The homilies of St Macarius begin with a marvel. God governs the whole creation, yet He fixed His throne and made communion with none of it except man, in whom He was well pleased to rest. And so the prudent soul, after going the round of all created things, found no rest for herself except in the Lord. There is a kinship between God and man, and the soul is restless until it returns to it. St Maximos draws a plain conclusion: it is better to belong to God than to ourselves, for it is on those who belong to God that the divine gifts are bestowed. To belong only to ourselves is to be our own small resting-place, and it cannot hold us. St Silouan describes what it is to come home. The soul that has come to know the Lord senses the presence of her Creator and dwells in Him in great peace and joy, like a beloved son returning to his father's house after long years in a far country, free at last to talk with his own to his heart's content. Abba Sisoes guards against a quiet mistake: seek God, and do not seek where He dwells. Not the place where He dwells, but God Himself. And Elder Thaddeus sends us out in hope. To the degree that we let go of our worldly cares, the Lord lets us feel that He is with us; He is peace and joy, father, mother and friend, and in Him we have everything.",
+      "The psalmist speaks to his own soul as if calling it home: [[s1]]. And the Lord's parable gives St Silouan's image its fullest form: [[s2]]. The son had only begun to return and was still far off, and the father ran to meet him. The rest the Fathers speak of is not something we reach by our own strength; it is the Father's welcome.",
+      "At the end of a tiring day we look for rest in many places. These Fathers speak of a deeper rest, and they say it is a Person. A few unhurried moments with Him before sleep may give what a long evening of distraction cannot."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 114:7",
+        "tr": "brenton",
+        "quote": "Return to thy rest, O my soul; for the Lord has dealt bountifully with thee",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 15:20",
+        "tr": "rsv",
+        "quote": "But while he was yet at a distance, his father saw him and had compassion, and ran and embraced him and kissed him",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I feel tired and restless today, where will I look for rest, and will I turn to the Lord Himself?",
+  "coherence": {
+    "agreement": "God rests in man alone among creatures and the soul rests in nothing but God; so it is better to belong to Him than to ourselves, to seek Him Himself, and to find in Him the peace and joy of a son come home.",
+    "roles": {
+      "core": "St Macarius states the kinship: God was pleased to rest in man alone, and the soul, having gone round all created things, finds rest only in the Lord.",
+      "deepening": "St Maximos gives the consequence: it is better to belong to God than to ourselves, for His gifts are given to those who are His.",
+      "illumination": "St Silouan lights it with an image: the soul that knows God rests in Him with the joy of a beloved son returned to his father's house.",
+      "application": "Abba Sisoes gives the practice in one line: seek God Himself, and do not seek where He dwells.",
+      "encouragement": "Elder Thaddeus encourages: as we let go of cares the Lord lets us feel that He is with us; He is father, mother and friend, and we have everything in Him."
+    },
+    "no_distortion": "'Rest' is the soul's repose in God (not bodily ease) in Macarius, Silouan and Thaddeus; Thaddeus's 'worldly cares' is the world as passions, not creation.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five speak of the soul belonging to and resting in God.",
+        "agreement": "None bends another; Sisoes's warning against curiosity fits Maximos's 'belong to God'.",
+        "progression": "Kinship stated, its consequence, an image of homecoming, a practice, a promise.",
+        "voices": "Five Fathers; Egyptian desert, Byzantine and modern buckets.",
+        "fit": "Sisoes and Maximos are very short beside Macarius; total length fine."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on our rest and kinship in God.",
+        "agreement": "Consistent.",
+        "progression": "Rest only in the Lord; belong to God; the son returning home; seek God (Sisoes, terse as a practice); let go of cares. Builds.",
+        "voices": "5 different Fathers, 3 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "12-86 words; Sisoes very short."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted, fixed in place. Macarius Hom. 45.5, Maximos Various 5.68, Silouan p. 368, Ward Sisoes 40, Thaddeus p. 166 read. Fixed: Sisoes speaks only of the place where God dwells; the meditation added 'not the method, not the feeling', now 'Not the place where He dwells, but God Himself'. Sisoes's dating made 'late fourth and early fifth centuries' (he died c. 429 after long years at Antony's mountain). Lk 15:20 gloss ('the father ran to meet him') and the closing line that rest is the Father's welcome are sound. Verses read in full: Ps 114:7 (brenton); Lk 15:20 (rsv).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

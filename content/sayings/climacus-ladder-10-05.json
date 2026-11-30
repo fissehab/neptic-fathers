@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-10-05",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": 5,
+    "abba": null,
+    "label": "Step 10.5"
+  },
+  "excerpt": {
+    "text": "He who wants to overcome the spirit of slander, should not ascribe the blame to the person who falls, but to the demon who suggests it. For no one really wants to sin against God, even though we do all sin without being forced to do so.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 49,
+      "pdf": 49,
+      "scheme": "pdf-edition",
+      "printed_end": 49
+    }
+  },
+  "source_note": null,
+  "teaching": "Blame the demon who suggests the sin, not the one who falls, for no one truly wants to sin against God.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "not-judging",
+    "devil-tactics"
+  ],
+  "day_themes": [
+    "not-judging",
+    "love-of-sinners"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,138 @@
+{
+  "id": "prayer-53",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Prayer, the Barometer of the Soul",
+  "theme": "prayer",
+  "day_theme": "prayer-as-self-knowledge",
+  "sayings": [
+    {
+      "id": "theophan-sl-45-01",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0035",
+      "role": "deepening"
+    },
+    {
+      "id": "ilias-gnomic2-116",
+      "role": "illumination"
+    },
+    {
+      "id": "matthew-prayer-p0257",
+      "role": "application"
+    },
+    {
+      "id": "isaiah-guarding-024",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Theophan the Recluse (1815–1894), a Russian bishop who spent his last decades in seclusion, writes in The Spiritual Life and How to Be Attuned to It. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, speaks twice today from Orthodox Prayer Life. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, writes in the later parts of his Gnomic Anthology in the Philokalia. Abba Isaiah of Scetis (died about 490), who left Egypt to live as a recluse near Gaza, writes On Guarding the Intellect. A barometer measures the pressure of the air and so foretells the weather; ostentation is the desire to be seen and admired; the passions are the disordered movements of the soul that the Fathers struggle to heal.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-45-01": "Prayer is a spiritual barometer: as a barometer shows the weight of the air, prayer shows how high or low our spirit has risen in its petition to God.",
+      "matthew-prayer-p0035": "The one who does not pray is content with himself and does not want to be changed, and so without noticing he declines day by day, bound ever more to the earth and to his own ego.",
+      "ilias-gnomic2-116": "No one can pray purely while bound by ostentation and ambition, for their attachments twine round him like ropes and drag his intellect down like a fettered bird.",
+      "matthew-prayer-p0257": "We must examine the motives that move us to pray and the aim we seek, for a sound motive keeps prayer going and a genuine aim keeps it fervent.",
+      "isaiah-guarding-024": "As a ship in a storm needs a pilot, so in this life we need prayer, and a thought full of devotion and love for God rules over the passions."
+    },
+    "paragraphs": [
+      "St Theophan calls prayer a spiritual barometer for self-observation. A barometer tells how light or heavy the air is; prayer shows how high or low our spirit has gone in its petition to God. Fr Matthew the Poor reads the barometer when it has fallen to nothing. A man who does not pray is content with his own condition; he wishes to remain as he is and not be changed, renewed or saved. Without noticing, he goes from bad to worse, the ties that bind him to the earth and the flesh increase, and his ego remains the source of all his desires and ambitions. Ilias the Presbyter shows what drags the needle down even in those who pray. No one can pray purely while held by ostentation and ambition, for the attachments and frivolous thoughts they bring twine round him like ropes and, during prayer, drag his intellect down like a fettered bird trying to fly. Fr Matthew, in another place, turns this into a practice. Prayer is a spiritual work, prompted by motives and justified by its aims, so we must always question the reasons that press us to pray and probe the genuineness of the goal we seek; a sound motive keeps prayer alive, and a genuine aim keeps it fervent and impresses it on our hearts. Abba Isaiah ends with confidence. In storms and squalls we need a pilot, and in this present life we need prayer, for thoughts both good and bad provoke us; but if our thought is full of devotion and love of God, it rules over the passions.",
+      "The psalmist asks God to read the barometer for him, knowing that he cannot see his own heart clearly: [[s1]]. The examination St Theophan and Fr Matthew ask of us is not made alone; it is made before God, who knows. And the psalm of the sailors, who cried to the Lord in their trouble, shows why Abba Isaiah calls prayer our pilot: [[s2]]. The storm of thoughts is real, but it is not stronger than the One to whom we cry.",
+      "A week without prayer can feel quite comfortable, and that is Fr Matthew's warning. When prayer grows hard or empty, it is worth asking simply why I pray, what I hope for, and what ties are pulling me down, and then bringing the answer to God."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 138:23",
+        "tr": "brenton",
+        "quote": "Prove me, O God, and know my heart; examine me, and know my paths",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 106:29",
+        "tr": "brenton",
+        "quote": "And he commands the storm, and it is calmed into a gentle breeze, and its waves are still",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Why do I really pray, and what attachment holds my mind down when I try to rise to God?",
+  "coherence": {
+    "agreement": "Prayer shows how high or low the spirit stands: the one who does not pray is content with himself and slides back, ambition drags the praying mind down like a fettered bird, so we test our motives in prayer; and as a ship has its pilot, prayer steers us through the storm of thoughts.",
+    "roles": {
+      "core": "Theophan gives the teaching: prayer is a spiritual barometer showing how high or low the spirit has gone.",
+      "deepening": "Matthew deepens it: the one who does not pray is content with himself, wishes not to be changed, and recedes day by day.",
+      "illumination": "Ilias gives the image: the passions of ostentation and ambition drag the praying mind down like a fettered bird trying to fly.",
+      "application": "Matthew gives the practice: question your reasons for praying and probe the aim you seek, for sound motives keep prayer alive.",
+      "encouragement": "Isaiah encourages: in the storms of this life prayer is our pilot, and a thought full of love of God rules the passions."
+    },
+    "no_distortion": "'Desires' in Matthew (p0035) are the ego's earthly desires (lust/passion sense); no other saying uses the term.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about prayer as a revealer and guide of the soul's state.",
+        "agreement": "No tension.",
+        "progression": "Clear arc; Isaiah's pilot is hope rather than consolation, so 4.",
+        "voices": "4 different Fathers (theophan-recluse, matthew-poor, ilias-presbyter, isaiah-scetis); 4 era buckets (byzantine-neptic, egyptian-desert, modern, russian-athonite).",
+        "fit": "Sayings of 33–73 words, 272 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on prayer revealing the soul's state; Matthew's deepening is on the non-praying man's unseen decline, close enough.",
+        "agreement": "Consistent.",
+        "progression": "Barometer; the self-content non-praying man; the fettered bird; examine your motives; the pilot. Builds.",
+        "voices": "4 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots; matthew-poor appears twice.",
+        "fit": "33-73 words; comparable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Theophan Letter 45, Matthew the Poor ch. 1 and ch. 16 (two sayings, noted in the context note), Ilias Gnomic 116, Isaiah On Guarding the Intellect 24. Verses checked: Ps 138:23 Brenton, Ps 106:29 Brenton (with 106:28, the sailors' cry). Changed: in Isaiah the pilot is an image for prayer, but the meditation made God 'the Pilot whom Abba Isaiah trusts'; now 'the psalm of the sailors, who cried to the Lord in their trouble, shows why Abba Isaiah calls prayer our pilot'.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

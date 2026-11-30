@@ -1,0 +1,140 @@
+{
+  "id": "repentance-26",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Our sins, drops in the sea of mercy",
+  "theme": "repentance",
+  "day_theme": "against-despair",
+  "sayings": [
+    {
+      "id": "peter-treasury-p0160",
+      "role": "core"
+    },
+    {
+      "id": "macarius-hom-04-24",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0342",
+      "role": "illumination"
+    },
+    {
+      "id": "gregorys-prayer-003-b",
+      "role": "application"
+    },
+    {
+      "id": "climacus-ladder-26-13",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nineveh"
+  ],
+  "context_note": "St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Treasury of Divine Knowledge. The Fifty Spiritual Homilies, read under the name of St Macarius the Egyptian, come from a Greek-speaking monk of the late fourth or early fifth century, probably in Syria or Mesopotamia. St Silouan the Athonite (1866-1938), a Russian monk of the monastery of St Panteleimon on Mount Athos, speaks in writings published by Archimandrite Sophrony. St Gregory of Sinai (died 1346), who taught the prayer of the heart on Mount Athos, writes in his short texts on prayer. St John Climacus, seventh-century abbot of Sinai, writes in the step on discernment of The Ladder of Divine Ascent. Despair here is giving up hope of salvation, which the Fathers count not as humility but as a further wrong. The passions are sinful habits that hold the soul captive.",
+  "meditation": {
+    "meanings": {
+      "peter-treasury-p0160": "Despair after sin adds a further wrong, treating God as powerless, when He who made the whole universe for our sake is surely able to save our soul.",
+      "macarius-hom-04-24": "When the memory of sins leads to despair and sloth so that a man does not turn back, that despair is itself a wrong, for the Lord's kindness is over all mankind.",
+      "silouan-p0342": "Shame over great sins keeps many from repentance, but they forget that in God's sight all their sins are like drops of water in the sea.",
+      "gregorys-prayer-003-b": "God at once forgives everything to those who ask forgiveness in humility and contrition and who call ceaselessly on His holy name.",
+      "climacus-ladder-26-13": "Those humbled by their passions may take courage, for once restored they become physicians and guides for others, able to keep them from falling."
+    },
+    "paragraphs": [
+      "St Peter of Damaskos speaks to one who has fallen: even if you are not what you should be, do not despair. It is bad enough that you have sinned; why wrong God as well by regarding Him as powerless? Is He who for your sake created the great universe incapable of saving your soul? St Macarius names despair for what it is. When the remembrance of sins so takes possession of a man that it leads him to despair, slackness and sloth, so that he does not turn and come to the Lord, that is itself a wrong and an iniquity, for the great kindness of the Lord is over all the race of men. St Silouan weeps with pity for those whom shame keeps from the path of repentance because they think their sins too great: plunder, violence, slander, a wanton life. They forget that in God's sight all their sins are as drops of water in the sea. St Gregory of Sinai shows the way back: God immediately forgives everything to those who ask forgiveness in humility and contrition and who ceaselessly call on His holy name. St John Climacus ends with courage for those humbled by their passions. Even if they fall into every pit and suffer every malady, after their restoration they become physicians, beacons, lamps and pilots for all, able from their own experience to keep their neighbours from falling.",
+      "The Psalmist measures the distance God sets between us and our sins, a distance no despair can close: [[s1]]. And the Apostle gives St Gregory's promise in a single line: [[s2]]. Repentance does not wait until we feel worthy; it begins with calling on the name of the Lord.",
+      "Despair rarely announces itself. It sounds like a quiet voice after the same fall for the hundredth time, saying there is no point in confessing again. St Peter answers it with a question worth carrying through the day: is the God who made the heavens unable to save my soul?"
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 102:12",
+        "tr": "brenton",
+        "quote": "As far as the east is from the west, so far has he removed our transgressions from us.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 10:13",
+        "tr": "rsv",
+        "quote": "every one who calls upon the name of the Lord will be saved",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When the memory of my sins weighs on me today, will I turn it into a call on the name of the Lord?",
+  "coherence": {
+    "agreement": "No sin is greater than God's mercy, so despair is itself a wrong; we come without shame, ask forgiveness and call on His name, and even our falls become a help to others.",
+    "roles": {
+      "core": "St Peter of Damaskos states it: even if you are not what you should be, do not despair, for that wrongs God as if He were powerless.",
+      "deepening": "St Macarius deepens it: despair over remembered sins is itself an iniquity that keeps us from coming to the Lord.",
+      "illumination": "St Silouan gives the picture: shame keeps sinners from repentance, yet before God all their sins are drops of water in the sea.",
+      "application": "St Gregory of Sinai gives the practice: ask forgiveness in humility and contrition and call ceaselessly on His holy name.",
+      "encouragement": "St John Climacus encourages: those humbled by their passions may take courage; once healed they become lamps and physicians for others."
+    },
+    "no_distortion": "'Despair' is despair of salvation; 'passions' in Climacus are the soul's sinful habits; 'physicians' is figurative.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five oppose despair over sin with mercy.",
+        "agreement": "Consistent throughout.",
+        "progression": "Principle, why despair is sin, image, practice, hope.",
+        "voices": "5 Fathers (St Peter of Damaskos, St Macarius the Egyptian, St Silouan the Athonite, St Gregory of Sinai, St John Climacus); 4 buckets (byzantine-neptic, egyptian-desert, modern, sinai-palestine).",
+        "fit": "Five sayings of 280 words together, each 23-78 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All against despair over sin.",
+        "agreement": "No tension.",
+        "progression": "Silouan's sea image now in illumination; Gregory's application is brief but practical; Climacus closes with courage.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "23-78 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Peter of Damaskos (despair wrongs God), Macarius 4.24, Silouan (sins as drops in the sea: against despair, not minimising sin), Gregory of Sinai, Ladder 26.13. Ps 102:12 (Brenton), Rom 10:13 (RSV) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

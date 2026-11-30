@@ -1,0 +1,60 @@
+{
+  "id": "peter-discourses-p0245",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-discourses",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "XI: Discrimination"
+  },
+  "excerpt": {
+    "text": "For just as self-criticism is a form of invisible progress - since it carries us along the right path even though we are unaware of it-so both presumption and self-satisfaction are forms of unseen destruction, since we have turned back without realizing it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 245,
+      "pdf": 788,
+      "scheme": "printed",
+      "printed_end": 245
+    }
+  },
+  "source_note": null,
+  "teaching": "Self-criticism is hidden progress, while presumption and self-satisfaction are hidden ruin, a turning back we do not notice.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "self-opinion"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "discernment"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": "Begins with 'For', the true start of the sentence; it names its own subject and needs no antecedent.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

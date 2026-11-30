@@ -1,0 +1,140 @@
+{
+  "id": "love-27",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Winning a Brother by Kindness",
+  "theme": "love",
+  "day_theme": "winning-a-brother",
+  "sayings": [
+    {
+      "id": "isaac-hom-048-21",
+      "role": "core"
+    },
+    {
+      "id": "ward-macarius-great-039",
+      "role": "deepening"
+    },
+    {
+      "id": "isaiah-disc-05-01",
+      "role": "illumination"
+    },
+    {
+      "id": "climacus-ladder-06-22",
+      "role": "application"
+    },
+    {
+      "id": "ward-joseph-panephysis-004",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. St Macarius the Great (died about 390), the founder of monastic life in Scetis, speaks in the Sayings of the Desert Fathers. Abba Isaiah of Scetis, who later lived as a recluse near Gaza and died about 490, gives counsel to monks living together in his Ascetic Discourses. St John Climacus, seventh-century abbot of Sinai, writes in the step of The Ladder of Divine Ascent on the remembrance of death. Abba Joseph of Panephysis, a hermit of the eastern Nile Delta in the late fourth or early fifth century, answers a brother in the Sayings. Compunction is the piercing of the heart in sorrow for sin and longing for God. To guard one's conscience toward a neighbour is to do and wish him no evil.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-048-21": "To lead someone toward the good, first comfort him in his bodily needs and honour him with words of love, for nothing so moves a man to change as the kindness and honour he receives.",
+      "ward-macarius-great-039": "One evil word can make even the good evil, and one good word can make even the evil good.",
+      "isaiah-disc-05-01": "Do not criticise a brother whose work has turned out badly; think how sad such words would make you, and you will find rest.",
+      "climacus-ladder-06-22": "Do not try to assure everyone in words of your love, but ask God to show them your love without words, or you will have no time left for compunction.",
+      "ward-joseph-panephysis-004": "One who has no strength to bear evil or to labour in charity can at least guard his conscience from every evil toward his neighbour, and he will be saved."
+    },
+    "paragraphs": [
+      "St Isaac teaches how to lead another toward the good: first give comfort to his body and honour him with words of love, for nothing so persuades a man to feel shame and to exchange his evils for what is better as the kindness and honour he receives from you. St Macarius shows the weight of a single word: one evil word makes even the good evil, while one good word makes even the evil good. Abba Isaiah brings this to a monastery kitchen. If a brother cooks something and it turns out badly, do not tell him he has cooked badly, for that is death to your own soul; think instead how sad you would be to hear it, and you will find rest. St John Climacus then seems at first to speak against St Isaac: do not wish to assure everyone in words of your love, but ask God to show them your love without words. The two should not be blurred, but neither are they opposed. Isaac speaks of honouring and comforting one we hope to win for the good; Climacus, writing on the remembrance of death, warns against spending ourselves in professions of affection to all, which leave no time for compunction. Isaac himself, in the same homily, goes on to say that the silent deed has more power to reform others than many words. Abba Joseph ends with mercy for those who feel they can manage none of this. When a brother said he had no strength to bear evil or to work for charity's sake, the old man told him at least to guard his conscience from all evil toward his neighbour, and he would be saved.",
+      "The wise man of the Proverbs knew what St Macarius means: [[s1]]. And the Apostle gives the rule beneath all five sayings: [[s2]]. Kindness here is neither weakness nor flattery; it is the way evil is overcome without our adding to it.",
+      "Many of our failures of love happen at a table: a remark about the food, a sigh over a task done badly, a correction made in front of others. Abba Isaiah's counsel is very simple. Before the word leaves our lips, we can ask how it would sound if it were spoken to us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Prov 15:1",
+        "tr": "brenton",
+        "quote": "a submissive answer turns away wrath: but a grievous word stirs up anger",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 12:21",
+        "tr": "rsv",
+        "quote": "Do not be overcome by evil, but overcome evil with good.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before I correct or criticise someone today, will I first ask how my words would feel if spoken to me?",
+  "coherence": {
+    "agreement": "A brother is won for the good by kindness, not by criticism: first comfort and honour him, speak the good word that turns evil to good, hold back the hurtful remark, let God show him our love without words, and at least keep our conscience clean toward him.",
+    "roles": {
+      "core": "St Isaac gives the teaching: to lead someone to the good, first comfort his body and honour him with words of love, for nothing so persuades a man to change.",
+      "deepening": "St Macarius gives the reason: one evil word makes even the good evil, while one good word makes even the evil good.",
+      "illumination": "Abba Isaiah gives an everyday example: do not tell a brother he has cooked badly; think how it would grieve you, and you will find rest.",
+      "application": "St John Climacus gives the practice: do not keep assuring people of your love in words; ask God to show it to them without words.",
+      "encouragement": "Abba Joseph encourages the one who feels too weak: at least guard your conscience from all evil toward your neighbour, and you will be saved."
+    },
+    "no_distortion": "'Words of love' in Isaac and 'a good word' in Macarius are kindly speech, while Climacus warns only against protestations of affection; there is no contradiction. 'Body' in Isaac is the body cared for (body-temple).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on winning a brother by kindness rather than criticism.",
+        "agreement": "Consistent: the kind word is commended, the hurtful word and empty protestations refused.",
+        "progression": "Teaching, reason, example, practice, a minimum for the weak.",
+        "voices": "Five Fathers from Syria, Egypt and Sinai.",
+        "fit": "Even lengths; Macarius is short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Winning a brother by kindness; Climacus (love without words, ask God to show it) is a different point.",
+        "agreement": "Slight tension: Isaac counsels 'words of love', Climacus warns against assuring love in words.",
+        "progression": "Isaac, Macarius, Isaiah build; Joseph's minimum is a real consolation.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "17-58 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept, marginally; Climacus could be replaced by a concrete practice of gentle correction.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged (writer's flag on Isaac vs Climacus checked). Isaac Hom. 48 read in context (PDF 340): the meditation's claim that Isaac in the same homily says 'the silent deed has more power to reform other men' than words is verbatim there, so the harmonisation with Ladder 6.22 (step on remembrance of death, correctly named) is supported, not invented; the distinction is drawn without blurring. Macarius the Great 39, Isaiah 5, Joseph of Panephysis 4 (offered as mercy for the weak, not minimalism). Prov 15:1 (Brenton), Rom 12:21 (RSV) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

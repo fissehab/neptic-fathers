@@ -1,0 +1,63 @@
+{
+  "id": "peter-treasury-p0162",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "A Short Discourse on the Acquisition of the Virtues and on Abstinence from the Passions"
+  },
+  "excerpt": {
+    "text": "The greater one’s purity, the more clearly one sees how much one sins; and the more one sins, the more benighted one is, even though one may appear to be pure. Again, the more knowledge one has, the more one thinks oneself ignorant; and the more one is ignorant of one’s ignorance and of the shortcomings in one’s spiritual knowledge, the more one thinks one knows.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 162,
+      "pdf": 722,
+      "scheme": "printed",
+      "printed_end": 162
+    }
+  },
+  "source_note": null,
+  "teaching": "The purer one is, the more one sees one's sins; the more one knows, the more one feels ignorant.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "growth-reveals-sin",
+    "self-knowledge"
+  ],
+  "day_themes": [
+    "seeing-ones-sins",
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

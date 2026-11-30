@@ -1,0 +1,62 @@
+{
+  "id": "isaac-hom-004-18-b",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 18,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "If you have something above your daily needs, give it to the poor, and then go with boldness to offer your prayers, that is, to converse with God as a son with his Father. Nothing can bring the heart so near to God as almsgiving, and nothing brings such serenity to the mind as voluntary poverty.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 37,
+      "pdf": 153,
+      "scheme": "printed",
+      "printed_end": 37
+    }
+  },
+  "source_note": null,
+  "teaching": "Give your surplus to the poor and then pray boldly; almsgiving brings the heart near to God, and poverty brings peace.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "almsgiving",
+    "poverty"
+  ],
+  "day_themes": [
+    "almsgiving",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

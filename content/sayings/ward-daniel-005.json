@@ -1,0 +1,61 @@
+{
+  "id": "ward-daniel-005",
+  "status": "published",
+  "use": "main",
+  "saint": "daniel-scetis",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": "daniel",
+    "label": "Daniel 5"
+  },
+  "excerpt": {
+    "text": "One day Abba Daniel and Abba Ammoes went on a journey together. Abba Ammoes said, 'When shall we, too, settle down, in a cell, Father?' Abba Daniel replied, 'Who shall separate us henceforth from God? God is in the cell, and, on the other hand, he is outside also.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 52,
+      "pdf": 86,
+      "scheme": "printed",
+      "printed_end": 52
+    }
+  },
+  "source_note": null,
+  "teaching": "God is present both inside the cell and outside it; nothing can separate us from him.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "stillness",
+    "prayer"
+  ],
+  "subthemes": [
+    "omnipresence",
+    "cell"
+  ],
+  "day_themes": [
+    "keeping-the-cell",
+    "rest-in-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

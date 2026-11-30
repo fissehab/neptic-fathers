@@ -79,3 +79,40 @@ export function makeContent() {
   const themes = { humility: { id: "humility", label: "Humility" }, watchfulness: { id: "watchfulness", label: "Watchfulness" } };
   return { days, sayings, saints, themes, works: {} };
 }
+
+// A five-saying day (DESIGN Addendum H): core, deepening, illumination,
+// application, encouragement. Synthetic words only.
+export const FIVE_DAY = "patience-03";
+export const FIVE_IDS = ["ward-sisoes-010", "mark-law-020", "climacus-ladder-07-05", "isaac-hom-021-03", "silouan-writings-p0101"];
+
+export function addFiveDay(content) {
+  const recs = [
+    ["ward-sisoes-010", "sisoes", "ward", { kind: "saying", number: 10, abba: "sisoes", label: "Abba Sisoes 10" }],
+    ["mark-law-020", "mark-monk", "mark-law", { kind: "chapter", number: 20, label: "20" }],
+    ["climacus-ladder-07-05", "john-climacus", "ladder", { kind: "step", number: 7, paragraph: 5, label: "Step 7" }],
+    ["isaac-hom-021-03", "isaac-syrian", "isaac", { kind: "homily", number: 21, paragraph: 3, label: "Homily 21" }],
+    ["silouan-writings-p0101", "silouan", "silouan", { kind: "chapter", number: 4, label: "ch. 4" }],
+  ];
+  const ord = ["first", "second", "third", "fourth", "fifth"];
+  recs.forEach(([id, saint, work, ref], i) => {
+    content.sayings[id] = { id, saint, speaker: null, work, ref, day: FIVE_DAY, audio: null,
+      excerpt: { text: `A synthetic sentence for the ${ord[i]} of five slots. It has a second sentence.`, page: { pdf: 10 + i } } };
+  });
+  Object.assign(content.saints, {
+    sisoes: { id: "sisoes", name_line: "Abba Sisoes" },
+    "mark-monk": { id: "mark-monk", name_line: "St Mark the Monk" },
+    silouan: { id: "silouan", name_line: "St Silouan the Athonite" },
+  });
+  const roles = ["core", "deepening", "illumination", "application", "encouragement"];
+  content.days[FIVE_DAY] = {
+    id: FIVE_DAY, status: "published", kind: "ordinary", title: "A Synthetic Five-Saying Title",
+    theme: "humility", day_theme: "not-judging",
+    sayings: FIVE_IDS.map((id, i) => ({ id, role: roles[i] })),
+    context_note: "A synthetic context note for five sayings.",
+    meditation: { meanings: {}, paragraphs: ["First synthetic paragraph.", "Second synthetic paragraph.", "Third synthetic paragraph."],
+      scripture: [], fathers: [] },
+    question: "What synthetic question will the five voices leave you with?",
+    audio: { intro: null, notes: null },
+  };
+  return content;
+}

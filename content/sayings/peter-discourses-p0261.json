@@ -1,0 +1,65 @@
+{
+  "id": "peter-discourses-p0261",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-discourses",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "XXII: Joy"
+  },
+  "excerpt": {
+    "text": "For when the intellect is gladdened by the remembrance of God, then it forgets the afflictions of this world, places its hope in Him, and is no longer troubled or anxious. Freedom from anxiety makes it rejoice and give thanks; and the grateful offering of thanks augments the gifts of grace it has received. And as the blessings increase, so does the thankfulness, and so does the pure prayer offered with tears of joy.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 261,
+      "pdf": 801,
+      "scheme": "printed",
+      "printed_end": 261
+    }
+  },
+  "source_note": null,
+  "teaching": "Remembering God gladdens the intellect and frees it from anxiety; joy brings thanksgiving, which increases grace and pure prayer.",
+  "senses": {
+    "tears": "tears-compunction",
+    "world": "world-passions"
+  },
+  "roles": [
+    "core",
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "joy",
+    "freedom-from-cares"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "thankful-remembrance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": "Begins with 'For', the true start of the sentence; it names its own subject and needs no antecedent.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

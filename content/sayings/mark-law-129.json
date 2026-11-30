@@ -1,0 +1,59 @@
+{
+  "id": "mark-law-129",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 129,
+    "paragraph": null,
+    "abba": null,
+    "label": "129"
+  },
+  "excerpt": {
+    "text": "If you wish to be saved, love what is spoken to you in truth, and never heedlessly turn away from criticism.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 104,
+      "pdf": 106,
+      "scheme": "printed",
+      "printed_end": 104
+    }
+  },
+  "source_note": null,
+  "teaching": "If you want to be saved, love truthful words spoken to you and never turn away from correction.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "obedience-to-counsel",
+    "openness-to-elders"
+  ],
+  "day_themes": [
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

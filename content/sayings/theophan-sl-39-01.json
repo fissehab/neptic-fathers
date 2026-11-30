@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-39-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 39,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 39"
+  },
+  "excerpt": {
+    "text": "Provide yourself with only one thing, strong courage: no matter what happens, stay with what you have begun. This alone must now be established and set for life by commitment and by steadfast perseverance. No matter how life goes, whatever successes and failures there are, you should give all of this over to God’s will.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 176,
+      "pdf": 178,
+      "scheme": "printed",
+      "printed_end": 176
+    }
+  },
+  "source_note": null,
+  "teaching": "Arm yourself with one thing, firm courage to persevere in what you began, entrusting all outcomes to God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "steadfastness",
+    "surrender-to-god"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "perseverance-to-the-end"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

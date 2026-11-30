@@ -32,7 +32,8 @@
     "silence": "silence-virtue"
   },
   "roles": [
-    "application"
+    "application",
+    "encouragement"
   ],
   "themes": [
     "stillness",

@@ -1,0 +1,141 @@
+{
+  "id": "repentance-47",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "After a fall, do not panic",
+  "theme": "repentance",
+  "day_theme": "daily-new-beginning",
+  "sayings": [
+    {
+      "id": "theognostos-practice-048",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-057-11",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-25-39",
+      "role": "illumination"
+    },
+    {
+      "id": "peter-treasury-p0116",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0363",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "nineveh"
+  ],
+  "context_note": "St Theognostos, a monk and priest perhaps of the thirteenth or fourteenth century, wrote On the Practice of the Virtues, Contemplation and the Priesthood, preserved in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in his Ascetical Homilies. St John Climacus, seventh-century abbot of Sinai, writes in the step on humility of The Ladder of Divine Ascent. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes a lament in the first person in his Treasury of Divine Knowledge. St Silouan the Athonite (1866-1938), a Russian monk of the monastery of St Panteleimon on Mount Athos, speaks in writings published by his disciple Archimandrite Sophrony. Contrition is the crushed and humbled heart of the penitent; self-reproach is taking the blame for one's own sin before God, without excuse and without despair.",
+  "meditation": {
+    "meanings": {
+      "theognostos-practice-048": "After a fall, do not panic, but through remorse, self-reproach and tears return quickly to your former state.",
+      "isaac-hom-057-11": "To sin shows the weakness of our nature, but to go on in sin shows the audacity of the will, and that is the graver thing.",
+      "climacus-ladder-25-39": "The fallen man stands in prayer without boldness but with persistence, steadying himself with the staff of hope and driving off the dog of despair.",
+      "peter-treasury-p0116": "The sinner laments to his own soul that there is still time to repent and the Lord is calling, and asks why he goes on putting it off.",
+      "silouan-p0363": "The sinful soul fears death because it does not know how greatly the Lord loves, for He rejoices at a sinner's return and forgives the moment we ask, even at death's door."
+    },
+    "paragraphs": [
+      "St Theognostos speaks to one who has fallen from a higher state: do not become panic-stricken, but through remorse, grief, rigorous self-reproach and above all through tears shed in a contrite spirit, correct yourself and return quickly to your former condition. St Isaac shows why the return must be quick. The grievous thing is not so much to commit sin as to continue in it; the first shows the feebleness of our nature, the second the audacity of the will. St John Climacus paints the fallen man at prayer: crushed, standing without boldness but with praiseworthy persistence, like one who is shattered, steadying himself with the staff of hope and using it to drive off the dog of despair. St Peter of Damaskos gives us words for that moment, a lament spoken to his own soul. Woe is me; why should I destroy myself so wrongly? I still have time for repentance; the Lord is calling me; shall I put it off? How long, my soul, will you remain in your sins? St Silouan ends with the deepest consolation. The sinful soul fears death because it thinks the Lord will not forgive, but that is only because it does not know how greatly He loves us. The Lord not only forgives but rejoices exceedingly at the return of a sinner; even at death's door, the moment we ask, we receive forgiveness.",
+      "The prophet Micah speaks as St Theognostos would have us speak after a fall: [[s1]]. And the Lord Himself describes the joy St Silouan knew: [[s2]]. That joy waits at the end of every return, however often we have fallen.",
+      "The temptation after a fall is often to wait: to let a few days pass before praying again, to put off confession until we feel better about ourselves. St Isaac and St Peter warn that the delay itself is the danger. The road back is short when it is taken at once, and the One who waits at the end of it is not angry but glad."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mic 7:8",
+        "tr": "brenton",
+        "quote": "Rejoice not against me, mine enemy; for I have fallen yet shall arise",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 15:7",
+        "tr": "rsv",
+        "quote": "there will be more joy in heaven over one sinner who repents than over ninety-nine righteous persons who need no repentance",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "If I fall today, will I turn back to God at once, without panic and without putting it off?",
+  "coherence": {
+    "agreement": "After a fall we neither panic nor stay down: the danger is persisting, so we return at once in contrition and hope, and the Lord rejoices to receive us.",
+    "roles": {
+      "core": "St Theognostos states it: when you fall, do not panic, but through remorse, self-reproach and tears return quickly to your former state.",
+      "deepening": "St Isaac gives the reason for haste: to sin is weakness of nature, but to continue in it is audacity of the will.",
+      "illumination": "St John Climacus gives the image: the fallen stands in prayer without boldness but with persistence, leaning on the staff of hope to drive off the dog of despair.",
+      "application": "St Peter of Damaskos gives the practice: speak to your own soul, I still have time, the Lord calls me; how long will I put off repentance?",
+      "encouragement": "St Silouan encourages: the Lord not only forgives but rejoices at a sinner's return; the moment you ask, you receive."
+    },
+    "no_distortion": "'Fall' is a fall into sin; 'tears' are compunction; 'despair' is giving up on mercy; 'fear' in Silouan is fear of death.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on returning promptly after a fall.",
+        "agreement": "Consistent: haste without panic, grounded in hope.",
+        "progression": "Principle, reason, image, self-exhortation, joy.",
+        "voices": "5 Fathers (St Theognostos, St Isaac the Syrian, St John Climacus, St Peter of Damaskos, St Silouan the Athonite); 4 buckets (byzantine-neptic, modern, sinai-palestine, syriac).",
+        "fit": "Five sayings of 244 words together, each 36-80 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Rising after a fall; Peter's self-address is on procrastination, used as a rousing practice.",
+        "agreement": "No tension.",
+        "progression": "Theognostos now the clear core; Isaac's why, Climacus's staff of hope, Silouan's assurance.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "36-80 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Theognostos 48, Isaac Hom. 57, Ladder 25.39 (step on humility, correct), Peter of Damaskos lament, Silouan (forgiveness at death's door). Mic 7:8 (Brenton), Lk 15:7 (RSV) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

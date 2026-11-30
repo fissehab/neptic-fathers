@@ -1,0 +1,62 @@
+{
+  "id": "gregorys-commandments-038",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-commandments",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 38,
+    "paragraph": null,
+    "abba": null,
+    "label": "38"
+  },
+  "excerpt": {
+    "text": "As the firstfruits of future chastisement are secretly present in the souls of sinners, so the foretaste of future blessings is present and experienced in the hearts of the righteous through the activity of the Spirit. For a life lived virtuously is the kingdom of heaven, just as a passion-embroiled state is hell.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 219,
+      "pdf": 1029,
+      "scheme": "printed",
+      "printed_end": 219
+    }
+  },
+  "source_note": null,
+  "teaching": "The virtuous life is already the kingdom of heaven, and a life entangled in passions already a foretaste of hell.",
+  "senses": {
+    "hell": "eternal-torment"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "kingdom-drawn-near",
+    "signs-of-the-kingdom"
+  ],
+  "day_themes": [
+    "dispassion"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "thaddeus-p0075",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 2, “On Family Life”"
+  },
+  "excerpt": {
+    "text": "When a parent needs to discipline a child, the child must feel that behind the strictness there is love. It is a great mistake to punish children as soon as they do something wrong, for nothing is achieved that way.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 75,
+      "pdf": 75,
+      "scheme": "pdf-edition",
+      "printed_end": 75
+    }
+  },
+  "source_note": null,
+  "teaching": "A child disciplined must feel love behind the strictness; punishing at every fault achieves nothing.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "correction-without-anger"
+  ],
+  "day_themes": [
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

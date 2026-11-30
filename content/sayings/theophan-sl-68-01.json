@@ -1,0 +1,58 @@
+{
+  "id": "theophan-sl-68-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 68,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 68"
+  },
+  "excerpt": {
+    "text": "Let everyone judge you, but if God justifies you in the conscience, these judgments will amount to nothing.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 279,
+      "pdf": 281,
+      "scheme": "printed",
+      "printed_end": 279
+    }
+  },
+  "source_note": null,
+  "teaching": "If God justifies us in conscience, the judgments of others count for nothing.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "indifference-to-opinion",
+    "god-sees"
+  ],
+  "day_themes": [
+    "bearing-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

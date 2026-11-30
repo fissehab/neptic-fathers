@@ -1,0 +1,140 @@
+{
+  "id": "prayer-42",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Patient Prayer: Sowing in Hope",
+  "theme": "prayer",
+  "day_theme": "perseverance-in-prayer",
+  "sayings": [
+    {
+      "id": "climacus-ladder-28-60",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0175",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-025-11",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-1-51-p0257",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0101",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in the step on prayer of his Ladder of Divine Ascent. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the twenty-fifth of his Ascetical Homilies. Unseen Warfare is the Orthodox reworking of a book by the Italian priest Lorenzo Scupoli, adapted by St Nicodemus the Hagiorite and revised by St Theophan the Recluse; here it speaks of the Jesus Prayer in the heart. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. A devout coercion of God, in St John's bold phrase, is the loving persistence that keeps asking until God answers.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-28-60": "Whoever keeps constant hold of the staff of prayer will not stumble, or if he does his fall will not be fatal, for prayer is a devout constraint upon God.",
+      "matthew-prayer-p0175": "A fruitful life of prayer does not come suddenly but by slow, sure steps and long patient struggle, and any progress is enough, however slow and however dark the world may seem.",
+      "isaac-hom-025-11": "Long-suffering in prayer bears the fruit of life, and whoever prays should remember the ploughman who sows in hope, for God will reward the entreaty according to His promise.",
+      "unseen-warfare-1-51-p0257": "We should set no deadline for progress in prayer but resolve simply to keep working, knowing that months and years may pass before success begins to show.",
+      "thaddeus-p0101": "The Lord never tires of our turning to Him for help, only of our sins, and He wants us to pour out our hearts to Him at all times."
+    },
+    "paragraphs": [
+      "St John Climacus gives prayer the image of a staff. Whoever keeps constant hold of it will not stumble, and even if he does, his fall will not be fatal; for prayer, he says boldly, is a devout coercion of God. Fr Matthew the Poor warns that such a staff is not grasped in a day. We should not expect blessings to fall on us suddenly, but make our way with slow and sure steps, through long and disciplined struggle, patience and constraint; it is enough to make progress, however slow it seems and however dark the world around our faith may appear. St Isaac the Syrian gives the picture for this patience. From long-suffering in prayer the fruit of life arises, and expectation is a firm helper; when you pray, bring to mind the ploughman who sows in hope. He who returns the ploughman's seed twofold, and who esteems the seeking of His Kingdom above all temporal things, will Himself reward your entreaty according to His promise. Unseen Warfare puts it as a plain rule. Do not set a time for your advancement in this prayer; be determined to do one thing only, to work and keep working, for months and years will pass before you see the beginnings of success. Elder Thaddeus gives the consolation that makes such patience possible. The Lord is not tired of hearing us complain; He is tired of our sins, not of our turning to Him for help. He wants us to call on Him always and to pour out our hearts to Him.",
+      "The psalm of the returning exiles sings the ploughman's hope that St Isaac describes: [[s1]]. The sowing is often done in tears, and for a long time nothing seems to grow; the harvest belongs to God's time. The Lord promised His disciples the same fruit of patience: [[s2]]. Not quick success but endurance is what He asks, and through it He gives life.",
+      "In a marriage, in raising children, in caring for an ageing parent, we already know that what matters most grows slowly. Prayer is the same. Someone who has prayed faithfully for years without seeing much has not prayed in vain; the seed is in the ground, and the Lord who keeps it does not grow weary of our calling."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 125:5",
+        "tr": "brenton",
+        "quote": "They that sow in tears shall reap in joy",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 21:19",
+        "tr": "rsv",
+        "quote": "By your endurance you will gain your lives",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where have I been demanding quick results in prayer, and can I instead keep sowing patiently in hope?",
+  "coherence": {
+    "agreement": "Prayer grows slowly and must be held with patience: whoever keeps hold of it will not fall fatally; like the ploughman we sow in hope, set no deadline, keep working, and the Lord never tires of our calling.",
+    "roles": {
+      "core": "Climacus gives the teaching: whoever keeps hold of the staff of prayer will not stumble, or not fatally.",
+      "deepening": "Matthew deepens it: a fruitful life of prayer comes not suddenly but by slow, sure steps and long patience.",
+      "illumination": "Isaac gives the image: when you pray, remember the ploughman who sows in hope; God will return the seed.",
+      "application": "Unseen Warfare gives the practice: set no time-frame for progress; resolve only to work, for months and years may pass.",
+      "encouragement": "Thaddeus encourages: the Lord is tired of our sins, never of our turning to Him for help."
+    },
+    "no_distortion": "No ambiguous term shared; 'progress' means growth in prayer in all five.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about patient perseverance in prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, slowness, image, practice, consolation.",
+        "voices": "5 different Fathers (john-climacus, matthew-poor, isaac-syrian, nicodemus-hagiorite, thaddeus-vitovnica); 4 era buckets (modern, russian-athonite, sinai-palestine, syriac).",
+        "fit": "Sayings of 32–75 words, 261 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on patient, persevering prayer.",
+        "agreement": "Consistent.",
+        "progression": "Staff of prayer; slow sure steps; ploughman sowing in hope; no time-frame; He is not tired of us. Builds.",
+        "voices": "5 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "32-75 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Ladder 28.60 ('devout coercion' explained in the context note), Matthew the Poor ch. 8, Isaac Hom. 25, Unseen Warfare I.51, Thaddeus. Verses checked: Ps 125:5 Brenton (psalm of the return from captivity), Lk 21:19 RSV. Changed: Matthew says 'patience and constraint' (self-compulsion); the meditation had 'restraint', corrected.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

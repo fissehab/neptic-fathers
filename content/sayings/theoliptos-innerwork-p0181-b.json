@@ -1,0 +1,64 @@
+{
+  "id": "theoliptos-innerwork-p0181-b",
+  "status": "published",
+  "use": "main",
+  "saint": "theoliptos",
+  "speaker": null,
+  "work": "theoliptos-innerwork",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Inner Work in Christ and the Monastic Profession"
+  },
+  "excerpt": {
+    "text": "Concentrated mindfulness of God is followed by love and joy: 'I remembered God, and I rejoiced', writes the Psalmist (Ps. 77:3. LXX). Pure prayer is followed by divine knowledge and compunction; again the Psalmist writes, 'On whatever day I call upon Thee, behold, I shall know that Thou art my God' (Ps. 56:9. LXX); and, The offering acceptable to God is a contrite spirit' (Ps. 51:17).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 181,
+      "pdf": 1003,
+      "scheme": "printed",
+      "printed_end": 181
+    }
+  },
+  "source_note": null,
+  "teaching": "Mindfulness of God brings love and joy, and pure prayer brings knowledge of God and compunction.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core",
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "repentance"
+  ],
+  "subthemes": [
+    "joy",
+    "compunction"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "pure-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

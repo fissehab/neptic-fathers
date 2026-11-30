@@ -1,0 +1,61 @@
+{
+  "id": "ward-moses-instructions-006",
+  "status": "published",
+  "use": "main",
+  "saint": "moses-black",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": "moses",
+    "label": "Moses, Instructions 6"
+  },
+  "excerpt": {
+    "text": "The old man was asked, 'What should a man do in all the temptations and evil thoughts that come upon him?' The old man said to him, 'He should weep and implore the goodness of God to come to his aid, and he will obtain peace if he prays with discern- ment.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 142,
+      "pdf": 176,
+      "scheme": "printed",
+      "printed_end": 142
+    }
+  },
+  "source_note": null,
+  "teaching": "In temptation and evil thoughts, weep and implore God's help, and pray with discernment for peace.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "crying-to-god",
+    "temptation"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "tears-and-mourning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

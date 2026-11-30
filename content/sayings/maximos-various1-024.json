@@ -1,0 +1,59 @@
+{
+  "id": "maximos-various1-024",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-various",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 24,
+    "paragraph": null,
+    "abba": null,
+    "label": "1.24"
+  },
+  "excerpt": {
+    "text": "If God suffers in the flesh when He is made man, should we not rejoice when we suffer, for we have God to share our sufferings? This shared suffering confers the kingdom on us. For he spoke truly who said, ‘If we suffer with Him, then we shall also be glorified with Him’ (Rom. 8:17).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 170,
+      "pdf": 405,
+      "scheme": "printed",
+      "printed_end": 170
+    }
+  },
+  "source_note": null,
+  "teaching": "Since God suffered in the flesh, we can rejoice in suffering, sharing it with Him unto glory.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "glory-through-suffering",
+    "co-crucifixion"
+  ],
+  "day_themes": [
+    "patience",
+    "bearing-the-cross"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

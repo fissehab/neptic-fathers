@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-048-10",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 48,
+    "paragraph": 10,
+    "abba": null,
+    "label": "48"
+  },
+  "excerpt": {
+    "text": "A small cloud is wont to cover the disk of the sun, but after the cloud has passed, the sun shines very brilliantly; so a little despondency is wont to cover the soul, but the joy that follows is great.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 233,
+      "pdf": 337,
+      "scheme": "printed",
+      "printed_end": 233
+    }
+  },
+  "source_note": null,
+  "teaching": "A little despondency covers the soul like a cloud, but great joy follows it.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "joy",
+    "dejection"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "joyful-sorrow"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "climacus-ladder-04-36",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 36,
+    "abba": null,
+    "label": "Step 4.36"
+  },
+  "excerpt": {
+    "text": "At the gate of your heart place strict and unsleeping guards. Control your wandering mind in your distracted body. Amidst the actions and movements of your limbs, practise mental quiet (hesychia). And, most paradoxical of all, in the midst of commotion be unmoved in soul. Curb your tongue which rages to leap into arguments. Seventy times seven in the day wrestle with this tyrant.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 18,
+      "pdf": 18,
+      "scheme": "pdf-edition",
+      "printed_end": 18
+    }
+  },
+  "source_note": null,
+  "teaching": "Guard the gate of the heart, keep the mind still amid activity, and wrestle constantly with the tongue.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "stillness"
+  ],
+  "subthemes": [
+    "guarding-the-heart",
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "hesychia"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

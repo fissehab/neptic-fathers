@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-23-03",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 23,
+    "paragraph": 3,
+    "abba": null,
+    "label": "Step 23.3"
+  },
+  "excerpt": {
+    "text": "Let all of us who wish to avoid this pit listen: this passion often finds food in gratitude, for at first it does not shamelessly advise us to deny God. I have seen people who thank God with their mouth but mentally magnify themselves. And this is confirmed by that Pharisee who said ironically: God, I thank Thee.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 76,
+      "pdf": 76,
+      "scheme": "pdf-edition",
+      "printed_end": 76
+    }
+  },
+  "source_note": null,
+  "teaching": "Pride can feed on gratitude, thanking God with the lips while magnifying oneself inwardly.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "pride-of-mind",
+    "hypocrisy"
+  ],
+  "day_themes": [
+    "pride-and-humility",
+    "gratitude-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

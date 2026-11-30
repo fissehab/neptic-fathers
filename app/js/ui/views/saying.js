@@ -1,11 +1,12 @@
 // /s/<id>/ (DESIGN §2.2, 02_ui_ux §3): the saying in full, its citation,
-// [Listen] [Save] [Share] [Image], "One of three voices on <theme>" with the
-// other two linked, and a link to the whole day. Never the meditation.
+// [Listen] [Save] [Share] [Image], "One of three voices on <theme>" (or "One of
+// five voices") with the others linked, and a link to the whole day. Never the meditation.
 
 import { h, icon, ornament } from "../dom.js";
 import { ctx, href, dayThemeWords, sayingHeading, sayingFigure, favButton, openShare, prepareShare, cardAvailable, saveImage, backLink } from "../blocks.js";
 import { sayingSnapshot, possessive } from "../format.js";
 import { audio, unitsFor } from "../services.js";
+import { NUMERALS, countWord } from "../../core/roles.js";
 
 export function renderSaying(saying) {
   const store = ctx.store;
@@ -40,11 +41,12 @@ export function renderSaying(saying) {
   art.append(actions);
 
   if (day && store.isLive(day)) {
+    const all = store.sayingsOfDay(day);
     const voices = h("section", { class: "voices-block", "aria-labelledby": "voices-h" },
-      h("h2", { id: "voices-h", class: "label" }, `One of three voices on ${store.themeLabel(day.theme).toLowerCase()}`));
+      h("h2", { id: "voices-h", class: "label" }, `One of ${countWord(all.length)} voices on ${store.themeLabel(day.theme).toLowerCase()}`));
     const ol = h("ol", { class: "rows" });
-    store.sayingsOfDay(day).forEach(({ saying: s }, i) => {
-      const n = ["I", "II", "III"][i];
+    all.forEach(({ saying: s }, i) => {
+      const n = NUMERALS[i];
       const name = store.displayName(s);
       ol.append(h("li", null, s.id === saying.id
         ? h("span", { class: "row" }, h("span", { class: "row-title" }, `${n} · ${name}`), h("span", { class: "row-meta" }, "This saying"))

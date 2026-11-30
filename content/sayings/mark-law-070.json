@@ -1,0 +1,59 @@
+{
+  "id": "mark-law-070",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-law",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 70,
+    "paragraph": null,
+    "abba": null,
+    "label": "70a"
+  },
+  "excerpt": {
+    "text": "He who toils unwillingly grows poor in every way, while he who presses ahead in hope is doubly rich.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 115,
+      "pdf": 73,
+      "scheme": "printed",
+      "printed_end": 115
+    }
+  },
+  "source_note": null,
+  "teaching": "Labour done grudgingly impoverishes; labour carried on in hope makes doubly rich.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "hope",
+    "zeal"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "fervour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

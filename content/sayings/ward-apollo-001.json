@@ -1,0 +1,59 @@
+{
+  "id": "ward-apollo-001",
+  "status": "published",
+  "use": "main",
+  "saint": "apollo-scetis",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "apollo",
+    "label": "Apollo 1"
+  },
+  "excerpt": {
+    "text": "There was in the Cells an old man called Apollo. If someone came to find him about doing a piece of work, he would set out joyfully, saying, 'I am going to work with Christ today, for the salvation of my soul, for that is the reward he gives.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 36,
+      "pdf": 70,
+      "scheme": "printed",
+      "printed_end": 36
+    }
+  },
+  "source_note": null,
+  "teaching": "Helping another with his work is joyful labour done with Christ for one's salvation.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "joy",
+    "community"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

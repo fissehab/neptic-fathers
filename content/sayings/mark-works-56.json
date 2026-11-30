@@ -1,0 +1,59 @@
+{
+  "id": "mark-works-56",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-works",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 56,
+    "paragraph": null,
+    "abba": null,
+    "label": "56"
+  },
+  "excerpt": {
+    "text": "Grace never ceases to secretly help us but it is up to us, as far as it lies within our own power, to do good or not to do good. Grace first rouses the conscience in a manner that conforms to God's wishes; that is how even evildoers have repented and come to please God. Again, grace may be hidden in a neighbor's advice.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 119,
+      "pdf": 121,
+      "scheme": "printed",
+      "printed_end": 119
+    }
+  },
+  "source_note": null,
+  "teaching": "Grace always secretly helps us, rousing conscience and speaking through others, yet the choice to do good is ours.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "hidden-work-of-grace",
+    "free-will"
+  ],
+  "day_themes": [
+    "grace-and-free-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

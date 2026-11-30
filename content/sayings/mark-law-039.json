@@ -1,0 +1,60 @@
+{
+  "id": "mark-law-039",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-law",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 39,
+    "paragraph": null,
+    "abba": null,
+    "label": "39"
+  },
+  "excerpt": {
+    "text": "Cease rebuking a man who has stopped sinning and who has repented. If you say that you are rebuking him in God's name, first reveal the evils in yourself.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 113,
+      "pdf": 71,
+      "scheme": "printed",
+      "printed_end": 113
+    }
+  },
+  "source_note": null,
+  "teaching": "Stop rebuking one who has repented; if you claim to rebuke for God, first reveal your own evils.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "not-judging",
+    "own-sins"
+  ],
+  "day_themes": [
+    "not-judging",
+    "correction-without-anger"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

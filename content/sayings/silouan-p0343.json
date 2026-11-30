@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0343",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VI, “On the Will of God and on Freedom”"
+  },
+  "excerpt": {
+    "text": "Not everyone can be an emperor or a prince; not everyone can be a patriarch or an abbot, or a leader; but in every walk of life we can love God and be pleasing to Him, and only this is important. And the man who loves God most in this world will have the most glory in the Kingdom.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 343,
+      "pdf": 353,
+      "scheme": "printed",
+      "printed_end": 343
+    }
+  },
+  "source_note": null,
+  "teaching": "Not all can lead, but in every walk of life we can love and please God, which alone matters.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-before-all",
+    "divine-love"
+  ],
+  "day_themes": [
+    "love-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

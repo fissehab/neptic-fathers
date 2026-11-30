@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-07-43",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": 43,
+    "abba": null,
+    "label": "Step 7.43"
+  },
+  "excerpt": {
+    "text": "I have seen shameless petitioners and beggars with clever words soon incline even the hearts of kings to compassion. And I have seen men poor and needy in virtue, with words not clever but rather humble, vague and stumbling, call shamelessly and persistently from the depths of a desperate heart upon the Heavenly King and by their violence force His inviolable nature and compassion.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 41,
+      "pdf": 41,
+      "scheme": "pdf-edition",
+      "printed_end": 41
+    }
+  },
+  "source_note": null,
+  "teaching": "Humble, stumbling but persistent prayer from a desperate heart moves God as beggars move kings.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "perseverance-in-prayer",
+    "crying-to-god"
+  ],
+  "day_themes": [
+    "humility-in-prayer",
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

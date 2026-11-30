@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0103-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 7, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "We should say the words of the prayers knowing that the Lord sees us and that He is listening to us. When something “moves” in the heart while we are at prayer, we should hold on to it and try to preserve that feeling.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 103,
+      "pdf": 103,
+      "scheme": "pdf-edition",
+      "printed_end": 103
+    }
+  },
+  "source_note": null,
+  "teaching": "We should pray knowing the Lord sees and hears us, and hold on to any movement of the heart during prayer.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "presence-of-god",
+    "warmth-of-heart"
+  ],
+  "day_themes": [
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

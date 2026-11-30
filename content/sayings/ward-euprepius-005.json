@@ -1,0 +1,63 @@
+{
+  "id": "ward-euprepius-005",
+  "status": "published",
+  "use": "main",
+  "saint": "euprepius",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": "euprepius",
+    "label": "Euprepius 5"
+  },
+  "excerpt": {
+    "text": "A brother asked the same old man, 'How does the fear of God dwell in the soul?' The old man said, 'If a man is possessed of humility and poverty, and if he does not judge others, the fear of God will come to him.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 62,
+      "pdf": 96,
+      "scheme": "printed",
+      "printed_end": 62
+    }
+  },
+  "source_note": null,
+  "teaching": "The fear of God comes through humility, poverty and not judging others.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "humility"
+  ],
+  "subthemes": [
+    "poverty-of-spirit",
+    "humility-toward-neighbor"
+  ],
+  "day_themes": [
+    "fear-of-god",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

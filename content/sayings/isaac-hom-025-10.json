@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-025-10",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": 10,
+    "abba": null,
+    "label": "25"
+  },
+  "excerpt": {
+    "text": "There is no burden the weight of which is more pleasant than labour undertaken with expectation, nor is there any comrade whose intimacy is so desirable as expectation. Even prison is pleasant for the man who dwells there with expectation.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 127,
+      "pdf": 243,
+      "scheme": "printed",
+      "printed_end": 128
+    }
+  },
+  "source_note": null,
+  "teaching": "Labour borne in hope is the lightest burden, and hope makes even prison pleasant.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "repentance",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "hope",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

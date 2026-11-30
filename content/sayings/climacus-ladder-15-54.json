@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-15-54",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 54,
+    "abba": null,
+    "label": "Step 15.54"
+  },
+  "excerpt": {
+    "text": "Always let the remembrance of death and the Prayer of Jesus said as a monologue go to sleep with you and get up with you; for you will find nothing to equal these aids during sleep.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 61,
+      "pdf": 61,
+      "scheme": "pdf-edition",
+      "printed_end": 61
+    }
+  },
+  "source_note": null,
+  "teaching": "Let remembrance of death and the Jesus Prayer go to sleep and rise with you.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "name-of-jesus",
+    "constant-prayer"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "remembrance-of-death"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

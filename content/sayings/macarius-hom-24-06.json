@@ -1,0 +1,61 @@
+{
+  "id": "macarius-hom-24-06",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 24,
+    "paragraph": 6,
+    "abba": null,
+    "label": "24.6"
+  },
+  "excerpt": {
+    "text": "As one perceives the workings of evil by the passions, by anger, by concupiscence, by envy, by heaviness, by wicked thoughts and other wrong things, so ought one to perceive the grace and power of God by the virtues, by kindness, by goodness, by cheerfulness, by gaiety, by divine gladness, in order to be likened to and mingled with the good and divine nature, with the kind and holy workings of grace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 177,
+      "pdf": 233,
+      "scheme": "mason",
+      "printed_end": 177
+    }
+  },
+  "source_note": null,
+  "teaching": "As evil is known by passions, the grace of God is known by kindness, goodness and divine gladness.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "fruits-of-the-spirit",
+    "discerning-grace"
+  ],
+  "day_themes": [
+    "discernment"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

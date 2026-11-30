@@ -5,12 +5,13 @@
 
 import * as cite from "../core/citation.js";
 
-export const ROLES = {
-  core: { numeral: "I", label: "The teaching", spoken: "the teaching" },
-  deepening: { numeral: "II", label: "Going deeper", spoken: "going deeper" },
-  application: { numeral: "III", label: "In practice", spoken: "in practice" },
-};
-export const ROLE_ORDER = ["core", "deepening", "application"];
+import { ROLE_TEXT, roleOrder, roleInfo } from "../core/roles.js";
+
+// Role labels (core/roles.js). ROLES keeps the three-saying numerals for old callers;
+// roleInfo(role, n) gives the numeral for a day of n sayings.
+export const ROLES = Object.fromEntries(Object.keys(ROLE_TEXT).map((r) => [r, roleInfo(r, roleOrder(3).includes(r) ? 3 : 5)]));
+export const ROLE_ORDER = roleOrder(3);
+export { roleOrder, roleInfo };
 
 export const SEASON_LABELS = {
   "great-lent": "Great Lent",

@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-15-38",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 38,
+    "abba": null,
+    "label": "Step 15.38"
+  },
+  "excerpt": {
+    "text": "I have seen pride lead to humility. And I remembered him who said: Who has known the mind of the Lord? The pit and fruit of conceit is a fall; but a fall is often an occasion of humility for those who are willing to use it to their advantage.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 60,
+      "pdf": 60,
+      "scheme": "pdf-edition",
+      "printed_end": 60
+    }
+  },
+  "source_note": null,
+  "teaching": "Conceit leads to a fall, yet a fall can become an occasion of humility for those who use it well.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "after-a-fall",
+    "pride-and-vainglory"
+  ],
+  "day_themes": [
+    "pride-and-humility",
+    "daily-new-beginning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

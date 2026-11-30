@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0074-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 2, “On Family Life”"
+  },
+  "excerpt": {
+    "text": "You see, every physical war first begins with thoughts. First people cannot stand each other; then they begin destroying one another.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 74,
+      "pdf": 74,
+      "scheme": "pdf-edition",
+      "printed_end": 74
+    }
+  },
+  "source_note": null,
+  "teaching": "Every physical war begins first in thoughts: people cannot bear one another, then they destroy one another.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "sin-begins-in-thought"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

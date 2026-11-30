@@ -33,7 +33,8 @@
   },
   "roles": [
     "core",
-    "application"
+    "application",
+    "illumination"
   ],
   "themes": [
     "purity-of-heart",

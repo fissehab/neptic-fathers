@@ -1,0 +1,59 @@
+{
+  "id": "matthew-prayer-p0124-c",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 4: The Freeing of the Soul"
+  },
+  "excerpt": {
+    "text": "The moment you realize at the bottom of your heart that you are nothing and that God is everything, then the truth shall have set you free.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 124,
+      "pdf": 122,
+      "scheme": "printed",
+      "printed_end": 124
+    }
+  },
+  "source_note": null,
+  "teaching": "Truly knowing in the heart that you are nothing and God is everything sets you free.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-knowledge"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "humility-of-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

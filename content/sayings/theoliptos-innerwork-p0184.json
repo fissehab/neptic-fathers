@@ -1,0 +1,58 @@
+{
+  "id": "theoliptos-innerwork-p0184",
+  "status": "published",
+  "use": "main",
+  "saint": "theoliptos",
+  "speaker": null,
+  "work": "theoliptos-innerwork",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Inner Work in Christ and the Monastic Profession"
+  },
+  "excerpt": {
+    "text": "When you see yourself, therefore, growing sluggish in prayer, take up a book and by paying careful attention to what you read absorb its meaning. Do not read through the words in a cursory fashion, but examine them with depth of understanding and treasure their meaning. Then meditate on what you have read, so that your mind in comprehending it is mellowed and it remains unforgotten.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 184,
+      "pdf": 1005,
+      "scheme": "printed",
+      "printed_end": 184
+    }
+  },
+  "source_note": null,
+  "teaching": "When prayer grows sluggish, read attentively, ponder deeply and meditate on what you read so that it stays with you.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "reading",
+    "coldness-in-prayer"
+  ],
+  "day_themes": [
+    "dryness-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

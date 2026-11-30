@@ -1,0 +1,59 @@
+{
+  "id": "thaddeus-p0171",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 16, “Collected Sayings of Elder Thaddeus”"
+  },
+  "excerpt": {
+    "text": "What is fasting? Fasting is not so much abstinence from food as abstinence from impure thoughts.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 171,
+      "pdf": 171,
+      "scheme": "pdf-edition",
+      "printed_end": 171
+    }
+  },
+  "source_note": null,
+  "teaching": "Fasting is not so much abstaining from food as abstaining from impure thoughts.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "fasting-as-tool",
+    "thoughts"
+  ],
+  "day_themes": [
+    "fasting"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

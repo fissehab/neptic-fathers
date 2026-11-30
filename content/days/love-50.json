@@ -1,0 +1,138 @@
+{
+  "id": "love-50",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "At Least Hate No One",
+  "theme": "love",
+  "day_theme": "love-of-neighbour",
+  "sayings": [
+    {
+      "id": "maximos-love4-082",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0101",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-isaiah-008",
+      "role": "illumination"
+    },
+    {
+      "id": "maximos-love4-026",
+      "role": "application"
+    },
+    {
+      "id": "macarius-paraphrase-059",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Maximos the Confessor (about 580–662), the Byzantine monk and theologian who suffered exile for the Orthodox faith, speaks twice from his Four Hundred Texts on Love. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks through the book of his disciple Archimandrite Sophrony. Abba Isaiah of Scetis (died about 490), who later lived as a recluse near Gaza, speaks in the alphabetical collection of the Sayings of the Desert Fathers. The homilies handed down under the name of St Macarius the Egyptian, probably the work of an unknown monk writing about 400, are read here in the paraphrase by St Symeon Metaphrastis printed in the Philokalia. Worldly things, in St Maximos and St Macarius, are not God's good creation but the possessions, pleasures and honours over which people come to hate one another.",
+  "meditation": {
+    "meanings": {
+      "maximos-love4-082": "We should strive to love everyone, and if we cannot yet do so, at least hate no one, though even this needs a contempt for worldly things.",
+      "silouan-p0101": "To see the Holy Spirit in a brother shows great grace in oneself, while to hate a brother shows that one is in thrall to an evil spirit.",
+      "ward-isaiah-008": "One who wants to repay evil with evil can wound a brother's soul even with a single nod of the head.",
+      "maximos-love4-026": "When the devil stirs up hatred in us today, we should not judge as wicked a brother we thought good yesterday, but dwell with patient love on the goodness we saw in him and drive out today's hatred.",
+      "macarius-paraphrase-059": "Few reach perfect love of God, but we must not despair, for as some ships always come safely to port, we too can come through with faith, endurance, attention, struggle and boldness in asking."
+    },
+    "paragraphs": [
+      "St Maximos gives a commandment with a ladder in it. Strive as hard as you can to love every man; if you cannot yet do this, at least do not hate anybody. And he adds honestly that even this lower rung is beyond us unless we learn to scorn worldly things. St Silouan shows why the lower rung matters so much. If a man sees the presence of the Holy Spirit in his brother, it means that he has a great measure of grace himself; but if he hates his brother, it shows that he is in thrall to an evil spirit. Abba Isaiah reveals how small the beginnings of hatred can be. When someone wishes to render evil for evil, he can injure his brother's soul even by a single nod of the head. St Maximos returns with a practice for the day when hatred flares. Because today an assault of the devil has stirred some hatred in you, do not judge as base and wicked a brother whom yesterday you regarded as spiritual and virtuous; with long-suffering love dwell on the goodness you saw in him yesterday, and drive today's hatred out of your soul. St Macarius ends without illusion and without despair. Few really acquire perfect love for God. But we must not give up hope on that account: even if many ships are wrecked, there are always some that come safely through to port. What is needed is great faith and endurance, attention and struggle, hunger and thirst for what is right, discernment, and the boldness to keep on asking.",
+      "St John draws the line St Silouan draws, between light and darkness: [[s1]]. Hatred is not only a feeling; it is a place we stand in, and love moves us out of it into the light. The psalm of those who go down to the sea in ships gives St Macarius's hope its image: [[s2]]. The storm is real, and so is the harbour, and it is God Himself who brings the ship in.",
+      "Hatred rarely announces itself. It comes as an irritation with a husband or wife that hardens over a week, a colleague we have decided is impossible, a relative we no longer greet warmly. St Maximos's practice fits these exactly: recall one kindness this person has shown, and hold on to it until today's anger has passed."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 John 2:9-10",
+        "tr": "rsv",
+        "quote": "He who says he is in the light and hates his brother is in the darkness still. He who loves his brother abides in the light",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 106:30",
+        "tr": "brenton",
+        "quote": "And they are glad, because they are quiet; and he guides them to their desired haven",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whom have I begun to judge harshly, and what good thing in them can I remember today?",
+  "coherence": {
+    "agreement": "Strive to love everyone, and if not yet, at least hate no one; hatred, even in a nod, binds us to an evil spirit, so we hold to the good we saw in a brother yesterday, and though perfect love is rare, we do not despair.",
+    "roles": {
+      "core": "St Maximos gives the teaching: love every man, and if you cannot, at least hate nobody.",
+      "deepening": "St Silouan deepens it: to hate a brother is a sign of being in thrall to an evil spirit.",
+      "illumination": "Abba Isaiah lights how subtle it is: one can injure a brother's soul with a nod of the head.",
+      "application": "St Maximos gives the practice: when hatred stirs today, dwell on the goodness you saw in him yesterday.",
+      "encouragement": "St Macarius encourages: few reach perfect love, yet do not despair; many ships come safely to port."
+    },
+    "no_distortion": "'Hatred' is hatred of neighbour; 'world' in Maximos and Macarius is the world as passions; 'desire' in Macarius is worldly desire.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on the step below perfect love.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, cause, subtlety, practice, hope.",
+        "voices": "Four Fathers, Maximos twice.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: at least hate no one.",
+        "agreement": "Consonant; hatred of neighbour throughout.",
+        "progression": "Maximos, Silouan, Isaiah's nod, Maximos's practice, Macarius's ships reaching port.",
+        "voices": "Four Fathers (Maximos twice).",
+        "fit": "Even tone; 236 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; two Maximos texts (4.82, 4.26) non-adjacent; 'worldly things' glossed as passions, not creation. Macarius paraphrase 59 gives hope without presumption. No changes. Verses: 1 John 2:9-10 RSV; Ps 106:30 Brenton (107:30, those who go down to the sea) - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "maximos-love1-060",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 60,
+    "paragraph": null,
+    "abba": null,
+    "label": "1.60"
+  },
+  "excerpt": {
+    "text": "Silence the man who utters slander in your hearing. Otherwise you sin twice over: first, you accustom yourself to this deadly passion and, second you fail to prevent him from gossiping against his neighbor.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 59,
+      "pdf": 287,
+      "scheme": "printed",
+      "printed_end": 59
+    }
+  },
+  "source_note": null,
+  "teaching": "Silence the slanderer, or you sin twice: you feed the passion and let him wrong his neighbour.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "guarding-the-tongue",
+    "not-judging"
+  ],
+  "day_themes": [
+    "not-judging",
+    "guarding-the-tongue"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-015-01-b",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 1,
+    "abba": null,
+    "label": "15"
+  },
+  "excerpt": {
+    "text": "The man who cleanses his heart from the passions beholds the Lord at every moment; and he whose meditation is always upon God drives away the demons from himself and uproots the seed of their wickedness. The heart of the man who oversees his soul at all times is made joyous by revelations. He who gathers within himself the vision of his intellect beholds therein the Radiance of the Father. The man who despises every distraction beholds his Master within his heart.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 84,
+      "pdf": 200,
+      "scheme": "printed",
+      "printed_end": 84
+    }
+  },
+  "source_note": null,
+  "teaching": "The heart cleansed of passions and turned always to God beholds the Lord within itself.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "cleansing-the-heart",
+    "christ-within"
+  ],
+  "day_themes": [
+    "pure-in-heart-see-god",
+    "seeking-god-within"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

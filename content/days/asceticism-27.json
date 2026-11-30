@@ -1,0 +1,140 @@
+{
+  "id": "asceticism-27",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Resolve, and Grace Will Break Forth",
+  "theme": "asceticism",
+  "day_theme": "forcing-oneself",
+  "sayings": [
+    {
+      "id": "peter-discourses-p0228",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0100",
+      "role": "deepening"
+    },
+    {
+      "id": "theophan-sl-25-01",
+      "role": "illumination"
+    },
+    {
+      "id": "macarius-paraphrase-134",
+      "role": "application"
+    },
+    {
+      "id": "mark-law-070",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses in the Philokalia. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. St Theophan the Recluse (1815-1894), a Russian bishop, writes in his letters, The Spiritual Life and How to Be Attuned to It. The fourth comes from the Philokalia's paraphrase of the homilies attributed to St Macarius the Egyptian. St Mark the Monk, an ascetic writer of the early fifth century, speaks in On the Spiritual Law. By the will St Peter means our free choice, which God never overrides. Just before, he says that when we resolve, God's grace works and struggles with us; by nothing else he means that neither our nature nor our past can bar the way. In the paraphrase, forcing ourselves against our will means against the reluctance of habit. Grace is God's own life given to us, working with our freely offered effort.",
+  "meditation": {
+    "meanings": {
+      "peter-discourses-p0228": "Our salvation is helped or hindered by our will, so that if we cannot yet do a good thing we can resolve to do it, and by such resolve even a deep habit is gradually overcome, as the salvation of many criminals shows.",
+      "thaddeus-p0100": "We must strive to take on the traits of Christ, who is meek, humble and good, but since we have no strength of our own for this we must ask the Lord for help.",
+      "theophan-sl-25-01": "Grace works secretly but bursts into the open when we stir ourselves, as fire hidden in wood appears when one piece is rubbed against another.",
+      "macarius-paraphrase-134": "We must force ourselves, even against our inclination, towards love, gentleness, compassion, patience, steadfastness and prayer, so long as we have not yet acquired them.",
+      "mark-law-070": "Whoever toils unwillingly grows poor in every way, while whoever presses on in hope is doubly rich."
+    },
+    "paragraphs": [
+      "St Peter of Damaskos puts the matter with great directness: what helps or hinders our salvation is the will. If you want to do something good, do it; and if you cannot do it, then resolve to do it, and you will have achieved the resolution even if you do not fulfil the action. In this way a habit, good or bad, is gradually overcome; otherwise no criminal would ever be saved, whereas many have been saved and have even become conspicuous for their holiness. Elder Thaddeus sets the resolve in its true light. We must strive, with God's help, to take on the traits of Christ the Saviour, who was meek, humble and good; but we have no strength to do this by ourselves, and so we must ask the Lord for help. The will chooses, and the Lord gives the strength. St Theophan shows how the two meet. Grace acts secretly, but often it bursts out in holy deeds; if you would stir yourself a little more often, you would feel its action more often. There is fire inside wood, but it is hidden; rub one piece against another, and first comes smoke, then fire. The paraphrase of St Macarius names the friction: we must force ourselves, even against our inclination, towards love when we lack love, towards gentleness, compassion and patience under insult, and towards prayer if we have not yet reached spiritual prayer. And St Mark sends us out with the right spirit for it: he who toils unwillingly grows poor in every way, but he who presses ahead in hope is doubly rich.",
+      "St Peter himself, a few lines before, recalls the Lord's word: [[s1]]. Such violence is needed, he says, not because of our nature but because of our intimacy with the passions. Yet the Apostle shows that even this effort does not begin with us alone: [[s2]]. St Peter's resolve and Elder Thaddeus's prayer are not two different roads. We choose and we strive, and it is God working in us who gives both the willing and the doing.",
+      "There is usually one good thing we keep meaning to do: a reconciliation, a regular prayer, a kindness to a difficult relative. If it cannot be done today, St Peter says, it can at least be truly resolved, offered to God, and begun in the smallest way."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 11:12",
+        "tr": "rsv",
+        "quote": "the kingdom of heaven has suffered violence, and men of violence take it by force",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Phil 2:13",
+        "tr": "rsv",
+        "quote": "for God is at work in you, both to will and to work for his good pleasure",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What good thing that I cannot yet do will I truly resolve to do today, asking Christ for His help?",
+  "coherence": {
+    "agreement": "Our will decides: what we cannot yet do we resolve to do, asking Christ's help since we have no strength of our own; grace hidden in us breaks out when we stir ourselves, so we force ourselves toward every virtue and toil in hope.",
+    "roles": {
+      "core": "St Peter of Damaskos states it: the will alone helps or hinders salvation; if you cannot do the good, resolve to, and habits are gradually overcome.",
+      "deepening": "Elder Thaddeus deepens it: we must strive to imitate Christ's meekness, but with no strength of our own we must ask His help.",
+      "illumination": "St Theophan lights it with an image: grace is like fire hidden in wood; rub the wood and smoke, then flame, appears.",
+      "application": "St Macarius gives the practice: force yourself even against your will towards love, gentleness, patience and prayer, until the habit is formed.",
+      "encouragement": "St Mark encourages: he who toils unwillingly grows poor, but he who presses on in hope is doubly rich."
+    },
+    "no_distortion": "'Will' in Peter is free choice (not self-will); Macarius's 'against our will' is the reluctance of habit, not a will opposed to God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on resolve and self-compulsion met by grace.",
+        "agreement": "Consistent.",
+        "progression": "Principle, its dependence on Christ, image, practice, hope.",
+        "voices": "Five Fathers; Byzantine, modern, Russian, Egyptian buckets; three Philokalia.",
+        "fit": "Comparable lengths; Mark brief."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on forcing oneself and resolving.",
+        "agreement": "Consistent.",
+        "progression": "Resolve; ask help to imitate Christ; rub the wood and fire appears; force yourself toward each virtue; press ahead in hope. Excellent.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "19-91 words; Mark short, apt."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted, fixed in place. Writer's flag (Peter of Damaskos 'the will, and nothing else'…'if he had resolved to do this, God'…', and that the violence of Matt 11:12 is due '…'; just after, he speaks of those helped 'by Christ's grace'. So 'nothing else'…'the Fathers often heard'. With Thaddeus ('we have no strength to do this by ourselves') and Phil 2:13 the day reads synergistically, not Pelagian. Theophan Letter 25, Macarius paraphrase 134, Mark Spiritual Law 70 read. Verses read in full: Mt 11:12 (rsv); Phil 2:13 (rsv).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

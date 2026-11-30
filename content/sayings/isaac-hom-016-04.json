@@ -1,0 +1,64 @@
+{
+  "id": "isaac-hom-016-04",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": 4,
+    "abba": null,
+    "label": "16"
+  },
+  "excerpt": {
+    "text": "Lord Jesus Christ, our God, Thou that didst weep over Lazarus, and shed tears of sorrow and compassion for him, accept the tears of my bitterness. By Thy Passion, cure my passions. By Thy Wounds, heal my wounds. By Thy Blood, purge my blood; mingle the fragrance of Thy life-creating Body with my body.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 91,
+      "pdf": 207,
+      "scheme": "printed",
+      "printed_end": 91
+    }
+  },
+  "source_note": null,
+  "teaching": "A prayer of repentance asks Christ, who wept for Lazarus, to heal our passions by His Passion and wounds.",
+  "senses": {
+    "tears": "tears-compunction",
+    "body": "body-temple"
+  },
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "repentance"
+  ],
+  "subthemes": [
+    "tears",
+    "god-the-physician"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "the-cross"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

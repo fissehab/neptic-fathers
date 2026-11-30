@@ -1,0 +1,59 @@
+{
+  "id": "thaddeus-p0082-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 3, “On Humility”"
+  },
+  "excerpt": {
+    "text": "Physical, outward humility is easier to attain than inner humility, humility of the mind. That is a special gift. Our holy Father Symeon says that a person who has attained humility of the mind cannot be hurt by anything in the world. Whatever happens, such a person is always at peace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 82,
+      "pdf": 82,
+      "scheme": "pdf-edition",
+      "printed_end": 82
+    }
+  },
+  "source_note": null,
+  "teaching": "Inner humility of mind is harder than outward humility; one who has it is hurt by nothing and remains at peace.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "equanimity"
+  ],
+  "day_themes": [
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

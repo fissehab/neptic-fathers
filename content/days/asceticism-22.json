@@ -1,0 +1,142 @@
+{
+  "id": "asceticism-22",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Measure at Table",
+  "theme": "asceticism",
+  "day_theme": "moderation",
+  "sayings": [
+    {
+      "id": "cassian-vices-p0074",
+      "role": "core"
+    },
+    {
+      "id": "mark-fasting-02",
+      "role": "deepening"
+    },
+    {
+      "id": "theophan-sl-44-01",
+      "role": "illumination"
+    },
+    {
+      "id": "silouan-p0326-b",
+      "role": "application"
+    },
+    {
+      "id": "ward-syncletica-004",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "nativity-fast",
+    "apostles-fast"
+  ],
+  "context_note": "St John Cassian (died about 435), who learned from the elders of Egypt and later founded monasteries in southern Gaul, writes in On the Eight Vices in the Philokalia. St Mark the Monk, an ascetic writer of the early fifth century, speaks in his treatise Concerning Fasting, in the collection Counsels on the Spiritual Life. St Theophan the Recluse (1815-1894), a Russian bishop and recluse, writes in his letters published as The Spiritual Life and How to Be Attuned to It. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, recalls St Mary of Egypt, the desert penitent who would take only a few grains of food from the priest-monk Zosimas. Amma Syncletica, a fourth-century desert mother of Alexandria, speaks in the alphabetical collection of the Sayings of the Desert Fathers. Spiritual torpor is a heaviness of soul that makes prayer and watchfulness slack.",
+  "meditation": {
+    "meanings": {
+      "cassian-vices-p0074": "The Fathers' clear rule of self-control is to stop eating while still hungry rather than continuing until we are satisfied.",
+      "mark-fasting-02": "Too little food is as dangerous as too much, for long abstinence lets spiritual torpor turn our vigils into sleep and our prayer into carnal thoughts.",
+      "theophan-sl-44-01": "Self-indulgence is like a tiny hole in a dam: once it forms, everything drains away and the work of restoring ourselves must begin again.",
+      "silouan-p0326-b": "We should train ourselves to eat as little as is reasonable for our work, and the measure of moderation is that after a meal we still want to pray.",
+      "ward-syncletica-004": "Worldly people prize fine cooking, but through fasting and simple food we go beyond all their abundance."
+    },
+    "paragraphs": [
+      "St John Cassian hands on the rule the Fathers gave him: stop eating while still hungry, and do not go on until you are satisfied. It is a clear measure, simple enough to keep at any table. St Mark the Monk guards it from the other side. There is danger not only in satiety but also in having too little. When we go a long time without eating, spiritual torpor seizes its chance: at night it turns our vigil into sleep, and by day it turns our prayer into carnal thoughts, so that neither the sleep nor the waking does us good. The Fathers' measure is not starving but sobriety. St Theophan shows why the measure must be kept faithfully. Indulging yourself is like a tiny hole in a dam; once it has formed, the dam cannot hold, and the water destroys it. So with indulgence within us: everything is dispersed, and we must start all over again. St Silouan gives a test anyone can use. St Mary of Egypt took a few grains of wheat from St Zosimas and said that this was enough, with the grace of God; we must train ourselves to eat as little as possible, yet within reason and as our work permits, and after meals we should feel like praying, for that is the measure of moderation. Amma Syncletica ends with a quiet joy. Worldly people esteem the art of cooking, but through fasting and simple food you go beyond their abundance.",
+      "The Apostle speaks of the same contented measure: [[s1]]. And the psalmist reminds us whose gift every meal is: [[s2]]. The Fathers' restraint at table is not contempt for food, but a way of receiving it from God in the measure that keeps the heart free for Him.",
+      "Few of us choose our meals by spiritual counsel; we eat when tired, when busy, for comfort. St Silouan's test needs no rule book: after this meal, do I still want to pray? Asked honestly, it teaches the measure."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Tim 6:8",
+        "tr": "rsv",
+        "quote": "but if we have food and clothing, with these we shall be content",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 144:15",
+        "tr": "brenton",
+        "quote": "The eyes of all wait upon thee; and thou givest them their food in due season",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "At my meals today, will I eat with thanksgiving and in measure, so that afterwards I still want to pray?",
+  "coherence": {
+    "agreement": "The measure at table is to stop while still hungry, neither glutted nor starving, since too much and too little both harm prayer; small indulgences undo everything, the test is still wanting to pray after a meal, and simple food outshines the world's feasts.",
+    "roles": {
+      "core": "St John Cassian states it: the Fathers' rule is to stop eating while still hungry.",
+      "deepening": "St Mark deepens it: not only satiety but too little food is dangerous, for torpor then spoils vigil and prayer.",
+      "illumination": "St Theophan lights it with an image: indulgence is a tiny hole in a dam; once it forms, everything is swept away.",
+      "application": "St Silouan gives the practice: eat as little as reason and work allow; after meals we should still feel like praying.",
+      "encouragement": "Amma Syncletica encourages: through fasting and cheap food you go beyond the world's abundance."
+    },
+    "no_distortion": "'Fasting' and 'moderation' are bodily measure for the sake of prayer throughout; Syncletica's 'worldly people' is the world as passions.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on the right measure in eating.",
+        "agreement": "Mark's warning against too little balances Cassian's rule rather than contradicting it.",
+        "progression": "Rule, balance, image, test, consolation.",
+        "voices": "Five Fathers; Egyptian, Russian, modern buckets; one modern.",
+        "fit": "Syncletica and Cassian short; Mark longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on measure at table.",
+        "agreement": "Consistent.",
+        "progression": "Stop while hungry; too little is also dangerous; the hole in the dam; after meals feel like praying; beyond the world's abundance. Excellent.",
+        "voices": "5 different Fathers, 3 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "21-85 words; Syncletica slight as encouragement."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted, fixed in place. Cassian Eight Vices, Mark Concerning Fasting 2, Theophan Letter 44, Silouan p. 336, Ward Syncletica 4 read. The context note stated as fact that Mary of Egypt received 'grains of wheat' from Zosimas; in her Life they are lentils, and the detail is Silouan's own; now 'would take only a few grains of food'. Pastoral fix: the question asked the reader to stop eating while still hungry, which could harm a reader with an eating disorder; now asks to eat with thanksgiving and in measure so as still to want to pray after the meal (Silouan's test; Mark's saying already warns against too little food). 1 Tim 6:8 and Ps 144:15 fit. Verses read in full: 1 Tim 6:8 (rsv); Ps 144:15 (brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

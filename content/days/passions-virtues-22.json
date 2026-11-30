@@ -1,0 +1,140 @@
+{
+  "id": "passions-virtues-22",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Anger darkens the eyes of the soul",
+  "theme": "passions-virtues",
+  "day_theme": "anger-and-meekness",
+  "sayings": [
+    {
+      "id": "cassian-vices-p0083",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-08-14",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-vices-p0085-b",
+      "role": "illumination"
+    },
+    {
+      "id": "isaiah-disc-27-01",
+      "role": "application"
+    },
+    {
+      "id": "maximos-love4-080",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Cassian (c. 360–c. 435), who learned the monastic life in Egypt and later founded monasteries in Gaul, speaks twice today from On the Eight Vices in the Philokalia, the second time remembering his own years in the desert. St John Climacus, the seventh-century abbot of Sinai, writes in the eighth step of The Ladder of Divine Ascent, on freedom from anger and on meekness. Abba Isaiah of Scetis (died c. 490), who left the Egyptian desert for Gaza, teaches in his Ascetic Discourses. St Maximos the Confessor (c. 580–662) writes in his Four Hundred Texts on Love. The Sun of righteousness is Christ, in the words of the prophet Malachi. The incensive power is the soul's capacity for anger, given to fight against sin but turned by the passion against our neighbour; the intellect is the soul's highest faculty, by which it knows God.",
+  "meditation": {
+    "meanings": {
+      "cassian-vices-p0083": "Whatever provokes it, and whether it seems reasonable or not, anger blinds the soul to Christ the Sun of righteousness, as leaves of gold or of lead equally blind the eyes.",
+      "climacus-ladder-08-14": "Since the Holy Spirit is peace of soul and anger is disturbance of heart, nothing hinders His presence in us so much as anger.",
+      "cassian-vices-p0085-b": "Living in the desert, Cassian found himself angry even with rushes, a piece of wood and a flint, which showed him that his anger did not depend on other people.",
+      "isaiah-disc-27-01": "If you must correct your brother but feel yourself angry and distressed, say nothing to him at all, so as not to increase the sorrow.",
+      "maximos-love4-080": "Bridle the soul's incensive power with love, quench its desire by self-control and give wings to its intelligence through prayer, and the light of the intellect will never be darkened."
+    },
+    "paragraphs": [
+      "St John Cassian gives the teaching with a sharp image. No matter what provokes it, anger blinds the eyes of the soul so that it cannot see the Sun of righteousness. Leaves of gold or of lead laid over the eyes blind them equally; the value of the gold makes no difference. So anger, whether reasonable or unreasonable, obstructs our spiritual vision. St John Climacus goes to the root of the harm. If the Holy Spirit is peace of soul, and anger is disturbance of heart, then nothing so prevents His presence in us as anger. Cassian then turns the light on himself, and the honesty is disarming. Living alone in the desert, with no one to provoke him, he grew angry with rushes that were too thick or too thin, with wood that would not cut quickly, with a flint that would not spark when he was in a hurry. The anger was not in the rushes; it was in him. Abba Isaiah gives a practice for the hardest case, when correction seems truly needed. If you must reprimand your brother but feel yourself angry and distressed, say absolutely nothing, so as not to increase the sorrow. St Maximos sends us out with the remedy and its promise. Bridle the incensive power with love, quench desire with self-control, give wings to the intelligence with prayer, and the light of the intellect will never be darkened.",
+      "The psalmist knew the blindness Cassian describes: [[s1]]. Anger does not sharpen our sight of the wrong done to us; it clouds it, and clouds our sight of God. St James gives the counsel that Abba Isaiah puts into practice: [[s2]]. The slowness is not weakness; it is room made for the Spirit of peace.",
+      "Cassian's flint has many modern forms: a computer that freezes, keys that cannot be found, traffic on the way to work. Such small angers show what is in us when no one is to blame. They are also the easiest place to begin: a breath, a silence, a short prayer before the next word."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 6:7",
+        "tr": "brenton",
+        "quote": "Mine eye is troubled because of my wrath",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jas 1:19-20",
+        "tr": "rsv",
+        "quote": "Let every man be quick to hear, slow to speak, slow to anger, for the anger of man does not work the righteousness of God.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When something small frustrates me today, will I notice the anger in me and keep silence before I speak?",
+  "coherence": {
+    "agreement": "Anger of any kind, reasonable or not, blinds the soul and drives away the Holy Spirit; love bridles it and keeps the mind's light clear.",
+    "roles": {
+      "core": "St John Cassian gives the core: whatever provokes it, anger blinds the soul like leaves of gold or lead laid over the eyes.",
+      "deepening": "St John Climacus deepens it: the Holy Spirit is peace of soul and anger is disturbance of heart, so nothing so prevents His presence.",
+      "illumination": "St John Cassian lights it from his own life: in the desert he grew angry with rushes, wood and flint.",
+      "application": "Abba Isaiah gives the practice: if you must correct your brother but feel angry, say nothing.",
+      "encouragement": "St Maximos encourages: bridle anger with love and the light of your intellect will never be darkened."
+    },
+    "no_distortion": "'Anger' in every saying is the passion; Cassian expressly includes 'reasonable' anger against people, which the Fathers do not exempt.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about anger's darkness and its cure.",
+        "agreement": "No tension.",
+        "progression": "Principle, why, personal example, practice, promise.",
+        "voices": "Four Fathers (Cassian twice, not adjacent), three buckets.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Anger blinds the soul and drives out the Spirit: its own angle in the run.",
+        "agreement": "Anger is passion throughout; Cassian's 'whether reasonable or unreasonable' is consistent with the day.",
+        "progression": "Cassian, Climacus, Cassian's rushes and flint, Isaiah's 'say nothing', Maximos's light.",
+        "voices": "Four Fathers (Cassian twice).",
+        "fit": "Even tone; 238 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five sayings in full and checked each credited Father against the stage records; context note, meanings, meditation and question checked against the sayings. Cassian, On the Eight Vices (Philokalia) read around the rushes passage: solitude with 'no one present to provoke', so 'with no one to provoke him' is supported. Cassian himself cites Ps 6 on anger in this sense; Ps 6:7 (Brenton) 'Mine eye is troubled because of my wrath' fits; Jas 1:19-20 (RSV). Incensive power glossed correctly. No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W7",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T3",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

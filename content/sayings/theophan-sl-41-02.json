@@ -1,0 +1,61 @@
+{
+  "id": "theophan-sl-41-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 41,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 41"
+  },
+  "excerpt": {
+    "text": "Go to the Lord calmly, but with a contrite heart; go as the prodigal son went to his father in the parable. The father of the returning son did not rebuke or scold him; rather, he reached out to embrace and kiss him. The same thing is waiting for you. The arms of the Lord are already reaching out toward you. All that remains for you to do is to rush into them. Do this with reverential love.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 183,
+      "pdf": 185,
+      "scheme": "printed",
+      "printed_end": 183
+    }
+  },
+  "source_note": null,
+  "teaching": "Like the prodigal's father, the Lord already reaches out to embrace the penitent; we need only run to Him.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "prodigal-son",
+    "return-to-the-father"
+  ],
+  "day_themes": [
+    "confession",
+    "return-to-the-image"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cassian-conf-11-10",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "chaeremon",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 11,
+    "paragraph": 10,
+    "abba": null,
+    "label": "11.10 (Abba Chaeremon)"
+  },
+  "excerpt": {
+    "text": "When then any one has acquired this love of goodness of which we have been speaking, and the imitation of God, then he will be endowed with the Lord's heart of compassion, and will pray also for his persecutors, saying in like manner: \"Father, forgive them, for they know not what they do.\"",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 353,
+      "pdf": 373,
+      "scheme": "ccel",
+      "printed_end": 353
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever gains love of goodness and imitates God receives Christ's compassion and prays even for persecutors.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "perfect-love",
+    "prayer-for-others"
+  ],
+  "day_themes": [
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "isaiah-disc-08-04",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "8"
+  },
+  "excerpt": {
+    "text": "While you are performing your duties, if you act in humility, as if you were unworthy, your work is acceptable to God. But if it should rise in your heart that you remember another person who is sleeping or idle, your toil is in vain.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 88,
+      "pdf": 90,
+      "scheme": "printed",
+      "printed_end": 88
+    }
+  },
+  "source_note": null,
+  "teaching": "Work done humbly as one unworthy pleases God, but thinking of others who are idle makes our toil vain.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "not-comparing",
+    "right-intention"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

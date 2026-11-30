@@ -1,0 +1,61 @@
+{
+  "id": "unseen-warfare-1-13-p0062",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 13,
+    "paragraph": null,
+    "abba": null,
+    "label": "I.13"
+  },
+  "excerpt": {
+    "text": "In the same manner, exchange pleasure-loving for abstinence, fasts and self-mortification; exchange vainglory for a humble nature and a desire to be unknown; exchange avarice for being content with but a little and a love of poverty; exchange indignation for meekness; exchange hatred for love; envy for happiness at the success of others; revenge for a peaceful forgiving heart; boasting for compassion; malice for love.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 62,
+      "pdf": 62,
+      "scheme": "pdf-edition",
+      "printed_end": 63
+    }
+  },
+  "source_note": null,
+  "teaching": "Overcome each passion by practicing its opposite virtue: abstinence for pleasure, meekness for anger, love for hatred.",
+  "senses": {
+    "hatred": "hatred-of-neighbour",
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "virtue",
+    "starving-the-passion"
+  ],
+  "day_themes": [
+    "dispassion"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

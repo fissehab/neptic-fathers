@@ -1,0 +1,60 @@
+{
+  "id": "unseen-warfare-1-25-p0129",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 25,
+    "paragraph": null,
+    "abba": null,
+    "label": "I.25"
+  },
+  "excerpt": {
+    "text": "When you need to speak, before you say what is in your heart and allow it to pass out of your mouth, study it carefully, and you will find many things which ought not to pass your lips. Understand that many things, which seem good to say, are often better left buried in the grave of silence.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 129,
+      "pdf": 129,
+      "scheme": "pdf-edition",
+      "printed_end": 129
+    }
+  },
+  "source_note": null,
+  "teaching": "Weigh your words before speaking; many things that seem good to say are better buried in silence.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "guarding-the-tongue",
+    "idle-talk"
+  ],
+  "day_themes": [
+    "silence"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

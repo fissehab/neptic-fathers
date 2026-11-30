@@ -1,0 +1,138 @@
+{
+  "id": "asceticism-28",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Dripping Water Hollows the Stone",
+  "theme": "asceticism",
+  "day_theme": "habit-and-small-things",
+  "sayings": [
+    {
+      "id": "climacus-ladder-07-63",
+      "role": "core"
+    },
+    {
+      "id": "antony-character-040",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-048-15",
+      "role": "illumination"
+    },
+    {
+      "id": "peter-treasury-p0087",
+      "role": "application"
+    },
+    {
+      "id": "gregorys-commandments-100",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in The Ladder of Divine Ascent. The second saying comes from On the Character of Men, a work printed in the Philokalia under the name of St Antony the Great, though his authorship is doubted. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, speaks in his Ascetical Homilies. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge in the Philokalia. St Gregory of Sinai (died 1346), who taught inner prayer on Mount Athos and in Thrace, writes in On Commandments and Doctrines, also in the Philokalia. A feeling of the heart, in St John, is not a passing emotion but a settled disposition formed by long practice; the desire for virtue spoken of is a holy longing, not a passion.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-07-63": "Practice produces habit and perseverance grows into a feeling of the heart, and what is done from such a feeling is not easily uprooted.",
+      "antony-character-040": "No one becomes good and wise at once, but only through much effort, reflection, experience, time, practice and desire for virtue, and one who truly loves and knows God never ceases to do His will gladly.",
+      "isaac-hom-048-15": "A small discipline kept persistently is a great force, as a soft drop falling again and again hollows out hard rock.",
+      "peter-treasury-p0087": "Time feeds every habit as wood feeds a fire, so we should practise the good until it acts readily when needed, as the Fathers won their great battles through victories in small things.",
+      "gregorys-commandments-100": "Like a bee we should take what is most profitable from each virtue, and from these small gatherings build a great honeycomb full of the honey of wisdom."
+    },
+    "paragraphs": [
+      "St John Climacus states the law of growth in a single sentence: practice produces habit, and perseverance grows into a feeling of the heart, and what is done with an ingrained feeling of the heart is not easily uprooted. What begins as effort becomes, in time, part of who we are. The text On the Character of Men gives the patience this requires. A man cannot become good and wise immediately, but only through much effort, reflection, experience, time, practice and desire for virtuous action; and the one who loves God and truly knows Him never ceases to do His will ungrudgingly. There is no shortcut, and no need for one. St Isaac gives the image that consoles: a small but always persistent discipline is a great force, for a soft drop, falling persistently, hollows out hard rock. Water is softer than stone, yet it wins, because it keeps falling. St Peter of Damaskos adds a warning and a counsel. Whether a habit is good or bad, time nourishes it, as wood feeds a fire; so, as far as we can, we should cultivate the good until it becomes established and acts readily when needed. It was through victories in small things, he says, that the Fathers won their great battles. And St Gregory of Sinai ends with sweetness. Like a bee, take from each virtue what is most profitable; by gathering a little from all of them, you will build from the practice of the virtues a great honeycomb, overflowing with the soul-delighting honey of wisdom.",
+      "The Lord Himself taught that the great is built from the small: [[s1]]. And the psalmist, speaking of the Lord's law and judgements, gives St Gregory's honey its source: [[s2]]. The virtues are gathered from the commandments, and their sweetness comes from God who gave them.",
+      "Daily life is made of small repetitions: the morning prayer, the patient answer, the kept promise, the bed made, the call returned. None of them looks like much. These Fathers say that this is exactly where the soul is shaped, a drop at a time."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 16:10",
+        "tr": "rsv",
+        "quote": "He who is faithful in a very little is faithful also in much",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 18:10",
+        "tr": "brenton",
+        "quote": "To be desired more than gold, and much precious stone: sweeter also than honey and the honey-comb",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which small good practice will I keep faithfully today, trusting that God can make it grow over time?",
+  "coherence": {
+    "agreement": "Virtue grows by small, persistent practice: practice becomes habit and habit a feeling of the heart, goodness comes slowly through long effort, and as dripping water hollows stone, small victories won daily build up a honeycomb of wisdom.",
+    "roles": {
+      "core": "St John Climacus states it: practice produces habit, and perseverance grows into a feeling of the heart that is not easily uprooted.",
+      "deepening": "St Antony deepens it: no one becomes good and wise at once, but only through much effort, experience, time and practice.",
+      "illumination": "St Isaac lights it with an image: a soft drop falling persistently hollows out hard rock.",
+      "application": "St Peter of Damaskos gives the practice: practise the good until it is a habit; the fathers won great battles through small victories.",
+      "encouragement": "St Gregory of Sinai encourages: taking a little from each virtue, like a bee, one builds a great honeycomb of wisdom."
+    },
+    "no_distortion": "'Desire' in Antony is desire for virtue (divine eros), not lust; 'habit' is the same formation by repetition in Climacus and Peter.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on small persistent practice forming virtue.",
+        "agreement": "Consistent.",
+        "progression": "Principle, slowness, image, practice, promise.",
+        "voices": "Five Fathers; Sinai, Egyptian, Syriac, Byzantine buckets; three Philokalia.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on habit built from small, persistent things.",
+        "agreement": "Consistent.",
+        "progression": "Practice produces habit; not immediately; the drop hollows rock; victories in small things; the bee's honeycomb. Excellent.",
+        "voices": "5 different Fathers, 4 era buckets, 0 modern; no author in adjacent slots.",
+        "fit": "20-57 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Ladder 7.63, On the Character of Men 40 (doubtful attribution to Antony stated), Isaac Hom. 48, Peter Treasury p. 660, Gregory of Sinai Commandments 100 read. 'Feeling of the heart' and 'desire' senses explained. Lk 16:10 and Ps 18:10 (spoken of the Lord's judgements) fit. Verses read in full: Lk 16:10 (rsv); Ps 18:10 (brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

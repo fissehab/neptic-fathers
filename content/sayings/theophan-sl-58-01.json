@@ -1,0 +1,62 @@
+{
+  "id": "theophan-sl-58-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 58,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 58"
+  },
+  "excerpt": {
+    "text": "Whenever we appeal directly to the Lord with fear, reverence, hope and faith in His complete activity without entering into a verbal battle with the passionate, the passionate then moves away from the mind’s eye, which is fixed on the Lord.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 246,
+      "pdf": 248,
+      "scheme": "printed",
+      "printed_end": 246
+    }
+  },
+  "source_note": null,
+  "teaching": "Rather than arguing with a passion, turn the mind's eye to the Lord in faith and it departs.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "gazing-on-christ",
+    "jesus-prayer-against-thoughts"
+  ],
+  "day_themes": [
+    "faith-in-battle",
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -19,6 +19,7 @@ import { VoiceManager, PREF_MODE, PREF_MODE_DAY } from "./voices.js";
 import { SpeechProvider } from "./SpeechProvider.js";
 import { RecordedProvider, buildPlaylist, hasRecording } from "./RecordedProvider.js";
 import { AudioCache } from "./cache.js";
+import { SAYING_BLOCKS, NUMERALS } from "../core/roles.js";
 
 export const MODES = ["sayings", "full"];
 
@@ -28,7 +29,8 @@ export const NOTES = {
   "offline-network-only": "Listening needs an internet connection on this device, because its English voices work only online.",
 };
 
-const BLOCK_LABEL = { theme: "Theme", s1: "Saying I", s2: "Saying II", s3: "Saying III",
+const BLOCK_LABEL = { theme: "Theme",
+  ...Object.fromEntries(SAYING_BLOCKS.map((b, i) => [b, `Saying ${NUMERALS[i]}`])),
   context: "Context", meditation: "For Meditation", question: "For today" };
 
 
@@ -96,7 +98,7 @@ export class AudioPlayer {
     return v;
   }
 
-  // The Listen mode. "sayings" by default. A choice made from a day view is kept
+  // The Listen mode. "full" (the full lesson) by default. A choice made from a day view is kept
   // apart ("audio.mode.day", Addendum F): getMode("day") returns it first, so a
   // reader who once chose the full lesson there gets it first there again;
   // single-saying listening is not affected.
@@ -105,8 +107,8 @@ export class AudioPlayer {
       const d = readPref(this.env, PREF_MODE_DAY, null);
       if (MODES.includes(d)) return d;
     }
-    const m = readPref(this.env, PREF_MODE, "sayings");
-    return MODES.includes(m) ? m : "sayings";
+    const m = readPref(this.env, PREF_MODE, "full");
+    return MODES.includes(m) ? m : "full";
   }
 
   setMode(m, context = null) {

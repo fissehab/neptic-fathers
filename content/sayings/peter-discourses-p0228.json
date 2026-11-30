@@ -1,0 +1,60 @@
+{
+  "id": "peter-discourses-p0228",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-discourses",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "VII: Detachment"
+  },
+  "excerpt": {
+    "text": "For what helps or hinders our salvation is the will, and nothing else. If you want to do something good, do it; and if you cannot do it, then resolve to do it, and you will have achieved the resolution even if you do not fulfill the action itself. Thus a habit, whether good or bad, can gradually and spontaneously be overcome. If this were not the case, no criminals would ever be saved, whereas in fact not only have they been saved, but many have become conspicuous for their excellence.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 228,
+      "pdf": 774,
+      "scheme": "printed",
+      "printed_end": 228
+    }
+  },
+  "source_note": null,
+  "teaching": "Our will decides our salvation: if you cannot do the good, resolve to, and even old habits are gradually overcome.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "free-will",
+    "force-of-habit"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "habit"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": "Begins with 'For', the true start of the sentence; it names its own subject and needs no antecedent.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

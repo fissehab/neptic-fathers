@@ -1,0 +1,60 @@
+{
+  "id": "neilos-discourse-p0215",
+  "status": "published",
+  "use": "main",
+  "saint": "neilos-ascetic",
+  "speaker": null,
+  "work": "neilos-discourse",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Ascetic Discourse"
+  },
+  "excerpt": {
+    "text": "The best way to abash our critics is discreetly to correct in ourselves the faults for which they revile us; for such a change in those reproached puts their reproachers to shame.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 215,
+      "pdf": 151,
+      "scheme": "printed",
+      "printed_end": 215
+    }
+  },
+  "source_note": null,
+  "teaching": "The best answer to critics is quietly to correct in ourselves the faults they blame.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "bearing-wrongs"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

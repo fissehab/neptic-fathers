@@ -1,0 +1,60 @@
+{
+  "id": "thalassios-love3-057",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 3,
+    "number": 57,
+    "paragraph": null,
+    "abba": null,
+    "label": "3.57"
+  },
+  "excerpt": {
+    "text": "If you share secretly in the joy of someone you envy, you will be freed from your jealousy; and you will also be freed from your jealousy if you keep silent about the person you envy.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 322,
+      "pdf": 559,
+      "scheme": "printed",
+      "printed_end": 322
+    }
+  },
+  "source_note": null,
+  "teaching": "Envy is healed by quietly rejoicing in the other's good fortune and by keeping silent about the one we envy.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "not-envying",
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

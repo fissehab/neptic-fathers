@@ -1,0 +1,62 @@
+{
+  "id": "ward-pior-003",
+  "status": "published",
+  "use": "main",
+  "saint": "pior",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "pior",
+    "label": "Pior 3"
+  },
+  "excerpt": {
+    "text": "When the Fathers asked him what this meant he said, 'In this sack which contains much sand, are my sins which are many; I have put them behind me so as not to be troubled about them and so as not to weep; and see here are the little sins of my brother which are in front of me and I spend my time judging them. This is not right, I ought rather to carry my sins in front of me and concern myself with them, begging God to forgive me for them.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 199,
+      "pdf": 233,
+      "scheme": "printed",
+      "printed_end": 200
+    }
+  },
+  "source_note": null,
+  "teaching": "Carry your own sins before your eyes instead of judging your brother's little faults.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "illumination",
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "own-sins"
+  ],
+  "day_themes": [
+    "not-judging",
+    "seeing-ones-sins"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "climacus-ladder-25-29",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": 29,
+    "abba": null,
+    "label": "Step 25.29"
+  },
+  "excerpt": {
+    "text": "He who has come to know himself has obtained an understanding of the fear of the Lord; and he who has walked by the aid of this fear, has reached the door of love.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 86,
+      "pdf": 86,
+      "scheme": "pdf-edition",
+      "printed_end": 86
+    }
+  },
+  "source_note": null,
+  "teaching": "Self-knowledge leads to the fear of the Lord, and that fear leads to the door of love.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "self-knowledge",
+    "fear-and-love-of-god"
+  ],
+  "day_themes": [
+    "fear-of-god",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

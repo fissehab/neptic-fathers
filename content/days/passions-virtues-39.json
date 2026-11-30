@@ -1,0 +1,138 @@
+{
+  "id": "passions-virtues-39",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Acedia: the urge to run away",
+  "theme": "passions-virtues",
+  "day_theme": "acedia",
+  "sayings": [
+    {
+      "id": "evagrios-asceticism-p0035",
+      "role": "core"
+    },
+    {
+      "id": "ward-syncletica-006",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-theodora-007",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-1-20-p0095",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0125",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Evagrios the Solitary (c. 345–399), who became a monk among the elders of Nitria and Kellia in Egypt, writes in his Outline Teaching on Asceticism and Stillness in the Philokalia; the lees are the dregs that settle in wine. Amma Syncletica of Alexandria, a fourth-century Desert Mother, and Amma Theodora, a Desert Mother of the late fourth or early fifth century, speak in the Sayings of the Desert Fathers; the one who goes before the fleeing monk is taken to be the tempter. Unseen Warfare, adapted by St Nicodemus the Hagiorite (1749–1809) from a Western book and revised by St Theophan the Recluse (1815–1894), warns against putting off one's work. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. Acedia is the listless weariness of soul that makes our present place and task seem unbearable and urges us to flee them; for the monk the place is his cell or monastery, for others the post God has given them.",
+  "meditation": {
+    "meanings": {
+      "evagrios-asceticism-p0035": "As wine left in one place becomes clear and fragrant but turns cloudy when moved, so we should stay in our place and see how much good it does us.",
+      "ward-syncletica-006": "A monk or nun who moves from place to place grows cold and loses faith, as a bird that leaves her eggs keeps them from hatching.",
+      "ward-theodora-007": "A monk who was leaving because of his temptations met another putting on his sandals, who said he would go before him wherever he went: the trouble travels with us.",
+      "unseen-warfare-1-20-p0095": "We should never delay a task, for one delay leads to a longer one, until the work is done out of season or abandoned as tiresome.",
+      "thaddeus-p0125": "God sometimes lets us swim into deep waters until we cry out for help, but we must still paddle, and when things become critical the Lord saves us as He saved the Apostle Peter."
+    },
+    "paragraphs": [
+      "Evagrios gives an image of stability. Wine left in the same place for a long time becomes clear, settled and fragrant; moved about, it becomes turbid and dull, tainted throughout by the lees. So stay in your place, he says, and you will find how greatly this benefits you. Amma Syncletica explains what is lost by leaving. As a bird that abandons the eggs she was sitting on keeps them from hatching, so the monk or nun who goes from one place to another grows cold, and their faith dies. Amma Theodora tells a story that shows why flight does not help. A monk troubled by a great number of temptations decided to go away, and as he was putting on his sandals he saw another man putting on his, who asked whether he was leaving on his account, since he would go before him wherever he went. The temptation is not in the place; it travels with us. Unseen Warfare follows acedia into the hours of the day, where it works by postponement. Never delay a work you need to do, for the first delay leads to a longer one, and the second to a third, until the work is done out of its proper time or given up altogether as tiresome. Elder Thaddeus gives the hope that makes staying possible. God sometimes lets us swim out into deep waters, until we have no strength left and cry out to the Lord to save us; but we must keep paddling, and when things become critical the Lord will save us, as He saved the holy Apostle Peter.",
+      "The psalmist prayed from the deep waters of which Elder Thaddeus speaks: [[s1]]. It is the cry of one who has not run away, but stays and calls. Another psalm gives the word for every hour when acedia urges us to leave our place: [[s2]]. To wait on the Lord is the opposite of flight; it is to stay, with courage, where He has put us.",
+      "Acedia does not tempt monks alone. It whispers that another job, another parish or another town would make everything easier; it suggests leaving the dishes, the letter or the prayer until later. Most often the remedy is the humblest one: to stay, and to begin the next small task now. The wine settles in its own time."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 68:1",
+        "tr": "brenton",
+        "quote": "Save me, O God; for the waters have come in to my soul",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 26:14",
+        "tr": "brenton",
+        "quote": "Wait on the Lord: be of good courage, and let thy heart be strengthened: yea, wait on the Lord",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What task have I been putting off, and will I begin it today instead of looking for an escape?",
+  "coherence": {
+    "agreement": "Acedia urges us to flee our place and task, but its trouble goes with us; stability, not delaying our work, and trust in God overcome it.",
+    "roles": {
+      "core": "Evagrios gives the core: wine left in one place grows clear; moved about, it becomes turbid. So stay in your place.",
+      "deepening": "Amma Syncletica deepens it: like a bird leaving its eggs, one who keeps moving grows cold and his faith dies.",
+      "illumination": "Amma Theodora's story: a monk leaving because of temptations met another putting on sandals, who said: I go before you wherever you go.",
+      "application": "Unseen Warfare gives the practice: never delay a task you must do, for each delay leads to a longer one.",
+      "encouragement": "Elder Thaddeus encourages: we paddle in the deep waters, and when things grow critical the Lord saves us as He saved Peter."
+    },
+    "no_distortion": "No ambiguous sense is used; 'place' is the monastery or life's post, the flight is from it, not from temptation.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about acedia's restlessness.",
+        "agreement": "Consistent.",
+        "progression": "Principle, why, story, practice, hope.",
+        "voices": "Five Fathers, three buckets, one modern.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Acedia: the urge to leave.",
+        "agreement": "Consonant.",
+        "progression": "Evagrios's wine jar, Syncletica's eggs, Theodora's sandals, Unseen Warfare on delay (a related but narrower practice), Thaddeus's deep waters (general).",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "311 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Ps 68:1, Ps 26:14 (Brenton) fit. Evagrios, Syncletica, Unseen Warfare, Thaddeus (synergy: we paddle, the Lord saves) sound. Theodora 7 (Ward p. 84) does not name the other man; context now \"is understood to be the tempter\". Fixed in place.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ward-arsenius-003",
+  "status": "published",
+  "use": "main",
+  "saint": "arsenius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "arsenius",
+    "label": "Arsenius 3"
+  },
+  "excerpt": {
+    "text": "It happened that when Abba Arsenius was sitting in his cell that he was harassed by demons. His servants, on their return, stood outside his cell and heard him praying to God in these words, 'O God, do not leave me. I have done nothing good in your sight, but according to your goodness, let me now make a beginning of good.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 9,
+      "pdf": 43,
+      "scheme": "printed",
+      "printed_end": 9
+    }
+  },
+  "source_note": null,
+  "teaching": "Under attack, pray humbly that God, out of his goodness, will let you make a beginning of good.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "crying-to-god",
+    "fresh-beginning"
+  ],
+  "day_themes": [
+    "humility-in-prayer",
+    "daily-new-beginning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": "'It' is impersonal ('It was revealed', 'It happened that'), not a dangling pronoun; the Abba is named in the same sentence.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

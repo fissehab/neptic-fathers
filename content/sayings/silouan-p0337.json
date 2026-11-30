@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0337",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VI, “On the Will of God and on Freedom”"
+  },
+  "excerpt": {
+    "text": "The Lord in His mercy gives man to understand that he must suffer affliction with a grateful heart. My whole life long I have never once rebelled against affliction but accepted all things as physic from the hand of God, and I have ever offered up thanks to God, wherefore the Lord has enabled me to bear all afflictions lightly.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 337,
+      "pdf": 347,
+      "scheme": "printed",
+      "printed_end": 337
+    }
+  },
+  "source_note": null,
+  "teaching": "Accept affliction with gratitude, as medicine from God's hand; thankfulness makes every trial light to bear.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "bearing-affliction",
+    "gratitude"
+  ],
+  "day_themes": [
+    "thanks-in-affliction",
+    "trials-as-gifts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

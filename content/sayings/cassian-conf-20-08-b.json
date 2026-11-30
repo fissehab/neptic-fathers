@@ -1,0 +1,59 @@
+{
+  "id": "cassian-conf-20-08-b",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "pinufius",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 20,
+    "paragraph": 8,
+    "abba": null,
+    "label": "20.8 (Abba Pinufius)"
+  },
+  "excerpt": {
+    "text": "You see then what great means of obtaining mercy the compassion of our Saviour has laid open to us, so that no one when longing for salvation need be crushed by despair, as he sees himself called to life by so many remedies.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 571,
+      "pdf": 591,
+      "scheme": "ccel",
+      "printed_end": 571
+    }
+  },
+  "source_note": null,
+  "teaching": "The Saviour has opened so many ways to mercy that no one longing for salvation need despair.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "mercy-of-god",
+    "against-despair"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

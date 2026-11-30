@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-31-04",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 31,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 31"
+  },
+  "excerpt": {
+    "text": "Pride likes to do everything for itself, but you are to do everything for the glory of God and the good of others, not thinking of yourself, not having pity for yourself. Indeed, the proud outwardly do most of the very same things that those who are not proud do, except that they have a different direction and different intentions in everything. Our job is to redirect these intentions from pride to self-reproach, and then direct our actions in line with this. This must be learned. Learn, learn.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 148,
+      "pdf": 150,
+      "scheme": "printed",
+      "printed_end": 148
+    }
+  },
+  "source_note": null,
+  "teaching": "The proud and humble do similar deeds; the difference is intention, which we must turn from self toward God.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "right-intention",
+    "self-accusation"
+  ],
+  "day_themes": [
+    "pride-and-humility",
+    "self-reproach"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,64 @@
+{
+  "id": "isaac-hom-051-07",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 7,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "Fear habits more than enemies. He who nourishes a habit within himself is like a man who feeds a fire, for the degree of the strength of each is determined by the fuel with which it is supplied. Once a habit demands something and its request is not fulfilled, the next time you will find it weaker. But if you fulfill its desire just once, the next time you will find its assault against you to be much stronger.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 245,
+      "pdf": 349,
+      "scheme": "printed",
+      "printed_end": 245
+    }
+  },
+  "source_note": null,
+  "teaching": "Habits grow by what we feed them; refusing a habit weakens it, indulging it once strengthens it.",
+  "senses": {
+    "fear": "fear-of-god",
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "force-of-habit",
+    "starving-the-passion"
+  ],
+  "day_themes": [
+    "habit",
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ward-ammonas-011",
+  "status": "published",
+  "use": "main",
+  "saint": "ammonas",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 11,
+    "paragraph": null,
+    "abba": "ammonas",
+    "label": "Ammonas 11"
+  },
+  "excerpt": {
+    "text": "Abba Ammonas was asked, 'What is the \"narrow and hard way?\" ' (Matt. 7.14) He replied, 'The \"narrow and hard way\" is this, to control your thoughts, and to strip yourself of your own will, for the sake of God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 28,
+      "pdf": 62,
+      "scheme": "printed",
+      "printed_end": 28
+    }
+  },
+  "source_note": null,
+  "teaching": "The narrow way is to control your thoughts and give up your own will for God.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "asceticism",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "cutting-off-self-will",
+    "thoughts"
+  ],
+  "day_themes": [
+    "narrow-way",
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "thaddeus-p0064-e",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "The Lord is present everywhere, and nothing happens without His will or His permission, either in this life or in eternity. When we accept this idea, everything is made easier. If God would allow us to do everything the way we desire and when we desire, this would certainly result in catastrophe.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 64,
+      "pdf": 64,
+      "scheme": "pdf-edition",
+      "printed_end": 64
+    }
+  },
+  "source_note": null,
+  "teaching": "Nothing happens without God's will or permission; accepting this makes all things easier, since our own way would bring catastrophe.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "providence",
+    "will-of-god"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

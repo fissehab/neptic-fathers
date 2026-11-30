@@ -1,0 +1,61 @@
+{
+  "id": "palamas-xenia-031",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-xenia",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 31,
+    "paragraph": null,
+    "abba": null,
+    "label": "31"
+  },
+  "excerpt": {
+    "text": "It is disbelief in God's providence that makes it difficult for us to eradicate the passions that arise from our love of possessions, for such disbelief leads us to put our trust in material riches.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 305,
+      "pdf": 1150,
+      "scheme": "printed",
+      "printed_end": 305
+    }
+  },
+  "source_note": null,
+  "teaching": "Unbelief in God's providence makes love of possessions hard to uproot, because it leads us to trust in riches.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "providence",
+    "avarice"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "renunciation"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": "Cleft 'It is ... that': an expletive construction with no outside referent.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

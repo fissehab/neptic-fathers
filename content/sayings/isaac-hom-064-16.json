@@ -1,0 +1,62 @@
+{
+  "id": "isaac-hom-064-16",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 64,
+    "paragraph": 16,
+    "abba": null,
+    "label": "64"
+  },
+  "excerpt": {
+    "text": "Love silence above all things, because it brings you near to fruit that the tongue cannot express. Let us force ourselves first to be silent, and then from out of this silence something is born that leads us into silence itself. May God grant you to perceive some part of that which is born of silence! If you begin with this discipline, I know not how much light will dawn on you from it.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 310,
+      "pdf": 414,
+      "scheme": "printed",
+      "printed_end": 310
+    }
+  },
+  "source_note": null,
+  "teaching": "Love silence above all, for from silence something is born that leads into deeper silence and light.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "silent-prayer",
+    "inner-stillness"
+  ],
+  "day_themes": [
+    "silence",
+    "hesychia"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

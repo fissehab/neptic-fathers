@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-42-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 42,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 42"
+  },
+  "excerpt": {
+    "text": "Whether you are walking, sitting, working, eating, going to bed, repeat over and over the words, “Lord, have mercy!” “Lord, Jesus Christ, have mercy on me, a sinner!”",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 188,
+      "pdf": 190,
+      "scheme": "printed",
+      "printed_end": 188
+    }
+  },
+  "source_note": null,
+  "teaching": "Keep repeating a short prayer for mercy through every activity of the day.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "name-of-jesus",
+    "constant-prayer"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "unceasing-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 38.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

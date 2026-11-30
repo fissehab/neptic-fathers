@@ -1,0 +1,61 @@
+{
+  "id": "thaddeus-p0124",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 10,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 10, “On Spiritual Struggle”"
+  },
+  "excerpt": {
+    "text": "Besides guarding the peace in your hearts, practice standing before the Lord. This means being unceasingly aware that we are standing in the presence of the Lord and that He is watching us all the time. We must learn to awake with the Lord and go to sleep with Him, and eat, work, and walk with Him. The Lord is present everywhere in all things.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 124,
+      "pdf": 124,
+      "scheme": "pdf-edition",
+      "printed_end": 124
+    }
+  },
+  "source_note": null,
+  "teaching": "We should practise standing before the Lord, always aware that He sees us as we wake, work, eat and sleep.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "prayer"
+  ],
+  "subthemes": [
+    "presence-of-god",
+    "god-sees"
+  ],
+  "day_themes": [
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 38.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

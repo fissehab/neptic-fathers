@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-051-10",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 10,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "On the day when you are pained in some way, either physically or mentally, for the sake of any man, be he good or evil, reckon yourself as a martyr on that day, and as one who suffers for Christ’s sake and is deemed worthy of confession. For remember that Christ died for sinners, not for the just.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 246,
+      "pdf": 350,
+      "scheme": "printed",
+      "printed_end": 246
+    }
+  },
+  "source_note": null,
+  "teaching": "When you suffer for another's sake, count it martyrdom with Christ, who died for sinners.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "love"
+  ],
+  "subthemes": [
+    "fruit-of-suffering",
+    "bearing-the-cross"
+  ],
+  "day_themes": [
+    "patience",
+    "bearing-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

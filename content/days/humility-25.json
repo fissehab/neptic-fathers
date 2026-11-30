@@ -1,0 +1,138 @@
+{
+  "id": "humility-25",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Charitable Eye Sees Virtues",
+  "theme": "humility",
+  "day_theme": "not-judging",
+  "sayings": [
+    {
+      "id": "climacus-ladder-10-16",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-048-02-b",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-paraphrase-027",
+      "role": "illumination"
+    },
+    {
+      "id": "brianchaninov-arena-15-p0140",
+      "role": "application"
+    },
+    {
+      "id": "ward-joseph-panephysis-002",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in the step on slander of The Ladder of Divine Ascent. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, speaks in his Ascetical Homilies. The third saying comes from the Philokalia's paraphrase of the homilies handed down under the name of St Macarius the Egyptian. St Ignatius Brianchaninov (1807-1867), a Russian bishop and teacher of the spiritual life, writes in The Arena. Abba Joseph of Panephysis, an elder of the marshes of the Nile Delta in the late fourth and early fifth centuries, answers Abba Poemen in the alphabetical collection of the Sayings of the Desert Fathers. To judge or condemn, in these sayings, is to pass sentence on another person; St Ignatius warns even against deciding whether someone is good or bad. Rest here is the peace of a soul at one with God and neighbour.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-10-16": "As a good grape-picker gathers the ripe grapes and leaves the unripe, a charitable and sensible mind notes the virtues it sees in others, while a fool looks for faults.",
+      "isaac-hom-048-02-b": "Whoever defends the wronged has God as his champion and whoever helps his neighbour has God's arm to help him, but whoever accuses his brother for his evil deeds has God as his own accuser.",
+      "macarius-paraphrase-027": "God's will is done on earth as in heaven when we do not disparage one another but live in simplicity, love, peace and joy, counting a brother's progress as our own and his failure as our loss.",
+      "brianchaninov-arena-15-p0140": "We should speak well of those who speak evil of us, pray for those who wrong us, condemn no one, and keep our eyes on the one person for whom we must answer before God, ourselves.",
+      "ward-joseph-panephysis-002": "To find rest here and hereafter, we should say in every circumstance, Who am I? and judge no one."
+    },
+    "paragraphs": [
+      "St John Climacus gives the image of a harvest. A good grape-picker who eats the ripe grapes will not start gathering the unripe ones; so a charitable and sensible mind takes careful note of whatever virtues it sees in anyone, while a fool looks for faults and defects. We find what we are looking for. St Isaac shows how much hangs on which we choose. He who speaks in defence of one who suffers injustice has God as his champion; he who lends his arm to his neighbour receives the arm of God as his helper; but the man who accuses his brother for his evil deeds has God for his own accuser. The homilies of St Macarius widen the view to the whole community. God's will is done on earth as in heaven when we do not disparage one another, when we are without jealousy and are united in simplicity and in mutual love, peace and joy, and when we regard our brother's progress as our own and his failure as our loss. St Ignatius Brianchaninov makes it a rule of life: speak well of those who speak evil of you, pay good for evil, pray for those who wrong you; on no account condemn anyone, do not even try to decide whether a person is good or bad, but keep your eyes on the one evil person for whom you must give account before God, yourself. And Abba Joseph gives Abba Poemen a word that carries rest within it: if you want to find rest here below and hereafter, say in every circumstance, Who am I? and do not judge anyone.",
+      "The Apostle describes the Church as a body in which St Macarius's teaching is simply true: [[s1]]. A brother's progress is ours because we are members of one another. And the psalm sings of the joy of such a common life: [[s2]].",
+      "In every family and workplace there is someone we have come to see only through their faults. St John's grape-picker offers a quiet experiment: to look today for one thing in that person that is ripe and good, and to thank God for it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Cor 12:26",
+        "tr": "rsv",
+        "quote": "If one member suffers, all suffer together; if one member is honored, all rejoice together",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 132:1",
+        "tr": "brenton",
+        "quote": "what is so good, or what so pleasant, as for brethren to dwell together?",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Who do I tend to see only through their faults, and what good will I look for in them today?",
+  "coherence": {
+    "agreement": "A charitable mind looks for virtues, not faults; whoever accuses his brother has God for accuser, God's will is done when we count a brother's progress as our own, so we condemn no one and watch only ourselves, and find rest.",
+    "roles": {
+      "core": "Climacus states it: like a good grape-picker, a charitable mind takes note of the virtues it sees; only a fool looks for faults.",
+      "deepening": "St Isaac gives the reason: whoever defends the wronged has God as champion, but whoever accuses his brother has God as accuser.",
+      "illumination": "The Macarian paraphrase gives another light: God's will is done on earth when we regard a brother's progress as our own and his failure as our loss.",
+      "application": "St Ignatius gives the practice: speak well of those who speak evil, condemn no one, and keep your eyes on the one evil person you answer for, yourself.",
+      "encouragement": "Abba Joseph gives the promise: say 'Who am I?' and judge no one, and you will find rest here and hereafter."
+    },
+    "no_distortion": "'Judge' in Brianchaninov and Joseph is condemning (judging-condemning); Climacus's 'note' is charitable attention, not assessment.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about looking on a neighbour without condemning.",
+        "agreement": "Consistent.",
+        "progression": "Image-led statement, reason, vision of unity, practice, promise of rest.",
+        "voices": "5 different Fathers; 4 era buckets (egyptian-desert, russian-athonite, sinai-palestine, syriac).",
+        "fit": "Sayings of comparable tone, 246 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All teach seeing virtues rather than faults in a neighbour; Isaac's champion/accuser saying is a step aside but on theme.",
+        "agreement": "No tension; 'judge' is condemning in Ignatius and Joseph.",
+        "progression": "Image-core (grape-picker), reason (God as accuser), unity (Macarius), strong practice (Ignatius), promise of rest (Joseph).",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 37-63 words, 246 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Ladder 10.16, Isaac Hom. 48 (whose 'speaks in defence of a man who suffers injustice' balances the day: not judging is not silence before injustice), Macarius paraphrase 27, Arena ch. 15, Ward Joseph of Panephysis 2 read. 1 Cor 12:26 and Ps 132:1 fit. Verses read in full: 1 Cor 12:26 (rsv); Ps 132:1 (brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

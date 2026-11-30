@@ -1,0 +1,61 @@
+{
+  "id": "ward-nisterus-003",
+  "status": "published",
+  "use": "main",
+  "saint": "nisterus",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "nisterus",
+    "label": "Nisterus 3"
+  },
+  "excerpt": {
+    "text": "Abba Joseph said to Abba Nisterus, 'What should I do about my tongue, for I cannot control it?' The old man said to him, 'When you speak, do you find peace?' He replied 'No.' The old man said, 'If you do not find peace, why do you speak? Be silent and when a conversation takes place, it is better to listen than to speak.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 154,
+      "pdf": 188,
+      "scheme": "printed",
+      "printed_end": 154
+    }
+  },
+  "source_note": null,
+  "teaching": "Speaking brings no peace, so be silent and listen rather than talk.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "stillness",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "guarding-the-tongue",
+    "talkativeness"
+  ],
+  "day_themes": [
+    "silence"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

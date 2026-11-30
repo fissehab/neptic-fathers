@@ -1,0 +1,59 @@
+{
+  "id": "thaddeus-p0069",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "We have very little faith in the Lord, very little trust. If we trusted the Lord as much as we trust a friend when we ask him to do something for us, neither we as individuals nor our whole country would suffer so much.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 69,
+      "pdf": 69,
+      "scheme": "pdf-edition",
+      "printed_end": 69
+    }
+  },
+  "source_note": null,
+  "teaching": "If we trusted the Lord even as much as we trust a friend, we and our country would not suffer so much.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "faith-and-trust",
+    "trust-in-god"
+  ],
+  "day_themes": [
+    "faith"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

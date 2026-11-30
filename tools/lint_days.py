@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Day rules (DESIGN 3.3, 3.9, 5.7, 5.10, Addendum A). CI-safe: needs no books.
 
-Per day: the word window (500-700; sayings 90-210, context 60-120, meditation 200-300 in
+A day has three sayings (core, deepening, application) or five (core, deepening,
+illumination, application, encouragement; Addendum H, work/bulk/FIVE_SPEC.md). The rules
+branch on the number of sayings; every numeric limit is in tools/day_rules.py.
+
+Three-saying day: the word window (500-700; sayings 90-210, context 60-120, meditation 200-300 in
 1-2 paragraphs, question 10-25 ending in "?"); three distinct Fathers by canonical ID;
 at most 2 Philokalia sayings; at least 2 era buckets; at most one modern author and never
 as the core; Shenouda III / Matthew the Poor, moses-cassian / moses-black, Unseen Warfare /
@@ -10,6 +14,12 @@ the core; each slot's role among the saying's roles; coherence >= 4 from both ju
 reviewer is required once a day is published); senses consistent; the ID matches the kind;
 feast and Holy Week structure. Across days: each saying in exactly one day; 3 buckets on at
 least half the days; the feast gate; screens for keyword-only sets and boilerplate reasons.
+
+Five-saying day: the word window (650-1,000; sayings 150-450, context 80-170, meditation 260-420
+in 2-3 paragraphs, question 10-25 ending in "?"); at least 4 distinct Fathers and never the same
+Father in adjacent slots; at most 3 Philokalia sayings; at least 3 era buckets; at most two modern
+authors and never as the core; the same pairings, Unseen Warfare and feast rules as above;
+coherence.roles names all five roles; meditation.meanings one entry per saying.
 
     .venv/bin/python tools/lint_days.py
     .venv/bin/python tools/lint_days.py content/days/humility-07.json
@@ -24,6 +34,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import day_rules  # noqa: E402
 import lint_excerpts  # noqa: E402
 import registry  # noqa: E402
 from registry import excerpt_words, meditation_words, text_words  # noqa: E402
@@ -71,8 +82,14 @@ def lint_day(d: dict, c: registry.Content) -> F:
             E(f"saying '{sl['id']}' is a commentary record, not a main saying")
         says.append(s)
     roles = [sl.get("role") for sl in slots]
-    if roles != ["core", "deepening", "application"]:
-        E("the three slots must be core, deepening, application in that order")
+    fmt = day_rules.day_format(len(slots), c.policy)
+    count = fmt["count"]
+    if roles != list(fmt["roles"]):
+        if count == 3:
+            E("the three slots must be core, deepening, application in that order")
+        else:
+            E("a five-saying day has exactly 5 slots: core, deepening, illumination, application, "
+              "encouragement in that order")
     # ---- ID and kind
     kind = d.get("kind")
     if kind == "ordinary":
@@ -95,39 +112,51 @@ def lint_day(d: dict, c: registry.Content) -> F:
         E(f"theme '{d.get('theme')}' is not in themes.json")
     if c.themes and d.get("day_theme") not in c.themes:
         E(f"day theme '{d.get('day_theme')}' is not in themes.json")
-    if not all(says) or len(says) != 3:
+    if not all(says) or len(says) != count:
         return f
+    nword = day_rules.count_word(count)
     # ---- words
     sw = sum(excerpt_words(s) for s in says)
-    pol = (c.policy or {}).get("day_saying_words", {"min": 90, "max": 210})
-    if not pol["min"] <= sw <= pol["max"]:
-        E(f"the three sayings have {sw} words ({pol['min']}-{pol['max']})")
+    lo, hi = fmt["saying_words"]
+    if not lo <= sw <= hi:
+        E(f"the {nword} sayings have {sw} words ({lo}-{hi})")
     cw = text_words(d.get("context_note"))
     mw = meditation_words(d)
     qw = text_words(d.get("question"))
     paras = (d.get("meditation") or {}).get("paragraphs") or []
     total = sw + cw + mw + qw
     if d.get("status") != "draft" or cw or mw or qw:
-        if not 60 <= cw <= 120:
-            E(f"context note has {cw} words (60-120)")
-        if not 200 <= mw <= 300:
-            E(f"meditation has {mw} words (200-300)")
-        if not 1 <= len(paras) <= 2:
-            E("meditation has 1-2 paragraphs")
-        if not 10 <= qw <= 25:
-            E(f"question has {qw} words (10-25)")
+        for what, got, key in (("context note has", cw, "context_words"), ("meditation has", mw, "meditation_words"),
+                               ("question has", qw, "question_words")):
+            lo, hi = fmt[key]
+            if not lo <= got <= hi:
+                E(f"{what} {got} words ({lo}-{hi})")
+            if key == "meditation_words":
+                plo, phi = fmt["meditation_paragraphs"]
+                if not plo <= len(paras) <= phi:
+                    E(f"meditation has {plo}-{phi} paragraphs")
         if not (d.get("question") or "").rstrip().endswith("?"):
             E("the question ends with '?'")
-        if not 500 <= total <= 700:
-            E(f"the day has {total} words (500-700)")
+        lo, hi = fmt["day_words"]
+        if not lo <= total <= hi:
+            E(f"the day has {total} words ({lo}-{hi})")
         meanings = (d.get("meditation") or {}).get("meanings") or {}
         for sl in slots:
             if not meanings.get(sl["id"]):
                 E(f"meditation.meanings has no sentence for {sl['id']}")
     # ---- voices
     authors = [c.author(s) for s in says]
-    if len(set(authors)) != 3:
-        E(f"three different Fathers are required (canonical IDs: {', '.join(authors)})")
+    if count == 3:
+        if len(set(authors)) != 3:
+            E(f"three different Fathers are required (canonical IDs: {', '.join(authors)})")
+    else:
+        if len(set(authors)) < fmt["min_distinct_fathers"]:
+            E(f"at least {fmt['min_distinct_fathers']} different Fathers are required "
+              f"(canonical IDs: {', '.join(authors)})")
+        if fmt["no_adjacent_same_author"]:
+            for i, (a, b) in enumerate(zip(authors, authors[1:])):
+                if a == b:
+                    E(f"the same Father ('{a}') is in adjacent slots {i + 1} and {i + 2}")
     if c.saints:
         for a in authors:
             if a not in c.saints:
@@ -138,23 +167,24 @@ def lint_day(d: dict, c: registry.Content) -> F:
                 E(f"'{a}' and '{b}' may be the same person and are never on one day")
     books = [c.book(s) for s in says]
     works = [s.get("work") for s in says]
-    if books.count("philokalia") > 2:
-        E("at most 2 Philokalia sayings per day")
+    if books.count("philokalia") > fmt["max_philokalia"]:
+        E(f"at most {fmt['max_philokalia']} Philokalia sayings per day")
     if c.saints:
         buckets = {c.saint(a).get("tradition_bucket") for a in authors}
         buckets.discard(None)
-        if len(buckets) < 2:
-            E("at least 2 different era buckets")
+        if len(buckets) < fmt["min_era_buckets"]:
+            E(f"at least {fmt['min_era_buckets']} different era buckets")
     modern = [c.is_modern(s) for s in says]
-    if sum(modern) > 1:
-        E("at most one 20th-century (modern) author per day")
+    if sum(modern) > fmt["max_modern"]:
+        E("at most one 20th-century (modern) author per day" if fmt["max_modern"] == 1
+          else f"at most {fmt['max_modern']} 20th-century (modern) authors per day")
     if modern[0]:
         E("a modern author is never the core")
     if "shenouda-iii" in authors and "matthew-poor" in authors:
         E("Pope Shenouda III and Matthew the Poor are never on the same day")
     if "moses-cassian" in authors and "moses-black" in authors:
         E("moses-cassian and moses-black are never on the same day")
-    if books.count("unseen_warfare") > 1:
+    if books.count("unseen_warfare") > fmt["max_unseen_warfare"]:
         E("at most one Unseen Warfare saying per day")
     if books and books[0] == "unseen_warfare":
         E("Unseen Warfare is never the core")
@@ -201,6 +231,11 @@ def lint_day(d: dict, c: registry.Content) -> F:
     for k in ("agreement", "no_distortion"):
         if len((coh.get(k) or "").strip()) < 20:
             E(f"coherence.{k} needs a real sentence")
+    croles = coh.get("roles") or {}  # a three-saying day's roles are checked by the schema
+    missing = [r for r in fmt["roles"] if not croles.get(r)]
+    extra = [r for r in croles if r not in fmt["roles"]]
+    if count == 5 and (missing or extra):
+        E(f"coherence.roles must name exactly the {nword} roles ({', '.join(fmt['roles'])})")
     # ---- senses
     seen: dict[str, set[str]] = defaultdict(set)
     for s in says:
@@ -211,10 +246,10 @@ def lint_day(d: dict, c: registry.Content) -> F:
             E(f"mixed senses of '{term}': {', '.join(sorted(ss))}")
     # ---- keyword-only screen
     tw = [content_words(s.get("teaching", "")) for s in says]
-    shared = (tw[0] & tw[1]) | (tw[0] & tw[2]) | (tw[1] & tw[2])
-    union = tw[0] | tw[1] | tw[2]
+    shared = set().union(*(a & b for i, a in enumerate(tw) for b in tw[i + 1:]))
+    union = set().union(*tw)
     if union and len(shared) / len(union) < 0.05:
-        W("low overlap between the three teaching statements (keyword-only screen): Reviewer to check")
+        W(f"low overlap between the {nword} teaching statements (keyword-only screen): Reviewer to check")
     return f
 
 

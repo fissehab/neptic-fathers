@@ -1,0 +1,59 @@
+{
+  "id": "matthew-prayer-p0024",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 1: A Definition of Prayer and Its Efficacy"
+  },
+  "excerpt": {
+    "text": "To God, love is not an emotion but a self-offering. In prayer, God offers us himself. God offered us himself when he created us in his own image. Through prayer, he offers us union with himself so that he may become totally ours, and we may become totally his.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 24,
+      "pdf": 22,
+      "scheme": "printed",
+      "printed_end": 24
+    }
+  },
+  "source_note": null,
+  "teaching": "For God love is self-offering: in prayer He gives Himself to us and offers union, that He be wholly ours and we His.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "union-with-god",
+    "divine-love"
+  ],
+  "day_themes": [
+    "love-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "thaddeus-p0141",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 14,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 14, “A Homily on the Dormition of the Mother of God”"
+  },
+  "excerpt": {
+    "text": "Oh, how many times have we insulted God and the Most Holy Theotokos, but when we repent and turn to them in our hearts, they forgive us everything, never remembering our sins and evil deeds!",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 141,
+      "pdf": 141,
+      "scheme": "pdf-edition",
+      "printed_end": 141
+    }
+  },
+  "source_note": null,
+  "teaching": "However often we have offended God and the Theotokos, when we repent they forgive everything and remember our sins no more.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

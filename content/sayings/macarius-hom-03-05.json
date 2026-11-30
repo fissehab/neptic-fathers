@@ -1,0 +1,60 @@
+{
+  "id": "macarius-hom-03-05",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": 5,
+    "abba": null,
+    "label": "3.5"
+  },
+  "excerpt": {
+    "text": "By resisting and taking trouble and pains, the will begins to get the upper hand. It falls ; it recovers itself. Sin throws it again in ten, in twenty conflicts. It conquers the soul and throws it ; then the soul after a time in one engagement conquers the sin. If the soul perseveres and in no direction flags, it begins to have the best of it, to see through the enemy, and to carry off the trophies of victory from sin.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 18,
+      "pdf": 74,
+      "scheme": "mason",
+      "printed_end": 18
+    }
+  },
+  "source_note": null,
+  "teaching": "The soul falls and rises many times, but if it perseveres without flagging it gains victory over sin.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "rising-after-falls",
+    "perseverance-after-failure"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "perseverance-to-the-end"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

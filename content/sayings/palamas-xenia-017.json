@@ -1,0 +1,61 @@
+{
+  "id": "palamas-xenia-017",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-xenia",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "17"
+  },
+  "excerpt": {
+    "text": "If, then, the time of this life is time for repentance, the very fact that a sinner still lives is a pledge that God will accept whoever desires to return to Him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 299,
+      "pdf": 1146,
+      "scheme": "printed",
+      "printed_end": 299
+    }
+  },
+  "source_note": null,
+  "teaching": "This life is a time for repentance, so the fact that a sinner still lives is a pledge that God will receive him.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "repentance-and-hope",
+    "gods-kindness"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

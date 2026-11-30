@@ -1,0 +1,59 @@
+{
+  "id": "antony-character-083",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-attributed",
+  "speaker": null,
+  "work": "antony-character",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 83,
+    "paragraph": null,
+    "abba": null,
+    "label": "83"
+  },
+  "excerpt": {
+    "text": "We must not hate those who ignore the way of life which is good and conforms to God's will, and who pay no heed to the teachings that are true and divine. Rather, we must show mercy to them as being crippled in discrimination and blind in heart and mind. For in accepting evil as good, they are destroyed by ignorance; and, being wretched and obtuse in soul, they do not know God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 342,
+      "pdf": 239,
+      "scheme": "printed",
+      "printed_end": 342
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not hate those who ignore God's way; pity them as blind and crippled in discernment.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-sinners",
+    "compassion"
+  ],
+  "day_themes": [
+    "not-judging",
+    "love-of-sinners"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

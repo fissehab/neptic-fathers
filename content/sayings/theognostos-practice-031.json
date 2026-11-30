@@ -1,0 +1,61 @@
+{
+  "id": "theognostos-practice-031",
+  "status": "published",
+  "use": "main",
+  "saint": "theognostos",
+  "speaker": null,
+  "work": "theognostos-practice",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 31,
+    "paragraph": null,
+    "abba": null,
+    "label": "31"
+  },
+  "excerpt": {
+    "text": "If, then, you labor as one in debt to God for blessings already received, you do well and God’s mercy is close to you. But if you think that God is in your debt because of the good things you imagine you have done, you are quite deluded. For how can the bestower of gifts be the debtor? Work like a hired servant and, advancing step by step, you will by God’s mercy attain what you seek.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 366,
+      "pdf": 596,
+      "scheme": "printed",
+      "printed_end": 366
+    }
+  },
+  "source_note": null,
+  "teaching": "Work as one in God's debt for blessings received, not as if God owed you for your deeds; then mercy draws near.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-opinion",
+    "gods-kindness"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "grace-and-effort"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

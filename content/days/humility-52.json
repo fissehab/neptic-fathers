@@ -1,0 +1,138 @@
+{
+  "id": "humility-52",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Always a Beginner, Always Pressing On",
+  "theme": "humility",
+  "day_theme": "humility-of-heart",
+  "sayings": [
+    {
+      "id": "ilias-gnomic-042",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-1-42-p0211",
+      "role": "deepening"
+    },
+    {
+      "id": "antony-character-064",
+      "role": "illumination"
+    },
+    {
+      "id": "climacus-ladder-26-126",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-002-03",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Ilias the Presbyter, a Byzantine churchman of the eleventh or twelfth century, writes in the Gnomic Anthology of the Philokalia. Unseen Warfare, the book of St Nicodemus the Hagiorite revised by St Theophan the Recluse from a work of Lorenzo Scupoli, speaks of perfection. On the Character of Men, a set of texts printed under the name of St Antony the Great in the Philokalia, though its authorship is doubted, gives an image from farming. St John Climacus, abbot of Mount Sinai in the seventh century, writes in The Ladder of Divine Ascent. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. Climacus's self-contempt is not hatred of oneself but a humble awareness of one's own weakness before God; emulation is the holy desire to imitate the saints.",
+  "meditation": {
+    "meanings": {
+      "ilias-gnomic-042": "The higher a man ascends in humility the lower he appears in his own eyes, and the humble man is grieved when he is given the first place.",
+      "unseen-warfare-1-42-p0211": "Our perfection is never to suppose that we have achieved perfection, for virtue is not standing still but always pressing forward.",
+      "antony-character-064": "The fruits of virtue ripen slowly, through practice, time and patience, like the fruits of the earth, and if others think us devout we should distrust ourselves while we live in the body.",
+      "climacus-ladder-26-126": "Hearing of the great virtues of the saints should never make us despair, but either rouse us to imitate them or lead us to a humble knowledge of our own weakness.",
+      "isaac-hom-002-03": "Remembering the fall of the mighty keeps us humble in our virtues, and remembering the glory of those who sinned and repented gives us courage in our repentance."
+    },
+    "paragraphs": [
+      "Ilias the Presbyter describes the strange sight of the humble. The higher a man ascends in humility, the lower he appears in his own eyes; without humility, the higher he seems. The humble man does not wish to be compared even with the lowliest, and is grieved when he is given the first place at table, as the Lord taught when He saw guests choosing the places of honour at a marriage feast. Unseen Warfare gives the reason: our perfection is not to suppose that we have achieved perfection, for the virtuous state is not standing still but always pressing forward. On the Character of Men, printed under the name of St Antony, takes an image from the fields. The fruits of the earth are not brought to perfection at once, but by time, rain and care; so the fruits of a human life ripen through ascetic practice, study, time, perseverance, self-control and patience. And if anyone thinks you devout, distrust yourself so long as you are in the body. St John Climacus guards against a misuse of all this. The man who despairs of himself when he hears of the supernatural virtues of the saints is most unreasonable; the saints teach us either to imitate their holy courage or, by humility, to know our own weakness. Either way, they help us. St Isaac gives the balance in two memories. Remember the fall of the mighty, and be humble in your virtues; remember those of old who sinned grievously and repented, and the honour they were later given, and take courage in your repentance.",
+      "The Apostle Paul, who did not yet consider himself to have arrived, describes the pressing forward of Unseen Warfare: [[s1]]. And the letter to the Hebrews gives Climacus's counsel about the saints: [[s2]]. Their outcome is not a reproach to us but a road.",
+      "The lives of the saints can sometimes leave us feeling small and far behind. Climacus says that this need not discourage us. A parent, a carer, a worker who keeps going patiently is already doing what the farmer of that image does: waiting for the fruit, and leaving the harvest to God."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Phil 3:13",
+        "tr": "rsv",
+        "quote": "one thing I do, forgetting what lies behind and straining forward to what lies ahead",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Heb 13:7",
+        "tr": "rsv",
+        "quote": "consider the outcome of their life, and imitate their faith",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where have I begun to think I have arrived, and what small step forward can I take today?",
+  "coherence": {
+    "agreement": "The higher one rises in humility the lower one appears to oneself; perfection is never supposing ourselves perfect, for virtue ripens slowly like fruit; the saints' virtues should spur us, not dishearten us, and remembering penitents' glory gives courage.",
+    "roles": {
+      "core": "St Ilias states it: the higher a man ascends in humility, the lower he appears in his own eyes.",
+      "deepening": "Unseen Warfare deepens it: our perfection is not to suppose we have achieved it, for virtue is ever pressing forward.",
+      "illumination": "St Antony illuminates it: the fruits of men ripen like the fruits of the earth, through time and patience; distrust praise of your devotion.",
+      "application": "Climacus applies it: hearing of the saints, do not despair but be roused to emulation or led to humility.",
+      "encouragement": "St Isaac encourages: remember the fall of the mighty and the glory of those who repented, and take courage."
+    },
+    "no_distortion": "'Body' in Antony is our earthly life (body-temple); 'perfection' throughout is ongoing growth, not a final state.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about humble, ongoing growth.",
+        "agreement": "Consistent.",
+        "progression": "Statement, deepening, image, practice, courage.",
+        "voices": "5 different Fathers; 5 era buckets (byzantine-neptic, egyptian-desert, russian-athonite, sinai-palestine, syriac).",
+        "fit": "Sayings of comparable tone, 269 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: always a beginner.",
+        "agreement": "Consonant.",
+        "progression": "Ilias, Unseen Warfare's pressing on, Antony's ripening fruit, Climacus's counsel, Isaac's 'take courage': builds.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Antony-attributed at 87 words beside 28; 269 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Ilias 42 (cf. Lk 14:7-10), Unseen Warfare I.42, On the Character of Men 64 (authorship doubted, so stated), Ladder 26.126 (self-contempt glossed), Isaac Hom. 2. Verses checked: Phil 3:13 RSV, Heb 13:7 RSV. Changed: 'the parable of the wedding feast' (could be confused with Mt 22) to 'when He saw guests choosing the places of honour at a marriage feast'; 'Antony's farmer' to 'the farmer of that image' (the text is only attributed to Antony).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

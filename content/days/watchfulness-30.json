@@ -1,0 +1,140 @@
+{
+  "id": "watchfulness-30",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Night and Morning: Examining the Conscience",
+  "theme": "watchfulness",
+  "day_theme": "attentiveness",
+  "sayings": [
+    {
+      "id": "ward-nisterus-005",
+      "role": "core"
+    },
+    {
+      "id": "theophan-sl-67-03",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-04-115",
+      "role": "illumination"
+    },
+    {
+      "id": "matthew-prayer-p0124",
+      "role": "application"
+    },
+    {
+      "id": "mark-law-60",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Abba Nisterus the Great, a monk of the Egyptian desert in the fourth century whom the Sayings of the Desert Fathers call a friend of St Antony, speaks in that collection of Abba Arsenius, a learned Roman who became one of the great hermits of Scetis. St Theophan the Recluse (1815–1894), a Russian bishop who spent his last years in seclusion, writes in The Spiritual Life, his letters to a young woman. St John Climacus, abbot of Sinai in the seventh century, writes in The Ladder of Divine Ascent, in the step on obedience. Fr Matthew the Poor (1919–2006), a Coptic Orthodox monk who renewed the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. St Mark the Monk, an ascetic writer of the early fifth century, writes in On the Spiritual Law, in the Philokalia. Conscience, for the Fathers, is the inward voice by which God makes His will known to the soul.",
+  "meditation": {
+    "meanings": {
+      "ward-nisterus-005": "Every night and every morning, throughout life, we should ask what we have done as God wills and what we have left undone, striving each day to come before God without sin and praying to Him as truly present.",
+      "theophan-sl-67-03": "Never act against conscience in anything great or small, and if you do, make amends at once by inward repentance and later in confession, for conscience is the voice of the ever-present God in the soul.",
+      "climacus-ladder-04-115": "As a good banker reckons the day's profit each evening and can do so only because he wrote it down every hour, so hourly watchfulness brings the account of each day to light.",
+      "matthew-prayer-p0124": "Sitting down each day under the discipline of grace to examine thoughts, intentions, words and deeds in the light of God's word is the shortest way to free the soul, for it uncovers the ego's deceptions.",
+      "mark-law-60": "If we do what we remember to do, what we have not remembered will be revealed to us, provided we do not give ourselves up thoughtlessly to forgetfulness."
+    },
+    "paragraphs": [
+      "Abba Nisterus gives the practice on which the day is built. Every night and every morning a monk should ask himself what he has done as God wills and what he has left undone, and he should do this all his life, as Abba Arsenius did. And he adds why this is not a cold audit: pray to God in His presence, for He really is present. St Theophan gives the inner ground. The conscience is the voice of the ever-present God in the soul; so never act against it in anything great or small, and if you do, make amends at once by inward repentance, and confess it to the priest later. St John Climacus offers an image from the marketplace. A good banker reckons each evening the day's profit and loss, but he can see it clearly only because he wrote down every hour in his notebook; the hourly account brings the daily one to light. Fr Matthew the Poor gives the practice in its simplest form: sit down every day under the discipline of grace and look at your thoughts, intentions, words and deeds in the light of God's word, and the ego's slyness and vanity will be uncovered. St Mark closes with reassurance. Do what you remember to do, and what you do not remember will be shown to you; only do not give yourself up to forgetfulness.",
+      "The psalmist teaches the same evening watch: [[s1]]. The bed becomes a place of honest sorrow rather than brooding, because the sorrow is offered before God. And he asks God Himself to finish the searching we cannot: [[s2]]. This is what St Mark promises. Our examination is never complete, but the God who knows the heart shows us in His time what we have not yet seen, and leads us on.",
+      "For a parent, a nurse or anyone on a long shift, the hourly notebook may be no more than a moment between tasks: a glance back over the last hour, a short word of thanks or of sorrow. At night a few quiet minutes before sleep are enough. The account is kept not to accuse ourselves but to come before God each day a little more truthfully."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 4:4",
+        "tr": "brenton",
+        "quote": "feel compunction upon your beds for what ye say in your hearts",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 138:23-24",
+        "tr": "brenton",
+        "quote": "Prove me, O God, and know my heart; examine me, and know my paths; and see if there is any way of iniquity in me, and lead me in an everlasting way",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Tonight, before I sleep, will I ask in God's presence what I did as He wills and what I left undone?",
+  "coherence": {
+    "agreement": "Every night and morning we should examine what we have done and left undone before God, because conscience is His voice in the soul; like a careful banker we keep the account hour by hour, and what we do not yet see will be shown to us.",
+    "roles": {
+      "core": "Abba Nisterus gives the teaching: every night and morning ask what we have done as God wills and what we have left undone, as Arsenius did all his life.",
+      "deepening": "St Theophan gives the reason: conscience is the voice of the ever-present God in the soul; never act against it, and repair any breach at once by repentance.",
+      "illumination": "St John Climacus gives the image: a good banker reckons the day's profit each evening, and he can do so only because he wrote down each hour.",
+      "application": "Matthew the Poor gives the practice: sit down each day under grace and examine thoughts, intentions, words and deeds in the light of God's word.",
+      "encouragement": "St Mark encourages: do what you remember to do, and what you do not remember will be revealed to you; only do not give yourself to forgetfulness."
+    },
+    "no_distortion": "'Conscience' in Theophan and the 'account' in Climacus are the same inner reckoning before God; Matthew's 'ego' is self-love, not the person.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about daily self-examination before God.",
+        "agreement": "Consistent.",
+        "progression": "Principle, why conscience matters, image, method, reassurance.",
+        "voices": "5 different Fathers (nisterus, theophan-recluse, john-climacus, matthew-poor, mark-monk); 4 era buckets (egyptian-desert, modern, russian-athonite, sinai-palestine).",
+        "fit": "302 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on daily examination of conscience.",
+        "agreement": "No tension.",
+        "progression": "Nisterus's rule, conscience as law, the banker, daily self-examination, Mark's promise.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "27-73 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked: Nisterus called friend of Antony in Ward; Ladder Step 4 is on obedience; Matthew the Poor dates; examination framed as before God, not a cold audit or self-accusation. Verses checked: Ps 4:4, Ps 138:23-24 (Brenton). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

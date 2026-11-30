@@ -32,7 +32,8 @@
     "watch": "watch-nepsis"
   },
   "roles": [
-    "core"
+    "core",
+    "illumination"
   ],
   "themes": [
     "watchfulness",

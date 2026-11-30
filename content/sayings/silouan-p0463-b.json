@@ -1,0 +1,58 @@
+{
+  "id": "silouan-p0463-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XIX, “Reminiscences and Conversations”"
+  },
+  "excerpt": {
+    "text": "At the very beginning, when I was a young novice, I told my confessor that I had heeded a dissolute thought. His reply was, ‘Always reject such thoughts.” Forty-five years have gone by since then, and not once have I accepted a dissolute thought, nor been angry with anyone, for my soul remembers the love of the Lord and the sweetness of the Holy Spirit, and affronts I forget.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 463,
+      "pdf": 473,
+      "scheme": "printed",
+      "printed_end": 464
+    }
+  },
+  "source_note": null,
+  "teaching": "Told by his confessor to always reject dissolute thoughts, Silouan never accepted one again in forty-five years.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "rejecting-thoughts",
+    "obedience-to-counsel"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

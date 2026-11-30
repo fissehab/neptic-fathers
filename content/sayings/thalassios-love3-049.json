@@ -1,0 +1,61 @@
+{
+  "id": "thalassios-love3-049",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 3,
+    "number": 49,
+    "paragraph": null,
+    "abba": null,
+    "label": "3.49"
+  },
+  "excerpt": {
+    "text": "He who prays for those who offend him is without rancor; and the unstinting giver is set free from it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 321,
+      "pdf": 558,
+      "scheme": "printed",
+      "printed_end": 321
+    }
+  },
+  "source_note": null,
+  "teaching": "Praying for those who offend us, and giving generously, set the heart free from rancour.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "healing-rancor",
+    "prayer-for-others"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

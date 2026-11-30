@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0081",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 3, “On Humility”"
+  },
+  "excerpt": {
+    "text": "One should preach not from one’s rational mind but rather from the heart. Only that which is from the heart can touch another heart. One must never attack or oppose anyone.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 81,
+      "pdf": 81,
+      "scheme": "pdf-edition",
+      "printed_end": 81
+    }
+  },
+  "source_note": null,
+  "teaching": "Preach from the heart, not the reasoning mind, since only the heart touches another heart; never attack anyone.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "heart"
+  ],
+  "day_themes": [
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

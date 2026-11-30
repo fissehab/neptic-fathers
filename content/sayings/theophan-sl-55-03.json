@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-55-03",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 55,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 55"
+  },
+  "excerpt": {
+    "text": "If something of the passions should steal in like a thief, God will not make you answer for it. He calls you to account only for things of the passions that you allow consciously, but He does not punish you for those things that slip by inadvertently.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 232,
+      "pdf": 234,
+      "scheme": "printed",
+      "printed_end": 232
+    }
+  },
+  "source_note": null,
+  "teaching": "God does not hold us guilty for passions that slip in unawares, only for those we consciously allow.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "voluntary-and-involuntary-suffering",
+    "provocation-and-assent"
+  ],
+  "day_themes": [
+    "stages-of-a-thought"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

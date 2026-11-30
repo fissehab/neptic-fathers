@@ -1,0 +1,62 @@
+{
+  "id": "hesychios-watchfulness-108",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 108,
+    "paragraph": null,
+    "abba": null,
+    "label": "108"
+  },
+  "excerpt": {
+    "text": "Just as he who looks at the sun cannot but fill his eyes with light, so he who always gazes intently into his heart cannot fail to be illumined.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 180,
+      "pdf": 126,
+      "scheme": "printed",
+      "printed_end": 180
+    }
+  },
+  "source_note": null,
+  "teaching": "One who gazes steadily into his heart is filled with light, as the eye that looks at the sun.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "depth-of-the-heart",
+    "attentiveness"
+  ],
+  "day_themes": [
+    "the-heart",
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

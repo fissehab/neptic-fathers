@@ -2,90 +2,103 @@
   "id": "feast-theodora",
   "status": "published",
   "kind": "feast",
-  "title": "Fruit After the Storm",
-  "theme": "spiritual-warfare",
-  "day_theme": "use-of-temptations",
+  "title": "Only Humility Puts the Demons to Flight",
+  "theme": "humility",
+  "day_theme": "humility-of-heart",
   "sayings": [
     {
-      "id": "ward-theodora-002",
+      "id": "ward-theodora-006",
       "role": "core"
     },
     {
-      "id": "karpathos-monks-019",
+      "id": "isaac-hom-057-04",
       "role": "deepening"
     },
     {
-      "id": "mark-works-185",
+      "id": "climacus-ladder-25-14",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-1-31-p0158",
       "role": "application"
+    },
+    {
+      "id": "thaddeus-p0106-b",
+      "role": "encouragement"
     }
   ],
   "feast_for": "theodora",
   "holy_week_position": null,
   "seasons": [],
-  "context_note": "Amma Theodora, a desert mother of Egypt in the fourth or fifth century who was consulted by Archbishop Theophilus of Alexandria, is quoted in the Sayings of the Desert Fathers. St John of Karpathos, an ascetic writer probably of the seventh century, wrote his hundred texts to encourage monks in India who had written to him; they are in the first volume of the Philokalia. St Mark the Monk, a fifth-century ascetic writer, gives this counsel in his work on those who think they are justified by works.",
+  "context_note": "Amma Theodora, a desert mother of Egypt of the late fourth or early fifth century, is one of the three women whose sayings the alphabetical collection of the Sayings of the Desert Fathers preserves; one saying records a conversation with Archbishop Theophilus of Alexandria, and little else is known of her life. Amma, mother, is the title given to such elders, and an anchorite is a monk who lives alone. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. St John Climacus, the seventh-century abbot of Sinai, speaks in Step 25 of The Ladder of Divine Ascent, on humility. Unseen Warfare, the guide to the inner struggle edited by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse, counsels trust in God. Elder Thaddeus of Vitovnica (†2003), a Serbian abbot, speaks of Christian perfection.",
   "meditation": {
     "meanings": {
-      "ward-theodora-002": "As trees that have not stood through winter storms bear no fruit, so we inherit the kingdom only through many trials.",
-      "karpathos-monks-019": "Out of the many temptations of the demons a crown is woven, and grace flowers most when things seem darkest.",
-      "mark-works-185": "In any trial, do not ask why or through whom it came, but how to endure it patiently with thanksgiving and forgiveness."
+      "ward-theodora-006": "Fasting, vigils and withdrawal cannot save of themselves, for the demons share them all; only true humility overcomes the demons.",
+      "isaac-hom-057-04": "We do not taste the fruit of our labour until we are humble, for God's reward is given not for labour but for humility.",
+      "climacus-ladder-25-14": "The humble soul is a valley rich in labours and virtues yet still lowly, as David said not that he fasted but that he humbled himself and the Lord saved him.",
+      "unseen-warfare-1-31-p0158": "Our intentions become steadfast when we give up all trust in ourselves and base every hope on humility and firm faith in God alone.",
+      "thaddeus-p0106-b": "In love we are humbled and at peace, and Christian perfection lies not in miracles but in deep humility."
     },
     "paragraphs": [
-      "Amma Theodora begins with the Lord's call to strive to enter by the narrow gate and explains it by the trees. A tree that has not stood through the winter's storms cannot bear fruit; this present age is a storm, and only through many trials and temptations do we come to the inheritance of the kingdom of heaven. St John of Karpathos shows what is happening inside the storm. The demons buffet the soul with temptations to undermine its resolve, yet out of those very tribulations a garland is woven, and it is often when our situation is darkest that the grace of the Spirit flowers within us. St Mark gives the practice for the hour of trial. Do not ask why it came or through whom, but how you may endure it patiently, with thanksgiving and with forgiveness.",
-      "The apostles confirmed the new disciples with the same truth Amma Theodora teaches: [[s1]]. The righteous Job shows St Mark's way of bearing trial. Having lost his children and possessions in a single day, he did not ask why or through whom, but said: [[s2]]. His thanksgiving did not deny his grief; it placed his grief in God's hands. St John of Karpathos, writing to monks far away in India, recalls in the same text the Apostle's experience that Christ's power comes to its fullness in our weakness, and this is why grace flowers in the darkest hour. On the feast of Amma Theodora, the question is about a present trial."
+      "On the feast of Amma Theodora we hear that neither asceticism, nor vigils, nor any kind of suffering can save; only true humility can. She tells of an anchorite who asked the demons what drove them away. Not fasting, they said, for we do not eat; not vigils, for we do not sleep; not separation from the world, for we live in the deserts; nothing overcomes us but humility. St Isaac gives the reason we may labour long without tasting its help: until a man becomes humble he does not receive the reward of his labour, for the recompense is given not for labour but for humility. St John Climacus holds the labour and the lowliness together. The valleys will stand deep in corn, and the valley is the soul that is filled with labours and virtues yet always remains lowly and steadfast; David did not say, I have fasted, or I have kept vigil, but, I humbled myself, and the Lord saved me. Unseen Warfare tells us when our intentions become steadfast: when we give up all faith in ourselves, and every hope rests on humility and on a firm faith in God alone. Elder Thaddeus gives the consolation. In love we are humbled, and the soul is at peace; Christian perfection lies not in raising the dead or working miracles, but in extreme humility.",
+      "The words St John Climacus heard in David are in the psalm: [[s1]]. The Lord gave the same lesson in the Pharisee, who could say he fasted twice a week, and the publican, who stood far off and beat his breast: [[s2]]. None of these Fathers despises fasting or vigil; they say that God looks for the lowliness in which such labour is offered.",
+      "For most of us the labours are ordinary: a fast kept imperfectly, a rule of prayer cut short by a sick child or a late shift. Amma Theodora does not ask us to labour less, but to put no trust in what we have done, and to bring it all to God in lowliness."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Acts 14:22",
-        "tr": "rsv",
-        "quote": "through many tribulations we must enter the kingdom of God",
+        "ref": "Ps 114:6",
+        "tr": "brenton",
+        "quote": "I was brought low, and he delivered me",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Job 1:21",
-        "tr": "brenton",
-        "quote": "the Lord gave, the Lord has taken away: as it seemed good to the Lord, so has it come to pass; blessed be the name of the Lord",
+        "ref": "Luke 18:14",
+        "tr": "rsv",
+        "quote": "every one who exalts himself will be humbled, but he who humbles himself will be exalted",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "In the difficulty I face now, can I stop asking why and through whom, and ask how to bear it with thanks?",
+  "question": "In what good work of mine am I trusting today, and how can I offer it to God in humility?",
   "coherence": {
-    "agreement": "Trials are the winter storms that make us fruitful: from them a crown is woven and grace flowers in darkness, so we ask not why they came but how to bear them with thanks.",
+    "agreement": "Ascetic labour is the soil, but humility is what saves and overcomes the enemy: God rewards humility, not toil, so we put our trust in Him alone and find peace in lowliness.",
     "roles": {
-      "core": "Amma Theodora gives the image: trees that have not stood the winter storms bear no fruit.",
-      "deepening": "St John of Karpathos deepens it: temptations weave a garland, and grace flowers when things are darkest.",
-      "application": "St Mark applies it: ask not why or through whom a trial came, but how to bear it with thanksgiving and forgiveness."
+      "core": "Amma Theodora on her feast: neither fasting nor vigils nor hardship save, but humility; the demons themselves confess that only humility overcomes them.",
+      "deepening": "St Isaac gives the reason: the reward is given not for labour but for humility.",
+      "illumination": "St John Climacus shows it in David: he did not say I fasted or kept vigil, but I humbled myself and the Lord saved me.",
+      "application": "St Nicodemus (Unseen Warfare) gives the practice: give up all trust in yourself and base every hope on humility and firm faith in God.",
+      "encouragement": "Elder Thaddeus encourages: Christian perfection is not miracles but deep humility, and in it the soul is at peace."
     },
-    "no_distortion": "'Temptation' means trials and assaults permitted by God for our good, not enticement to sin; Mark's 'through whom' refers to people who cause us trouble.",
+    "no_distortion": "None of the five despises fasting or vigil; they deny only that labour saves without humility. 'Humility' is lowliness before God and trust in Him, not low self-esteem.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
-      "fit": 5,
+      "voices": 5,
+      "fit": 4,
       "why": {
-        "same_teaching": "All three treat trials as the path to the kingdom.",
-        "agreement": "Complete agreement; Karpathos' St Paul quotation fits Theodora's narrow gate.",
-        "progression": "Image, grace hidden in trial, practical response.",
-        "voices": "Desert and Byzantine voices (two buckets).",
-        "fit": "Comparable length and calm tone."
+        "same_teaching": "All five are about humility as what saves.",
+        "agreement": "Theodora's demons, Isaac's reward and David's word agree exactly.",
+        "progression": "Teaching, reason, example, practice, encouragement.",
+        "voices": "Egypt, Syria, Sinai, Athos and modern Serbia.",
+        "fit": "Theodora's story is long beside the others; 288 words."
       }
     },
     "reviewer": {
       "same_teaching": 5,
       "agreement": 5,
-      "progression": 5,
-      "voices": 4,
+      "progression": 4,
+      "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three are about the use of trials.",
-        "agreement": "Consistent: none of the three is bent by its neighbours.",
-        "progression": "Trials are necessary (the trees in winter), then grace flowers in them, then how to bear them.",
-        "voices": "Three different Fathers (theodora, john-karpathos, mark-monk); 2 era buckets (byzantine-neptic, egyptian-desert).",
-        "fit": "Mark is short and plain."
+        "same_teaching": "All on humility; Theodora's own saying first.",
+        "agreement": "Consistent.",
+        "progression": "Only humility puts the demons to flight; reward is for humility; the low valley; trust only in God; humility as perfection. Builds.",
+        "voices": "5 different Fathers, 5 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "34-99 words; Theodora long."
       }
     }
   },
@@ -93,41 +106,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theodora 2, John of Karpathos 19 and Mark, Works 185 read in context. Life facts (consulted by Theophilus) agree with Ward and saints.json; Karpathos's date agrees with the Philokalia note ('c. 7th century'). Acts 14:22 and Job 1:21 (Brenton) verified. Karpathos himself cites 2 Cor 12:9 in the saying, so the closing link is grounded. fix round 1 re-check (2026-11-28, theological-reviewer-A): Acts 14:22 RSV (through many tribulations). NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (Theodora 6; Baramouda 11). Context (one of three Ammas in the alphabetical collection, conversation with Theophilus) matches saints.json. Climacus 25.14's David quotation is Ps 114:6 (Brenton 'I was brought low, and he delivered me'): correct link. Isaac Hom. 57, Unseen Warfare I.31 (only UW, not core, no Arena/Theophan), Thaddeus p.106: faithful. The meditation states that none of these Fathers despises fasting, so 'only humility saves' cannot read as anti-ascetic. Accepted unchanged. Verses: Ps 114:6 (Brenton), Luke 18:14 (RSV).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": false
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theological-reviewer-A",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest"
+        "by": "T6",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
       }
     ]
   },

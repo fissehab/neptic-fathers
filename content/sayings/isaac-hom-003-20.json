@@ -1,0 +1,65 @@
+{
+  "id": "isaac-hom-003-20",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": 20,
+    "abba": null,
+    "label": "3"
+  },
+  "excerpt": {
+    "text": "Fear is necessary for human nature in order that it might keep within the bounds of obedience to God. But the love of God incites a man to desire the works of virtue and through love he is caught away to the doing of good.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 22,
+      "pdf": 138,
+      "scheme": "printed",
+      "printed_end": 22
+    }
+  },
+  "source_note": null,
+  "teaching": "Fear keeps human nature within God's bounds, but love draws a man to delight in doing good.",
+  "senses": {
+    "fear": "fear-of-god",
+    "desire": "desire-divine-eros",
+    "obedience": "obedience-to-god"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "fear-and-love-of-god",
+    "love-of-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "fear-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

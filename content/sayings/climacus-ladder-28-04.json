@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-28-04",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": 4,
+    "abba": null,
+    "label": "Step 28.4"
+  },
+  "excerpt": {
+    "text": "When you are going to stand before the Lord, let the garment of your soul be woven throughout with the thread that has become oblivious of wrongs. Otherwise, prayer will bring you no benefit.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 119,
+      "pdf": 119,
+      "scheme": "pdf-edition",
+      "printed_end": 119
+    }
+  },
+  "source_note": null,
+  "teaching": "Before standing in prayer, weave the soul's garment with forgetfulness of wrongs, or prayer will not profit.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "forgiveness-and-prayer",
+    "healing-rancor"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

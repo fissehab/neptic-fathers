@@ -1,0 +1,60 @@
+{
+  "id": "symeon-faith-p0016-b",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-faith",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Faith"
+  },
+  "excerpt": {
+    "text": "Brethren and fathers, it is good that we make God's mercy known to all and speak to those close to us of the compassion and inexpressible bounty He has shown us. For as you know I neither fasted, nor kept vigils, nor slept on bare ground, but - to borrow the Psalmist's words - 'I humbled myself' and, in short, 'the Lord saved me'. Or, to put it even more briefly, I did no more than believe and the Lord accepted me (cf. Ps. 116:6, 10; 27:10. LXX).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 16,
+      "pdf": 881,
+      "scheme": "printed",
+      "printed_end": 16
+    }
+  },
+  "source_note": null,
+  "teaching": "Symeon confesses he did no great ascetic feats: he humbled himself, simply believed, and the Lord accepted and saved him.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "steadfast-faith",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "faith"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "ward-mius-001",
+  "status": "published",
+  "use": "main",
+  "saint": "mius",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "mius",
+    "label": "Mius 1"
+  },
+  "excerpt": {
+    "text": "Abba Mius of Belos said, 'Obedience responds to obedience. When someone obeys God, God obeys his request.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 150,
+      "pdf": 184,
+      "scheme": "printed",
+      "printed_end": 150
+    }
+  },
+  "source_note": null,
+  "teaching": "When someone obeys God, God answers his request.",
+  "senses": {
+    "obedience": "obedience-to-god"
+  },
+  "roles": [
+    "core",
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "will-of-god",
+    "petition"
+  ],
+  "day_themes": [
+    "obedience-to-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

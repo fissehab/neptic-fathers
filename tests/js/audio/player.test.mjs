@@ -61,7 +61,7 @@ test("Listen plays the default mode; the control toggles pause and resume; the d
   assert.equal(play.disabled, false);
   play.click();
   assert.equal(s.player.state, "playing");
-  assert.equal(s.player.mode, "sayings");
+  assert.equal(s.player.mode, "full");
   assert.equal(s.dock.hidden, false);
   assert.equal(q(play, ".listen-label").textContent, "Pause");
   assert.equal(q(play, ".listen-glyph").textContent, "❚❚", "the glyph follows the state");
@@ -81,40 +81,40 @@ test("Listen plays the default mode; the control toggles pause and resume; the d
   detach();
 });
 
-test("mode menu: Full lesson plays the full lesson and is remembered", async () => {
+test("mode menu: Sayings only plays the sayings and is remembered", async () => {
   const s = setup();
   s.ui.attach(s.view, DAY);
   await flush();
   q(s.control, ".listen-more").click();
   assert.equal(q(s.control, '[role="menu"]').hidden, false);
-  q(s.control, '[data-listen-mode="full"]').click();
-  assert.equal(s.player.mode, "full");
-  assert.equal(q(s.control, '[data-listen-mode="full"]').getAttribute("aria-checked"), "true");
+  q(s.control, '[data-listen-mode="sayings"]').click();
+  assert.equal(s.player.mode, "sayings");
+  assert.equal(q(s.control, '[data-listen-mode="sayings"]').getAttribute("aria-checked"), "true");
   // Remembered for day views only (Addendum F), not for single sayings.
-  assert.equal(s.env.storage.getItem("neptic-fathers:audio.mode.day"), "full");
+  assert.equal(s.env.storage.getItem("neptic-fathers:audio.mode.day"), "sayings");
   assert.equal(s.env.storage.getItem("neptic-fathers:audio.mode"), null);
-  assert.equal(s.player.getMode("day"), "full");
-  assert.equal(s.player.getMode(), "sayings");
+  assert.equal(s.player.getMode("day"), "sayings");
+  assert.equal(s.player.getMode(), "full");
   s.clock.tick(30 * 60 * 1000);
-  assert.ok(s.synth.texts.includes("For today:"));
+  assert.ok(!s.synth.texts.includes("For today:"));
   assert.equal(s.player.state, "idle");
-  // The next day control offers Full lesson first and plays it from Listen.
+  // The next day control offers Sayings only first and plays it from Listen.
   const next = s.ui.buildListenControl(DAY);
   const modes = next.querySelectorAll("[data-listen-mode]").map((b) => b.getAttribute("data-listen-mode"));
-  assert.deepEqual(modes, ["full", "sayings"]);
+  assert.deepEqual(modes, ["sayings", "full"]);
   q(next, "[data-listen-play]").click();
-  assert.equal(s.player.mode, "full");
+  assert.equal(s.player.mode, "sayings");
   s.player.stop();
 });
 
-test("Listen mode: the default is sayings, and a saying never uses the day choice", async () => {
+test("Listen mode: the default is the full lesson, and a saying never uses the day choice", async () => {
   const s = setup();
   s.ui.attach(s.view, DAY);
   await flush();
-  assert.equal(s.player.getMode("day"), "sayings");
+  assert.equal(s.player.getMode("day"), "full");
   const modes = s.control.querySelectorAll("[data-listen-mode]").map((b) => b.getAttribute("data-listen-mode"));
-  assert.deepEqual(modes, ["sayings", "full"]);
-  s.player.setMode("full", "day");
+  assert.deepEqual(modes, ["full", "sayings"]);
+  s.player.setMode("sayings", "day");
   s.player.play({ kind: "saying", id: Object.keys(s.content.sayings)[0] });
   assert.equal(s.player.mode, "saying");
   s.player.stop();
@@ -144,6 +144,7 @@ test("highlights follow the sentence being read and clear at the end", async () 
 
 test("previous and next section from the dock", async () => {
   const s = setup();
+  s.player.setMode("sayings", "day");
   s.ui.attach(s.view, DAY);
   await flush();
   q(s.control, "[data-listen-play]").click();

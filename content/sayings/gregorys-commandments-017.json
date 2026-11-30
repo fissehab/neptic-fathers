@@ -1,0 +1,61 @@
+{
+  "id": "gregorys-commandments-017",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-commandments",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "17"
+  },
+  "excerpt": {
+    "text": "The essence of the commandments is always to give precedence to the one that embraces them all: mindfulness of God, as stipulated in the phrase, 'Always be mindful of the Lord your God' (cf. Deut. 8:18). Our failure or success in keeping the commandments depends on such mindfulness, for it is this that forgetfulness first destroys when it shrouds the commandments in darkness and strips us of every blessing.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 215,
+      "pdf": 1026,
+      "scheme": "printed",
+      "printed_end": 215
+    }
+  },
+  "source_note": null,
+  "teaching": "Mindfulness of God embraces all the commandments; keeping them depends on it, and forgetfulness destroys it first.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "prayer"
+  ],
+  "subthemes": [
+    "commandments",
+    "forgetfulness"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

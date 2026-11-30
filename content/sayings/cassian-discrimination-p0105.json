@@ -1,0 +1,63 @@
+{
+  "id": "cassian-discrimination-p0105",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "apollos-cassian",
+  "work": "cassian-discrimination",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Holy Fathers of Sketis and on Discrimination"
+  },
+  "excerpt": {
+    "text": "Do not be surprised, my child, and do not lose hope. I too, old and grey as I am, am still much troubled by these thoughts. Do not be discouraged by this burning desire, which is healed not so much by human effort as by God's compassion.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 105,
+      "pdf": 66,
+      "scheme": "printed",
+      "printed_end": 105
+    }
+  },
+  "source_note": null,
+  "teaching": "An old elder tells a troubled young monk not to despair: he too is still tempted, and God's compassion heals.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "humility"
+  ],
+  "subthemes": [
+    "against-despair",
+    "compassion"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "mercy-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

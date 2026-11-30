@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-44-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 44,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 44"
+  },
+  "excerpt": {
+    "text": "Indulging yourself is just like a tiny hole in a dam. Once a hole has formed, the dam cannot hold; the water will inevitably destroy it. Indulgence does the same thing inside of us; everything will be dispersed, so it will be necessary to start all over again to restore ourselves.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 194,
+      "pdf": 196,
+      "scheme": "printed",
+      "printed_end": 195
+    }
+  },
+  "source_note": null,
+  "teaching": "Self-indulgence is like a small hole in a dam: once allowed, it undoes everything within us.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "force-of-habit",
+    "small-things"
+  ],
+  "day_themes": [
+    "narrow-way",
+    "habit"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

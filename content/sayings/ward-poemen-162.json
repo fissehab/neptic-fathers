@@ -1,0 +1,64 @@
+{
+  "id": "ward-poemen-162",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 162,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 162"
+  },
+  "excerpt": {
+    "text": "A brother asked Abba Poemen, 'What ought I to do?' T h e old man said to him, 'When God is watching over us, what have we got to worry about?' The brother said to him, 'Our sins.' Then the old man said, 'Let us enter into our cell, and sitting there, remember our sins, and the Lord will come and help us in everything.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 189,
+      "pdf": 223,
+      "scheme": "printed",
+      "printed_end": 189
+    }
+  },
+  "source_note": null,
+  "teaching": "With God watching over us, sit in the cell, remember your sins, and the Lord will help.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "application",
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "repentance",
+    "stillness"
+  ],
+  "subthemes": [
+    "remembrance-of-sins",
+    "providence"
+  ],
+  "day_themes": [
+    "seeing-ones-sins",
+    "keeping-the-cell"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

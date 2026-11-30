@@ -1,0 +1,63 @@
+{
+  "id": "theophan-sl-51-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 51"
+  },
+  "excerpt": {
+    "text": "Abandon a certain wrongful activity that often strikes and afflicts almost everyone: That is, the fact that we spare no labor on any matter except when it comes to that of salvation. We want to think that we have only to contemplate salvation and desire it, and everything is all set. That is not how it happens in reality. The matter of salvation is the most important thing. Consequently it is the most difficult.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 221,
+      "pdf": 223,
+      "scheme": "printed",
+      "printed_end": 221
+    }
+  },
+  "source_note": null,
+  "teaching": "We labor hard for everything except salvation, which, being most important, is also the most difficult.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "effort",
+    "zeal"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "narrow-way"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

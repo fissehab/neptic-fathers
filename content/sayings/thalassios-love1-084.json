@@ -1,0 +1,61 @@
+{
+  "id": "thalassios-love1-084",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 84,
+    "paragraph": null,
+    "abba": null,
+    "label": "1.84"
+  },
+  "excerpt": {
+    "text": "Do not trust a thought that would judge your neighbor: for it is the man who is a storehouse of evil that thinks evil thoughts (cf. Matt. 12:35).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 311,
+      "pdf": 545,
+      "scheme": "printed",
+      "printed_end": 311
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not trust a thought that condemns your neighbour, for evil thoughts come from a heart that stores up evil.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "thoughts",
+    "self-observation"
+  ],
+  "day_themes": [
+    "not-judging",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

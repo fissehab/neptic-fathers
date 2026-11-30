@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0290",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. I, “Yearning for God”"
+  },
+  "excerpt": {
+    "text": "O brethren, I beg and pray you in the name of God’s compassion, believe on the Gospels and in the witness of the Holy Church, and you will, while still here on earth, savour the blessedness of paradise. For the Kingdom of God is within us; with the love of God the soul knows paradise.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 290,
+      "pdf": 300,
+      "scheme": "printed",
+      "printed_end": 290
+    }
+  },
+  "source_note": null,
+  "teaching": "Believing the Gospel and the Church lets the soul taste paradise already on earth, for the Kingdom is within.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "kingdom-of-heaven",
+    "god-within"
+  ],
+  "day_themes": [
+    "faith",
+    "love-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

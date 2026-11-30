@@ -1,0 +1,60 @@
+{
+  "id": "isaiah-disc-06-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "6"
+  },
+  "excerpt": {
+    "text": "Simplicity and disregard of oneself purifies the soul from evil. Whoever walks in a crafty way with his brother will not escape sorrow of heart. Whoever says one thing, but in his heart wickedly means another, lives his entire monastic life in vain.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 78,
+      "pdf": 80,
+      "scheme": "printed",
+      "printed_end": 78
+    }
+  },
+  "source_note": null,
+  "teaching": "Simplicity and self-disregard purify the soul, but duplicity toward a brother makes a whole monastic life vain.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "simplicity",
+    "hypocrisy"
+  ],
+  "day_themes": [
+    "simplicity",
+    "single-mindedness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

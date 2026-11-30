@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-06-22",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": 22,
+    "abba": null,
+    "label": "Step 6.22"
+  },
+  "excerpt": {
+    "text": "Do not wish to assure everyone in words of your love for them, but rather ask God to show them your love without words. Otherwise time will not suffice you for both intimacies and compunction.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 37,
+      "pdf": 37,
+      "scheme": "pdf-edition",
+      "printed_end": 37
+    }
+  },
+  "source_note": null,
+  "teaching": "Rather than declaring your love to all, ask God to show them your love without words.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "stillness"
+  ],
+  "subthemes": [
+    "prayer-for-others",
+    "compunction"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "silence"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

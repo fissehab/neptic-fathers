@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0142-c",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 14,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 14, “A Homily on the Dormition of the Mother of God”"
+  },
+  "excerpt": {
+    "text": "We must learn to overcome all these little things with peace, united with the Lord, so that disquiet will not enter us from the outside, and so that we will always have our inner peace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 142,
+      "pdf": 142,
+      "scheme": "pdf-edition",
+      "printed_end": 142
+    }
+  },
+  "source_note": null,
+  "teaching": "We must overcome life's little things with peace, united with the Lord, so that outward disquiet does not enter us.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "small-things",
+    "peace-within"
+  ],
+  "day_themes": [
+    "inner-peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ward-john-dwarf-018",
+  "status": "published",
+  "use": "main",
+  "saint": "john-dwarf",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 18,
+    "paragraph": null,
+    "abba": "john-dwarf",
+    "label": "John the Dwarf 18"
+  },
+  "excerpt": {
+    "text": "Abba John said to him, 'Go and light a lamp.' He lit it. He said to htm, 'Bring some more lamps, and light them from the first.' He did so. Then Abba John said to the old man, 'Has that lamp suffered any loss from the fact that other lamps have been lit from it?' He said, 'No.' The old man continued, 'So it is with John; even if the whole of Scetis came to see me, they would not separate me from the love of Christ. Consequently, whenever you want to, come to me without hesitation.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 89,
+      "pdf": 123,
+      "scheme": "printed",
+      "printed_end": 90
+    }
+  },
+  "source_note": null,
+  "teaching": "Love given to many is not diminished, as a lamp loses nothing by lighting others.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "divine-love",
+    "spiritual-friendship"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

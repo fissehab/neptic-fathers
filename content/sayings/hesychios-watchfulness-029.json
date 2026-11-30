@@ -1,0 +1,64 @@
+{
+  "id": "hesychios-watchfulness-029",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 29,
+    "paragraph": null,
+    "abba": null,
+    "label": "29"
+  },
+  "excerpt": {
+    "text": "Be watchful as you travel each day the narrow but joyous and exhilarating road of the mind, keeping your attention humbly in your heart, reproaching yourself, ready to rebut your enemies, thinking of your death and invoking Jesus Christ. You will then attain a vision of the Holy of Holies and be illumined by Christ with deep mysteries.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 166,
+      "pdf": 114,
+      "scheme": "printed",
+      "printed_end": 166
+    }
+  },
+  "source_note": null,
+  "teaching": "Walk the narrow road of the mind with humble attention, self-reproach, remembrance of death and Jesus' name.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "application",
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness",
+    "prayer"
+  ],
+  "subthemes": [
+    "narrow-way",
+    "attentiveness"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "nepsis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0271",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. I, “Yearning for God”"
+  },
+  "excerpt": {
+    "text": "I judge by my own case: if the Lord so loved me, it must mean that He loves all sinners in the same measure as He loves me.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 271,
+      "pdf": 281,
+      "scheme": "printed",
+      "printed_end": 271
+    }
+  },
+  "source_note": null,
+  "teaching": "From the Lord's love for him, a sinner, Silouan concludes that God loves every sinner just as much.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "divine-love",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "hope-against-despair"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

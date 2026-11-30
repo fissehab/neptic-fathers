@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-06-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 6"
+  },
+  "excerpt": {
+    "text": "Observe yourself, and you will see that the greater part of our time is spent on such empty and straying thought. Some days (and are there not more of these), not a single substantial thought enters the mind.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 52,
+      "pdf": 54,
+      "scheme": "printed",
+      "printed_end": 52
+    }
+  },
+  "source_note": null,
+  "teaching": "Watching ourselves shows how much of our time is wasted in empty, straying thoughts that bear no fruit.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "wandering-thoughts",
+    "self-observation"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "attentiveness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-25-39",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": 39,
+    "abba": null,
+    "label": "Step 25.39"
+  },
+  "excerpt": {
+    "text": "Contrition is the result of a fall. He who falls is crushed and stands in prayer without boldness but with praiseworthy persistence, as one who is shattered, steadying himself with the staff of hope and using it to drive off the dog of despair.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 87,
+      "pdf": 87,
+      "scheme": "pdf-edition",
+      "printed_end": 87
+    }
+  },
+  "source_note": null,
+  "teaching": "The fallen man prays without boldness but with persistence, leaning on hope to drive off despair.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "repentance",
+    "prayer"
+  ],
+  "subthemes": [
+    "contrition",
+    "prayer-in-despair"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "humility-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

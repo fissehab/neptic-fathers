@@ -1,0 +1,59 @@
+{
+  "id": "ward-agathon-018",
+  "status": "published",
+  "use": "main",
+  "saint": "agathon",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 18,
+    "paragraph": null,
+    "abba": "agathon",
+    "label": "Agathon 18"
+  },
+  "excerpt": {
+    "text": "Whenever his thoughts urged him to pass judgement on something which he saw, he would say to himself, 'Agathon, it is not your business to do that.' Thus his spirit was always recollected.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 23,
+      "pdf": 57,
+      "scheme": "printed",
+      "printed_end": 23
+    }
+  },
+  "source_note": null,
+  "teaching": "When the urge to judge arises, tell yourself it is not your business, and stay recollected.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "gathering-the-mind",
+    "own-sins"
+  ],
+  "day_themes": [
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

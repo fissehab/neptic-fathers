@@ -1,0 +1,61 @@
+{
+  "id": "macarius-paraphrase-150",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 150,
+    "paragraph": null,
+    "abba": null,
+    "label": "150"
+  },
+  "excerpt": {
+    "text": "What is the purpose of Christ's advent? The restoration and reintegration of human nature in Him. For He restored to human nature the original dignity of Adam, and in addition bestowed on it the unutterable grace of the heavenly inheritance of the Holy Spirit. Leading it out of the prison of darkness. He showed it the way and the door to life. By traversing this way and knocking on this door we can enter the kingdom of heaven.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 353,
+      "pdf": 878,
+      "scheme": "printed",
+      "printed_end": 353
+    }
+  },
+  "source_note": null,
+  "teaching": "Christ came to restore human nature, give it the Spirit and open the way into the kingdom.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "incarnation",
+    "return-to-the-image"
+  ],
+  "day_themes": [
+    "return-to-the-image",
+    "kingdom-of-heaven"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

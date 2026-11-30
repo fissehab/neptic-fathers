@@ -1,0 +1,147 @@
+{
+  "id": "asceticism-32",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Work Done for God",
+  "theme": "asceticism",
+  "day_theme": "daily-work",
+  "sayings": [
+    {
+      "id": "cassian-vices-p0090",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0086-b",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-03-02",
+      "role": "illumination"
+    },
+    {
+      "id": "theoliptos-innerwork-p0186",
+      "role": "application"
+    },
+    {
+      "id": "theophan-sl-17-02",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St John Cassian (died about 435), who learned from the monks of Egypt and later founded monasteries in Gaul, hands on a saying of the Egyptian Fathers in his work On the Eight Vices. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. The Fifty Spiritual Homilies, read under the name of St Macarius the Egyptian, address monks living in community. St Theoliptos, metropolitan of Philadelphia in Asia Minor (died about 1322), writes On the Inner Work in Christ to a monk who works alongside his brethren. St Theophan the Recluse (1815-1894), a Russian bishop and recluse, writes in letters to a young woman gathered as The Spiritual Life, where he takes the example of darning a younger brother's sock. Demons are the fallen spirits that tempt us; mindfulness of God is His remembrance kept in the heart.",
+  "meditation": {
+    "meanings": {
+      "cassian-vices-p0090": "The Fathers say that one who works is attacked by a single demon, while the idle man is taken captive by a thousand.",
+      "thaddeus-p0086-b": "All work everywhere is God's work and should be done from the heart, which frees us from inner resistance and makes every act a help to our neighbour.",
+      "macarius-hom-03-02": "In a community the prayer, reading and labour of each belong to all, so each should rejoice in what his brother does as a gain of his own.",
+      "theoliptos-innerwork-p0186": "When working with others, let the hands work, the lips keep silence and the intellect remain mindful of God.",
+      "theophan-sl-17-02": "Even the smallest task, done for the sake of the Lord's commandment, is pleasing to God and moves us each moment toward our final goal."
+    },
+    "paragraphs": [
+      "St John Cassian hands on a saying of the Fathers: someone who works is, as a rule, attacked and afflicted by a single demon, while one who does not work is taken prisoner by a thousand evil spirits. Elder Thaddeus shows what work becomes when it is offered to God. Every kind of work on earth and in all the universe is God's work, and as such should be done from the heart, without reservation; then we are freed from our inner resistance, and every action helps our neighbour, beginning with our own family. St Macarius gives the picture of a community in which no labour is lost, because all is shared. The one at work says of the one at prayer that the treasure his brother gains is common, and therefore his; the one who prays says the same of the one who reads; and the worker says that the service he is doing is for the benefit of all. St Theoliptos gives the practice: when you work with others, let your hands do the work while your lips keep silence, and let your intellect be mindful of God. St Theophan ends with encouragement for the smallest tasks. Even darning a younger brother's sock, when it is done for the sake of the Lord's commandment to listen and to help, is numbered among the works pleasing to God; each step, each word, each movement and glance can direct us to walk in God's will and so to move each moment toward our final goal.",
+      "The Psalmist sees human labour as part of the order God has made: [[s1]]. And he prays for the blessing that makes it God's work: [[s2]]. The Lord adds a promise for those who think their tasks too small to matter: [[s3]].",
+      "Most of the day, for most of us, is work: the office, the shop floor, the kitchen, the classroom, the care of children or of the sick. These Fathers do not ask us to escape it in order to find God. They ask us to do it from the heart, quietly, for Him, and to remember, with St Macarius, that what one does, all share."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 103:23",
+        "tr": "brenton",
+        "quote": "Man shall go forth to his work, and to his labour till evening.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 89:17",
+        "tr": "brenton",
+        "quote": "do thou direct for us the works of our hands",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
+        "ref": "Lk 16:10",
+        "tr": "rsv",
+        "quote": "He who is faithful in a very little is faithful also in much",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which ordinary task today, however small, will I do from the heart and offer to God as His work?",
+  "coherence": {
+    "agreement": "Work guards the soul and, done from the heart as God's work, frees us from inner resistance and serves all; so we work with hands busy, lips silent and mind on God, and even the smallest task done for the Lord is pleasing to Him.",
+    "roles": {
+      "core": "St John Cassian states it: the one who works is attacked by one demon, while the idle man is taken prisoner by a thousand.",
+      "deepening": "Elder Thaddeus deepens it: all work everywhere is God's work and should be done from the heart, which frees us from inner resistance and helps our neighbour.",
+      "illumination": "St Macarius lights it with a picture of the brethren: the one at work says of the one at prayer, his treasure is mine, and of his own work, this service is for the benefit of all.",
+      "application": "St Theoliptos gives the practice: when you work with others, let your hands work, your lips keep silence and your mind be mindful of God.",
+      "encouragement": "St Theophan encourages: even darning a younger brother's sock, done for the Lord's sake, is counted among God-pleasing works."
+    },
+    "no_distortion": "'Work' is ordinary labour offered to God in all five; Theoliptos's 'silence' is the virtue.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on daily work offered to God.",
+        "agreement": "Consistent.",
+        "progression": "Principle, inner freedom, picture of shared service, practice, consolation; Macarius is a picture rather than a story.",
+        "voices": "Five Fathers; Egyptian, modern, Byzantine, Russian buckets; one modern.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on work done for God.",
+        "agreement": "No tension.",
+        "progression": "Macarius's shared-labour saying is a slight sideways step.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "25-63 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Cassian On the Eight Vices (d. c.435), Thaddeus, Macarius 3.2, Theoliptos, Theophan Letter 17 (sock example). Ps 103:23, Ps 89:17 (Brenton), Lk 16:10 (RSV) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

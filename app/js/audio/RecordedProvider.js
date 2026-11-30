@@ -17,9 +17,9 @@
 import { AudioCache, silentWav } from "./cache.js";
 import { DEFAULT_RATE } from "./voices.js";
 import { lookupIn } from "../core/speechtext.js";
+import { SAYING_BLOCKS, MAX_SAYINGS } from "../core/roles.js";
 
 const NOTE_BLOCKS = ["context", "meditation", "question"];
-const SAYING_BLOCKS = ["s1", "s2", "s3"];
 
 
 function validAudio(a) {
@@ -39,7 +39,7 @@ export function sourcesFor(target, mode, content) {
   if (!day) return out;
   const audio = day.audio || {};
   if (validAudio(audio.intro)) out.theme = audio.intro;
-  (day.sayings || []).slice(0, 3).forEach((r, i) => {
+  (day.sayings || []).slice(0, MAX_SAYINGS).forEach((r, i) => {
     const s = lookupIn(content, "sayings", r.id || r);
     if (s && validAudio(s.audio)) out[SAYING_BLOCKS[i]] = s.audio;
   });

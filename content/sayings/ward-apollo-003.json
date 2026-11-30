@@ -1,0 +1,59 @@
+{
+  "id": "ward-apollo-003",
+  "status": "published",
+  "use": "main",
+  "saint": "apollo-scetis",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "apollo",
+    "label": "Apollo 3"
+  },
+  "excerpt": {
+    "text": "With regard to receiving the brethren, the same abba said that one should bow before the brethren who come, because it is not before them, but before God that we prostrate ourselves. 'When you see your brother,' he said, 'you see the Lord your God.' He added, 'We have learnt that from Abraham, (cf. Gen. 18) When you receive the brethren, invite them to rest awhile, for this is what we learn from Lot who invited the angels to do so.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 37,
+      "pdf": 71,
+      "scheme": "printed",
+      "printed_end": 37
+    }
+  },
+  "source_note": null,
+  "teaching": "Receive visiting brothers as you would receive God, and give them rest.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "christ-in-the-poor",
+    "compassion"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "thaddeus-p0104",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 7, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "We are no longer at war with them; we have stopped the warfare. What we want is peace. When there are two warring sides, one side has to back down for the sake of peace. We are that side. The Lord has, after all, commanded us to love our enemies.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 104,
+      "pdf": 104,
+      "scheme": "pdf-edition",
+      "printed_end": 104
+    }
+  },
+  "source_note": null,
+  "teaching": "When two sides are at war, one must yield for peace; we are to be that side, as the Lord commands love of enemies.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "reconciliation",
+    "non-retaliation"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

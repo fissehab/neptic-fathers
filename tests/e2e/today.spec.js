@@ -147,3 +147,31 @@ test("at 150% text and 320 px the tab labels do not touch and the brand stays on
   const brand = await page.locator(".brand span").evaluate((e) => [e.getBoundingClientRect().height, parseFloat(getComputedStyle(e).lineHeight)]);
   expect(brand[0]).toBeLessThan(brand[1] * 1.5);
 });
+
+test("five-saying day: labels I–V by role, Five voices, and the saying view names five voices", async ({ page }) => {
+  await page.goto("d/love-01/");
+  await ready(page);
+  await expect(page.locator(".saying-block")).toHaveCount(5);
+  await expect(page.locator(".saying-block .role")).toHaveText([/^I · The teaching$/i, /^II · Going deeper$/i,
+    /^III · Further light$/i, /^IV · In practice$/i, /^V · Take heart$/i]);
+  await expect(page.locator(".voices")).toHaveText(/^Five voices: /);
+  await expect(page.locator(".voices a")).toHaveCount(5);
+  await expect(page.locator("#s4-h .sr-only").first()).toHaveText(/Saying 4 of 5, in practice/);
+  await expect(page.locator("#s5[data-block=s5]")).toHaveCount(1);
+  await expect(page.locator(".margin-index li .n")).toContainText(["I", "II", "III", "IV", "V"]);
+  // a three-saying day keeps III · In practice
+  await page.goto("d/humility-01/");
+  await ready(page);
+  await expect(page.locator(".saying-block .role").nth(2)).toHaveText(/^III · In practice$/i);
+  await expect(page.locator(".voices")).toHaveText(/^Three voices: /);
+  // the saying view: "One of five voices", the other four linked
+  await page.goto("d/love-01/");
+  await ready(page);
+  const href = await page.locator("#s4 blockquote").getAttribute("cite");
+  await page.goto(href.replace(/^.*?\/s\//, "s/"));
+  await ready(page);
+  await expect(page.locator("#voices-h")).toHaveText(/^One of five voices on love/i);
+  await expect(page.locator(".voices-block li")).toHaveCount(5);
+  await expect(page.locator(".voices-block li a")).toHaveCount(4);
+  await expect(page.locator(".voices-block li").nth(3)).toContainText("IV ·");
+});

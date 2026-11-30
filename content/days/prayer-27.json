@@ -1,0 +1,138 @@
+{
+  "id": "prayer-27",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Remember God in Plenty, Not Only in Trouble",
+  "theme": "prayer",
+  "day_theme": "remembrance-of-god",
+  "sayings": [
+    {
+      "id": "isaac-hom-005-21",
+      "role": "core"
+    },
+    {
+      "id": "evagrios-prayer-143",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-12-12",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-31-02",
+      "role": "application"
+    },
+    {
+      "id": "peter-discourses-p0261",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the fifth of his Ascetical Homilies. Evagrios the Solitary (died 399), a monk of the Egyptian desert at Kellia, writes in his texts On Prayer, preserved in the Philokalia. The Spiritual Homilies that bear the name of St Macarius the Egyptian, read in the Church under his name though probably written by an unknown monk of Syria or Mesopotamia in the late fourth or early fifth century, speak here of God's presence in the scenes of Scripture. St Theophan the Recluse (1815–1894), a Russian bishop, writes in The Spiritual Life and How to Be Attuned to It. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses. Boldness here is the trusting freedom of a child who may speak openly to his father.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-005-21": "Remember God so that He may remember you, and obey Him in times of abundance, so that in affliction you may approach Him with boldness through persevering prayer.",
+      "evagrios-prayer-143": "Whoever remembers God the Judge only in adversity has not yet learned to serve Him with fear, for even in peace and blessedness we must worship Him with reverence and awe.",
+      "macarius-hom-12-12": "Wherever we seek the Lord, in the deep, in the den of lions, in the fire or on the mountain, we find Him, for He is everywhere and within us also.",
+      "theophan-sl-31-02": "We should learn to think of God not only at prayer but at every hour, for He is everywhere, and whoever remembers Him is warmed as one standing in the sun.",
+      "peter-discourses-p0261": "The intellect gladdened by remembrance of God forgets the afflictions of this world, hopes in Him and is freed from anxiety, and its thanksgiving increases the gifts of grace."
+    },
+    "paragraphs": [
+      "St Isaac the Syrian asks us to remember God now, in the time of plenty. Do not forget Him while the mind is distracted by futile concerns, lest He forget you in the time of your warfare; when you enjoy abundance, obey Him, so that in your afflictions you may have boldness before Him through the heart's persevering prayer. Evagrios presses the point further. If you remember the Judge, awe-inspiring and impartial, only in adversity, you have not yet learned to serve the Lord with fear; even in spiritual peace and blessedness He is to be worshipped with reverence and awe. St Macarius shows that such remembrance is always possible, because there is no place where God is absent. He was with Daniel between the lions, with His servants in the fire, with Moses and Elias on the mountain; He is beneath the earth and above the heavens, and within us as well. St Theophan draws the practical conclusion. Think of God not only when standing at prayer but at every hour and every minute, and peace will pour into the heart, giving strength for daily business; as someone standing in the sunshine is warm, so is the one who always remembers God. St Peter of Damaskos describes the fruit. The intellect gladdened by remembrance of God forgets the afflictions of the world, places its hope in Him and is no longer anxious; freed from anxiety it gives thanks, and thanksgiving increases the gifts of grace.",
+      "Before Israel entered a land of plenty, Moses warned them of the danger St Isaac sees: [[s1]]. He named the moment of danger too: when they had eaten their fill and built good houses to live in. Plenty does not make us wicked, but it makes forgetting easy. The psalmist knew the other side, the presence that cannot be escaped: [[s2]]. What would be fearful to someone fleeing from God becomes, for the one who remembers Him, the warmth St Theophan describes.",
+      "A good week, an unexpected kindness, a quiet evening at home: these are the hours in which we least think to pray. A word of thanks spoken then, freely, is the remembrance the Fathers ask for."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Deut 8:11",
+        "tr": "brenton",
+        "quote": "Take heed to thyself that thou forget not the Lord thy God",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 138:7",
+        "tr": "brenton",
+        "quote": "Whither shall I go from thy Spirit? and whither shall I flee from thy presence?",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In what good thing today will I stop to remember and thank God, before any trouble sends me to Him?",
+  "coherence": {
+    "agreement": "We should remember God in peace and abundance and not only in adversity; He is present everywhere and within us, and whoever keeps Him in mind every hour is warmed, freed from anxiety and filled with thanks.",
+    "roles": {
+      "core": "Isaac gives the teaching: remember God in abundance, so that in affliction you have boldness before Him.",
+      "deepening": "Evagrios goes deeper: if we remember the Judge only in adversity we have not learned reverent fear; even in peace we must worship Him with awe.",
+      "illumination": "Macarius lights it with Scripture's scenes: in the deep, the den of lions, the fire, the mountain, He is there, and within us as well.",
+      "application": "Theophan gives the practice: think of God at every hour, not only at prayer; as one in the sun is warm, so is whoever remembers God.",
+      "encouragement": "Peter encourages: the intellect gladdened by remembrance of God forgets its afflictions, is freed from anxiety and gives thanks."
+    },
+    "no_distortion": "'Fear' in Evagrios is the fear of God (reverent awe); 'tears' in Peter are tears of joy and compunction; 'world' in Peter means this life's afflictions.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about remembering God at all times, not only in need.",
+        "agreement": "Evagrios's awe and Peter's joy agree as two sides of reverent remembrance.",
+        "progression": "Teaching, deeper reason, image of omnipresence, hourly practice, fruit.",
+        "voices": "5 different Fathers (isaac-syrian, evagrios, macarius-homilies, theophan-recluse, peter-damaskos); 4 era buckets (byzantine-neptic, egyptian-desert, russian-athonite, syriac).",
+        "fit": "Sayings of 59–85 words, 377 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on remembering God at all times, not only in trouble.",
+        "agreement": "Consistent; Evagrios's fear is fear of God.",
+        "progression": "Remember in abundance; awe even in peace; He is everywhere; think of Him every hour; joy and thanks. Clear arc.",
+        "voices": "5 different Fathers, 4 era buckets, 0 modern; no author in adjacent slots.",
+        "fit": "59-85 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Isaac Hom. 5, Evagrios On Prayer 143, Macarius Hom. 12.12, Theophan Letter 31, Peter Discourse XXII. Remembrance in plenty and in trouble; 'fear' is reverent awe throughout. Verses checked: Deut 8:11 Brenton (with 8:12 for 'eaten their fill and built good houses', correct), Ps 138:7 Brenton. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

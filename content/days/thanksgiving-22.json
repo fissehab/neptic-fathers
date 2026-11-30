@@ -1,0 +1,138 @@
+{
+  "id": "thanksgiving-22",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "In sickness, the great asceticism of thanks",
+  "theme": "thanksgiving",
+  "day_theme": "illness",
+  "sayings": [
+    {
+      "id": "ward-syncletica-008",
+      "role": "core"
+    },
+    {
+      "id": "maximos-love2-057",
+      "role": "deepening"
+    },
+    {
+      "id": "ilias-gnomic-049",
+      "role": "illumination"
+    },
+    {
+      "id": "shenouda-thanks-p0034",
+      "role": "application"
+    },
+    {
+      "id": "ward-poemen-029",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Amma Syncletica, a fourth-century Desert Mother of Alexandria who gave away her inheritance and became a spiritual mother to many women, speaks in the Sayings of the Desert Fathers; her ancient Life tells that she bore a long and painful illness in her last years. St Maximos the Confessor (about 580–662), monk and defender of the faith, writes in his Four Hundred Texts on Love in the Philokalia. Ilias the Presbyter, a Byzantine writer probably of the eleventh or twelfth century, writes in his Gnomic Anthology. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria, writes in The Life of Thanksgiving. Abba Poemen, the fifth-century elder of Scetis and later of Terenuthis, speaks in the Sayings of the Desert Fathers. Asceticism is the spiritual training of the Christian life; sensuality is the pull of bodily pleasure. The bodily virtues are such labours as fasting and vigil; the virtues of the soul include love, long-suffering, gentleness, self-control and prayer.",
+  "meditation": {
+    "meanings": {
+      "ward-syncletica-008": "Fasting and sleeping on the ground exist to tame sensuality, so when illness weakens it, the great asceticism is to control oneself in sickness and sing hymns of thanksgiving to God.",
+      "maximos-love2-057": "When illness keeps us from the bodily virtues, the Lord forgives us, but the virtues of the soul remain always open to us and leave us without excuse.",
+      "ilias-gnomic-049": "Besides the hardship we choose, we must accept the sufferings that come against our will, such as slander, loss and sickness, or we are like someone who wants bread only with honey and never with salt.",
+      "shenouda-thanks-p0034": "In sickness we can thank God for the time it gives for prayer and repentance, for humility and a broken heart, for the love of others, and for a quiet season to search our soul and be with Him.",
+      "ward-poemen-029": "The one who keeps inner peace, the one who gives thanks in illness and the one who serves with a pure mind are all doing the same work."
+    },
+    "paragraphs": [
+      "Amma Syncletica speaks to those who fear that illness has ended their spiritual life. Fasting and sleeping on the ground are set before us because of our sensuality; if sickness has already weakened it, the reason for these practices is gone. This, she says, is the great asceticism: to control oneself in illness and to sing hymns of thanksgiving to God. St Maximos gives the reason. There are virtues of the body and virtues of the soul. When illness or some other constraint stops us from practising the bodily virtues, the Lord forgives us, because He knows the reasons; but the virtues of the soul are always within our reach, and for neglecting them we have no excuse. Ilias the Presbyter shows why sickness must be accepted and not resented. Besides the suffering we take on willingly, we must accept what comes against our will, slander, material loss and sickness; to rebel against it is to want our bread only with honey and never with salt, and such a person does not have pleasure for his companion but nausea for his neighbour. Pope Shenouda puts thanksgiving into the sick person's mouth: thank You, God, for this sickness, which gave me more time for prayer and repentance, and granted me humility, a broken heart and a sense of my weakness; which let me feel the love of people; which gave me a time apart in bed to search my soul and be with You. Abba Poemen gives the sick their place among the saints. If three men meet, one who fully keeps inner peace, one who gives thanks to God in illness, and one who serves with a pure mind, these three are doing the same work.",
+      "The psalmist found, as Pope Shenouda did, that affliction teaches: [[s1]]. St Paul prayed three times to be freed from his thorn in the flesh, and received this answer: [[s2]].",
+      "For those who are ill, or who care for someone who is, the day can shrink to a bed, a chair, a list of medicines. Abba Poemen's word is a great consolation: thanks offered from that bed is the same work as the monk's stillness and the servant's labour. A short prayer of thanks between doses is a real offering."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 118:71",
+        "tr": "brenton",
+        "quote": "It is good for me that thou hast afflicted me; that I might learn thine ordinances",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "2 Cor 12:9",
+        "tr": "rsv",
+        "quote": "My grace is sufficient for you, for my power is made perfect in weakness",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "If I or someone I love is unwell today, what one thing in it can I thank God for?",
+  "coherence": {
+    "agreement": "Sickness does not end the spiritual life but gives it a new asceticism: accepting illness and giving thanks, which God counts as full service.",
+    "roles": {
+      "core": "Amma Syncletica states it: the great asceticism is to control oneself in illness and sing thanks to God.",
+      "deepening": "St Maximos deepens it: illness may excuse bodily virtues, but the virtues of the soul remain always in our power.",
+      "illumination": "St Ilias gives the image: rebelling against sickness is wanting bread with honey only, never with salt.",
+      "application": "Pope Shenouda gives the practice: thank God for the sickness that gave time for prayer and showed people's love.",
+      "encouragement": "Abba Poemen encourages: one who gives thanks in illness does the same work as the one who keeps peace and serves purely."
+    },
+    "no_distortion": "'Asceticism' in Syncletica is the spiritual struggle itself; 'suffering' in Ilias is involuntary hardship.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on thanks and acceptance in sickness.",
+        "agreement": "Consistent.",
+        "progression": "Principle, reason, image, practice, consolation.",
+        "voices": "5 Fathers (Amma Syncletica, St Maximos the Confessor, Ilias the Presbyter, Pope Shenouda III, Abba Poemen); 3 buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Five sayings of 295 words together, each 39-78 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on illness borne with thanks.",
+        "agreement": "No tension.",
+        "progression": "Maximos's deepening (soul virtues still possible) is adjacent rather than about thanks; Shenouda's prayer is an excellent application.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "39-78 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Five sayings read in full against pool and records (saint/speaker credits checked); context, meanings, meditation and question checked; verses checked in full: Ps 118:71 (Brenton), 2 Cor 12:9 (RSV). Maximos Love 2.57 read: bodily and soul virtues listed as the context says. Syncletica's final illness: not in the Sayings themselves; it is told in her ancient Life (pseudo-Athanasian), as content/saints.json also records. Context softened to 'her ancient Life tells that she bore a long and painful illness in her last years' (source named, no longer stated as bare fact). Question gentle toward the sick.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W5",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T9",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

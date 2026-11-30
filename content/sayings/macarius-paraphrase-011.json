@@ -1,0 +1,63 @@
+{
+  "id": "macarius-paraphrase-011",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 11,
+    "paragraph": null,
+    "abba": null,
+    "label": "11"
+  },
+  "excerpt": {
+    "text": "He who wants to be stamped with the virtues should pursue before everything else and at all times fear of God and holy love, the first and greatest of the commandments (cf. Matt. 22:38). Let him continually beseech the Lord to send this love into his heart, and thus let him advance and grow, augmenting it by grace day by day through the ceaseless and unbroken remembrance of God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 288,
+      "pdf": 824,
+      "scheme": "printed",
+      "printed_end": 288
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "Whoever seeks the virtues must first pursue fear of God and love, asking the Lord daily to pour this love into the heart.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "love-before-all",
+    "desire-for-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

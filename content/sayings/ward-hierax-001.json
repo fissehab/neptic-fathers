@@ -1,0 +1,62 @@
+{
+  "id": "ward-hierax-001",
+  "status": "published",
+  "use": "main",
+  "saint": "hierax",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "hierax",
+    "label": "Hierax 1"
+  },
+  "excerpt": {
+    "text": "A brother questioned Abba Hierax saying, 'Give me a word. How can I be saved?' The old man said to him, 'Sit in your cell, and if you are hungry, eat, if you are thirsty, drink; only do not speak evil of anyone, and you will be saved.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 104,
+      "pdf": 138,
+      "scheme": "printed",
+      "printed_end": 104
+    }
+  },
+  "source_note": null,
+  "teaching": "Stay in your cell, live simply, and speak evil of no one, and you will be saved.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "stillness"
+  ],
+  "subthemes": [
+    "guarding-the-tongue",
+    "cell"
+  ],
+  "day_themes": [
+    "not-judging",
+    "keeping-the-cell"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

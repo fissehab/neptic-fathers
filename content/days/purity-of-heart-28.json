@@ -1,0 +1,139 @@
+{
+  "id": "purity-of-heart-28",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "God Does Not Force Grace",
+  "theme": "purity-of-heart",
+  "day_theme": "grace-and-free-will",
+  "sayings": [
+    {
+      "id": "theophan-sl-28-01",
+      "role": "core"
+    },
+    {
+      "id": "mark-works-56",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-02-03",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0068-c",
+      "role": "application"
+    },
+    {
+      "id": "cassian-conf-13-08",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Theophan the Recluse (1815–1894), a Russian bishop and recluse, writes in The Spiritual Life, his letters to a young woman. St Mark the Monk, an ascetic writer of the early fifth century, writes in his texts on those who imagine they are justified by works. The Fifty Spiritual Homilies have come down under the name of St Macarius the Egyptian; their author was a monk of the late fourth or early fifth century. Elder Thaddeus of Vitovnica (1914–2003), a Serbian abbot sought out by many for counsel, speaks in Our Thoughts Determine Our Lives. Abba Chaeremon, an aged elder of Panephysis in the Nile Delta, speaks in the thirteenth of St John Cassian's Conferences, on the protection of God. Grace is God's own life and action in the soul. The Orthodox Church teaches that grace works together with our free will, never forcing it and never replaced by it; Providence is God's loving care that goes before us.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-28-01": "God gave us freedom and will not enter us against our will, but when a person of his own accord wants to be subject to God's action, God begins to act in him through grace.",
+      "mark-works-56": "Grace never ceases secretly to help us, rousing the conscience and even speaking through a neighbour's advice, but whether we do good lies, as far as it is ours, within our power.",
+      "macarius-hom-02-03": "As a man watching a bird may wish to fly but cannot without wings, so the will to be pure is present in us, but we cannot rise into the freedom of the Holy Spirit unless wings are given.",
+      "thaddeus-p0068-c": "When we are united with the Lord in faith the power of grace works in us, but if we have not cleansed ourselves of pride and still take offence at unkind words, that power in us diminishes.",
+      "cassian-conf-13-08": "God's providence not only accompanies our will but goes before it, and as soon as He sees in us any beginning of good will, He enlightens and strengthens it and urges it on toward salvation."
+    },
+    "paragraphs": [
+      "St Theophan gives the teaching: God gave man freedom and does not want to violate it; He does not want to enter a person against his will. When someone of his own accord wants to be subject to divine action, then God begins to act within him through grace. If God were to have His own way, St Theophan adds, everyone would become holy in a single instant. St Mark goes deeper into how grace meets our freedom. Grace never ceases to help us secretly, but it is up to us, as far as lies in our power, to do good or not. Grace first rouses the conscience, and so even evildoers have repented and come to please God; it may even be hidden in a neighbour's advice. St Macarius shows the other side with an image. A man watches a bird flying and wishes to fly himself, but he cannot, for he has no wings. So the will to be pure and blameless is present in us, but not the power; to fly into the liberty of the Holy Spirit, we must be given wings. Elder Thaddeus gives a practical sign of what hinders grace. If we have not yet cleansed ourselves of pride, and still feel offended and angry when others speak unkindly to us, the power of God in us is diminishing. Abba Chaeremon ends with great tenderness. God's providence not only accompanies our will but constantly goes before it, and as soon as He sees in us some beginning of good will, He at once enlightens it, strengthens it and urges it on toward salvation.",
+      "St Theophan and Abba Chaeremon look at the one meeting from two sides: the first stresses that God waits for our consent, the second that His mercy is already there before it. Both are true together. The Lord describes Himself in just this way: [[s1]]. He knocks and calls, but the door is opened from within. And the psalmist gives voice to the longing St Macarius describes: [[s2]]. We cannot give ourselves these wings. Even our wanting is first stirred by grace, as St Mark says; our part is to want them, to open the door, and to let ourselves be lifted."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Rev 3:20",
+        "tr": "rsv",
+        "quote": "Behold, I stand at the door and knock; if any one hears my voice and opens the door, I will come in to him and eat with him, and he with me.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 54:6",
+        "tr": "brenton",
+        "quote": "O that I had wings as those of a dove! then would I flee away, and be at rest.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where is God knocking today, through my conscience or a neighbour's word, and will I open the door to Him?",
+  "coherence": {
+    "agreement": "God respects our freedom and acts by grace only when we desire it; grace always helps secretly but leaves the choice to us, our will alone has no wings, so we clear away pride that weakens grace, and God at once strengthens the smallest beginning of good will.",
+    "roles": {
+      "core": "St Theophan gives the teaching: God gave man freedom and does not enter him against his will; when a person wants it, grace begins to act.",
+      "deepening": "St Mark deepens it: grace never ceases secretly to help us, rousing the conscience and speaking through a neighbour, but doing good or not lies with us.",
+      "illumination": "St Macarius gives the image: a man watching a bird may wish to fly, but without wings he cannot; so the will to be pure needs the wings of grace.",
+      "application": "Elder Thaddeus applies it: if we still take offence and grow angry at unkind words, the power of grace in us diminishes; cleanse pride away.",
+      "encouragement": "Abba Chaeremon encourages: God's providence goes before us, and as soon as He sees the beginnings of good will He enlightens and strengthens it."
+    },
+    "no_distortion": "'Grace' is God's action in the soul throughout, always joined to free will, as in Cassian's synergy; 'anger' in Thaddeus is the passion.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five concern grace and free will.",
+        "agreement": "Consistent: freedom and grace work together in each.",
+        "progression": "Principle, hidden help, wings, an obstacle, God's swift help.",
+        "voices": "5 different Fathers (theophan-recluse, mark-monk, macarius-homilies, thaddeus-vitovnica, chaeremon); 3 era buckets (egyptian-desert, modern, russian-athonite).",
+        "fit": "365 words in all; tone is comparable, lengths vary somewhat."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on grace and free will in synergy.",
+        "agreement": "No tension; Macarius's wings complements Theophan's freedom.",
+        "progression": "Good; Chaeremon opens 'then'.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "52-92 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Writer's flag checked. The meditation already holds Theophan (God awaits consent) and Chaeremon (His mercy goes before it) together as synergy, and the context states the Orthodox teaching; to exclude any Pelagian reading of 'our part', added 'Even our wanting is first stirred by grace, as St Mark says' (Mark: grace first rouses the conscience). Chaeremon (Panephysis, Conf. 13) fairly given. Verses checked: Rev 3:20 (RSV), Ps 54:6 (Brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

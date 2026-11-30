@@ -1,0 +1,62 @@
+{
+  "id": "ward-poemen-081",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 81,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 81"
+  },
+  "excerpt": {
+    "text": "He also said, 'If you take little account of yourself, you will have peace, wherever you live.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 178,
+      "pdf": 212,
+      "scheme": "printed",
+      "printed_end": 178
+    }
+  },
+  "source_note": null,
+  "teaching": "Think little of yourself and you will have peace wherever you live.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "stillness"
+  ],
+  "subthemes": [
+    "self-abasement",
+    "peace-within"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": "'He also said' is Ward's formula for the Abba of this section, whom the name line names; the pronoun does not point to anything else, and the saying is complete in itself.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gregorys-prayer-007-b",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "7"
+  },
+  "excerpt": {
+    "text": "You can tell that a person is undeluded when his actions and judgment are founded on the testimony of divine Scripture, and when he is humble in whatever he has to give his mind to.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 284,
+      "pdf": 1076,
+      "scheme": "printed",
+      "printed_end": 284
+    }
+  },
+  "source_note": null,
+  "teaching": "A person is free of delusion when his actions and judgment rest on Scripture and he is humble in all he does.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness",
+    "humility"
+  ],
+  "subthemes": [
+    "delusion-and-humility",
+    "discerning-spirits"
+  ],
+  "day_themes": [
+    "discernment"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "karpathos-monks-070",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-monks",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 70,
+    "paragraph": null,
+    "abba": null,
+    "label": "70"
+  },
+  "excerpt": {
+    "text": "It may happen that for a certain time a man is illumined and refreshed by God's grace, and then this grace is withdrawn. This makes him inwardly confused and he starts to grumble; instead of seeking through steadfast prayer to recover his assurance of salvation, he loses patience and gives up. He is like a beggar who receives alms from the palace, and feels put out because he was not asked inside to dine with the king.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 315,
+      "pdf": 219,
+      "scheme": "printed",
+      "printed_end": 315
+    }
+  },
+  "source_note": null,
+  "teaching": "When consoling grace is withdrawn, do not grumble or give up, but seek it again through steady prayer.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "withdrawal-of-grace",
+    "perseverance-in-prayer"
+  ],
+  "day_themes": [
+    "patience",
+    "perseverance-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": "'It' is an impersonal subject, not a pronoun pointing outside the excerpt.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

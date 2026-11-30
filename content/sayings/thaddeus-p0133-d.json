@@ -1,0 +1,61 @@
+{
+  "id": "thaddeus-p0133-d",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 12, “On Inner Peace”"
+  },
+  "excerpt": {
+    "text": "A soul that has given itself over to God has no fear of anything, not even robbers, sickness, or death. Whatever happens, such a soul always cries, “It was the will of God.”",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 133,
+      "pdf": 133,
+      "scheme": "pdf-edition",
+      "printed_end": 133
+    }
+  },
+  "source_note": null,
+  "teaching": "A soul given over to God fears nothing, not robbers, sickness or death, and accepts all as God's will.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "surrender-to-god",
+    "trust-in-god"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

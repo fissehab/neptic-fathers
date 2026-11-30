@@ -1,0 +1,59 @@
+{
+  "id": "isaac-hom-017-04",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": 4,
+    "abba": null,
+    "label": "17"
+  },
+  "excerpt": {
+    "text": "Do not chide anyone for any trespass, but think of yourself as accountable in all things and guilty of his fall. Do not refuse to do any lowly chore with humility, and in no wise decline from doing it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 94,
+      "pdf": 210,
+      "scheme": "printed",
+      "printed_end": 94
+    }
+  },
+  "source_note": null,
+  "teaching": "Blame no one for a fall but count yourself guilty of it, and never refuse a lowly task.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "not-judging"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

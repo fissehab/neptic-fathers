@@ -1,0 +1,62 @@
+{
+  "id": "peter-treasury-p0150",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Dispassion"
+  },
+  "excerpt": {
+    "text": "Then for us Christ takes the place of all things and becomes all things for us, in this world and in the world to come, as St John Chrysostom and St John of Damaskos say. Christ feeds us, clothes us, brings us joy, encourages us, gladdens us, gives us rest, teaches and enlightens us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 150,
+      "pdf": 712,
+      "scheme": "printed",
+      "printed_end": 150
+    }
+  },
+  "source_note": null,
+  "teaching": "For one who has given all to God, Christ becomes everything: He feeds, clothes, gladdens, rests, teaches and enlightens us.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "sufficiency",
+    "providence"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

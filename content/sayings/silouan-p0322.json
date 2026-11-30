@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0322",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. V, “On Grace”"
+  },
+  "excerpt": {
+    "text": "Glory be to God and His compassion! He so loved us that He gave us the Holy Spirit Who teaches us all good things, and gives us strength to vanquish sin. The Lord in His great mercy gives us grace, and we must hold fast to this grace, lest we lose it, for without grace man is spiritually blind.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 322,
+      "pdf": 332,
+      "scheme": "printed",
+      "printed_end": 322
+    }
+  },
+  "source_note": null,
+  "teaching": "The Spirit God gave teaches all good and gives strength against sin; we must hold fast to grace, for without it we are blind.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "grace",
+    "indwelling-grace"
+  ],
+  "day_themes": [
+    "grace-and-effort"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

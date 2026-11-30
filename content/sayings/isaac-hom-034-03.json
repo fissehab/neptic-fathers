@@ -1,0 +1,62 @@
+{
+  "id": "isaac-hom-034-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 34,
+    "paragraph": 3,
+    "abba": null,
+    "label": "34"
+  },
+  "excerpt": {
+    "text": "Entreat God to give you to feel spiritual aspiration and yearning. For whenever this yearning of spirit comes upon you, you will stand aloof from the world and the world will stand aloof from you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 157,
+      "pdf": 273,
+      "scheme": "printed",
+      "printed_end": 157
+    }
+  },
+  "source_note": null,
+  "teaching": "Ask God for spiritual yearning, for when it comes you and the world part from each other.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "longing-for-god",
+    "detachment"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "renunciation"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

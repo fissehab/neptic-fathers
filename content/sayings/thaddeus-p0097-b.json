@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0097-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 7, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "Every task we perform is at the same time a prayer. Our thoughts are focused on the job, and when we perform it from the heart, this means that we are doing it for God. If we think we are doing it for anybody else, we are wrong.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 97,
+      "pdf": 97,
+      "scheme": "pdf-edition",
+      "printed_end": 97
+    }
+  },
+  "source_note": null,
+  "teaching": "Every task done from the heart for God becomes a prayer; work done for anyone else misses this.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "work-and-prayer"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

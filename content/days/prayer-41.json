@@ -1,0 +1,140 @@
+{
+  "id": "prayer-41",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "We Learn to Pray by Praying",
+  "theme": "prayer",
+  "day_theme": "perseverance-in-prayer",
+  "sayings": [
+    {
+      "id": "ilias-gnomic-087",
+      "role": "core"
+    },
+    {
+      "id": "karpathos-monks-076",
+      "role": "deepening"
+    },
+    {
+      "id": "unseen-warfare-1-48-p0239",
+      "role": "illumination"
+    },
+    {
+      "id": "isaiah-disc-04-01",
+      "role": "application"
+    },
+    {
+      "id": "macarius-paraphrase-040",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, writes in his Gnomic Anthology in the Philokalia. St John of Karpathos, probably a seventh-century bishop of that Greek island, writes to encourage monks in India who had asked his help. Unseen Warfare is the Orthodox reworking of a book by the Italian priest Lorenzo Scupoli, adapted by St Nicodemus the Hagiorite and revised by St Theophan the Recluse. Abba Isaiah of Scetis (died about 490), who left Egypt to live as a recluse near Gaza, teaches in his Ascetic Discourses. The Paraphrase of the homilies of St Macarius, made by St Symeon Metaphrastis in the tenth century and preserved in the Philokalia, gives the teaching of the homilies read under St Macarius's name. The intellect, the nous, is the eye of the soul, which in prayer turns to God.",
+  "meditation": {
+    "meanings": {
+      "ilias-gnomic-087": "St Paul bids us persist in prayer so that joy may be with us; whoever fails to persevere lacks faith, and whoever does not rejoice lacks hope, having abandoned prayer, the source of joy.",
+      "karpathos-monks-076": "As fire makes iron impossible to touch, frequent prayer makes the intellect strong against the enemy, which is why the demons try to make us slack in prayer.",
+      "unseen-warfare-1-48-p0239": "We learned to read by reading and to write by writing, and in the same way we learn to pray by beginning to pray.",
+      "isaiah-disc-04-01": "We should force ourselves to many prayers, for prayer is the light of the soul, and pray each day about our faults, and God will forgive us.",
+      "macarius-paraphrase-040": "The one who seeks and knocks and never stops asking will receive what he asks, if he entreats with courage and keeps free of worldly entanglements, for the Lord who promised is not a liar."
+    },
+    "paragraphs": [
+      "Ilias the Presbyter reads St Paul closely. The Apostle exhorts us to persevere in faith, to rejoice in hope and to persist steadfastly in prayer, so that the blessing of joy may be with us; it follows that the one who fails to persevere lacks faith, and the one who does not rejoice lacks hope, because he has abandoned prayer, the source of joy, by not persisting in it. St John of Karpathos shows why perseverance matters so much. Fire makes iron impossible to touch, and frequent prayer makes the intellect more forceful in its warfare against the enemy; that is why the demons strive with all their strength to make us slothful in prayer, knowing it is the intellect's invincible weapon. Unseen Warfare answers the discouraged beginner very simply. How did you learn to read? You began to practise, and in time you could. How did you learn to write? You began to write. In the same way you will learn to pray, if you begin to pray. Abba Isaiah gives the daily rule: force yourself to say many prayers, for prayer is the light of your soul; every day ponder your mistakes, and if you pray about them, God will forgive you. St Macarius ends with the Lord's own promise. The one who seeks and knocks and never gives up asking will attain what he asks for, provided he has the courage to entreat continually, cleaves to God, and does not entangle himself in worldly things or evil passions; for He who promised that whatever we ask in prayer, believing, we shall receive, is not a liar.",
+      "The Lord told a parable for exactly this purpose, of a widow who kept coming to an unjust judge until he gave way: [[s1]]. If persistence prevailed even with that judge, how much more will the Father hear His own who cry to Him day and night. The psalmist shows what such persistence looks like in the course of one day: [[s2]]. Evening, morning and noon, the same needs are brought again, and the same promise stands, that he will be heard.",
+      "Most of us wait to feel like praying before we begin, and so begin rarely. The Fathers turn this round: we learn by doing, a few minutes at the same time each day, our faults named honestly, our needs brought again, until the habit grows light and the light becomes joy."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 18:1",
+        "tr": "rsv",
+        "quote": "they ought always to pray and not lose heart",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 54:17",
+        "tr": "brenton",
+        "quote": "Evening, and morning, and at noon I will declare and make known my wants: and he shall hear my voice",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What short, fixed time of prayer can I keep every day this week, whether or not I feel like praying?",
+  "coherence": {
+    "agreement": "Perseverance in prayer is the source of joy and the intellect's weapon; as we learn to read by reading, we learn to pray by praying, forcing ourselves to many prayers, and whoever keeps asking is promised what he asks.",
+    "roles": {
+      "core": "Ilias gives the teaching: persist in prayer, the source of joy; whoever fails to persevere lacks faith and hope.",
+      "deepening": "John of Karpathos deepens it: frequent prayer makes the intellect strong like iron in fire, which is why the demons try to make us slack.",
+      "illumination": "Unseen Warfare gives an example: we learned to read by reading and to write by writing; so we learn to pray by praying.",
+      "application": "Isaiah gives the practice: force yourself to many prayers, for prayer is the light of your soul, and pray daily about your faults.",
+      "encouragement": "Macarius encourages: the one who seeks, knocks and never stops asking will receive; He who promised is not a liar."
+    },
+    "no_distortion": "'Worldly things' in Macarius are the passions' entanglements; no other shared ambiguous term.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about persevering in prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, reason, example, practice, promise.",
+        "voices": "5 different Fathers (ilias-presbyter, john-karpathos, nicodemus-hagiorite, isaiah-scetis, macarius-homilies); 3 era buckets (byzantine-neptic, egyptian-desert, russian-athonite).",
+        "fit": "Sayings of 29–82 words, 278 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on persevering in prayer.",
+        "agreement": "Consistent.",
+        "progression": "Persevere for joy; why (weapon); learn by doing; force yourself; ask and receive. UW's 'as I have shown you ... in exactly this manner' points to a method not given, weakening the illumination.",
+        "voices": "5 different Fathers, 3 era buckets, 0 modern; no author in adjacent slots.",
+        "fit": "29-82 words; comparable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Ilias Gnomic 87, John of Karpathos 76, Unseen Warfare I.48, Isaiah Disc. 4, Macarius Paraphrase 40 (Symeon Metaphrastis, correct). Verses checked: Lk 18:1 RSV, Ps 54:17 (file 54:18) Brenton. Changed: 'how much more will it move the Father' implied God must be moved by our persistence; now 'how much more will the Father hear His own who cry to Him day and night' (Lk 18:7).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

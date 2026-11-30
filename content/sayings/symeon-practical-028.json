@@ -1,0 +1,61 @@
+{
+  "id": "symeon-practical-028",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-practical",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 28,
+    "paragraph": null,
+    "abba": null,
+    "label": "28"
+  },
+  "excerpt": {
+    "text": "Just as a flame always rises no matter in what direction one turns the wood on which it bums, so the heart of an arrogant person cannot humble itself; the more one says to help him, the greater his self-inflation. Corrected or admonished, he reacts violently; and when praised or encouraged, his exultation knows no bounds.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 30,
+      "pdf": 891,
+      "scheme": "printed",
+      "printed_end": 30
+    }
+  },
+  "source_note": null,
+  "teaching": "Like a flame that always rises, the arrogant heart cannot humble itself: rebuke angers it and praise inflates it.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "pride-and-vainglory",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "pride-and-humility",
+    "vainglory"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

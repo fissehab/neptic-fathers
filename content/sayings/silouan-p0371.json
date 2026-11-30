@@ -1,0 +1,62 @@
+{
+  "id": "silouan-p0371",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IX, “On Love”"
+  },
+  "excerpt": {
+    "text": "Blessed is the soul that loves humility and tears, and abhors all evil thoughts. Blessed is the soul that loves her brother, for our brother is our life. Blessed is the soul that loves her brother: the Spirit of the Lord lives manifest within her, affording peace and gladness, and she weeps for the whole world.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 371,
+      "pdf": 381,
+      "scheme": "printed",
+      "printed_end": 371
+    }
+  },
+  "source_note": null,
+  "teaching": "Blessed is the soul that loves humility, tears and its brother, for our brother is our life.",
+  "senses": {
+    "world": "world-creation",
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "humility-toward-neighbor",
+    "prayer-for-the-world"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "tears-and-mourning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

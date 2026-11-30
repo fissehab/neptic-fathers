@@ -1,0 +1,59 @@
+{
+  "id": "karpathos-monks-081",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-monks",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 81,
+    "paragraph": null,
+    "abba": null,
+    "label": "81"
+  },
+  "excerpt": {
+    "text": "Where the Holy Spirit is present, do not expect any more the sequence and laws of nature and habit. The Holy Spirit whom we worship is all-powerful, and in an astonishing way He brings into existence what does not as yet exist within us. The intellect that was previously defeated He now makes victorious; for the Paraclete who in compassion comes upon us from above 'is higher than all' (John 3:31), and He raises us above all natural impulses and demonic passions.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 317,
+      "pdf": 221,
+      "scheme": "printed",
+      "printed_end": 317
+    }
+  },
+  "source_note": null,
+  "teaching": "Where the Holy Spirit is present, nature and habit no longer rule; He makes the defeated intellect victorious.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "grace",
+    "habit"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

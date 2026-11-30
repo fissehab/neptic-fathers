@@ -1,0 +1,60 @@
+{
+  "id": "brianchaninov-arena-15-p0140-b",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 15"
+  },
+  "excerpt": {
+    "text": "Treat your neighbors as you would like them to treat you. Forgive and pardon men their offenses against you from the depth of your heart, so that your heavenly Father may forgive you your countless offenses, your terrible debt of sin that can easily cast you down and confine you for all eternity in the prisons of hell.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 140,
+      "pdf": 140,
+      "scheme": "pdf-edition",
+      "printed_end": 140
+    }
+  },
+  "source_note": null,
+  "teaching": "Forgive others from the heart so that the Father may forgive your own vast debt of sin.",
+  "senses": {
+    "hell": "eternal-torment"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "forgiveness-and-prayer",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "forgiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

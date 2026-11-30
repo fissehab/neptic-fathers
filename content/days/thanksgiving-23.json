@@ -1,0 +1,140 @@
+{
+  "id": "thanksgiving-23",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Giving thanks for all things",
+  "theme": "thanksgiving",
+  "day_theme": "thanks-for-all-good",
+  "sayings": [
+    {
+      "id": "isaac-hom-048-01",
+      "role": "core"
+    },
+    {
+      "id": "peter-treasury-p0198",
+      "role": "deepening"
+    },
+    {
+      "id": "symeon-faith-p0021-b",
+      "role": "illumination"
+    },
+    {
+      "id": "shenouda-thanks-p0019",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0089-c",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the forty-eighth of his Ascetical Homilies. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge in the Philokalia. St Symeon the New Theologian (949–1022), abbot of St Mamas in Constantinople, writes in his discourse On Faith, grieving over those who prefer the things of earth to the gifts God offers. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria, writes in The Life of Thanksgiving. Elder Thaddeus of Vitovnica (1914–2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives. The fear of God, the beginning of wisdom, is reverent awe before Him. Conceit is a high opinion of oneself; chastisement is correction sent by God. Grace is God's own life and help given to us.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-048-01": "A mouth that always gives thanks receives God's blessing and grace comes into the heart that perseveres in thanksgiving, as humility runs ahead of grace and conceit ahead of chastisement.",
+      "peter-treasury-p0198": "When God is thanked He gives still more, and receiving His gifts we love Him more, and through love come to the wisdom whose beginning is the fear of God.",
+      "symeon-faith-p0021-b": "St Symeon grieves when he remembers how bountiful and compassionate a Lord we have, who gives gifts beyond imagining to all who simply believe in Him.",
+      "shenouda-thanks-p0019": "One who truly lives in thanksgiving thanks God for every breath, step, work and event, and sees nothing that is not worthy of thanks.",
+      "thaddeus-p0089-c": "God has given us everything, yet we thank Him only with our lips while our hearts stay cold, but joy is itself thankfulness and the best thanks we can offer."
+    },
+    "paragraphs": [
+      "St Isaac describes a circle of blessing. A mouth that always gives thanks receives a blessing from God, and grace descends into the heart that perseveres in thanksgiving; for humility runs ahead of grace, as conceit runs ahead of chastisement. St Peter of Damaskos traces the circle further. When God is thanked, He gives still further blessings; receiving His gifts, we love Him all the more; and through this love we come to the divine wisdom whose beginning is the fear of God. St Symeon shows the grief of a pastor who sees what is being missed. He pines for his hearers, he says, when he brings to mind that we have a Lord so bountiful and compassionate that, simply if we have faith in Him, He grants us gifts beyond our imagining, gifts never heard of or thought of, which the heart of man has not grasped. Pope Shenouda describes the life that has seen this. One who truly lives in thanksgiving gives thanks to God for every breath he draws, every step he walks, every work he does and everything that comes to him; he sees nothing unworthy of thanks and says of all that happens to him that it is for the good. Elder Thaddeus speaks plainly about the gap between this and our usual state. He has given us everything, yet we are always dissatisfied and gloomy; we thank Him only with our lips while our hearts remain cold. Joy is thankfulness, he says, and when we are joyful, that is the best thanks we can offer the Lord, who delivers us from sorrow and sin.",
+      "The last verse of the Psalter is Pope Shenouda's every breath: [[s1]]. St Paul turns it into a rule for every day: [[s2]].",
+      "Thanksgiving can begin very simply: on waking, at the first cup of tea, on the stairs, at the meal, at the door when someone comes home. Small thanks, said often, warm the heart that Elder Thaddeus found so cold, and the people around us feel the warmth."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 150:6",
+        "tr": "brenton",
+        "quote": "Let every thing that has breath praise the Lord",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Thess 5:18",
+        "tr": "rsv",
+        "quote": "give thanks in all circumstances; for this is the will of God in Christ Jesus for you",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Can I give thanks to God, aloud or silently, ten times today for quite ordinary things?",
+  "coherence": {
+    "agreement": "Constant thanksgiving draws grace and love; seeing how bountiful God is, we thank Him for everything and our joy becomes our thanks.",
+    "roles": {
+      "core": "St Isaac states it: a mouth that always gives thanks receives blessing; grace descends into a thankful heart.",
+      "deepening": "St Peter of Damaskos deepens it: when God is thanked He gives more, and we love Him more.",
+      "illumination": "St Symeon lights it with his grief that we ignore so bountiful a Lord who gives beyond imagination.",
+      "application": "Pope Shenouda gives the practice: thank God for every breath, step and work; all is for good.",
+      "encouragement": "Elder Thaddeus encourages: joy is thankfulness, the best thanks we can offer."
+    },
+    "no_distortion": "'Fear of God' in Peter is reverent fear, the beginning of wisdom.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on thanks for all God's gifts.",
+        "agreement": "Consistent.",
+        "progression": "Principle, fruit, lament, practice, joy.",
+        "voices": "5 Fathers (St Isaac the Syrian, St Peter of Damaskos, St Symeon the New Theologian, Pope Shenouda III, Elder Thaddeus of Vitovnica); 3 buckets (byzantine-neptic, modern, syriac).",
+        "fit": "Five sayings of 249 words together, each 34-60 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Thanks for all things; Symeon's lament for God's gifts is near.",
+        "agreement": "No tension.",
+        "progression": "Builds from blessing to deeper love to practice to joy as thanks.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "34-60 words; Peter opens 'For'."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Five sayings read in full against pool and records (saint/speaker credits checked); context, meanings, meditation and question checked; verses checked in full: Ps 150:6 (Brenton), 1 Thess 5:18 (RSV). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W5",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T9",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

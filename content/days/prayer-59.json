@@ -1,0 +1,140 @@
+{
+  "id": "prayer-59",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Never Abandon Prayer",
+  "theme": "prayer",
+  "day_theme": "perseverance-in-prayer",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-48-p0361",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0148-b",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-005-23",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-anthony-016",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0102",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Ignatius Brianchaninov (1807-1867), a Russian bishop and teacher of the spiritual life, writes in The Arena, his guidance for monks of his own day. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father whose talks are gathered in Our Thoughts Determine Our Lives, speaks twice. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, gives his counsel in the Ascetical Homilies. St Antony the Great (died 356), the father of Egyptian monasticism, answers a brother in the alphabetical collection of the Sayings of the Desert Fathers. When Elder Thaddeus calls grace the divine energy, he is using the Church's word for God's own life and working, by which He is truly present to His creatures and shares Himself with them.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-48-p0361": "Without a truly grave reason we must never abandon prayer, for to abandon or neglect prayer is to abandon or neglect our salvation.",
+      "thaddeus-p0148-b": "Because we are small and helpless, we must ask our Heavenly Father unceasingly for His strength and grace, the divine energy at work everywhere and above all in souls given to Him.",
+      "isaac-hom-005-23": "As one seeks an ally before war and a physician before illness, so we should pray before trouble comes, and in tribulation we shall find God and He will hear us.",
+      "ward-anthony-016": "Another's prayers will not avail a man who will not himself make an effort and pray to God.",
+      "thaddeus-p0102": "Faith both requires and produces prayer, years of prayer produce love, and a heart cleansed by prayer sings with joy, for nothing is difficult for one who loves."
+    },
+    "paragraphs": [
+      "St Ignatius Brianchaninov speaks with a pastor's urgency: without a truly grave reason, never abandon prayer, for whoever abandons prayer abandons his salvation, and whoever is careless about prayer is careless about his salvation. Elder Thaddeus gives the reason beneath this. We are small and helpless beings, and we must unceasingly ask our Heavenly Father for help in all things, for His strength and His grace, the divine energy present and working everywhere. Prayer is not one good practice among many; it is the breath of a creature who has nothing of his own. St Isaac offers a picture drawn from ordinary prudence. Before the war begins, seek your ally; before you fall ill, find your physician; before grievous things come upon you, pray, and in the time of tribulation you will find Him, and He will hear you. Prayer kept in quiet days is the friendship we lean on in hard ones. St Antony will not let us hand the work to someone else. When a brother asked for his prayers, the old man answered that neither he nor God would have mercy on him if he did not make an effort himself and pray to God. Antony does not say that the prayers of others are useless; he says they cannot stand in the place of our own. Nor is mercy a wage for effort: it is God's gift, but it is received by one who turns to Him himself. Elder Thaddeus closes with the fruit. Strong faith both requires and produces prayer, a prayer life of many years produces love, and prayer of the heart leads to joy of the heart, for nothing is difficult for one who loves.",
+      "God Himself invites the call St Isaac speaks of: [[s1]]. And the Lord sets no limit on our asking: [[s2]]. These are not words for emergencies only. They describe a son who keeps coming to his Father, as Elder Thaddeus says, in all things.",
+      "When life is full, with a deadline, a long shift or a house full of needs, prayer is often the first thing to go, and it seems the smallest loss. St Ignatius says it is the largest. On a day too hard for our usual rule, a few honest words, even Lord, have mercy, still keep faith with Him; they are the ally found before the war."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 49:15",
+        "tr": "brenton",
+        "quote": "And call upon me in the day of affliction; and I will deliver thee, and thou shalt glorify me",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 7:7",
+        "tr": "rsv",
+        "quote": "Ask, and it will be given you; seek, and you will find; knock, and it will be opened to you",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What might make me drop my prayer today, and is that reason truly grave enough before God?",
+  "coherence": {
+    "agreement": "To abandon prayer is to abandon salvation; we are small and helpless and must ask unceasingly, pray before trouble comes as one seeks a physician before illness, and make our own effort rather than lean only on others' prayers; a life of prayer becomes love and joy.",
+    "roles": {
+      "core": "Ignatius gives the teaching: never abandon prayer; whoever abandons it abandons his salvation.",
+      "deepening": "Thaddeus gives the reason: we are small and helpless and must ask our Father unceasingly for strength and grace.",
+      "illumination": "Isaac gives the image: before the war seek your ally, before illness your physician, before troubles pray.",
+      "application": "Antony gives the practice: others' prayers will not help unless you yourself make an effort and pray.",
+      "encouragement": "Thaddeus encourages: a prayer life of many years produces love and a joyful heart, and nothing is hard for the joyful."
+    },
+    "no_distortion": "'World' in Thaddeus (p0148-b) means this life and eternity (creation sense); no ambiguous term is mixed.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about persevering in prayer and never giving it up.",
+        "agreement": "No tension.",
+        "progression": "Teaching, reason, image, practice, fruit.",
+        "voices": "4 different Fathers (ignatius-brianchaninov, thaddeus-vitovnica, isaac-syrian, antony-great); 4 era buckets (egyptian-desert, modern, russian-athonite, syriac).",
+        "fit": "Sayings of 35–67 words, 252 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on never abandoning prayer.",
+        "agreement": "Consistent.",
+        "progression": "Never abandon; we are helpless; seek the physician before illness; Antony: pray yourself; prayer leads to joy. Builds.",
+        "voices": "4 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots; thaddeus-vitovnica appears twice.",
+        "fit": "35-67 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted, fixed in place. Arena ch. 48, Thaddeus pp. 148 and 102, Isaac Hom. 5, Ward Anthony 16 read. Writer's flag (Antony 'I will have no mercy upon you'): the meditation already said others' prayers cannot replace our own; added a guard against a Pelagian/juridical reading: mercy is not a wage for effort but God's gift, received by one who turns to Him himself. Pastoral fix: paragraph 3 named 'a sick child' as an example of the smallest loss, which could burden carers (Brianchaninov himself allows 'an extremely important reason'); now 'a house full of needs', and adds that on a day too hard for our usual rule a few words such as Lord, have mercy keep faith with Him. Thaddeus's 'divine energy' correctly explained in the context note. Verses read in full: Ps 49:15 (brenton); Mt 7:7 (rsv).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

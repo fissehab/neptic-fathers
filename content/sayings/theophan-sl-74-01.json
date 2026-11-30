@@ -1,0 +1,61 @@
+{
+  "id": "theophan-sl-74-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 74,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 74"
+  },
+  "excerpt": {
+    "text": "When there is haste and zeal like this to hurry things along, it is not of God. Confused desires are well-meaning, but they are not good and do not lead to the good. Godly things move along slowly and imperceptibly, but steadfastly.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 296,
+      "pdf": 298,
+      "scheme": "printed",
+      "printed_end": 296
+    }
+  },
+  "source_note": null,
+  "teaching": "Hasty, confused zeal is not from God; the things of God move slowly, quietly and steadfastly.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "haste",
+    "false-zeal"
+  ],
+  "day_themes": [
+    "discernment"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

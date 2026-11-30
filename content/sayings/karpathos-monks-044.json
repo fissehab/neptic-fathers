@@ -1,0 +1,64 @@
+{
+  "id": "karpathos-monks-044",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-monks",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 44,
+    "paragraph": null,
+    "abba": null,
+    "label": "44"
+  },
+  "excerpt": {
+    "text": "Each time you fall and in this way injure your body, you should get up again with the same eagerness as before, and continue to follow after your Lord until you reach Him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 308,
+      "pdf": 214,
+      "scheme": "printed",
+      "printed_end": 308
+    }
+  },
+  "source_note": null,
+  "teaching": "Each time you fall, rise with the same eagerness and keep following the Lord.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "encouragement",
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "repentance",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "rising-after-falls",
+    "perseverance-after-failure"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "rising-after-falls"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ward-syncletica-004",
+  "status": "published",
+  "use": "main",
+  "saint": "syncletica",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": "syncletica",
+    "label": "Syncletica 4"
+  },
+  "excerpt": {
+    "text": "Worldly people esteem the culinary art, but you, through fasting and thanks to cheap food, go beyond their abundance of food.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 231,
+      "pdf": 265,
+      "scheme": "printed",
+      "printed_end": 231
+    }
+  },
+  "source_note": null,
+  "teaching": "Simple food and fasting surpass the world's delight in rich cooking.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "sufficiency",
+    "gluttony"
+  ],
+  "day_themes": [
+    "fasting"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 23.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

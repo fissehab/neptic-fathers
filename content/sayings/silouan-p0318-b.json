@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0318-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IV, “On Peace”"
+  },
+  "excerpt": {
+    "text": "Guard the peace of the grace of the Holy Spirit in your soul. Do not lose it over petty trifles. If you give peace to your brother, the Lord will give you incomparably more, whereas if you injure him, affliction will inevitably befall your soul.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 318,
+      "pdf": 328,
+      "scheme": "printed",
+      "printed_end": 319
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not lose the Spirit's peace over trifles; give peace to your brother and God will give you far more.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "stillness",
+    "love"
+  ],
+  "subthemes": [
+    "peace-of-soul",
+    "reconciliation"
+  ],
+  "day_themes": [
+    "inner-peace",
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

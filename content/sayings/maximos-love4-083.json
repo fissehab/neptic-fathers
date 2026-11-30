@@ -1,0 +1,60 @@
+{
+  "id": "maximos-love4-083",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 83,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.83"
+  },
+  "excerpt": {
+    "text": "Has someone vilified you? Do not hate him; hate the vilification and the demon which induced him to utter it. If you hate the vilifier, you have hated a man and so broken the commandment. What he has done in word you do in action. To keep the commandment, show the qualities of love and help him in any way you can, so that you may deliver him from evil.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 111,
+      "pdf": 341,
+      "scheme": "printed",
+      "printed_end": 111
+    }
+  },
+  "source_note": null,
+  "teaching": "When vilified, hate the vilification and the demon behind it, never the person.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-enemies",
+    "true-good-and-evil"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

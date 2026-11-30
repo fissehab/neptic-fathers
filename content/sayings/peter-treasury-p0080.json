@@ -1,0 +1,63 @@
+{
+  "id": "peter-treasury-p0080",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Book I, Introduction"
+  },
+  "excerpt": {
+    "text": "Let him who wants to act rightly entreat God in prayer, and at once knowledge and power will be given him. In this way it will be evident that the grace bestowed by God was justly given; for it was given after prayer, although it could have been given without prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 80,
+      "pdf": 655,
+      "scheme": "printed",
+      "printed_end": 80
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever wishes to act rightly should ask God in prayer, and knowledge and strength to do it will be given.",
+  "senses": {
+    "knowledge": "knowledge-learning"
+  },
+  "roles": [
+    "core",
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "petition",
+    "grace"
+  ],
+  "day_themes": [
+    "prayer-and-the-virtues",
+    "grace-and-effort"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

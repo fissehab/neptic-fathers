@@ -1,0 +1,60 @@
+{
+  "id": "macarius-hom-12-18",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 12,
+    "paragraph": 18,
+    "abba": null,
+    "label": "12.18"
+  },
+  "excerpt": {
+    "text": "As many as give themselves to serve, and eagerly do all things out of zeal and faith and the love of God, that very service after a time brings them into the knowledge of the truth itself. The Lord is manifested to their souls, and teaches them the ways of the Holy Ghost.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 98,
+      "pdf": 154,
+      "scheme": "mason",
+      "printed_end": 98
+    }
+  },
+  "source_note": null,
+  "teaching": "Those who serve eagerly in faith and love are led by that service into knowledge of the truth.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "knowledge-through-practice",
+    "zeal"
+  ],
+  "day_themes": [
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

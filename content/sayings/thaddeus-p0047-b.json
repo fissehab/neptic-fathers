@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0047-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "page",
+    "volume": null,
+    "part": 1,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part One, “The Life of Elder Thaddeus” (the Elder’s own words)"
+  },
+  "excerpt": {
+    "text": "We do not need to say anything or do anything, but we feel so good in the presence of a humble and meek person who is full of love and goodness. He does not have to say anything either, yet he radiates warmth, and it is as though we have caught a chill and have come into a warm and pleasant room and it warms us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 47,
+      "pdf": 47,
+      "scheme": "pdf-edition",
+      "printed_end": 47
+    }
+  },
+  "source_note": null,
+  "teaching": "A humble, meek and loving person warms everyone near him without saying or doing anything.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-toward-neighbor",
+    "gentleness"
+  ],
+  "day_themes": [
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

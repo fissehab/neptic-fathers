@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0320",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. V, “On Grace”"
+  },
+  "excerpt": {
+    "text": "Blessed are we Orthodox Christians in that the Lord loves us dearly and accords us the grace of the Holy Spirit, and in the Holy Spirit gives us to behold His glory. But to preserve grace we must love our enemies, and offer thanks to God for all our afflictions.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 320,
+      "pdf": 330,
+      "scheme": "printed",
+      "printed_end": 320
+    }
+  },
+  "source_note": null,
+  "teaching": "To keep the grace of the Spirit we must love our enemies and thank God for all our afflictions.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "grace",
+    "gratitude"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "thanks-in-affliction"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

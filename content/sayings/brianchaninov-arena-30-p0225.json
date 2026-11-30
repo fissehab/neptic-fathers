@@ -33,7 +33,8 @@
     "judging": "judging-last-judgment"
   },
   "roles": [
-    "application"
+    "application",
+    "core"
   ],
   "themes": [
     "prayer",

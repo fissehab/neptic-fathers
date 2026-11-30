@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-057-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 57,
+    "paragraph": 3,
+    "abba": null,
+    "label": "57"
+  },
+  "excerpt": {
+    "text": "Why, O man, do you buffet the sinner? The labours of your commerce have not yet entered harbour, and God has not yet cut off hope for him over whom you exalt yourself. Shortly he might surpass you in virtue and become nearer to God than you are. For death has not yet come and sealed either his mode of life or yours.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 281,
+      "pdf": 385,
+      "scheme": "printed",
+      "printed_end": 282
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not strike the sinner: until death seals our lives, he may yet surpass you and draw nearer to God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "not-judging",
+    "repentance-and-hope"
+  ],
+  "day_themes": [
+    "not-judging",
+    "love-of-sinners"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "thalassios-love1-024",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 24,
+    "paragraph": null,
+    "abba": null,
+    "label": "1.24"
+  },
+  "excerpt": {
+    "text": "Stillness, prayer, love and self-control are a four-horsed chariot bearing the intellect to heaven.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 308,
+      "pdf": 540,
+      "scheme": "printed",
+      "printed_end": 308
+    }
+  },
+  "source_note": null,
+  "teaching": "Stillness, prayer, love and self-control are a four-horse chariot carrying the intellect to heaven.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "stillness",
+    "prayer"
+  ],
+  "subthemes": [
+    "virtues-together",
+    "hesychia"
+  ],
+  "day_themes": [
+    "hesychia",
+    "prayer-and-the-virtues"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

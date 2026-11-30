@@ -1,0 +1,61 @@
+{
+  "id": "cassian-discrimination-p0099",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "antony-great",
+  "work": "cassian-discrimination",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Holy Fathers of Sketis and on Discrimination"
+  },
+  "excerpt": {
+    "text": "What was it, then, that made them stray from the straight path? In my opinion it was simply that they did not possess the grace of discrimination; for it is this virtue that teaches a man to walk along the royal road, swerving neither to the right through immoderate self-control, nor to the left through indifference and laxity.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 99,
+      "pdf": 61,
+      "scheme": "printed",
+      "printed_end": 99
+    }
+  },
+  "source_note": null,
+  "teaching": "Monks fell from the straight path for lack of discernment, which keeps the royal road between excess and laxity.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "asceticism",
+    "humility"
+  ],
+  "subthemes": [
+    "discretion",
+    "royal-road"
+  ],
+  "day_themes": [
+    "discernment",
+    "royal-road"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

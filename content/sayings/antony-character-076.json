@@ -1,0 +1,61 @@
+{
+  "id": "antony-character-076",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-attributed",
+  "speaker": null,
+  "work": "antony-character",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 76,
+    "paragraph": null,
+    "abba": null,
+    "label": "76"
+  },
+  "excerpt": {
+    "text": "Intelligent people must ceaselessly remember that by enduring slight and passing sufferings in this life, we gain the greatest joy and eternal bliss after death. Therefore, if a man falls when struggling against the passions and wishing to be crowned by God, he should not lose heart and remain fallen, despairing of himself, but should rise and begin again the struggle to win his crown. Until his last breath he should rise whenever he has fallen; for bodily toil is a weapon used by the virtues, and brings salvation to the soul.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 341,
+      "pdf": 238,
+      "scheme": "printed",
+      "printed_end": 341
+    }
+  },
+  "source_note": null,
+  "teaching": "Present slight suffering wins eternal joy, so whoever falls in the struggle should rise and begin again.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "repentance"
+  ],
+  "subthemes": [
+    "rising-after-falls",
+    "eternal-reward"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "rising-after-falls"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "isaac-hom-032-12",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 32,
+    "paragraph": 12,
+    "abba": null,
+    "label": "32"
+  },
+  "excerpt": {
+    "text": "Set every small desire at naught, that you may not ponder upon the vehemence of its burning. For patience shown for a short time with respect to small matters disperses the danger of great ones.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 154,
+      "pdf": 270,
+      "scheme": "printed",
+      "printed_end": 154
+    }
+  },
+  "source_note": null,
+  "teaching": "Make nothing of small desires, for patience in small matters averts great dangers.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "small-things",
+    "first-thoughts"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

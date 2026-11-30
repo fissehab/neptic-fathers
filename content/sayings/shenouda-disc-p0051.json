@@ -1,0 +1,59 @@
+{
+  "id": "shenouda-disc-p0051",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_disc",
+  "translation": "shenouda-disc-coepa-1997",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Learning from the Animal World"
+  },
+  "excerpt": {
+    "text": "The sparrow also taught me a lesson in the life of trust, because it had left behind its supply of grain and flown off, trusting absolutely that wherever it went, it would find the food it needed, without having to worry about anything.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 51,
+      "pdf": 51,
+      "scheme": "printed",
+      "printed_end": 51
+    }
+  },
+  "source_note": null,
+  "teaching": "The sparrow flies off leaving its grain behind, trusting it will find food: a lesson in trusting God without worry.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "trust-in-god",
+    "freedom-from-cares"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "faith"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

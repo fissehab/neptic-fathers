@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0302",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. III, “On Humility”"
+  },
+  "excerpt": {
+    "text": "O, how needful it is that we entreat the Lord to give the soul His humble Holy Spirit! The lowly soul enjoys great peace, while the proud soul is a torment to herself. The proud man does not know the love of God, and is far from Him.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 302,
+      "pdf": 312,
+      "scheme": "printed",
+      "printed_end": 302
+    }
+  },
+  "source_note": null,
+  "teaching": "Ask God for His humble Spirit: the lowly soul has peace, while the proud torments itself and is far from God.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "stillness"
+  ],
+  "subthemes": [
+    "peace-of-soul",
+    "pride-and-vainglory"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

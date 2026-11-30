@@ -1,0 +1,62 @@
+{
+  "id": "evagrios-prayer-049",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 49,
+    "paragraph": null,
+    "abba": null,
+    "label": "49"
+  },
+  "excerpt": {
+    "text": "Having prayed as you should, expect the demon to attack you; so stand on guard, ready to protect the fruits of your prayer. For this from the start has been your appointed task: to cultivate and to protect (cf. Gen. 2:15). Therefore, having cultivated, do not leave the fruits unprotected; otherwise you will gain nothing from your prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 61,
+      "pdf": 33,
+      "scheme": "printed",
+      "printed_end": 61
+    }
+  },
+  "source_note": null,
+  "teaching": "After good prayer expect attack, and guard its fruits, for we are set both to cultivate and to protect.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "vigilance",
+    "enemy-tactics"
+  ],
+  "day_themes": [
+    "vigilance",
+    "watchfulness-and-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

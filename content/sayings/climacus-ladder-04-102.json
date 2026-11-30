@@ -1,0 +1,62 @@
+{
+  "id": "climacus-ladder-04-102",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 102,
+    "abba": null,
+    "label": "Step 4.102"
+  },
+  "excerpt": {
+    "text": "A servant of the Lord is he who in body stands before men, but in mind knocks at heaven with prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 25,
+      "pdf": 25,
+      "scheme": "pdf-edition",
+      "printed_end": 25
+    }
+  },
+  "source_note": null,
+  "teaching": "The Lord's servant stands before men in body but knocks at heaven with prayer in mind.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "constant-prayer",
+    "work-and-prayer"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

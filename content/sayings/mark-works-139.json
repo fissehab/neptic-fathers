@@ -1,0 +1,60 @@
+{
+  "id": "mark-works-139",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-works",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 139,
+    "paragraph": null,
+    "abba": null,
+    "label": "139"
+  },
+  "excerpt": {
+    "text": "Old sins, when recalled in detail, harm the person who hopes in God, because they give way to sorrow and deprive him of hope, and if he pictures them without sorrow they bring back the old pollution.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 129,
+      "pdf": 131,
+      "scheme": "printed",
+      "printed_end": 129
+    }
+  },
+  "source_note": null,
+  "teaching": "Recalling old sins in detail harms the hopeful, either bringing despairing sorrow or reviving old impurity.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "remembrance-of-sins",
+    "not-reviving-old-passions"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

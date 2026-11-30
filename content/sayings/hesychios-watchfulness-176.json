@@ -1,0 +1,63 @@
+{
+  "id": "hesychios-watchfulness-176",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 176,
+    "paragraph": null,
+    "abba": null,
+    "label": "176"
+  },
+  "excerpt": {
+    "text": "Let us hold fast, therefore, to prayer and humility, for together with watchfulness they act like a burning sword against the demons. If we do this, we shall daily and hourly be able to celebrate a secret festival of joy within our hearts.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 193,
+      "pdf": 136,
+      "scheme": "printed",
+      "printed_end": 193
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer and humility with watchfulness are a burning sword against demons and bring hidden daily joy.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "joy",
+    "watchfulness-and-prayer"
+  ],
+  "day_themes": [
+    "joy",
+    "humility-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "thaddeus-p0171-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 16, “Collected Sayings of Elder Thaddeus”"
+  },
+  "excerpt": {
+    "text": "When there is an argument, we always go out of our way to convince the other person that he is wrong. That is how the atmosphere becomes tense. The other person argues and will not accept our correction, and as for us, we are wasting our time and disturbing our inner peace for nothing.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 171,
+      "pdf": 171,
+      "scheme": "pdf-edition",
+      "printed_end": 171
+    }
+  },
+  "source_note": null,
+  "teaching": "Arguing to prove others wrong only makes the atmosphere tense; they will not accept it, and we waste our peace.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "watchfulness",
+    "stillness"
+  ],
+  "subthemes": [
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "discernment",
+    "inner-peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-39-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 39,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 39"
+  },
+  "excerpt": {
+    "text": "You are doing the right thing by preparing not to take the easy way, but to do battle. So! Get ready to struggle, and ask the Lord for everything, to grant you strength to endure everything hostile and hindering that you will encounter. Do not put your trust in yourself. Place all hope in the Lord, and His help will always be with you.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 176,
+      "pdf": 178,
+      "scheme": "printed",
+      "printed_end": 176
+    }
+  },
+  "source_note": null,
+  "teaching": "Prepare for struggle, not ease, asking the Lord for strength and placing all hope in Him, not yourself.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "self-distrust",
+    "trust"
+  ],
+  "day_themes": [
+    "faith-in-battle",
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

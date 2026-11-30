@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-09-17",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 17,
+    "abba": null,
+    "label": "Step 9.17"
+  },
+  "excerpt": {
+    "text": "The forgetting of wrongs is a sign of true repentance. But he who dwells on them and thinks that he is repenting is like a man who thinks he is running while he is really asleep.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 48,
+      "pdf": 48,
+      "scheme": "pdf-edition",
+      "printed_end": 48
+    }
+  },
+  "source_note": null,
+  "teaching": "Forgetting wrongs is a sign of true repentance; brooding on them while repenting is running in one's sleep.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "repentance",
+    "love"
+  ],
+  "subthemes": [
+    "healing-rancor",
+    "delusion"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

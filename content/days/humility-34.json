@@ -1,0 +1,140 @@
+{
+  "id": "humility-34",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Humility Is Knowing Oneself",
+  "theme": "humility",
+  "day_theme": "humility-of-heart",
+  "sayings": [
+    {
+      "id": "nikitas-nature-035",
+      "role": "core"
+    },
+    {
+      "id": "mark-fasting-04",
+      "role": "deepening"
+    },
+    {
+      "id": "ilias-gnomic-037",
+      "role": "illumination"
+    },
+    {
+      "id": "peter-treasury-p0138",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0306-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Nikitas Stithatos, an eleventh-century monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, writes in On the Inner Nature of Things in the Philokalia, taking up the ancient maxim Know thyself in a Christian sense. St Mark the Monk, a fifth-century ascetic writer, speaks in his short work Concerning Fasting. Ilias the Presbyter, a Byzantine churchman of the eleventh or twelfth century, writes in the Gnomic Anthology. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge; there knowledge means learning and our own opinions. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, speaks in the notes gathered by his disciple Archimandrite Sophrony. Self-knowledge, for the Fathers, is not a study of one's temperament but seeing oneself truthfully before God, with one's weakness and need of Him.",
+  "meditation": {
+    "meanings": {
+      "nikitas-nature-035": "True humility is knowing oneself, which makes the heart contrite, and such self-knowledge is the goal of all the practice of the virtues.",
+      "mark-fasting-04": "The proud person does not know himself, for if he knew his folly and weakness he would not be proud.",
+      "ilias-gnomic-037": "The haughty do not see their faults and the humble do not see their good qualities, the first blinded by an evil ignorance, the second by an ignorance pleasing to God.",
+      "peter-treasury-p0138": "We should admit our ignorance in all things and distrust our own opinions, so that we keep learning and come to see the infinite wisdom of God.",
+      "silouan-p0306-b": "If we were humble the Lord in His love would reveal all mysteries to us, but we puff ourselves up over trifles and make ourselves and others unhappy."
+    },
+    "paragraphs": [
+      "Nikitas Stithatos takes up the oldest of maxims and gives it its Christian depth. Know thyself: this is true humility, the humility that makes the heart contrite. If you do not yet know yourself, you cannot know what humility is, and to know oneself is the goal of all the practice of the virtues. St Mark shows the same truth from the other side. The proud person does not know himself; if he knew his own folly and weakness, he would not be proud. Pride, then, is not too high an opinion of a self we see clearly, but a blindness. Ilias the Presbyter sharpens this with a paradox. The haughty person is not aware of his faults, and the humble person is not aware of his good qualities. Both are blind, but differently: an evil ignorance blinds the first, an ignorance pleasing to God blinds the second. St Peter of Damaskos brings this into the life of the mind. We should admit our own ignorance in all things and distrust our own opinions, so that we keep learning, and, at a loss even with great knowledge, come to see our ignorance in the light of the infinite wisdom of God. St Silouan speaks with sorrow and with hope. If we were humble, the Lord in His love would show us all things and reveal all mysteries; our trouble is that we puff ourselves up over trifles, and so make both ourselves and others unhappy.",
+      "David prays for the self-knowledge that Ilias says the haughty lack, knowing that he cannot see all his own faults: [[s1]]. And in a short Psalm he describes the heart that Peter commends, which does not stretch beyond its measure: [[s2]]. These are not the words of a man who thinks poorly of himself out of gloom, but of one at rest, who has given up pretending to know more than he does.",
+      "An argument at the dinner table, a disagreement at work, a conversation about the news: in each we are tempted to defend our opinion as though everything hung on our being right. To say I may be wrong, and to mean it, is a small act of self-knowledge, and it often brings peace to others too."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 18:12",
+        "tr": "brenton",
+        "quote": "Who will understand his transgressions? purge thou me from my secret sins",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 130:1",
+        "tr": "brenton",
+        "quote": "O Lord, my heart is not exalted, neither have mine eyes been haughtily raised: neither have I exercised myself in great matters, nor in things too wonderful for me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In which conversation today might I admit that I could be wrong, and truly mean it before God?",
+  "coherence": {
+    "agreement": "True humility is knowing oneself: the proud do not know their folly, the haughty are blind to their faults and the humble to their virtues; so admit your ignorance in all things, and the Lord will reveal Himself to the humble.",
+    "roles": {
+      "core": "St Nikitas states it: know thyself; this is true humility, and knowing oneself is the goal of the virtues.",
+      "deepening": "St Mark gives the reverse: the proud do not know themselves; if they knew their folly and weakness they would not be proud.",
+      "illumination": "St Ilias lights it with two blindnesses: an evil ignorance hides the haughty man's faults, a God-pleasing ignorance hides the humble man's virtues.",
+      "application": "St Peter gives the practice: admit your ignorance in all things, distrust your own opinions, and keep learning before God's infinite wisdom.",
+      "encouragement": "St Silouan encourages: if we were humble the Lord would show us all mysteries; we need only stop puffing ourselves up."
+    },
+    "no_distortion": "'Know' is self-knowledge before God; Peter's 'knowledge' is learning and opinion (knowledge-learning), the only declared sense of the term on the day.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five tie humility to self-knowledge.",
+        "agreement": "Consistent.",
+        "progression": "Statement, reverse, image, practice, promise.",
+        "voices": "5 different Fathers; 3 era buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Sayings of comparable tone, 210 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All tie humility to self-knowledge.",
+        "agreement": "Peter's 'knowledge' is learning, declared; no clash.",
+        "progression": "Core, Mark's cause, Ilias's double blindness, Peter's practice; Silouan's encouragement opens with promise but ends on reproach.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Even tone; 22-66 words, 210 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Nikitas (Inner Nature 35), Mark (Concerning Fasting 4), Ilias 37, Peter of Damaskos (Treasury), Silouan; self-knowledge before God, not introspection, as the context says. Verses checked: Ps 18:12 Brenton, Ps 130:1 Brenton. Changed: 'as though our worth depended on it' (self-esteem framing) to 'as though everything hung on our being right'.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

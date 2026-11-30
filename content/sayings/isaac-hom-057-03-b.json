@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-057-03-b",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 57,
+    "paragraph": 3,
+    "abba": null,
+    "label": "57"
+  },
+  "excerpt": {
+    "text": "There have been many righteous men who have fallen from their righteousness, and many sinners who have climbed up and taken their place. Therefore let not the righteous man exalt himself, for lo, he still lives; nor let the sinner despair, because God is near to him if he seeks Him, and is prepared to receive him if he makes a change in his way of life and turns toward Him.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 282,
+      "pdf": 386,
+      "scheme": "printed",
+      "printed_end": 282
+    }
+  },
+  "source_note": null,
+  "teaching": "While we live, the righteous may fall and sinners rise, so let no one boast or despair.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "neither-presumption-nor-despair",
+    "repentance-and-hope"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "pride-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "unseen-warfare-1-48-p0239",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 48,
+    "paragraph": null,
+    "abba": null,
+    "label": "I.48"
+  },
+  "excerpt": {
+    "text": "How did you learn how to read? You started to practice, and eventually you figured it out. What about writing? You started to write, and so you learned. In the same manner you will learn to pray as I have shown you, if you start to pray in exactly this manner.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 239,
+      "pdf": 239,
+      "scheme": "pdf-edition",
+      "printed_end": 239
+    }
+  },
+  "source_note": null,
+  "teaching": "We learn to pray by praying, just as we learned to read and write by practice.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "labor-of-prayer",
+    "beginners-mind"
+  ],
+  "day_themes": [
+    "perseverance-in-prayer"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,58 @@
+{
+  "id": "mark-law-27",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 27,
+    "paragraph": null,
+    "abba": null,
+    "label": "27"
+  },
+  "excerpt": {
+    "text": "Clearly, a compassionate heart will receive compassion, and a merciful heart will likewise receive mercy. It follows that hearts that are the opposite of these will in turn receive the opposite.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 95,
+      "pdf": 97,
+      "scheme": "printed",
+      "printed_end": 95
+    }
+  },
+  "source_note": null,
+  "teaching": "A compassionate and merciful heart receives compassion and mercy; a hard heart receives the opposite.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion",
+    "mercy-cleanses"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

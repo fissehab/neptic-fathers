@@ -1,0 +1,61 @@
+{
+  "id": "matthew-prayer-p0016",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Introduction to the Second Edition"
+  },
+  "excerpt": {
+    "text": "The experience of prayer is not all delight, nor power, nor tangible gain. To reach maturity under God’s hand, man has to undergo countless stages of purifying and discipline. God puts to death to bring back to life; he breaks to bind up, wounds to heal, smites to embrace, and banishes to restore to his bosom.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 16,
+      "pdf": 14,
+      "scheme": "printed",
+      "printed_end": 16
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is not all delight: God matures us through many purifications, wounding in order to heal and breaking in order to bind.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "trials",
+    "healing-of-soul"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "dryness-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

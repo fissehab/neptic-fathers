@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0326",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. V, “On Grace”"
+  },
+  "excerpt": {
+    "text": "To possess grace a man must be temperate in all things - in his gestures, in speech, in what he lets his eyes look upon, in his thoughts, in the food he eats. And every form of temperance is furthered by meditation in the word of God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 326,
+      "pdf": 336,
+      "scheme": "printed",
+      "printed_end": 326
+    }
+  },
+  "source_note": null,
+  "teaching": "Keeping grace needs temperance in gestures, speech, eyes, thoughts and food, helped by meditating on God's word.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "moderation",
+    "custody-of-senses"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "fasting"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

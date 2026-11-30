@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-051-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 1,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "Though you presume, O man, to send forth your zeal against the infirmities of other men, you have expelled the health of your own soul; be assiduous, rather, in labouring for your own soul’s health. If you wish to heal the infirm, know that the sick are in greater need of loving care than of rebuke.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 243,
+      "pdf": 347,
+      "scheme": "printed",
+      "printed_end": 243
+    }
+  },
+  "source_note": null,
+  "teaching": "Rather than zeal against others' faults, tend your own soul; the sick need loving care more than rebuke.",
+  "senses": {},
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "false-zeal",
+    "correction-without-anger"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "evagrios-discrimination-014",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-discrimination",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 14,
+    "paragraph": null,
+    "abba": null,
+    "label": "14"
+  },
+  "excerpt": {
+    "text": "Let us sit still and keep our attention fixed within ourselves, so that we advance in holiness and resist vice more strongly. Awakened in this way to spiritual knowledge, we shall acquire contemplative insight into many things; and ascending still higher, we shall receive a clearer vision of the light of our Savior.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 47,
+      "pdf": 24,
+      "scheme": "printed",
+      "printed_end": 47
+    }
+  },
+  "source_note": null,
+  "teaching": "Sitting still with attention turned within advances holiness and opens the way to the Saviour's light.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "stillness",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "inner-stillness",
+    "attentiveness"
+  ],
+  "day_themes": [
+    "hesychia",
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

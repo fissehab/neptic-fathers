@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-30-16",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 30,
+    "paragraph": 16,
+    "abba": null,
+    "label": "Step 30.16"
+  },
+  "excerpt": {
+    "text": "If the face of a loved one clearly and completely changes us, and makes us cheerful, gay and carefree, what will the Face of the Lord not do when He makes His Presence felt invisibly in a pure soul?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 127,
+      "pdf": 127,
+      "scheme": "pdf-edition",
+      "printed_end": 127
+    }
+  },
+  "source_note": null,
+  "teaching": "If a loved face gladdens us, how much more will the Lord's presence transform a pure soul.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "presence-of-god",
+    "divine-love"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "pure-in-heart-see-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "macarius-paraphrase-121",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 121,
+    "paragraph": null,
+    "abba": null,
+    "label": "121"
+  },
+  "excerpt": {
+    "text": "The prudent farmer first clears his land of brambles before sowing it with seed. Similarly, the man who aspires to receive from God the seed of grace must first clear the earth of his heart, so that when the seed of the Spirit falls it may yield a good and abundant harvest. If he does not first cleanse himself from 'all pollution of the flesh and spirit' (2 Cor. 7:1), he remains flesh and blood and is far from the realm of life (cf.1 Cor. 15:50).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 338,
+      "pdf": 866,
+      "scheme": "printed",
+      "printed_end": 338
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "As a farmer clears brambles before sowing, we must cleanse the heart so the seed of grace yields a rich harvest.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application",
+    "core"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "cleansing-the-heart",
+    "grace"
+  ],
+  "day_themes": [
+    "pure-in-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

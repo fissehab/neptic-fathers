@@ -1,0 +1,62 @@
+{
+  "id": "ilias-gnomic-082",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 82,
+    "paragraph": null,
+    "abba": null,
+    "label": "82"
+  },
+  "excerpt": {
+    "text": "Let prayer inhere in the intellect as a ray in the sun. If the intellect lacks prayer, then worldly cares, like 'clouds driven-about by the wind and bringing no rain’ (Jude, verse 12), deprive it of its native luminosity.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 43,
+      "pdf": 626,
+      "scheme": "printed",
+      "printed_end": 43
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer should dwell in the intellect as light in the sun; without it worldly cares cloud the mind's native brightness.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "constant-prayer",
+    "freedom-from-cares"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

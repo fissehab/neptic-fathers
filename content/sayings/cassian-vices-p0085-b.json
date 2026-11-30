@@ -1,0 +1,62 @@
+{
+  "id": "cassian-vices-p0085-b",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": null,
+  "work": "cassian-vices",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Anger"
+  },
+  "excerpt": {
+    "text": "I can remember how, when I lived in the desert, I became angry with the rushes because they were either too thick or too thin; or with a piece of wood, when I wished to cut it quickly and could not; or with a flint, when I was in a hurry to light a fire and the spark would not come. So all-embracing was my anger that it was aroused even against inanimate objects.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 85,
+      "pdf": 51,
+      "scheme": "printed",
+      "printed_end": 86
+    }
+  },
+  "source_note": null,
+  "teaching": "Cassian recalls being angry with rushes, wood and flint in the desert: anger goes with us into solitude.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "passions-virtues",
+    "stillness"
+  ],
+  "subthemes": [
+    "anger",
+    "hidden-passions"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "solitude"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

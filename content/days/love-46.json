@@ -1,0 +1,140 @@
+{
+  "id": "love-46",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Christ in the Form of Every Poor Person",
+  "theme": "love",
+  "day_theme": "christ-in-the-poor",
+  "sayings": [
+    {
+      "id": "symeon-practical-114",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-spirit-p0118",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0373",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-1-31-p0160",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-005-16",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Symeon the New Theologian (949–1022), abbot of St Mamas in Constantinople, writes in his Practical and Theological Texts in the Philokalia. Pope Shenouda III (1923–2012), 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, writes in The Spiritual Man. St Silouan the Athonite (1866–1938), a Russian monk of the monastery of St Panteleimon on Mount Athos, who for years worked at the monastery's mill, tells his own story through the book of Archimandrite Sophrony. Unseen Warfare is the Orthodox reworking of Lorenzo Scupoli's Spiritual Combat, edited by St Nicodemus the Hagiorite in 1796 and revised by St Theophan the Recluse in 1886. St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh, writes in his Ascetical Homilies. The image of God is the likeness to God in which every human being is made.",
+  "meditation": {
+    "meanings": {
+      "symeon-practical-114": "Christ takes on the likeness of every poor person so that no believer will be arrogant towards another, but will honour his neighbour as his God and spend himself in his service, as Christ poured out His blood for us.",
+      "shenouda-spirit-p0118": "The spiritual man gives first from his heart, with love, before he gives from his possessions, and his giving expresses his real sharing in the needs of others.",
+      "silouan-p0373": "Asked by a poor labourer for an egg, St Silouan went back to fetch two, gave both, and then wept with pity for the poor and felt compassion for all creation.",
+      "unseen-warfare-1-31-p0160": "To miss a chance of doing good is not only to lose its fruit but to displease God, for to send away the needy person He sends is to send away God Himself.",
+      "isaac-hom-005-16": "God needs nothing, yet He is gladdened whenever He sees someone comforting His image for His sake, so we must not hold back what we have, thinking God will provide for the poor from elsewhere."
+    },
+    "paragraphs": [
+      "St Symeon the New Theologian sees Christ hidden in the poor. Christ takes on the appearance of each of the poor and makes Himself like all of them, so that no one who believes in Him may be arrogant towards his fellow man, but may look on his neighbour as his God and spend himself in his service, as Christ our God poured out His blood for our salvation. Pope Shenouda shows where such giving begins. The spiritual man gives first from his heart, with all his love, before he gives from his possessions or his pocket; the gift is only the outward sign of a real sharing in the needs of others. St Silouan tells a small story that shows such a heart at work. One Easter, on his way back to the mill, a labourer asked him for an egg. Having none, he went back to the monastery, got two from his spiritual father and gave one; when the man said there were two of them at home, he gave him the other too, and afterwards wept with pity for the poor and felt compassion for the whole universe and every living creature. Unseen Warfare gives the practice as a warning. To miss an opportunity of doing good is not only to lose its fruit but to displease God: He sends us someone in need, and if we tell him to go away, it is as though we said it to God who sent him. St Isaac ends with God's own gladness. God has no need of anything, but He is gladdened whenever He sees a man comforting His image and honouring it for His sake.",
+      "The Lord Himself said it, in the parable of the last judgment: [[s1]]. St Symeon's teaching is this word taken at its full weight. The psalmist had already promised a blessing to those who notice the poor: [[s2]]. St Isaac names the root beneath that blessing: it gladdens God to see His image comforted.",
+      "St Isaac also names the thought that holds us back: I shall keep this for myself, and God will provide for him from elsewhere. It comes at the supermarket door, at an appeal for help, at the knock of a neighbour in need. St Silouan's two eggs are a gentle answer. Give the first, and if there are two at home, give the other as well."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 25:40",
+        "tr": "rsv",
+        "quote": "as you did it to one of the least of these my brethren, you did it to me",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 40:1",
+        "tr": "brenton",
+        "quote": "Blessed is the man who thinks on the poor and needy: the Lord shall deliver him in an evil day",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When someone in need comes to me today, will I see Christ in them before I decide what to give?",
+  "coherence": {
+    "agreement": "Christ takes the form of every poor person, so we give first from the heart and then from our goods, never sending away the one God sends, and God is gladdened whenever we comfort His image.",
+    "roles": {
+      "core": "St Symeon gives the teaching: Christ assimilates Himself to each of the poor, so we honour our neighbour as our God.",
+      "deepening": "Pope Shenouda deepens it: the spiritual man gives first from his heart, with love, before he gives from his pocket.",
+      "illumination": "St Silouan shows it in a story: he fetched two eggs for a poor labourer and wept with pity for the poor.",
+      "application": "Unseen Warfare gives the practice: do not miss the chance to do good, for to send away the needy is to send away God.",
+      "encouragement": "St Isaac encourages: God needs nothing, yet is gladdened whenever He sees a man comforting His image."
+    },
+    "no_distortion": "'Image' in Isaac is the image of God in man; no ambiguous senses.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on Christ met in the poor.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, inner root, story, practice, God's joy.",
+        "voices": "Byzantium, Russia/Athos, Syria and two modern voices.",
+        "fit": "Long day."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: Christ in the poor.",
+        "agreement": "Consonant.",
+        "progression": "Symeon, Shenouda, Silouan's eggs, Unseen Warfare's practice; Isaac's close starts with God's gladness but ends in warning.",
+        "voices": "Five Fathers, but two moderns adjacent in slots 2-3.",
+        "fit": "380 words, heavy: three sayings over 90."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Symeon NT Practical 114 (NT, not the Studite); Unseen Warfare dates (Nicodemus 1796, Theophan 1886); Silouan at the mill. Unseen Warfare's warning is balanced by Isaac's 'God is gladdened'. No changes. Verses: Mt 25:40 RSV; Ps 40:1 Brenton (41:1) - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

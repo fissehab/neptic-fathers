@@ -13,7 +13,7 @@
     "verdict": {"enum": ["accept", "reject", "pending"]},
     "score": {"type": ["integer", "null"], "minimum": 1, "maximum": 5},
     "season": {"enum": ["great-lent", "nineveh", "paschal", "nativity-fast", "apostles-fast"]},
-    "role": {"enum": ["core", "deepening", "application"]},
+    "role": {"enum": ["core", "deepening", "illumination", "application", "encouragement"]},
     "ref": {
       "type": "object",
       "required": ["kind", "label"],

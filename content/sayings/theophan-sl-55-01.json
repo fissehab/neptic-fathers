@@ -1,0 +1,62 @@
+{
+  "id": "theophan-sl-55-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 55,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 55"
+  },
+  "excerpt": {
+    "text": "However, anger is not always in its obvious form; it often appears as righteous indignation. Every passion has a similar habit of dressing itself up and posing as something comely.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 231,
+      "pdf": 233,
+      "scheme": "printed",
+      "printed_end": 231
+    }
+  },
+  "source_note": null,
+  "teaching": "Passions disguise themselves as virtues, as anger often poses as righteous indignation.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "hidden-passions",
+    "anger"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "discernment"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

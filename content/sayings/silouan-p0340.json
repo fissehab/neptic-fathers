@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0340",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VI, “On the Will of God and on Freedom”"
+  },
+  "excerpt": {
+    "text": "We must always pray to the Lord to tell us what to do, and the Lord will not let us go astray. Adam was not wise enough to ask the Lord about the fruit which Eve gave him, and so he lost paradise. David did not ask the Lord whether it would be a good thing if he took Bath-sheba to wife, and so he fell into the sins of murder and adultery.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 340,
+      "pdf": 350,
+      "scheme": "printed",
+      "printed_end": 340
+    }
+  },
+  "source_note": null,
+  "teaching": "Always ask the Lord what to do; Adam and David fell because they did not ask Him.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "prayer"
+  ],
+  "subthemes": [
+    "will-of-god",
+    "petition"
+  ],
+  "day_themes": [
+    "discernment"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

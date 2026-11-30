@@ -565,3 +565,23 @@ status = "excluded"
 scheme = "none"
 refuse = true
 refuse_reason = "an ebook-shop sample with no letters in it (title pages, two foreword pages, then advertising and gibberish)"
+
+[[book]]
+key = "thaddeus"
+title = "Our Thoughts Determine Our Lives: The Life and Teachings of Elder Thaddeus of Vitovnica (tr. Ana Smiljanic, St Herman of Alaska Brotherhood, 2009; e-book 2011)"
+file = "source_books/Our-Thoughts-Determine-Our-Lives-the-Life-and-Teachings-of-Elder.pdf"
+pages = 215
+status = "copyrighted"
+scheme = "pdf-edition"
+extract = "layout"
+callouts = ["attached-digits"]
+sections = [{ regex = '^\s*CHAPTER\s+([A-Z]+)\s*$', label = "ch. {}", forward = true }]
+parts = [{ pdf = "12-59", label = "Part One: Life" }, { pdf = "60-172", label = "Part Two: Teachings" }]
+[book.page_map]
+method = "pdf"
+[[book.exclude]]
+pdf = "1-11"
+why = "cover, copyright, contents, foreword"
+[[book.exclude]]
+pdf = "173-215"
+why = "acknowledgments and footnotes"

@@ -1,0 +1,58 @@
+{
+  "id": "mark-law-23",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 23,
+    "paragraph": null,
+    "abba": null,
+    "label": "23"
+  },
+  "excerpt": {
+    "text": "At those times when you think of God, multiply your prayers, so that when you forget him the Lord may remind you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 94,
+      "pdf": 96,
+      "scheme": "printed",
+      "printed_end": 94
+    }
+  },
+  "source_note": null,
+  "teaching": "When you remember God, pray all the more, so that when you forget Him the Lord may remind you.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "remembrance-of-god",
+    "forgetfulness"
+  ],
+  "day_themes": [
+    "remembrance-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

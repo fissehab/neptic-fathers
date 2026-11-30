@@ -1,0 +1,138 @@
+{
+  "id": "prayer-52",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "When Anger Rises at the Hour of Prayer",
+  "theme": "prayer",
+  "day_theme": "anger-and-meekness",
+  "sayings": [
+    {
+      "id": "evagrios-prayer-024",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0295-b",
+      "role": "deepening"
+    },
+    {
+      "id": "theodoros-century-026",
+      "role": "illumination"
+    },
+    {
+      "id": "cassian-conf-10-10-b",
+      "role": "application"
+    },
+    {
+      "id": "hesychios-watchfulness-176",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Evagrios the Solitary (died 399), a monk of the Egyptian desert at Kellia, writes in his texts On Prayer, preserved in the Philokalia. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks in writings gathered by Archimandrite Sophrony. St Theodoros the Great Ascetic, perhaps a ninth-century bishop of Edessa, writes in A Century of Spiritual Texts in the Philokalia, here recalling the Book of Tobit. Abba Isaac, an elder of Scetis, teaches in the tenth of St John Cassian's Conferences the constant use of one short verse of the psalms against every passion. St Hesychios the Priest, a monk of Sinai of uncertain date, writes On Watchfulness and Holiness. Anger here is the passion turned against a neighbour, not zeal against sin; rancour is anger stored up; watchfulness, nepsis, is the sober guarding of the heart.",
+  "meditation": {
+    "meanings": {
+      "evagrios-prayer-024": "When we pray rightly, thoughts come that make anger seem justified, but anger with a neighbour is never right, and things can always be settled without it.",
+      "silouan-p0295-b": "Unceasing prayer is born of love, while fault-finding, idle talk and self-indulgence kill prayer, and nothing can stop the one who loves God from keeping his mind on Him.",
+      "theodoros-century-026": "Rancour hidden in the heart is like fire hidden in dry flax, so we should pray fervently for the one who grieved us and help him, and then nothing hinders our communion with God.",
+      "cassian-conf-10-10-b": "When anger or another passion disturbs our peace, we must cry out to God with deep groans in the short verse of the psalm, asking Him to make haste to help us.",
+      "hesychios-watchfulness-176": "Prayer and humility, joined to watchfulness, are a burning sword against the demons, and holding fast to them we can keep a secret festival of joy in our hearts."
+    },
+    "paragraphs": [
+      "Evagrios knows the trap well. When you pray as you should, thoughts will come that make you feel you have a real right to be angry; but anger with your neighbour is never right, and if you search you will find that things can always be arranged without it. St Silouan shows what is at stake. Unceasing prayer is born of love, while fault-finding, idle talk and self-indulgence are the death of prayer; the one who loves God can keep his mind on Him day and night, for no activity hinders love. St Theodoros the Great Ascetic gives an image of hidden anger: rancour lurking in the heart is like fire hidden in stalks of dry flax. His remedy is active. Pray fervently for anyone who has grieved you and help him if you have the means; so your soul will be delivered from death, and nothing will hinder your communion with God in prayer. Abba Isaac, speaking in the person of any monk, gives the word for the moment itself. When he is disturbed by the pangs of anger, covetousness or gloom, and the peace dear to him is shaken, he will not be carried away into bitterness, but cries with deep groans the short verse of the psalm that begs God to make haste to help. St Hesychios ends with joy. Let us hold fast to prayer and humility, which with watchfulness are like a burning sword against the demons; doing this, we shall be able daily and hourly to celebrate a secret festival of joy within our hearts.",
+      "The psalmist gives Evagrios's counsel in three short commands: [[s1]]. Anger promises to set things right, but St James says plainly what it produces: [[s2]]. Prayer quenched by anger is restored by mercy, and the fire in the flax is put out by praying for the very person who seemed to light it.",
+      "The irritation that rises in the middle of evening prayers, over a remark at work or an unwashed dish, is exactly what Evagrios describes. We need not argue the case again in our heads. A short cry for help, a prayer for the other person, and a return to the words before us: that is the whole remedy."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 36:8",
+        "tr": "brenton",
+        "quote": "Cease from anger, and forsake wrath: fret not thyself so as to do evil",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jas 1:20",
+        "tr": "rsv",
+        "quote": "the anger of man does not work the righteousness of God",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When irritation rises during prayer today, will I stop rehearsing the grievance and pray instead for the person concerned?",
+  "coherence": {
+    "agreement": "At prayer thoughts arise that seem to justify anger, but anger with a neighbour is never right; fault-finding kills prayer and hidden rancour is fire in dry flax, so we cry to God for help and pray for the one who grieved us, and humble prayer becomes a hidden feast of joy.",
+    "roles": {
+      "core": "Evagrios gives the teaching: at prayer, thoughts come that make you feel you have a right to be angry, but anger with a neighbour is never right.",
+      "deepening": "Silouan deepens it: unceasing prayer is born of love, while fault-finding and idle talk are the death of prayer.",
+      "illumination": "Theodoros gives the image and the remedy: rancour hidden in the heart is fire in dry flax; pray for and help the one who grieved you.",
+      "application": "Cassian gives the practice: when anger stirs, cry with groans, 'O God, make speed to save me'.",
+      "encouragement": "Hesychios encourages: holding fast to prayer and humility, we shall daily celebrate a secret festival of joy."
+    },
+    "no_distortion": "'Anger' in Evagrios and Cassian is the passion, not righteous anger; 'watchfulness' in Hesychios is nepsis.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about anger against prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, cause, image with remedy, practice, joy.",
+        "voices": "5 different Fathers (evagrios, silouan, theodoros-great-ascetic, isaac-cassian, hesychios); 3 era buckets (egyptian-desert, modern, sinai-palestine).",
+        "fit": "Sayings of 42–85 words, 292 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Four on anger and prayer; Silouan's deepening is on love versus fault-finding, adjacent rather than on anger itself.",
+        "agreement": "Consistent; anger is the passion throughout.",
+        "progression": "Anger never right; love gives prayer; rancor like fire in flax; cry for help; festival of joy. Builds, though the deepening is loose.",
+        "voices": "5 different Fathers, 3 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "42-85 words; comparable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Evagrios On Prayer 24 (anger as passion; context note separates zeal against sin), Silouan, Theodoros Century 26 (Tobit 4:10, correct), Cassian 10.10 (verse described, not quoted, as flagged), Hesychios 176. Verses checked: Ps 36:8 Brenton, Jas 1:20 RSV. Changed: as in prayer-30, Abba Isaac speaks in the person of any monk; the meditation now says so.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

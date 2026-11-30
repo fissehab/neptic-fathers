@@ -1,0 +1,61 @@
+{
+  "id": "macarius-hom-02-03",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": 3,
+    "abba": null,
+    "label": "2.3"
+  },
+  "excerpt": {
+    "text": "A man watches a bird flying, and wishes to fly himself, but he cannot, because he has no wings. Even so the will is present with a man to be pure, and blameless, and without spot, and to have no wickedness in him, but to be always with God ; but he has not the power. To fly into the air of God and the liberty of the Holy Ghost may be his wish, but unless wings are given him, he cannot.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 13,
+      "pdf": 69,
+      "scheme": "mason",
+      "printed_end": 13
+    }
+  },
+  "source_note": null,
+  "teaching": "As a man cannot fly without wings, our will to be pure cannot reach God unless the Spirit gives us wings.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "grace",
+    "free-will"
+  ],
+  "day_themes": [
+    "grace-and-free-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

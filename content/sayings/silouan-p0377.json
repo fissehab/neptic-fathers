@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0377",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IX, “On Love”"
+  },
+  "excerpt": {
+    "text": "I beseech you, put this to the test. When a man affronts you or brings dishonour on your head, or takes what is yours, or persecutes the Church, pray to the Lord, saying: ‘O Lord, we are all Thy creatures. Have pity on Thy servants, and turn their hearts to repentance,’ and you will be aware of grace in your soul. To begin with, constrain your heart to love enemies, and the Lord, seeing your good will, will help you in all things, and experience itself will show you the way.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 377,
+      "pdf": 387,
+      "scheme": "printed",
+      "printed_end": 377
+    }
+  },
+  "source_note": null,
+  "teaching": "When wronged, pray for the offender as a fellow creature; force your heart to love enemies and God will help.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "forgiveness-and-prayer",
+    "self-compulsion"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "forgiveness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,58 @@
+{
+  "id": "matthew-prayer-p0113",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 3: Beyond Prayer"
+  },
+  "excerpt": {
+    "text": "Prayer is the journey to the kingdom: the arrival is union with God. The kingdom is not far from us, but is within us.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 113,
+      "pdf": 111,
+      "scheme": "printed",
+      "printed_end": 113
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is the journey to the kingdom and union with God its arrival, and that kingdom is within us.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "kingdom-of-heaven",
+    "union-with-god"
+  ],
+  "day_themes": [
+    "seeking-god-within"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

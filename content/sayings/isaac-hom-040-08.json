@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-040-08",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 40,
+    "paragraph": 8,
+    "abba": null,
+    "label": "40"
+  },
+  "excerpt": {
+    "text": "It is evident that a man is vanquished only when at the beginning he despises such small matters, thus giving the enemy ground to wage war against him in great ones.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 201,
+      "pdf": 305,
+      "scheme": "printed",
+      "printed_end": 201
+    }
+  },
+  "source_note": null,
+  "teaching": "We are defeated when we first neglect small things, giving the enemy ground for greater attacks.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "small-things",
+    "habit-and-small-things"
+  ],
+  "day_themes": [
+    "vigilance",
+    "enemy-tactics"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": "Expletive 'It is evident that ...': no outside referent; the sentence states its own subject.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

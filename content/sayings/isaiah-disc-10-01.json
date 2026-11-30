@@ -1,0 +1,61 @@
+{
+  "id": "isaiah-disc-10-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": null,
+    "abba": null,
+    "label": "10"
+  },
+  "excerpt": {
+    "text": "Nonetheless, a person must pray a great deal before God, with great humility of heart and body, not considering himself as doing any good through any of his works, feeling neither convinced by compliments nor sad on account of blame, but instead allowing the remembrance of his sins to make peace in his heart with his enemies.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 100,
+      "pdf": 102,
+      "scheme": "printed",
+      "printed_end": 100
+    }
+  },
+  "source_note": null,
+  "teaching": "Pray much with humility, unmoved by praise or blame, letting remembrance of your sins make peace with your enemies.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "humility-of-heart",
+    "remembrance-of-sins"
+  ],
+  "day_themes": [
+    "humility-in-prayer",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

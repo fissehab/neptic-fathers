@@ -1,0 +1,62 @@
+{
+  "id": "palamas-xenia-046-b",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-xenia",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 46,
+    "paragraph": null,
+    "abba": null,
+    "label": "46"
+  },
+  "excerpt": {
+    "text": "Unless we bear with patience the afflictions that come to us unsought, God will not bless those that we embrace deliberately. For our love for God is demonstrated above all by the way we endure trials and temptations.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 312,
+      "pdf": 1156,
+      "scheme": "printed",
+      "printed_end": 312
+    }
+  },
+  "source_note": null,
+  "teaching": "God will not bless chosen ascesis unless we patiently bear unchosen afflictions; love for God shows above all in endurance.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "voluntary-and-involuntary-suffering",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "patience",
+    "use-of-temptations"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ward-poemen-198",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 198,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 198"
+  },
+  "excerpt": {
+    "text": "He also said, 'A man who lives with a companion ought to be like a stone pillar; hurt him, and he does not get angry, praise him, and he is not puffed up.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 194,
+      "pdf": 228,
+      "scheme": "printed",
+      "printed_end": 194
+    }
+  },
+  "source_note": null,
+  "teaching": "Living with others, be unmoved like a pillar: not angered by insult, not puffed up by praise.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "equanimity",
+    "indifference-to-opinion"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "vainglory"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": "'He also said' is Ward's formula for the Abba of this section, whom the name line names; the pronoun does not point to anything else, and the saying is complete in itself.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

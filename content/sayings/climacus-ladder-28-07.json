@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-28-07",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": 7,
+    "abba": null,
+    "label": "Step 28.7"
+  },
+  "excerpt": {
+    "text": "Before all else let us list sincere thanksgiving first on our prayer-card. On the second line we should put confession, and heartfelt contrition of soul. Then let us present our petition to the King of all. This is the best way of prayer, as it was shown to one of the brethren by an angel of the Lord.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 120,
+      "pdf": 120,
+      "scheme": "pdf-edition",
+      "printed_end": 120
+    }
+  },
+  "source_note": null,
+  "teaching": "In prayer put thanksgiving first, then confession and contrition, and only then your petitions.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving-and-praise",
+    "petition"
+  ],
+  "day_themes": [
+    "thanks-for-all-good",
+    "humility-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "mark-law-114",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-law",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 114,
+    "paragraph": null,
+    "abba": null,
+    "label": "114"
+  },
+  "excerpt": {
+    "text": "When harmed, insulted or persecuted by someone, do not think of the present but wait for the future, and you will find he has brought you much good, not only in this life but also in the life to come.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 118,
+      "pdf": 76,
+      "scheme": "printed",
+      "printed_end": 118
+    }
+  },
+  "source_note": null,
+  "teaching": "When wronged, look to the future: the one who harms you brings you good now and hereafter.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "love"
+  ],
+  "subthemes": [
+    "bearing-wrongs",
+    "trials-as-gifts"
+  ],
+  "day_themes": [
+    "patience",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

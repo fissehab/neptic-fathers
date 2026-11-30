@@ -1,0 +1,140 @@
+{
+  "id": "humility-44",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Teach First by Living",
+  "theme": "humility",
+  "day_theme": "hypocrisy",
+  "sayings": [
+    {
+      "id": "ward-poemen-117",
+      "role": "core"
+    },
+    {
+      "id": "ward-theodora-005",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-22-34",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-004-11",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0081",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "Abba Poemen, a fifth-century elder of Scetis and the Father most often quoted in the Sayings of the Desert Fathers, answers a brother's question there. Amma Theodora, one of the Desert Mothers of Egypt in the late fourth or fifth century, speaks in the same collection; amma, mother, was the title of a spiritual mother in the desert. St John Climacus, abbot of Mount Sinai in the seventh century, writes on vainglory in The Ladder of Divine Ascent; his winnower is the demon of vainglory, who, like a man tossing grain into the wind, would throw our virtues out before the eyes of others. St Isaac the Syrian, a seventh-century bishop of Nineveh, writes in his Ascetical Homilies. Elder Thaddeus of Vitovnica (1914-2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives. Vainglory is the hunger for human praise, which can hide even inside good works and good words. To be conquered by the stomach is to be ruled by appetite.",
+  "meditation": {
+    "meanings": {
+      "ward-poemen-117": "A hypocrite is one who teaches his neighbour what he makes no effort to do himself.",
+      "ward-theodora-005": "A teacher must be a stranger to the desire to dominate, to vainglory and pride, and be patient, gentle, humble and a lover of souls.",
+      "climacus-ladder-22-34": "We should not display our virtues on the pretext of helping others, for nothing edifies a neighbour like sincere and humble speech and manners.",
+      "isaac-hom-004-11": "We should always think ourselves in need of teaching, never pass on what we have not attained, and speak as those still learning.",
+      "thaddeus-p0081": "We should speak from the heart rather than from the reasoning mind, for only what comes from the heart touches another heart, and we must never attack anyone."
+    },
+    "paragraphs": [
+      "Abba Poemen answers a brother's question with a definition that leaves no room for comfort: a hypocrite is one who teaches his neighbour something he makes no effort to do himself. Amma Theodora describes the one who may teach. He must be a stranger to the desire to dominate, to vainglory and pride; not to be fooled by flattery, blinded by gifts, ruled by the stomach or mastered by anger; but patient, gentle and humble as far as possible, tested, without partisanship, full of concern, a lover of souls. St John Climacus exposes a subtler temptation, the thought that we should display our virtues for the benefit of those who hear us. What shall a man be profited, he asks, if he brings profit to the whole world and forfeits his soul? Nothing so edifies our neighbour as sincere and humble speech and manners, which spur others never to be puffed up. St Isaac gives the rule for anyone who must speak of spiritual things. In all things think that you are in need of teaching, and you will be wise all your life. Do not pass on what you have not yourself attained, lest your life expose your words; and if you say something profitable, say it as one still learning, not with authority and shamelessness. Elder Thaddeus gives the encouragement: speak from the heart and not from the reasoning mind, for only what comes from the heart can touch another heart; and never attack or oppose anyone.",
+      "The Psalm puts a hard question in the mouth of God Himself, addressed to the one who teaches but does not obey: [[s1]]. And St James gives the same warning to every listener, for the danger Poemen names begins long before anyone teaches: [[s2]]. Words become true in us when we live them first.",
+      "Parents, teachers, godparents and friends are all teachers of a kind. Children notice at once when our words and our lives disagree. Often it is our patience at the table, more than our words about the faith, that teaches them."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 49:16",
+        "tr": "brenton",
+        "quote": "But to the sinner God has said, Why dost thou declare my ordinances, and take up my covenant in thy mouth?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jas 1:22",
+        "tr": "rsv",
+        "quote": "But be doers of the word, and not hearers only, deceiving yourselves.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What do I urge on others that I make no real effort to do myself, and could I begin today?",
+  "coherence": {
+    "agreement": "The hypocrite teaches what he does not do; a teacher must be free of vainglory and full of love, must not display his virtues to edify, and should speak as one still learning and from the heart, which alone touches the heart.",
+    "roles": {
+      "core": "Abba Poemen states it: a hypocrite is one who teaches his neighbour what he makes no effort to do himself.",
+      "deepening": "Amma Theodora goes deeper: a teacher must be a stranger to domination and vainglory, patient, humble and a lover of souls.",
+      "illumination": "Climacus illuminates it: do not believe the thought that you should display your virtues to help hearers; humble speech edifies most.",
+      "application": "St Isaac applies it: pass on nothing you have not attained, and speak as one still learning.",
+      "encouragement": "Elder Thaddeus encourages: speak from the heart, for only what is from the heart touches another heart."
+    },
+    "no_distortion": "'Anger' in Theodora is the passion (anger-passion) and 'desire' is lust for domination (desire-lust); Climacus's 'world' is the human world (world-creation).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about teaching from a humble, lived life.",
+        "agreement": "Consistent.",
+        "progression": "Definition, qualities, warning, practice, encouragement.",
+        "voices": "5 different Fathers; 4 era buckets (egyptian-desert, modern, sinai-palestine, syriac).",
+        "fit": "Sayings of comparable tone, 277 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All about teaching only what one lives.",
+        "agreement": "Consonant; Theodora's anger/desire senses are passions, unshared.",
+        "progression": "Definition, the teacher's qualities, Climacus on display, Isaac's practice; Thaddeus's encouragement is counsel with an implied promise.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Even tone; 31-73 words, 277 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Poemen 117, Theodora 5, Ladder 22.34 (Step 22 read, PDF 75: the winnower is the demon of vainglory urging display of virtues, cf. 22.35-37), Isaac Hom. 4, Thaddeus. Verses checked: Ps 49:16 Brenton, Jas 1:22 RSV. Changed: context gloss 'the tempter who would sift the soul' (speculative, from Lk 22:31, not the sense here) to 'the demon of vainglory, who, like a man tossing grain into the wind, would throw our virtues out before the eyes of others'; closing advice to 'speak less about the faith at home' (could discourage teaching the faith to children) to 'Often it is our patience at the table, more than our words about the faith, that teaches them'.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

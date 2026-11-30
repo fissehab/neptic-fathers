@@ -1,0 +1,140 @@
+{
+  "id": "passions-virtues-29",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Vainglory feeds on everything, even fasting",
+  "theme": "passions-virtues",
+  "day_theme": "many-forms-of-vainglory",
+  "sayings": [
+    {
+      "id": "cassian-vices-p0091",
+      "role": "core"
+    },
+    {
+      "id": "mark-law-98",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-22-10",
+      "role": "illumination"
+    },
+    {
+      "id": "gregorys-stillness-012",
+      "role": "application"
+    },
+    {
+      "id": "neilos-discourse-p0250",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Cassian (c. 360–c. 435), who carried the teaching of the Egyptian desert to Gaul, writes in On the Eight Vices in the Philokalia; he has just said that the other passions are easier to fight because the soul recognises them, whereas self-esteem, the Philokalia's word for vainglory, the craving for the good opinion of others, is subtle and takes many forms. St Mark the Monk, an ascetic writer of the early fifth century, speaks in On the Spiritual Law. St John Climacus, abbot of Mount Sinai in the seventh century, writes in the step on vainglory of The Ladder of Divine Ascent. St Gregory of Sinai (c. 1265–1346), who taught the prayer of the heart on Mount Athos, writes On Stillness; stillness, hesychia, is the inner quiet in which the mind attends to God. St Neilos the Ascetic, abbot of a monastery near Ankyra in Asia Minor, who died about 430, writes in his Ascetic Discourse.",
+  "meditation": {
+    "meanings": {
+      "cassian-vices-p0091": "Vainglory is hard to fight because it takes many forms and enters everything we do, even silence, fasting and prayer, and when it cannot tempt us with fine clothes it tempts us with shabby ones.",
+      "mark-law-98": "The approval of others is the root of shameful desire, as accepting reproach for our faults, and not merely hearing it, is the root of self-restraint.",
+      "climacus-ladder-22-10": "God often hides from us the good we have gained, but praise opens our eyes to it, and as soon as we see it the treasure is lost.",
+      "gregorys-stillness-012": "We must keep watching our inner intention, whether we pray and practise virtue for God's sake, lest we become ascetics in appearance only, seeking to impress people.",
+      "neilos-discourse-p0250": "People may slander what is good, but the heavenly tribunal judges truly and rejoices in righteousness, so we need not care for men's opinions, which can neither reward nor punish."
+    },
+    "paragraphs": [
+      "St John Cassian explains why vainglory is so hard to fight. Other passions show themselves; this one has many forms and appears in all we do, in our way of speaking and in our silences, at work, in vigils and fasts, in prayer and reading, even in stillness and long-suffering. When it cannot seduce a man with extravagant clothes, it tempts him with shabby ones. St Mark looks beneath it. The approval of people is the root of shameful desire, as reproach for our evil ways is the root of moderation; and he adds that the healing comes not when we hear the reproach but when we accept it. St John Climacus gives an image of what praise takes from us. God often hides from our eyes even the good we have gained; the one who praises us, or rather misleads us, opens our eyes, and as soon as they are opened the treasure vanishes. St Gregory of Sinai turns this into a daily watch: take careful note of your inner intention, which way it inclines, and whether it is for God and for goodness itself that you keep stillness, sing the psalms, read or pray. Otherwise one may become an ascetic in outward appearance only, wanting to impress men and not to conform to God. St Neilos lifts our eyes to the one true judge. Men often speak ill even of what is good, but the tribunal on high gives its verdict with impartiality and rejoices in our righteousness, while the opinions of men can neither reward nor punish.",
+      "The Lord, speaking of fasting, gives the remedy for the treasure St John Climacus fears to lose: [[s1]]. What is done in secret is kept safe by the Father. And the psalmist gives the prayer that answers every work vainglory would claim for itself: [[s2]]. It may be said quietly at the end of any good deed, before anyone has had time to praise it.",
+      "Vainglory follows us out of church into the office and the kitchen: the remark meant to be overheard, the effort made a little more visible than it needs to be, the modesty that hopes to be noticed. St Gregory's counsel asks only a moment's honesty about whom we are doing this for. The answer need not be perfect. It needs only to be turned, once again, towards God."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 6:18",
+        "tr": "rsv",
+        "quote": "that your fasting may not be seen by men but by your Father who is in secret; and your Father who sees in secret will reward you",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 113:9",
+        "tr": "brenton",
+        "quote": "Not to us, O Lord, not to us, but to thy name give glory",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In one good thing I do today, will I ask myself honestly for whose sake I am doing it?",
+  "coherence": {
+    "agreement": "Vainglory hides in every activity, even prayer and fasting; so we watch our intention and seek God's approval, not men's.",
+    "roles": {
+      "core": "St John Cassian gives the core: self-esteem has many forms and appears in speech and silence, fasts, prayer and stillness.",
+      "deepening": "St Mark deepens it: people's approval is the root of shameful desire, while accepted reproach roots moderation.",
+      "illumination": "St John Climacus' image: God hides our treasure from our eyes, and the praiser opens them, and the treasure vanishes.",
+      "application": "St Gregory of Sinai gives the practice: watch which way your inner intention inclines in every good work.",
+      "encouragement": "St Neilos encourages: the heavenly tribunal judges truly and rejoices in our righteousness; men's opinions cannot reward us."
+    },
+    "no_distortion": "'Silence' in Cassian is the virtue that vainglory exploits; 'watch' in Gregory is inner vigilance; 'desire' in Mark is shameful desire.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about the pervasiveness of vainglory.",
+        "agreement": "Consistent.",
+        "progression": "Principle, root, image, practice, hope.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on vainglory's many forms.",
+        "agreement": "Consonant.",
+        "progression": "Cassian, Mark, Climacus's vanishing treasure, Gregory's test of intention, Neilos's heavenly tribunal.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "300 words. Note: Cassian's core overlaps 12 shingles with passions-virtues-43's core (cassian-vices-p0091-b)."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Mt 6:18 (RSV), Ps 113:9 (Brenton) fit. Cassian On the Eight Vices, Mark, Climacus Step 22, Gregory of Sinai On Stillness, Neilos: dates/works correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

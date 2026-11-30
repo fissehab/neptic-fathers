@@ -1,0 +1,62 @@
+{
+  "id": "silouan-p0493",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 20,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XX, “Thoughts, Advice and Observations on Asceticism”"
+  },
+  "excerpt": {
+    "text": "Know this, that when calamity befalls a people, if but one soul should weep before God for that people, they will be spared. For this did the Holy Spirit draw nigh to the soul and give her the gift of prayer for men, that they might be spared. Thus does the Merciful Lord love His creatures. Maybe one of you will think, However shall I pray for the whole world when I can’t even pray for myself? But those who talk like that have not learned that the Lord hears our prayers and will accept them.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 493,
+      "pdf": 503,
+      "scheme": "printed",
+      "printed_end": 493
+    }
+  },
+  "source_note": null,
+  "teaching": "One soul weeping before God for a people can save it; do not say you cannot pray for the world, for God hears.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "prayer-for-the-world",
+    "prayer-for-others"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

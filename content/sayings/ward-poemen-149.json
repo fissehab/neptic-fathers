@@ -1,0 +1,61 @@
+{
+  "id": "ward-poemen-149",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 149,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 149"
+  },
+  "excerpt": {
+    "text": "A brother asked Abba Poemen about accidie. The old man said to him, 'Accidie is there every time one begins something, and there is no worse passion, but if a man recognizes it for what it is, he will gain peace.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 188,
+      "pdf": 222,
+      "scheme": "printed",
+      "printed_end": 188
+    }
+  },
+  "source_note": null,
+  "teaching": "Accidie attacks at every beginning, but recognising it for what it is brings peace.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "acedia",
+    "discernment-of-thoughts"
+  ],
+  "day_themes": [
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,64 @@
+{
+  "id": "peter-treasury-p0198-b",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Spurious Knowledge"
+  },
+  "excerpt": {
+    "text": "Each time that a godlike thought comes to us spontaneously, suddenly and without our knowing how, whether it belongs to the first stage or whatever it may be, we should always at once abandon every worldly concern and even our rule of prayer. We should do this in order to guard, as the apple of our eye, whatever spiritual knowledge or compunction it may bring, until through God’s providence it withdraws from us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 198,
+      "pdf": 751,
+      "scheme": "printed",
+      "printed_end": 198
+    }
+  },
+  "source_note": null,
+  "teaching": "When a godly thought comes unbidden, set aside everything, even your prayer rule, to guard the grace it brings.",
+  "senses": {
+    "world": "world-passions",
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "compunction",
+    "hidden-work-of-grace"
+  ],
+  "day_themes": [
+    "attentiveness",
+    "compunction"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

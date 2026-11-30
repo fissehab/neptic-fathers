@@ -1,0 +1,60 @@
+{
+  "id": "mark-mind-04",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-mind",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "4"
+  },
+  "excerpt": {
+    "text": "To do this, dear soul, we ought to have one end in sight at all times and places and at every opportunity: to rejoice and not be saddened when we are wronged in various ways by people-to rejoice, that is, not simple-mindedly, nor purposelessly, but because we have found the cause for forgiving the person who has sinned against us and for receiving forgiveness for our sins.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 181,
+      "pdf": 183,
+      "scheme": "printed",
+      "printed_end": 181
+    }
+  },
+  "source_note": null,
+  "teaching": "Rejoice when wronged, because it gives a cause to forgive the offender and to be forgiven ourselves.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "bearing-affliction",
+    "forgiveness-and-prayer"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

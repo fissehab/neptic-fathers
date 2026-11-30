@@ -1,0 +1,62 @@
+{
+  "id": "macarius-paraphrase-066",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 66,
+    "paragraph": null,
+    "abba": null,
+    "label": "66"
+  },
+  "excerpt": {
+    "text": "Evil is foreign to our nature; but, given admittance by us through the transgression of the first man, it has with time become as though natural to us. Yet through the celestial gift of the Spirit, that is also foreign to our nature, this nature can once more be completely purged of evil and we can be restored to our original purity.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 314,
+      "pdf": 845,
+      "scheme": "printed",
+      "printed_end": 314
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "Evil is foreign to our nature, admitted through the fall; the gift of the Spirit can purge it and restore our first purity.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "repentance"
+  ],
+  "subthemes": [
+    "fallen-nature",
+    "image-of-god"
+  ],
+  "day_themes": [
+    "return-to-the-image",
+    "grace-and-free-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

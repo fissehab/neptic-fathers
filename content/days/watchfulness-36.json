@@ -1,0 +1,139 @@
+{
+  "id": "watchfulness-36",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Death as a Teacher of Priorities",
+  "theme": "watchfulness",
+  "day_theme": "remembrance-of-death",
+  "sayings": [
+    {
+      "id": "evagrios-watchfulness-001",
+      "role": "core"
+    },
+    {
+      "id": "theophan-sl-72-01",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-disc-p0028",
+      "role": "illumination"
+    },
+    {
+      "id": "isaiah-disc-16-03",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-043-05",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Evagrios the Solitary (died 399), a learned monk of the Egyptian desert, is the author of the Extracts from the Texts on Watchfulness in the Philokalia; listlessness there is acedia, the restless weariness that makes prayer and work seem pointless. St Theophan the Recluse (1815-1894), a Russian bishop who spent his last decades in seclusion, writes in one of the letters of The Spiritual Life. Pope Shenouda III (1923-2012), 117th Pope of Alexandria, writes in Discipleship. Abba Isaiah of Scetis, a fifth-century Egyptian monk who later lived as a recluse near Gaza, counsels in his Ascetic Discourses; Gehenna is the Gospel's name for the place of final punishment. St Isaac the Syrian, a seventh-century bishop of Nineveh, prays in his Ascetical Homilies. For the Fathers the remembrance of death is not gloom but a sober awareness that this life is short and leads to God's judgement.",
+  "meditation": {
+    "meanings": {
+      "evagrios-watchfulness-001": "A monk should live as if dying tomorrow, which cuts off listlessness and makes him diligent, yet care for his body as if it would live many years, which keeps it sound and his self-control balanced.",
+      "theophan-sl-72-01": "Keep always the remembrance that God is everywhere, within and without, and join to it the remembrance of death and judgement, for these two guard everything good.",
+      "shenouda-disc-p0028": "Every death we hear of and every funeral we attend should teach us, through those whom death has deeply affected, to set our priorities in life.",
+      "isaiah-disc-16-03": "Love the faithful, desire the saints, remember the kingdom and Gehenna, and each morning recall that you will give account to God, so that you will not sin and His fear will dwell in you.",
+      "isaac-hom-043-05": "Isaac prays that God will turn our faces from the world by desire for Him, renew our minds and give us zeal before death, so that at our departure we may know why we came and why we go."
+    },
+    "paragraphs": [
+      "Evagrios gives a balanced rule. A monk should always act as if he were going to die tomorrow, yet treat his body as if it were going to live for many years: the first cuts off listlessness and makes him more diligent; the second keeps the body sound and self-control well balanced. The remembrance of death is not contempt for life but a way of living it attentively. St Theophan joins this remembrance to another. Fix in your mind that God is everywhere, outside you and within, and work, sit, sleep and wake with this; and join to it the remembrance of death, and of the judgement that follows it. These two remembrances, he says, are the powerful guards of everything good. Pope Shenouda asks us to let every death we hear of and every funeral we attend teach us, and to learn from those whom death has deeply affected how to set our priorities in life. Abba Isaiah gives a rule for each day. Love the faithful, desire the saints, remember the kingdom of heaven so that desire for it may draw you, think of Gehenna so that you may despise its works; and when you wake each morning, remember that you will give account to God for every deed. Then you will not sin against Him, and His fear will dwell in you. And St Isaac turns the whole teaching into prayer: Lord, turn our faces from the world by the desire of Thee, that we may no longer believe in a shadow as in truth; renew us, and give our mind zeal before death, so that in the hour of our departure we may know the purpose of our coming into this world and our leaving it.",
+      "The psalmist asks for what Evagrios commends: [[s1]]. To know our end is to know what we lack while there is still time to seek it. The Lord says the same at the close of the parable of the wise and foolish virgins: [[s2]]. The wise virgins were not anxious; they were ready, and this remembrance is meant to keep us ready, with oil in our lamps day by day."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 38:4",
+        "tr": "brenton",
+        "quote": "O Lord, make me to know mine end, and the number of my days, what it is; that I may know what I lack",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Matt 25:13",
+        "tr": "rsv",
+        "quote": "Watch therefore, for you know neither the day nor the hour",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "If I remembered this morning that I will give account to God, what would I do differently today?",
+  "coherence": {
+    "agreement": "Remembering death sets our priorities: we live as if dying tomorrow while caring soberly for the body, keep death and God's presence before us, learn from every funeral, remember each morning that we will give account, and pray for zeal and understanding before our departure.",
+    "roles": {
+      "core": "Evagrios gives the teaching: act as if you will die tomorrow, yet care for the body as if it will live many years; one cuts off listlessness, the other keeps balance.",
+      "deepening": "St Theophan deepens it: join remembrance of death to remembrance of God's presence; these two are the guards of everything good.",
+      "illumination": "Pope Shenouda illumines it from life: learn from every death and funeral you attend, and from those it has changed, how to set your priorities.",
+      "application": "Abba Isaiah gives the practice: each morning remember that you will give account to God for every deed, think of the kingdom and of the saints, and fear of God will dwell in you.",
+      "encouragement": "St Isaac's prayer gives hope: Lord, fashion us anew and give us zeal before death, so that at our departure we may know why we came and why we go."
+    },
+    "no_distortion": "'Death' is one's own death remembered for amendment, never morbidly; Isaiah's 'fear' is the fear of God; Isaac's 'world' is the world of the passions and his 'desire' is desire for God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five use the remembrance of death to order life.",
+        "agreement": "Consistent; Evagrios's balance prevents a harsh reading.",
+        "progression": "Principle, the two guards, a lesson from funerals, a morning practice, a prayer of hope.",
+        "voices": "5 different Fathers (evagrios, theophan-recluse, shenouda-iii, isaiah-scetis, isaac-syrian); 4 era buckets (egyptian-desert, modern, russian-athonite, syriac).",
+        "fit": "319 words in all; tone is comparable, lengths vary somewhat."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on remembrance of death.",
+        "agreement": "No tension.",
+        "progression": "Isaiah now gives the practice; Isaac's prayer for zeal before death closes in hope.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "48-81 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Evagrios Extracts from the Texts on Watchfulness 1 (acedia glossed; body cared for, so no contempt of the body), Theophan Letter 72, Shenouda Discipleship, Isaiah (Gehenna glossed), Isaac Hom. 43 prayer correct. Remembrance of death framed as sobriety, not gloom; question safe for the grieving. Verses checked: Ps 38:4 (Brenton), Matt 25:13 (RSV).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W11",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T11",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

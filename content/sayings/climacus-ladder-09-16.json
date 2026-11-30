@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-09-16",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 16,
+    "abba": null,
+    "label": "Step 9.16"
+  },
+  "excerpt": {
+    "text": "Some, for the sake of forgiveness, give themselves up to labours and struggles, but a man who is forgetful of wrongs excels them. If you forgive quickly, then you will be generously forgiven.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 48,
+      "pdf": 48,
+      "scheme": "pdf-edition",
+      "printed_end": 48
+    }
+  },
+  "source_note": null,
+  "teaching": "Forgetting wrongs surpasses great labours, and whoever forgives quickly is generously forgiven.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "forgiveness-and-prayer",
+    "healing-rancor"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

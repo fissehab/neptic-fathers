@@ -1,0 +1,138 @@
+{
+  "id": "prayer-35",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Standing Before God Who Sees Us",
+  "theme": "prayer",
+  "day_theme": "reverence",
+  "sayings": [
+    {
+      "id": "macarius-hom-06-01",
+      "role": "core"
+    },
+    {
+      "id": "brianchaninov-arena-21-p0166",
+      "role": "deepening"
+    },
+    {
+      "id": "evagrios-asceticism-p0037",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0070-b",
+      "role": "application"
+    },
+    {
+      "id": "climacus-ladder-28-11",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "The Spiritual Homilies that bear the name of St Macarius the Egyptian, probably written in Syria or Mesopotamia in the late fourth or early fifth century, open their sixth homily with the manner of prayer. St Ignatius Brianchaninov (1807–1867), a Russian bishop, writes in The Arena, his counsel for monks. Evagrios the Solitary (died 399), a monk of the Egyptian desert, writes in his Outline Teaching on Asceticism and Stillness, in the Philokalia. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. St John Climacus, a seventh-century abbot of Sinai, writes in the step on prayer of his Ladder of Divine Ascent. The self-deception St Ignatius warns of is what the Fathers call prelest: taking the products of one's own imagination for divine things. Compunction is the piercing of the heart by sorrow for sin and love for God.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-06-01": "Those who draw near to the Lord should pray in quietness, peace and composure, fixing their minds on Him with effort of heart and watchful thoughts, not with confused outcries.",
+      "brianchaninov-arena-21-p0166": "At prayer we must not picture the Lord in our imagination, which leads to self-deception, but be convinced that He is present and looking at our mind and heart.",
+      "evagrios-asceticism-p0037": "If we approach an earthly king with fear, trembling and attention, how much more should we stand so before God the Father and Christ the King of kings.",
+      "thaddeus-p0070-b": "At prayer we should forget ourselves and our own preoccupations and behave as though there were no one in the world but ourselves and God.",
+      "climacus-ladder-28-11": "When a word of our prayer brings sweetness or compunction we should dwell on it, for then our guardian angel is praying with us."
+    },
+    "paragraphs": [
+      "St Macarius begins with the bearing of prayer, outward and inward. Those who draw near to the Lord should pray in quietness, peace and great composure, fixing their minds on Him, not with disordered outcries but with effort of the heart and watchful thoughts. St Ignatius Brianchaninov guards that composure from a subtle danger. Do not picture to yourself the form or figure of the Lord; that is fancy, and it leads to disastrous self-deception. Have instead a conviction of His presence, a conviction that He is looking at you, at your mind and heart, for that is a most holy truth. Evagrios gives a comparison anyone can grasp. When someone approaches an earthly king, he entreats him with fear, trembling and attention; how much more should we stand and pray in this way before God the Father, the Master of all, and before Christ the King of kings. Elder Thaddeus speaks of the self-forgetfulness that belongs to such reverence. While praying, behave as though there were no one else in the world, just you and God; if we are preoccupied with ourselves and absorbed in our own needs, we ourselves become a hindrance to our prayer. St John Climacus adds a consolation. If some word of your prayer brings sweetness or compunction, dwell on it, for then our guardian angel is praying with us.",
+      "Jacob, waking from his dream at Bethel, found what St Ignatius asks us to be convinced of: [[s1]]. He had seen a ladder and angels, yet what moved him to awe was simply the presence of God where he had not noticed it. The psalmist, too, knew that prayer is never offered alone: [[s2]]. The composure the Fathers ask of us is not stiffness, but the stillness of someone who knows that he is seen, and loved, and accompanied.",
+      "At home, before an icon or simply at the end of the bed, a moment of stillness before the first word changes much: to stand, to make the sign of the cross slowly, and to remember who is listening."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 28:16",
+        "tr": "brenton",
+        "quote": "The Lord is in this place, and I knew it not",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 137:1",
+        "tr": "brenton",
+        "quote": "I will give thee thanks, O Lord, with my whole heart; and I will sing psalms to thee before the angels",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before I begin my prayers today, will I stop for a moment and remember that God is present and looking at me?",
+  "coherence": {
+    "agreement": "We are to pray in quiet composure before a God who is truly present and looking at us, with more reverence than one shows an earthly king, forgetting ourselves as if only we and God existed; and our angel prays with us.",
+    "roles": {
+      "core": "Macarius gives the teaching: those who draw near to the Lord should pray in quietness and composure, minds fixed on Him with effort of heart.",
+      "deepening": "Ignatius goes deeper: picture no image, but be convinced that He is present and looking at your mind and heart.",
+      "illumination": "Evagrios gives the image: if we approach an earthly king with fear and attention, how much more God, the King of kings.",
+      "application": "Thaddeus gives the practice: at prayer behave as though there were no one else in the world, just you and God, not absorbed in yourself.",
+      "encouragement": "Climacus encourages: when a word of the prayer touches you, dwell on it, for then your guardian angel prays with you."
+    },
+    "no_distortion": "'Fear' in Evagrios is reverent fear of God; 'world' in Thaddeus is simply everyone else (creation), not the passions.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about reverent standing before God at prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, presence, image, practice, consolation.",
+        "voices": "5 different Fathers (macarius-homilies, ignatius-brianchaninov, evagrios, thaddeus-vitovnica, john-climacus); 4 era buckets (egyptian-desert, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 24–72 words, 246 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on standing reverently before God who sees us.",
+        "agreement": "Consistent; Ignatius's warning against imagery fits the reverence theme.",
+        "progression": "Quiet composure; conviction of presence without imagery; the earthly king; alone with God; the angel praying with us. Clear.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "24-72 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Macarius Hom. 6.1, Arena ch. 21 (imagination at prayer; prelest explained correctly), Evagrios Outline Teaching, Thaddeus, Ladder 28.11. Verses checked: Gen 28:16 Brenton, Ps 137:1 Brenton (file 137:1, 'before the angels'). No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

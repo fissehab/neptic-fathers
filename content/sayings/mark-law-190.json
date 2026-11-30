@@ -1,0 +1,60 @@
+{
+  "id": "mark-law-190",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 190,
+    "paragraph": null,
+    "abba": null,
+    "label": "190"
+  },
+  "excerpt": {
+    "text": "The person who wants to defeat temptations without prayer and patient endurance will not shove temptations away from himself, but will instead become tangled up in them even more.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 110,
+      "pdf": 112,
+      "scheme": "printed",
+      "printed_end": 110
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever tries to overcome temptations without prayer and patient endurance becomes still more entangled.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "perseverance-in-prayer",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

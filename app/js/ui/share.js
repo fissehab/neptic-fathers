@@ -14,15 +14,16 @@
 
 import * as card from "./card.js";
 import * as cite from "../core/citation.js";
+import { NUMERALS, MAX_SAYINGS } from "../core/roles.js";
 
 export const APP_NAME = "The Neptic Fathers";
 export const DEFAULT_BASE_URL = "https://fissehab.github.io/neptic-fathers/";
 // Short-excerpt rule (DESIGN §3.2): no saying over 120 words is ever shared,
-// a day shares its three sayings only, never the meditation or context.
+// a day shares its sayings only (three or five), never the meditation or context.
 export const MAX_SHARED_SAYING_WORDS = 120;
-export const MAX_DAY_SAYINGS = 3;
+export const MAX_DAY_SAYINGS = MAX_SAYINGS;
 
-const ROMAN = ["I", "II", "III"];
+const ROMAN = NUMERALS;
 
 // ---------------------------------------------------------------------------
 // Registries
@@ -171,7 +172,7 @@ export function sayingThemeLabel(s) {
   return themeLabel((s.themes && s.themes[0]) || null);
 }
 
-/** Resolve a day's three saying records, in order. */
+/** Resolve a day's saying records (three or five), in order. */
 export function daySayings(day) {
   if (Array.isArray(day.sayingRecords)) return day.sayingRecords;
   return (day.sayings || []).map((ref) => {
@@ -212,7 +213,7 @@ export function sayingPayload(s) {
   };
 }
 
-/** { kind, id, title, text, url } for a day: theme, title, the three sayings, the link. Never the meditation. */
+/** { kind, id, title, text, url } for a day: theme, title, the sayings, the link. Never the meditation. */
 export function dayPayload(day) {
   const url = dayUrl(day.id);
   const recs = daySayings(day).slice(0, MAX_DAY_SAYINGS);

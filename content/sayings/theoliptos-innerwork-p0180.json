@@ -1,0 +1,63 @@
+{
+  "id": "theoliptos-innerwork-p0180",
+  "status": "published",
+  "use": "main",
+  "saint": "theoliptos",
+  "speaker": null,
+  "work": "theoliptos-innerwork",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Inner Work in Christ and the Monastic Profession"
+  },
+  "excerpt": {
+    "text": "The foot's imprint in the snow dissolves when the sun shines or when it begins to rain. Mind-embedded memories of self-indulgence whether in thought or act are effaced when as the result of prayer and tears of compunction Christ rises in the heart.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 180,
+      "pdf": 1002,
+      "scheme": "printed",
+      "printed_end": 180
+    }
+  },
+  "source_note": null,
+  "teaching": "As sun melts footprints in snow, prayer and tears of compunction erase memories of past indulgence when Christ rises in the heart.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance",
+    "prayer"
+  ],
+  "subthemes": [
+    "compunction",
+    "memory"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "prayer-of-the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

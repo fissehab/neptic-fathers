@@ -1,0 +1,58 @@
+{
+  "id": "matthew-prayer-p0015-b",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Introduction to the Second Edition"
+  },
+  "excerpt": {
+    "text": "Prayer is the most powerful effective spiritual work and has its own spontaneous reward without the evidence of feelings. Prayer could not have an end or an aim higher than itself. It is the highest aim of the highest work.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 15,
+      "pdf": 13,
+      "scheme": "printed",
+      "printed_end": 15
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is the highest spiritual work and carries its own reward, even when no feeling accompanies it.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "praise-of-prayer",
+    "why-we-pray"
+  ],
+  "day_themes": [
+    "dryness-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

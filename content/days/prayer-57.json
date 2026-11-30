@@ -1,0 +1,138 @@
+{
+  "id": "prayer-57",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Prayer Dwelling in the Mind Like Light",
+  "theme": "prayer",
+  "day_theme": "unceasing-prayer",
+  "sayings": [
+    {
+      "id": "ilias-gnomic-082",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-1-47-p0236",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-28-31",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0027",
+      "role": "application"
+    },
+    {
+      "id": "macarius-paraphrase-018",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, speaks in his Gnomic Anthology in the Philokalia. Unseen Warfare is the Orthodox reworking of Lorenzo Scupoli's Spiritual Combat, made by St Nicodemus the Hagiorite in 1796 and revised by St Theophan the Recluse in 1886. St John Climacus, a seventh-century abbot of Sinai, writes in the step on prayer of The Ladder of Divine Ascent; obedience there is a monk's obedience to his elder, and the tears are tears of compunction, a sorrow for sin that God's love makes gentle. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. The last word comes from the Philokalia's paraphrase of the homilies of St Macarius the Egyptian, attributed to him. The intellect is the eye of the soul, made to see God.",
+  "meditation": {
+    "meanings": {
+      "ilias-gnomic-082": "Prayer should abide in the intellect as a ray abides in the sun; without it, worldly cares like rainless clouds rob the intellect of its natural light.",
+      "unseen-warfare-1-47-p0236": "Real prayer joins words, mind and heart, so that the mind grasps what the words say and the heart feels what the mind thinks; prayer lacking any of these is defective or no prayer at all.",
+      "climacus-ladder-28-31": "Unceasing prayer in the soul prepares us for the set times of prayer, as St John saw in monks who kept the remembrance of God through their obedience and were masters of their minds the moment they stood to pray.",
+      "thaddeus-p0027": "To keep the gift of grace we must pray to God at all times, shutting out dark and oppressive thoughts and so preserving the peace and joy that grace brings.",
+      "macarius-paraphrase-018": "Diligence in prayer is the crown of every good endeavour, through which, with God's help, we acquire the other virtues and the saints come into communion with God's holiness and into His presence."
+    },
+    "paragraphs": [
+      "Ilias the Presbyter gives the image: let prayer inhere in the intellect as a ray in the sun. Light is not an occasional visitor to the sun; it belongs to it. When prayer is lacking, worldly cares come like clouds driven by the wind that bring no rain, and the intellect loses its native brightness. Unseen Warfare says what such indwelling prayer is made of. Words alone are not enough; the mind must perceive what the words say, and the heart must feel what the mind is thinking, and only when all three are yoked together is there real prayer. St John Climacus shows how it grows. Prepare for your set times of prayer by unceasing prayer in your soul, he says. He had seen monks who kept the remembrance of God through their days of obedience, and the moment they stood in prayer they were masters of their minds and shed tears, because they had been made ready beforehand. Elder Thaddeus tells why the prayer must not stop. Grace, once given, is kept by praying to God all the time, which shuts out dark and oppressive thoughts and preserves the peace and joy of the illumined heart. And the homilies of St Macarius set the crown on all of it: diligence in prayer is the highest of achievements, through which, with God's help, the other virtues come, and in which the saints are brought by unutterable love into the presence of the Lord.",
+      "The Apostle's short command holds the whole of this: [[s1]]. The Fathers do not hear it as a burden laid on top of life, but as the ray that lives in the sun. The psalmist tells where that light comes from: [[s2]]. The intellect has its native brightness from God, and prayer keeps it turned towards Him.",
+      "Most of us keep set times of prayer in the morning and evening, with long hours of work and people between. St John's counsel joins them. A short remembrance of God carried through the day, on the road, at the sink, before a hard conversation, makes the evening prayer easier to enter, because the heart has not been far away."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Thess 5:17",
+        "tr": "rsv",
+        "quote": "pray constantly",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 35:9",
+        "tr": "brenton",
+        "quote": "For with thee is the fountain of life: in thy light we shall see light",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Between my morning and evening prayers today, how will I keep the remembrance of God alive in my mind?",
+  "coherence": {
+    "agreement": "Prayer should dwell in the intellect as a ray in the sun, uniting words, mind and heart; unceasing inner prayer prepares the set times of prayer, praying always keeps the gift of grace, and diligence in prayer is the crown of every good work.",
+    "roles": {
+      "core": "Ilias gives the teaching: let prayer inhere in the intellect as a ray in the sun; without it worldly cares cloud its light.",
+      "deepening": "Unseen Warfare deepens it: real prayer yokes words, mind and heart together; if one is missing it is defective.",
+      "illumination": "Climacus gives an example: those who kept the remembrance of God through the day were masters of their minds at once when they stood to pray.",
+      "application": "Thaddeus gives the practice: to keep the gift of grace, pray to God all the time, blocking dark thoughts.",
+      "encouragement": "Macarius encourages: diligence in prayer is the crown of every good endeavour, bringing the intellect into the Lord's presence."
+    },
+    "no_distortion": "'World' in Ilias is worldly cares; 'tears' in Climacus are tears of compunction; his 'obedience' is obedience to an elder, unshared here.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about unceasing inner prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, deeper, example, practice, crown.",
+        "voices": "5 different Fathers (ilias-presbyter, nicodemus-hagiorite, john-climacus, thaddeus-vitovnica, macarius-homilies); 5 era buckets (byzantine-neptic, egyptian-desert, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 39–76 words, 301 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on prayer abiding in the mind; UW's deepening is on uniting words, mind and heart rather than unceasing prayer.",
+        "agreement": "Consistent.",
+        "progression": "Ray in the sun; real prayer in mind and heart; prepare by unceasing prayer; pray all the time ('this gift of Grace' dangles); diligence as crown. Builds.",
+        "voices": "5 different Fathers, 5 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "39-76 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Ilias Gnomic 82, Unseen Warfare I.47 (no Theophan or Arena on the day), Ladder 28.31, Thaddeus p. 27, Macarius paraphrase 18 read. Context note's dates (Nicodemus 1796, Theophan 1886) and senses (obedience to an elder, tears of compunction) correct. 1 Thess 5:17 and Ps 35:9 fit. Verses read in full: 1 Thess 5:17 (rsv); Ps 35:9 (brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

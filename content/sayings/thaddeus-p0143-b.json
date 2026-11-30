@@ -1,0 +1,59 @@
+{
+  "id": "thaddeus-p0143-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 14,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 14, “A Homily on the Dormition of the Mother of God”"
+  },
+  "excerpt": {
+    "text": "We must accept our lessons from everyday life, for each day brings us cares, worries, and insults. We must learn not to take insults to heart, for who knows what awaits us during the course of our earthly lives? God is merciful to us and has concealed our future from us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 143,
+      "pdf": 143,
+      "scheme": "pdf-edition",
+      "printed_end": 143
+    }
+  },
+  "source_note": null,
+  "teaching": "Each day brings insults and cares; we must learn not to take insults to heart, since God mercifully hides our future.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "resentment"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "maximos-love4-026",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 26,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.26"
+  },
+  "excerpt": {
+    "text": "Because today an assault of the devil has aroused some hatred in you, do not judge as base and wicked a brother whom yesterday you regarded as spiritual and virtuous; but with long-suffering love dwell on the goodness you perceived yesterday and expel today's hatred from your soul.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 103,
+      "pdf": 332,
+      "scheme": "printed",
+      "printed_end": 103
+    }
+  },
+  "source_note": null,
+  "teaching": "When the devil stirs hatred today, remember the goodness you saw in your brother yesterday.",
+  "senses": {
+    "hatred": "hatred-of-neighbour"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "remembrance-of-wrongs",
+    "not-judging"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

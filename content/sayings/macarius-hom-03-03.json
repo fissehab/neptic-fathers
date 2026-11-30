@@ -1,0 +1,59 @@
+{
+  "id": "macarius-hom-03-03",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": 3,
+    "abba": null,
+    "label": "3.3"
+  },
+  "excerpt": {
+    "text": "As a man secures himself with regard to the outer man, so ought he to carry on strife and war in his thoughts. The Lord requires of thee to be angry with thyself, and to do battle with thy mind, and neither to consent nor to take pleasure in the thoughts of wickedness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 17,
+      "pdf": 73,
+      "scheme": "mason",
+      "printed_end": 17
+    }
+  },
+  "source_note": null,
+  "teaching": "As we guard the outer man, so we must wage war within, refusing consent or pleasure in evil thoughts.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "non-consent",
+    "resisting-thoughts"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

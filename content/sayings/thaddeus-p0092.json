@@ -1,0 +1,61 @@
+{
+  "id": "thaddeus-p0092",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 5, “On Monasticism”"
+  },
+  "excerpt": {
+    "text": "However, when we see a person who is peaceful and quiet, meek and humble, who does not know anger and forgives every insult, covering everything with love, such a person is a living example and we should strive to be like him. One cannot conquer evil with evil; one can only conquer evil with good.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 92,
+      "pdf": 92,
+      "scheme": "pdf-edition",
+      "printed_end": 92
+    }
+  },
+  "source_note": null,
+  "teaching": "A meek, forgiving person who covers all with love is our example, for evil is conquered only by good.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "non-retaliation",
+    "gentleness"
+  ],
+  "day_themes": [
+    "anger-and-meekness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "symeon-practical-049",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-practical",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 49,
+    "paragraph": null,
+    "abba": null,
+    "label": "49"
+  },
+  "excerpt": {
+    "text": "Indeed, the person tempted by the demon of listlessness cannot even enter his usual place of prayer; he grows sluggish, and absurd thoughts directed against the Creator of all things arise in his mind. Aware of the cause of all this and why it has happened to you, resolutely enter your normal place of prayer and, falling down before the God of love, ask with a compunctive and aching heart, full of tears, to be freed from the weight of listlessness and from your pernicious thoughts. If you knock hard and insistently, this release will soon be given to you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 34,
+      "pdf": 894,
+      "scheme": "printed",
+      "printed_end": 34
+    }
+  },
+  "source_note": null,
+  "teaching": "When listlessness keeps you from prayer, go resolutely to your place of prayer, fall down and ask with tears to be freed.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "acedia",
+    "perseverance-in-prayer"
+  ],
+  "day_themes": [
+    "dryness-in-prayer",
+    "tears-and-mourning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

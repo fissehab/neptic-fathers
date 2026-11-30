@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-24-25",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 24,
+    "paragraph": 25,
+    "abba": null,
+    "label": "Step 24.25"
+  },
+  "excerpt": {
+    "text": "Excellent too is that simplicity which is in some by nature, yes, and blessed, but not as much as that which is grafted in with toil and trouble after repenting from sin. For the former is sheltered and protected from much affectation and passion, but the latter leads to the highest humility and meekness. The former has not much reward, but the latter—infinite, infinite.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 82,
+      "pdf": 82,
+      "scheme": "pdf-edition",
+      "printed_end": 82
+    }
+  },
+  "source_note": null,
+  "teaching": "Natural simplicity is good, but simplicity won by toil after repentance leads to the highest humility.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "effort",
+    "eternal-reward"
+  ],
+  "day_themes": [
+    "simplicity",
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

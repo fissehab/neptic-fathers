@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0295-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. II, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "Unceasing prayer is born of love, while fault-finding, idle talk and self-indulgence are the death of prayer. The man who loves God is able to keep his mind on Him day and night since no form of activity interferes with loving God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 295,
+      "pdf": 305,
+      "scheme": "printed",
+      "printed_end": 295
+    }
+  },
+  "source_note": null,
+  "teaching": "Unceasing prayer grows from love, while fault-finding, idle talk and self-indulgence kill it.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "prayer-and-love",
+    "idle-talk"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

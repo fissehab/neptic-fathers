@@ -1,0 +1,60 @@
+{
+  "id": "mark-works-31",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-works",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 31,
+    "paragraph": null,
+    "abba": null,
+    "label": "31"
+  },
+  "excerpt": {
+    "text": "There is no perfect prayer unless the mind calls upon God; the Lord listens when our thoughts cry out without distraction.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 117,
+      "pdf": 119,
+      "scheme": "printed",
+      "printed_end": 117
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is perfect only when the mind calls on God; the Lord hears thoughts that cry out without distraction.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "undistracted-prayer",
+    "crying-to-god"
+  ],
+  "day_themes": [
+    "pure-prayer",
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

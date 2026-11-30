@@ -1,0 +1,58 @@
+{
+  "id": "cassian-conf-09-20",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "isaac-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 20,
+    "abba": null,
+    "label": "9.20 (Abba Isaac)"
+  },
+  "excerpt": {
+    "text": "There can now be no grander prayer than to wish that earthly things may be made equal with things heavenly: for what else is it to say \"Thy will be done as in heaven so on earth,\" than to ask that men may be like angels and that as God's will is ever fulfilled by them in heaven, so also all those who are on earth may do not their own but His will?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 296,
+      "pdf": 316,
+      "scheme": "ccel",
+      "printed_end": 296
+    }
+  },
+  "source_note": null,
+  "teaching": "No prayer is greater than asking that earth be like heaven, that all on earth may do God's will as the angels do.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "lords-prayer",
+    "will-of-god"
+  ],
+  "day_themes": [
+    "obedience-to-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

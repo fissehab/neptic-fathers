@@ -1,0 +1,60 @@
+{
+  "id": "diadochos-knowledge-061",
+  "status": "published",
+  "use": "main",
+  "saint": "diadochos",
+  "speaker": null,
+  "work": "diadochos-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 61,
+    "paragraph": null,
+    "abba": null,
+    "label": "61"
+  },
+  "excerpt": {
+    "text": "The soul now has grace itself to share its meditation and to repeat with it the words 'Lord Jesus', just as a mother teaches her child to repeat with her the word 'father', instead of prattling in his usual way, until she has formed in him the habit of calling for his father even in his sleep.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 271,
+      "pdf": 190,
+      "scheme": "printed",
+      "printed_end": 271
+    }
+  },
+  "source_note": null,
+  "teaching": "Grace teaches the soul to repeat 'Lord Jesus' as a mother teaches her child to call its father.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "jesus-prayer",
+    "monologic-prayer"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "name-of-jesus"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

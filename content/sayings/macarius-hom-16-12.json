@@ -1,0 +1,62 @@
+{
+  "id": "macarius-hom-16-12",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": 12,
+    "abba": null,
+    "label": "16.12"
+  },
+  "excerpt": {
+    "text": "As a little child is carried by a strong young man, and he who carries it takes it about wherever he pleases, so the grace that works in the deep carries the soul, and lifts it up to the heavens, to the perfect world, to the everlasting rest.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 140,
+      "pdf": 196,
+      "scheme": "mason",
+      "printed_end": 140
+    }
+  },
+  "source_note": null,
+  "teaching": "As a strong man carries a little child, grace carries the soul up to heaven and everlasting rest.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "grace",
+    "rest-in-god"
+  ],
+  "day_themes": [
+    "grace-and-free-will",
+    "rest-in-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

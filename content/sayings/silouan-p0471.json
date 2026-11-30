@@ -1,0 +1,62 @@
+{
+  "id": "silouan-p0471",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XIX, “Reminiscences and Conversations”"
+  },
+  "excerpt": {
+    "text": "A body that is replete hinders pure prayer, and the Spirit of God enters not into a full belly. But one must avoid excessive fasting, so as not to grow weak out of season and then be unable to fulfil one’s task of obedience.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 471,
+      "pdf": 481,
+      "scheme": "printed",
+      "printed_end": 471
+    }
+  },
+  "source_note": null,
+  "teaching": "A full stomach hinders pure prayer, but avoid fasting so hard that you cannot do your appointed work.",
+  "senses": {
+    "body": "body-adversary",
+    "obedience": "obedience-to-elder"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "moderation",
+    "fasting-and-prayer"
+  ],
+  "day_themes": [
+    "fasting",
+    "pure-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

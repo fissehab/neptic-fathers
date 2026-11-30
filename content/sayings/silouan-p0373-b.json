@@ -1,0 +1,63 @@
+{
+  "id": "silouan-p0373-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IX, “On Love”"
+  },
+  "excerpt": {
+    "text": "When a man loves, his desire is to talk of the object of his love; and then habit enters in — if you make a habit of thinking of God, you will always carry God with you in your soul. If you are for ever thinking of earthly matters, they will absorb your mind. Make a habit of meditating on the Lord’s sufferings, or on eternal fire, and they will become engrained in your soul.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 373,
+      "pdf": 383,
+      "scheme": "printed",
+      "printed_end": 373
+    }
+  },
+  "source_note": null,
+  "teaching": "The mind is shaped by habit: think of God constantly and you carry Him in your soul; dwell on earthly things and they absorb you.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness",
+    "prayer"
+  ],
+  "subthemes": [
+    "good-habits",
+    "memory"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "remembrance-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

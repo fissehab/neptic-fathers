@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0064-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "God reminds us in different ways of His presence. We, however, quickly forget about it, especially when things are going well for us. We forget that we are here for a short time only, and we think that we will be around forever, but when misfortune strikes, we cry, “Lord have mercy!”",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 64,
+      "pdf": 64,
+      "scheme": "pdf-edition",
+      "printed_end": 64
+    }
+  },
+  "source_note": null,
+  "teaching": "We forget God's presence when things go well and think we will live forever, remembering Him only when misfortune strikes.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "forgetfulness",
+    "prosperity-and-adversity"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

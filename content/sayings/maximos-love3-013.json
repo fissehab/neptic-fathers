@@ -1,0 +1,62 @@
+{
+  "id": "maximos-love3-013",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 3,
+    "number": 13,
+    "paragraph": null,
+    "abba": null,
+    "label": "3.13"
+  },
+  "excerpt": {
+    "text": "If you wish to master your thoughts, concentrate on the passions and you will easily drive the thoughts arising from them out of your intellect. With regard to unchastity, for instance, fast and keep vigils, labor and avoid meeting people. With regard to anger and resentment, be indifferent to fame, dishonor and material things. With regard to rancor, pray for him who has offended you and you will be delivered.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 84,
+      "pdf": 313,
+      "scheme": "printed",
+      "printed_end": 85
+    }
+  },
+  "source_note": null,
+  "teaching": "Master thoughts by treating their passions: fasting for lust, indifference to fame for anger, prayer for rancor.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "starving-the-passion",
+    "thoughts"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "forgiveness-and-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-26-60",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 60,
+    "abba": null,
+    "label": "Step 26, Summary 60"
+  },
+  "excerpt": {
+    "text": "Just as a man with fever has no right to commit suicide, so till our very last breath we must never give up hope.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 110,
+      "pdf": 110,
+      "scheme": "pdf-edition",
+      "printed_end": 110
+    }
+  },
+  "source_note": null,
+  "teaching": "As a feverish man may not take his life, so we must never give up hope until our last breath.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "against-despair",
+    "never-giving-up"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "perseverance-to-the-end"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

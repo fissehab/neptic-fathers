@@ -1,0 +1,59 @@
+{
+  "id": "isaiah-disc-23-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 23,
+    "paragraph": null,
+    "abba": null,
+    "label": "23"
+  },
+  "excerpt": {
+    "text": "If someone says, 'I weep over my sins', but commits another, he is foolish. If he says, 'I weep over my sins', but keeps another, he is deceiving himself. The person who searches for quietness, but does not take care to remove the passions, is blind to the holy building of the virtues. The one who ignores his sins but is anxious to correct another is lazy in his requests of the heart and his exhortations to God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 175,
+      "pdf": 177,
+      "scheme": "printed",
+      "printed_end": 175
+    }
+  },
+  "source_note": null,
+  "teaching": "Weeping over sins while committing or keeping others is folly and self-deception, as is correcting others while ignoring our own sins.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "hypocrisy",
+    "own-sins"
+  ],
+  "day_themes": [
+    "seeing-ones-sins",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

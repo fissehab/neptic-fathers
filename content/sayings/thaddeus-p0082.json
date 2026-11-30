@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0082",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 3, “On Humility”"
+  },
+  "excerpt": {
+    "text": "Look at us: as soon as our mood changes, we no longer speak kindly to our fellow men, but instead we answer them sharply. We only make things worse by doing this. When we are dissatisfied, the whole atmosphere between us becomes sour, and we start to offend one another. No matter what people do or say to us, we must be meek and forgive every offense.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 82,
+      "pdf": 82,
+      "scheme": "pdf-edition",
+      "printed_end": 82
+    }
+  },
+  "source_note": null,
+  "teaching": "Answering sharply when our mood changes sours everything; whatever people say or do, we must be meek and forgive.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "gentleness"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "forgiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

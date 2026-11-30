@@ -1,7 +1,7 @@
 import { test, describe, beforeEach } from "node:test";
 import assert from "node:assert/strict";
 import * as st from "../../../app/js/core/speechtext.js";
-import { makeContent } from "./_fixtures.mjs";
+import { makeContent, addFiveDay, FIVE_DAY } from "./_fixtures.mjs";
 import { loadPronunciations } from "./_helpers.mjs";
 
 const pron = loadPronunciations();
@@ -104,8 +104,39 @@ describe("indexes", () => {
   test("blockStarts lists each block's first segment", () => {
     const segs = st.segments({ kind: "day", id: "humility-07" }, "full");
     const starts = st.blockStarts(segs);
-    assert.deepEqual(starts.map((s) => s.block), st.BLOCKS);
+    assert.deepEqual(starts.map((s) => s.block), st.BLOCKS.filter((b) => b !== "s4" && b !== "s5"));
     for (const s of starts) assert.equal(segs[s.index].seg, 0);
+  });
+});
+
+describe("five-saying day (Addendum H)", () => {
+  beforeEach(() => { addFiveDay(content); st.configure({ content, pronunciations: pron }); });
+
+  test("blocks s1..s5, then the notes; every block starts at seg 0", () => {
+    const segs = st.segments({ kind: "day", id: FIVE_DAY }, "full");
+    assert.deepEqual(blocksInOrder(segs), ["theme", "s1", "s2", "s3", "s4", "s5", "context", "meditation", "question"]);
+    assert.deepEqual(st.blockStarts(segs).map((s) => s.block), st.BLOCKS);
+    assert.deepEqual(blocksInOrder(st.segments({ kind: "day", id: FIVE_DAY }, "sayings")), ["theme", "s1", "s2", "s3", "s4", "s5"]);
+  });
+
+  test("leads: the first saying ... the fifth saying", () => {
+    const segs = st.segments({ kind: "day", id: FIVE_DAY }, "sayings");
+    const leads = speech(segs).filter((s) => /^s\d$/.test(s.block) && s.role === "lead").map((s) => s.spoken.split(".")[0]);
+    assert.deepEqual(leads, ["The first saying", "The second saying", "The third saying", "The fourth saying", "The fifth saying"]);
+  });
+
+  test("1.5 s between sayings and before the notes; a single saying keeps its block (s4)", () => {
+    const segs = st.segments({ kind: "day", id: FIVE_DAY }, "full");
+    const pauses = segs.filter((s) => s.kind === "pause");
+    for (const b of ["s1", "s2", "s3", "s4", "s5"]) assert.equal(pauses.filter((p) => p.after === b).at(-1).ms, 1500);
+    const single = speech(st.segments({ kind: "saying", id: "isaac-hom-021-03" }, "sayings"));
+    assert.deepEqual([...new Set(single.map((s) => s.block))], ["s4"]);
+    assert.equal(single[0].spoken.startsWith("The"), false, "a single saying's lead has no ordinal");
+  });
+
+  test("the three-saying day is unchanged alongside it", () => {
+    const segs = st.segments({ kind: "day", id: "humility-07" }, "full");
+    assert.deepEqual(blocksInOrder(segs), ["theme", "s1", "s2", "s3", "context", "meditation", "question"]);
   });
 });
 

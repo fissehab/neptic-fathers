@@ -1,0 +1,64 @@
+{
+  "id": "ward-john-dwarf-034",
+  "status": "published",
+  "use": "main",
+  "saint": "john-dwarf",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 34,
+    "paragraph": null,
+    "abba": "john-dwarf",
+    "label": "John the Dwarf 34"
+  },
+  "excerpt": {
+    "text": "Abba John said, 'I think it best that a man should have a little bit of all the virtues. Therefore, get up early every day and acquire the beginning of every virtue and every commandment of God. Use great patience, with fear and long-suffering, in the love of God, with all the fervour of your soul and body. Exercise great humility, bear with interior distress; be vigilant and pray often with reverence and groaning, with purity of speech and control of your eyes.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 92,
+      "pdf": 126,
+      "scheme": "printed",
+      "printed_end": 92
+    }
+  },
+  "source_note": null,
+  "teaching": "Each day begin every virtue anew, with patience, humility, vigilance and prayer.",
+  "senses": {
+    "body": "body-temple",
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "passions-virtues",
+    "asceticism"
+  ],
+  "subthemes": [
+    "virtues-together",
+    "fresh-beginning"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "vigilance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

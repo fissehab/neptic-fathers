@@ -1,0 +1,58 @@
+{
+  "id": "unseen-warfare-1-20-p0095",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 20,
+    "paragraph": null,
+    "abba": null,
+    "label": "I.20"
+  },
+  "excerpt": {
+    "text": "Never tarry in performing any work which you need to do, because the first delay will only lead to a longer one. And the second will lead to a third, which is ever-longer, and so forth. So work starts late and is not performed in its correct time-frame, or else it is given up altogether, as a tiresome matter.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 95,
+      "pdf": 95,
+      "scheme": "pdf-edition",
+      "printed_end": 95
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not delay needed work, for each delay leads to a longer one until the work is abandoned.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "haste",
+    "effort"
+  ],
+  "day_themes": [
+    "grace-and-effort"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

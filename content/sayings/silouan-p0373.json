@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0373",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IX, “On Love”"
+  },
+  "excerpt": {
+    "text": "One Easter-time after Vespers I was on my way back from the Monastery to where I lived at the mill, and by the roadside stood a labourer. When I drew level with him he asked me to give him an egg. Not having any, I returned to the Monastery, got a couple from my spiritual father and gave one to the labourer. He said, ‘There are two of us at home.” I gave him the other egg also, and afterwards I wept with pity for the poverty-stricken people, and felt compassion for the whole universe and every living creature.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 373,
+      "pdf": 383,
+      "scheme": "printed",
+      "printed_end": 374
+    }
+  },
+  "source_note": null,
+  "teaching": "Giving his last eggs to a labourer, Silouan wept for the poor and felt compassion for every creature.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion",
+    "compassion-for-creation"
+  ],
+  "day_themes": [
+    "almsgiving",
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

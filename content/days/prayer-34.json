@@ -1,0 +1,140 @@
+{
+  "id": "prayer-34",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "When the Mind Wanders at Prayer",
+  "theme": "prayer",
+  "day_theme": "distraction-in-prayer",
+  "sayings": [
+    {
+      "id": "theophan-sl-32-01",
+      "role": "core"
+    },
+    {
+      "id": "ilias-gnomic2-076",
+      "role": "deepening"
+    },
+    {
+      "id": "evagrios-prayer-082",
+      "role": "illumination"
+    },
+    {
+      "id": "cassian-conf-09-36",
+      "role": "application"
+    },
+    {
+      "id": "climacus-ladder-28-17",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theophan the Recluse (1815-1894), a Russian bishop who lived his last decades in seclusion, writes in letters gathered as The Spiritual Life and How to Be Attuned to It. Ilias the Presbyter, a Byzantine churchman of the eleventh or twelfth century, compiled A Gnomic Anthology. Evagrios the Solitary (died 399), a monk of Nitria and Kellia in Egypt, wrote the short chapters On Prayer. Abba Isaac, an elder of Scetis, teaches on prayer in the ninth of St John Cassian's Conferences, written down in Gaul in the early fifth century. St John Climacus, seventh-century abbot of Sinai, writes in the step on prayer of The Ladder of Divine Ascent. The passions are the disordered desires that drag the mind after their objects; the dispassionate are those whom grace has freed from their rule. Contemplation is the mind's quiet beholding of God and of His works.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-32-01": "The remedy for wandering thoughts is attention to standing before the Lord, held there by the fear of God and the desire to please Him, from which comes a warmth of heart that keeps the thoughts in check.",
+      "ilias-gnomic2-076": "Distraction in prayer reflects the state of the passions: the passionate are beset by thoughts like frogs, the self-restrained gladdened by contemplations like nightingales, and the dispassionate kept in silence.",
+      "evagrios-prayer-082": "Pray gently and calmly, and sing with understanding and rhythm, and you will soar like a young eagle in the heavens.",
+      "cassian-conf-09-36": "Pray often but briefly, so that the crafty enemy has no room in long prayers to plant something in the heart.",
+      "climacus-ladder-28-17": "Shut the mind within the words of prayer and lift it again whenever it falls, for if we persevere, God who sets bounds to the sea of the mind will calm its waves."
+    },
+    "paragraphs": [
+      "St Theophan gives the remedy for straying thoughts: attention to the fact that the Lord is before us and we are before Him. The whole mind is placed in this thought, held there by the fear of God and the desire to please Him, and from these comes a warmth of heart that draws the attention to the one Lord and itself keeps the thoughts in check. Ilias the Presbyter shows that distraction reveals the state of the heart. Those given to their passions are disturbed in prayer by thoughts as by frogs; those who restrain their passions are gladdened by changing forms of contemplation, like nightingales moving from branch to branch; and in the dispassionate there is silence and great stillness. Evagrios speaks of the manner of prayer: pray gently and calmly, sing with understanding and rhythm, and you will soar like a young eagle high in the heavens. Abba Isaac, in Cassian, gives a counsel for those still beset: pray often but briefly, so that the crafty enemy finds no room in a long prayer to plant something in the heart. St John Climacus ends with patience and hope. Shut the thought within the words of your prayer, and when, like an infant, it wearies and falls, lift it up again. Instability is natural to the mind, but God is powerful to establish everything; if we persevere, He who sets bounds to the sea of the mind will visit us and tell its waves how far they may come.",
+      "The Psalmist praises this same Lord of the waters: [[s1]]. What He does for the sea He can do for a restless mind; our part, as St John says, is only to keep lifting it back. And the Lord's own counsel agrees with Abba Isaac that prayer is not measured by its length: [[s2]].",
+      "Most of us know the chorus of frogs well: the unpaid bill, a conversation replayed, tomorrow's list. Ilias helps us see what that noise reveals about the heart, and St Theophan and St John ask only that we return, gently and without anger, as often as we wander, to the One before whom we stand."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 88:9",
+        "tr": "brenton",
+        "quote": "Thou rulest the power of the sea; and thou calmest the tumult of its waves",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 6:7",
+        "tr": "rsv",
+        "quote": "in praying do not heap up empty phrases as the Gentiles do; for they think that they will be heard for their many words",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When my mind wanders at prayer today, will I bring it back gently and without anger, as often as it strays?",
+  "coherence": {
+    "agreement": "The remedy for wandering thoughts is attention to standing before the Lord; distraction reflects the passions, calm and gentle prayer lets the mind rise, short frequent prayer leaves the enemy no room, and God Himself will calm the sea of the mind.",
+    "roles": {
+      "core": "Theophan gives the remedy: attention to the fact that the Lord is before us and we before Him, held by fear of God and warmth of heart.",
+      "deepening": "Ilias shows the inner cause: the passionate are distracted as by frogs, the self-restrained gladdened as by nightingales, the dispassionate are silent.",
+      "illumination": "Evagrios gives the image: pray gently and calmly, sing with understanding, and the mind soars like a young eagle instead of being dragged about.",
+      "application": "Cassian gives the practice: pray often but briefly, so the enemy has no time to sow in the heart.",
+      "encouragement": "Climacus encourages: shut the mind in the words and lift it when it falls; He who sets bounds to the sea will say to its waves, thus far and no further."
+    },
+    "no_distortion": "'Fear' in Theophan is the fear of God; 'silence' in Ilias is the quiet of the dispassionate mind (virtue); 'desire' in Theophan is the wish to please God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about distraction in prayer and its cure.",
+        "agreement": "Consistent.",
+        "progression": "Remedy, cause, image, practice, promise.",
+        "voices": "5 different Fathers (theophan-recluse, ilias-presbyter, evagrios, isaac-cassian, john-climacus); 4 era buckets (byzantine-neptic, egyptian-desert, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 21–97 words, 294 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on distraction in prayer.",
+        "agreement": "No tension; Ilias's silence is the virtue.",
+        "progression": "Remedy, cause in the passions (frogs and nightingales), the eagle, pray briefly and often, God bounds the sea of the mind.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "21-97 words, uneven."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Theophan Letter 32, Ilias (frogs/nightingales; silence = virtue), Evagrios 82, Cassian Conf. 9.36 (Abba Isaac, credited as speaker), Ladder 28.17. Return to prayer 'gently and without anger' is sound, not self-help. Ps 88:9 (Brenton) and Mt 6:7 (RSV) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

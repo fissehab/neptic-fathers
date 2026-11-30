@@ -1,0 +1,138 @@
+{
+  "id": "love-48",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Covering a Brother as God Covers the World",
+  "theme": "love",
+  "day_theme": "not-judging",
+  "sayings": [
+    {
+      "id": "ward-macarius-great-032",
+      "role": "core"
+    },
+    {
+      "id": "ward-poemen-064",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-051-14",
+      "role": "illumination"
+    },
+    {
+      "id": "maximos-love1-060",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0383",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Macarius the Great (about 300–390), the first great father of the monks of Scetis in the Egyptian desert, is remembered in the alphabetical collection of the Sayings of the Desert Fathers; to call him a god upon earth is to say that grace had made him like God in His mercy. Abba Poemen, the much-loved fifth-century elder of Scetis, answers a brother in the same collection. St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh, writes in the fifty-first of his Ascetical Homilies. St Maximos the Confessor (about 580–662) writes in his Four Hundred Texts on Love. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks through the book of his disciple Archimandrite Sophrony. To cover a fault is to keep silent about it out of love, so as not to shame the one who fell.",
+  "meditation": {
+    "meanings": {
+      "ward-macarius-great-032": "Just as God protects the world, Abba Macarius covered the faults he saw and heard as though he had neither seen nor heard them, and so became like a god upon earth.",
+      "ward-poemen-064": "When we hide a brother's fault God hides ours, and when we reveal a brother's fault God reveals ours too.",
+      "isaac-hom-051-14": "We should rebuke and revile no one, not even those who live very wickedly, but spread our cloak over one who is falling, and if we cannot bear his sins for him, at least patiently bear his shame and not disgrace him.",
+      "maximos-love1-060": "We should silence anyone who slanders in our hearing, or we sin twice, by growing used to this deadly passion and by failing to stop him gossiping against his neighbour.",
+      "silouan-p0383": "Though we look with distaste on a poor or dirty fellow man, the Lord, like a loving mother, forgives us all things, does not turn from the sinner and even gives him the Holy Spirit."
+    },
+    "paragraphs": [
+      "They said of Abba Macarius the Great that he became a god upon earth, and the reason they give is surprising: just as God protects the world, so Macarius would cover the faults he saw as though he had not seen them, and the faults he heard of as though he had not heard them. Abba Poemen gives the hidden law behind such mercy. A brother asked him whether it was right to conceal a sin he had seen a brother commit. At the very moment we hide our brother's fault, the old man answered, God hides our own; and at the moment we reveal our brother's fault, God reveals ours too. St Isaac turns this into an image. Rebuke no one, revile no one, not even those who live very wickedly; spread your cloak over the man who is falling and cover him. And if you cannot take his sins upon yourself, at least patiently bear his shame and do not disgrace him. St Maximos gives a practice for the commonest case, the slander spoken in our hearing. Silence the one who utters it; otherwise you sin twice over, by growing used to this deadly passion yourself and by failing to stop him from gossiping against his neighbour. St Silouan sets beside all this the Lord's own way with us. We look with distaste on a fellow man, a human being just like ourselves, if he is poor or dirty; but the Lord, like a loving mother with her children, forgives us all things, does not turn from the sinner in loathing, and even gives him the gift of the Holy Spirit.",
+      "The psalmist calls blessed the very thing Abba Poemen describes: [[s1]]. It is God who covers sins; and St Peter says the same of love among us: [[s2]]. The cloak St Isaac spreads over the falling man is love itself. When we lay it over another, we find, as Abba Poemen promises, that God's mercy is laid over us.",
+      "Most of our uncovering happens in conversation: news passed on about a colleague, an old family story retold, a message forwarded with a comment. St Maximos's counsel can be kept with courtesy. We can change the subject, say something good about the person, or gently decline to listen. Each time we do, a cloak is spread."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 31:1",
+        "tr": "brenton",
+        "quote": "Blessed are they whose transgressions are forgiven, and whose sins are covered",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Pet 4:8",
+        "tr": "rsv",
+        "quote": "Above all hold unfailing your love for one another, since love covers a multitude of sins",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When someone's fault comes up in conversation today, will I cover it with love, or pass it on?",
+  "coherence": {
+    "agreement": "We cover a brother's faults as God covers the world, and as we hide them God hides ours; we spread our cloak over the fallen and silence the slanderer, for the Lord like a mother forgives us all things.",
+    "roles": {
+      "core": "St Macarius is the teaching in person: like God protecting the world, he covered the faults he saw and heard.",
+      "deepening": "Abba Poemen gives the reason: when we hide our brother's fault, God hides ours.",
+      "illumination": "St Isaac gives the image: spread your cloak over the one who is falling and cover him.",
+      "application": "St Maximos gives the practice: silence the one who slanders in your hearing.",
+      "encouragement": "St Silouan encourages: the Lord, like a loving mother, forgives us all and does not turn from the sinner."
+    },
+    "no_distortion": "'World' in Macarius is God's creation; 'judging' in Isaac is condemning; 'silence' in Maximos is stopping slander.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on covering faults.",
+        "agreement": "Consistent.",
+        "progression": "Example, reason, image, practice, God's mercy.",
+        "voices": "Egypt, Syria, Byzantium, modern.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: covering a brother's faults.",
+        "agreement": "Consonant; Isaac's judging is condemning.",
+        "progression": "Macarius, Poemen's reason, Isaac's cloak, Maximos's practice, Silouan's mother.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Even tone; 252 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Macarius 'god upon earth' glossed as likeness to God by grace; Isaac 51 (chastisement in his stead omitted in the meditation, no distortion); Maximos 1.60 on silencing slander does not conflict with Isaac's 'rebuke no one'. Closing paragraph keeps 'covering' to gossip and conversation, so it cannot be read as concealing harm. No changes. Verses: Ps 31:1 Brenton (32:1); 1 Pet 4:8 RSV - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ward-isaiah-008",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": null,
+    "abba": "isaiah",
+    "label": "Isaiah 8"
+  },
+  "excerpt": {
+    "text": "He also said, 'When someone wishes to render evil for evil, he can injure his brother's soul even by a single nod of the head.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 70,
+      "pdf": 104,
+      "scheme": "printed",
+      "printed_end": 70
+    }
+  },
+  "source_note": null,
+  "teaching": "The wish to repay evil can wound a brother's soul even by a nod of the head.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "non-retaliation",
+    "small-things"
+  ],
+  "day_themes": [
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.8/40).",
+    "code": null,
+    "lint_override": "'He also said' is Ward's formula for the Abba of this section, whom the name line names; the pronoun does not point to anything else, and the saying is complete in itself.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

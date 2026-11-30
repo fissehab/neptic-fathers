@@ -1,0 +1,62 @@
+{
+  "id": "isaiah-disc-07-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "7"
+  },
+  "excerpt": {
+    "text": "Four virtues fortify the soul, allowing it to breathe from the disturbance of the enemy: mercy, freedom from anger, long-suffering, and shaking off every seed coming from sin. Resisting forgetfulness protects all of these.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 82,
+      "pdf": 84,
+      "scheme": "printed",
+      "printed_end": 82
+    }
+  },
+  "source_note": null,
+  "teaching": "Mercy, freedom from anger, long-suffering and rejecting sin's seeds strengthen the soul, and resisting forgetfulness guards them all.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "virtue",
+    "forgetfulness"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

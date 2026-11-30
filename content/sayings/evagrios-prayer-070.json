@@ -1,0 +1,61 @@
+{
+  "id": "evagrios-prayer-070",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 70,
+    "paragraph": null,
+    "abba": null,
+    "label": "70"
+  },
+  "excerpt": {
+    "text": "Stand on guard and protect your intellect from thoughts while you pray. Then your intellect will complete its prayer and continue in the tranquility that is natural to it. In this way He who has compassion on the ignorant will come to you, and you will receive the blessed gift of prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 63,
+      "pdf": 35,
+      "scheme": "printed",
+      "printed_end": 63
+    }
+  },
+  "source_note": null,
+  "teaching": "Guard the intellect from thoughts during prayer, and God will give the gift of prayer in its own stillness.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "attention-in-prayer",
+    "guarding-thoughts"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "undistracted-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ward-joseph-panephysis-004",
+  "status": "published",
+  "use": "main",
+  "saint": "joseph-panephysis",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": null,
+    "abba": "joseph-panephysis",
+    "label": "Joseph of Panephysis 4"
+  },
+  "excerpt": {
+    "text": "A brother asked Abba Joseph, saying, 'What should I do, for I do not have the strength to bear evil, nor to work for charity's sake?' The old man said to him, 'If you cannot do any of these things, at least guard your conscience from all evil with regard to your neighbour and you will be saved.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 102,
+      "pdf": 136,
+      "scheme": "printed",
+      "printed_end": 103
+    }
+  },
+  "source_note": null,
+  "teaching": "If you can do nothing else, keep your conscience clean toward your neighbour and you will be saved.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "humility-toward-neighbor"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0358",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VIII, “On the Knowledge of God”"
+  },
+  "excerpt": {
+    "text": "The soul that has come to know the Lord is instinctively sensible of the presence of her Creator, and dwells in Him in great peace and joy. To what can I liken this joy? It is like the joy that abounds when a beloved son returns to his father’s house after long years in a far country, and can talk to his dear ones — his father and mother, brothers and sisters — to his heart’s content.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 358,
+      "pdf": 368,
+      "scheme": "printed",
+      "printed_end": 358
+    }
+  },
+  "source_note": null,
+  "teaching": "The soul that knows God senses His presence and rests in Him with a joy like a son's homecoming.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "presence-of-god",
+    "joy"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "rest-in-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

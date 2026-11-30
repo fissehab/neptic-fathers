@@ -1,0 +1,59 @@
+{
+  "id": "ward-poemen-135",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 135,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 135"
+  },
+  "excerpt": {
+    "text": "Abba Poemen often said, 'We do not need anything except a vigilant spirit.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 186,
+      "pdf": 220,
+      "scheme": "printed",
+      "printed_end": 186
+    }
+  },
+  "source_note": null,
+  "teaching": "A vigilant spirit is the one thing needful.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "sobriety",
+    "single-focus"
+  ],
+  "day_themes": [
+    "vigilance",
+    "nepsis"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

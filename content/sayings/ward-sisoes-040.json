@@ -1,0 +1,60 @@
+{
+  "id": "ward-sisoes-040",
+  "status": "published",
+  "use": "main",
+  "saint": "sisoes",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 40,
+    "paragraph": null,
+    "abba": "sisoes",
+    "label": "Sisoes 40"
+  },
+  "excerpt": {
+    "text": "Abba Sisoes said, 'Seek God, and do not seek where he dwells.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 220,
+      "pdf": 254,
+      "scheme": "printed",
+      "printed_end": 220
+    }
+  },
+  "source_note": null,
+  "teaching": "Seek God himself, without curiosity about where he dwells.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "seeking-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "one-thing-needful"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

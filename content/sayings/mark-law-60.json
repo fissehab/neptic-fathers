@@ -1,0 +1,59 @@
+{
+  "id": "mark-law-60",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 60,
+    "paragraph": null,
+    "abba": null,
+    "label": "60"
+  },
+  "excerpt": {
+    "text": "Do what you remember to do, and what you do not remember to do will be revealed to you. Only do not surrender yourself thoughtlessly to forgetfulness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 97,
+      "pdf": 99,
+      "scheme": "printed",
+      "printed_end": 97
+    }
+  },
+  "source_note": null,
+  "teaching": "Do what you remember to do, and what you have forgotten will be shown you; only do not yield to forgetfulness.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "forgetfulness",
+    "commandments"
+  ],
+  "day_themes": [
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

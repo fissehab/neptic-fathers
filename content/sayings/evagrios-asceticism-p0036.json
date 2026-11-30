@@ -1,0 +1,61 @@
+{
+  "id": "evagrios-asceticism-p0036",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-asceticism",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Outline Teaching on Asceticism and Stillness in the Solitary Life"
+  },
+  "excerpt": {
+    "text": "Fast before the Lord according to your strength, for to do this will purge you of your iniquities and sins; it exalts the soul, sanctifies the mind, drives away the demons, and prepares you for God's presence.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 36,
+      "pdf": 17,
+      "scheme": "printed",
+      "printed_end": 36
+    }
+  },
+  "source_note": null,
+  "teaching": "Fasting within your strength cleanses sin, lifts the soul, drives off demons and readies us for God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "fasting",
+    "moderation"
+  ],
+  "day_themes": [
+    "fasting",
+    "fasting-as-tool"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,138 @@
+{
+  "id": "prayer-37",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Whole Soul Gathered Into Prayer",
+  "theme": "prayer",
+  "day_theme": "attention-in-prayer",
+  "sayings": [
+    {
+      "id": "macarius-hom-06-03",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0161",
+      "role": "deepening"
+    },
+    {
+      "id": "ilias-gnomic-105",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-47-01",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0191",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "The Spiritual Homilies that bear the name of St Macarius the Egyptian, probably written in Syria or Mesopotamia in the late fourth or early fifth century, speak in the sixth homily of praying in quietness rather than with loud outcries. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. Ilias the Presbyter, a Byzantine writer of the eleventh or twelfth century, writes in his Gnomic Anthology in the Philokalia. St Theophan the Recluse (1815–1894), a Russian bishop, writes in letters gathered as The Spiritual Life and How to Be Attuned to It. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. Incandescent means glowing white with heat; the image of iron in fire is loved by the Fathers for a soul penetrated by grace.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-06-03": "The foundation of prayer is gathered attention and great quietness, so as not to disturb others, and the one who perseveres in such quiet prayer with grace builds up others the more.",
+      "thaddeus-p0161": "The heart stays cold while the thoughts are scattered and begins to burn only when they are gathered into it.",
+      "ilias-gnomic-105": "When the soul, paying no heed to outward things, is concentrated in prayer, it is surrounded as by a flame, like iron in fire, and can no longer be touched.",
+      "theophan-sl-47-01": "To pray is not just to recite prayers but to make their content our own and say them as if they came from our own mind and heart.",
+      "matthew-prayer-p0191": "When the love of God warms the heart it fills the whole person and brings a repose and quiet that are nothing less than paradise, from living in the presence of almighty God."
+    },
+    "paragraphs": [
+      "St Macarius lays the foundation: true prayer means concentrating the attention and praying in great quietness and peace, so as not to disturb those around us. The one who receives the grace of God upon such prayer and continues in quietness to the end, he says, will build up others the more. Elder Thaddeus gives the inner reason. The heart is always cold when the thoughts are scattered; only when they are gathered and centred in the heart does it begin to burn. Ilias the Presbyter describes that burning. When the soul, paying no attention to external things, is concentrated in prayer, a kind of flame surrounds it, as fire surrounds iron, and makes it wholly incandescent; the soul remains the same, but can no longer be touched, as red-hot iron cannot be touched by the hand. St Theophan shows the way in for anyone who prays from a prayer book. Prayer does not mean merely reciting prayers, but taking their content into ourselves and saying them as if they came from our own mind and heart. Fr Matthew the Poor speaks of where this leads. When the love of God warms the heart, it holds sway not only over the mind or the senses but over the whole person, bringing a repose and quietude which are nothing other than paradise, the security of living in the presence of the almighty God.",
+      "The psalmist, keeping silence, speaks of a fire kindled within him as he meditated: [[s1]]. And the two disciples at Emmaus, after the Lord had vanished from their sight, recognised the same warmth: [[s2]]. The fire is not something we strike by effort of feeling; it is kindled where the Word is received, gathered and kept.",
+      "When we say the morning prayers or the prayers before sleep, we can slow down and let one line become our own instead of hurrying through them all. A cold heart is no reason for discouragement; it is a sign that the thoughts need gathering, and that is a work we can begin at once."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 38:3",
+        "tr": "brenton",
+        "quote": "My heart grew hot within me, and a fire would kindle in my meditation",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 24:32",
+        "tr": "rsv",
+        "quote": "Did not our hearts burn within us while he talked to us on the road, while he opened to us the scriptures?",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which line of a familiar prayer will I say slowly today, until it becomes the prayer of my own heart?",
+  "coherence": {
+    "agreement": "True prayer rests on gathered attention and quiet; only when the thoughts are gathered in the heart does it burn, the soul glowing like iron in fire, and when the words become our own, God's love draws the whole person into a paradise of stillness.",
+    "roles": {
+      "core": "Macarius gives the teaching: the foundation of prayer is to concentrate attention and pray in great quietness.",
+      "deepening": "Thaddeus explains why: the heart is cold while the thoughts are scattered and begins to burn only when they are gathered in it.",
+      "illumination": "Ilias gives the image: the soul concentrated in prayer is surrounded by flame like iron in fire, untouchable as red-hot iron.",
+      "application": "Theophan gives the practice: do not just recite prayers but make their content your own, as if from your own mind and heart.",
+      "encouragement": "Matthew encourages: when God's love warms the heart it holds the whole person in a repose that is nothing other than paradise."
+    },
+    "no_distortion": "No shared ambiguous term; 'quietness' in Macarius is outward and inward composure, the same stillness Matthew describes.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about the gathered soul in prayer.",
+        "agreement": "No tension.",
+        "progression": "Foundation, cause, image, practice, fruit.",
+        "voices": "5 different Fathers (macarius-homilies, thaddeus-vitovnica, ilias-presbyter, theophan-recluse, matthew-poor); 4 era buckets (byzantine-neptic, egyptian-desert, modern, russian-athonite).",
+        "fit": "Sayings of 29–61 words, 222 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on gathering the whole soul into attentive prayer.",
+        "agreement": "Consistent.",
+        "progression": "Foundation, warmth when gathered, iron in fire, assimilate the words, paradise of repose; application is modest but concrete enough.",
+        "voices": "5 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "29-61 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Macarius Hom. 6.3, Thaddeus, Ilias Gnomic 105, Theophan Letter 47, Matthew the Poor ch. 9. Verses checked: Ps 38:3 (file 38:4) Brenton, Lk 24:32 RSV. Changed: in Ps 38 the heat is the psalmist's distress kept in silence; 'knew this kindling, when ... a fire grew within' is now 'keeping silence, speaks of a fire kindled within him as he meditated', which says only what the verse says.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

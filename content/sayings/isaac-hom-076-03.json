@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-076-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 76,
+    "paragraph": 3,
+    "abba": null,
+    "label": "76"
+  },
+  "excerpt": {
+    "text": "What sagacious monk, possessing food and clothing, can see his neighbour impoverished and naked, and will not give him whatever he has, sparing nothing? And again, who, upon seeing another who bears the same flesh as his own, wasted away by illness, exhausted by hardship and in need of help, would prefer his rule of seclusion to the love of his neighbour by reason of his ardent love of stillness?",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 377,
+      "pdf": 481,
+      "scheme": "printed",
+      "printed_end": 377
+    }
+  },
+  "source_note": null,
+  "teaching": "Love of a needy neighbour comes before even the love of seclusion and stillness.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love",
+    "stillness"
+  ],
+  "subthemes": [
+    "love-before-all",
+    "almsgiving"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "almsgiving"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

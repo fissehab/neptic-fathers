@@ -3,7 +3,7 @@
 // DESIGN §5.11. A segment is either
 //   {kind: "speech", block, seg, role, display, spoken, para}
 //   {kind: "pause", ms, after}
-// Blocks: theme, s1, s2, s3, context, meditation, question.
+// Blocks: theme, s1, s2, s3 (s4, s5 on a five-saying day), context, meditation, question.
 // `seg` numbers the speech segments inside a block from 0. Segment 0 of every
 // block is its spoken lead ("The first saying. Abba Poemen, from …"); it has a
 // `display` only where the screen shows a matching heading. The front end
@@ -12,7 +12,10 @@
 //
 // Pause lengths here are at speed 1.0; providers scale them by 1 / rate.
 
-export const BLOCKS = ["theme", "s1", "s2", "s3", "context", "meditation", "question"];
+import { SAYING_BLOCKS, ORDINALS, MAX_SAYINGS } from "./roles.js";
+
+/** Every block a day can have, in order (a three-saying day has no s4, s5). */
+export const BLOCKS = ["theme", ...SAYING_BLOCKS, "context", "meditation", "question"];
 
 export const PAUSES = {
   afterTheme: 1000,
@@ -22,8 +25,8 @@ export const PAUSES = {
   betweenNotes: 1000,
 };
 
-const SAYING_BLOCKS = ["s1", "s2", "s3"];
-const ORDINAL_SAYING = ["The first saying", "The second saying", "The third saying"];
+// "The first saying" … "The fifth saying".
+const ORDINAL_SAYING = ORDINALS.map((o) => `The ${o} saying`);
 
 // --------------------------------------------------------------------------
 // Context: the compiled content (days, sayings, saints, works, themes) and the
@@ -634,7 +637,8 @@ export function segments(target, mode = "sayings", opts) {
   if (day.title) b.speech("theme", "text", day.title, /[.!?]$/.test(day.title) ? day.title : day.title + ".");
   b.pause(PAUSES.afterTheme, "theme");
 
-  (day.sayings || []).slice(0, 3).forEach((ref, i) => {
+  const daySayings = (day.sayings || []).slice(0, MAX_SAYINGS);
+  daySayings.forEach((ref, i) => {
     const id = ref.id || ref;
     const saying = lookupIn(content, "sayings", id);
     if (!saying) throw new Error(`speechtext: day ${day.id} names unknown saying ${id}`);
@@ -644,7 +648,7 @@ export function segments(target, mode = "sayings", opts) {
       ordinal += `, on the feast of ${personName(day.feast_for, content).name}`;
     }
     addSaying(b, saying, block, `${ordinal}. ${attribution(saying, content)}.`, content);
-    b.pause(i < 2 ? PAUSES.betweenSayings : PAUSES.beforeNotes, block);
+    b.pause(i < daySayings.length - 1 ? PAUSES.betweenSayings : PAUSES.beforeNotes, block);
   });
 
   if (mode === "full") {

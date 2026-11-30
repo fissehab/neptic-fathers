@@ -1,0 +1,62 @@
+{
+  "id": "isaac-hom-051-05",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 5,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "There is a humility that comes from the fear of God, and there is a humility that comes from the fervent love of God. One man is humbled because of his fear of God; another is humbled because of his joy. The man humbled from fear of God is possessed of modesty in his members, a right ordering of his senses, and a heart contrite at all times. But the man humbled because of joy is possessed of great exuberance and an open and insuppressible heart.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 244,
+      "pdf": 348,
+      "scheme": "printed",
+      "printed_end": 245
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility can come from the fear of God, bringing restraint and contrition, or from love, bringing joyful openness of heart.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "fear-and-love-of-god",
+    "joy"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "fear-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

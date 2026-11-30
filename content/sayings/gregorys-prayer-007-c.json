@@ -1,0 +1,60 @@
+{
+  "id": "gregorys-prayer-007-c",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "7"
+  },
+  "excerpt": {
+    "text": "Should temptation arise, its purpose is to test you and to spur you on; and God, who has permitted this testing, will speedily come to your help in whatever way He sees fit.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 285,
+      "pdf": 1077,
+      "scheme": "printed",
+      "printed_end": 285
+    }
+  },
+  "source_note": null,
+  "teaching": "Temptation is allowed to test and spur us on, and God who permits it will quickly come to our help.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "temptation",
+    "providence"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "trials-as-gifts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

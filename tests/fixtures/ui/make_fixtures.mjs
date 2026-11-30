@@ -85,7 +85,11 @@ const dayPlan = [
   ["repentance-01", "repentance", "tears", "Tears That Wash", ["amma-beta", "gamma-elder", "zeta-recluse"]],
   ["repentance-02", "repentance", "tears", "Beginning Again Each Morning", ["epsilon-monk", "delta-hermit", "theta-coptic"]],
   ["feast-abba-alpha", "love", "love-of-enemies", "Blessing Those Who Wrong Us", ["abba-alpha", "amma-beta", "gamma-elder"]],
+  // A five-saying day (DESIGN Addendum H). Not in the schedule roster, so Today and the schedule stay on the
+  // three-saying days; it is reached by its /d/ link.
+  ["love-01", "love", "love-of-enemies", "Five Voices on Loving the Enemy", ["gamma-elder", "delta-hermit", "zeta-recluse", "eta-athonite", "abba-alpha"]],
 ];
+const FIVE_DAYS = new Set(["love-01"]);
 
 const workFor = {
   "abba-alpha": "fixture-desert", "amma-beta": "fixture-desert", "gamma-elder": "fixture-homilies",
@@ -93,9 +97,10 @@ const workFor = {
   "eta-athonite": "fixture-desert", "theta-coptic": "fixture-homilies", "iota-pseudo": "fixture-conferences",
 };
 
-const lengths = [1, 2, 3, 2, 4, 1, 3, 2, 2, 3, 1, 4];
-const ROLES = ["core", "deepening", "application"];
-const ordinals = ["first", "second", "third"];
+const lengths = [1, 2, 3, 2, 4, 1, 3, 2, 2, 3, 1, 4, 1];
+const ROLES3 = ["core", "deepening", "application"];
+const ROLES5 = ["core", "deepening", "illumination", "application", "encouragement"];
+const ordinals = ["first", "second", "third", "fourth", "fifth"];
 function sayingText(dayIdx, pos, themeLabel) {
   const sentences = [
     `This is synthetic fixture text standing in for the ${ordinals[pos]} verified saying on ${themeLabel.toLowerCase()}.`,
@@ -112,6 +117,7 @@ const sayings = [];
 const days = [];
 dayPlan.forEach(([id, theme, dayTheme, title, saintIds], dayIdx) => {
   const themeLabel = themes.find((t) => t.id === dayTheme).label;
+  const ROLES = saintIds.length === 5 ? ROLES5 : ROLES3;
   const daySayings = saintIds.map((saint, pos) => {
     const work = workFor[saint];
     const speaker = saint === "epsilon-monk" ? "epsilon-monk" : null;
@@ -180,7 +186,7 @@ const content = {
     { id: "abba", term: "abba / amma", lang: null, pronunciation: "AH-bah / AH-mah", definition: "Fixture definition: father and mother, titles for elders of the desert. Our words, used only to test the glossary." },
   ],
   site_text: {},
-  schedule_state: { snapshots: [{ effective_date: "2026-01-01", content_hash: null, G: 0, roster: days.map((d) => ({ day_id: d.id, seasons: d.seasons, theme: d.theme })), last_shown: Object.fromEntries(days.map((d) => [d.id, null])) }] },
+  schedule_state: { snapshots: [{ effective_date: "2026-01-01", content_hash: null, G: 0, roster: days.filter((d) => !FIVE_DAYS.has(d.id)).map((d) => ({ day_id: d.id, seasons: d.seasons, theme: d.theme })), last_shown: Object.fromEntries(days.filter((d) => !FIVE_DAYS.has(d.id)).map((d) => [d.id, null])) }] },
 };
 for (const s of saints) s.works = [...new Set(sayings.filter((x) => (x.speaker || x.saint) === s.id).map((x) => x.work))];
 

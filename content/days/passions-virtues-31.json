@@ -1,0 +1,141 @@
+{
+  "id": "passions-virtues-31",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "When praise and slander are alike",
+  "theme": "passions-virtues",
+  "day_theme": "dispassion",
+  "sayings": [
+    {
+      "id": "ward-macarius-great-020",
+      "role": "core"
+    },
+    {
+      "id": "peter-discourses-p0252",
+      "role": "deepening"
+    },
+    {
+      "id": "nikitas-practice-092",
+      "role": "illumination"
+    },
+    {
+      "id": "maximos-love3-013",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0171-d",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal",
+    "great-lent"
+  ],
+  "context_note": "St Macarius the Great (died c. 390), first father of the monks of Scetis in Egypt, speaks in the Sayings of the Desert Fathers. St Peter of Damaskos, a Byzantine monk usually placed in the twelfth century, writes in his discourse on dispassion in the Philokalia; the man he describes is the one who has attained dispassion and suffers the attacks of demons and of men as though they were happening to someone else. Nikitas Stithatos (eleventh century), monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, writes On the Practice of the Virtues. St Maximos the Confessor (c. 580–662) writes in his Four Hundred Texts on Love. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. Dispassion, apatheia, is not indifference or the absence of feeling, but freedom from the tyranny of the passions, a stillness of soul given by grace in which love can act freely.",
+  "meditation": {
+    "meanings": {
+      "ward-macarius-great-020": "If slander has become to us the same as praise, poverty as riches, and want as abundance, we shall not die.",
+      "peter-discourses-p0252": "The dispassionate man is neither elated by praise nor afflicted by insult, for he receives the pleasant as God's undeserved grace to encourage him and the unpleasant as a trial to increase his humility and hope.",
+      "nikitas-practice-092": "A dispassionate intellect has mastered its passions and risen above both dejection and elation, joyful in affliction, restrained in cheerfulness and temperate in all things.",
+      "maximos-love3-013": "To master our thoughts we must attack the passions they come from; against anger and resentment we must be indifferent to fame, dishonour and possessions, and pray for the one who has offended us.",
+      "thaddeus-p0171-d": "We are hurt by insult until grace comes upon us; then we remain quiet and peaceful, as though the insult were not directed at us at all."
+    },
+    "paragraphs": [
+      "Abba Macarius's word is short and startling: if slander has become to you the same as praise, poverty as riches, deprivation as abundance, you will not die. St Peter of Damaskos shows how this becomes possible. The one who has attained dispassion is not filled with self-elation when praised, nor afflicted when insulted, because he receives everything from God: what is pleasant as an act of grace of which he is unworthy, given to encourage him in this world; what is unpleasant as a trial, given to increase his humility and his hope in the world to come. Nikitas Stithatos describes the mind that lives in this way. It has risen above both dejection and joy; it is not subject to bouts of gloom nor carried away by high spirits, but is joyful in affliction, restrained when cheerful, temperate in all things. St Maximos gives a road for those still far from this. To drive out the thoughts, go to the passions from which they spring; and against anger and resentment, be indifferent to fame, dishonour and material things, and pray for the one who has offended you. Elder Thaddeus gives hope. We are angered when someone insults or ridicules us, until divine grace comes upon us; when it does, we remain quiet and peaceful, as though the insult had not been meant for us at all. The evenness the Fathers describe is sought through struggle, but in the end it is a gift.",
+      "Job, stripped in a single day of all he had, spoke as St Peter teaches: [[s1]]. He did not pretend the loss was nothing; he received it from the same hand that had given. St Paul speaks of the same freedom as something learned over time: [[s2]]. Abba Macarius's evenness is that secret, learned slowly, and given by grace.",
+      "Praise and blame come to everyone: a good report at work and a sharp message the same afternoon, a kind word from a friend and a cold one from a relative. The Fathers do not ask us to feel nothing. They ask us to receive both from God, the first with thanks and without elation, the second as a trial that can make us humble, until little by little the one weighs as lightly as the other."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Job 1:21",
+        "tr": "brenton",
+        "quote": "the Lord gave, the Lord has taken away: as it seemed good to the Lord, so has it come to pass; blessed be the name of the Lord",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Phil 4:12",
+        "tr": "rsv",
+        "quote": "in any and all circumstances I have learned the secret of facing plenty and hunger, abundance and want",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I am praised or criticised today, will I receive both from God's hand with the same thankfulness?",
+  "coherence": {
+    "agreement": "Dispassion makes praise and slander, plenty and want, alike to us; we reach it by receiving both from God and growing indifferent to fame.",
+    "roles": {
+      "core": "St Macarius gives the core: if slander is to you the same as praise, poverty as riches, you will not die.",
+      "deepening": "St Peter of Damaskos deepens it: the pleasant is received as grace and the unpleasant as trial, so neither elates nor afflicts.",
+      "illumination": "St Nikitas describes the dispassionate intellect: joyful in affliction, restrained when cheerful, temperate in all.",
+      "application": "St Maximos gives the practice: against anger and resentment be indifferent to fame, dishonour and material things.",
+      "encouragement": "Elder Thaddeus encourages: when grace comes, insults no longer hurt us, as though they were not meant for us."
+    },
+    "no_distortion": "'World' in Peter is this present world; 'anger' in Maximos and Thaddeus is the passion.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about dispassion toward praise and insult.",
+        "agreement": "Consistent.",
+        "progression": "Principle, reason, description, practice, hope.",
+        "voices": "Five Fathers, three buckets, one modern.",
+        "fit": "Peter and Maximos are fuller, Macarius short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Praise and slander alike: dispassion.",
+        "agreement": "Anger is passion; consonant.",
+        "progression": "Macarius, Peter ('When he is praised' needs its subject), Nikitas, Maximos's practice (broadens to unchastity), Thaddeus's grace.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 269 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Job 1:21 (Brenton), Phil 4:12 (RSV) fit. Peter of Damaskos XIV (PDF 793) context verified exactly; Macarius 20 (Ward) read; dispassion gloss Orthodox.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

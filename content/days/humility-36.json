@@ -1,0 +1,138 @@
+{
+  "id": "humility-36",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "God Reveals Himself to the Lowly",
+  "theme": "humility",
+  "day_theme": "humility-and-knowledge-of-god",
+  "sayings": [
+    {
+      "id": "mark-law-81",
+      "role": "core"
+    },
+    {
+      "id": "peter-treasury-p0162",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-arsenius-006",
+      "role": "illumination"
+    },
+    {
+      "id": "silouan-p0354",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0165",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Mark the Monk, a fifth-century ascetic writer, tells what he has seen in On the Spiritual Law. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge in the Philokalia; there knowledge means spiritual knowledge of God, not book learning. St Arsenius the Great, a learned man of the imperial court at Constantinople who fled to the desert of Scetis and died about 449, appears in the Sayings of the Desert Fathers. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos who had been a peasant with little schooling, writes in the notes gathered by his disciple. Elder Thaddeus of Vitovnica (1914-2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives. Sobriety, in Silouan's words, is the watchfulness the Fathers call nepsis: a mind awake and attentive before God.",
+  "meditation": {
+    "meanings": {
+      "mark-law-81": "Unlearned people who worked with humility became wiser than the learned, but one who prided himself on his lack of learning fell into arrogance.",
+      "peter-treasury-p0162": "The purer a person is, the more clearly he sees his sins, and the more spiritual knowledge he has, the more he thinks himself ignorant.",
+      "ward-arsenius-006": "Arsenius, with all his Latin and Greek education, said that he did not know even the alphabet of the unlettered Egyptian monk whom he consulted about his thoughts.",
+      "silouan-p0354": "To know the Lord we need not wealth or learning but obedience, sobriety, a humble spirit and love for others, and then the Lord makes Himself known.",
+      "thaddeus-p0165": "Heavenly mysteries are revealed in proportion to a person's humility, and the meek are given a spiritual understanding of all things."
+    },
+    "paragraphs": [
+      "St Mark the Monk tells what he has seen. Unlearned people worked with humility and became wiser than those who are wise. Then he adds a warning: another unlearned man, hearing them praised, did not imitate their humility but prided himself on his ignorance, and was gripped by arrogance. The gift is given to humility, not to a lack of schooling. St Peter of Damaskos explains the strange arithmetic of the spiritual life. The greater one's purity, the more clearly one sees how much one sins; the more spiritual knowledge one has, the more one thinks oneself ignorant; and the one who is ignorant of his own ignorance thinks he knows the most. St Arsenius shows this in his own person. He had been a man of great learning at the imperial court, and yet he went to an old Egyptian peasant to ask about his thoughts. When someone wondered at it, he said that he had been taught Latin and Greek but did not know even the alphabet of this peasant. St Silouan, himself a peasant, says what that alphabet is: we need neither wealth nor learning to know the Lord, but must be obedient and sober, have a humble spirit and love our fellow men, and the Lord of His own accord will make Himself known. Elder Thaddeus gives the measure: the heavenly mysteries are revealed in proportion to the degree of a person's humility.",
+      "The Psalm says who it is that God teaches: [[s1]]. And the Lord gave thanks to His Father for exactly what Mark, Arsenius and Silouan describe: [[s2]]. The babes of the Gospel are not those who scorn learning, as Mark warns, but those who come to God as children, with nothing to defend.",
+      "Some of us have studied much, and some have studied little. Neither is the measure. In a parish, a family or a hospital ward there is often someone, unnoticed by others, who knows God simply and deeply, and it is a grace to ask such a person for a word."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 24:9",
+        "tr": "brenton",
+        "quote": "The meek will he guide in judgment: the meek will he teach his ways",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 11:25",
+        "tr": "rsv",
+        "quote": "I thank thee, Father, Lord of heaven and earth, that thou hast hidden these things from the wise and understanding and revealed them to babes",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whom do I overlook whose simple faith could teach me something today, if I humbly asked?",
+  "coherence": {
+    "agreement": "Spiritual wisdom is given to humility, not to learning: the humble unlearned grow wiser than the wise, the more one truly knows the more ignorant one feels, Arsenius sought counsel from a peasant, and the Lord reveals Himself to the humble in proportion to their humility.",
+    "roles": {
+      "core": "St Mark states it: ignorant people who worked with humility became wiser than the wise, while one proud of his ignorance gained nothing.",
+      "deepening": "St Peter goes deeper: the greater one's purity and knowledge, the more one sees one's sins and one's ignorance.",
+      "illumination": "Abba Arsenius illuminates it: educated in Latin and Greek, he did not know the alphabet of the Egyptian peasant he consulted.",
+      "application": "St Silouan applies it: we need not wealth or learning to know the Lord, only obedience, sobriety, humility and love.",
+      "encouragement": "Elder Thaddeus encourages: heavenly mysteries are revealed in proportion to a person's humility."
+    },
+    "no_distortion": "'Knowledge' in Peter and Silouan is spiritual knowledge of God (knowledge-gnosis); Arsenius's 'alphabet' is the same spiritual wisdom set against book learning.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about humility as the way to the knowledge of God.",
+        "agreement": "Consistent.",
+        "progression": "Statement, paradox, story, practice, promise.",
+        "voices": "5 different Fathers; 3 era buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Sayings of comparable tone, 278 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All say God reveals Himself and wisdom to the lowly.",
+        "agreement": "Peter's and Silouan's 'knowledge' are both gnosis; consonant.",
+        "progression": "Mark's anecdote is a weak core, but Peter's paradox, Arsenius's peasant, Silouan's counsel and Thaddeus's promise build.",
+        "voices": "Five Fathers, three buckets; two moderns adjacent at the end.",
+        "fit": "Even tone; 41-66 words, 278 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Mark (Law 81: 'ignorant' = unlearned, read in context), Peter of Damaskos, Arsenius 6, Silouan (peasant with little schooling, correct), Thaddeus. Meditation keeps Mark's warning that the gift is to humility, not to lack of learning. Verses checked: Ps 24:9 Brenton, Mt 11:25 RSV. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

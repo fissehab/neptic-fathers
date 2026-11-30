@@ -1,0 +1,63 @@
+{
+  "id": "theognostos-practice-030",
+  "status": "published",
+  "use": "main",
+  "saint": "theognostos",
+  "speaker": null,
+  "work": "theognostos-practice",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 30,
+    "paragraph": null,
+    "abba": null,
+    "label": "30"
+  },
+  "excerpt": {
+    "text": "Do not try to attain dispassion prematurely and you will not suffer what Adam suffered when he ate too soon from the tree of spiritual knowledge (cf. Gen. 3:6). But patiently labor on, with constant entreaty and self-control in all things; and if by means of self-reproach and the utmost humility you keep the ground you have won, you will then in good time receive the grace of dispassion.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 365,
+      "pdf": 596,
+      "scheme": "printed",
+      "printed_end": 365
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not grasp at dispassion too soon; labour patiently in humility, and it will be given in time.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "haste",
+    "dispassion"
+  ],
+  "day_themes": [
+    "dispassion",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

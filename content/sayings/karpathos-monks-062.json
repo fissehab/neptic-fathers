@@ -1,0 +1,63 @@
+{
+  "id": "karpathos-monks-062",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-monks",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 62,
+    "paragraph": null,
+    "abba": null,
+    "label": "62"
+  },
+  "excerpt": {
+    "text": "Peter was first given the keys, but then he was allowed to fall into the sin of denying Christ; and so his pride was humbled by his fall. Do not be surprised, then, if after receiving the keys of spiritual knowledge you fall into various evil thoughts. Glorify our Lord, for He alone is wise: through setbacks of this kind He restrains the presumption that we tend to feel because of our advance in the knowledge of God. Trials and temptations are the reins whereby God in His providence restrains our human arrogance.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 312,
+      "pdf": 217,
+      "scheme": "printed",
+      "printed_end": 312
+    }
+  },
+  "source_note": null,
+  "teaching": "God lets those advancing in knowledge stumble, as He let Peter fall, to rein in their presumption.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "after-a-fall",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "use-of-temptations"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

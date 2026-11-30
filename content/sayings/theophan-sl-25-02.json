@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-25-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 25"
+  },
+  "excerpt": {
+    "text": "However, having reached maturity, and seeing the good things within ourselves, we often get conceited about them, or we ascribe them to ourselves. Instead, all that is good within us should be attributed to the grace of God, which remakes everything that is natural within us, and gives much directly from itself.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 123,
+      "pdf": 125,
+      "scheme": "printed",
+      "printed_end": 123
+    }
+  },
+  "source_note": null,
+  "teaching": "Every good thing we find in ourselves should be credited to God's grace, not to ourselves.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "grace",
+    "pride-and-vainglory"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "grace-and-effort"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

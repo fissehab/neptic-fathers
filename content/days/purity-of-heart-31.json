@@ -1,0 +1,139 @@
+{
+  "id": "purity-of-heart-31",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Fear That Opens the Door of Love",
+  "theme": "purity-of-heart",
+  "day_theme": "fear-of-god",
+  "sayings": [
+    {
+      "id": "climacus-ladder-25-29",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-051-30",
+      "role": "deepening"
+    },
+    {
+      "id": "shenouda-rep-p0112",
+      "role": "illumination"
+    },
+    {
+      "id": "silouan-p0334",
+      "role": "application"
+    },
+    {
+      "id": "macarius-hom-12-18",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St John Climacus, abbot of Sinai in the seventh century, writes in the twenty-fifth step of The Ladder of Divine Ascent, on humility. St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh, writes in his Ascetical Homilies. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria, writes in The Life of Repentance and Purity. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks in the book about him by his disciple Archimandrite Sophrony. The Fifty Spiritual Homilies have come down under the name of St Macarius the Egyptian; their author was a monk of the late fourth or early fifth century. The fear of the Lord here is reverent awe, which grows into love; it is not servile dread. The knowledge of the truth means knowing God Himself, not learning about Him.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-25-29": "Whoever has come to know himself has gained an understanding of the fear of the Lord, and whoever walks in that fear has reached the door of love.",
+      "isaac-hom-051-30": "We should fear God out of love for Him and not because of a reputation for severity, and love Him not only for what He will give but for what we have already received.",
+      "shenouda-rep-p0112": "God shows us our own condition like a mirror: the repentant see Him in His goodness, and the reckless see Him in His severity.",
+      "silouan-p0334": "The soul that knows God should submit to His will in all things and live before Him in love, because He is love, and in awe, lest we grieve Him by an evil thought.",
+      "macarius-hom-12-18": "Those who serve God eagerly out of zeal, faith and love are brought by that service, in time, to the knowledge of the truth, and the Lord shows Himself to their souls."
+    },
+    "paragraphs": [
+      "St John Climacus gives the teaching as a road in two stages: whoever has come to know himself has gained an understanding of the fear of the Lord, and whoever has walked by the aid of this fear has reached the door of love. Self-knowledge, fear and love are not rivals but steps. St Isaac shows what kind of fear leads to that door. Fear God out of love for Him, and not because of the reputation for severity that has been given Him; and love Him as you ought, not only for what He will give you in the future, but for what we have already received. Pope Shenouda gives an image that explains why God may seem severe. A mirror shows a smiling face at one time and a sad or angry one at another, though it is the same mirror; so when we look at the face of God, we see our own inner condition. If we have repented, we see Him in His goodness; if we are reckless, we see Him in His severity. St Silouan joins the two into a single way of life: the soul that has come to know God lives before Him in awe and love, in love because the Lord is love, in awe because we must take care not to grieve Him by some evil thought. St Macarius ends with a promise. Those who give themselves to serve, doing all things eagerly out of zeal and faith and the love of God, are brought by that very service, in time, into the knowledge of the truth; the Lord is made manifest to their souls and teaches them the ways of the Holy Spirit.",
+      "A psalm of David says what Pope Shenouda's mirror shows: [[s1]]. God does not change; the one who looks at Him does. And the second psalm joins awe and joy in a single command: [[s2]]. This is St Silouan's way of awe and love together. The trembling is real, but it is the trembling of joy before One who is holy, and it leads, as St John says, to the door of love."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 17:26-27",
+        "tr": "brenton",
+        "quote": "With the holy thou wilt be holy; and with the innocent man thou wilt be innocent. And with the excellent man thou wilt be excellent; and with the perverse thou wilt shew frowardness.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 2:11",
+        "tr": "brenton",
+        "quote": "Serve the Lord with fear, and rejoice in him with trembling.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "If God seems severe or distant to me today, will I look first at my own heart and turn to Him in repentance?",
+  "coherence": {
+    "agreement": "Self-knowledge leads to the fear of God and fear to the door of love; we fear God out of love, see Him as the mirror of our state, live before Him in awe and love, and loving service brings the soul to know Him.",
+    "roles": {
+      "core": "St John Climacus gives the teaching: self-knowledge brings understanding of the fear of the Lord, and walking in that fear leads to the door of love.",
+      "deepening": "St Isaac deepens it: fear God out of love, not for His reputation of severity; love Him for what we have received as well as for what is to come.",
+      "illumination": "Pope Shenouda gives the image: God is like a mirror; the repentant see His goodness, the reckless His severity.",
+      "application": "St Silouan gives the practice: live before God in awe and love, love because He is love, awe lest we grieve Him by an evil thought.",
+      "encouragement": "St Macarius encourages: those who serve with zeal, faith and love are brought in time to know the truth, and the Lord shows Himself to them."
+    },
+    "no_distortion": "'Fear' and 'awe' are the fear of God throughout, which grows into love; Shenouda's 'severity' is how God appears to the unrepentant, not a change in God; Macarius's 'knowledge' is knowledge of God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about the fear of God ripening into love.",
+        "agreement": "Consistent.",
+        "progression": "Ladder, motive, mirror, practice, promise.",
+        "voices": "5 different Fathers (john-climacus, isaac-syrian, shenouda-iii, silouan, macarius-homilies); 4 era buckets (egyptian-desert, modern, sinai-palestine, syriac).",
+        "fit": "262 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Fear opening to love; Shenouda's mirror and Macarius's service are near.",
+        "agreement": "No tension.",
+        "progression": "Acceptable.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "34-83 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked Climacus Step 25, Isaac, Shenouda's mirror (God does not change; we do), Silouan, Macarius; fear leads to love, not servile dread. Verses checked: Ps 17:26-27, Ps 2:11 (Brenton). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

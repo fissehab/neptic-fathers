@@ -1,0 +1,140 @@
+{
+  "id": "love-40",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Perfume Cannot Live in Mud",
+  "theme": "love",
+  "day_theme": "remembrance-of-wrongs",
+  "sayings": [
+    {
+      "id": "thalassios-love1-016",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0066-b",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-09-10",
+      "role": "illumination"
+    },
+    {
+      "id": "maximos-love3-090",
+      "role": "application"
+    },
+    {
+      "id": "ward-macarius-great-036",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Thalassios, a seventh-century abbot in Libya and friend of St Maximos the Confessor, writes in his texts On Love, Self-control and Life in accordance with the Intellect in the Philokalia. Elder Thaddeus of Vitovnica (1914–2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives. St John Climacus, abbot of Sinai in the seventh century, writes in Step 9 of The Ladder of Divine Ascent, on remembrance of wrongs. St Maximos the Confessor (about 580–662) writes in his Four Hundred Texts on Love. St Macarius the Great (about 300–390), the founding father of the monks of Scetis, speaks in the alphabetical collection of the Sayings of the Desert Fathers. Remembrance of wrongs, or rancour, is the passion of holding on to injuries; St John's Prayer of Jesus may be read as the prayer the Lord taught, whose forgive us as we forgive cannot be said with a grudge, or as the Jesus Prayer, Lord Jesus Christ, Son of God, have mercy on me.",
+  "meditation": {
+    "meanings": {
+      "thalassios-love1-016": "As perfume is not found in mud, so the fragrance of love is not found in the soul of one who holds a grudge.",
+      "thaddeus-p0066-b": "The Lord commands us to love and pray for our enemies for our own sake, since as long as we bear grudges we have no peace.",
+      "climacus-ladder-09-10": "Remembrance of wrongs twists the words of Scripture to fit its own views, and it is put to shame by the Prayer of Jesus, which cannot be said with it.",
+      "maximos-love3-090": "Praying for the one we resent separates the resentment from the memory of the wrong, and when we become loving towards him the passion is wiped from the soul; and gentleness towards one who resents us can free him from it.",
+      "ward-macarius-great-036": "Remembering men's wrongs destroys the power of the remembrance of God, but remembering the evil deeds of the demons makes us invulnerable."
+    },
+    "paragraphs": [
+      "St Thalassios needs only one image. Perfume is not found in mud, nor the fragrance of love in the soul of a man who holds a grudge. Elder Thaddeus shows that the command which seems hardest is a mercy to us. Why does the Lord tell us to love our enemies and pray for them? Not for their sake, he says, but for ours: as long as we bear grudges and dwell on how someone offended us, we will have no peace. St John Climacus uncovers how cunning the grudge is. Remembrance of wrongs makes itself an interpreter of Scripture, adjusting the words of the Spirit to its own views; it is put to shame by the Prayer of Jesus, which cannot be said alongside it. St Maximos gives the cure. If you harbour rancour against anybody, pray for him, and prayer will separate your resentment from the memory of the wrong; when you have become loving and compassionate towards him, the passion is wiped from your soul. And if someone holds rancour against you, be pleasant, humble and agreeable with him, and you will help free him from it. St Macarius the Great turns memory to its true use. If we keep remembering the wrongs men have done us, we destroy the power of the remembrance of God; if we remember instead the evil deeds of the demons, we shall be invulnerable.",
+      "A psalm of pilgrims going up to Jerusalem uses St Thalassios's own image of fragrance for brothers living at peace: [[s1]]. The holy oil of Aaron's anointing runs down over the whole man, and love does the same in a soul that has been cleared of grudges. St Paul gives the reason not to wait: [[s2]]. A grudge is an anger that has been allowed to stay overnight, and then another night, until it has settled in.",
+      "We carry old grievances into very ordinary places: the family table, the office, the parish hall. St John's test can be tried today. Say the Lord's Prayer, or the Jesus Prayer, with that person in mind. If the words stick, the grudge is still there; then, as St Maximos counsels, pray for him by name, and keep praying."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 132:1-2",
+        "tr": "brenton",
+        "quote": "See now! what is so good, or what so pleasant, as for brethren to dwell together? It is as ointment on the head, that ran down to the beard, even the beard of Aaron",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Eph 4:26",
+        "tr": "rsv",
+        "quote": "do not let the sun go down on your anger",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is there an old grudge I keep returning to, and will I pray for that person by name today?",
+  "coherence": {
+    "agreement": "Love cannot live in a heart that holds grudges; the grudge robs us of peace, twists Scripture and stops the Jesus Prayer, but prayer for the one we resent heals it and turns our watch against the demons instead.",
+    "roles": {
+      "core": "St Thalassios gives the teaching: perfume is not found in mud, nor love in a rancorous soul.",
+      "deepening": "Elder Thaddeus gives the reason for the command: it is for our own sake, since grudges leave us no peace.",
+      "illumination": "St John Climacus lights its subtlety: rancour bends Scripture to its views and cannot be said with the Jesus Prayer.",
+      "application": "St Maximos gives the practice: pray for the one you resent until you become loving toward him.",
+      "encouragement": "St Macarius encourages: remember the demons' wrongs rather than men's, and you will be invulnerable."
+    },
+    "no_distortion": "Remembrance of wrongs is the passion of rancour; Macarius's 'remembrance of God' is prayerful mindfulness of God, which the grudge destroys.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on the grudge and its cure.",
+        "agreement": "Consistent.",
+        "progression": "Image, reason, effect, cure, promise.",
+        "voices": "Byzantium twice, modern, Sinai, Egypt.",
+        "fit": "Short and long sayings mixed."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on rancour and remembrance of wrongs.",
+        "agreement": "Consonant.",
+        "progression": "Thalassios's image, Thaddeus's reason, Climacus on distorted Scripture, Maximos's practice, Macarius's invulnerability.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 223 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Climacus 9.10 read in setting (Moore, pdf 47): 'the Prayer of Jesus which cannot be said with it' in this step on remembrance of wrongs is widely read as the Lord's Prayer ('forgive us as we forgive'), not only the Jesus Prayer; the context note, the meaning and the practice paragraph had identified it solely as the Jesus Prayer - now give both readings and the practice names both prayers. Verses: Ps 132:1-2 Brenton (133:1-2); Eph 4:26 RSV - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

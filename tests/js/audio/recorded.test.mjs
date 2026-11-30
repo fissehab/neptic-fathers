@@ -9,7 +9,7 @@ import { buildPlaylist, sourcesFor, hasRecording, normaliseCues, cueMismatch } f
 import { silentWav } from "../../../app/js/audio/cache.js";
 import * as st from "../../../app/js/core/speechtext.js";
 import { makeEnv, toneWav, wavDuration, flush, loadPronunciations } from "./_helpers.mjs";
-import { makeContent } from "./_fixtures.mjs";
+import { makeContent, addFiveDay, FIVE_DAY, FIVE_IDS } from "./_fixtures.mjs";
 
 const BASE = "https://example.test/neptic-fathers/";
 const pron = loadPronunciations();
@@ -290,4 +290,50 @@ test("a file that fails to load falls back to the device voice for that part", a
   assert.equal(h.synth.log.length, 3);
   assert.match(h.synth.log[0].text, /^From Unseen Warfare, edited by/);
   assert.equal(h.p.state, "idle");
+});
+
+// A five-saying day (Addendum H): files for the intro, s1, s3, s5 and the notes; s2 and s4 use the device voice.
+function recordedFive() {
+  const content = addFiveDay(makeContent());
+  st.configure({ content, pronunciations: pron });
+  const full = st.segments({ kind: "day", id: FIVE_DAY }, "full");
+  const files = {};
+  const add = (rel, seconds, freq, blocks) => {
+    const f = toneFile(path.basename(rel), seconds, freq);
+    files[BASE + rel] = f.bytes;
+    return { src: rel, sha256: f.sha256, duration: seconds, voice: "test-tone", cues: cuesFor(full, blocks, seconds) };
+  };
+  content.days[FIVE_DAY].audio.intro = add(`audio/${FIVE_DAY}-intro.55555555.wav`, 1.0, 330, ["theme"]);
+  [0, 2, 4].forEach((i) => {
+    content.sayings[FIVE_IDS[i]].audio = add(`audio/${FIVE_IDS[i]}.6666666${i}.wav`, 1.5, 440 + 20 * i, [`s${i + 1}`]);
+  });
+  content.days[FIVE_DAY].audio.notes = add(`audio/${FIVE_DAY}-notes.77777777.wav`, 3.0, 550, ["context", "meditation", "question"]);
+  return { content, files, full };
+}
+
+test("five-saying day: sources and playlist cover s1..s5, gaps between all five", () => {
+  const { content, full } = recordedFive();
+  const t = { kind: "day", id: FIVE_DAY };
+  assert.deepEqual(Object.keys(sourcesFor(t, "sayings", content)).sort(), ["s1", "s3", "s5", "theme"]);
+  const items = buildPlaylist(t, "full", full, content, BASE);
+  assert.deepEqual(items.map((i) => i.type + (i.blocks ? `(${i.blocks.join(",")})` : "")),
+    ["file(theme)", "gap", "file(s1)", "gap", "speech", "gap", "file(s3)", "gap", "speech", "gap", "file(s5)", "gap",
+      "file(context,meditation,question)"]);
+  assert.deepEqual(items.filter((i) => i.type === "gap").map((g) => g.ms), [1000, 1500, 1500, 1500, 1500, 1500]);
+  const sayingsOnly = buildPlaylist(t, "sayings", st.segments(t, "sayings"), content, BASE);
+  assert.deepEqual(sayingsOnly.at(-1).blocks, ["s5"]);
+});
+
+test("five-saying day: the full lesson plays every segment in order; the device voice reads s2 and s4", async () => {
+  const rc = recordedFive();
+  const h = player(rc);
+  h.p.play({ kind: "day", id: FIVE_DAY }, "full");
+  await run(h, 150000);
+  assert.equal(h.p.state, "idle");
+  const want = rc.full.filter((s) => s.kind === "speech").map((s) => `${s.block}:${s.seg}`);
+  assert.deepEqual(h.log.segs, want);
+  assert.ok(want.some((k) => k.startsWith("s5:")));
+  const spoken = h.synth.texts.map((t) => (/^The second saying/.test(t) ? "s2" : /^The fourth saying/.test(t) ? "s4" : null)).filter(Boolean);
+  assert.deepEqual(spoken, ["s2", "s4"]);
+  assert.ok(h.audios[0].history.includes(BASE + `audio/${FIVE_IDS[4]}.66666664.wav`));
 });

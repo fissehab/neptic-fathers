@@ -1,0 +1,61 @@
+{
+  "id": "maximos-love4-030",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 30,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.30"
+  },
+  "excerpt": {
+    "text": "If a brother happens to be tempted and persists in insulting you, do not be driven out of your state of love, even though the same evil demon troubles your mind. You will not be driven out of that state if, when abused, you bless; when slandered, you praise; and when tricked, you maintain your affection. This is the way of Christ’s philosophy: if you do not follow it you do not share His company.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 103,
+      "pdf": 333,
+      "scheme": "printed",
+      "printed_end": 104
+    }
+  },
+  "source_note": null,
+  "teaching": "When insulted, bless; when slandered, praise; this is Christ's way and keeps us in love.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "non-retaliation",
+    "love-of-enemies"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

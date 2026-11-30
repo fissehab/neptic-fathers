@@ -2,21 +2,29 @@
   "id": "holyweek-4",
   "status": "published",
   "kind": "holy-week",
-  "title": "Peter's Tears, Not Judas' Despair",
+  "title": "Holy Wednesday: Tears That Wash the Feet",
   "theme": "repentance",
-  "day_theme": "hope-against-despair",
+  "day_theme": "tears-and-mourning",
   "sayings": [
     {
       "id": "karpathos-monks-085",
       "role": "core"
     },
     {
-      "id": "matthew-prayer-p0249",
+      "id": "matthew-prayer-p0215",
       "role": "deepening"
     },
     {
-      "id": "isaac-hom-025-08",
+      "id": "theoliptos-innerwork-p0180",
+      "role": "illumination"
+    },
+    {
+      "id": "evagrios-prayer-005",
       "role": "application"
+    },
+    {
+      "id": "climacus-ladder-07-45",
+      "role": "encouragement"
     }
   ],
   "feast_for": null,
@@ -24,54 +32,49 @@
   "seasons": [
     "great-lent"
   ],
-  "context_note": "St John of Karpathos, an ascetic writer probably of the seventh century, wrote one hundred texts to encourage monks in India who had written to him; they are in the first volume of the Philokalia. Fr Matthew the Poor, a twentieth-century Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life, in his chapter on spiritual languor, of the dark seasons of prayer. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, warns against despair in his Ascetical Homilies.",
+  "context_note": "St John of Karpathos, an ascetic writer probably of the seventh century, wrote his hundred texts to encourage monks in India who had written to him; they are in the Philokalia. Fr Matthew the Poor (†2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, speaks of tears in Orthodox Prayer Life. St Theoliptos (†c. 1322), metropolitan of Philadelphia in Asia Minor and a teacher of St Gregory Palamas, writes On Inner Work in Christ. Evagrios of Pontus (†399), a learned monk of Kellia, wrote the treatise On Prayer. St John Climacus, the seventh-century abbot of Sinai, writes in Step 7 of The Ladder, on mourning. Compunction is the piercing of the heart by sorrow for sin and by longing for God. On this day the Church remembers the woman who anointed the Lord before His burial, and Judas, who agreed to betray Him.",
   "meditation": {
     "meanings": {
-      "karpathos-monks-085": "To lose hope is worse than to sin: Judas despaired and hanged himself, while Peter, after a terrible fall, rose and wept bitter tears.",
-      "matthew-prayer-p0249": "In the trial of spiritual darkness, trust, faith and love may vanish from sight, but they are preserved in the depths of the soul and will spring up again.",
-      "isaac-hom-025-08": "Beware of despair, for we serve not a tyrant but a kind Lord who has given us everything."
+      "karpathos-monks-085": "Despair is worse than sin: Judas despaired and hanged himself, while Peter, after a terrible fall, rose again with bitter tears from a contrite heart.",
+      "matthew-prayer-p0215": "When words fail, the heart speaks in tears, a language every soul understands, the consolation of the oppressed and the sign of repentance.",
+      "theoliptos-innerwork-p0180": "As a footprint in snow melts in sun or rain, the memory of past sins is effaced when, through prayer and tears of compunction, Christ rises in the heart.",
+      "evagrios-prayer-005": "First pray for the gift of tears, so that sorrow may tame what is savage in the soul, and confess your sins to the Lord to receive His forgiveness.",
+      "climacus-ladder-07-45": "God wants us not to mourn from sorrow but to rejoice in Him with spiritual laughter; when sin is removed, tears of sorrow are needed no more."
     },
     "paragraphs": [
-      "On this Wednesday the Church remembers the betrayal agreed by Judas, and St John of Karpathos sets him beside St Peter. Losing hope, he says, is more serious than sinning. Judas, inexperienced in spiritual warfare, was overwhelmed by despair and went and hanged himself; Peter, though brought down by a terrible fall, was not broken, but leapt up and wept bitter tears from a contrite and humbled heart. Fr Matthew the Poor speaks to those who feel their faith has faded in a time of darkness. Trust may fade from view but is never lost, faith may halt but does not end, and love may sink out of sight yet be kept in the depths of the soul, to spring up when the trial is over. St Isaac gives the reason despair has no ground: we do not serve a tyrant but a kind Lord who, taking nothing from us, has given us everything.",
-      "The Gospel tells the end of Peter's denial in one line: [[s1]]. His tears were not despair but the beginning of his return, and after the Resurrection the Lord restored him, asking three times for his love [[s3]]. The Psalmist gives the ground of that hope: [[s2]]. The Fathers do not make light of Judas' betrayal, yet they see that it was despair that closed the door against mercy. In these days of the Passion, the question is about the moment after a fall."
+      "Holy Wednesday sets two figures side by side: the woman who poured out her ointment on the Lord, and Judas, who went out to sell Him. St John of Karpathos names what divided Judas from Peter. It is more serious to lose hope than to sin. Judas, unpractised in spiritual warfare, was reduced to despair and hanged himself, while Peter, brought down by a terrible fall, was not broken, but leapt up and shed bitter tears from a contrite and humbled heart. Fr Matthew the Poor speaks of what such tears are. When the tongue fails, the heart speaks and the eyes shed tears, a language that speaks in all languages, the comfort of the weary and the sign of regret. St Theoliptos shows what they do: as a footprint in the snow vanishes when the sun shines or the rain falls, so the memories of self-indulgence are effaced when, through prayer and tears of compunction, Christ rises in the heart. Evagrios tells us to begin by asking. First pray for the gift of tears, that through sorrow what is savage in the soul may be tamed, and having confessed your transgressions to the Lord you will receive forgiveness from Him. St John Climacus shows where these tears lead. God does not ask that we mourn from sorrow of heart, but that out of love for Him we rejoice with spiritual laughter; once sin is removed, the tear of sorrow is no more needed than a bandage where there is no wound.",
+      "Of the woman who wept at His feet the Lord said: [[s1]]. Her tears were love, and love found forgiveness. The Orthodox hymns of this day, above all the hymn of St Kassiani, join her to the woman who anointed Him for His burial, and set both against Judas, who kept the purse and lost hope. The Psalmist gives the promise that St John Climacus also holds out: [[s2]].",
+      "Tears do not come to order, and the Fathers do not ask us to produce them. They ask us not to despair after a fall, to confess it to the Lord and to ask Him for the gift. For someone who has hurt a husband or a child with a harsh word, or who has gone back once more to the same sin, the way is Peter's: to weep if God gives tears, and to come back."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Matt 26:75",
+        "ref": "Luke 7:47",
         "tr": "rsv",
-        "quote": "And he went out and wept bitterly",
+        "quote": "her sins, which are many, are forgiven, for she loved much",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Ps 129:7",
+        "ref": "Ps 125:5",
         "tr": "brenton",
-        "quote": "Let Israel hope in the Lord: for with the Lord is mercy, and with him is plenteous redemption",
+        "quote": "They that sow in tears shall reap in joy",
         "allusion_keywords": null
-      },
-      {
-        "id": "s3",
-        "ref": "John 21:17",
-        "tr": "rsv",
-        "quote": null,
-        "allusion_keywords": [
-          "do you love me",
-          "Feed my sheep"
-        ]
       }
     ],
     "fathers": []
   },
-  "question": "When I fall today, will I turn back to God with tears and hope instead of hiding in discouragement?",
+  "question": "After my next fall, will I turn to the Lord at once in sorrow and hope instead of despair?",
   "coherence": {
-    "agreement": "Judas fell by despair, Peter rose by tears; in the dark trial trust and love may sink from sight but are never lost, so no one despairs, for we serve a kind Lord.",
+    "agreement": "On the night when the sinful woman wept at Christ's feet and Judas went out, the Fathers teach that tears of repentance, not despair, are our way: tears speak what words cannot, efface sin as Christ rises in the heart, are to be asked for, and end in joy.",
     "roles": {
-      "core": "St John of Karpathos gives the core: losing hope is worse than sin; Judas despaired, Peter wept and rose.",
-      "deepening": "Fr Matthew deepens it: trust may fade from view but is never lost; faith may halt but never ends, and love rises again at the end of the trial.",
-      "application": "St Isaac applies it: beware of despair, for you do not serve a tyrant but a kind Lord."
+      "core": "St John of Karpathos sets the two disciples of this night side by side: Judas fell into despair, Peter rose through bitter tears of a contrite heart.",
+      "deepening": "St Matthew the Poor shows what those tears are: when the tongue fails the heart speaks in tears, the sign of regret and the covenant of redemption.",
+      "illumination": "St Theoliptos gives the image: as footprints in snow melt in sun or rain, the marks of sin are effaced when through prayer and tears Christ rises in the heart.",
+      "application": "Evagrios gives the practice: first pray for the gift of tears, and confess your sins to the Lord to receive forgiveness.",
+      "encouragement": "St John Climacus consoles: God does not want mourning for its own sake but the joy of love; when the wound is healed, the bandage of tears is no longer needed."
     },
-    "no_distortion": "'Despair' in all three is loss of hope in God's mercy; Matthew's 'trial' is spiritual darkness, not sin.",
+    "no_distortion": "'Tears' throughout are tears of compunction (repentance), never tears of despair or self-pity; Climacus does not despise tears but shows their end in joy once sin is removed.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
@@ -79,11 +82,11 @@
       "voices": 5,
       "fit": 5,
       "why": {
-        "same_teaching": "All three are about Judas' despair against Peter's hope.",
-        "agreement": "They agree without strain.",
-        "progression": "Contrast of Judas and Peter, the hidden endurance of faith, encouragement to hope.",
-        "voices": "Byzantine, modern Coptic and Syriac voices.",
-        "fit": "Similar tone; Isaac's line closes briefly."
+        "same_teaching": "All five are about tears of repentance.",
+        "agreement": "Peter's tears, their language, their power, the prayer for them, and their end in joy agree.",
+        "progression": "Example, meaning, image, practice, consolation.",
+        "voices": "Byzantium, modern Egypt, Egypt and Sinai.",
+        "fit": "Balanced in length and tone; 303 words."
       }
     },
     "reviewer": {
@@ -91,13 +94,13 @@
       "agreement": 5,
       "progression": 5,
       "voices": 5,
-      "fit": 4,
+      "fit": 5,
       "why": {
-        "same_teaching": "All three are about hope against despair.",
-        "agreement": "Consistent; Matthew's 'trust may fade but is never lost' fits Peter's recovery.",
-        "progression": "Judas and Peter, then hope hidden in trial, then 'you serve a kind Lord'.",
-        "voices": "Three different Fathers (john-karpathos, matthew-poor, isaac-syrian); 3 era buckets (byzantine-neptic, modern, syriac).",
-        "fit": "Isaac is short."
+        "same_teaching": "All on tears of compunction; Judas and Peter tie it to Holy Wednesday.",
+        "agreement": "Consistent; tears are compunction throughout.",
+        "progression": "Peter's tears versus Judas's despair; the language of tears; footprints melting; pray for tears; joy beyond mourning. Excellent.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "34-89 words; even."
       }
     }
   },
@@ -105,41 +108,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. John of Karpathos 85, Matthew the Poor ch. 15 (his own text, before the 'Sayings of the Fathers' section) and Isaac Hom. 25 read in context. Holy Wednesday's remembrance of Judas's betrayal is correct for both the Byzantine and the Coptic use. Matt 26:75, Ps 129:7 and John 21:17 (allusion) verified. | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Matt 26:75 and John 21:17 RSV ('do you love me'). Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Liturgy: Holy Wednesday commemorates the woman who anointed the Lord before His burial and Judas's bargain; the hymn of St Kassiani (Matins of Holy Wednesday) indeed joins the sinful woman of Luke 7 (tears, hair, feet) to the myrrh-bearing before the burial, and the day's hymns set her against Judas: correct. Corrected 'sets two disciples side by side' (the woman and Judas) to 'two figures'. John of Karpathos 85 (Judas despaired, Peter wept), Theoliptos (†c. 1322, teacher of Palamas), Evagrios (named without 'St', correct), Climacus 7.45, Matthew the Poor p.215 (modern, deepening): meanings faithful; Matthew's 'expiation of sins' not taken up in our words. Third paragraph explicitly says tears are not produced to order: safe for readers who cannot weep. Verses: Luke 7:47 (RSV), Ps 125:5 (Brenton).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": false
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest"
+        "by": "T6",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
       }
     ]
   },

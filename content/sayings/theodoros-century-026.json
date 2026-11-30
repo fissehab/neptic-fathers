@@ -1,0 +1,62 @@
+{
+  "id": "theodoros-century-026",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 26,
+    "paragraph": null,
+    "abba": null,
+    "label": "26"
+  },
+  "excerpt": {
+    "text": "If you love Christ you must keep the passion of rancor far from your soul. You should on no account yield to feelings of hostility: rancor lurking in the heart is like fire hidden in stalks of dry flax. Rather you should pray fervently for anyone who has grieved you, and you should help him, if you have the means. By this action your soul will be delivered from death (cf. Tobit 4:10) and nothing will hinder your communion with God when you pray.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 19,
+      "pdf": 254,
+      "scheme": "printed",
+      "printed_end": 19
+    }
+  },
+  "source_note": null,
+  "teaching": "Keep rancor far from you; pray for and help the one who grieved you, and prayer will be unhindered.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "resentment",
+    "forgiveness-and-prayer"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 38.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

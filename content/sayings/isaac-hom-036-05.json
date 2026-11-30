@@ -1,0 +1,63 @@
+{
+  "id": "isaac-hom-036-05",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 36,
+    "paragraph": 5,
+    "abba": null,
+    "label": "36"
+  },
+  "excerpt": {
+    "text": "Truly, Lord, if we do not humble ourselves, Thou dost not cease to humble us. Real humility is the fruit of knowledge; and true knowledge, the fruit of trials.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 162,
+      "pdf": 278,
+      "scheme": "printed",
+      "printed_end": 162
+    }
+  },
+  "source_note": null,
+  "teaching": "If we do not humble ourselves God humbles us; humility grows from knowledge, and knowledge from trials.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "humility-and-knowledge-of-god",
+    "trials"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "use-of-temptations"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

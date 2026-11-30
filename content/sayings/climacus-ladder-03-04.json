@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-03-04",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": 4,
+    "abba": null,
+    "label": "Step 3.4"
+  },
+  "excerpt": {
+    "text": "As soon as the flame is burning within you, run; for you do not know when it will go out and leave you in darkness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 7,
+      "pdf": 7,
+      "scheme": "pdf-edition",
+      "printed_end": 7
+    }
+  },
+  "source_note": null,
+  "teaching": "While the flame of zeal burns within you, act at once, for you do not know when it will go out.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "repentance",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "zeal",
+    "haste"
+  ],
+  "day_themes": [
+    "fervour",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

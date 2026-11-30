@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0306-c",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. III, “On Humility”"
+  },
+  "excerpt": {
+    "text": "The Lord does not manifest Himself to the proud soul. All the books in the world will not help the proud soul to know the Lord, for her pride will not make way for the grace of the Holy Spirit, and God is known only through the Holy Spirit.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 306,
+      "pdf": 316,
+      "scheme": "printed",
+      "printed_end": 306
+    }
+  },
+  "source_note": null,
+  "teaching": "No amount of reading lets a proud soul know God, since pride shuts out the Spirit through whom alone God is known.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-and-knowledge-of-god",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "pride-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

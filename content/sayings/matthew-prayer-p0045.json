@@ -1,0 +1,58 @@
+{
+  "id": "matthew-prayer-p0045",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 2: Degrees of Prayer"
+  },
+  "excerpt": {
+    "text": "Merely meditating on the word of God in quietude and slowness for several times will surely end up with inflaming one’s heart. Thus, meditation is the first, formal link that connects sincere effort in prayer and worship with Gods gifts and his transcendent grace.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 45,
+      "pdf": 43,
+      "scheme": "printed",
+      "printed_end": 45
+    }
+  },
+  "source_note": null,
+  "teaching": "Slow, quiet, repeated meditation on God's word sets the heart on fire, linking our effort in prayer with God's grace.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "reading",
+    "warmth-of-heart"
+  ],
+  "day_themes": [
+    "grace-and-effort"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

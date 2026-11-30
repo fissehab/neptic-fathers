@@ -1,0 +1,63 @@
+{
+  "id": "evagrios-prayer-143",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 143,
+    "paragraph": null,
+    "abba": null,
+    "label": "143"
+  },
+  "excerpt": {
+    "text": "If it is only in times of adversity that you remember the Judge and how awe-inspiring and impartial He is, you have not yet learned 'to serve the Lord with fear and rejoice in Him with trembling' (Ps. 2:11). For even in a state of spiritual peace and blessedness you should still worship Him with reverence and awe.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 70,
+      "pdf": 40,
+      "scheme": "printed",
+      "printed_end": 70
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not remember the Judge only in trouble; worship Him with reverence even in peace.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "reverence",
+    "prosperity-and-adversity"
+  ],
+  "day_themes": [
+    "fear-of-god",
+    "reverence"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

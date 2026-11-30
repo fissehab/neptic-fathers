@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-042-13",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 42,
+    "paragraph": 13,
+    "abba": null,
+    "label": "42"
+  },
+  "excerpt": {
+    "text": "Do not be angry with me that I tell you the truth. You have never sought out humility with your whole soul. But if you wish, enter into its realm, and you will see how it disperses your wickedness. For in proportion to your humility you are given patience in your woes; and in proportion to your patience the burden of your afflictions is made lighter and you will find consolation; in proportion to your consolation, your love of God increases; and in proportion to your love, your joy in the Holy Spirit is magnified.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 212,
+      "pdf": 316,
+      "scheme": "printed",
+      "printed_end": 212
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility brings patience, patience lightens affliction and brings consolation, which increases love and joy in the Spirit.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "virtues-chain",
+    "patience-from-humility"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "patience"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

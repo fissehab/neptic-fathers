@@ -1,0 +1,60 @@
+{
+  "id": "evagrios-prayer-082",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 82,
+    "paragraph": null,
+    "abba": null,
+    "label": "82"
+  },
+  "excerpt": {
+    "text": "Pray gently and calmly, sing with understanding and rhythm; then you will soar like a young eagle high in the heavens.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 65,
+      "pdf": 36,
+      "scheme": "printed",
+      "printed_end": 65
+    }
+  },
+  "source_note": null,
+  "teaching": "Gentle, calm and attentive prayer and psalmody lift the soul high like a young eagle.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "quiet-prayer",
+    "attentive-psalmody"
+  ],
+  "day_themes": [
+    "psalmody",
+    "quiet-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

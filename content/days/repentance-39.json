@@ -1,0 +1,141 @@
+{
+  "id": "repentance-39",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Joyful sorrow, sweeter than honey",
+  "theme": "repentance",
+  "day_theme": "joyful-sorrow",
+  "sayings": [
+    {
+      "id": "isaac-hom-006-07",
+      "role": "core"
+    },
+    {
+      "id": "peter-treasury-p0119",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0149",
+      "role": "illumination"
+    },
+    {
+      "id": "theoliptos-innerwork-p0180-b",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-048-10",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "paschal"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, speaks from the sixth and the forty-eighth of his Ascetical Homilies. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge in the Philokalia. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. St Theoliptos of Philadelphia (about 1250–1322), a metropolitan in Asia Minor and a teacher of the young Gregory Palamas, writes in On Inner Work in Christ and the Monastic Profession. Mourning is godly sorrow for sin, which the Fathers call joyful sorrow because it carries consolation within it. The intellect, or nous, is the soul's power to know God; pure prayer is prayer in which it is turned wholly to God, free of images and wandering thoughts. Despondency, in St Isaac's image, is a passing heaviness.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-006-07": "A monk's wealth is the comfort that comes from mourning and the joy of faith shining in his mind, and the merciful man has mercy on all alike.",
+      "peter-treasury-p0119": "All bodily labours serve the purification of the intellect, but without inward grief it cannot be purified and united to God in pure prayer.",
+      "matthew-prayer-p0149": "Contrition cannot be described, only lived; words about it are bitter, but its taste is sweeter than honey.",
+      "theoliptos-innerwork-p0180-b": "Frequent prayer and fervent compunction efface old evil memories and imprint holy thoughts on the soul, and heartfelt contrition cuts away those memories like a razor.",
+      "isaac-hom-048-10": "As a small cloud covers the sun and the sun then shines more brightly, a little despondency may cover the soul, but the joy that follows is great."
+    },
+    "paragraphs": [
+      "St Isaac names the hidden riches of one who weeps for his sins: the comfort that comes of mourning, and the joy of faith that shines in the secret places of the mind. In the same breath he speaks of mercy, the mark of one who has mercy on all alike and makes no distinction between people. St Peter of Damaskos explains why mourning matters so much. Fasting, vigils, psalmody, spiritual reading and stillness are all directed toward the purification of the intellect; but without inward grief the intellect cannot be purified, and so cannot be united to God in pure prayer. Fr Matthew insists that this cannot be learned from description. Can anyone describe the sweetness of honey? The mind may delight in words, but the spirit delights only in living reality. Contrition is a reality to be lived; words about it are as bitter as gall, but its taste is sweeter than honey. St Theoliptos shows how it works within us. When we efface the memories of past deeds by frequent prayer and fervent compunction, holy images and thoughts are imprinted on the soul; heartfelt contrition, with the light that comes from constant mindfulness of God, cuts away evil memories like a razor. St Isaac returns at the end with an image from the sky. A small cloud can cover the disk of the sun, but when it has passed, the sun shines very brilliantly; so a little despondency may cover the soul, but the joy that follows is great.",
+      "Fr Matthew's honey is the psalmist's invitation: [[s1]]. The joyful sorrow of the Fathers is not a contradiction but a single experience, and St Paul describes the apostles' life in exactly these terms: [[s2]].",
+      "Lent can seem a long grey season. The Fathers see it differently: the tears and the bowed heads are the cloud, and behind them, already, is the sun. A quiet sorrow for our sins, carried through an ordinary day of work and family, does not darken our faces; it softens them."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 33:8",
+        "tr": "brenton",
+        "quote": "Taste and see that the Lord is good: blessed is the man who hopes in him",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "2 Cor 6:10",
+        "tr": "rsv",
+        "quote": "as sorrowful, yet always rejoicing",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Will I let a quiet sorrow for my sins enter my prayer today, trusting that joy will follow it?",
+  "coherence": {
+    "agreement": "Godly mourning is not gloom but the soil of comfort and joy; it purifies the mind, and joy follows it like the sun after a cloud.",
+    "roles": {
+      "core": "St Isaac states it: a monk's wealth is the comfort that comes from mourning and the joy of faith.",
+      "deepening": "St Peter of Damaskos deepens it: without inward grief the intellect cannot be purified for pure prayer.",
+      "illumination": "Fr Matthew gives an image: words about contrition are bitter, but its taste is sweeter than honey.",
+      "application": "St Theoliptos gives the practice: frequent prayer and fervent compunction excise evil memories like a razor.",
+      "encouragement": "St Isaac encourages: a little cloud of sorrow covers the sun, but the joy that follows is great."
+    },
+    "no_distortion": "'Grief' and 'mourning' are godly compunction; 'despondency' in Isaac 48 is passing sadness, not accidie.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on joyful sorrow.",
+        "agreement": "Consistent: mourning bears joy.",
+        "progression": "Principle, purpose, taste, practice, promise.",
+        "voices": "4 Fathers (St Isaac the Syrian, St Peter of Damaskos, Fr Matthew the Poor, St Theoliptos of Philadelphia); 3 buckets (byzantine-neptic, modern, syriac).",
+        "fit": "Five sayings of 230 words together, each 40-57 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Joyful sorrow; Isaac's core second sentence (mercy to all alike) is off-point.",
+        "agreement": "No tension.",
+        "progression": "Builds from the comfort of mourning to cleansing to the sun after cloud.",
+        "voices": "4 different Fathers, 3 era buckets; one Father appears twice",
+        "fit": "40-57 words; Isaac twice."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept, marginally.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Five sayings read in full against pool and records (saint/speaker credits checked); context, meanings, meditation and question checked; verses checked in full: Ps 33:8 (Brenton), 2 Cor 6:10 (RSV). Theoliptos taught the young Palamas, correct. 'Lent can seem a long grey season' is not false in the paschal season. No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W5",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T9",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

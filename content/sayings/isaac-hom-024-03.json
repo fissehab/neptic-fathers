@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-024-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 24,
+    "paragraph": 3,
+    "abba": null,
+    "label": "24"
+  },
+  "excerpt": {
+    "text": "Blessed is the man who compares every occurrence that befalls him with his own hidden, interior state, who seeks out its cause and beholds its Pilot!",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 124,
+      "pdf": 240,
+      "scheme": "printed",
+      "printed_end": 124
+    }
+  },
+  "source_note": null,
+  "teaching": "Blessed is the one who reads every event in the light of his inner state and sees God steering it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "humility"
+  ],
+  "subthemes": [
+    "providence",
+    "heart-examination"
+  ],
+  "day_themes": [
+    "discernment",
+    "surrender-to-gods-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ward-nilus-001",
+  "status": "published",
+  "use": "main",
+  "saint": "neilos-ascetic",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "nilus",
+    "label": "Nilus 1"
+  },
+  "excerpt": {
+    "text": "Abba Nilus said, 'Everything you do in revenge against a brother who has harmed you will come back to your mind at the time of prayer.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 153,
+      "pdf": 187,
+      "scheme": "printed",
+      "printed_end": 153
+    }
+  },
+  "source_note": null,
+  "teaching": "Revenge against a brother returns to haunt the mind at prayer.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "forgiveness-and-prayer",
+    "distraction-in-prayer"
+  ],
+  "day_themes": [
+    "remembrance-of-wrongs",
+    "forgiveness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

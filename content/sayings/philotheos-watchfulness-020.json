@@ -1,0 +1,60 @@
+{
+  "id": "philotheos-watchfulness-020",
+  "status": "published",
+  "use": "main",
+  "saint": "philotheos-sinai",
+  "speaker": null,
+  "work": "philotheos-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 20,
+    "paragraph": null,
+    "abba": null,
+    "label": "20"
+  },
+  "excerpt": {
+    "text": "Let us study His life in the flesh, so that in our own life we may be humble. Let us absorb His sufferings, so that by emulating Him we may endure our afflictions patiently. Let us savor His ineffable incarnation and His work of salvation on our behalf, so that from the sweet taste in our soul we may know that the Lord is bountiful (cf. Ps. 34:8).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 24,
+      "pdf": 612,
+      "scheme": "printed",
+      "printed_end": 24
+    }
+  },
+  "source_note": null,
+  "teaching": "Study Christ's life to learn humility, His sufferings to learn patience, and His incarnation to taste His goodness.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "gazing-on-christ",
+    "incarnation"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "the-cross"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "theophan-sl-67-03",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 67,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 67"
+  },
+  "excerpt": {
+    "text": "Just keep this as law: Never do anything, whether great or small, that goes against the conscience. If you should violate this, compensate the conscience at once through your own inner repentance at home. Confess it to the priest later. The conscience is a great thing. It is the voice of the Omnipresent God in the soul. He who is in the world with the conscience is also in the world with God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 277,
+      "pdf": 279,
+      "scheme": "printed",
+      "printed_end": 277
+    }
+  },
+  "source_note": null,
+  "teaching": "Never act against conscience, the voice of God in the soul; when you fail, repent at once.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core",
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "heart",
+    "god-within"
+  ],
+  "day_themes": [
+    "the-heart",
+    "daily-new-beginning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

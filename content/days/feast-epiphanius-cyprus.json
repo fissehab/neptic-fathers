@@ -2,90 +2,111 @@
   "id": "feast-epiphanius-cyprus",
   "status": "published",
   "kind": "feast",
-  "title": "Prayer at Every Hour",
-  "theme": "prayer",
-  "day_theme": "unceasing-prayer",
+  "title": "Righteousness for a Cup of Water",
+  "theme": "love",
+  "day_theme": "almsgiving",
   "sayings": [
     {
-      "id": "ward-epiphanius-003",
+      "id": "ward-epiphanius-016",
       "role": "core"
     },
     {
-      "id": "theodoros-century-060",
+      "id": "peter-treasury-p0097-b",
       "role": "deepening"
     },
     {
-      "id": "ward-lucius-001",
+      "id": "ward-anthony-024",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-004-18",
       "role": "application"
+    },
+    {
+      "id": "nikitas-knowledge-079",
+      "role": "encouragement"
     }
   ],
   "feast_for": "epiphanius-cyprus",
   "holy_week_position": null,
-  "seasons": [],
-  "context_note": "St Epiphanius (†403), born in Palestine, founded a monastery there before becoming bishop of Salamis in Cyprus; this saying from the Sayings of the Desert Fathers records his answer to the abbot of that monastery. St Theodoros the Great Ascetic, to whom the Philokalia ascribes A Century of Spiritual Texts, is a figure of uncertain date, sometimes identified with a ninth-century bishop of Edessa. Abba Lucius, a fifth-century monk of the Enaton near Alexandria, shows visitors how he prays while working. Terce, Sext and None are the third, sixth and ninth hours of prayer.",
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "St Epiphanius (†403), born near Eleutheropolis in Palestine about 315, founded a monastery there and led it for many years before becoming bishop of Salamis in Cyprus in 367; he never forgot the ascetic life, and his words are kept in the Sayings of the Desert Fathers. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in A Treasury of Divine Knowledge, in the Philokalia. St Antony the Great (†356), the father of monks, appears in a story from the same Sayings. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, counsels in his Ascetical Homilies. Nikitas Stithatos (†c. 1090), a monk of the Studios monastery in Constantinople and disciple of St Symeon the New Theologian, writes On Spiritual Knowledge, Love and the Perfection of Living, in the Philokalia. A mite is the smallest of coins, and the Sanctus is the hymn of the angels, Holy, Holy, Holy.",
   "meditation": {
     "meanings": {
-      "ward-epiphanius-003": "Prayer is not limited to the appointed hours; the true monk keeps prayer and psalmody continually in his heart.",
-      "theodoros-century-060": "Pure, unceasing prayer is a fortress and harbour that guards the virtues, destroys the passions and consoles those who suffer.",
-      "ward-lucius-001": "Abba Lucius prays without interruption while plaiting ropes, repeating a short prayer for God's mercy."
+      "ward-epiphanius-016": "God gives righteousness for a very small price, a piece of bread, a worthless cloak, a cup of cold water, a mite, to all who wish for it.",
+      "peter-treasury-p0097-b": "In the poor brother God Himself asks for our help; the brother can live without our gift, but we cannot be saved without showing mercy.",
+      "ward-anthony-024": "St Antony learned that a doctor in the city, who gave all he had beyond his needs to the poor and daily sang the angels' hymn, was his equal.",
+      "isaac-hom-004-18": "In doing good, make no distinction between rich and poor or worthy and unworthy, but let all be equal in your eyes.",
+      "nikitas-knowledge-079": "Repentance, charity, compassion, prayer and love are imperishable: they build us up as God's temple in this life and remain with us for ever after death."
     },
     "paragraphs": [
-      "St Epiphanius gently corrects the monks who assured him they were careful to keep the third, sixth and ninth hours. If prayer stops between the hours, he says, the rest of the day is left untended; the true monk carries prayer and psalmody continually in his heart. St Theodoros explains why this matters. Prayer that is unceasing and uninterrupted is a safe fortress and a sheltered harbour; it protects the virtues and destroys the passions, brings vigour to the soul and purity to the intellect, gives rest to those who suffer and consoles those who mourn. Abba Lucius then shows how it is done in an ordinary working day. Soaking his reeds and plaiting his ropes, he sits with God and repeats a short cry for mercy, so that the work of his hands and the prayer of his heart become one.",
-      "The words Abba Lucius repeats are the opening of the great psalm of repentance: [[s1]]. The Church has prayed this psalm for centuries, and here a desert monk breathes its first verse over his work. In this way he fulfils the Apostle's command: [[s2]]. Unceasing prayer, as St Epiphanius teaches, does not abolish the appointed hours but carries them into every hour. On the feast of the holy bishop of Cyprus, the question is about our own work."
+      "On the feast of St Epiphanius we hear the bishop of Cyprus say that God sells righteousness at a very low price to those who wish to buy it: a little piece of bread, a cloak of no value, a cup of cold water, a mite. The price is low because the gift is God's. St Peter of Damaskos shows who is really asking. Through the needy brother it is God Himself who has need of us, and so God makes Himself our debtor. The poor man can live without our gift, but we cannot live or be saved unless we do what we can to show mercy; if we will not show mercy to our own kind, how can we ask mercy of God? A revelation to St Antony shows such mercy in the midst of the city. In his desert he learned that he had an equal there, a doctor who gave to the poor whatever he had beyond his needs, and every day sang the Sanctus with the angels. St Isaac tells us to give without sorting: do not separate the rich from the poor, nor try to tell the worthy from the unworthy, but let all be equal in your eyes for a good deed. Nikitas Stithatos gives the hope. Tears of repentance, acts of charity, compassion, prayer, humility, faith, hope and love are imperishable; while we live they build us up into a holy temple of God, and when we die they go with us and remain with us for ever.",
+      "The Lord Himself set the worth of a cup of cold water: [[s1]]. Long before, the wise man said what St Peter of Damaskos says, that God makes Himself the debtor of the merciful: [[s2]]. And the Psalmist sings of the one who has bought righteousness at St Epiphanius's price: [[s3]]. What is given in mercy is not lost; as Nikitas says, it stays with us for ever."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Ps 50:1",
-        "tr": "brenton",
-        "quote": "Have mercy upon me, O God, according to thy great mercy",
+        "ref": "Matt 10:42",
+        "tr": "rsv",
+        "quote": "whoever gives to one of these little ones even a cup of cold water because he is a disciple, truly, I say to you, he shall not lose his reward",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "1 Thess 5:17",
-        "tr": "rsv",
-        "quote": "Pray constantly",
+        "ref": "Prov 19:17",
+        "tr": "brenton",
+        "quote": "He that has pity on the poor lends to the Lord; and he will recompense to him according to his gift",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
+        "ref": "Ps 111:9",
+        "tr": "brenton",
+        "quote": "He has dispersed abroad; he has given to the poor; his righteousness endures for evermore",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "What work of my hands today can I accompany with a short, repeated prayer for God's mercy?",
+  "question": "What small thing, bread, a coat or a coin, can I give today without first asking whether the person deserves it?",
   "coherence": {
-    "agreement": "Prayer is not bounded by set hours: the true monk keeps prayer continually in the heart, for unceasing prayer is a fortress, and it can be joined to the work of one's hands.",
+    "agreement": "Mercy is the small price of righteousness: God asks it through the poor, a layman's alms equal a hermit's labour, it is given to all without sorting, and it remains with us for ever.",
     "roles": {
-      "core": "St Epiphanius corrects the monks: the true monk has prayer and psalmody continually in his heart.",
-      "deepening": "St Theodoros shows its worth: unceasing pure prayer is a fortress and harbour, a destroyer of passions.",
-      "application": "Abba Lucius shows how: while plaiting ropes he prays 'God, have mercy on me' without interruption."
+      "core": "St Epiphanius on his feast: God sells righteousness cheaply, for a piece of bread, a worthless cloak, a cup of cold water, a mite.",
+      "deepening": "St Peter of Damascus shows why: God Himself asks through the needy brother; the poor can live without our gift, but we cannot be saved without mercy.",
+      "illumination": "The story of St Antony lights it: a doctor in the city who gave all his surplus to the poor was revealed as his equal.",
+      "application": "St Isaac gives the practice: give to rich and poor, worthy and unworthy alike.",
+      "encouragement": "St Nikitas promises: acts of charity and compassion are imperishable and go with us when we die."
     },
-    "no_distortion": "'Prayer' in all three is personal prayer of the heart; Epiphanius does not dismiss the hours but goes beyond them.",
+    "no_distortion": "'Righteousness' in Epiphanius is the gift God grants, not a purchase in a commercial sense: the price is low because it is grace. 'Mercy' throughout is concrete giving.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
+      "voices": 5,
       "fit": 5,
       "why": {
-        "same_teaching": "All three are about unceasing prayer.",
-        "agreement": "No tension; Lucius shows in practice what Epiphanius commands.",
-        "progression": "Teaching, value, method.",
-        "voices": "Palestinian-Cypriot, Palestinian-Syrian and desert voices: two buckets.",
-        "fit": "Two Ward sayings and a short Philokalia text of similar tone."
+        "same_teaching": "All five are about almsgiving.",
+        "agreement": "The low price, the need of the giver, the hidden equal, the impartial gift and the lasting reward agree.",
+        "progression": "Teaching, reason, story, practice, promise.",
+        "voices": "Cyprus, Byzantium (two), Egypt and Syria.",
+        "fit": "Even lengths; 253 words."
       }
     },
     "reviewer": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
+      "voices": 5,
       "fit": 5,
       "why": {
-        "same_teaching": "All three are about unceasing prayer.",
-        "agreement": "No tension between the three sayings.",
-        "progression": "Epiphanius's rule, then Theodoros on what such prayer does, then Lucius's way of praying while working.",
-        "voices": "Three different Fathers (epiphanius-cyprus, theodoros-great-ascetic, lucius); 2 era buckets (egyptian-desert, sinai-palestine).",
-        "fit": "Comparable length and tone."
+        "same_teaching": "All on almsgiving; Epiphanius's own saying first.",
+        "agreement": "Consistent.",
+        "progression": "Righteousness cheaply sold; God the debtor; the doctor equal to Antony; give without discriminating; deeds that go with us. Excellent.",
+        "voices": "5 different Fathers, 4 era buckets, 0 modern; no author in adjacent slots.",
+        "fit": "30-76 words; even."
       }
     }
   },
@@ -93,41 +114,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Epiphanius 3, Theodoros Century 60 and Lucius 1 read in context. Life facts agree with Ward's headnote and saints.json (born in Palestine, monastery at Besanduk, bishop of Salamis, †403). Lucius was abbot of the Enaton (Ward); the context 'monk of the Enaton' is acceptable. Theodoros's date agrees with the Philokalia note ('? 9th century', bishop of Edessa). Ps 50:1 (Lucius's prayer is its opening) and 1 Thess 5:17 verified. Fixed in place: the abbot only says 'we are very careful to recite Terce, Sext and None'; 'monks who were proud of keeping' read pride into the saying, now 'monks who assured him they were careful to keep'. fix round 1 re-check (2026-11-28): 1 Thess 5:17 RSV ('Pray constantly') checked; 'fulfils the Apostle's command' fits. Feast day, no seasonal wording. Still accepted.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (Epiphanius 16; Bashons 17). Life (b. c. 315 near Eleutheropolis, monastery, bishop of Salamis 367, †403) matches saints.json. 'God sells righteousness' guarded by 'the price is low because the gift is God's'; Peter of Damaskos's 'God becomes his debtor' grounded in Prov 19:17, so no merit-purchase reading. Antony 24 (the doctor in the city), Isaac Hom. 4, Nikitas Stithatos 79 (†c. 1090, Studios, disciple of Symeon the New Theologian): faithful. Accepted unchanged. Verses: Matt 10:42 (RSV), Prov 19:17, Ps 111:9 (Brenton).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": true
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theology-reviewer-B",
+        "by": "T6",
         "state": "accepted, awaiting priest",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ]
   },

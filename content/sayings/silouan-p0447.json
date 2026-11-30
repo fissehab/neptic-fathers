@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0447",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XVII, “Concerning Intrusive Thoughts and Delusions”"
+  },
+  "excerpt": {
+    "text": "If you are irritable or, as they say, ‘nervy’, that is a real calamity. Paroxysms or fits of mental anguish are diseases to be physicked with lowliness of spirit and repentance, and by loving one’s brother and one’s enemies.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 447,
+      "pdf": 457,
+      "scheme": "printed",
+      "printed_end": 447
+    }
+  },
+  "source_note": null,
+  "teaching": "Irritability and fits of anguish are diseases of the soul, healed by lowliness, repentance and love for brother and enemy.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "healing-of-soul",
+    "humility-uproots-passions"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "love-of-enemies"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

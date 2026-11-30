@@ -1,0 +1,141 @@
+{
+  "id": "purity-of-heart-24",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Heart, Christ's Palace and Temple",
+  "theme": "purity-of-heart",
+  "day_theme": "the-heart-as-temple",
+  "sayings": [
+    {
+      "id": "isaac-hom-015-02",
+      "role": "core"
+    },
+    {
+      "id": "peter-treasury-p0126-b",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-15-33",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-1-23-p0117",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0124-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast",
+    "paschal"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh before withdrawing into stillness, writes in his Ascetical Homilies. St Peter of Damaskos, a Byzantine monk usually placed in the twelfth century, writes in A Treasury of Divine Knowledge, in the Philokalia. The Fifty Spiritual Homilies have come down under the name of St Macarius the Egyptian; their author was a monk of the late fourth or early fifth century. Unseen Warfare is the Orthodox reworking of Lorenzo Scupoli's Spiritual Combat by St Nicodemus the Hagiorite and St Theophan the Recluse. Elder Thaddeus of Vitovnica (1914–2003), a Serbian abbot sought out by many for counsel, speaks in Our Thoughts Determine Our Lives. By the heart the Fathers mean the inmost centre of the person, where God makes His dwelling. Communion with God is the soul's sharing in His life by grace.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-015-02": "If we are pure, heaven is within us, and there we will see the angels and their Master, for the treasure of the humble is the Lord within him.",
+      "peter-treasury-p0126-b": "It is not enough to find Christ in reading; we must receive Him within ourselves by imitating His way of life, seeking Him not outside but inside ourselves.",
+      "macarius-hom-15-33": "The heart is Christ's palace, now fouled and filled with evil spirits, and it must be rebuilt and set in order so that Christ the King may come to dwell and walk in it.",
+      "unseen-warfare-1-23-p0117": "Whenever we see a church, we should remember that our soul too is a temple of God, to be kept spotless and pure.",
+      "thaddeus-p0124-b": "Communion with God is the soul's natural state, for which we were created, so in all our striving we are only returning to our former health."
+    },
+    "paragraphs": [
+      "St Isaac gives the teaching with startling directness: heaven is within you, if indeed you are pure, and within it you will see both the angels in their light and their Master with them and in them. The treasure of the humble is within him, and this is the Lord. St Peter of Damaskos shows how that inner heaven is entered. It is not enough merely to find Christ through reading; we must receive Him in ourselves by imitating His way of life in the world, for, as Peter recalls St Maximos saying, whoever seeks Christ should seek Him not outside but inside himself. St Macarius gives the image that shows why this takes labour. Imagine a great palace, deserted and filled with foul smells and dead bodies: so is the heart, Christ's palace, full of uncleanness and crowded with wicked spirits. It must be refounded and rebuilt, its storerooms and chambers put in order, for there Christ the King comes with the angels to rest, to dwell, to walk, and to set up His kingdom. Unseen Warfare gives a simple practice: whenever you see a church, remember that your soul too is a temple of God, as the Apostle wrote, and keep it spotless and pure. Elder Thaddeus ends with encouragement. Communion with God is the natural state of the soul and what we were created for; sin has estranged us from it, and so all our striving is only a return to our former, healthy state.",
+      "God's promise to Israel in the wilderness already speaks of such a dwelling: [[s1]]. St Paul takes up these words in the very passage Unseen Warfare quotes, and St Macarius's King, walking in His palace, is the same God keeping the same promise in the heart. The Apostle Peter describes the way of imitation that St Peter of Damaskos means: [[s2]]. We do not rebuild the palace by our own design. We follow the steps of the King who means to live there.",
+      "Many of us pass a church on the way to work, or see a dome or a cross from a window. Unseen Warfare turns such ordinary sights into a reminder. And Elder Thaddeus lifts the weight from the work of cleansing: we are not being made into something foreign to ourselves, but made well."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lev 26:11-12",
+        "tr": "brenton",
+        "quote": "I will set my tabernacle among you, and my soul shall not abhor you; and I will walk among you, and be your God, and ye shall be my people.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Pet 2:21",
+        "tr": "rsv",
+        "quote": "Christ also suffered for you, leaving you an example, that you should follow in his steps.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I pass a church or an icon today, will I remember that my own soul is also God's temple?",
+  "coherence": {
+    "agreement": "Heaven is within the pure heart, and Christ is sought there by living His life; the heart is His palace that must be cleansed and rebuilt, so we keep the temple of the soul spotless, and in doing so we only return to the state we were made for.",
+    "roles": {
+      "core": "St Isaac gives the teaching: heaven is within you, if you are pure, and there you will see the angels and their Master; the treasure of the humble is the Lord within.",
+      "deepening": "St Peter of Damaskos deepens it: it is not enough to find Christ in reading; we receive Him within by imitating His life, seeking Him inside ourselves.",
+      "illumination": "St Macarius gives the image: the heart is Christ's palace, now fouled and filled with evil spirits, to be rebuilt so the King may dwell and walk in it.",
+      "application": "Unseen Warfare gives the practice: whenever you see a church, remember that your soul too is God's temple, to be kept spotless.",
+      "encouragement": "Elder Thaddeus encourages: communion with God is the soul's natural state; we are only returning to our former health."
+    },
+    "no_distortion": "'Heart' and 'soul' are the inner dwelling of God throughout; Isaac's line on praise is a passing aside within the same chapter and does not shift the sense.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about the heart as God's dwelling.",
+        "agreement": "Consistent.",
+        "progression": "Heaven within, how Christ is received, the palace, a practice, return to health.",
+        "voices": "5 different Fathers (isaac-syrian, peter-damaskos, macarius-homilies, nicodemus-hagiorite, thaddeus-vitovnica); 5 era buckets (byzantine-neptic, egyptian-desert, modern, russian-athonite, syriac).",
+        "fit": "291 words in all; tone is comparable, lengths vary somewhat."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Heart as temple; Isaac's middle sentence on praise is off.",
+        "agreement": "No tension.",
+        "progression": "Strong arc with Macarius's palace.",
+        "voices": "5 different Fathers, 5 era buckets",
+        "fit": "44-84 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked Isaac, Peter of Damaskos (12th c., quoting Maximos), Macarius's palace, Unseen Warfare citing 2 Cor 6:16, Thaddeus (communion with God as our created, healthy state). Verses checked: Lev 26:11-12 (Brenton; quoted in 2 Cor 6:16), 1 Pet 2:21 (RSV). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

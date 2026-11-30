@@ -1,0 +1,60 @@
+{
+  "id": "ward-john-dwarf-012",
+  "status": "published",
+  "use": "main",
+  "saint": "john-dwarf",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 12,
+    "paragraph": null,
+    "abba": "john-dwarf",
+    "label": "John the Dwarf 12"
+  },
+  "excerpt": {
+    "text": "Abba John said, 'I am like a man sitting under a great tree, who sees wild beasts and snakes coming against him in great num- bers. When he cannot withstand them any longer, he runs to climb the tree and is saved. It is just the same with me; I sit in my cell and I am aware of evil thoughts coming against me, and when I have no more strength against them, I take refuge in God by prayer and I am saved from the enemy.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 87,
+      "pdf": 121,
+      "scheme": "printed",
+      "printed_end": 87
+    }
+  },
+  "source_note": null,
+  "teaching": "When thoughts overwhelm you, take refuge in God by prayer and you will be saved.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "jesus-prayer-against-thoughts",
+    "crying-to-god"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

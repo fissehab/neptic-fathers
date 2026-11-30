@@ -1,0 +1,61 @@
+{
+  "id": "ward-moses-instructions-003",
+  "status": "published",
+  "use": "main",
+  "saint": "moses-black",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "moses",
+    "label": "Moses, Instructions 3"
+  },
+  "excerpt": {
+    "text": "If the monk does not think in his heart that he is a sinner, God will not hear him. The brother said, 'What does that mean, to think in his heart that he is a sinner?' Then the old man said, 'When someone is occupied with his own faults, he does not see those of his neighbour.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 141,
+      "pdf": 175,
+      "scheme": "printed",
+      "printed_end": 141
+    }
+  },
+  "source_note": null,
+  "teaching": "God hears the one who knows himself a sinner; attending to one's own faults leaves no room to see a neighbour's.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "prayer"
+  ],
+  "subthemes": [
+    "own-sins"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

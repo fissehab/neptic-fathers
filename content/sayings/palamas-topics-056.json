@@ -1,0 +1,59 @@
+{
+  "id": "palamas-topics-056",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-topics",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 56,
+    "paragraph": null,
+    "abba": null,
+    "label": "56"
+  },
+  "excerpt": {
+    "text": "Prior to the incarnation of the Logos of God the kingdom of heaven was as far from us as the sky is from the earth; but when the King of heaven came to dwell amongst us and chose to unite Himself with us, the kingdom of heaven drew near to us all.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 373,
+      "pdf": 1201,
+      "scheme": "printed",
+      "printed_end": 373
+    }
+  },
+  "source_note": null,
+  "teaching": "When the King of heaven united Himself with us, the kingdom far off drew near to us all.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "kingdom-drawn-near",
+    "incarnation"
+  ],
+  "day_themes": [
+    "kingdom-drawn-near"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

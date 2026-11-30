@@ -1,0 +1,59 @@
+{
+  "id": "isaac-hom-061-04",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 61,
+    "paragraph": 4,
+    "abba": null,
+    "label": "61"
+  },
+  "excerpt": {
+    "text": "There is no man who will not feel oppressed at the time of training. And there is no man who will not find the time bitter wherein he is given the virulent potion of trials to drink. Without temptations a man cannot acquire a strong constitution, yet to endure with patience is not within our power. For how should the clay vessel endure the vehemence of the waters, if the divine fire had not hardened it?",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 296,
+      "pdf": 400,
+      "scheme": "printed",
+      "printed_end": 296
+    }
+  },
+  "source_note": null,
+  "teaching": "Trials are bitter to all, yet they strengthen us, and only divine grace gives the patience to endure them.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "trials",
+    "grace"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "grace-and-effort"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

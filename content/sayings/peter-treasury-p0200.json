@@ -1,0 +1,62 @@
+{
+  "id": "peter-treasury-p0200",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Spurious Knowledge"
+  },
+  "excerpt": {
+    "text": "We pray for those whom we have distressed, and for those who have distressed us, or who will distress us, because we do not want to harbor the least trace of rancor, and because we fear that on account of our own weakness we will not be able to endure with forbearance when the time comes, or to pray for those who mistreat us, as the Lord commands (cf. Luke 6:28). For this reason we anticipate that time and, as St Isaac says, we seek a doctor before becoming ill and pray before we are faced by temptation.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 200,
+      "pdf": 752,
+      "scheme": "printed",
+      "printed_end": 200
+    }
+  },
+  "source_note": null,
+  "teaching": "Pray in advance for those we hurt and those who hurt us, so no rancour remains and we are ready when trials come.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "forgiveness-and-prayer",
+    "prayer-for-others"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

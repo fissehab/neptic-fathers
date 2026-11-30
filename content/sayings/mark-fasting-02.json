@@ -1,0 +1,58 @@
+{
+  "id": "mark-fasting-02",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-fasting",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "2"
+  },
+  "excerpt": {
+    "text": "Not only is there the danger of satiety; there is also the danger of not having enough food. When we spend a prolonged period of time without eating anything, spiritual torpor seizes the opportunity to rise up and wage war against us: At night it takes our keeping vigil and turns it into sleep, and during the day it takes our prayer and turns it into carnal thoughts; as a result, sleep does us no good and our carnal thoughts cause us the greatest harm.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 168,
+      "pdf": 170,
+      "scheme": "printed",
+      "printed_end": 168
+    }
+  },
+  "source_note": null,
+  "teaching": "Too little food is as dangerous as satiety, for prolonged fasting lets torpor spoil both vigil and prayer.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "moderation",
+    "fasting-and-prayer"
+  ],
+  "day_themes": [
+    "fasting"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

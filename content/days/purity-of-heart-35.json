@@ -1,0 +1,138 @@
+{
+  "id": "purity-of-heart-35",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "A Pure Heart Neither Speaks Nor Hears Slander",
+  "theme": "purity-of-heart",
+  "day_theme": "not-judging",
+  "sayings": [
+    {
+      "id": "isaac-hom-015-01",
+      "role": "core"
+    },
+    {
+      "id": "mark-law-127",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0074-b",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-moses-instructions-007",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0063-c",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh before withdrawing into stillness, writes in his Ascetical Homilies. St Mark the Monk, an ascetic writer of the early fifth century, writes in On the Spiritual Law, in the Philokalia. Elder Thaddeus of Vitovnica (1914–2003), a Serbian abbot who was imprisoned during the Second World War, speaks twice today from Our Thoughts Determine Our Lives. St Moses the Black (died about 407), a former robber who became a great elder of Scetis and died at the hands of raiders, gives these instructions in the Sayings of the Desert Fathers. To condemn is to pass judgment on a neighbour's soul, which belongs to God alone; it differs from the discernment that sees what is wrong in order to avoid it. To die to one's neighbour is Abba Moses's phrase for giving up the judging of others.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-015-01": "Whoever loves purity should neither disparage anyone nor listen to one who maligns his brother, and should leave a quarrel rather than hear words of wrath.",
+      "mark-law-127": "Whoever seeks forgiveness for his sins should love humility, for whoever condemns another puts the seal on his own wickedness.",
+      "thaddeus-p0074-b": "Every war begins in thoughts: first people cannot bear one another, then they destroy one another.",
+      "ward-moses-instructions-007": "To die to one's neighbour is to bear one's own faults without weighing whether others are good or bad, to harm no one, think no evil of anyone and not scorn the wrongdoer, while taking no part in his wrongdoing.",
+      "thaddeus-p0063-c": "When our thoughts are kind, peaceful and quiet, turned toward good, we radiate peace around us, in the family, the country and everywhere."
+    },
+    "paragraphs": [
+      "St Isaac gives the teaching and joins it to the vision of God: if you love purity, in which the Master of all can be seen, do not speak disparagingly of anyone, and do not listen to another who maligns his brother. If people quarrel in your presence and you hear words of wrath, close your ears and leave the place, lest your soul perish from life. St Mark shows what is at stake inwardly. Let the one who seeks forgiveness for his sins love humility; the one who condemns someone else puts the seal on his own wickedness. To condemn is to close the door on the very mercy we need. Elder Thaddeus sheds light on where condemnation leads: every physical war first begins with thoughts; first people cannot stand each other, then they begin destroying one another. Abba Moses gives the practice under a strong name, dying to one's neighbour. It means to bear your own faults and not to pay attention to anyone else, wondering whether they are good or bad; to do no harm to anyone and think nothing bad in your heart toward anyone; not to scorn the one who does evil, and yet not to trust the one who wrongs his neighbour or rejoice with the one who injures him. Elder Thaddeus ends in hope. If our thoughts are kind, peaceful and quiet, turned only toward good, we radiate peace all around us, in our family, in the whole country, everywhere; when we labour in the fields of the Lord, divine harmony and peace spread.",
+      "A psalm of David sets the boundary St Isaac teaches: [[s1]]. Purity of heart, for the psalmist as for St Isaac, cannot live alongside slander. The Lord turns the eye inward, which is Abba Moses's way: [[s2]]. To bear our own faults is to attend to the log, and the one who does this has no time left to weigh his brother's speck.",
+      "At a family table or in a staff room, talk about others comes easily. We need not make a scene. Often it is enough to stay silent, to turn the conversation, or quietly to leave, as St Isaac says. And Elder Thaddeus reminds us that the peace we keep in our own thoughts does not stay with us; it reaches those around us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 100:5",
+        "tr": "brenton",
+        "quote": "Him that privily speaks against his neighbour, him have I driven from me",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 7:3",
+        "tr": "rsv",
+        "quote": "Why do you see the speck that is in your brother’s eye, but do not notice the log that is in your own eye?",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When others are criticised in my hearing today, will I refuse to join in and keep a kind thought instead?",
+  "coherence": {
+    "agreement": "Whoever loves purity neither speaks against others nor listens to slander; condemning another seals our own wickedness, hostility begins in such thoughts, so we die to our neighbour by bearing our own faults, and kind thoughts spread peace everywhere.",
+    "roles": {
+      "core": "St Isaac gives the teaching: if you love purity, do not disparage anyone or listen to one who maligns his brother; leave a quarrel rather than hear it.",
+      "deepening": "St Mark gives the reason: the one who seeks forgiveness should love humility; the one who condemns another seals his own wickedness.",
+      "illumination": "Elder Thaddeus illumines where it leads: every war begins in thoughts; first people cannot bear each other, then they destroy one another.",
+      "application": "Abba Moses gives the practice: to die to one's neighbour is to bear your own faults, think no evil of anyone and not scorn the one who does wrong.",
+      "encouragement": "Elder Thaddeus encourages: if our thoughts are kind and peaceful, we radiate peace in the family, the country and everywhere."
+    },
+    "no_distortion": "'Condemn' is judging in the sense of condemning a neighbour throughout, never discernment; 'purity' is purity of heart.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about a pure heart refusing slander and condemnation.",
+        "agreement": "Consistent.",
+        "progression": "Principle, reason, consequence, practice, peace.",
+        "voices": "4 different Fathers (isaac-syrian, mark-monk, thaddeus-vitovnica, moses-black); 3 era buckets (egyptian-desert, modern, syriac).",
+        "fit": "241 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Not judging; Thaddeus's war remark is tangential.",
+        "agreement": "No tension.",
+        "progression": "Moses's 'dying to one's neighbour' is a strong application; Thaddeus twice.",
+        "voices": "4 different Fathers, 3 era buckets; one Father appears twice",
+        "fit": "21-79 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked Isaac, Mark, Thaddeus (WWII imprisonment confirmed in the book's life), Moses the Black d. c.407; condemning distinguished from discernment. Verses checked: Ps 100:5 (Brenton), Mt 7:3 (RSV). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

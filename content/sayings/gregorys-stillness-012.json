@@ -1,0 +1,63 @@
+{
+  "id": "gregorys-stillness-012",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-stillness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "12"
+  },
+  "excerpt": {
+    "text": "Continually take careful note of your inner intention: watch carefully which way it inclines, and discover whether it is for God and for the sake of goodness itself and the benefit of your soul that you practice stillness or psalmodize or read or pray or cultivate some virtue. Otherwise you may unknowingly be ensnared and prove to be an ascetic in outward appearance alone while in your manner of life and inner intention you are wanting to impress men, and not to conform to God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 271,
+      "pdf": 1067,
+      "scheme": "printed",
+      "printed_end": 272
+    }
+  },
+  "source_note": null,
+  "teaching": "Watch your inner intention in every practice, lest you become an ascetic only outwardly, seeking to impress people rather than God.",
+  "senses": {
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "right-intention",
+    "outward-show"
+  ],
+  "day_themes": [
+    "vainglory",
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

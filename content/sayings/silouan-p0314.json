@@ -1,0 +1,62 @@
+{
+  "id": "silouan-p0314",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IV, “On Peace”"
+  },
+  "excerpt": {
+    "text": "Just as Father John of Kronstadt preserved his peace of soul by praying for the people without cease, so we lose our peace because we do not love the people of God. The Holy Apostles and all the Saints desired the salvation of the world, and dwelling among men they prayed ardently for them. The Holy Spirit gave them the strength to love mankind. As for us, if we love not our brother we cannot have peace.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 314,
+      "pdf": 324,
+      "scheme": "printed",
+      "printed_end": 314
+    }
+  },
+  "source_note": null,
+  "teaching": "We lose peace because we do not love God's people; the saints kept it by praying for all, and so must we.",
+  "senses": {
+    "desire": "desire-divine-eros",
+    "world": "world-creation"
+  },
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "prayer-for-others",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

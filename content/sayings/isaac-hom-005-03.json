@@ -1,0 +1,59 @@
+{
+  "id": "isaac-hom-005-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 3,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "If you bear your weakness constantly in mind, you will not overstep the bounds of caution. With men, poverty is something loathsome; but with God, much more so is a soul whose heart is proud and whose mind is scornful. With men, wealth is honoured; but with God, the soul that has come to humility.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 42,
+      "pdf": 158,
+      "scheme": "printed",
+      "printed_end": 42
+    }
+  },
+  "source_note": null,
+  "teaching": "Keeping our weakness in mind keeps us cautious; God loathes a proud soul and honours a humble one.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "pride-and-humility",
+    "self-distrust"
+  ],
+  "day_themes": [
+    "pride-and-humility",
+    "humility-before-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

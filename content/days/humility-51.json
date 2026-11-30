@@ -1,0 +1,140 @@
+{
+  "id": "humility-51",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Nearer to God, the Clearer Our Sin",
+  "theme": "humility",
+  "day_theme": "humility-before-god",
+  "sayings": [
+    {
+      "id": "ward-matoes-002",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-rep-p0349",
+      "role": "deepening"
+    },
+    {
+      "id": "cassian-vices-p0093",
+      "role": "illumination"
+    },
+    {
+      "id": "climacus-ladder-25-56",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0409",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Abba Matoes, an Egyptian monk of the late fourth and early fifth centuries, speaks in the Sayings of the Desert Fathers. Pope Shenouda III (1923-2012), the 117th Pope of Alexandria, writes in The Life of Repentance and Purity. St John Cassian (died about 435), who learned the monastic life in Egypt and later founded monasteries at Marseilles, writes in On the Eight Vices in the Philokalia. St John Climacus, abbot of Mount Sinai in the seventh century, writes on humility in The Ladder of Divine Ascent. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, writes in the notes gathered by his disciple Archimandrite Sophrony. The thief, or robber, is the man crucified beside Christ who asked to be remembered in His Kingdom. The novitiate is the first stage of monastic life, when a beginner is tested and taught.",
+  "meditation": {
+    "meanings": {
+      "ward-matoes-002": "The nearer a man draws to God, the more he sees himself a sinner, as Isaiah did when he saw the Lord.",
+      "shenouda-rep-p0349": "The repentant person is still a sinner, and the difference is only that now he knows it and struggles by the grace of the Lord to repent.",
+      "cassian-vices-p0093": "The thief who received the Kingdom shows that salvation is by God's grace and mercy, and holiness is perfected only through humility, which grows from faith, the fear of God, gentleness and the shedding of possessions.",
+      "climacus-ladder-25-56": "Whoever asks God for less than he deserves will receive more, as the publican received justification and the thief inherited Paradise.",
+      "silouan-p0409": "After forty years in the monastery Silouan counted himself a beginner, yet he knew that the Lord is closer to us than the air we breathe."
+    },
+    "paragraphs": [
+      "Abba Matoes states the law of the saints: the nearer a man draws to God, the more he sees himself a sinner. It was when the prophet Isaiah saw God that he called himself a man of unclean lips. The light that brings us near is the same light that shows us what we are. Pope Shenouda speaks to the one who has begun to repent and is surprised still to find sin in himself. You were a sinner, and you are still a sinner. The difference is that before you continued in sin and perhaps did not know yourself; now you feel that you are a sinner, and you struggle with the grace of the Lord to repent. St John Cassian, writing against the pride that would claim holiness as its own work, shows where such a person stands. The thief who received the kingdom of heaven, not as the reward of virtue, is a true witness that salvation is ours through the grace and mercy of God. All the holy fathers teach with one accord that holiness is perfected only through humility, and humility comes through faith, the fear of God, gentleness and the shedding of all possessions. St John Climacus draws the practice from the same Gospel scenes. The one who asks God for less than he deserves will receive more: the publican asked for forgiveness and received justification, and the robber asked only to be remembered, and inherited all Paradise. St Silouan, after more than forty years in the monastery, counts himself among the beginners, and in the same breath gives the hope: the Lord is so close to us, closer than the air we breathe.",
+      "Matoes takes his example from the vision of the prophet in the temple, who cried out: [[s1]]. The cry did not end in despair; a seraph touched his lips with a coal and his sin was taken away. A Psalm gives Silouan's nearness in a single line: [[s2]].",
+      "To find old faults still in us after years of trying can be discouraging. Matoes and Shenouda turn that around: to see them is a sign that the light has come nearer, not that it has gone away. The thief asked only to be remembered, and so short a prayer fits any moment of the day."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Isa 6:5",
+        "tr": "brenton",
+        "quote": "Woe is me, for I am pricked to the heart; for being a man, and having unclean lips",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 144:18",
+        "tr": "brenton",
+        "quote": "The Lord is near to all that call upon him, to all that call upon him in truth.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I see my old faults again today, will I ask God simply for mercy, like the thief on the cross?",
+  "coherence": {
+    "agreement": "The nearer we draw to God the more we see ourselves sinners; the penitent is still a sinner who now knows it, salvation is by grace as the thief shows, so we ask for less than we deserve and receive more, and the Lord is closer than the air we breathe.",
+    "roles": {
+      "core": "Abba Matoes states it: the nearer a man draws to God, the more he sees himself a sinner, as Isaiah did.",
+      "deepening": "Pope Shenouda deepens it: you were a sinner and are still one; now you feel it and struggle by grace to repent.",
+      "illumination": "St John Cassian illuminates it: the thief received the kingdom not for virtue but by grace; perfection comes only through humility.",
+      "application": "Climacus applies it: ask God for less than you deserve and you will receive more, like the publican and the thief.",
+      "encouragement": "St Silouan encourages: after forty years he counts himself a beginner, yet the Lord is closer to us than the air we breathe."
+    },
+    "no_distortion": "'Fear' in Cassian is the fear of God (fear-of-god); 'sinner' throughout is humble self-knowledge before God, not despair.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five tie nearness to God with seeing our sin.",
+        "agreement": "Consistent; the thief links Cassian and Climacus.",
+        "progression": "Statement, deepening, example, practice, consolation.",
+        "voices": "5 different Fathers; 3 era buckets (egyptian-desert, modern, sinai-palestine).",
+        "fit": "Sayings of comparable tone, 272 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: nearness to God shows one's sin.",
+        "agreement": "Consonant.",
+        "progression": "Matoes, Shenouda, Cassian's thief, Climacus's publican and robber (more example than practice), Silouan's 'the Lord is so close'.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Even tone; 31-76 words, 272 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Flagged for grace and humility. Cassian, On the Eight Vices (On Pride) read in context (PDF 56-57): written against pride that ascribes holiness to its own efforts, quoting 1 Cor 15:10, Jn 15:5, Rom 9:16; the saying affirms salvation by grace and mercy, with humility reached through faith, fear of God, gentleness and poverty. Not Pelagian. Matoes 2, Shenouda, Ladder 25.56 (the 'desert' language is balanced by Cassian), Silouan also read. Verses checked: Isa 6:5 Brenton (with 6:6-7 for the coal), Ps 144:18 Brenton. Changed: Cassian sentence now says he writes 'against the pride that would claim holiness as its own work'; 'Shenouda and Silouan turn that around' to 'Matoes and Shenouda' (Silouan's saying does not teach that seeing faults means the light is nearer; Matoes does).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

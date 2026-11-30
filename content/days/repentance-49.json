@@ -1,0 +1,140 @@
+{
+  "id": "repentance-49",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Tears before the Crucified",
+  "theme": "repentance",
+  "day_theme": "tears-and-mourning",
+  "sayings": [
+    {
+      "id": "isaac-hom-016-04",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0146",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0118",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-1-28-p0149",
+      "role": "application"
+    },
+    {
+      "id": "maximos-various1-024",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, gives this prayer in his Ascetical Homilies. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. Unseen Warfare is the Orthodox reworking of an Italian book on the spiritual combat, adapted by St Nicodemus the Hagiorite in 1796 and revised by St Theophan the Recluse in 1886. St Maximos the Confessor (died 662), monk and confessor of the faith, writes in his Various Texts on Theology, drawing on St Paul's Letter to the Romans. Contrition, or compunction, is the heart's sorrow for sin, softened by love, which the Fathers count a gift of God; the tears meant here are such tears, not tears of self-pity. The passions are the disordered desires that wound the soul.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-016-04": "St Isaac prays to Christ, who wept over Lazarus, to accept his tears and to heal his passions by His Passion and his wounds by His wounds.",
+      "matthew-prayer-p0146": "God goes on loving us while we sin, and the thought of the crucified God suffering at the hands of mankind is enough to move us to contrition upon contrition.",
+      "thaddeus-p0118": "Tears offered to Christ from the heart bear the fruits of the Spirit, love and prayer for enemies, joy in tribulation, and repentance for the sins of others as our own.",
+      "unseen-warfare-1-28-p0149": "Never let sin remain in the heart unconfessed before the Lord, but as often as you fall, cleanse yourself again with repentance in His presence.",
+      "maximos-various1-024": "Since God suffered in the flesh, we can rejoice in our sufferings, for He shares them with us, and suffering with Him brings us the kingdom."
+    },
+    "paragraphs": [
+      "St Isaac gives us a prayer to make our own. He turns to the Lord Jesus Christ who wept over Lazarus and asks Him to accept the tears of his bitterness: by Thy Passion cure my passions, by Thy wounds heal my wounds, by Thy blood purge my blood, and mingle the fragrance of Thy life-creating Body with my body. Fr Matthew shows why the Cross moves the heart to such tears. While we persist in sinning, God still looks on us with compassion, never diminishing His love; He humbled Himself and suffered on the Cross at the hands of mankind, of which you and I are members, and the thought of the sufferings of the crucified God is enough to bring contrition upon contrition. Elder Thaddeus describes what such tears bear: meekness, peace, a merciful heart, goodness, kindness, faith and abstinence; love of enemies and prayer for them; strength to be joyful even in great tribulation, and to look on the sins of others as our own and repent for them. Unseen Warfare turns this into a daily practice: do not let sin stay a moment in the heart unconfessed before the Lord; as many times as you fall, cleanse yourself each time in His presence. St Maximos ends with the hope hidden in suffering itself. If God suffered in the flesh when He became man, should we not rejoice when we suffer, since we have God to share our sufferings? Such shared suffering confers the kingdom on us, and St Maximos recalls the Apostle's promise that those who suffer with Christ will be glorified with Him.",
+      "Long before the Passion, the prophet saw the healing St Isaac asks for: [[s1]]. And the Psalmist shows that tears are no shame but the way of the penitent: [[s2]]. Tears before the Cross are not despair; they are the beginning of healing, shed before One who has Himself wept.",
+      "Not everyone weeps easily, and the Fathers count tears a gift, never something to be forced. But anyone can stand for a moment before an icon of the Crucifixion at home, say St Isaac's prayer slowly, and bring to the Lord the falls of that day, as Unseen Warfare counsels."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Isa 53:5",
+        "tr": "brenton",
+        "quote": "he was wounded on account of our sins, and was bruised because of our iniquities: the chastisement of our peace was upon him; and by his bruises we were healed",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 6:6",
+        "tr": "brenton",
+        "quote": "I shall wash my bed every night; I shall water my couch with my tears",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Will I stand before the Cross tonight and bring the Lord, with St Isaac's prayer, the falls of this day?",
+  "coherence": {
+    "agreement": "Before Christ crucified we are moved to contrition and tears that heal our passions and bear the Spirit's fruit; we bring each sin to Him and share His suffering in hope of glory.",
+    "roles": {
+      "core": "St Isaac gives the teaching as prayer: Christ who wept over Lazarus, accept my tears; by Thy Passion cure my passions, by Thy Wounds heal mine.",
+      "deepening": "Fr Matthew gives the reason the Cross moves to tears: the crucified God still loves us while we sin, and this brings contrition upon contrition.",
+      "illumination": "Elder Thaddeus shows the fruit: tears offered to Christ from the heart bear meekness, peace, mercy and even love of enemies.",
+      "application": "Unseen Warfare gives the practice: never let sin stay unconfessed before the Lord; each time you fall, cleanse yourself in His presence.",
+      "encouragement": "St Maximos encourages: since God suffered in the flesh, we can rejoice in suffering with Him, and shall be glorified with Him."
+    },
+    "no_distortion": "'Tears' are compunction; 'suffering' in Maximos is suffering with Christ; 'contrition' is repentant sorrow, not despair.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five centre repentant tears on the Passion of Christ.",
+        "agreement": "Consistent.",
+        "progression": "Prayer, motive, fruit, practice, hope.",
+        "voices": "5 Fathers (St Isaac the Syrian, Fr Matthew the Poor, Elder Thaddeus of Vitovnica, St Nicodemus the Hagiorite and St Theophan the Recluse, St Maximos the Confessor); 4 buckets (byzantine-neptic, modern, russian-athonite, syriac).",
+        "fit": "Five sayings of 344 words together, each 51-94 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Tears before the Crucified; Unseen Warfare (confess each fall) and Maximos (rejoice in suffering) drift from tears.",
+        "agreement": "No tension.",
+        "progression": "Isaac's prayer as core, Matthew's why, Thaddeus's fruits of tears build; last two are serviceable.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "51-94 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept, marginally.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Isaac Hom. 16 prayer, Matthew (crucified God), Thaddeus (fruits of tears), Unseen Warfare I.28, Maximos Various Texts 1.24. Isa 53:5 (Brenton) is used for healing, with no penal framing added. Tears called a gift, never forced. Ps 6:6 (Brenton) verified. Unseen Warfare not core, no Theophan/Arena saying that day.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

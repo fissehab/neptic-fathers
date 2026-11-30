@@ -1,0 +1,62 @@
+{
+  "id": "evagrios-prayer-024",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 24,
+    "paragraph": null,
+    "abba": null,
+    "label": "24"
+  },
+  "excerpt": {
+    "text": "When you pray as you should, thoughts will come to you which make you feel that you have a real right to be angry. But anger with your neighbor is never right. If you search you will find that things can always be arranged without anger. So do all you can not to break out into anger.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 59,
+      "pdf": 31,
+      "scheme": "printed",
+      "printed_end": 59
+    }
+  },
+  "source_note": null,
+  "teaching": "Thoughts in prayer may justify anger, but anger at a neighbour is never right.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "anger",
+    "prayer-and-love"
+  ],
+  "day_themes": [
+    "anger-and-meekness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

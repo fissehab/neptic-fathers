@@ -1,0 +1,60 @@
+{
+  "id": "mark-works-201",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-works-pk",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 201,
+    "paragraph": null,
+    "abba": null,
+    "label": "201"
+  },
+  "excerpt": {
+    "text": "If Peter had not failed to catch anything during the night's fishing (cf. Luke 5:5), he would not have caught anything during the day. And if Paul had not suffered physical blindness (cf. Acts 9:8), he would not have been given spiritual sight. And if Stephen had not been slandered as a blasphemer, he would not have seen the heavens opened and have looked on God (cf. Acts 6:15; 7:56).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 142,
+      "pdf": 97,
+      "scheme": "printed",
+      "printed_end": 143
+    }
+  },
+  "source_note": null,
+  "teaching": "Peter's empty night, Paul's blindness and Stephen's slander each led to a greater gift.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "fruit-of-suffering",
+    "trials-as-gifts"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "trials-as-gifts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

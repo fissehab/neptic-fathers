@@ -1,0 +1,60 @@
+{
+  "id": "mark-law-002",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-law",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "2"
+  },
+  "excerpt": {
+    "text": "First of all, we know that God is the beginning, middle and end of everything good; and it is impossible for us to have faith in anything good or to carry it into effect except in Christ Jesus and the Holy Spirit.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 110,
+      "pdf": 69,
+      "scheme": "printed",
+      "printed_end": 110
+    }
+  },
+  "source_note": null,
+  "teaching": "God is the beginning, middle and end of every good, which we can do only in Christ and the Spirit.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "grace",
+    "need-for-christ"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "humility-before-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -8772,6 +8772,147 @@
       "senses": [],
       "season_affinity": [],
       "family": null
+    },
+    {
+      "id": "family-and-home",
+      "level": "day-theme",
+      "parent": "love",
+      "label": "Family and the home",
+      "definition": "Love lived in the household: peace in the home, raising children with love, and entrusting our families, living and departed, to God.",
+      "synonyms": [
+        "family",
+        "home",
+        "household",
+        "children",
+        "parents",
+        "marriage",
+        "loved ones"
+      ],
+      "phrases": [
+        "peace at home",
+        "raising children",
+        "praying for my family",
+        "disciplining children",
+        "praying for the departed",
+        "my family is not religious"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [
+        "nativity-fast"
+      ],
+      "family": null
+    },
+    {
+      "id": "daily-work",
+      "level": "day-theme",
+      "parent": "asceticism",
+      "label": "Daily work and duty",
+      "definition": "Ordinary work and duty offered to God: doing the task at hand from the heart, without inner resistance or anxious haste, so that labour becomes service and prayer.",
+      "synonyms": [
+        "work",
+        "job",
+        "duty",
+        "labour",
+        "tasks",
+        "workplace",
+        "chores"
+      ],
+      "phrases": [
+        "too much to do",
+        "hating my job",
+        "stress at work",
+        "busy all day",
+        "work as prayer",
+        "finding God at work"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "illness",
+      "level": "day-theme",
+      "parent": "thanksgiving",
+      "label": "Illness and bodily suffering",
+      "definition": "Sickness received as a place of patience, prayer and thanksgiving: the virtues of the soul remain within reach when the body is weak, and the sick are served as Christ.",
+      "synonyms": [
+        "sickness",
+        "illness",
+        "disease",
+        "pain",
+        "hospital",
+        "weakness",
+        "caring for the sick"
+      ],
+      "phrases": [
+        "I am sick",
+        "chronic illness",
+        "caring for a sick relative",
+        "why am I suffering",
+        "praying in pain",
+        "when I cannot fast"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
+    },
+    {
+      "id": "deification",
+      "level": "day-theme",
+      "parent": "purity-of-heart",
+      "label": "Deification: our dignity and calling",
+      "definition": "The height of our calling: made in God's image, restored by Christ who became what we are that we might become what He is, the soul is called to share in the divine life.",
+      "synonyms": [
+        "theosis",
+        "deification",
+        "divinization",
+        "image of God",
+        "our dignity",
+        "union with God"
+      ],
+      "phrases": [
+        "what is the goal of life",
+        "becoming like God",
+        "my worth before God",
+        "why did God become man"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [
+        "nativity-fast",
+        "paschal"
+      ],
+      "family": null
+    },
+    {
+      "id": "grief-and-consolation",
+      "level": "day-theme",
+      "parent": "thanksgiving",
+      "label": "Grief and consolation",
+      "definition": "Sorrow, loneliness and loss brought to God, who permits grief so that we find in Him the only sure comfort and who Himself consoles the soul no one else can reach.",
+      "synonyms": [
+        "grief",
+        "sorrow",
+        "loneliness",
+        "loss",
+        "bereavement",
+        "consolation",
+        "comfort"
+      ],
+      "phrases": [
+        "I feel alone",
+        "no one understands me",
+        "grieving a loss",
+        "where is God in my sorrow",
+        "comfort in sadness"
+      ],
+      "opposite": null,
+      "senses": [],
+      "season_affinity": [],
+      "family": null
     }
   ]
 }

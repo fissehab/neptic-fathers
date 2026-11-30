@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0425-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XVI, “Concerning Spiritual Warfare”"
+  },
+  "excerpt": {
+    "text": "The merciful Lord has given us repentance, and through repentance are all things put right. Through repentance we receive forgiveness of sins; repentance brings the grace of the Holy Spirit, and thus we come to know God. If one among you has lost grace and things go hard with him, let him repent, and the Lord will give him His peace.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 425,
+      "pdf": 435,
+      "scheme": "printed",
+      "printed_end": 425
+    }
+  },
+  "source_note": null,
+  "teaching": "Repentance sets all things right: it brings forgiveness, the Spirit's grace and knowledge of God; whoever has lost grace should repent.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "repentance-and-hope",
+    "withdrawal-of-grace"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "lifelong-repentance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

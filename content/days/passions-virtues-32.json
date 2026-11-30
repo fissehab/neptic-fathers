@@ -1,0 +1,141 @@
+{
+  "id": "passions-virtues-32",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Each passion healed by its opposite virtue",
+  "theme": "passions-virtues",
+  "day_theme": "dispassion",
+  "sayings": [
+    {
+      "id": "damaskos-virtues-p0338",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-074-03-b",
+      "role": "deepening"
+    },
+    {
+      "id": "thalassios-love3-057",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-1-13-p0062",
+      "role": "application"
+    },
+    {
+      "id": "gregorys-further-005",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "paschal"
+  ],
+  "context_note": "St John of Damaskos (c. 675–c. 750), monk of the monastery of St Sabas near Jerusalem, sets out the eight principal passions and their remedies in On the Virtues and the Vices in the Philokalia. St Isaac the Syrian, the seventh-century bishop of Nineveh who withdrew to live as a solitary, writes in the Ascetical Homilies. St Thalassios the Libyan, a seventh-century abbot in North Africa and friend of St Maximos the Confessor, writes in his texts On Love. Unseen Warfare, adapted from a Western book by St Nicodemus the Hagiorite (1749–1809) and revised by St Theophan the Recluse (1815–1894), has just told the reader to exchange unbelief for trust in God and complaining for thanksgiving, and goes on in the same manner. St Gregory of Sinai (c. 1265–1346) writes in his Further Texts. Self-love, philautia, is the disordered love of oneself and one's ease, which the Fathers call the mother of the passions; listlessness is acedia, the weary restlessness of soul.",
+  "meditation": {
+    "meanings": {
+      "damaskos-virtues-p0338": "Each of the eight passions is destroyed by its opposite: gluttony by self-control, unchastity by longing for God, avarice by compassion, anger by love for all, dejection by spiritual joy, listlessness by patience and thanksgiving, self-esteem by secret good works and prayer, and pride by not judging and by counting oneself the least.",
+      "isaac-hom-074-03-b": "Self-love goes before every passion and scorn of ease before every virtue, and whoever gives his body to comfort in youth becomes a slave in old age.",
+      "thalassios-love3-057": "Jealousy is healed by sharing secretly in the joy of the one we envy, or by keeping silent about him.",
+      "unseen-warfare-1-13-p0062": "Each wrong movement of the soul is to be exchanged for its opposite: vainglory for a desire to be unknown, avarice for contentment, indignation for meekness, hatred and malice for love, envy for gladness at others' success, revenge for forgiveness.",
+      "gregorys-further-005": "No one has the virtues perfectly in this life or cuts off evil all at once; evil ceases little by little as virtue grows."
+    },
+    "paragraphs": [
+      "St John of Damaskos gives a great principle of the Fathers' healing: each passion is overcome by its opposite. Gluttony is destroyed by self-control; unchastity by desire for God and longing for the blessings to come; avarice by compassion for the poor; anger by goodwill and love for all; worldly dejection by spiritual joy; listlessness by patience and thanksgiving; self-esteem by doing good in secret and praying with a contrite heart; pride by judging no one and counting oneself the least of all. St Isaac goes beneath them all. Self-love precedes all the passions, and scorn of ease precedes all the virtues; whoever gives his body to comforts in youth becomes a slave in old age. St Thalassios shows how small the first step can be. If you share secretly in the joy of someone you envy, or simply keep silent about him, you will be freed from your jealousy. Unseen Warfare makes the principle a daily exercise: exchange vainglory for a desire to be unknown, avarice for contentment with little, indignation for meekness, envy for happiness at another's success, revenge for a peaceful and forgiving heart, malice for love. St Gregory of Sinai keeps us from discouragement. No one possesses the virtues perfectly in this life, nor cuts off evil all at once; by small increases of virtue, evil gradually ceases to exist.",
+      "St Paul gives the same rule in a single line: [[s1]]. The Fathers do not ask us only to resist a passion but to fill its place with the virtue it has driven out. And the psalm of the pilgrims going up to the house of God describes the pace St Gregory promises: [[s2]]. Not all at once, but step by step, the road rises, and the strength for each step is God's.",
+      "This is a teaching for ordinary days. A flash of envy at a friend's good news can be met at once by a quiet prayer of thanks for it; the urge to have the last word, by silence; the wish to hold on to things, by a small gift. None of these finishes the work. Each is a small increase of virtue, and St Gregory says that is how evil is overcome."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Rom 12:21",
+        "tr": "rsv",
+        "quote": "Do not be overcome by evil, but overcome evil with good.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 83:7",
+        "tr": "brenton",
+        "quote": "They shall go from strength to strength",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which passion troubles me most, and what small act of its opposite virtue can I offer today?",
+  "coherence": {
+    "agreement": "Each passion is healed by its opposite virtue, beginning with refusing self-love, little by little and never all at once.",
+    "roles": {
+      "core": "St John of Damaskos gives the core: the eight passions, gluttony, unchastity, avarice, anger and the rest, are each destroyed by a virtue.",
+      "deepening": "St Isaac deepens it: self-love precedes all passions, and scorn of ease precedes all virtues.",
+      "illumination": "St Thalassios gives a concrete case: share secretly in the joy of the one you envy, and envy goes.",
+      "application": "Unseen Warfare gives the practice: exchange each vice for its virtue, vainglory for humility, envy for joy at others' success.",
+      "encouragement": "St Gregory of Sinai encourages: no one cuts off evil at once; by small increases of virtue it ceases."
+    },
+    "no_distortion": "'Desire' in Damaskos and Unseen Warfare is longing for God; 'self-love' in Isaac is philautia; 'judging' is condemning; 'hatred' is of a neighbour; 'body' is the body as indulged.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five teach healing passions by virtues.",
+        "agreement": "Consistent; senses kept apart.",
+        "progression": "Principle, root, case, practice, hope.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Damaskos is long; others medium."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Each passion healed by its opposite.",
+        "agreement": "Senses consistent (desire divine eros in both lists).",
+        "progression": "John of Damaskos's list, Isaac's root, Thalassios's envy cure, Unseen Warfare's exchanges (a second list, 'In the same manner' dangles), Gregory's gradual increase.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "276 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Rom 12:21 (RSV), Ps 83:7 (Brenton) fit. Unseen Warfare I.13 (PDF 62) context (unbelief->trust, complaint->thanksgiving) verified. Damaskos, Thalassios, Isaac, Gregory dates correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -2,7 +2,7 @@
   "id": "feast-john-dwarf",
   "status": "published",
   "kind": "feast",
-  "title": "The Light Burden of Self-Accusation",
+  "title": "Trading the Heavy Burden for the Light",
   "theme": "humility",
   "day_theme": "self-reproach",
   "sayings": [
@@ -11,34 +11,47 @@
       "role": "core"
     },
     {
-      "id": "zosimas-refl-04",
+      "id": "mark-mind-01",
       "role": "deepening"
     },
     {
-      "id": "cassian-conf-18-11",
+      "id": "ilias-gnomic-031",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-60-02",
       "role": "application"
+    },
+    {
+      "id": "ward-poemen-095",
+      "role": "encouragement"
     }
   ],
   "feast_for": "john-dwarf",
   "holy_week_position": null,
-  "seasons": [],
-  "context_note": "St John the Dwarf, a monk of Scetis in the late fourth and early fifth centuries, is remembered for his obedience to his elder, who set him to water a dry stick; this saying is from the Sayings of the Desert Fathers. Abba Zosimas, a Palestinian abba of the late fifth and early sixth centuries, speaks of the humble person in his Reflections, here in Fr John Chryssavgis's translation. Abba Piamun, an Egyptian elder speaking in St John Cassian's eighteenth Conference, describes true humility of heart and how it is tested.",
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John the Dwarf, called Kolobos, the short, came to Scetis as a young man in the later fourth century and served his elder in obedience for many years, watering a dry stick for three years until it bore fruit; he became a leading elder and priest, and died early in the fifth century near the mountain of St Antony. His words are in the Sayings of the Desert Fathers. St Mark the Monk, an ascetic writer of the early fifth century, speaks in The Mind's Advice to Its Own Soul. Ilias the Presbyter, probably of the eleventh or twelfth century, wrote A Gnomic Anthology, in the Philokalia. St Theophan the Recluse (†1894), a Russian bishop who lived his last decades in seclusion, writes in a letter of The Spiritual Life. Abba Poemen, the fifth-century elder of Scetis, is the Father most often quoted in the Sayings. Self-accusation is the honest acknowledgement of our own fault before God.",
   "meditation": {
     "meanings": {
-      "ward-john-dwarf-021": "Self-accusation is a light burden and self-justification a heavy one, yet we have exchanged the first for the second.",
-      "zosimas-refl-04": "No one can persuade the humble to brood against another, for they take every suffering as an occasion to reproach themselves.",
-      "cassian-conf-18-11": "True humility is inward, proved not by boasting of sins but by bearing others' accusations and wrongs calmly."
+      "ward-john-dwarf-021": "We have put down the light burden of blaming ourselves and taken up the heavy burden of justifying ourselves.",
+      "mark-mind-01": "In blaming Adam, Satan or other people for our sins we think we fight others, but we are really waging war against ourselves.",
+      "ilias-gnomic-031": "Do not be angry with one who unknowingly wounds you like a surgeon; blame yourself and bless him, for by God's grace he has removed something evil from you.",
+      "theophan-sl-60-02": "Do not hide from the Lord who exposes you in your conscience, as Adam hid; blame yourself completely and ask forgiveness without blaming anyone else.",
+      "ward-poemen-095": "The one who accuses himself is protected on every side."
     },
     "paragraphs": [
-      "St John the Dwarf names a strange exchange. We have set down the light burden of accusing ourselves and taken up the heavy burden of justifying ourselves. Self-justification is heavy because it must be carried everywhere and defended against everyone; self-accusation is light because it has nothing left to defend. Abba Zosimas shows this lightness at work in the humble. No one can persuade them to weave thoughts against another, because whatever they suffer or hear becomes an occasion to reproach themselves. Abba Piamun guards the teaching from a counterfeit. Humility is not proved by talking about our sins, which no one believes; it shows itself when someone else insolently accuses us and we think nothing of it, bearing the wrong with gentle equanimity. The test of our self-accusation is how we receive the accusations of others.",
-      "The Psalmist asks to be kept from the habit St John calls heavy: [[s1]]. To find pretexts for sin is the whole labour of self-justification. On Golgotha one of the thieves crucified with Christ shows the light burden instead. He rebukes his companion and accuses himself: [[s2]]. In that moment of self-accusation he hears the promise of Paradise. The other thief only railed at Christ, demanding to be saved; the penitent thief laid the heavy burden down and found the door of the Kingdom open. Abba Piamun's test is the same: whether, when accused, we reach first for a defence or for the truth about ourselves. On the feast of St John the Dwarf, the question is a simple one."
+      "On the feast of St John the Dwarf we hear him say that we have put aside the light burden, self-accusation, and loaded ourselves with a heavy one, self-justification. St Mark the Monk shows how heavy it is. Through ignorance we blame others for our sins and say that the evil lies outside us; we blame Adam, or Satan, or other people, and imagine we are waging war against others when we are really waging war against ourselves. Ilias the Presbyter shows the light burden carried well. Do not be angry with the one who, without knowing it, operates on you like a surgeon; look rather at what he has removed and, blaming yourself, bless him, for through God's grace he has done you a service. St Theophan sends us back to the garden of Eden. Do not cover your nakedness with a fig leaf or hide in the bushes from the Lord who comes to you in the conscience and exposes you, but blame yourself completely and ask forgiveness without placing blame on anyone else. Abba Poemen gives the promise in one line: if a man accuses himself, he is protected on all sides.",
+      "The Lord calls us to exchange our burden for His: [[s1]]. Self-accusation lays our fault before the One who forgives; self-justification must carry its defence alone. On Golgotha the penitent thief made the exchange. He rebuked his companion and said of them both: [[s2]]. The Psalmist had found the same mercy: [[s3]].",
+      "At home and at work the heavy burden is picked up quickly: the explanation offered before anyone asks, the blame passed to the traffic, to a husband or wife, to tiredness. The counsel of St Theophan is plain: to say that we were wrong, and to ask forgiveness, without adding a reason why it was not really our fault."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Ps 140:4",
-        "tr": "brenton",
-        "quote": "Incline not my heart to evil things, to employ pretexts for sins",
+        "ref": "Matt 11:30",
+        "tr": "rsv",
+        "quote": "For my yoke is easy, and my burden is light",
         "allusion_keywords": null
       },
       {
@@ -47,45 +60,54 @@
         "tr": "rsv",
         "quote": "And we indeed justly; for we are receiving the due reward of our deeds",
         "allusion_keywords": null
+      },
+      {
+        "id": "s3",
+        "ref": "Ps 31:5",
+        "tr": "brenton",
+        "quote": "I said, I will confess mine iniquity to the Lord against myself; and thou forgavest the ungodliness of my heart",
+        "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "When I am blamed today, rightly or wrongly, will I lay down my defence and accuse myself before God?",
+  "question": "When I am corrected today or find myself in the wrong, will I accuse myself instead of making excuses?",
   "coherence": {
-    "agreement": "Self-accusation is the light burden: the humble turn every injury into an occasion to blame themselves, and so bear accusation and wrong calmly instead of defending themselves.",
+    "agreement": "Self-accusation is the light burden and self-justification the heavy one: blaming others wars against our own soul, while blaming ourselves turns wounds into healing and keeps us safe.",
     "roles": {
-      "core": "St John states the teaching in one image: self-accusation is light, self-justification heavy.",
-      "deepening": "Abba Zosimas shows its inner working: the humble cannot be made to brood against others, since every injury becomes self-reproach.",
-      "application": "Abba Piamun in Cassian gives the test in practice: true humility is shown not by self-accusing words but by calmly bearing another's accusations and wrongs."
+      "core": "St John the Dwarf on his feast: we have put down the light burden of self-accusation and taken up the heavy one of self-justification.",
+      "deepening": "St Mark the Monk shows the inner cause: we blame Adam, Satan and others for our sins, and so wage war against ourselves.",
+      "illumination": "St Ilias gives the image of the surgeon: do not be angry with one who wounds you, but blame yourself and bless him for what he removed.",
+      "application": "St Theophan gives the practice: do not hide behind fig leaves; blame yourself completely and ask forgiveness without blaming anyone.",
+      "encouragement": "Abba Poemen promises: the one who accuses himself is protected on every side."
     },
-    "no_distortion": "'Self-accusation' and 'self-reproach' mean taking the blame before God, not self-hatred; Piamun warns only against affected, boastful self-accusation, which John's teaching does not mean.",
+    "no_distortion": "'Self-accusation' is honest acknowledgement of one's own fault before God, not self-hatred or scrupulosity; Mark does not deny the devil's work but our habit of excusing ourselves by it.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
-      "fit": 4,
+      "voices": 5,
+      "fit": 5,
       "why": {
-        "same_teaching": "One teaching, self-accusation against self-justification, in all three.",
-        "agreement": "They agree; Piamun guards John's teaching from becoming a show of words.",
-        "progression": "Image, inner disposition, conduct when accused: a clear build.",
-        "voices": "Desert and Palestinian voices (two buckets).",
-        "fit": "Piamun's passage is longer and more discursive than the two short sayings."
+        "same_teaching": "All five are about self-reproach.",
+        "agreement": "John's two burdens are unfolded by Mark, Ilias and Theophan and sealed by Poemen.",
+        "progression": "Teaching, cause, image, practice, promise.",
+        "voices": "Egypt (three Fathers), Byzantium, Russia.",
+        "fit": "Short to medium sayings; 201 words."
       }
     },
     "reviewer": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
-      "fit": 4,
+      "voices": 5,
+      "fit": 5,
       "why": {
-        "same_teaching": "All three are about self-accusation instead of self-justification.",
-        "agreement": "Zosimas and Piamun show how the humble take accusation; they agree with John.",
-        "progression": "Principle, then the inner disposition, then patience under accusation as the test.",
-        "voices": "Three different Fathers (john-dwarf, zosimas, piamun); 2 era buckets (egyptian-desert, sinai-palestine).",
-        "fit": "Piamun is long; tone comparable."
+        "same_teaching": "All on self-reproach; John's own saying first.",
+        "agreement": "Consistent.",
+        "progression": "Light and heavy burdens; we blame Adam, Satan, others; bless the surgeon; no fig leaf; protected on all sides. Excellent.",
+        "voices": "5 different Fathers, 3 era buckets, 0 modern; no author in adjacent slots.",
+        "fit": "14-73 words; Poemen short, apt."
       }
     }
   },
@@ -93,41 +115,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. John the Dwarf 21, Zosimas Reflection 4 and Cassian Conf. 18.11 (Piamun) read in context. Life facts (Scetis, obedience, the dry stick) agree with Ward, the Synaxarium entry in feasts.json and saints.json. Ps 140:4 (the Fathers' verse against self-justification) and Luke 23:41 verified. The Piamun passage (Conf. 18.11, humility proved by bearing accusation calmly) is distinct from humility-11's (Conf. 18.13, patience needs humility, not the desert): different chapters, different points, and each context note describes its own. Fixed in place: Luke 23:39 says only that the other thief 'railed on him, saying, If thou be Christ, save thyself and us'; 'blaming everyone but himself' went beyond the text, now 'only railed at Christ, demanding to be saved'. fix round 1 re-check (2026-11-28, theological-reviewer-A): Lk 23:41 RSV. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (John the Dwarf 21; Paopi 20). Life (Kolobos, the watered stick, priest, died early 5th c. near Antony's mountain) matches saints.json. Mark the Monk, The Mind's Advice to Its Own Soul (Vivian-Casiday; work title checked), Ilias the Presbyter, Theophan Letter 60, Poemen 95: faithful. The penitent thief's 'we indeed justly' used as self-accusation, not as a penal theory. Accepted unchanged. Verses: Matt 11:30, Luke 23:41 (RSV), Ps 31:5 (Brenton).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": true
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theological-reviewer-A",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest"
+        "by": "T6",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
       }
     ]
   },

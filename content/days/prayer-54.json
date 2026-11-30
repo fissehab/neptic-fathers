@@ -1,0 +1,138 @@
+{
+  "id": "prayer-54",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Infant's Cry: Prayer in Hardship",
+  "theme": "prayer",
+  "day_theme": "crying-to-god",
+  "sayings": [
+    {
+      "id": "isaac-hom-056-01",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0242",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-46-03",
+      "role": "illumination"
+    },
+    {
+      "id": "matthew-prayer-p0010",
+      "role": "application"
+    },
+    {
+      "id": "theodoros-century-060",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in the fifty-sixth of his Ascetical Homilies. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, speaks twice today from Orthodox Prayer Life, once of the soul's darkness and once of his own first years as a monk. The Spiritual Homilies that bear the name of St Macarius the Egyptian, probably written in Syria or Mesopotamia in the late fourth or early fifth century, give the image of the infant and its mother. St Theodoros the Great Ascetic, perhaps a ninth-century bishop of Edessa, writes in A Century of Spiritual Texts in the Philokalia. Affliction, in St Isaac, is any suffering of body or soul; pure prayer is prayer gathered wholly on God, free from distraction and passion.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-056-01": "God is near the distressed heart that cries to Him in affliction, and even when He heals by painful means like a surgeon, He shows mercy to the soul in proportion to its suffering.",
+      "matthew-prayer-p0242": "Even when the soul feels forsaken by God and assailed by doubt, it senses that the darkness is not the whole truth, and deep within, the heart goes on praying, though without comfort.",
+      "macarius-hom-46-03": "As a mother, overcome by love, comes to the crying babe that cannot walk to her and takes it up, so God comes to the soul that longs for Him and cries out after Him.",
+      "matthew-prayer-p0010": "In hunger, cold and harsh treatment Fr Matthew found in prayer his food, warmth and comfort, so that prayer became his food and drink, his clothing and his armour.",
+      "theodoros-century-060": "Unceasing pure prayer is a safe fortress and a sheltered harbour, guarding virtue, destroying passion, strengthening the soul and comforting those who suffer and mourn."
+    },
+    "paragraphs": [
+      "St Isaac the Syrian speaks first: God is near to the distressed heart of the one who cries out to Him in affliction. The Lord sometimes acts like a physician who heals a grave illness by surgery, and the body shrinks from it; yet He shows great mercy to the soul, corresponding to the severity of its sufferings. Fr Matthew the Poor goes down into the darkest place of all, when the soul feels forsaken by God and is beset by doubts. Even then it has an intuition that the doubts are untrue and that something exists on the other side of the darkness; it feels bound to God in spite of itself, and deep within, far from the mind's eye, the heart goes on praying, though its prayer gives no comfort or assurance. St Macarius gives the image that holds both. A babe cannot walk to its mother, but it rolls and cries, seeking her; and the mother, overcome by love, comes to it herself, takes it up and nurses it with great affection. So God does with the soul that comes to Him and longs for Him. Fr Matthew, speaking now of his own early years as a monk, shows what that cry becomes in hardship. When hunger turned cruel he found his gratification in prayer, when the biting cold of winter was unkind he found his warmth in it, when people were harsh he found his comfort there; prayer became his food and drink, his clothing and his armour. St Theodoros ends with refuge. Unceasing, pure prayer is a safe fortress and a sheltered harbour; it gives rest to those who suffer and consoles those who mourn.",
+      "The Lord speaks through Isaiah with the image of St Macarius, and goes beyond it: [[s1]]. Even a mother's love may fail; His does not. The psalmist says where that love draws near: [[s2]]. The cry of the heart in affliction is never lost, even when, as Fr Matthew says, we cannot feel that it has been heard.",
+      "In a sleepless night of pain, in grief, in the long weariness of caring for someone who is ill, prayer may be no more than a cry. St Macarius says that is enough. The child does not need to walk; it needs only to cry, and the One who loves it comes."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Isa 49:15",
+        "tr": "brenton",
+        "quote": "Will a woman forget her child, so as not to have compassion upon the offspring of her womb? but if a woman should even forget these, yet I will not forget thee, saith the Lord",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 33:18",
+        "tr": "brenton",
+        "quote": "The Lord is near to them that are of a contrite heart; and will save the lowly in spirit",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In whatever hardship I carry today, will I cry to God simply, like a child, trusting that He will come?",
+  "coherence": {
+    "agreement": "God is near the distressed heart that cries to Him; even when the soul feels forsaken the heart still prays, and like a mother running to her crying infant God comes to the soul that seeks Him, so in hunger, cold and harshness prayer becomes food and warmth, a sheltered harbour for those who suffer.",
+    "roles": {
+      "core": "Isaac gives the teaching: God is near the distressed heart that cries out in affliction and shows mercy matching its suffering.",
+      "deepening": "Matthew takes it a degree deeper: even in the darkness of doubt and the sense of being forsaken, the heart goes on praying.",
+      "illumination": "Macarius gives the image: the babe cannot walk to its mother, but cries, and the mother, overcome by love, comes and takes it up.",
+      "application": "Matthew gives the practice from his own life: in hunger, cold and harshness, make prayer your food, warmth, comfort and armour.",
+      "encouragement": "Theodoros encourages: unceasing prayer is a safe fortress and sheltered harbour, rest to those who suffer and comfort to mourners."
+    },
+    "no_distortion": "'Body' in Isaac is the body enduring affliction, not an adversary; 'forsaken' in Matthew is the soul's feeling, not real abandonment.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about crying to God in hardship.",
+        "agreement": "No tension.",
+        "progression": "Teaching, deeper degree, image, practice, consolation.",
+        "voices": "4 different Fathers (isaac-syrian, matthew-poor, macarius-homilies, theodoros-great-ascetic); 4 era buckets (egyptian-desert, modern, sinai-palestine, syriac).",
+        "fit": "Sayings of 46–115 words, 394 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on crying to God in hardship.",
+        "agreement": "Consistent.",
+        "progression": "God near the distressed; the heart prays in darkness; the crying babe; Matthew's testimony (a practice by example); prayer as fortress. Builds.",
+        "voices": "4 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots; matthew-poor appears twice.",
+        "fit": "46-115 words; Macarius long but within PD cap."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Isaac Hom. 56, Matthew the Poor ch. 15 ('forsaken' is the soul's feeling, said explicitly) and Preface, Macarius Hom. 46.3, Theodoros Century 60. Consoling throughout; the pastoral paragraph and question are safe for the grieving and the sick. Verses checked: Isa 49:15 Brenton, Ps 33:18 (file 33:19) Brenton. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

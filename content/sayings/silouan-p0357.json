@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0357",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VIII, “On the Knowledge of God”"
+  },
+  "excerpt": {
+    "text": "If you would know of the Lord’s love for us, hate sin and evil thoughts, and day and night pray fervently. The Lord will then give you His grace, and you will know Him through the Holy Spirit, and after death, when you enter into paradise, there, too, you will know the Lord through the Holy Spirit, as you knew Him on earth.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 357,
+      "pdf": 367,
+      "scheme": "printed",
+      "printed_end": 357
+    }
+  },
+  "source_note": null,
+  "teaching": "To know God's love, hate sin and evil thoughts and pray fervently; then you will know Him by the Spirit here and hereafter.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "knowledge-of-god",
+    "rejecting-thoughts"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "hatred-of-sin"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

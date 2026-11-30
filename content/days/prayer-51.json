@@ -1,0 +1,140 @@
+{
+  "id": "prayer-51",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Before You Pray, Forgive",
+  "theme": "prayer",
+  "day_theme": "forgiveness-and-prayer",
+  "sayings": [
+    {
+      "id": "climacus-ladder-28-04",
+      "role": "core"
+    },
+    {
+      "id": "brianchaninov-arena-48-p0363",
+      "role": "deepening"
+    },
+    {
+      "id": "evagrios-prayer-065",
+      "role": "illumination"
+    },
+    {
+      "id": "isaiah-disc-18-02",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0497",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in the step on prayer of his Ladder of Divine Ascent. St Ignatius Brianchaninov (1807–1867), a Russian bishop, writes in The Arena, his counsel for monks. Evagrios the Solitary (died 399), a monk of the Egyptian desert at Kellia, writes in his texts On Prayer, preserved in the Philokalia. Abba Isaiah of Scetis (died about 490), who left Egypt to live as a recluse near Gaza, teaches in his Ascetic Discourses. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks in writings gathered by his disciple Archimandrite Sophrony. Forgetfulness of wrongs, in the Fathers, is not pretending that nothing happened but refusing to keep the offence alive in the heart; rancour, or resentment, is remembered anger kept against a neighbour.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-28-04": "Before we stand before the Lord, the garment of our soul must be woven through with forgetfulness of wrongs, or prayer will bring us no benefit.",
+      "brianchaninov-arena-48-p0363": "Angry thoughts scatter prayer as wind scatters seed, and forgiving wrongs, excusing others and blaming ourselves, is the only solid foundation of prayer.",
+      "evagrios-prayer-065": "Whoever loves true prayer yet becomes angry or resentful is his own enemy, like a man who wants to see clearly and injures his own eyes.",
+      "isaiah-disc-18-02": "Whoever wishes to pray purely should first examine whether, while asking for mercy and forgiveness, he is himself showing mercy and forgiving others.",
+      "silouan-p0497": "To keep prayer we must love those who offend us and pray for them until we are reconciled, and the Lord gives unceasing prayer to those who pray for their enemies."
+    },
+    "paragraphs": [
+      "St John Climacus speaks of the garment we wear before God. When you are going to stand before the Lord, let the garment of your soul be woven throughout with the thread of forgetfulness of wrongs; otherwise prayer will bring you no benefit. St Ignatius Brianchaninov shows what happens when that thread is missing. Angry thoughts blow prayer aside as a violent wind scatters the seed a sower throws on his field, so that the field of the heart stays unsown and all the labour comes to nothing. Forgiveness of wrongs, changing condemnation of our neighbour into kindness and mercy, excusing him and blaming ourselves, is the only solid basis for prayer. Evagrios gives an image of what resentment does to the one who holds it. Whoever loves true prayer and yet becomes angry or resentful is his own enemy, like a man who wants to see clearly and damages his own eyes. Abba Isaiah turns this into an examination. The one who wishes to pray purely first looks at what is in his intellect: is he asking for mercy while showing mercy to the one who asks it of him, is he asking forgiveness while forgiving others? St Silouan ends with love and a promise. If you would hold on to prayer, love those who offend you and pray for them until your soul is reconciled to them; then the Lord will give you prayer without ceasing, for He gives prayer to those who pray for their enemies.",
+      "The Lord Himself set reconciliation before worship: [[s1]]. The gift can wait at the altar; reconciliation cannot. And on the Cross He showed what St Silouan means by praying for those who offend us: [[s2]]. Our forgiveness is small beside His, and it is from His that ours is learned and given.",
+      "Most resentments are not dramatic: a sharp word at home, a colleague who took the credit, a relative who never calls. Before evening prayers we can name such a person before God, ask good things for them, and let our prayer be woven from that thread."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 5:24",
+        "tr": "rsv",
+        "quote": "leave your gift there before the altar and go; first be reconciled to your brother, and then come and offer your gift",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 23:34",
+        "tr": "rsv",
+        "quote": "Father, forgive them; for they know not what they do",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whom do I need to forgive before I pray tonight, and will I pray for them by name?",
+  "coherence": {
+    "agreement": "Prayer is fruitless unless woven from forgetfulness of wrongs: anger scatters it like wind scatters seed and resentment wounds our own eyes; we examine whether we forgive as we ask to be forgiven, and praying for those who offend us, we receive unceasing prayer.",
+    "roles": {
+      "core": "Climacus gives the teaching: let the garment of your soul be woven with forgetfulness of wrongs, or prayer will not profit.",
+      "deepening": "Ignatius deepens it: angry thoughts scatter prayer like wind scatters seed; forgiveness is the only solid basis of prayer.",
+      "illumination": "Evagrios gives the image: the one who loves prayer yet holds resentment is like a man who wants to see and damages his own eyes.",
+      "application": "Isaiah gives the practice: before praying, examine whether you show the mercy and forgiveness you ask for.",
+      "encouragement": "Silouan encourages: pray for those who offend you until reconciled, and the Lord will give you unceasing prayer."
+    },
+    "no_distortion": "'Angry thoughts' and 'resentment' are the passion of anger and rancour in all five.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about forgiving before prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, why, image, self-examination, promise.",
+        "voices": "5 different Fathers (john-climacus, ignatius-brianchaninov, evagrios, isaiah-scetis, silouan); 4 era buckets (egyptian-desert, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 32–73 words, 238 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on forgiving before praying.",
+        "agreement": "Consistent.",
+        "progression": "Garment without wrongs; anger scatters the seed; injuring your own eyes; examine 'forgive me'; pray for enemies and receive unceasing prayer. Excellent.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "32-73 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Ladder 28.4, Arena ch. 48, Evagrios On Prayer 65, Isaiah Disc. 18, Silouan. Context note rightly says forgetting wrongs is not pretending nothing happened. Verses checked: Mt 5:24 RSV, Lk 23:34 RSV. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

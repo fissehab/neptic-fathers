@@ -1,0 +1,140 @@
+{
+  "id": "humility-31",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Better to Suffer Wrong Than to Do It",
+  "theme": "humility",
+  "day_theme": "bearing-wrongs",
+  "sayings": [
+    {
+      "id": "isaac-hom-051-11",
+      "role": "core"
+    },
+    {
+      "id": "maximos-love1-028",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-matoes-010",
+      "role": "illumination"
+    },
+    {
+      "id": "shenouda-spirit-p0065",
+      "role": "application"
+    },
+    {
+      "id": "mark-works-137",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. St Maximos the Confessor (died 662), a monk who suffered mutilation and exile for the Orthodox faith, writes in his Four Hundred Texts on Love in the Philokalia. Abba Paphnutius, called Cephalas, a fourth-century Egyptian monk known for his understanding of the Scriptures, gives a word in a saying told by Abba Matoes in the Sayings of the Desert Fathers. Pope Shenouda III (1923-2012), the 117th Pope of Alexandria, writes in The Spiritual Man. St Mark the Monk, a fifth-century ascetic writer, gives the last word in On Those who Think that They are Made Righteous by Works, also in the Philokalia. In Isaac's saying, zeal means a burning indignation against the wrongdoer, which he sets aside for clemency, a merciful gentleness toward him; rancour is bitterness that remembers a wrong.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-051-11": "It is better to be persecuted, wronged and slandered than to do these things to others, and to meet evil with clemency rather than zeal.",
+      "maximos-love1-028": "The one in whose heart love for God has become real bears every hardship, reproach and insult nobly and never thinks the least evil of anyone.",
+      "ward-matoes-010": "Asked for a spiritual word, Paphnutius told three elders to choose trials over quiet, dishonour over glory, and giving over receiving.",
+      "shenouda-spirit-p0065": "The one who is strong within can forgive the wrongdoer and do him good, and bears the bad temper, faults and words of the weak.",
+      "mark-works-137": "We should rejoice not when we do good to someone but when we bear without rancour the hostility that follows, for malice follows kindness as night follows day."
+    },
+    "paragraphs": [
+      "St Isaac sets out the teaching in four strokes: be persecuted, but do not persecute; be crucified, but do not crucify; be wronged, but do not wrong; be slandered, but do not slander. Toward evil he asks for clemency, not zeal. St Maximos shows where the strength for this comes from. The one who has realised love for God in his heart pursues the Lord tirelessly, and bears every hardship, reproach and insult nobly, never thinking the least evil of anyone. To suffer wrong without returning it is not weakness; it is love. Abba Paphnutius gives the same choice as a word to carry away. Three elders came asking for a spiritual word, and he told them to choose trials rather than quietness, dishonour rather than glory, and to give rather than to receive. Pope Shenouda brings it into the life of every day. The one who is strong within is able not only to endure but to forgive the wrongdoer and to do good to those who hate him; the weak man needs someone to bear him, and the strong bears the weak man's bad temper, his faults, words and actions. St Mark gives the encouragement, honest as it is: rejoice not when you do good to someone, but when you endure without rancour the hostility that follows, for acts of malice follow acts of kindness as night follows day.",
+      "The psalmist knew this night that follows the day: [[s1]]. He did not cease to be peaceable because his peace was not returned. The Apostle Paul gives Shenouda's teaching in a single sentence: [[s2]]. The strength Christians are given is not for their own defence, but for carrying others.",
+      "A neighbour who repays a favour with complaint, a relative who takes help and gives back coldness, a colleague who resents being helped: Mark expected such things and told us not to be surprised. The good we did is not undone by the hostility that follows it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 119:7",
+        "tr": "brenton",
+        "quote": "I was peaceable among them that hated peace; when I spoke to them, they warred against me without a cause",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 15:1",
+        "tr": "rsv",
+        "quote": "We who are strong ought to bear with the failings of the weak, and not to please ourselves",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When a kindness I have shown is met with coldness today, will I bear it without rancour and go on doing good?",
+  "coherence": {
+    "agreement": "Be wronged but do no wrong; love for God bears every insult nobly, the elders chose dishonour over glory, the strong within forgive and bear the weak, and we may rejoice when hostility follows our kindness, as night follows day.",
+    "roles": {
+      "core": "St Isaac states it: be persecuted but persecute not, be wronged but wrong not; have clemency, not zeal, toward evil.",
+      "deepening": "St Maximos gives the root: whoever has love for God bears every hardship, reproach and insult nobly, never thinking evil of anyone.",
+      "illumination": "Abba Paphnutius illuminates it: asked for a spiritual word, he said, choose trials over quiet, dishonour over glory, giving over receiving.",
+      "application": "Pope Shenouda applies it: the strong within forgive the wrongdoer and bear the weak man's temper, faults and words.",
+      "encouragement": "St Mark encourages: rejoice when you endure without rancour the hostility that follows kindness, for so it always goes."
+    },
+    "no_distortion": "'Zeal' in Isaac is zeal against the evildoer, set aside for clemency; 'strong' in Shenouda is inner spiritual strength, not force.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five choose bearing wrong over doing it.",
+        "agreement": "Consistent.",
+        "progression": "Rule, root, story, practice, consolation.",
+        "voices": "5 different Fathers; 4 era buckets (byzantine-neptic, egyptian-desert, modern, syriac).",
+        "fit": "Sayings of comparable tone, 245 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All are about suffering wrong rather than doing it.",
+        "agreement": "No tension.",
+        "progression": "Builds well through Paphnutius's 'choose dishonour'; Shenouda's application is description of the strong rather than a practice, and Mark's encouragement is realism with a 'rejoice'.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 28-73 words, 245 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Isaac Hom. 51, Maximos Love 1.28, Paphnutius Cephalas (via Matoes), Shenouda (The Spiritual Man), Mark (Righteous by Works 137). Isaac's zeal glossed correctly as indignation against the wrongdoer. Verses checked: Ps 119:7 Brenton, Rom 15:1 RSV. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

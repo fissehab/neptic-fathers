@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-061-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 61,
+    "paragraph": 3,
+    "abba": null,
+    "label": "61"
+  },
+  "excerpt": {
+    "text": "Ascetic strugglers are tried, that they may add to their riches; the slothful are tried, that they may thereby guard themselves from what is harmful to them; the sleepy are tried, that they be armed with wakefulness; those who are far away are tried, that they may draw nearer to God; those who are God’s own are tried, that with boldness they may enter into His house.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 296,
+      "pdf": 400,
+      "scheme": "printed",
+      "printed_end": 296
+    }
+  },
+  "source_note": null,
+  "teaching": "Everyone is tried for a purpose: to enrich the zealous, guard the slothful, wake the sleepy and draw all nearer to God.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "trials",
+    "providence"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "trials-as-gifts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "theodoros-century-094",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 94,
+    "paragraph": null,
+    "abba": null,
+    "label": "94"
+  },
+  "excerpt": {
+    "text": "Whatever a man loves, he desires at all costs to be near to continuously and uninterruptedly, and he turns himself away from everything that hinders him from being in contact and dwelling with the object of his love. It is clear therefore that he who loves God also desires always to be with Him and to converse with Him. This comes to pass in us through pure prayer. Accordingly, let us apply ourselves to prayer with all our power; for it enables us to become akin to God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 35,
+      "pdf": 267,
+      "scheme": "printed",
+      "printed_end": 35
+    }
+  },
+  "source_note": null,
+  "teaching": "We long to be near whatever we love; so one who loves God longs to converse with Him in prayer.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "prayer-and-love",
+    "pure-prayer"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "pure-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "isaac-hom-051-16",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 16,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "In all the paths upon which men journey in this world they will find no peace, until they draw nigh to hope in God. The heart finds no peace from toil and from stumbling-blocks, until hope enters it, makes it peaceful, and pours joy into it.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 247,
+      "pdf": 351,
+      "scheme": "printed",
+      "printed_end": 248
+    }
+  },
+  "source_note": null,
+  "teaching": "The heart finds no peace on any path until hope in God enters and fills it with joy.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "stillness",
+    "repentance"
+  ],
+  "subthemes": [
+    "hope",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

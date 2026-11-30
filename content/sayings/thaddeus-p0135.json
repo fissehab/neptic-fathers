@@ -1,0 +1,59 @@
+{
+  "id": "thaddeus-p0135",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 12, “On Inner Peace”"
+  },
+  "excerpt": {
+    "text": "If we at first believe that what we are about to say will be to someone’s benefit, but then, after we use our discernment, we decide that our words will only hurt the other person, then it is better to remain silent. Everything should be done with discernment. When one uses one’s discernment, then one is also vigilant.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 135,
+      "pdf": 135,
+      "scheme": "pdf-edition",
+      "printed_end": 135
+    }
+  },
+  "source_note": null,
+  "teaching": "If discernment shows that our words would only hurt someone, it is better to keep silent; discernment makes us vigilant.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "guarding-the-tongue",
+    "discretion"
+  ],
+  "day_themes": [
+    "discernment",
+    "silence"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

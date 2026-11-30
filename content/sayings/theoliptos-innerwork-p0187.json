@@ -1,0 +1,61 @@
+{
+  "id": "theoliptos-innerwork-p0187",
+  "status": "published",
+  "use": "main",
+  "saint": "theoliptos",
+  "speaker": null,
+  "work": "theoliptos-innerwork",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Inner Work in Christ and the Monastic Profession"
+  },
+  "excerpt": {
+    "text": "Reject completely every suspicion about someone else that rises in your heart, because it destroys love and peace. But accept with courage any calamity that comes from without, since it provides an opportunity for exercising the patience that leads to salvation, the patience that bestows an abiding-place and repose in heaven.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 187,
+      "pdf": 1007,
+      "scheme": "printed",
+      "printed_end": 187
+    }
+  },
+  "source_note": null,
+  "teaching": "Reject every suspicion of others, which destroys love and peace, but accept outward calamities bravely as training in patience.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "thoughts",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "not-judging",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "matthew-prayer-p0030",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 1: A Definition of Prayer and Its Efficacy"
+  },
+  "excerpt": {
+    "text": "Prayer restrains our hearts from coveting injustice. It keeps our feet from wandering down the path of sin and our tongues from flattery and lies. Prayer supplies us with a deep insight, so that we may refrain from involvement in wrongdoing or condoning improper behavior or praising wayward or wicked actions. Prayer grants us every day with a new heartfelt peace in return for that which we lose as a result of the provocations and injustices that we face in the world.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 30,
+      "pdf": 28,
+      "scheme": "printed",
+      "printed_end": 31
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer guards the heart, feet and tongue from sin, gives insight against wrongdoing, and renews peace lost to daily injustices.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "praise-of-prayer",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "prayer-and-the-virtues",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

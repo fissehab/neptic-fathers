@@ -1,0 +1,60 @@
+{
+  "id": "ilias-gnomic-067",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 67,
+    "paragraph": null,
+    "abba": null,
+    "label": "67"
+  },
+  "excerpt": {
+    "text": "In those in whom mercy and truth prevail, everything is godlike; for truth judges no one without mercy, while mercy never manifests compassion apart from truth.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 41,
+      "pdf": 625,
+      "scheme": "printed",
+      "printed_end": 41
+    }
+  },
+  "source_note": null,
+  "teaching": "Where mercy and truth reign all is godlike, for truth never judges without mercy and mercy never acts apart from truth.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion",
+    "balance-of-virtues"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "maximos-love4-055",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 55,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.55"
+  },
+  "excerpt": {
+    "text": "He who loves Christ is bound to imitate Him to the best of his ability. Christ, for example, was always conferring blessings on people; He was long-suffering when they were ungrateful and blasphemed Him; and when they beat Him and put Him to death, He endured it, imputing no evil at all to anyone. These are the three acts which manifest love for one’s neighbor.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 107,
+      "pdf": 337,
+      "scheme": "printed",
+      "printed_end": 107
+    }
+  },
+  "source_note": null,
+  "teaching": "To love Christ is to imitate Him: doing good, bearing ingratitude and enduring wrongs without blaming.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "gospel-commandments",
+    "forbearance"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "the-cross"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

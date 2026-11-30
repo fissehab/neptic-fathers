@@ -1,0 +1,62 @@
+{
+  "id": "matthew-prayer-p0018",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Introduction to the Second Edition"
+  },
+  "excerpt": {
+    "text": "The human soul is by no means isolated from other souls. The arrival of any soul at the kingdom of God is a gain for the world in a mystical way. A trodden way is easy to walk along; and people of prayer are firm landmarks that shine along the way for ever more.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 18,
+      "pdf": 16,
+      "scheme": "printed",
+      "printed_end": 18
+    }
+  },
+  "source_note": null,
+  "teaching": "No soul is isolated: each that reaches God's kingdom benefits the world, and people of prayer become lights along the way.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "community",
+    "saints"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

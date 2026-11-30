@@ -1,0 +1,63 @@
+{
+  "id": "matthew-prayer-p0198",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 10,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 10: Holy Silence"
+  },
+  "excerpt": {
+    "text": "Man’s discovery of his sins is a great blessing, for it is the only way that leads to healing. It is in silence that you shall plainly see your shortcomings and sins leading you to judgment. It is in silence that you shall find as well a chance to entreat God and weep, that your tears may wash away the filth of your deeds.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 198,
+      "pdf": 196,
+      "scheme": "printed",
+      "printed_end": 198
+    }
+  },
+  "source_note": null,
+  "teaching": "Discovering one's sins is a blessing leading to healing; in silence we see them plainly and weep before God to wash them away.",
+  "senses": {
+    "silence": "silence-virtue",
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "stillness",
+    "repentance"
+  ],
+  "subthemes": [
+    "own-sins",
+    "healing"
+  ],
+  "day_themes": [
+    "silence",
+    "tears-and-mourning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

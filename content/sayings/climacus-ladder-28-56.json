@@ -1,0 +1,62 @@
+{
+  "id": "climacus-ladder-28-56",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": 56,
+    "abba": null,
+    "label": "Step 28.56"
+  },
+  "excerpt": {
+    "text": "Ask with tears, seek with obedience, knock with patience. For thus he who asks receives, and he who seeks finds, and to him who knocks it will be opened.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 123,
+      "pdf": 123,
+      "scheme": "pdf-edition",
+      "printed_end": 123
+    }
+  },
+  "source_note": null,
+  "teaching": "Ask with tears, seek with obedience, knock with patience, and the door will be opened.",
+  "senses": {
+    "tears": "tears-compunction",
+    "obedience": "obedience-to-god"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "perseverance-in-prayer",
+    "tears"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "tears-and-mourning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

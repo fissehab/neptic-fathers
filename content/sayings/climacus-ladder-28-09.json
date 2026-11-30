@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-28-09",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": 9,
+    "abba": null,
+    "label": "Step 28.9"
+  },
+  "excerpt": {
+    "text": "Do not be over-sophisticated in the words you use when praying, because the simple and unadorned lisping of children has often won the heart of their heavenly Father.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 120,
+      "pdf": 120,
+      "scheme": "pdf-edition",
+      "printed_end": 120
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not use clever words in prayer; the simple lisping of children wins the Father's heart.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "beginners-mind",
+    "monologic-prayer"
+  ],
+  "day_themes": [
+    "humility-in-prayer",
+    "simplicity"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

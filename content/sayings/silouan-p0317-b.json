@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0317-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IV, “On Peace”"
+  },
+  "excerpt": {
+    "text": "A man who is bad-tempered is himself suffering at the hands of an evil spirit. He is suffering because of his pride. His subordinate should realise this and pray for the sick soul of his superior. Then the Lord, seeing the subordinate’s patience, will grant him forgiveness of his sins, and prayer without cease.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 317,
+      "pdf": 327,
+      "scheme": "printed",
+      "printed_end": 317
+    }
+  },
+  "source_note": null,
+  "teaching": "A bad-tempered superior suffers from pride and an evil spirit; the subordinate should pray for him, and God will reward that patience.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "prayer-for-others",
+    "forbearance"
+  ],
+  "day_themes": [
+    "patience",
+    "bearing-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

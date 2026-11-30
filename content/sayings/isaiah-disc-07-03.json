@@ -1,0 +1,61 @@
+{
+  "id": "isaiah-disc-07-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "7"
+  },
+  "excerpt": {
+    "text": "If the enemy sees the sign of love accompanying the soul, it keeps a distance from it on account of fear, and then all the holy powers rejoice with the soul.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 85,
+      "pdf": 87,
+      "scheme": "printed",
+      "printed_end": 85
+    }
+  },
+  "source_note": null,
+  "teaching": "When the enemy sees love with the soul he keeps his distance in fear, and the holy powers rejoice.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-before-all",
+    "fear-of-demons"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "faith-in-battle"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

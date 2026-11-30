@@ -1,0 +1,58 @@
+{
+  "id": "silouan-p0326-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. V, “On Grace”"
+  },
+  "excerpt": {
+    "text": "St. Mary of Egypt took a few grains of wheat from the hands of St. Zossima and said, ‘That is enough with the grace of God.” We must train ourselves to eat as little as possible, yet within reason, as our work permits. After meals we should feel like praying — that is the measure of moderation.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 326,
+      "pdf": 336,
+      "scheme": "printed",
+      "printed_end": 326
+    }
+  },
+  "source_note": null,
+  "teaching": "Train yourself to eat little, within reason and your work; the measure is still feeling like praying after meals.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "moderation",
+    "fasting-and-prayer"
+  ],
+  "day_themes": [
+    "fasting"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

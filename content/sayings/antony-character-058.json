@@ -1,0 +1,62 @@
+{
+  "id": "antony-character-058",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-attributed",
+  "speaker": null,
+  "work": "antony-character",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 58,
+    "paragraph": null,
+    "abba": null,
+    "label": "58"
+  },
+  "excerpt": {
+    "text": "Any circumstance in which a man finds himself unwillingly is a prison and a punishment for him. So be content with whatever circumstances you may now be in, lest by being ungrateful you punish yourself unwittingly. This contentment can be achieved in but one way: through detachment from worldly things.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 338,
+      "pdf": 236,
+      "scheme": "printed",
+      "printed_end": 338
+    }
+  },
+  "source_note": null,
+  "teaching": "Be content with your circumstances, lest ingratitude make them a prison; detachment makes this possible.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "thanksgiving",
+    "asceticism"
+  ],
+  "subthemes": [
+    "sufficiency",
+    "detachment"
+  ],
+  "day_themes": [
+    "inner-peace",
+    "detachment"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

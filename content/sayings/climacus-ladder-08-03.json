@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-08-03",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": 3,
+    "abba": null,
+    "label": "Step 8.3"
+  },
+  "excerpt": {
+    "text": "Meekness is an immovable state of soul which remains unaffected whether in evil report or in good report, in dishonour or in praise.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 44,
+      "pdf": 44,
+      "scheme": "pdf-edition",
+      "printed_end": 44
+    }
+  },
+  "source_note": null,
+  "teaching": "Meekness is a steady state of soul unmoved by praise or dishonour.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "gentleness",
+    "equanimity"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

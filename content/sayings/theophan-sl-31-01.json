@@ -1,0 +1,61 @@
+{
+  "id": "theophan-sl-31-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 31,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 31"
+  },
+  "excerpt": {
+    "text": "What can be done about thoughts running about every which way during reading and prayer? No one is free from this. There is no sin in this, but it is out of place. It is a sin when someone willfully develops within himself alien thoughts, but when they run off involuntarily, is there any fault? The fault comes about when somebody who has noticed straying thoughts continues to stray in them.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 146,
+      "pdf": 148,
+      "scheme": "printed",
+      "printed_end": 146
+    }
+  },
+  "source_note": null,
+  "teaching": "Involuntary straying thoughts are not sin; the fault lies in noticing them and still lingering in them.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "wandering-thoughts",
+    "distraction-in-prayer"
+  ],
+  "day_themes": [
+    "guarding-thoughts",
+    "attention-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

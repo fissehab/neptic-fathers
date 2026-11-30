@@ -1,0 +1,140 @@
+{
+  "id": "humility-27",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Taking the Blame: The Great Work",
+  "theme": "humility",
+  "day_theme": "self-reproach",
+  "sayings": [
+    {
+      "id": "ward-anthony-004",
+      "role": "core"
+    },
+    {
+      "id": "ward-poemen-134",
+      "role": "deepening"
+    },
+    {
+      "id": "peter-discourses-p0245",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-017-04",
+      "role": "application"
+    },
+    {
+      "id": "hesychios-watchfulness-138",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Antony the Great (died 356), the father of Egyptian monasticism, speaks to Abba Poemen in the alphabetical collection of the Sayings of the Desert Fathers, where Abba Poemen, the most quoted elder of fifth-century Scetis, also speaks. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, counsels in his Ascetical Homilies. St Hesychios the Priest, a monk of Sinai of uncertain date, perhaps of the eighth or ninth century, writes in On Watchfulness and Holiness in the Philokalia. Self-reproach, the virtue of the day, is the honest taking of blame for our own sins before God; it is never despair or self-hatred, and St Hesychios asks that it be done calmly, without agitation.",
+  "meditation": {
+    "meanings": {
+      "ward-anthony-004": "The great work of a person is always to take the blame for his own sins before God and to expect temptation until his last breath.",
+      "ward-poemen-134": "All the virtues may come to a soul except one, without which it is hard to stand: for a man to blame himself.",
+      "peter-discourses-p0245": "Self-criticism is a hidden progress that carries us forward without our knowing it, while presumption and self-satisfaction are a hidden ruin by which we turn back without noticing.",
+      "isaac-hom-017-04": "We should rebuke no one for a fault, but count ourselves accountable in all things and guilty of the other's fall, and never refuse any lowly task.",
+      "hesychios-watchfulness-138": "When foolish thoughts press on us, we find relief and joy by rebuking ourselves truthfully and calmly, or by confessing everything to the Lord as to a person, and so we find peace whatever troubles us."
+    },
+    "paragraphs": [
+      "St Antony tells Abba Poemen what the great work is: to lay the blame for our sins on ourselves before God, and to look for temptation until the end of our life. It is not a single act of contrition but a lifelong way of standing before God. Abba Poemen, groaning, adds how rare and how necessary it is. All the virtues come to this house except one, he said, and without that virtue it is hard for a man to stand; and when they asked which it was, he said, for a man to blame himself. St Peter of Damaskos explains why this humble virtue carries such weight. Self-criticism is a form of invisible progress, for it carries us along the right path even when we are unaware of it; while presumption and self-satisfaction are a form of unseen destruction, for by them we have turned back without realising it. St Isaac turns self-reproach outwards into humility towards others. Do not chide anyone for any trespass, but think of yourself as accountable in all things and guilty of his fall; and do not refuse any lowly task, but do it with humility. This is the compassion that bears a brother's fall as one's own, not a verdict that every wrong done to us is our fault. And St Hesychios gives the consolation that keeps self-reproach healthy. When stupid thoughts press on us, we find relief and joy by rebuking ourselves truthfully and unemotionally, or by confessing everything to the Lord as to a human being; in both ways we will always find tranquillity, whatever troubles us. Self-blame before God, rightly made, ends not in gloom but in peace.",
+      "The psalmist knew that peace from within: [[s1]]. The confession made against himself became the place of forgiveness. And the Lord's parable shows the tax collector doing what St Antony calls the great work: [[s2]]. He blamed no one else, measured himself against no one, and went home justified.",
+      "When something goes wrong at home or at work, the mind quickly finds someone else to blame. These Fathers invite a different first movement: to ask honestly what my own part was, to say so before God without fuss, and to let His mercy do the rest."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 31:5",
+        "tr": "brenton",
+        "quote": "I said, I will confess mine iniquity to the Lord against myself; and thou forgavest the ungodliness of my heart",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Lk 18:13",
+        "tr": "rsv",
+        "quote": "God, be merciful to me a sinner!",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When something goes wrong today, will I look honestly at my own part before God, calmly and without blaming another?",
+  "coherence": {
+    "agreement": "The great work is always to take the blame for our own sins before God; without it no one stands, it is hidden progress as self-satisfaction is hidden ruin, so we blame no one else and find calm in truthful self-reproach.",
+    "roles": {
+      "core": "St Antony states it: the great work of a man is always to take the blame for his sins before God and to expect temptation to his last breath.",
+      "deepening": "Abba Poemen deepens it: every virtue comes to the house but one, and without self-blame it is hard to stand.",
+      "illumination": "St Peter of Damaskos gives another light: self-criticism carries us forward unseen, while presumption turns us back without our knowing.",
+      "application": "St Isaac gives the practice: chide no one for a trespass, count yourself accountable for his fall, and never refuse a lowly task.",
+      "encouragement": "St Hesychios encourages: rebuking ourselves truthfully and calmly, or confessing all to the Lord, we always find tranquillity."
+    },
+    "no_distortion": "'Blame' throughout is self-accusation before God, never despair; Hesychios's 'unemotionally' guards against morbid self-reproach.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about self-reproach.",
+        "agreement": "Consistent.",
+        "progression": "Principle, necessity, hidden progress, practice, peace.",
+        "voices": "5 different Fathers; 4 era buckets (byzantine-neptic, egyptian-desert, sinai-palestine, syriac).",
+        "fit": "Sayings of comparable tone, 197 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about taking the blame oneself.",
+        "agreement": "No tension; Isaac's 'guilty of his fall' and Hesychios's 'rebuking ourselves' are the same self-reproach.",
+        "progression": "Antony's great work, Poemen's missing virtue, Peter's invisible progress, Isaac's practice, Hesychios's relief and joy: a true build.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Short, even sayings, 33-43 words, 197 in all; Isaac's lowly-chore clause is a slight aside."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted, fixed in place. Ward Anthony 4, Poemen 134, Peter Discourse XI, Isaac Hom. 17, Hesychios Watchfulness 138 read. Context note already keeps self-reproach from despair or self-hatred. Isaac's 'think of yourself as ... guilty of his fall' could be read by someone wronged as taking the blame for another's wrong; added that this is the compassion that bears a brother's fall as one's own, not a verdict that every wrong done to us is our fault. Ps 31:5 and Lk 18:13 fit. Verses read in full: Ps 31:5 (brenton); Lk 18:13 (rsv).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

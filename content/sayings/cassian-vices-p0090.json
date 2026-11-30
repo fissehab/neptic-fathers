@@ -1,0 +1,61 @@
+{
+  "id": "cassian-vices-p0090",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": null,
+  "work": "cassian-vices",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Listlessness"
+  },
+  "excerpt": {
+    "text": "The fathers also say that as a rule someone who works is attacked and afflicted by but a single demon, while someone who does not work is taken prisoner by a thousand evil spirits.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 90,
+      "pdf": 55,
+      "scheme": "printed",
+      "printed_end": 90
+    }
+  },
+  "source_note": null,
+  "teaching": "The Fathers say one who works is fought by one demon, the idle man by a thousand.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "asceticism",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "work-and-prayer",
+    "listlessness"
+  ],
+  "day_themes": [
+    "acedia",
+    "work-and-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

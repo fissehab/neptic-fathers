@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-006-07",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": 7,
+    "abba": null,
+    "label": "6"
+  },
+  "excerpt": {
+    "text": "A monk's wealth is the comfort that comes of mourning and the joy that comes of faith, which shines in the secret places of his mind. A merciful man is he who does not distinguish mentally between men, but has mercy on all alike.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 54,
+      "pdf": 170,
+      "scheme": "printed",
+      "printed_end": 54
+    }
+  },
+  "source_note": null,
+  "teaching": "A monk's riches are the comfort of mourning and the joy of faith; the merciful man shows mercy to all alike.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "repentance",
+    "love"
+  ],
+  "subthemes": [
+    "joyful-sorrow",
+    "compassion"
+  ],
+  "day_themes": [
+    "joyful-sorrow",
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

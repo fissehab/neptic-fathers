@@ -1,0 +1,59 @@
+{
+  "id": "climacus-ladder-28-29",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": 29,
+    "abba": null,
+    "label": "Step 28.29"
+  },
+  "excerpt": {
+    "text": "Do not say, after spending a long time at prayer, that nothing has been gained; for you have already gained something. And what higher good is there than to cling to the Lord and persevere in unceasing union with Him?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 122,
+      "pdf": 122,
+      "scheme": "pdf-edition",
+      "printed_end": 122
+    }
+  },
+  "source_note": null,
+  "teaching": "Long prayer that seems fruitless has gained much, for clinging to the Lord is the highest good.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "perseverance-in-prayer",
+    "union-with-god"
+  ],
+  "day_themes": [
+    "dryness-in-prayer",
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

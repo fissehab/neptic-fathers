@@ -1,0 +1,60 @@
+{
+  "id": "macarius-paraphrase-136",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 136,
+    "paragraph": null,
+    "abba": null,
+    "label": "136"
+  },
+  "excerpt": {
+    "text": "Those who truly love God do not serve Him in order to obtain the kingdom, as though they were engaged in commerce for the sake of gain, nor yet to avoid the punishment that is in store for sinners. They love Him because He is their sole God and Creator, since they know the proper hierarchy of things and that it is the duty of servants to please their lord and maker; and they submit to Him with great understanding in the face of all the afflictions that befall them.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 346,
+      "pdf": 872,
+      "scheme": "printed",
+      "printed_end": 346
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "True lovers of God serve Him not for reward or from fear of punishment but because He is their God and Creator.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "divine-love",
+    "right-intention"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "surrender-to-gods-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

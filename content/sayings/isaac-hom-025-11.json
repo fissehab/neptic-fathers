@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-025-11",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": 11,
+    "abba": null,
+    "label": "25"
+  },
+  "excerpt": {
+    "text": "From long-suffering in prayer the fruit of life arises, and expectation is a firm helper during prayer to those who possess it. When you pray, bring to mind the ploughman who sows in hope. He Who causes to return twofold the seed that the ploughman sows with hope, Who has esteemed the seeking of His Kingdom and His righteousness to be greater than temporal things, He Himself will reward your entreaty according to His promise.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 128,
+      "pdf": 244,
+      "scheme": "printed",
+      "printed_end": 128
+    }
+  },
+  "source_note": null,
+  "teaching": "Patient prayer bears fruit; pray like the ploughman who sows in hope, and God will reward you as He promised.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "perseverance-in-prayer",
+    "hope"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

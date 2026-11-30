@@ -1,0 +1,140 @@
+{
+  "id": "watchfulness-42",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Watchfulness and Prayer, Each Born of the Other",
+  "theme": "watchfulness",
+  "day_theme": "watchfulness-and-prayer",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-34-p0249-b",
+      "role": "core"
+    },
+    {
+      "id": "philotheos-watchfulness-025",
+      "role": "deepening"
+    },
+    {
+      "id": "theodoros-century-097",
+      "role": "illumination"
+    },
+    {
+      "id": "cassian-conf-10-14",
+      "role": "application"
+    },
+    {
+      "id": "hesychios-watchfulness-090",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Ignatius Brianchaninov (1807–1867), a Russian bishop and monk, writes in The Arena, his counsel for those beginning the monastic life. St Philotheos, a monk of Mount Sinai probably of the ninth or tenth century, writes in Forty Texts on Watchfulness, in the Philokalia. A Century of Spiritual Texts, also in the Philokalia, comes down under the name of St Theodoros the Great Ascetic, often identified with a ninth-century bishop of Edessa, though this is uncertain. Abba Isaac, an elder of Scetis, teaches on prayer in the tenth of St John Cassian's Conferences, written early in the fifth century. St Hesychios the Priest, linked by tradition with Mount Sinai, writes in On Watchfulness and Holiness. Watchfulness and vigilance (in Greek nepsis) mean the sober attention of the heart; watchings are night vigils; the invocation of Jesus is the Jesus Prayer, the short prayer that calls on His name.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-34-p0249-b": "Vigilance and unceasing prayer are inseparable, for each is born of the other.",
+      "philotheos-watchfulness-025": "Watchfulness and prayer purify each other: through watchfulness we see what is entering us and can close the door to it, and the invoked name of Jesus disperses the enemy and his fantasies.",
+      "theodoros-century-097": "After reducing the passions and acquiring the virtues, the third task is watchfully to preserve the fruits of our labours, for we were commanded not only to work but also to keep.",
+      "cassian-conf-10-14": "Vigils, meditation and prayer, kept with diligence and constant attention, make a shifting heart steadfast.",
+      "hesychios-watchfulness-090": "The more closely we attend to the mind, the more we long to pray to Jesus, and as close attention illumines the mind, a lapse from watchfulness and from His sweet invocation darkens it."
+    },
+    "paragraphs": [
+      "St Ignatius Brianchaninov states the teaching: vigilance is inseparable from unceasing prayer. It is born of prayer and gives birth to prayer, and from this birth of one from the other the two virtues are joined in inseparable union. St Philotheos of Sinai shows how. Watchfulness purifies prayer, and prayer purifies watchfulness. Through unceasing watchfulness we perceive what is entering into us and can to some extent close the door against it, calling on our Lord Jesus Christ; attentiveness obstructs the demons, and Jesus, when invoked, disperses them with all their fantasies. St Theodoros the Great Ascetic sets this in the whole journey. The first struggle is to reduce and conquer the passions; the second, to acquire the virtues and not leave the soul empty and idle; the third, watchfully to preserve the fruits of our virtues and labours, for we were commanded not only to work diligently but also to keep vigilantly. Abba Isaac, in St John Cassian's Conferences, names three things that make a shifting heart steadfast: watchings, meditation and prayer, kept with diligence and constant attention. St Hesychios ends in encouragement. The more closely you attend to your mind, the greater the longing with which you will pray to Jesus; close attentiveness brilliantly illumines the mind, as a lapse from watchfulness and from the sweet invocation of Jesus darkens it.",
+      "St Theodoros points back to the first charge given to man: [[s1]]. Adam was placed in the garden of delight not to idle in it but to tend and guard it, and the heart is the garden entrusted to us. On the night of His Passion the Lord joined the two works in a single command to His sleeping disciples: [[s2]]. He named their weakness and in the same breath gave the remedy.",
+      "Those who have little time for long prayer can still keep these two together. A short prayer to Jesus, said while washing up or walking to the bus, is itself an act of attention; and a moment of attention, noticing what has just entered the heart, turns naturally into prayer."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 2:15",
+        "tr": "brenton",
+        "quote": "And the Lord God took the man whom he had formed, and placed him in the garden of Delight, to cultivate and keep it.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 26:41",
+        "tr": "rsv",
+        "quote": "Watch and pray that you may not enter into temptation; the spirit indeed is willing, but the flesh is weak.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I notice today what is entering my heart, will I turn at once and call on the name of Jesus?",
+  "coherence": {
+    "agreement": "Watchfulness and prayer are born of each other and purify each other; through them we see what enters and call on Jesus, preserve what labour has gained, make the shifting heart steadfast, and attentive prayer brings growing light and longing.",
+    "roles": {
+      "core": "St Ignatius gives the teaching: vigilance is inseparable from unceasing prayer; each gives birth to the other.",
+      "deepening": "St Philotheos deepens it: watchfulness purifies prayer and prayer watchfulness; attention sees what enters and the invoked Name of Jesus disperses it.",
+      "illumination": "St Theodoros gives the image of Adam's charge: after struggling with passions and acquiring virtues, the third task is to keep their fruits watchfully, for we were told to work and to guard.",
+      "application": "Abba Isaac in Cassian gives the practice: vigil, meditation and prayer, kept with diligence, make the shifting heart steadfast.",
+      "encouragement": "St Hesychios encourages: the more attentive you are, the more you will long to pray to Jesus, and close attention brilliantly illumines the mind."
+    },
+    "no_distortion": "'Watchfulness' and 'vigilance' are nepsis in all five; Cassian's 'watchings' include night vigils but serve the same attention.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five join watchfulness and prayer.",
+        "agreement": "Consistent.",
+        "progression": "Principle, mutual purification, keeping what is gained, practice, promise; the voices are close in kind.",
+        "voices": "5 different Fathers (ignatius-brianchaninov, philotheos-sinai, theodoros-great-ascetic, isaac-cassian, hesychios); 3 era buckets (egyptian-desert, russian-athonite, sinai-palestine).",
+        "fit": "253 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on watchfulness joined with prayer.",
+        "agreement": "No tension.",
+        "progression": "Good.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "26-70 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked Theodoros attribution (uncertain identification stated), Abba Isaac in Conf. 10, Jesus Prayer gloss. Verses checked: Gen 2:15 (Brenton), Mt 26:41 (RSV). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "brianchaninov-arena-22-p0172",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 22,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 22"
+  },
+  "excerpt": {
+    "text": "We must remember that the essence of the work of prayer consists not in the quantity of the prayers read but in reading such prayers as are read with attention and with the sympathy of the heart, so that a deep and strong impression may be left on the soul.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 172,
+      "pdf": 172,
+      "scheme": "pdf-edition",
+      "printed_end": 172
+    }
+  },
+  "source_note": null,
+  "teaching": "The essence of prayer is not quantity but praying with attention and heartfelt sympathy.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "attention",
+    "heart"
+  ],
+  "day_themes": [
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

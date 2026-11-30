@@ -1,0 +1,62 @@
+{
+  "id": "cassian-vices-p0093",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": null,
+  "work": "cassian-vices",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Pride"
+  },
+  "excerpt": {
+    "text": "The thief who received the kingdom of heaven, though not as the reward of virtue, is a true witness to the fact that salvation is ours through the grace and mercy of God. All of our holy fathers knew this and all with one accord teach that perfection in holiness can be achieved only through humility. Humility, in its turn, can be achieved only through faith, fear of God, gentleness and the shedding of all possessions.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 93,
+      "pdf": 57,
+      "scheme": "printed",
+      "printed_end": 93
+    }
+  },
+  "source_note": null,
+  "teaching": "The good thief shows that salvation is by grace; holiness is perfected by humility, born of faith and fear of God.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-uproots-passions",
+    "grace"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "fear-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

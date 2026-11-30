@@ -1,0 +1,139 @@
+{
+  "id": "prayer-38",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Soul Is God's Finest Church",
+  "theme": "prayer",
+  "day_theme": "prayer-of-the-heart",
+  "sayings": [
+    {
+      "id": "symeon-methods-p0070",
+      "role": "core"
+    },
+    {
+      "id": "theophan-sl-15-02",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0294",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0102-b",
+      "role": "application"
+    },
+    {
+      "id": "evagrios-prayer-063",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Symeon the New Theologian (949–1022), abbot of St Mamas in Constantinople, is the author under whose name the Philokalia gives The Three Methods of Prayer, on the attention of the intellect within the heart. St Theophan the Recluse (1815–1894), a Russian bishop, writes in The Spiritual Life and How to Be Attuned to It. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks in writings gathered by Archimandrite Sophrony. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. Evagrios the Solitary (died 399), a monk of the Egyptian desert, writes in his texts On Prayer. The intellect, the nous, is the eye of the soul; in this teaching it descends from distracted thinking into the heart, the inmost centre of the person, where God is met.",
+  "meditation": {
+    "meanings": {
+      "symeon-methods-p0070": "True attentiveness and prayer means the intellect keeping watch within the heart and praying from its depths, and having tasted there the Lord's goodness, it no longer wishes to leave.",
+      "theophan-sl-15-02": "Prayers that come only from the head and tongue, not from the heart, do not rise to heaven and are not truly prayers but only their outward form.",
+      "silouan-p0294": "We cannot always have a church or books with us, but interior prayer is always possible, for the soul is the finest of God's churches and whoever prays in the heart has the whole world for a church.",
+      "thaddeus-p0102-b": "We must pray from the heart, because God is Lord of the heart and the source of all life, present here and waiting for us to receive and trust Him.",
+      "evagrios-prayer-063": "Out of compassion the Holy Spirit comes even to the impure, and if He finds the intellect truly praying, He enters it, scatters the thoughts circling in it and kindles longing for spiritual prayer."
+    },
+    "paragraphs": [
+      "St Symeon the New Theologian describes true attentiveness and prayer: the intellect keeps watch over the heart while it prays, patrolling within it, and offers its prayers to God from the depths of the heart. Once it has tasted there that the Lord is bountiful, it has no wish to leave, and says with the Apostle Peter that it is good to be here. St Theophan states the same truth from the other side. Prayers that come only from the head and the tongue, and not from the heart, send up no ray towards heaven and are not heard there; they are not prayers at all, only things that look like prayer. St Silouan shows how wide the place of true prayer is. We are given churches to pray in, the services are celebrated there from books, and the Spirit of God dwells in them; but we cannot carry a church with us, and books are not always to hand, while interior prayer is possible always and everywhere. The soul is the finest of God's churches, and the one who prays in his heart has the whole world for a church. Elder Thaddeus says why the heart is the place: God is the Lord of the heart, the centre and moving power of all life, and we need not look for Him elsewhere; He is here, waiting for us to receive Him and trust Him. Evagrios ends with mercy. The Holy Spirit, in compassion for our weakness, comes to us even when we are impure, and if He finds our intellect truly praying, He enters it, puts the circling thoughts to flight and awakens a longing for spiritual prayer.",
+      "Hannah, praying for a child in the house of the Lord at Shiloh, is Scripture's picture of such prayer: [[s1]]. The priest Eli took her for a drunken woman, but God heard her heart. The Lord Himself sends us to the same inner place: [[s2]]. The Fathers have long understood that room with the door shut as the heart, and the Father who sees in secret is already there."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "1 Kgdms 1:13",
+        "tr": "brenton",
+        "quote": "she was speaking in her heart, and her lips moved, but her voice was not heard",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 6:6",
+        "tr": "rsv",
+        "quote": "But when you pray, go into your room and shut the door and pray to your Father who is in secret; and your Father who sees in secret will reward you",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Wherever I am today, will I pause for a few minutes to pray from the heart and not only from the head?",
+  "coherence": {
+    "agreement": "True prayer rises from the depth of the heart, not from head and tongue alone; such prayer can be made anywhere, for the soul is God's finest church, and the Spirit Himself comes to the one who truly prays.",
+    "roles": {
+      "core": "Symeon gives the teaching: the intellect keeps watch within the heart and offers its prayer from there; having tasted the Lord's goodness it will not leave.",
+      "deepening": "Theophan deepens it negatively: prayers from head and tongue alone do not rise to heaven; they are only prayer-like forms.",
+      "illumination": "Silouan gives the image: we cannot carry a church with us, but the soul is God's finest church, and whoever prays in the heart has the whole world for a church.",
+      "application": "Thaddeus gives the practice: pray from the heart, for God is Lord of the heart and is here, waiting for us to trust Him.",
+      "encouragement": "Evagrios encourages: the Holy Spirit comes even to the impure, and finding the intellect truly praying, enters and stirs longing for spiritual prayer."
+    },
+    "no_distortion": "'Watch' in Symeon is nepsis; 'desire' is longing for God; 'world' in Silouan is creation; 'put to flight' in Evagrios refers to the thoughts, not to flight from people.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about prayer of the heart.",
+        "agreement": "No tension.",
+        "progression": "Teaching, contrast, image, practice, promise of the Spirit.",
+        "voices": "5 different Fathers (symeon-new-theologian, theophan-recluse, silouan, thaddeus-vitovnica, evagrios); 4 era buckets (byzantine-neptic, egyptian-desert, modern, russian-athonite).",
+        "fit": "Sayings of 43–91 words, 330 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on prayer of the heart.",
+        "agreement": "Consistent.",
+        "progression": "Intellect guarding the heart; head-prayers do not rise; the soul as church; pray from the heart (thin as a practice); the Spirit comes even to the impure. Builds.",
+        "voices": "5 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "43-91 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Three Methods of Prayer (credited under Symeon the New Theologian; context note rightly says 'under whose name'), Theophan Letter 15, Silouan, Thaddeus, Evagrios On Prayer 63. Verses checked: 1 Kgdms (1 Samuel) 1:13 Brenton (Eli, Shiloh, correct), Mt 6:6 RSV. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "antony-character-064",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-attributed",
+  "speaker": null,
+  "work": "antony-character",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 64,
+    "paragraph": null,
+    "abba": null,
+    "label": "64"
+  },
+  "excerpt": {
+    "text": "A virtuous way of life and gratitude towards God are fruits of man that are pleasing to God. The fruits of the earth are not brought to perfection immediately, but by time, rain and care; similarly, the fruits of men ripen through ascetic practice, study, time, perseverance, self-control and patience. And if, because of all you do, anyone should ever think that you are a devout man, distrust yourself so long as you are in the body, and think that nothing about you is pleasing to God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 339,
+      "pdf": 236,
+      "scheme": "printed",
+      "printed_end": 339
+    }
+  },
+  "source_note": null,
+  "teaching": "The fruits of virtue ripen slowly through practice and patience; if others think you devout, distrust yourself.",
+  "senses": {
+    "body": "body-temple"
+  },
+  "roles": [
+    "deepening",
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "asceticism"
+  ],
+  "subthemes": [
+    "self-distrust",
+    "effort"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "self-distrust"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-01-16",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": 16,
+    "abba": null,
+    "label": "Step 1.16"
+  },
+  "excerpt": {
+    "text": "In the very beginning of our renunciation, it is certainly with labour and grief that we practise the virtues. But when we have made progress in them, we no longer feel sorrow, or we feel little sorrow. But as soon as our mortal mind is consumed, and mastered by our alacrity, we practise them with all joy and eagerness, with love and with divine fire.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 3,
+      "pdf": 3,
+      "scheme": "pdf-edition",
+      "printed_end": 3
+    }
+  },
+  "source_note": null,
+  "teaching": "Virtues are first practised with labour and grief, but with progress they are done with joy and divine fire.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "asceticism",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "early-difficulty-of-stillness",
+    "joy"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "fervour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

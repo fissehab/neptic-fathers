@@ -2,7 +2,7 @@
   "id": "feast-theophilus-alexandria",
   "status": "published",
   "kind": "feast",
-  "title": "Keeping the Hour in Mind",
+  "title": "Keeping This Hour Always in Mind",
   "theme": "watchfulness",
   "day_theme": "remembrance-of-death",
   "sayings": [
@@ -11,55 +11,70 @@
       "role": "core"
     },
     {
-      "id": "philotheos-watchfulness-038",
+      "id": "isaac-hom-062-26",
       "role": "deepening"
     },
     {
-      "id": "silouan-p0479",
+      "id": "silouan-p0304",
+      "role": "illumination"
+    },
+    {
+      "id": "unseen-warfare-1-20-p0099",
       "role": "application"
+    },
+    {
+      "id": "theognostos-practice-062",
+      "role": "encouragement"
     }
   ],
   "feast_for": "theophilus-alexandria",
   "holy_week_position": null,
-  "seasons": [],
-  "context_note": "St Theophilus (†412), archbishop of Alexandria from 385, had close ties with the monks of the desert and appears in their sayings; at his own death he spoke these words about Abba Arsenius, preserved in the Sayings of the Desert Fathers. St Philotheos of Sinai, a monk of uncertain date, perhaps of the ninth or tenth century, wrote the Forty Texts on Watchfulness in the Philokalia. St Silouan the Athonite (†1938), a Russian monk of Mount Athos, gives this counsel in his writings, gathered by his disciple Archimandrite Sophrony, beside his memory of the Caucasian anchorite Fr Stratonicos.",
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theophilus (†412), archbishop of Alexandria from 385 and twenty-third Pope of that see in the Coptic reckoning, had close ties with the monks of the desert; his episcopate was marked by controversy, and he is honoured as a saint by the Coptic Church, though not generally in the Byzantine calendars. At his own death he spoke these words of Abba Arsenius, the great hermit of Scetis; they are kept in the Sayings of the Desert Fathers. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. St Silouan the Athonite (†1938), a Russian monk of Mount Athos, speaks in writings gathered by Archimandrite Sophrony. Unseen Warfare, edited by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse, counsels for each day. St Theognostos, a Byzantine priest and monk of uncertain date, perhaps of the thirteenth or fourteenth century, writes in the Philokalia. Dispassion is freedom from the passions.",
   "meditation": {
     "meanings": {
-      "ward-theophilus-005": "Dying, Theophilus called Arsenius blessed for having always kept the hour of death in mind.",
-      "philotheos-watchfulness-038": "Vivid mindfulness of death begets many virtues: grief, self-control, prayer and tears, guarding of the heart, detachment, attentiveness and discernment.",
-      "silouan-p0479": "Living with death always in mind preserves our first fervour, bringing humility and repentance, an undistracted mind and diligent prayer."
+      "ward-theophilus-005": "As he was dying, Archbishop Theophilus called Abba Arsenius blessed because he had always kept the hour of death in mind.",
+      "isaac-hom-062-26": "Life in this world is a rough draft we can still correct, but the life to come is a sealed document to which nothing can be added or removed.",
+      "silouan-p0304": "Peace of soul and body comes from loving every person as ourselves and being always ready for death, for the remembrance of death makes the soul humble and obedient to God.",
+      "unseen-warfare-1-20-p0099": "Tell yourself each day that today is in your hands but tomorrow in God's, for He who gave you this morning has not promised you the evening.",
+      "theognostos-practice-062": "Whoever dies in the depths of humility, even without reaching dispassion, will be exalted no less than the dispassionate, for humility is the most precious treasure and opens the bridal chamber of the kingdom."
     },
     "paragraphs": [
-      "At the point of his own death, Archbishop Theophilus spoke of Abba Arsenius and called him blessed, because he had always kept this hour in mind. At his end the archbishop recognised what the monk had practised all his life, and he praised Arsenius not for his learning or his austerity but for this one habit of the heart. St Philotheos of Sinai shows why such remembrance is blessed. Vivid mindfulness of death embraces many virtues: it begets grief for sin and self-control in all things, reminds the soul of judgment, gives birth to prayer and tears, guards the heart, frees it from attachment to material things, and makes it attentive and discerning. St Silouan applies this to a danger every believer meets. Many lose the first fervour of their conversion and never recover it; to keep it, we must live with the thought of death, for a soul even partly prepared for death is not afraid, humility and repentance come, earthly things are forgotten, and prayer stays diligent.",
-      "The wisdom of Sirach gives the counsel in one line: [[s1]]. Remembering the end orders everything we take in hand. And the Lord's word to the church of Ephesus names the loss St Silouan warns against: [[s2]]. Remembrance of death is not gloom; it keeps alive the love we had at first, because it sets each day before the face of God. On the feast of St Theophilus, the question is about this present day."
+      "On the feast of St Theophilus we hear the archbishop at the point of death: you are blessed, Abba Arsenius, because you have always had this hour in mind. St Isaac shows why remembering the hour is a blessing. Life in this world is like a manuscript still in rough draft, to which we can add, from which we can take away, and in which we can make changes; but the life of the world to come is like documents written on clean scrolls and sealed with the royal seal, where nothing can be added or removed. St Silouan shows what such remembrance does. To have peace in soul and body we must love every man as ourselves and at all times be prepared for death, for the soul mindful of death becomes humble, yields herself to the will of God and desires to live in peace and love with all. Unseen Warfare gives the daily practice: tell yourself each day that matters are in your hands now, but tomorrow they will be in God's, for He who granted you this morning has not bound Himself to grant you the evening. St Theognostos gives a strange and great hope. If the habits that rule you keep you from dispassion, but at your death you are in the depths of humility, you will be exalted no less than the dispassionate, for the precious stone of humility is worth more than every other treasure and brings entry with the elect into the bridal chamber of His kingdom.",
+      "The Apostle tells us what time it is: [[s1]]. The draft can still be corrected while it is called today. The wise Sirach gives in one line the sober knowledge St Theophilus praised: [[s2]]. Remembering death in this way is not gloom; as St Silouan says, it makes the soul humble and peaceful.",
+      "For a parent, a nurse or a shopkeeper the draft is written in small lines: a word to a child before school, a reconciliation not put off, a prayer at the start of work. Unseen Warfare asks only that we tell ourselves each morning that this day is in our hands and tomorrow in God's."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Sir 7:36",
-        "tr": "brenton",
-        "quote": "Whatsoever thou takest in hand, remember the end, and thou shalt never do amiss",
+        "ref": "2 Cor 6:2",
+        "tr": "rsv",
+        "quote": "Behold, now is the acceptable time; behold, now is the day of salvation",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Rev 2:4",
-        "tr": "rsv",
-        "quote": "But I have this against you, that you have abandoned the love you had at first",
+        "ref": "Sir 7:36",
+        "tr": "brenton",
+        "quote": "Whatsoever thou takest in hand, remember the end, and thou shalt never do amiss",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "If today were my last day, what would I do with more fervour, and what would I gladly set aside?",
+  "question": "If this evening were not granted me, what would I want to set right in today's draft?",
   "coherence": {
-    "agreement": "Keeping the hour of death always in mind is blessed, because vivid mindfulness of death begets the virtues and keeps fervour, humility and undistracted prayer alive.",
+    "agreement": "Keeping the hour of death in mind is a blessing, not a gloom: while life is still a draft we amend it day by day, and the remembrance makes us humble and peaceful, so that the hour finds us in humility and opens the kingdom.",
     "roles": {
-      "core": "St Theophilus' blessing on Arsenius states the core: blessed is the one who always keeps this hour in mind.",
-      "deepening": "St Philotheos shows why: mindfulness of death begets grief, self-control, prayer, tears and guarding of the heart.",
-      "application": "St Silouan applies it: to keep our first fervour, live with the thought of death; then humility and diligent prayer follow."
+      "core": "St Theophilus on his feast, dying himself: blessed are you, Abba Arsenius, for you always had this hour in mind.",
+      "deepening": "St Isaac gives the reason: this life is a rough draft that can still be corrected, but the life to come is a sealed scroll.",
+      "illumination": "St Silouan shows the fruit: the soul mindful of death becomes humble, yields to God's will and lives in peace and love with all.",
+      "application": "St Nicodemus (Unseen Warfare) gives the practice: tell yourself each day that today is in your hands, and the evening is not promised.",
+      "encouragement": "St Theognostos encourages: whoever is found in deep humility at the hour of death is exalted with the elect into the bridal chamber."
     },
-    "no_distortion": "'Death' is one's own death and judgment in all three; Philotheos' 'reminder of hell' is eternal judgment (eternal-torment), and Silouan's soul 'not afraid' is readiness, not indifference.",
+    "no_distortion": "'This hour' is the hour of death; Isaac's 'world' is this present life, not the world as passion; Theognostos's 'dispassion' is the summit of ascesis, which humility at death can equal by grace.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
@@ -67,11 +82,11 @@
       "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three are about remembrance of death as a spiritual practice.",
-        "agreement": "They agree; Silouan names the same fruits Philotheos lists.",
-        "progression": "Blessing, fruits, practice for keeping fervour.",
-        "voices": "Desert, Sinai and modern Athonite voices.",
-        "fit": "Theophilus' line is very short; the others are fuller."
+        "same_teaching": "All five are about remembering the hour of death.",
+        "agreement": "Theophilus's beatitude is explained by Isaac, shown in its fruit by Silouan, practised by Nicodemus and crowned by Theognostos.",
+        "progression": "Teaching, reason, fruit, practice, promise.",
+        "voices": "Egypt, Syria, modern Athos, Athos, Byzantium.",
+        "fit": "Theognostos is long beside the short core; 289 words."
       }
     },
     "reviewer": {
@@ -81,11 +96,11 @@
       "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three are about remembrance of death as a practice.",
-        "agreement": "Consistent; Philotheos's 'hell' is eternal judgment, the only hell sense on the day.",
-        "progression": "Blessing, then its fruits, then a practice for keeping fervour.",
-        "voices": "Three different Fathers (theophilus-alexandria, philotheos-sinai, silouan); 3 era buckets (egyptian-desert, modern, sinai-palestine).",
-        "fit": "Theophilus's saying is very short."
+        "same_teaching": "All on remembrance of death; Theophilus's own saying first.",
+        "agreement": "Consistent.",
+        "progression": "This hour in mind; draft versus sealed scroll; mindful of death the soul is humble; tomorrow is in God's hands; humility at death exalts. Builds.",
+        "voices": "5 different Fathers, 5 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "26-100 words; Theognostos long."
       }
     }
   },
@@ -93,41 +108,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Theophilus 5, Philotheos 38 and Silouan (Fr Stratonicos section, PDF 489) read in context. Life facts (archbishop from 385, †412) agree with Ward and saints.json; 'St' follows saints.json (honoured in the Coptic Church). Sir 7:36 and Rev 2:4 verified. Fixed in place: 'often visited the monks of the desert' overstated what is known (Ward notes an ambiguous relationship and the expulsion of the Origenist monks); now 'had close ties with the monks of the desert', as in saints.json. fix round 1 re-check (2026-11-28): Theophilus/Arsenius fix confirmed: Theophilus (d. 412) died long before Arsenius (d. c. 449), and the saying has him speak of Arsenius at his death, so 'spoke of' replaces the inaccurate 'turned to'. Rev 2:4 RSV checked; 'keeps alive the love we had at first' echoes it. Still accepted.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (Theophilus 5 only, not with 4; Paopi 18). Context states honestly that his episcopate was controversial and that he is honoured by the Coptic Church though not generally in Byzantine calendars, as saints.json. Isaac Hom. 62 rough draft, Silouan p.304, Unseen Warfare I.20 (only modern Silouan; UW without Arena/Theophan), Theognostos 62 (date uncertain, 13th-14th c.): faithful; Theognostos's 'propitiation' not taken up. Remembrance of death framed as peace, not gloom. Accepted unchanged. Verses: 2 Cor 6:2 (RSV), Sir 7:36 (Brenton).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": true
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theology-reviewer-B",
+        "by": "T6",
         "state": "accepted, awaiting priest",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ]
   },

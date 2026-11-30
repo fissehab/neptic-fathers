@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0469",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 19,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XIX, “Reminiscences and Conversations”"
+  },
+  "excerpt": {
+    "text": "Once I needlessly killed a fly. The poor thing crawled on the ground, hurt and mangled, and for three whole days I wept over my cruelty to a living creature, and to this day the incident remains in my memory. Somehow it happened that some bats bred on the balcony of the storeroom where I was, and I poured boiling water over them, and once again I shed many tears on this account, and since then I have never harmed any living creature.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 469,
+      "pdf": 479,
+      "scheme": "printed",
+      "printed_end": 469
+    }
+  },
+  "source_note": null,
+  "teaching": "Silouan wept for days over a fly and bats he had harmed, and never hurt a living creature again.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "compassion-for-creation",
+    "creation"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

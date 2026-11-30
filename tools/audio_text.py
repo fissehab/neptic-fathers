@@ -188,7 +188,7 @@ def speech_items(unit: dict) -> list[dict]:
 
 
 def text_hash(unit: dict, voice: str = VOICE, speed: float = SPEED, lang: str = LANG) -> str:
-    """Hash of everything that decides the sound of a file. A saying's block name (s1/s2/s3) is left
+    """Hash of everything that decides the sound of a file. A saying's block name (s1..s5) is left
     out so that moving a saying to another position does not re-render it."""
     items = []
     for i in unit["items"]:

@@ -1,0 +1,139 @@
+{
+  "id": "prayer-40",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Labour of Prayer, the Answering Grace",
+  "theme": "prayer",
+  "day_theme": "labor-of-prayer",
+  "sayings": [
+    {
+      "id": "theophan-sl-15-01",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0164-b",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-agathon-009",
+      "role": "illumination"
+    },
+    {
+      "id": "brianchaninov-arena-19-p0160",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0049",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theophan the Recluse (1815–1894), a Russian bishop who lived his last years in seclusion, writes in The Spiritual Life and How to Be Attuned to It. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. Abba Agathon, a monk of Scetis of the late fourth and early fifth centuries, remembered for his discernment and his guard over the tongue, answers the brethren in the Sayings of the Desert Fathers. St Ignatius Brianchaninov (1807–1867), a Russian bishop, writes in The Arena, his counsel for monks. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. Forcing oneself, in the Fathers, is the steady compulsion of the will to do good when feeling is absent; consolation is the felt sweetness that God gives in prayer.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-15-01": "Prayer comes to the one who labours at it and not to the one who does not, as the Holy Fathers kindled a prayerful spirit in themselves by their labours.",
+      "thaddeus-p0164-b": "Prayer of the heart is the greatest labour we can offer God, because the fallen spirits know it draws the heart closest to Him and so try to attach us to the things of this world.",
+      "ward-agathon-009": "Abba Agathon judged prayer the greatest labour of all, because the demons always try to prevent it; every other good work reaches rest, but prayer is warfare to the last breath.",
+      "brianchaninov-arena-19-p0160": "We must force ourselves to pray; consolation soon comes to lighten the effort, but almost everyone must go on compelling himself to pray all his life.",
+      "matthew-prayer-p0049": "When a person turns his will to love God, even with effort at first, divine love begins to flow and God's work joins ours, so the will must stay active and patient until His power descends."
+    },
+    "paragraphs": [
+      "St Theophan does not soften it: prayer comes to someone who labours at it, and will not come to anyone who does not. The Holy Fathers laboured greatly at prayer, and by those very labours kindled within themselves a prayerful spirit. Elder Thaddeus tells us why this labour is the greatest we can offer to God. The fallen spirits know that through prayer a person's heart draws closest to God, and so they are always trying to attach us to some thing of this world. Abba Agathon, asked by the brethren which good work requires the greatest effort, first asked their pardon and then answered: there is no labour greater than prayer, for every time a man wants to pray, his enemies the demons try to prevent him, knowing that only by turning him from prayer can they hinder his journey. Every other good work, persevered in, attains rest; prayer is warfare to the last breath. St Ignatius Brianchaninov adds what this means in practice. At first we must force ourselves to pray; soon prayer begins to give consolation, and the consolation lightens the compulsion and encourages us. Yet we need to force ourselves all our life, and few indeed are those who never need to. Fr Matthew the Poor gives the other half of the truth. When a person moves inwardly and willingly to love God, even somewhat by force at the beginning, divine love starts to flow at once; divine work always supports human work and at last becomes one with it, and so the will must remain active, patient and expectant until divine power descends and spiritual warmth flows in.",
+      "Scripture gives an image of Abba Agathon's warfare in Moses on the hill while Israel fought below: [[s1]]. When his hands grew heavy, Aaron and Hur held them up until sunset; even Moses was not left to pray alone. The Fathers have long heard in the Lord's words the effort they call forcing oneself: [[s2]]. They read this violence not as harshness, nor as a conquest by our own strength, but as the steady pressure of a will that will not give up, met by a love already flowing towards it."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Exod 17:11",
+        "tr": "brenton",
+        "quote": "when Moses lifted up his hands, Israel prevailed; and when he let down his hands, Amalec prevailed",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 11:12",
+        "tr": "rsv",
+        "quote": "the kingdom of heaven has suffered violence, and men of violence take it by force",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I least want to pray today, will I still stand up and begin, even if only for a few minutes?",
+  "coherence": {
+    "agreement": "Prayer comes only to one who labours at it; it is the hardest labour because the enemy fights it to the last breath, so we must force ourselves to pray throughout life, and divine love flows to meet the will that perseveres.",
+    "roles": {
+      "core": "Theophan gives the teaching: prayer comes to the one who labours at it, as the Fathers kindled a prayerful spirit by labour.",
+      "deepening": "Thaddeus gives the reason: prayer of the heart is the greatest labour, because the fallen spirits know it draws us closest to God.",
+      "illumination": "Abba Agathon lights it with a saying: no labour is greater than prayer; other works reach rest, but prayer is warfare to the last breath.",
+      "application": "Ignatius gives the practice: force yourself to pray; consolation soon lightens the effort, but the compulsion is needed all life long.",
+      "encouragement": "Matthew encourages: when the will turns to love God, even with effort at first, divine love starts to flow and joins our work."
+    },
+    "no_distortion": "'Labour' means the same effort of prayer in all five; Thaddeus's 'things of this world' are the passions' attachments.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about prayer as labour.",
+        "agreement": "No tension.",
+        "progression": "Teaching, reason, witness, practice, grace.",
+        "voices": "5 different Fathers (theophan-recluse, thaddeus-vitovnica, agathon, ignatius-brianchaninov, matthew-poor); 3 era buckets (egyptian-desert, modern, russian-athonite).",
+        "fit": "Sayings of 44–93 words, 303 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on the labour of prayer and the grace that answers it.",
+        "agreement": "Consistent.",
+        "progression": "Prayer comes to the labourer; why it is the greatest labour; Agathon's warfare to the last breath; force yourself; divine love flows. Excellent.",
+        "voices": "5 different Fathers, 3 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "44-93 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Theophan Letter 15, Thaddeus, Agathon 9, Arena ch. 19, Matthew the Poor ch. 2. Verses checked: Exod 17:11 Brenton (and 17:12 Aaron and Hur, until sunset), Mt 11:12 RSV. Changed, as flagged: Mt 11:12 was presented as the Lord speaking of 'forcing oneself'; now 'The Fathers have long heard in the Lord's words the effort they call forcing oneself', and the violence is read 'not as harshness, nor as a conquest by our own strength', still met by a love already flowing towards it (Matthew the Poor: divine work supports human work). No Pelagian reading remains.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "theophan-sl-67-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 67,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 67"
+  },
+  "excerpt": {
+    "text": "The little prayer is a great treasure. It has no equal among spiritual activities. Try to stand attentively in the heart with it, and not just to repeat the words unceasingly, but to keep remembrance of the Lord, combining reverential fear with this.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 276,
+      "pdf": 278,
+      "scheme": "printed",
+      "printed_end": 276
+    }
+  },
+  "source_note": null,
+  "teaching": "The short prayer is a peerless treasure when said attentively in the heart with remembrance and reverent fear of the Lord.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "name-of-jesus",
+    "reverence"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "prayer-of-the-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

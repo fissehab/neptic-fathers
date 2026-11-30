@@ -29,11 +29,11 @@
       }
     },
     "isaac": {
-      "words_body": 156948,
-      "words_total": 198717,
+      "words_body": 156589,
+      "words_total": 198274,
       "pages": 489,
       "pdf_sha256": "9c8689fc13894a8ac8f94dbe31b528f66b7623601a0a2e7437460402022a759f",
-      "norm_sha256": "737f6ac2b9769eba96068a292ce8cef3b75313350408d5fc7c622f2906ee3a57",
+      "norm_sha256": "c7e53fa95eaec9147b24434892c27d7b31d193e55b55a5bfd5b4c959425ceb99",
       "ingest_version": "2"
     },
     "isaiah_scetis": {
@@ -138,6 +138,14 @@
       "pages": 514,
       "pdf_sha256": "6caf8ba963c3df791975a35e47f2b86892ee9e25bb738507904935e480ee1836",
       "norm_sha256": "a0d824e93b90631f2d9ecdc1d40465a5fac58c6ddde731883b0c91f5b7d724d3",
+      "ingest_version": "2"
+    },
+    "thaddeus": {
+      "words_body": 59818,
+      "words_total": 62298,
+      "pages": 215,
+      "pdf_sha256": "fdc195878dcf7ced342d4f6ec24a3f8a49b5711a103fa80cdecea6fc19a9461f",
+      "norm_sha256": "b5bbf15ef307d39cfc5265a908cbbfff2b692b2792dbe631bc9feadad00f3a59",
       "ingest_version": "2"
     },
     "theophan_spiritual_life": {

@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-41-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 41,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 41"
+  },
+  "excerpt": {
+    "text": "The confessor is merely the witness, the Lord accepts the sins. It is He who commands the confessor to give absolution to the person who confesses. It is the Lord who is merciful. He is just waiting for a person to confess his sins, and as soon as he does. He immediately forgives him. What is there to fear from such a Lord?",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 182,
+      "pdf": 184,
+      "scheme": "printed",
+      "printed_end": 182
+    }
+  },
+  "source_note": null,
+  "teaching": "In confession it is the merciful Lord who receives our sins and forgives at once; there is nothing to fear.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "openness-confession",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "confession"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

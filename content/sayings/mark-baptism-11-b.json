@@ -1,0 +1,60 @@
+{
+  "id": "mark-baptism-11-b",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-baptism",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 11,
+    "paragraph": null,
+    "abba": null,
+    "label": "11"
+  },
+  "excerpt": {
+    "text": "The Devil has only the power, by the use of thoughts alone, to suggest evil deeds to the forefront of our mind, in order to test our inward disposition. Where will our thoughts incline? Towards what the Devil suggests, or towards what the Lord commands? These are antithetical to one another.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 316,
+      "pdf": 318,
+      "scheme": "printed",
+      "printed_end": 316
+    }
+  },
+  "source_note": null,
+  "teaching": "The devil can only suggest evil thoughts to test us; our will decides whether to follow him or the Lord.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "provocation-and-assent",
+    "free-will"
+  ],
+  "day_themes": [
+    "stages-of-a-thought",
+    "enemy-tactics"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "isaiah-disc-17-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "17"
+  },
+  "excerpt": {
+    "text": "Give your whole heart to the obedience of God, praying to him in truth, and saying, 'Lord, I am before you, make me worthy of your will, for I do not know what is of benefit to me. You fight on my account, for I do not know their evil'. If you are practicing that which is according to the nature of Jesus, then he will not let you be led astray in any way.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 135,
+      "pdf": 137,
+      "scheme": "printed",
+      "printed_end": 135
+    }
+  },
+  "source_note": null,
+  "teaching": "Give your whole heart to obedience to God, asking Him to make you worthy of His will and to fight for you.",
+  "senses": {
+    "obedience": "obedience-to-god"
+  },
+  "roles": [
+    "core",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "surrender-to-god",
+    "petition"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "obedience-to-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

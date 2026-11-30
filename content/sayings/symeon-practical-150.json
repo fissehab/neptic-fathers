@@ -1,0 +1,62 @@
+{
+  "id": "symeon-practical-150",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-studite",
+  "speaker": null,
+  "work": "symeon-practical",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 150,
+    "paragraph": null,
+    "abba": null,
+    "label": "150"
+  },
+  "excerpt": {
+    "text": "If it is your enemies that are trying to frighten you, take care not to abandon your prayer. Be as the child who, frightened by some hobgoblin, dispels his terror by flying into the arms of his mother or father: resort to God through prayer and you will find that you escape the fear which the demons provoke.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 61,
+      "pdf": 915,
+      "scheme": "printed",
+      "printed_end": 61
+    }
+  },
+  "source_note": null,
+  "teaching": "When demons try to frighten you, do not abandon prayer; run to God like a frightened child to its parents.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "prayer"
+  ],
+  "subthemes": [
+    "fear-of-demons",
+    "crying-to-god"
+  ],
+  "day_themes": [
+    "faith-in-battle"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

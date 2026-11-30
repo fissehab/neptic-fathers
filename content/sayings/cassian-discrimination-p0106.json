@@ -1,0 +1,62 @@
+{
+  "id": "cassian-discrimination-p0106",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "apollos-cassian",
+  "work": "cassian-discrimination",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On the Holy Fathers of Sketis and on Discrimination"
+  },
+  "excerpt": {
+    "text": "None of us could endure the plots of the enemy, or allay the fiery turmoil of our nature, if God's grace did not protect our human weakness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 106,
+      "pdf": 66,
+      "scheme": "printed",
+      "printed_end": 106
+    }
+  },
+  "source_note": null,
+  "teaching": "Without God's grace none of us could bear the enemy's plots or calm our nature's turmoil.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "humility"
+  ],
+  "subthemes": [
+    "grace",
+    "need-for-christ"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "humility-before-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

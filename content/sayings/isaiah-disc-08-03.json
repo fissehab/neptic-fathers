@@ -1,0 +1,60 @@
+{
+  "id": "isaiah-disc-08-03",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "8"
+  },
+  "excerpt": {
+    "text": "Again he said, concerning humility, 'It has no tongue in order to speak against someone for being careless, or someone else for being contemptuous; nor does it have eyes with which to notice another's faults; nor, again, does it have ears to hear that which does not benefit the soul. Neither does it have anything against others, except one's own sins. Instead, it renders one peaceful with all people for the sake of God's commandment, and not merely some friendship.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 88,
+      "pdf": 90,
+      "scheme": "printed",
+      "printed_end": 88
+    }
+  },
+  "source_note": null,
+  "teaching": "Humility has no tongue to criticize, no eyes for others' faults, no ears for what is unprofitable; it knows only its own sins.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-toward-neighbor",
+    "own-sins"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

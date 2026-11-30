@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-26-164",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 164,
+    "abba": null,
+    "label": "Step 26.164"
+  },
+  "excerpt": {
+    "text": "God is the judge of our intentions; but in His love He does also require us to act as far as we are able. Great is he who leaves undone nothing that is within his power; but greater is he who humbly attempts what is beyond his power.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 105,
+      "pdf": 105,
+      "scheme": "pdf-edition",
+      "printed_end": 105
+    }
+  },
+  "source_note": null,
+  "teaching": "God judges our intentions yet asks us to do what we can; greater still is humbly attempting what lies beyond us.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "asceticism",
+    "humility"
+  ],
+  "subthemes": [
+    "synergy",
+    "right-intention"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "grace-and-free-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

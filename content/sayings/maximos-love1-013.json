@@ -1,0 +1,59 @@
+{
+  "id": "maximos-love1-013",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 13,
+    "paragraph": null,
+    "abba": null,
+    "label": "1.13"
+  },
+  "excerpt": {
+    "text": "The person who loves God cannot help loving every man as himself, even though he is grieved by the passions of those who are not yet purified. But when they amend their lives, his delight is indescribable and knows no bounds.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 54,
+      "pdf": 282,
+      "scheme": "printed",
+      "printed_end": 54
+    }
+  },
+  "source_note": null,
+  "teaching": "One who loves God loves every person as himself and rejoices beyond measure when they amend.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "divine-love",
+    "love-of-sinners"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "love-of-sinners"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

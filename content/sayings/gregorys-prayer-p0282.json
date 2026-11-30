@@ -1,0 +1,60 @@
+{
+  "id": "gregorys-prayer-p0282",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "7"
+  },
+  "excerpt": {
+    "text": "The Lord in His compassion often prevents us from succumbing to temptation when He sees us aspiring over-confidently to attain what is still beyond our powers, for in this way He gives each of us the opportunity of discovering his own presumption and so of repenting of his own accord before making himself the butt of demons as well as of other people's ridicule or pity.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 282,
+      "pdf": 1075,
+      "scheme": "printed",
+      "printed_end": 282
+    }
+  },
+  "source_note": null,
+  "teaching": "God often keeps the overconfident from temptation so they can see their presumption and repent freely.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "providence",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "use-of-temptations"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

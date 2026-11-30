@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0149",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 15, “Repentance Is a Change of Life”"
+  },
+  "excerpt": {
+    "text": "It is better to be insulted than to insult. For if we bear an insult, we can still keep our peace; but if we insult someone, then our conscience will not give us peace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 149,
+      "pdf": 149,
+      "scheme": "pdf-edition",
+      "printed_end": 149
+    }
+  },
+  "source_note": null,
+  "teaching": "It is better to be insulted than to insult, for bearing an insult keeps our peace while insulting troubles our conscience.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "non-retaliation"
+  ],
+  "day_themes": [
+    "bearing-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": "'It' is impersonal ('It is better to be insulted than to insult'), not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

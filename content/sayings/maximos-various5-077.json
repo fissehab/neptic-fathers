@@ -1,0 +1,62 @@
+{
+  "id": "maximos-various5-077",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-various",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 5,
+    "number": 77,
+    "paragraph": null,
+    "abba": null,
+    "label": "5.77"
+  },
+  "excerpt": {
+    "text": "Nature itself gives no small token of the knowledge of providence planted naturally within us whenever it urges us instinctively towards God through prayer in times of sudden crisis, and makes us seek salvation from Him. For when we are suddenly overtaken by violent events, before thinking of anything else we involuntarily call upon God. It is as if providence itself, without any conscious thought on our part, were drawing us to itself, outstripping the speed of our noetic faculty and showing us that divine help is stronger than anything else.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 278,
+      "pdf": 514,
+      "scheme": "printed",
+      "printed_end": 279
+    }
+  },
+  "source_note": null,
+  "teaching": "Our instinctive cry to God in sudden crisis shows that providence is planted within us.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "providence",
+    "crying-to-god"
+  ],
+  "day_themes": [
+    "trust-in-god",
+    "crying-to-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

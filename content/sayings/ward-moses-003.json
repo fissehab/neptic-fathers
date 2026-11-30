@@ -1,0 +1,63 @@
+{
+  "id": "ward-moses-003",
+  "status": "published",
+  "use": "main",
+  "saint": "moses-black",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "moses",
+    "label": "Moses 3"
+  },
+  "excerpt": {
+    "text": "Another day when a council was being held in Scetis, the Fathers treated Moses with contempt in order to test him, saying, 'Why does this black man come among us?' When he heard this he kept silence. When the council was dismissed, they said to him, 'Abba, did that not grieve you at all?' He said to them, 'I was grieved, but I kept silence.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 139,
+      "pdf": 173,
+      "scheme": "printed",
+      "printed_end": 139
+    }
+  },
+  "source_note": null,
+  "teaching": "Insulted, he felt the hurt but kept silence.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "bearing-affliction",
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "bearing-wrongs",
+    "anger-and-meekness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

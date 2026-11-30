@@ -1,0 +1,140 @@
+{
+  "id": "purity-of-heart-30",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Fear of God Lights the Heart",
+  "theme": "purity-of-heart",
+  "day_theme": "fear-of-god",
+  "sayings": [
+    {
+      "id": "theophan-sl-31-05",
+      "role": "core"
+    },
+    {
+      "id": "ward-euprepius-005",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-james-003",
+      "role": "illumination"
+    },
+    {
+      "id": "climacus-ladder-12-07",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0090",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theophan the Recluse (1815–1894), a Russian bishop and recluse, writes in The Spiritual Life, his letters to a young woman. Abba Euprepius and Abba James, two little-known monks of the Egyptian desert in the fourth or fifth century, speak in the Sayings of the Desert Fathers. St John Climacus, abbot of Sinai in the seventh century, writes in the twelfth step of The Ladder of Divine Ascent, on lying. Elder Thaddeus of Vitovnica (1914–2003), a Serbian abbot sought out by many for counsel, speaks in Our Thoughts Determine Our Lives. The fear of God, in all these Fathers, is not terror or anxiety but reverent love: the awe of a creature before its Maker and the care of a child not to grieve a loving father. Poverty here means freedom from possessions, chosen for God's sake.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-31-05": "The fear of God is the first gift of divine grace and a sign that the spirit is alive, and it is the beginning, continuation and completion of the path of salvation.",
+      "ward-euprepius-005": "The fear of God comes to dwell in the soul of one who has humility and poverty and does not judge others.",
+      "ward-james-003": "As a lamp lights a dark room, the fear of God entering the heart illumines it and teaches it all the virtues and commandments of God.",
+      "climacus-ladder-12-07": "Whoever has gained the fear of the Lord has given up lying, because he carries within himself an incorruptible judge, his own conscience.",
+      "thaddeus-p0090": "The fear of God is love for Him that strives never to sadden or offend Him in deed, word or thought, the fear of grieving our Parent."
+    },
+    "paragraphs": [
+      "St Theophan gives the teaching: kindle the fear of God within yourself. Where it is present, the spirit is alive and divine grace is at work; the first action of our spirit is the knowledge and the fear of God, and the first gift of grace is this fear. It is the beginning, the continuation and the completion of the path of salvation. Abba Euprepius was asked how the fear of God comes to dwell in the soul, and he answered: if a man has humility and poverty, and does not judge others, the fear of God will come to him. It is a gift, and it comes to the lowly. Abba James gives the image. As a lamp lights up a dark room, so the fear of God, when it penetrates the heart, illumines it, teaching it all the virtues and commandments of God. St John Climacus gives a sign by which to test ourselves: whoever has obtained the fear of the Lord has forsaken lying, for he carries within him an incorruptible judge, his own conscience. Elder Thaddeus ends by showing this fear's true face. The fear of God is to love Him with all your heart and to strive never to offend or sadden Him, not only in deeds and words but in thoughts; it is the fear of doing anything that might grieve our Parent.",
+      "The psalmist gives this fear a name that suits the day: [[s1]]. It is pure, and it makes pure, because it is the fear of a child, not of a slave. Another psalm shows the face of the One who is feared: [[s2]]. Elder Thaddeus's Parent and the psalmist's Father are one. Those who fear Him so are met not with severity but with pity, the tender care of a father for his own.",
+      "In a family this fear is easy to recognise. A child who loves his parents does not obey only to avoid punishment; he is unhappy at the thought of grieving them. And Abba Euprepius's conditions are within anyone's reach: a little humility, a lighter hold on possessions, and the refusal to sit in judgment on others."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 18:9",
+        "tr": "brenton",
+        "quote": "The fear of the Lord is pure, enduring for ever and ever",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 102:13",
+        "tr": "brenton",
+        "quote": "As a father pities his children, the Lord pities them that fear him.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Today, will I refuse to judge another person, so that the fear of God may find room to dwell in me?",
+  "coherence": {
+    "agreement": "The fear of God is the first gift of grace and the whole path of salvation; it comes to the humble who do not judge, lights the heart like a lamp, makes conscience our judge, and is at heart the love that fears to grieve our Father.",
+    "roles": {
+      "core": "St Theophan gives the teaching: the fear of God is the first gift of grace, the beginning, continuation and completion of the path of salvation.",
+      "deepening": "Abba Euprepius tells how it comes: to one who has humility and poverty and does not judge others.",
+      "illumination": "Abba James gives the image: as a lamp lights a dark room, the fear of God entering the heart illumines it and teaches every virtue.",
+      "application": "St John Climacus gives the sign to live by: one who has the fear of the Lord has forsaken lying, with conscience as his incorruptible judge.",
+      "encouragement": "Elder Thaddeus encourages: the fear of God is love, the fear of saddening or offending our Parent in word, deed or thought."
+    },
+    "no_distortion": "'Fear' is the fear of God in all five, never servile terror or anxiety; Thaddeus makes this explicit.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about the fear of God.",
+        "agreement": "Consistent; all use the same sense.",
+        "progression": "Its place, its coming, its light, its sign, its root in love.",
+        "voices": "5 different Fathers (theophan-recluse, euprepius, james-desert, john-climacus, thaddeus-vitovnica); 4 era buckets (egyptian-desert, modern, russian-athonite, sinai-palestine).",
+        "fit": "246 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on the fear of God, one sense throughout.",
+        "agreement": "No tension.",
+        "progression": "Strong.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "20-78 words; Euprepius's 'the same old man' leans on context."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked Theophan, Euprepius, James, Climacus Step 12, Thaddeus; fear of God glossed as reverent love. Changed 'It is not produced by effort' to 'It is a gift', which no longer seems to set Euprepius against Theophan's 'enkindle the fear of God'. Verses checked: Ps 18:9, Ps 102:13 (Brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

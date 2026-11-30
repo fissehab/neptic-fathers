@@ -1,0 +1,60 @@
+{
+  "id": "maximos-various5-092",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-various",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 5,
+    "number": 92,
+    "paragraph": null,
+    "abba": null,
+    "label": "5.92"
+  },
+  "excerpt": {
+    "text": "The saints are full of goodness, compassion, kindliness and mercy. They manifest the same love for the whole human race. Because of this they hold fast throughout their lives to the highest of all blessings, humility, that conserves, other blessings and destroys their opposites.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 282,
+      "pdf": 517,
+      "scheme": "printed",
+      "printed_end": 282
+    }
+  },
+  "source_note": null,
+  "teaching": "The saints show love to all and so hold fast to humility, which guards every good.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "saints",
+    "compassion"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "climacus-ladder-09-12",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 12,
+    "abba": null,
+    "label": "Step 9.12"
+  },
+  "excerpt": {
+    "text": "You will know that you have completely got rid of this rot, not when you pray for the person who has offended you, nor when you exchange presents with him, nor when you invite him to your table, but only when, on hearing that he has fallen into spiritual or bodily misfortune, you suffer and weep for him as for yourself.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 48,
+      "pdf": 48,
+      "scheme": "pdf-edition",
+      "printed_end": 48
+    }
+  },
+  "source_note": null,
+  "teaching": "You are free of resentment when you grieve for the one who wronged you as for yourself.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "healing-rancor",
+    "love-of-enemies"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

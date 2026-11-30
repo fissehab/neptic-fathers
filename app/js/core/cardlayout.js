@@ -41,7 +41,7 @@ export const OG_SIZES = sizes(64, MIN_SAYING_PX);
 
 const SAYING_LH = 1.34; // line height factor for the Fathers' words
 const BODY_LH = 1.3; // line height factor for attribution and footer lines
-const THEME_SAYING_LH = 1.24; // tighter leading for the three-saying card
+const THEME_SAYING_LH = 1.24; // tighter leading for the theme card (three or five sayings)
 const THEME_PADDING = 0.08; // theme card: blocks must fit in 92% of the box
 
 function sizes(from, to) {
@@ -302,13 +302,13 @@ function attributionBlock(input, width, measure, s) {
 }
 
 // ---------------------------------------------------------------------------
-// Theme card (portrait only, 1080x1350): all three sayings, one shared size
+// Theme card (portrait only, 1080x1350): all the day's sayings (three or five), one shared size
 // ---------------------------------------------------------------------------
 
 /**
  * input: {
  *   themeLabel, title,
- *   sayings: [{ text, attribution }]  x3   // attribution: "— Abba Poemen, Sayings …, Poemen 21"
+ *   sayings: [{ text, attribution }]  x3 or x5   // attribution: "— Abba Poemen, Sayings …, Poemen 21"
  *   pages,          // "Pages: I p. 171 · II p. 310 · III p. 98 of this edition"
  *   credits,        // "Translations: …"
  *   appName, link,
@@ -320,8 +320,9 @@ export function layoutTheme(input, rawMeasure) {
   const measure = memoMeasure(rawMeasure);
   const m = fmt.margin;
   const W = fmt.w - 2 * m;
-  if (!Array.isArray(input.sayings) || input.sayings.length !== 3) {
-    return { ok: false, format: "theme", reason: "needs-three-sayings" };
+  const n = Array.isArray(input.sayings) ? input.sayings.length : 0;
+  if (n !== 3 && n !== 5) {
+    return { ok: false, format: "theme", reason: "needs-three-or-five-sayings" };
   }
 
   // Header (top down).
@@ -330,7 +331,7 @@ export function layoutTheme(input, rawMeasure) {
   const subF = font("body", 24, "italic");
   const label = wrapSmall(upper(input.themeLabel), W, labelF, measure);
   const title = wrapSmall(input.title, W, titleF, measure);
-  const sub = wrapSmall("Three sayings of the Fathers", W, subF, measure);
+  const sub = wrapSmall(`${n === 5 ? "Five" : "Three"} sayings of the Fathers`, W, subF, measure);
   if (!label || !title || !sub) return { ok: false, format: "theme", reason: "header-overflow" };
   const labelLh = Math.round(28 * BODY_LH), titleLh = Math.round(42 * 1.18), subLh = Math.round(24 * BODY_LH);
   const headerOps = [];
@@ -378,7 +379,7 @@ export function layoutTheme(input, rawMeasure) {
     const wrapped = input.sayings.map((s) => wrapQuoted(s.text, W, f, measure));
     if (wrapped.some((l) => !l)) continue;
     const blocksH = wrapped.reduce((a, l, i) => a + l.length * lh + attrGap + attrs[i].length * attrLh, 0);
-    const total = blocksH + 2 * sepH;
+    const total = blocksH + (n - 1) * sepH;
     if (total > avail) continue;
     const ops = [...headerOps];
     let by = boxTop + Math.round((boxH - total) / 2);
@@ -391,7 +392,7 @@ export function layoutTheme(input, rawMeasure) {
       by += lines.length * lh + attrGap;
       ops.push(...textOps(attrs[i], m, by, attrF, attrLh, "accent"));
       by += attrs[i].length * attrLh;
-      if (i < 2) {
+      if (i < n - 1) {
         by += blockGap;
         const ow = measure(ORNAMENT, ornF);
         ops.push({ t: "text", text: ORNAMENT, x: Math.round(m + (W - ow) / 2), y: baseline(by, ornLh, 28), font: ornF, color: "gilt" });
@@ -462,9 +463,9 @@ export function layoutOgSaying(input, rawMeasure) {
 }
 
 /**
- * Day OG image: the theme, the title and the three Fathers' names.
+ * Day OG image: the theme, the title and the day's Fathers' names (three or five).
  * No saying text, so it always fits (the title shrinks if needed).
- * input: { themeLabel, title, names: [3], appName, link }
+ * input: { themeLabel, title, names: [3 or 5], appName, link }
  */
 export function layoutOgDay(input, rawMeasure) {
   return ogTitleLayout({

@@ -1,0 +1,140 @@
+{
+  "id": "stillness-25",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "In Silence We See Ourselves",
+  "theme": "stillness",
+  "day_theme": "silence",
+  "sayings": [
+    {
+      "id": "climacus-ladder-11-04",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0198",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-nisterus-003",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-bessarion-010",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0103-c",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in the step on talkativeness and silence of The Ladder of Divine Ascent. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius in Egypt, writes in Orthodox Prayer Life. Abba Nisterus the Great, a fourth-century monk remembered as a friend of St Antony, answers Abba Joseph in the alphabetical collection of the Sayings of the Desert Fathers. Abba Bessarion, a wandering Egyptian monk of the late fourth and early fifth centuries, answers a brother in the same collection. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. The warfare Elder Thaddeus describes is the onslaught of thoughts, what the Fathers call logismoi, which press on the mind to draw it from God. The tears here are tears of compunction, the sorrow for sin that heals.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-11-04": "One who has become aware of his sins controls his tongue, while a talkative person has not yet come to know himself as he should.",
+      "matthew-prayer-p0198": "Discovering our sins is a great blessing and the only road to healing, and it is in silence that we see them plainly and find the chance to entreat God and weep.",
+      "ward-nisterus-003": "If speaking does not bring us peace we should not speak, and when others are talking it is better to listen than to speak.",
+      "ward-bessarion-010": "Living among others, we should keep silence and not compare ourselves with them.",
+      "thaddeus-p0103-c": "When inner warfare comes and thoughts and cares overwhelm us, we turn to the Lord in our hearts and keep silence, leaving to Him what we can and cannot bear."
+    },
+    "paragraphs": [
+      "St John Climacus joins silence to self-knowledge in a single sentence: he who has become aware of his sins has controlled his tongue, but a talkative person has not yet come to know himself as he should. The one who sees his own sins has little left to say about anyone else. Fr Matthew shows the other side of the same truth. Our discovery of our sins is a great blessing, for it is the only way that leads to healing, and it is in silence that we plainly see our shortcomings; in silence, too, we find the chance to entreat God and weep, so that our tears may wash away the stains of our deeds. Silence is not empty; it is where repentance has room. Abba Nisterus puts a simple question to a brother who could not control his tongue: when you speak, do you find peace? No, said the brother. Then why speak? Be silent, and when a conversation takes place, it is better to listen than to speak. Abba Bessarion gives a brother who lived with others two words to live by: keep silence, and do not compare yourself with others. Comparison is the hidden source of much of our talk. And Elder Thaddeus speaks to the hour of struggle, when thoughts and cares overwhelm us. Then we must turn to the Lord in our hearts and keep silence, not trying to argue our way out by our own reasoning; it is not ours to think it through, for the Lord knows what we can bear and what we cannot.",
+      "The psalmist made the same resolve: [[s1]]. He set the guard as one who took heed to his ways, and silence followed. St James gives Abba Nisterus's counsel in a form that fits every household: [[s2]]. To be quick to hear is the beginning of the silence the Fathers love.",
+      "In a family or an office, much of what we say is about others and measures us against them. Today we might listen a little longer than usual before answering, and notice what we see of ourselves in the quiet that follows."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 38:1",
+        "tr": "brenton",
+        "quote": "I said, I will take heed to my ways, that I sin not with my tongue: I set a guard on my mouth",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jas 1:19",
+        "tr": "rsv",
+        "quote": "Let every man be quick to hear, slow to speak, slow to anger",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I am among others today, will I listen more than I speak and refrain from comparing myself with them?",
+  "coherence": {
+    "agreement": "Silence and self-knowledge belong together: the one who sees his sins bridles his tongue, and in silence we see our sins plainly and weep for them; so we listen rather than speak, keep silence among others, and in the hour of struggle keep silence before the Lord.",
+    "roles": {
+      "core": "St John Climacus states it: he who is aware of his sins controls his tongue; the talkative have not yet come to know themselves.",
+      "deepening": "Matthew the Poor deepens it: in silence we plainly see our sins, and this discovery is a blessing that leads to healing and tears.",
+      "illumination": "Abba Nisterus lights it with a dialogue: 'When you speak, do you find peace?' 'No.' 'Then why speak? Better to listen.'",
+      "application": "Abba Bessarion gives the practice for life with others: keep silence and do not compare yourself.",
+      "encouragement": "Elder Thaddeus encourages: when thoughts and cares overwhelm us we turn to the Lord in the heart and keep silence, for He knows what we can bear."
+    },
+    "no_distortion": "'Silence' is the virtue throughout (not sullenness); in Thaddeus it reaches inward to the silencing of thoughts before God, the same virtue at its interior degree; Matthew's 'tears' are tears of compunction.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five join silence to seeing oneself truly before God.",
+        "agreement": "Consistent; Thaddeus extends silence inward without changing its sense.",
+        "progression": "Principle, why, dialogue, practice, consolation; Thaddeus's last line is gentle rather than strongly hopeful.",
+        "voices": "Five Fathers; Sinai, modern, Egyptian buckets; two modern.",
+        "fit": "Thaddeus is longer than the others but within range."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on silence and self-knowledge.",
+        "agreement": "Thaddeus moves from silence of the tongue to silence of the thoughts, a slight shift but one sense (virtue).",
+        "progression": "Aware of sins; see them in silence; why speak?; keep silence; turn to the Lord in silence. Builds.",
+        "voices": "5 different Fathers, 3 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "26-87 words; Thaddeus long."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted, fixed in place. Ladder 11.4, Matthew p. 196, Ward Nisterus 3, Bessarion 10, Thaddeus p. 103 read. Thaddeus's 'It is not ours to think' is rightly glossed as not arguing our way out of the thoughts by our own reasoning. Verse misread fixed: the meditation said the psalmist set the guard 'because he had turned to his own ways'; Ps 38:1 says 'I will take heed to my ways'; now 'as one who took heed to his ways'. Verses read in full: Ps 38:1 (brenton); Jas 1:19 (rsv).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

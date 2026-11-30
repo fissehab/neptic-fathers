@@ -1,0 +1,141 @@
+{
+  "id": "repentance-35",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Busy with others' sins, we have not begun",
+  "theme": "repentance",
+  "day_theme": "seeing-ones-sins",
+  "sayings": [
+    {
+      "id": "maximos-love3-055",
+      "role": "core"
+    },
+    {
+      "id": "isaiah-disc-23-01",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-poemen-025",
+      "role": "illumination"
+    },
+    {
+      "id": "mark-baptism-17",
+      "role": "application"
+    },
+    {
+      "id": "shenouda-rep-p0355",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "nativity-fast"
+  ],
+  "context_note": "St Maximos the Confessor (about 580–662), monk and defender of the faith, writes in his Four Hundred Texts on Love in the Philokalia. Abba Isaiah of Scetis (died about 490), who left Egypt to live in seclusion near Gaza, speaks in his Ascetic Discourses. Abba Poemen, the fifth-century elder of Scetis and later of Terenuthis, speaks in the Sayings of the Desert Fathers. St Mark the Monk, a fifth-century ascetic writer, answers in Concerning Holy Baptism someone who blamed Adam for the evils we ourselves commit. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria, writes in The Life of Repentance and Purity, recalling St John the Dwarf, a fourth-century monk of Scetis remembered for his humility and obedience. Contrition is the crushing of the heart by sorrow for one's own sins. Quietness, for Abba Isaiah, is inner stillness, which cannot be found while the passions are left untouched.",
+  "meditation": {
+    "meanings": {
+      "maximos-love3-055": "Whoever busies himself with others' sins or judges his brother on suspicion has not even begun to repent or to look for his own sins, which are heavier than lead.",
+      "isaiah-disc-23-01": "To weep over our sins while committing or keeping others is folly and self-deception, and to neglect our own sins while hurrying to correct another is laziness of heart before God.",
+      "ward-poemen-025": "One who teaches without doing what he teaches is like a spring that cleanses and refreshes others but cannot purify itself.",
+      "mark-baptism-17": "We ourselves have broken the commandments, condemned our neighbour without pity and wronged those who did us no harm, so we cannot blame Adam for the evils we do.",
+      "shenouda-rep-p0355": "Contrition takes all harshness from the heart and makes the penitent merciful to every sinner, weeping for them instead of judging them, as St John the Dwarf did."
+    },
+    "paragraphs": [
+      "St Maximos draws a sharp line. Whoever busies himself with the sins of others, or judges his brother on suspicion, has not yet even begun to repent or to look for his own sins, which are heavier than a great lump of lead. Abba Isaiah of Scetis shows how subtle the evasion can be. A man may say that he weeps over his sins and yet commit another, or keep another; he is foolish and deceives himself. And whoever ignores his own sins but is anxious to correct another is lazy in the work of the heart and in his pleading with God. Abba Poemen gives the image of a spring that cleanses and gives drink to everyone who comes to it but cannot purify itself: such is the one who teaches without doing what he teaches. St Mark turns the gaze back on ourselves with a string of questions. How often have we soiled the commandments, condemned our neighbour without mercy, hated or even mistreated someone who did us no harm? Then why do we still blame Adam for the evils we do? Pope Shenouda shows the fruit once the gaze has turned. Contrition removes every harshness from the heart and gives mercy toward everyone, however sinful; the memory of his own sins makes the penitent compassionate, so that he does not judge sinners but weeps for them, as St John the Dwarf did in the meekness of his heart.",
+      "The Lord asked the question that all five Fathers ask: [[s1]]. David, after his fall, had no leisure for other people's specks: [[s2]]. A heart that keeps its own sin before it has no time to sit in judgement, and learns to weep instead.",
+      "Conversations at the table, in the office or online so often turn to what someone else has done. We need not pretend we have not noticed. But we can let it end there, say a silent prayer for the person, and remember a fault of our own."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 7:3",
+        "tr": "rsv",
+        "quote": "Why do you see the speck that is in your brother’s eye, but do not notice the log that is in your own eye?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 50:3",
+        "tr": "brenton",
+        "quote": "For I am conscious of mine iniquity; and my sin is continually before me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When the talk turns today to someone else's fault, will I stay silent, pray for them, and remember my own sins?",
+  "coherence": {
+    "agreement": "Repentance begins when we stop examining others and look at our own sins; then contrition makes us merciful instead of judges.",
+    "roles": {
+      "core": "St Maximos states it: whoever busies himself with others' sins has not begun to repent.",
+      "deepening": "Abba Isaiah deepens it: to weep over one's sins while anxious to correct another is self-deception.",
+      "illumination": "Abba Poemen gives the image: one who teaches without doing is a spring that cleanses others but not itself.",
+      "application": "St Mark turns it on us: how often we have condemned our neighbour; why still blame Adam?",
+      "encouragement": "Pope Shenouda encourages: contrition makes the penitent merciful to every sinner, weeping for them as John the Dwarf did."
+    },
+    "no_distortion": "'Sins of others' and 'correcting another' mean judging; 'weeping for sinners' in Shenouda is compassion, not judgment.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five set our own sins against judging others.",
+        "agreement": "None contradicts.",
+        "progression": "Principle, self-deception, image, self-examination, fruit.",
+        "voices": "5 Fathers (St Maximos the Confessor, Abba Isaiah of Scetis, Abba Poemen, St Mark the Monk, Pope Shenouda III); 3 buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Five sayings of 278 words together, each 30-78 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "On attending to one's own sins instead of others'; Poemen (teacher who does not do) and Isaiah's quietness line drift.",
+        "agreement": "No tension.",
+        "progression": "Application (Mark) is self-accusation rather than a practice; Shenouda's compassion closes acceptably.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "24-78 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept, marginally.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Five sayings read in full against pool and records (saint/speaker credits checked); context, meanings, meditation and question checked; verses checked in full: Mt 7:3 (RSV), Ps 50:3 (Brenton). Maximos Love 3.55, Isaiah Disc. 23, Poemen 25, Mark On Baptism 17, Shenouda (John the Dwarf correctly placed). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W5",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T9",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

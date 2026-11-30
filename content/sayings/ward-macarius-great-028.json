@@ -1,0 +1,60 @@
+{
+  "id": "ward-macarius-great-028",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": null,
+    "abba": "macarius-great",
+    "label": "Macarius the Great 28"
+  },
+  "excerpt": {
+    "text": "Abba Paphnutius, the disciple of Abba Macarius, said, 'I asked my Father to say a word to me and he replied, \"Do no evil to anyone, and do not judge anyone. Observe this and you will be saved.\"'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 133,
+      "pdf": 167,
+      "scheme": "printed",
+      "printed_end": 133
+    }
+  },
+  "source_note": null,
+  "teaching": "Do no evil to anyone and judge no one, and you will be saved.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "humility-toward-neighbor"
+  ],
+  "day_themes": [
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

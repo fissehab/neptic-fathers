@@ -2,7 +2,7 @@
   "id": "feast-arsenius-great",
   "status": "published",
   "kind": "feast",
-  "title": "Never Regretting Silence",
+  "title": "Never Sorry for Having Kept Silent",
   "theme": "stillness",
   "day_theme": "silence",
   "sayings": [
@@ -11,27 +11,40 @@
       "role": "core"
     },
     {
-      "id": "unseen-warfare-1-25-p0126",
+      "id": "climacus-ladder-11-05",
       "role": "deepening"
     },
     {
-      "id": "isaac-hom-048-20",
+      "id": "diadochos-knowledge-070",
+      "role": "illumination"
+    },
+    {
+      "id": "isaac-hom-064-16",
       "role": "application"
+    },
+    {
+      "id": "ward-poemen-084",
+      "role": "encouragement"
     }
   ],
   "feast_for": "arsenius-great",
   "holy_week_position": null,
-  "seasons": [],
-  "context_note": "St Arsenius the Great (†c. 449), a learned man of rank at the imperial court, left the palace for the desert of Scetis, where he became renowned for his silence and austerity; this saying is from the Sayings of the Desert Fathers. Unseen Warfare, the guide to the inner struggle edited by St Nicodemus of the Holy Mountain and revised by St Theophan the Recluse, speaks in its chapter on controlling the tongue of what much talking does to the heart. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, promises the fruit of a guarded tongue in his Ascetical Homilies.",
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Arsenius the Great (†c. 449), born about 354, probably in Rome, is remembered by tradition as a tutor to the sons of Emperor Theodosius I; about 394 he left the court for Scetis, where he heard the call to flee, be silent and be still, and he died near Memphis at a great age. His sayings are in the Sayings of the Desert Fathers. St John Climacus, the seventh-century abbot of Sinai, writes in Step 11 of The Ladder of Divine Ascent, on talkativeness and silence. St Diadochos, bishop of Photiki in northern Greece in the fifth century, wrote On Spiritual Knowledge and Discrimination, in the Philokalia. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. Abba Poemen, the fifth-century elder of Scetis, speaks in the Sayings. Hesychia, stillness, is the quiet of body and soul in which the remembrance of God is kept.",
   "meditation": {
     "meanings": {
-      "ward-arsenius-040": "Arsenius reminded himself why he had left the world: he had often regretted speaking, never keeping silent.",
-      "unseen-warfare-1-25-p0126": "Much talking opens the door of the soul, lets the warmth of the heart escape and lets the passions creep in.",
-      "isaac-hom-048-20": "God gives compunction and self-knowledge to the one who guards his tongue, while an unbridled tongue keeps the soul in darkness."
+      "ward-arsenius-040": "Arsenius often regretted having spoken, but never having kept silent.",
+      "climacus-ladder-11-05": "The lover of silence draws near to God and, conversing with Him in secret, is enlightened by Him.",
+      "diadochos-knowledge-070": "As heat escapes from a steam bath when its door is left open, the soul loses the remembrance of God through much speaking, even about good things.",
+      "isaac-hom-064-16": "Love silence above all, for when we force ourselves to it at first, a deeper silence is born from it and much light dawns.",
+      "ward-poemen-084": "If you keep silence, you will have peace wherever you live."
     },
     "paragraphs": [
-      "St Arsenius speaks to himself, recalling why he left the world, and gives a rule learned by long experience: he often repented of having spoken, but never of having kept silent. Unseen Warfare explains what lies behind this. Much speaking opens the door of the soul, and the warmth that prayer has kindled in the heart escapes at once; attention is drawn away from oneself, and the passions slip in unnoticed, so that by the end of idle talk the heart may have agreed to things it would earlier have refused. St Isaac shows the reward of the opposite path. Guard your tongue, and God gives the gift of compunction, by which a person sees his own soul and enters into spiritual joy; let the tongue defeat you, and the soul cannot escape from darkness.",
-      "The silence of St Arsenius had its root in a call he received after withdrawing to the solitary life, when at prayer he heard a voice telling him to flee, to keep silence and to pray always [[f1]]. His silence was not a withdrawal into himself but room made for prayer. The Psalmist asks God for the same guard: [[s1]]. It is a prayer, because the door of the lips is kept by God's help and not by willpower alone. The question for his feast is about the conversations of this day."
+      "On the feast of St Arsenius, who left the emperor's court for the desert, we hear him question himself: Arsenius, why have you left the world? He had often repented of having spoken, but never of having been silent. St John Climacus shows what such silence is for: the friend of silence draws near to God, and by secretly conversing with Him is enlightened by God. St Diadochos gives the reason from the bath-house. When the door of the steam baths is left open, the heat inside quickly escapes; so the soul, in its desire to say many things, lets its remembrance of God escape through the door of speech, even if all it says is good. St Isaac tells us how to begin. Love silence above all things, for it brings us near to a fruit the tongue cannot express. Let us first force ourselves to be silent, and from this silence something is born that leads us into silence itself; he does not know, he says, how much light will dawn on the one who begins. Abba Poemen gives the promise in a few words: if you are silent, you will have peace wherever you live.",
+      "The Psalmist asks for this guard: [[s1]]. It is a prayer, because the door of the lips is kept by God's help. The Apostle James gives the counsel to those who live among others: [[s2]]. The silence the Fathers love is not the silence of the sullen, who refuse a word to a brother, but the restraint that keeps room in the heart for God.",
+      "A family, an office or a parish hall leaves little room for the silence of Scetis. Yet there are doors that can be kept shut: the comment we need not make, the story we need not repeat, the noise we can turn off on the way home. St Isaac says we must force ourselves at first; Abba Poemen says that peace follows, wherever we live."
     ],
     "scripture": [
       {
@@ -40,52 +53,40 @@
         "tr": "brenton",
         "quote": "Set a watch, O Lord, on my mouth, and a strong door about my lips",
         "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jas 1:19",
+        "tr": "rsv",
+        "quote": "Let every man be quick to hear, slow to speak, slow to anger",
+        "allusion_keywords": null
       }
     ],
-    "fathers": [
-      {
-        "id": "f1",
-        "mode": "paraphrase",
-        "saint": "arsenius-great",
-        "work": "ward",
-        "ref": {
-          "kind": "saying",
-          "volume": null,
-          "part": null,
-          "number": 2,
-          "paragraph": null,
-          "abba": "arsenius",
-          "label": "Abba Arsenius 2"
-        },
-        "page": {
-          "pdf": 43,
-          "printed": 9
-        },
-        "anchor_sha": "8ba6102c07e3891689dfc9fc6e7fa993496c459e235af35c31b0bed89cadec99"
-      }
-    ]
+    "fathers": []
   },
-  "question": "In which conversation today can I say less, so that the warmth of prayer is kept in my heart?",
+  "question": "In which conversation today could I keep silence for God's sake, and so keep warm His remembrance?",
   "coherence": {
-    "agreement": "Silence guards the soul: speech is often regretted because much talking lets the heart's warmth escape, while a guarded tongue opens the way to compunction and self-knowledge.",
+    "agreement": "Silence guards the soul: it draws us near to God and keeps His remembrance warm, so we begin with it by effort and receive light and peace.",
     "roles": {
-      "core": "St Arsenius' maxim gives the plain teaching: silence is never regretted.",
-      "deepening": "Unseen Warfare explains why: verbosity opens the door of the soul and lets warmth and attention escape.",
-      "application": "St Isaac gives the practice and its fruit: guard the tongue and receive compunction."
+      "core": "St Arsenius on his feast: I have often repented of speaking, never of having been silent.",
+      "deepening": "St John Climacus gives the reason: the friend of silence draws near to God and, conversing with Him in secret, is enlightened.",
+      "illumination": "St Diadochos gives the image: as heat escapes through an open bath-house door, the remembrance of God escapes through too much speech, even good speech.",
+      "application": "St Isaac gives the practice: love silence above all and force yourself to begin with it, and something will be born of it that leads to light.",
+      "encouragement": "Abba Poemen promises: if you are silent, you will have peace wherever you live."
     },
-    "no_distortion": "'Silence' is the virtue of a restrained tongue in all three (silence-virtue), never sullen withdrawal; 'warmth' in Unseen Warfare is the pious warmth of the heart in prayer.",
+    "no_distortion": "'Silence' is restraint of the tongue for the sake of God, not refusal of needful or loving speech; Isaac's 'silence itself' is the inner stillness that grows from it.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
       "voices": 5,
-      "fit": 4,
+      "fit": 5,
       "why": {
-        "same_teaching": "All three are about guarding speech as a spiritual discipline.",
-        "agreement": "Each supports the other; none overstates silence against charity.",
-        "progression": "A maxim, then the inner mechanism, then the practice and its reward.",
-        "voices": "Desert, Russian and Syriac traditions.",
-        "fit": "Unseen Warfare is fuller and more analytical than Arsenius' one line, but the tone is consistent."
+        "same_teaching": "All five are about silence.",
+        "agreement": "No saying pulls another off course.",
+        "progression": "Teaching, reason, image, practice, promise.",
+        "voices": "Egypt (two), Sinai, Byzantium, Syria.",
+        "fit": "Short sayings with Isaac's longer counsel at the centre; 180 words."
       }
     },
     "reviewer": {
@@ -95,11 +96,11 @@
       "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three are about guarding the tongue and silence.",
-        "agreement": "Same sense (silence as a virtue) throughout.",
-        "progression": "Arsenius's rule, then why speech empties the heart, then the fruit of a guarded tongue (compunction).",
-        "voices": "Three different Fathers (arsenius-great, nicodemus-hagiorite, isaac-syrian); 3 era buckets (egyptian-desert, russian-athonite, syriac).",
-        "fit": "Similar length."
+        "same_teaching": "All on silence; Arsenius's own saying first.",
+        "agreement": "Consistent; silence is the virtue throughout.",
+        "progression": "Never sorry for silence; silence draws near to God; the open bath door; love silence, light dawns; peace wherever you live. Excellent.",
+        "voices": "5 different Fathers, 4 era buckets, 0 modern; no author in adjacent slots.",
+        "fit": "14-74 words; Climacus and Poemen short."
       }
     }
   },
@@ -107,35 +108,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Arsenius 40 (the deathbed saying, Ward PDF 52), Unseen Warfare 1.25 and Isaac Hom. 48 read in context. The life facts agree with Ward's headnote. The paraphrase of Arsenius 2 (the voice telling him to flee, keep silence and pray; Ward PDF 43) is faithful and its locator is correct. Ps 140:3 verified.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (Arsenius 40; Bashons 13). Life (b. c. 354 Rome, tutor to Theodosius's sons by tradition, Scetis c. 394, 'flee, be silent, be still', †c. 449 near Memphis) matches saints.json. Climacus 11.5, Diadochos 70, Isaac Hom. 64, Poemen 84: faithful; the meditation distinguishes holy silence from sullen refusal. Accepted unchanged. Verses: Ps 140:3 (Brenton), Jas 1:19 (RSV).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": false
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
+        "by": "T6",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
       }
     ]
   },

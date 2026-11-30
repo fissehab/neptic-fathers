@@ -1,0 +1,60 @@
+{
+  "id": "theoliptos-innerwork-p0180-b",
+  "status": "published",
+  "use": "main",
+  "saint": "theoliptos",
+  "speaker": null,
+  "work": "theoliptos-innerwork",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Inner Work in Christ and the Monastic Profession"
+  },
+  "excerpt": {
+    "text": "Holy images and thoughts are imprinted on the soul when you efface memories of previous actions by frequent prayer and fervent compunction. Heartfelt contrition and the illumination that comes from constant mindfulness of God excise evil memories like a razor.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 180,
+      "pdf": 1002,
+      "scheme": "printed",
+      "printed_end": 180
+    }
+  },
+  "source_note": null,
+  "teaching": "Frequent prayer and contrition with mindfulness of God cut away evil memories like a razor.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "prayer"
+  ],
+  "subthemes": [
+    "memory",
+    "contrition"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "compunction"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

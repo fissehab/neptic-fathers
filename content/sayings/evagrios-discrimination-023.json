@@ -1,0 +1,64 @@
+{
+  "id": "evagrios-discrimination-023",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-discrimination",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 23,
+    "paragraph": null,
+    "abba": null,
+    "label": "23"
+  },
+  "excerpt": {
+    "text": "If you long for pure prayer, keep guard over your incensive power; and if you desire self-restraint, control your belly, and do not take your fill even of bread and water. Be vigilant in prayer and avoid all rancor. Let the teachings of the Holy Spirit be always with you; and use the virtues as your hands to knock at the doors of Scripture. Then dispassion of heart will arise within you, and during prayer you will see your intellect shine like a star.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 52,
+      "pdf": 28,
+      "scheme": "printed",
+      "printed_end": 52
+    }
+  },
+  "source_note": null,
+  "teaching": "Pure prayer comes through guarding anger, curbing the belly, avoiding rancor and living by the Spirit's teaching.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "application",
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "pure-prayer",
+    "three-powers-healed"
+  ],
+  "day_themes": [
+    "pure-prayer",
+    "dispassion"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

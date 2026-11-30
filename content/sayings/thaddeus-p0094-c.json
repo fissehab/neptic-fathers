@@ -1,0 +1,61 @@
+{
+  "id": "thaddeus-p0094-c",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 6, “On Repentance”"
+  },
+  "excerpt": {
+    "text": "When a person realizes his sinfulness, he gradually frees himself from the cares of this world and from his own egoism and leaves all of his cares to the Lord. His soul is humbled, and when this occurs, it is in a state of Grace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 94,
+      "pdf": 94,
+      "scheme": "pdf-edition",
+      "printed_end": 94
+    }
+  },
+  "source_note": null,
+  "teaching": "Seeing our sinfulness frees us from worldly cares and egoism, humbles the soul and places it in grace.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "self-knowledge"
+  ],
+  "day_themes": [
+    "seeing-ones-sins"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

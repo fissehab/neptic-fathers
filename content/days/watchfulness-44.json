@@ -1,0 +1,141 @@
+{
+  "id": "watchfulness-44",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Do Not Converse With the Thought",
+  "theme": "watchfulness",
+  "day_theme": "guarding-thoughts",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-40-p0294",
+      "role": "core"
+    },
+    {
+      "id": "mark-law-120",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0463-b",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0069-b",
+      "role": "application"
+    },
+    {
+      "id": "ward-pambo-010",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "nativity-fast"
+  ],
+  "context_note": "St Ignatius Brianchaninov (1807–1867), a Russian bishop and monk, writes in The Arena, his counsel for those beginning the monastic life. St Mark the Monk, an ascetic writer of the early fifth century, writes in On the Spiritual Law, in the Philokalia. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, recalls his novitiate in the book about him by his disciple Archimandrite Sophrony. Elder Thaddeus of Vitovnica (1914–2003), a Serbian abbot sought out by many for counsel, speaks in Our Thoughts Determine Our Lives. Abba Pambo (died about 373), one of the early elders of Nitria in Egypt, speaks in the Sayings of the Desert Fathers. Tares are weeds that grow up among the wheat. A dissolute thought is an impure one. By the heart the Fathers mean the inmost centre of the person, where he can turn to God.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-40-p0294": "Sinful thoughts and feelings must never be neglected but rejected at once with the commandments of the Gospel and with prayer, for tares are easily pulled up while young but take great effort once rooted.",
+      "mark-law-120": "After a sin we should blame the thought rather than the act, for had the intellect not run ahead, the body would not have followed.",
+      "silouan-p0463-b": "Told by his confessor as a young novice always to reject such thoughts, St Silouan did so, and for forty-five years did not accept a dissolute thought or grow angry, because his soul remembered the love of the Lord.",
+      "thaddeus-p0069-b": "Thoughts that take away our peace come from the enemy and must be banished at once, while we strive for peace, joy and divine love to take root in our souls.",
+      "ward-pambo-010": "Whoever has a heart can be saved."
+    },
+    "paragraphs": [
+      "St Ignatius Brianchaninov gives the teaching: never neglect the tares that spring up from the heart, or the sinful thoughts that appear to the mind. Reject and banish them at once, and uproot sinful feelings by opposing them with the commandments of the Gospel and turning to prayer. Tares are easily pulled up while young and frail; once they have taken root through time and habit, removing them calls for the greatest effort. St Mark shows why the thought matters so much. After you have sinned, do not blame your action but your thought, for had your intellect not run ahead, your body would not have followed right behind it. St Silouan tells his own story. As a young novice he confessed that he had heeded a dissolute thought, and his confessor answered, always reject such thoughts. Forty-five years later he could say that not once since then had he accepted such a thought, nor been angry with anyone; and he gives the reason, which is not his own strength: his soul remembered the love of the Lord and the sweetness of the Holy Spirit, and affronts he forgot. Elder Thaddeus gives the rule for daily use. Thoughts that take away our peace are from hell; they must not be accepted but banished immediately, while we strive for peace, joy and divine love to take root in our souls. Abba Pambo sends us out with a word of hope as short as any in the desert: if you have a heart, you can be saved.",
+      "The Lord's parable of the wheat and the weeds tells how the trouble begins: [[s1]]. The enemy sows while the watchman sleeps, which is why St Ignatius bids us act while the shoots are young. And for anyone who fears that the heart is too overgrown to be saved, God's promise through the prophet stands beside Abba Pambo's word: [[s2]]. The heart we bring is enough, because God Himself renews it.",
+      "The thoughts that take away peace are familiar in any home: the imagined argument, the suspicion about a colleague, the anxious picture of everything that might go wrong. Elder Thaddeus does not ask us to debate them, only to refuse them and turn toward peace. It is a small act, repeated, and as St Silouan's long life shows, God makes it easier with time."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 13:25",
+        "tr": "rsv",
+        "quote": "while men were sleeping, his enemy came and sowed weeds among the wheat, and went away.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ezek 36:26",
+        "tr": "brenton",
+        "quote": "I will give you a new heart, and will put a new spirit in you: and I will take away the heart of stone out of your flesh, and will give you a heart of flesh.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When a thought comes today that takes away my peace, will I refuse to argue with it and turn to prayer?",
+  "coherence": {
+    "agreement": "Sinful thoughts must be rejected at once, not entertained, since the body follows where the intellect runs ahead; one who learns early always to reject them can keep peace for a lifetime, and anyone with a heart can be saved.",
+    "roles": {
+      "core": "St Ignatius gives the teaching: never neglect sinful thoughts; reject them at once with the Gospel and prayer, for tares are easily pulled while young.",
+      "deepening": "St Mark gives the cause: after a sin, blame the thought rather than the deed; had the intellect not run ahead, the body would not have followed.",
+      "illumination": "St Silouan gives his own story: told as a novice always to reject such thoughts, for forty-five years he did not accept one.",
+      "application": "Elder Thaddeus gives the practice: thoughts that take away peace must be banished at once, and we strive for peace, joy and divine love to take root.",
+      "encouragement": "Abba Pambo encourages: if you have a heart, you can be saved."
+    },
+    "no_distortion": "'Thought' is the sinful suggestion; Thaddeus's 'from hell' means from the enemy; Pambo's 'heart' is the inner life able to turn to God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about refusing to entertain sinful thoughts.",
+        "agreement": "Consistent.",
+        "progression": "Principle, cause, witness, practice, short word of hope.",
+        "voices": "5 different Fathers (ignatius-brianchaninov, mark-monk, silouan, thaddeus-vitovnica, pambo); 3 era buckets (egyptian-desert, modern, russian-athonite).",
+        "fit": "242 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on not conversing with the thought.",
+        "agreement": "No tension.",
+        "progression": "Good; Pambo's close is brief but hopeful.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "12-77 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked Arena, Mark, Silouan's novitiate (grace, not own strength, credited), Thaddeus ('from hell' = the enemy), Pambo d. c.373. Verses checked: Mt 13:25 (RSV), Ezek 36:26 (Brenton). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

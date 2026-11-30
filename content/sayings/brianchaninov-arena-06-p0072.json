@@ -1,0 +1,59 @@
+{
+  "id": "brianchaninov-arena-06-p0072",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 6"
+  },
+  "excerpt": {
+    "text": "Never cease studying the Gospel till the end of your life. Do not think you know it enough, even if you know it by heart. The Lord’s commandments are “exceedingly broad,” even though they are expressed in few words. The Lord’s commandment is infinite, just as the Lord Who uttered it is infinite.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 72,
+      "pdf": 72,
+      "scheme": "pdf-edition",
+      "printed_end": 72
+    }
+  },
+  "source_note": null,
+  "teaching": "Never stop studying the Gospel, for the Lord's commandments are as infinite as the Lord who gave them.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "gospel-commandments",
+    "reading"
+  ],
+  "day_themes": [
+    "attentiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

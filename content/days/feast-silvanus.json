@@ -2,90 +2,106 @@
   "id": "feast-silvanus",
   "status": "published",
   "kind": "feast",
-  "title": "The Thought Not Let In",
-  "theme": "watchfulness",
-  "day_theme": "guarding-thoughts",
+  "title": "A New Foundation at Every Moment",
+  "theme": "repentance",
+  "day_theme": "daily-new-beginning",
   "sayings": [
     {
-      "id": "ward-silvanus-006",
+      "id": "ward-silvanus-011",
       "role": "core"
     },
     {
-      "id": "neilos-discourse-p0226",
+      "id": "karpathos-monks-044",
       "role": "deepening"
     },
     {
-      "id": "isaiah-guarding-027",
+      "id": "climacus-ladder-04-31",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0095",
       "role": "application"
+    },
+    {
+      "id": "mark-law-191",
+      "role": "encouragement"
     }
   ],
   "feast_for": "silvanus",
   "holy_week_position": null,
-  "seasons": [],
-  "context_note": "Abba Silvanus, a desert Father of the late fourth and fifth centuries, lived in Scetis and later led his disciples to Sinai and then to Palestine near Gaza; this saying is from the Sayings of the Desert Fathers. St Neilos of Ankyra, a monastic teacher in Asia Minor in the early fifth century, wrote the Ascetic Discourse in the first volume of the Philokalia. Abba Isaiah of Scetis, a fifth-century monk who later lived as a recluse near Gaza, gives the counsel in his texts On Guarding the Intellect, in the same volume.",
+  "seasons": [
+    "great-lent",
+    "nineveh"
+  ],
+  "context_note": "Abba Silvanus, whose feast this is, was a desert elder of the late fourth and early fifth centuries who led a small community of disciples in Scetis, moved with them to Mount Sinai and at last to Gaza in Palestine; in the Sayings of the Desert Fathers Abba Moses puts a question to him. St John of Karpathos, probably a seventh-century bishop, wrote his hundred texts in the Philokalia to encourage monks in India. St John Climacus, the seventh-century abbot of Sinai, tells in Step 4 of The Ladder, on obedience, of Macedonius, the aged archdeacon of a monastery near Alexandria who, demoted for returning a day late, asked to stay among the novices for humility's sake; it is he who confided these words to St John. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. St Mark the Monk, an ascetic writer of the early fifth century, writes in On the Spiritual Law.",
   "meditation": {
     "meanings": {
-      "ward-silvanus-006": "Silvanus grew wise by never letting into his heart a thought that would bring God's displeasure upon him.",
-      "neilos-discourse-p0226": "A shameful thought kept in the mind is a secret idol, and searching again for images already driven out draws the mind back to the passion.",
-      "isaiah-guarding-027": "When a shameful thought is sown in the heart, resist it at once and call God to mind, for He sees every thought."
+      "ward-silvanus-011": "One who works hard can make a new beginning not only every day but at every moment.",
+      "karpathos-monks-044": "Each time we fall we should get up with the same eagerness as before and keep following the Lord until we reach Him.",
+      "climacus-ladder-04-31": "Angels do not fall and devils do not rise once fallen, but it belongs to human beings to fall and to rise again as often as it happens.",
+      "thaddeus-p0095": "Even if we fall a hundred times a day, we must get up at once and keep walking toward God without looking back, asking for His help.",
+      "mark-law-191": "The Lord is hidden in His commandments and is found by those who seek Him there, in the measure of their seeking."
     },
     "paragraphs": [
-      "Asked how he had become so wise, Abba Silvanus gave a single answer: he had never let into his heart a thought that would bring God's displeasure upon him. His wisdom grew from a guarded door. St Neilos shows why the guarding matters. Every shameful thought formed in the mind is a secret idol; it is dangerous to set it up in a hidden place, and more dangerous still to search out images that have already vanished, because the mind readily turns back to a passion it once drove out and is drawn to it by pleasure. Abba Isaiah gives the practice. If a shameful thought is sown in your heart as you sit in your cell, watch, and resist it before it gains control; make every effort to remember God, who is looking at you and sees plainly whatever you are thinking in your heart.",
-      "The prophet Ezekiel was shown the secret idols of which St Neilos speaks: [[s1]]. Their idolatry was hidden because they told themselves the Lord did not see. Abba Isaiah's remedy is the opposite conviction, the one the Psalmist confesses: [[s2]]. The remembrance of God's gaze brings the fear of God, as Abba Isaiah goes on to say, and in its light the secret idol is seen for what it is and can be refused. On the feast of Abba Silvanus, the question concerns the door of the heart."
+      "On the feast of Abba Silvanus we hear his answer to Abba Moses, who asked whether a man can lay a new foundation every day. If he works hard, the old man said, he can lay a new foundation at every moment. No moment is beyond a fresh beginning. St John of Karpathos says what this means after a fall: get up again with the same eagerness as before, and keep following the Lord until you reach Him. St John Climacus heard the same truth from Macedonius, the old archdeacon who chose to live among the novices. Never, he said, had he felt such relief from every conflict and such sweetness of divine light as now, in his chosen lowliness. It belongs to angels not to fall, and to devils alone not to rise once they have fallen; but it belongs to men to fall and to rise again, as often as it happens. Elder Thaddeus makes this plain for our own day. We fall constantly, into snares the demons set, and even if it is a hundred times a day we must get up at once and go on walking toward God without looking back, asking for His help all the while. And St Mark tells us where the road leads. The Lord is hidden within His own commandments, and those who seek Him there find Him in proportion to their efforts. He is not earned, but He is found, and found by those who keep on seeking.",
+      "The psalmist knew this rising: [[s1]]. The strength to get up is not our own; it is the Lord's hand that holds ours. St Paul, speaking of his own race toward Christ, gives the posture Elder Thaddeus describes: [[s2]]. Repentance looks at a fall long enough to confess it, and then turns toward the One who is waiting ahead.",
+      "Most of our falls are small and daily: a sharp word in the kitchen, an hour lost to worry, a prayer forgotten. Abba Silvanus does not tell us to wait for tomorrow or for the next fast. The new foundation can be laid at this moment, quietly, with a word to God, and then the next task taken up again."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "Ezek 8:12",
+        "ref": "Ps 36:24",
         "tr": "brenton",
-        "quote": "Thou hast seen, son of man, what the elders of the house of Israel do, each one of them in their secret chamber: because they have said, The Lord sees not",
+        "quote": "When he falls, he shall not be ruined: for the Lord supports his hand",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Ps 138:2",
-        "tr": "brenton",
-        "quote": "thou understandest my thoughts long before",
+        "ref": "Phil 3:13",
+        "tr": "rsv",
+        "quote": "forgetting what lies behind and straining forward to what lies ahead",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "When an unclean thought comes today, will I refuse it at once by remembering that God sees my heart?",
+  "question": "After my next fall today, however small, will I rise at once and begin again with the Lord, without looking back?",
   "coherence": {
-    "agreement": "Wisdom is to let no thought that offends God enter the heart, for a cherished shameful thought is a hidden idol; so resist it at once by remembering that God sees.",
+    "agreement": "Every moment can be a new beginning: we rise after every fall with the same eagerness, for rising is the human way; we get up at once without looking back, and the Lord is found by those who keep seeking Him.",
     "roles": {
-      "core": "Abba Silvanus' answer gives the core: I never let a thought that would anger God enter my heart.",
-      "deepening": "St Neilos explains the danger: a shameful thought set up in secret is an idol, and recalling expelled passions invites them back.",
-      "application": "Abba Isaiah gives the practice: resist the evil thought at once and call God to mind, for He sees your heart."
+      "core": "St Silvanus on his feast: a man who works can lay a new foundation not only every day but at every moment.",
+      "deepening": "St John of Karpathos gives the further degree: each time you fall, rise with the same eagerness as before and follow the Lord until you reach Him.",
+      "illumination": "St John Climacus gives the witness of an old monk: angels do not fall, demons do not rise, but it is human to fall and to rise as often as it happens.",
+      "application": "Elder Thaddeus gives the practice: get up immediately after a fall and keep walking toward God, not looking back, even a hundred times a day.",
+      "encouragement": "St Mark the Monk encourages: the Lord is hidden in His commandments and is found by those who seek Him in proportion to their efforts, as Silvanus says, 'if he works hard'."
     },
-    "no_distortion": "All three speak of thoughts consented to or entertained, not of involuntary first suggestions.",
+    "no_distortion": "'Fall' throughout is sin, not misfortune; the call to rise at once is not indifference to sin but refusal of despair; Mark's 'efforts' are not a price but the seeking to which God gives Himself.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
-      "fit": 5,
+      "voices": 5,
+      "fit": 4,
       "why": {
-        "same_teaching": "One teaching: guarding the heart's entrance against sinful thoughts.",
-        "agreement": "Consistent; Isaiah's 'resist at once' is Silvanus' rule in practice.",
-        "progression": "Rule, reason, practice.",
-        "voices": "Desert and Byzantine voices.",
-        "fit": "Balanced length and tone."
+        "same_teaching": "All five are about beginning again after every fall.",
+        "agreement": "Silvanus's 'every moment' and Thaddeus's 'a hundred times a day' frame the same teaching.",
+        "progression": "Teaching, degree, witness, practice, promise.",
+        "voices": "Egypt (two different Fathers), Byzantium, Sinai and modern Serbia.",
+        "fit": "Thaddeus is long, Mark very short; 258 words."
       }
     },
     "reviewer": {
       "same_teaching": 5,
       "agreement": 5,
-      "progression": 5,
-      "voices": 4,
+      "progression": 4,
+      "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three are about guarding the heart from thoughts.",
-        "agreement": "Consistent; Silvanus's 'anger of God' is God's just displeasure, not human anger.",
-        "progression": "Rule, then why (a thought kept is a secret idol), then practice (resist and remember God sees).",
-        "voices": "Three different Fathers (silvanus, neilos-ascetic, isaiah-scetis); 2 era buckets (byzantine-neptic, egyptian-desert).",
-        "fit": "Similar length."
+        "same_teaching": "All on beginning again at every moment.",
+        "agreement": "Consonant.",
+        "progression": "Silvanus's feast core, Karpathos's rising, Climacus's angels/men/devils (opens 'he assured me', needs context), Thaddeus's practice, Mark's 'found in proportion to effort'.",
+        "voices": "Five Fathers, four buckets; saint's saying first.",
+        "fit": "258 words; Thaddeus 92."
       }
     }
   },
@@ -93,35 +109,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Silvanus 6, Neilos (Ascetic Discourse, PDF 159) and Isaiah, On Guarding the Intellect 27, read in context. The life facts (Scetis, then Sinai, then Gaza) agree with Ward. Fixed in place: the meditation had called the remembrance of judgment a light rather than a warning, which contradicted Abba Isaiah, who goes straight on to the fear of God; it now says the remembrance brings the fear of God.",
-      "date": "2026-11-28"
+      "notes": "Accepted after a small correction. Silvanus (late 4th-early 5th c., Scetis -> Sinai -> Gaza with his disciples) correct; feast saint first. Ladder 4.31 read in context (PDF 17): Macedonius, first deacon, deposed for returning a day late from Alexandria, chose to stay among the novices; added 'as now, in his chosen lowliness' so his words keep their setting. Karpathos 44 read in context (PDF 214: the 'fall' is a fall into sin; 7th c., monks in India) and Thaddeus (1914-2003) correct. Phil 3:13 is framed honestly as Paul's own race toward Christ and the next sentence ('Repentance looks at a fall long enough to confess it') keeps it from meaning forgetting without repentance: acceptable. Mark 191 'in proportion to their efforts': the gloss 'He is not earned, but He is found' is faithful to Mark himself (On those who think they are made righteous by works: the kingdom is a gift of grace, not a wage) and guards against a Pelagian reading; kept. Verses checked: Ps 36:24 (Brenton), Phil 3:13 (RSV).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W11",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": true
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
+        "by": "T11",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
       }
     ]
   },

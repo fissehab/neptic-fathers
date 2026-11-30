@@ -1,0 +1,61 @@
+{
+  "id": "ward-xanthias-001",
+  "status": "published",
+  "use": "main",
+  "saint": "xanthias",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "xanthias",
+    "label": "Xanthias 1"
+  },
+  "excerpt": {
+    "text": "Abba Xanthias said, 'The thief was on the cross and he was justified by a single word; and Judas who was counted in the num- ber of the apostles lost all his labour in one single night and de- scended from heaven to hell. Therefore, let no-one boast of his good works, for all those who trust in themselves fall.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 159,
+      "pdf": 193,
+      "scheme": "printed",
+      "printed_end": 159
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not boast of good works: the thief was saved by one word and Judas lost all in one night.",
+  "senses": {
+    "hell": "hades-judgment"
+  },
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-distrust",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "pride-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

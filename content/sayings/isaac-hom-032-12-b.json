@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-032-12-b",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 32,
+    "paragraph": 12,
+    "abba": null,
+    "label": "32"
+  },
+  "excerpt": {
+    "text": "Do not be troubled by the change and turbulence of nature, for the hardship caused by this quickly passes from the man who accepts it gladly. The passions are like dogs that are wont to spend their time before the butchers' shops; they run away at the sound of a man's voice, but if they are left unattended, they attack like great lions.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 154,
+      "pdf": 270,
+      "scheme": "printed",
+      "printed_end": 154
+    }
+  },
+  "source_note": null,
+  "teaching": "Bodily turmoil passes for one who accepts it gladly; passions flee when resisted but attack when ignored.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "watchfulness",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "resisting-thoughts",
+    "vigilance"
+  ],
+  "day_themes": [
+    "vigilance",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

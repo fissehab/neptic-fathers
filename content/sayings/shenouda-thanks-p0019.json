@@ -1,0 +1,58 @@
+{
+  "id": "shenouda-thanks-p0019",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_thanks",
+  "translation": "shenouda-thanks-coepa",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Chapter 1: Life of Thanksgiving"
+  },
+  "excerpt": {
+    "text": "If man lives the true life of thanksgiving, he would give thanks to God over every breath he respires, every step he walks, every work he does, everything that comes to him. He does not see anything which is not worthy of thanksgiving, and says about all what happens to him, “it is all for the good.”",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 19,
+      "pdf": 19,
+      "scheme": "printed",
+      "printed_end": 19
+    }
+  },
+  "source_note": null,
+  "teaching": "A true life of thanksgiving thanks God for every breath, step and event, seeing nothing unworthy of thanks.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "gratitude"
+  ],
+  "day_themes": [
+    "thanks-for-all-good"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "climacus-ladder-09-10",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 10,
+    "abba": null,
+    "label": "Step 9.10"
+  },
+  "excerpt": {
+    "text": "Remembrance of wrongs is an interpreter of Scripture of the kind that adjusts the words of the Spirit to its own views. Let it be put to shame by the Prayer of Jesus which cannot be said with it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 47,
+      "pdf": 47,
+      "scheme": "pdf-edition",
+      "printed_end": 47
+    }
+  },
+  "source_note": null,
+  "teaching": "Remembrance of wrongs twists Scripture to its own views; the Jesus Prayer cannot coexist with it.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "jesus-prayer-against-thoughts",
+    "resentment"
+  ],
+  "day_themes": [
+    "remembrance-of-wrongs",
+    "jesus-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

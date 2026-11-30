@@ -1,0 +1,62 @@
+{
+  "id": "brianchaninov-arena-18-p0155",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 18,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 18"
+  },
+  "excerpt": {
+    "text": "What is the meaning of thanksgiving? It means praising God for His countless blessings, poured out on all mankind and on everyone. By such thanksgiving the soul is filled with a wonderful peace; and she is filled with joy in spite of the fact that sorrows beset her on all sides. By thanksgiving a man acquires a living faith so that he rejects all worry about himself, tramples on fear of men and devils, and surrenders himself wholly to the will of God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 155,
+      "pdf": 155,
+      "scheme": "pdf-edition",
+      "printed_end": 155
+    }
+  },
+  "source_note": null,
+  "teaching": "Thanksgiving for God's blessings fills the soul with peace and joy amid sorrow and frees it from fear.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "thanksgiving-and-praise",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "thanks-for-all-good",
+    "thanks-in-affliction"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

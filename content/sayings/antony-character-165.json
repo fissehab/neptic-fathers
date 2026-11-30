@@ -1,0 +1,62 @@
+{
+  "id": "antony-character-165",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-attributed",
+  "speaker": null,
+  "work": "antony-character",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 165,
+    "paragraph": null,
+    "abba": null,
+    "label": "165"
+  },
+  "excerpt": {
+    "text": "Do good to one who wrongs you, and God will be your friend. Never slander your enemy. Practice love, restraint and moderation, patience, self-control and the like. For this is knowledge of God: to follow Him through humility and other such virtues.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 354,
+      "pdf": 248,
+      "scheme": "printed",
+      "printed_end": 354
+    }
+  },
+  "source_note": null,
+  "teaching": "Do good to whoever wrongs you and never slander an enemy; to know God is to follow Him in humility.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "love-of-enemies",
+    "knowledge-of-god"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

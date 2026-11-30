@@ -1,0 +1,140 @@
+{
+  "id": "prayer-39",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Ask for Prayer Itself",
+  "theme": "prayer",
+  "day_theme": "grace-and-effort",
+  "sayings": [
+    {
+      "id": "climacus-ladder-28-64",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-1-52-p0260",
+      "role": "deepening"
+    },
+    {
+      "id": "gregorys-prayer-005",
+      "role": "illumination"
+    },
+    {
+      "id": "matthew-prayer-p0045",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0165-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in the step on prayer of his Ladder of Divine Ascent. Unseen Warfare is the Orthodox reworking of a sixteenth-century book by the Italian priest Lorenzo Scupoli, adapted by St Nicodemus the Hagiorite in 1796 and revised for Russian readers by St Theophan the Recluse. St Gregory of Sinai (about 1265–1346), who taught the prayer of the heart on Mount Athos, writes in his seven texts On Prayer. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. Grace is God's own life and help, given freely; the Fathers teach that it never overrides our will, but goes before our effort, works within it and brings it to fulfilment.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-28-64": "As sight cannot be learned by words, the beauty of prayer cannot be learned from others; prayer has God for its own Teacher, who grants prayer to the one who prays.",
+      "unseen-warfare-1-52-p0260": "Prayers made by our own effort please God, but the genuine prayer that abides in the heart is His gift, so among all our prayers we should pray for prayer.",
+      "gregorys-prayer-005": "When a fair wind fills the sails a ship needs no oars, but when it is becalmed it must be rowed or towed.",
+      "matthew-prayer-p0045": "Slow, quiet and repeated meditation on the word of God kindles the heart and is the first link between our sincere effort and God's grace.",
+      "thaddeus-p0165-b": "Besides prayer that is labour there is prayer that is grace, which God gives when He sees our effort and desire, freeing us gradually from worldly attachments and bringing the soul into humility and peace."
+    },
+    "paragraphs": [
+      "St John Climacus begins with courage and with God: have all courage, and you will have God for your teacher in prayer. Sight cannot be taught by words, because seeing depends on one's own eyes; in the same way, the beauty of prayer cannot be learned from the teaching of others. Prayer has a Teacher all its own, God, who grants the prayer of him who prays. Unseen Warfare draws the conclusion. Prayers made by our own effort are pleasing to God, yet the genuine prayer that abides in the heart is His gift, a work of heavenly grace; so among all the things we pray for, we must not neglect to pray for prayer. St Gregory of Sinai gives an image for the two together. When a fair wind swells the sails, a ship crosses the salt sea of the passions without oars; when it is becalmed, it must be rowed or towed by another boat. Fr Matthew the Poor names one such oar. To meditate on the word of God, quietly and slowly, again and again, will surely end by kindling the heart, and this meditation is the first link between sincere effort in prayer and God's gifts. Elder Thaddeus speaks of the gift itself. Besides labour-filled prayer there is grace-filled prayer: seeing our efforts and our desire for Him, God gradually frees us from worldly cares and attachments and brings the soul into humility and simplicity, until it no longer takes insults to heart and accepts everything peacefully.",
+      "David, after his fall, asked for exactly what Unseen Warfare counsels, prayer itself as a gift: [[s1]]. He does not promise to open his own mouth; he asks the Lord to open his lips, and then praise will come. St Paul, who told the Philippians to work out their salvation, gave the reason why such work is not in vain: [[s2]]. Our effort is real, but even our willing is His work in us.",
+      "Many of us have tried to pray better and been discouraged. The Fathers suggest something simpler: to ask God, plainly and often, to teach us to pray, and meanwhile to keep rowing, a psalm read slowly, a Gospel passage turned over in the mind, until the wind rises."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 50:15",
+        "tr": "brenton",
+        "quote": "O Lord, thou shalt open my lips; and my mouth shall declare thy praise",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Phil 2:13",
+        "tr": "rsv",
+        "quote": "for God is at work in you, both to will and to work for his good pleasure",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Will I ask God today, in my own words, to give me the gift of prayer?",
+  "coherence": {
+    "agreement": "Prayer cannot be learned from men alone: God is its teacher and true prayer is His gift, so we pray for prayer; we row when becalmed, meditate slowly on His word, and He who sees our labour gives grace-filled prayer.",
+    "roles": {
+      "core": "Climacus gives the teaching: prayer has a Teacher all its own, God, as sight cannot be taught by words.",
+      "deepening": "Unseen Warfare deepens it: our efforts please God, but abiding prayer of the heart is His gift; therefore pray about prayer.",
+      "illumination": "Gregory of Sinai gives the image: with a fair wind the ship glides without oars; becalmed, it must be rowed.",
+      "application": "Matthew gives the practice: slow, quiet, repeated meditation on God's word links our effort to His gifts and kindles the heart.",
+      "encouragement": "Thaddeus encourages: seeing our labour and our desire, God gives grace-filled prayer and brings the soul to humility and peace."
+    },
+    "no_distortion": "'Knowledge' in Climacus is knowledge given by God; 'desire' in Thaddeus is first longing for God and then 'worldly desires' (the passions), kept distinct in his own sentence.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about prayer as God's gift answering our effort.",
+        "agreement": "Grace and effort are held together by all.",
+        "progression": "Teaching, consequence, image, practice, promise.",
+        "voices": "5 different Fathers (john-climacus, nicodemus-hagiorite, gregory-sinai, matthew-poor, thaddeus-vitovnica); 4 era buckets (byzantine-neptic, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 42–74 words, 277 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on prayer as God's gift answering our effort.",
+        "agreement": "Consistent; Thaddeus's saying uses desire both for God and for worldly things, declared as lust, harmless here.",
+        "progression": "Teacher of prayer; pray for prayer; sails and oars; slow meditation; grace-filled prayer. Builds.",
+        "voices": "5 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "42-74 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Ladder 28.64, Unseen Warfare I.52 (Scupoli/Nicodemus/Theophan history correct), Gregory of Sinai On Prayer 5, Matthew the Poor ch. 2, Thaddeus. Checked for Pelagian reading as flagged: the meditation ends 'even our willing is His work in us' (Phil 2:13) and asks for prayer as a gift. Changed: the context note said grace 'meets and crowns our effort', which can be read as effort first and grace after; now grace 'goes before our effort, works within it and brings it to fulfilment'. Verses checked: Ps 50:15 (file 50:17; David after Nathan, correct) Brenton, Phil 2:13 RSV (2:12 'work out your salvation').",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

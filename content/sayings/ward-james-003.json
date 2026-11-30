@@ -1,0 +1,61 @@
+{
+  "id": "ward-james-003",
+  "status": "published",
+  "use": "main",
+  "saint": "james-desert",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "james",
+    "label": "James 3"
+  },
+  "excerpt": {
+    "text": "He also said, 'Just as a lamp lights up a dark room, so the fear of God, when it penetrates the heart of a man illuminates him, teaching him all the virtues and commandments of God.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 104,
+      "pdf": 138,
+      "scheme": "printed",
+      "printed_end": 104
+    }
+  },
+  "source_note": null,
+  "teaching": "The fear of God lights up the heart and teaches all the virtues.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "reverence",
+    "virtue"
+  ],
+  "day_themes": [
+    "fear-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": "'He also said' is Ward's formula for the Abba of this section, whom the name line names; the pronoun does not point to anything else, and the saying is complete in itself.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

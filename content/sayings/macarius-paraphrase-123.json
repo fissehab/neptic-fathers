@@ -1,0 +1,62 @@
+{
+  "id": "macarius-paraphrase-123",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 123,
+    "paragraph": null,
+    "abba": null,
+    "label": "123"
+  },
+  "excerpt": {
+    "text": "The devout soul, even if it practices all the virtues, ascribes everything to God and nothing to itself. God, on the other hand, when He sees its sound and healthy understanding and knowledge, attributes everything to the soul, and rewards it as though it had achieved everything through its own efforts.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 339,
+      "pdf": 867,
+      "scheme": "printed",
+      "printed_end": 339
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "The devout soul ascribes every virtue to God, while God credits all to the soul and rewards it as if by its own efforts.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "synergy",
+    "gods-kindness"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "grace-and-effort"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ward-bessarion-010",
+  "status": "published",
+  "use": "main",
+  "saint": "bessarion",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": null,
+    "abba": "bessarion",
+    "label": "Bessarion 10"
+  },
+  "excerpt": {
+    "text": "A brother who shared a lodging with other brothers asked Abba Bessarion, 'What should I do?' The old man replied, 'Keep silence and do not compare yourself with others.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 42,
+      "pdf": 76,
+      "scheme": "printed",
+      "printed_end": 42
+    }
+  },
+  "source_note": null,
+  "teaching": "Living with others, keep silence and do not compare yourself with them.",
+  "senses": {
+    "silence": "silence-virtue"
+  },
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "stillness",
+    "humility"
+  ],
+  "subthemes": [
+    "not-comparing",
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "silence"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

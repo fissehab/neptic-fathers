@@ -1,0 +1,59 @@
+{
+  "id": "ward-mius-003",
+  "status": "published",
+  "use": "main",
+  "saint": "mius",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": null,
+    "abba": "mius",
+    "label": "Mius 3"
+  },
+  "excerpt": {
+    "text": "A soldier asked Abba Mius if God accepted repentance. After the old man had taught him many things he said, 'Tell me, my dear, if your cloak is torn, do you throw it away?' He replied, 'No , I mend it and use it again.' The old man said to him, 'If you are so careful about your cloak, will not God be equally careful about his creature?'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 150,
+      "pdf": 184,
+      "scheme": "printed",
+      "printed_end": 150
+    }
+  },
+  "source_note": null,
+  "teaching": "God mends the soul that repents as a man mends his torn cloak.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "mercy-of-god",
+    "repentance-and-hope"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

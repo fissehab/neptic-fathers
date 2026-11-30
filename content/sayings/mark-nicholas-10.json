@@ -1,0 +1,62 @@
+{
+  "id": "mark-nicholas-10",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-nicholas",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": 1,
+    "abba": null,
+    "label": "10.1"
+  },
+  "excerpt": {
+    "text": "When you undercut the foundations of the passion of arrogance by recalling Christ's humility, the whole structure of iniquity, of rage and of anger, easily and automatically collapses.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 73,
+      "pdf": 75,
+      "scheme": "printed",
+      "printed_end": 73
+    }
+  },
+  "source_note": null,
+  "teaching": "Undermine arrogance by recalling Christ's humility, and the whole structure of rage and anger collapses.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-uproots-passions",
+    "gazing-on-christ"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0066-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "Why does the Lord command us to love our enemies and to pray for them? Not for their sake, but for ours! For as long as we bear grudges, as long as we dwell on how someone offended us, we will have no peace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 66,
+      "pdf": 66,
+      "scheme": "pdf-edition",
+      "printed_end": 66
+    }
+  },
+  "source_note": null,
+  "teaching": "God commands us to love and pray for our enemies for our own sake, since grudges leave us no peace.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "rancor-excludes-love"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "forgiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

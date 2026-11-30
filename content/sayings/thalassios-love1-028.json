@@ -1,0 +1,61 @@
+{
+  "id": "thalassios-love1-028",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 28,
+    "paragraph": null,
+    "abba": null,
+    "label": "1.28"
+  },
+  "excerpt": {
+    "text": "Patiently endure the distressing and painful things that befall you, for through them God in His providence is purifying you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 308,
+      "pdf": 540,
+      "scheme": "printed",
+      "printed_end": 308
+    }
+  },
+  "source_note": null,
+  "teaching": "Bear painful things patiently, for through them God's providence is purifying you.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "providence",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "patience",
+    "trials-as-gifts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

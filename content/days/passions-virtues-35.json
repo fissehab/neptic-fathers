@@ -1,0 +1,140 @@
+{
+  "id": "passions-virtues-35",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The seed must die: glory hidden in affliction",
+  "theme": "passions-virtues",
+  "day_theme": "patience-in-trials",
+  "sayings": [
+    {
+      "id": "macarius-paraphrase-060",
+      "role": "core"
+    },
+    {
+      "id": "peter-discourses-p0224",
+      "role": "deepening"
+    },
+    {
+      "id": "theophan-sl-79-01",
+      "role": "illumination"
+    },
+    {
+      "id": "palamas-xenia-046-b",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-051-10",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "The Paraphrase of the Homilies of St Macarius, made by St Symeon Metaphrastis in the tenth century and kept in the Philokalia, recasts the Spiritual Homilies read under the name of St Macarius the Egyptian. St Peter of Damaskos, a Byzantine monk usually placed in the twelfth century, writes in his Twenty-Four Discourses. St Theophan the Recluse (1815–1894) writes to a young woman weighed down by a situation she found hard, in The Spiritual Life and How to Be Attuned to It; he has just promised that the Lord will deliver her in His own time and reminded her that every circumstance changes. St Gregory Palamas (1296–1359), monk of Mount Athos and archbishop of Thessaloniki, writes to the nun Xenia. St Isaac the Syrian, the seventh-century bishop of Nineveh, writes in the Ascetical Homilies; a confessor is one who suffers for Christ and bears witness to Him without being put to death.",
+  "meditation": {
+    "meanings": {
+      "macarius-paraphrase-060": "The promised glory is hidden within afflictions, endurance and faith, as the seed must pass through decay in the earth before it bears its crop.",
+      "peter-discourses-p0224": "The patient man stands like a rock in the storm, unmoved by hardship and not carried away by relief, always the same and so safe from the enemy's snares.",
+      "theophan-sl-79-01": "God has placed us in trial like a pie in the oven and will take us out the moment we are ready, but if we rush out ourselves we will be half-baked.",
+      "palamas-xenia-046-b": "Unless we bear patiently the afflictions that come to us unsought, God will not bless those we take on by choice, for our love for God is shown above all in how we endure trials.",
+      "isaac-hom-051-10": "On any day we suffer for the sake of another, good or evil, we should count ourselves as martyrs suffering for Christ, who died for sinners."
+    },
+    "paragraphs": [
+      "The Paraphrase of St Macarius declares that in afflictions and sufferings, endurance and faith, the promised glory lies concealed. The grain sown in the earth, and the graft on a tree, must pass through a kind of decay and humiliation before they clothe themselves in their full glory and bear a rich crop. St Peter of Damaskos shows the man who allows this to happen. Endurance is like an unshakeable rock in the winds and waves of life; however the tempest batters him, the patient man does not turn back, and when relief and joy come he is not carried away, but is always the same, whether things are hard or easy, and so is proof against the snares of the enemy. St Theophan, writing to one weary of a hard situation, offers an image from the kitchen. The housewife does not take the pie out of the oven until it is baked; the Master of the world has placed you in the oven and is waiting until you are ready. The moment you are, you will be taken out; if you rush out by yourself, you will be half-baked. St Gregory Palamas gives a sober test. Unless we bear patiently the afflictions that come to us unsought, God will not bless those we embrace by choice, for our love for God is shown above all in how we endure trials. St Isaac gives the dignity hidden in it all. On the day you are pained in body or soul for the sake of any man, good or evil, count yourself a martyr and a confessor, for Christ died for sinners, not for the just.",
+      "On the eve of His Passion the Lord spoke of Himself in the very image St Macarius uses: [[s1]]. The glory hidden in affliction is first His, and then ours as we follow Him. The psalm of the exiles returning home promises the same harvest: [[s2]]. The tears are not wasted; they are the sowing.",
+      "Many of us live in an oven we did not choose: a long illness, the loss of work, the care of an ageing parent. St Theophan does not say the trial is small, only that it has a term known to God, and that rushing out in impatience leaves the work unfinished. He prays for his correspondent's deliverance; patience does not forbid us to seek healing, help or safety, but to flee God in the trial. St Isaac lets us offer each day's pain, borne for another's sake, to Christ."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jn 12:24",
+        "tr": "rsv",
+        "quote": "unless a grain of wheat falls into the earth and dies, it remains alone; but if it dies, it bears much fruit",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 125:5",
+        "tr": "brenton",
+        "quote": "They that sow in tears shall reap in joy",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In the trial I did not choose, will I stay patiently in God's hands today, trusting that He knows its term?",
+  "coherence": {
+    "agreement": "Glory is hidden in affliction as the crop in the buried seed, so the patient soul stays steadfast and lets God finish His work.",
+    "roles": {
+      "core": "St Macarius gives the core: in afflictions endured with faith the promised glory is concealed, as in the seed that must decay first.",
+      "deepening": "St Peter of Damaskos deepens it: endurance is an unshakeable rock, the same in hardship and in ease.",
+      "illumination": "St Theophan's image: God has placed you in the oven like a pie; leave too soon and you will be half-baked.",
+      "application": "St Gregory Palamas gives the practice: bear the afflictions that come unsought, for our love for God is shown there.",
+      "encouragement": "St Isaac encourages: on a day you suffer for any man, count yourself a martyr for Christ."
+    },
+    "no_distortion": "'World' in Theophan is creation, whose Master places us in trials.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about glory hidden in patient suffering.",
+        "agreement": "Consistent.",
+        "progression": "Principle, degree, image, practice, promise.",
+        "voices": "Five Fathers, four buckets, no modern.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Glory hidden in affliction.",
+        "agreement": "Consonant.",
+        "progression": "Macarius's seed, Peter's rock, Theophan's pie in the oven, Palamas's practice, Isaac's 'reckon yourself a martyr': excellent.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "308 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Jn 12:24 (RSV), Ps 125:5 (Brenton) fit. Paraphrase by Symeon Metaphrastis correctly described; confessor gloss correct. Theophan Letter 79 (PDF 314) checked: he prays for her deliverance \"in His own time\". Removed \"a hard marriage\" from the list and the question's \"rather than look for a way out\", which could keep someone in harm or from treatment; added that patience does not forbid seeking healing, help or safety. Fixed in place.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

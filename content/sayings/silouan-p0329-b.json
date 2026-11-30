@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0329-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. V, “On Grace”"
+  },
+  "excerpt": {
+    "text": "Fierce is the war we wage, yet it is a wise war and a simple one. If the soul grows to love humility, then all the snares of our enemies are undone and his fortresses captured. In this spiritual warfare of ours we must see to the state of our ammunition and provender. Our ammunition is our humility; our provender - the grace of God. If we lose these, the enemy will defeat us.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 329,
+      "pdf": 339,
+      "scheme": "printed",
+      "printed_end": 329
+    }
+  },
+  "source_note": null,
+  "teaching": "Our spiritual war is wise and simple: humility is our ammunition and God's grace our provision; lose them and the enemy wins.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "humility"
+  ],
+  "subthemes": [
+    "safety-of-humility",
+    "grace"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "pride-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-60-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 60,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 60"
+  },
+  "excerpt": {
+    "text": "Do not try to conceal yourself, covering your nakedness with a fig leaf and hiding in the bushes from the Lord, who comes to you in the conscience and exposes you. Blame yourself completely, and ask forgiveness without placing blame on anyone else.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 255,
+      "pdf": 257,
+      "scheme": "printed",
+      "printed_end": 255
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not hide from the Lord who exposes us in conscience; blame yourself fully and ask forgiveness.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "openness-confession"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "confession"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

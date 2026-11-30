@@ -1,0 +1,59 @@
+{
+  "id": "ward-sisoes-022",
+  "status": "published",
+  "use": "main",
+  "saint": "sisoes",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 22,
+    "paragraph": null,
+    "abba": "sisoes",
+    "label": "Sisoes 22"
+  },
+  "excerpt": {
+    "text": "Abba Joseph asked Abba Sisoes, 'For how long must a man cut away the passions?' The old man said to him, 'Do you want to know how long?' Abba Joseph answered, 'Yes.' The the old man said to him, 'So long as a passion attacks you, cut it away at once.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 217,
+      "pdf": 251,
+      "scheme": "printed",
+      "printed_end": 217
+    }
+  },
+  "source_note": null,
+  "teaching": "Cut away a passion at once, every time it attacks.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "resisting-thoughts",
+    "haste"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

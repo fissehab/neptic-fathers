@@ -1,0 +1,60 @@
+{
+  "id": "macarius-hom-15-48",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 48,
+    "abba": null,
+    "label": "15.48"
+  },
+  "excerpt": {
+    "text": "Many people who are well informed about outward things, and pursue knowledge, and take pains about the correctness of their lives, consider that this constitutes perfection, not looking deep into their hearts, or seeing the bad things there which keep the soul in. According to the inner meaning of evil, it is a root in the members ; the thief is in the house, that is, the opposing power. It is a defiant and an invisible force ; and unless a man sets himself to combat sin, the inward evil gradually spreads, and by multiplying carries the man along into open sins, to commit them.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 130,
+      "pdf": 186,
+      "scheme": "mason",
+      "printed_end": 130
+    }
+  },
+  "source_note": null,
+  "teaching": "Outward correctness is not perfection; unless we look into the heart and fight hidden sin, it grows into open sin.",
+  "senses": {
+    "knowledge": "knowledge-learning"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "hidden-passions",
+    "heart-examination"
+  ],
+  "day_themes": [
+    "the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

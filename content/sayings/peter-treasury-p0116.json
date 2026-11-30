@@ -1,0 +1,59 @@
+{
+  "id": "peter-treasury-p0116",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Third Stage of Contemplation"
+  },
+  "excerpt": {
+    "text": "Woe is me, a sinner. What has happened to me? Why should I destroy myself so wrongly? I still have time for repentance. The Lord calls me: shall I procrastinate? How long, my soul, will you remain in your sins? How long will you put off repentance?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 116,
+      "pdf": 683,
+      "scheme": "printed",
+      "printed_end": 116
+    }
+  },
+  "source_note": null,
+  "teaching": "The sinner's lament: there is still time to repent and the Lord is calling, so why go on delaying?",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "compunction",
+    "conversion"
+  ],
+  "day_themes": [
+    "seeing-ones-sins",
+    "daily-new-beginning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

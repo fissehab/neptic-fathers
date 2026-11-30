@@ -1,0 +1,64 @@
+{
+  "id": "isaac-hom-048-13-b",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 48,
+    "paragraph": 13,
+    "abba": null,
+    "label": "48"
+  },
+  "excerpt": {
+    "text": "As oil feeds the flame of a lamp, so mercy feeds knowledge in the soul. The key to divine gifts is given to the heart by love of neighbour; and in proportion to the heart’s freedom from the bonds of the body, the door of knowledge opens before it.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 234,
+      "pdf": 338,
+      "scheme": "printed",
+      "printed_end": 234
+    }
+  },
+  "source_note": null,
+  "teaching": "Mercy feeds knowledge in the soul, and love of neighbour opens the door of divine gifts.",
+  "senses": {
+    "body": "body-adversary",
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "compassion",
+    "spiritual-knowledge"
+  ],
+  "day_themes": [
+    "almsgiving",
+    "love-of-neighbour"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

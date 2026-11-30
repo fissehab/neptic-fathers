@@ -1,0 +1,59 @@
+{
+  "id": "climacus-ladder-07-63",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": 63,
+    "abba": null,
+    "label": "Step 7.63"
+  },
+  "excerpt": {
+    "text": "Practice produces habit, and perseverance grows into a feeling of the heart; and what is done with an ingrained feeling of the heart is not easily eradicated.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 43,
+      "pdf": 43,
+      "scheme": "pdf-edition",
+      "printed_end": 43
+    }
+  },
+  "source_note": null,
+  "teaching": "Practice becomes habit and perseverance becomes a feeling of the heart that is hard to uproot.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "good-habits",
+    "steadfastness"
+  ],
+  "day_themes": [
+    "habit",
+    "courage-and-perseverance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

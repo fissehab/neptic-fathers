@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-09-14",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": 14,
+    "abba": null,
+    "label": "Step 9.14"
+  },
+  "excerpt": {
+    "text": "The remembrance of Jesus’ sufferings cures remembrance of wrongs which is mightily shamed by His forbearance.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 48,
+      "pdf": 48,
+      "scheme": "pdf-edition",
+      "printed_end": 48
+    }
+  },
+  "source_note": null,
+  "teaching": "Remembering Christ's sufferings and forbearance heals remembrance of wrongs.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "cross",
+    "healing-rancor"
+  ],
+  "day_themes": [
+    "remembrance-of-wrongs",
+    "the-cross"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

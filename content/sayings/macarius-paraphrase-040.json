@@ -1,0 +1,62 @@
+{
+  "id": "macarius-paraphrase-040",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 40,
+    "paragraph": null,
+    "abba": null,
+    "label": "40"
+  },
+  "excerpt": {
+    "text": "As the Lord affirms, the person who seeks and knocks and who never gives up asking will attain what he asks for (cf. Matt. 7:8). Only he must have the courage to entreat continually with intellect and tongue, and to cleave to God relentlessly with bodily worship; and he must not entangle himself in worldly things or indulge in evil passions. He who said, ‘Whatever you ask for in prayer, believing, you will receive’ (Matt. 21:22), is not a liar.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 301,
+      "pdf": 834,
+      "scheme": "printed",
+      "printed_end": 301
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever asks, seeks and knocks without giving up will receive, if he entreats steadily and shuns worldly passions.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "perseverance-in-prayer",
+    "petition"
+  ],
+  "day_themes": [
+    "perseverance-in-prayer",
+    "faith"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "mark-works-134",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-works-pk",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 134,
+    "paragraph": null,
+    "abba": null,
+    "label": "134"
+  },
+  "excerpt": {
+    "text": "If you wish to remember God unceasingly, do not reject as undeserved what happens to you, but patiently accept it as your due. For patient acceptance of whatever happens kindles the remembrance of God, whereas refusal to accept weakens the spiritual purpose of the heart and so makes it forgetful.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 136,
+      "pdf": 92,
+      "scheme": "printed",
+      "printed_end": 136
+    }
+  },
+  "source_note": null,
+  "teaching": "Accept what happens as your due, and patience will keep God in your memory.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "remembrance-of-god",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

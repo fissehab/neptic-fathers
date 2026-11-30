@@ -1,0 +1,62 @@
+{
+  "id": "mark-works-048",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-works-pk",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 48,
+    "paragraph": null,
+    "abba": null,
+    "label": "48"
+  },
+  "excerpt": {
+    "text": "The sign of sincere love is to forgive wrongs done to us. It was with such love that the Lord loved the world.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 129,
+      "pdf": 86,
+      "scheme": "printed",
+      "printed_end": 129
+    }
+  },
+  "source_note": null,
+  "teaching": "The sign of sincere love is forgiving wrongs, as the Lord loved the world.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "forgiveness",
+    "perfect-love"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

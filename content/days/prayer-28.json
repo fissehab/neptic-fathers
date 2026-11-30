@@ -1,0 +1,140 @@
+{
+  "id": "prayer-28",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Nearer Than the Soul to the Body",
+  "theme": "prayer",
+  "day_theme": "presence-of-god",
+  "sayings": [
+    {
+      "id": "macarius-hom-11-15-b",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0047-c",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0382",
+      "role": "illumination"
+    },
+    {
+      "id": "philimon-discourse-p0348",
+      "role": "application"
+    },
+    {
+      "id": "theoliptos-innerwork-p0181-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "The Fifty Spiritual Homilies, read in the Church under the name of St Macarius the Egyptian, come from a Greek-speaking monk of the late fourth or early fifth century, probably in Syria or Mesopotamia. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in the talks gathered as Our Thoughts Determine Our Lives. St Silouan the Athonite (1866-1938), a Russian monk of the monastery of St Panteleimon on Mount Athos, left writings published by his disciple Archimandrite Sophrony. Abba Philimon, an Egyptian anchorite and priest, probably of the sixth century, who lived in a cave near the Lavra of the Romans, is known from a discourse in the Philokalia. St Theoliptos, metropolitan of Philadelphia in Asia Minor (died about 1322), writes On the Inner Work in Christ. Mindfulness of God is the remembrance of Him kept steadily in the heart; the prayer Philimon names is the Jesus Prayer.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-11-15-b": "The Lord is nearer to us than the body is to the soul, ready to open the locked doors of the heart and give the riches of heaven, if we go on seeking Him to the end.",
+      "thaddeus-p0047-c": "Until the soul is mature, God only sometimes lets it see that He is present everywhere, and then hides Himself again so that we may long for Him and seek Him with our hearts.",
+      "silouan-p0382": "The remembrance of God's gifts never wearies the soul, and like wood piled on a fire, the more we think on God, the more we burn with love for Him.",
+      "philimon-discourse-p0348": "Guard the heart against evil and vain thoughts, and at every hour keep it inwardly busy with the psalms or the Jesus Prayer, the mouth never saying one thing while the mind thinks another.",
+      "theoliptos-innerwork-p0181-b": "Steady mindfulness of God is followed by love and joy, and pure prayer by the knowledge of God and compunction, as the Psalms themselves bear witness."
+    },
+    "paragraphs": [
+      "St Macarius speaks of a nearness closer than anything we know: as near as the body is to the soul, the Lord is nearer still, ready to open the locked doors of the heart and to give us the riches of heaven, if only we go on seeking Him to the end. Elder Thaddeus explains why that nearness is not always felt. Until the soul is mature, the Lord only sometimes lets us see that He is present everywhere and fills all things, and then the soul feels as though it has everything; but He conceals Himself again, not to leave us, but so that we might long for Him and seek Him with our hearts. St Silouan shows what the seeking does. We eat bread each day and need it again the next, yet the recollection of God's bounties never wearies the soul; like wood piled on a fire, the more we think on Him, the more we are fired with love and fervour. Abba Philimon gives the practice: watch over the heart so that it admits no evil or useless thought, and whether asleep or awake, eating, drinking or in company, let it meditate on the psalms or repeat the prayer of the name of Jesus, the mouth never saying one thing while the mind thinks of another. St Theoliptos sends us out with the fruit, drawn from the Psalms themselves: concentrated mindfulness of God is followed by love and joy, and pure prayer by divine knowledge and compunction.",
+      "The Psalmist sang of the nearness St Macarius describes, a presence from which there is no escaping: [[s1]]. And he gives Abba Philimon's practice in a single line: [[s2]]. To keep the Lord before us is not to strain after a feeling. Even when He hides, as Elder Thaddeus says, He has not gone; He is drawing us to seek Him.",
+      "Philimon's list is a list of ordinary hours: sleeping and waking, eating, drinking, sitting with others. They are the hours of a family kitchen and a crowded office as much as of a hermit's cave. A single remembrance of God, returned to while the kettle boils or between one task and the next, is another piece of wood laid on St Silouan's fire."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 138:7",
+        "tr": "brenton",
+        "quote": "Whither shall I go from thy Spirit? and whither shall I flee from thy presence?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 15:8",
+        "tr": "brenton",
+        "quote": "I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In the ordinary hours of today, at table, at work, among others, when will I turn my heart back to the Lord?",
+  "coherence": {
+    "agreement": "The Lord is nearer to us than our soul to our body, sometimes showing and sometimes hiding His presence so that we seek Him; the more we think of Him the more love burns, so we keep the heart turned to Him in every activity, and mindfulness of God brings love and joy.",
+    "roles": {
+      "core": "Macarius gives the teaching: nearer than the body to the soul, the Lord is near to open the locked doors of the heart.",
+      "deepening": "Thaddeus deepens it: God lets the soul sometimes feel His presence filling all things, then hides, that we may long for Him.",
+      "illumination": "Silouan gives the image: as more wood gives more heat, the more we think on God the more we burn with love.",
+      "application": "Philimon gives the practice: guard the heart and, asleep or awake, eating, drinking or in company, keep it inwardly on the psalms or the Jesus Prayer.",
+      "encouragement": "Theoliptos encourages from the Psalms: 'I remembered God and rejoiced'; mindfulness of God brings love and joy."
+    },
+    "no_distortion": "'Watch' in Philimon is nepsis, guarding the heart; Thaddeus's 'the Lord watches over us' is God's care, and neither changes the other; 'knowledge' in Theoliptos is knowledge of God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about God's nearness and our turning to it.",
+        "agreement": "Hiddenness and nearness agree: near but not always felt.",
+        "progression": "Nearness, hiddenness, fire, a concrete practice of recollection, joy.",
+        "voices": "5 different Fathers (macarius-homilies, thaddeus-vitovnica, silouan, philimon, theoliptos); 3 era buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Sayings of 52–91 words, 379 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on God's nearness and recollecting Him.",
+        "agreement": "No tension.",
+        "progression": "Nearer than the soul, He hides to be sought, recollection grows like fire, Philimon's practice, joy follows mindfulness.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "52-91 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept. Strong set.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted with one correction. Context said Philimon lived 'in a cave near Alexandria'; the Philokalia (PDF 579-580) says a cave near the Lavra of the Romans and suggests the sixth century; corrected to 'an Egyptian anchorite and priest, probably of the sixth century, who lived in a cave near the Lavra of the Romans'. Macarius 11.15 (Syrian/Mesopotamian authorship stated soberly), Thaddeus (God's hiding to draw longing, not abandonment), Silouan, Philimon (PDF 583, Jesus Prayer in full form), Theoliptos (d. c.1322). Ps 138:7 and Ps 15:8 (Brenton) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

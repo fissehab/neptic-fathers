@@ -1,0 +1,58 @@
+{
+  "id": "maximos-various5-014",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-various",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 5,
+    "number": 14,
+    "paragraph": null,
+    "abba": null,
+    "label": "5.14"
+  },
+  "excerpt": {
+    "text": "To treat one’s neighbor as oneself is to be concerned simply with his existence. This pertains to the natural law. To love one’s neighbor as oneself is to care, in a way that accords with virtue, for his well-being. This is prescribed by the written law (cf. Lev. 19:18; Mark 12:33). To love one’s neighbor more than oneself is a prerogative of the law of grace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 264,
+      "pdf": 499,
+      "scheme": "printed",
+      "printed_end": 264
+    }
+  },
+  "source_note": null,
+  "teaching": "Nature asks us to care for a neighbour's existence, the law for his good, and grace to love him more than ourselves.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "gospel-commandments",
+    "perfect-love"
+  ],
+  "day_themes": [
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "theophan-sl-72-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 72,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 72"
+  },
+  "excerpt": {
+    "text": "Fix in your mind the remembrance that God is everywhere, both outside you and within, and never be separated from this remembrance as you go about; work, sit, sleep and be awake with it. Join to this another remembrance, that of death, and that upon death, there will be the judgment and determination of eternal fate. These two remembrances are the two powerful guards of everything good.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 292,
+      "pdf": 294,
+      "scheme": "printed",
+      "printed_end": 292
+    }
+  },
+  "source_note": null,
+  "teaching": "Remembrance of God everywhere and remembrance of death and judgment are two strong guards of all good.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "presence-of-god",
+    "memory"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "remembrance-of-death"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

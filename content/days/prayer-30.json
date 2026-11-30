@@ -1,0 +1,140 @@
+{
+  "id": "prayer-30",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Name of Jesus Against the Thoughts",
+  "theme": "prayer",
+  "day_theme": "jesus-prayer-against-thoughts",
+  "sayings": [
+    {
+      "id": "hesychios-watchfulness-098",
+      "role": "core"
+    },
+    {
+      "id": "gregorys-prayer-004",
+      "role": "deepening"
+    },
+    {
+      "id": "philotheos-watchfulness-029",
+      "role": "illumination"
+    },
+    {
+      "id": "cassian-conf-10-10",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0113-c",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Hesychios the Priest, a monk of Sinai of uncertain date, perhaps of the eighth or ninth century, writes On Watchfulness and Holiness in the Philokalia. St Gregory of Sinai (about 1265–1346), who taught the prayer of the heart on Mount Athos, writes in his seven texts On Prayer. St Philotheos of Sinai, a monk of the monastery of the Burning Bush, probably of the ninth or tenth century, writes Forty Texts on Watchfulness. Abba Isaac, an elder of Scetis, teaches in the tenth of St John Cassian's Conferences the use of one short verse of the psalms against every temptation. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. The evil thoughts, the logismoi, are the suggestions by which the demons tempt us; watchfulness, nepsis, is the sober guarding of the heart against them.",
+  "meditation": {
+    "meanings": {
+      "hesychios-watchfulness-098": "When evil thoughts fill us, we should throw the invocation of the Lord Jesus Christ into their midst, and they will be dispersed like smoke.",
+      "gregorys-prayer-004": "Instead of weapons we should call on the Lord Jesus often and persistently when thoughts invade, for they cannot bear the warmth that prayer brings to the heart.",
+      "philotheos-watchfulness-029": "Unceasing attentiveness is irksome at first, as smoke troubles the eyes, but when Jesus draws near in prayer He illumines the heart as the fire gives light.",
+      "cassian-conf-10-10": "When a passion such as gluttony rises in us even against our will, we must at once cry to God with the short verse of the psalm, asking Him to make haste to help us.",
+      "thaddeus-p0113-c": "If we gather our thoughts in prayer, the fallen spirits cannot harm us, for where there is prayer they have no power."
+    },
+    "paragraphs": [
+      "St Hesychios speaks from experience. Whenever we are filled with evil thoughts, we should throw the invocation of our Lord Jesus Christ into their midst, and we shall see them dispersed at once like smoke in the air. He does not tell us to argue with them, only to call on Christ. St Gregory of Sinai explains why this works. In place of weapons call on the Lord Jesus, frequently and persistently, and the thoughts retreat; they cannot bear the warmth that prayer produces in the heart, and flee as if scorched by fire. St Philotheos of Sinai is honest about the cost. As smoke from kindling troubles the eyes before the fire gives light and gladdens them, so unceasing attentiveness is irksome at first; but when Jesus, invoked in prayer, draws near, He illumines the heart, and remembrance of Him brings the highest of blessings. Abba Isaac gives a concrete case from the desert, speaking in the person of any monk. When the passion of gluttony rises, and even against his will a man finds himself longing for rich food the desert has never known, he does not wait or reason with it; he must at once cry out the short verse of the psalm that begs God to make haste to help him. Elder Thaddeus gives the reassurance. If we concentrate our thoughts in prayer, the fallen spirits cannot harm us or do anything contrary to the will of God; where there is prayer, they have no power.",
+      "The psalmist, hemmed in by enemies on every side, found the same defence: [[s1]]. The Fathers read such psalms of the unseen enemies within, and the Name of the Lord is still the defence. St Paul describes where this struggle leads: [[s2]]. The thought is neither obeyed nor argued with, but brought to Christ.",
+      "An anxious thought in the small hours, a resentful one in the middle of a meeting, a craving that will not leave: this is where the teaching is meant to be used. Not a long struggle of reasoning, but the Name, said quietly and again, until the smoke clears."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 117:12",
+        "tr": "brenton",
+        "quote": "They compassed me about as bees do a honeycomb, and they burst into flame as fire among thorns: but in the name of the Lord I repulsed them",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "2 Cor 10:5",
+        "tr": "rsv",
+        "quote": "take every thought captive to obey Christ",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When an unwanted thought returns today, will I call on the Name of Jesus instead of arguing with it?",
+  "coherence": {
+    "agreement": "When evil thoughts assail us we answer them not by argument but by calling on the Lord; the Name disperses them like smoke, its warmth makes them flee, and where there is prayer the fallen spirits have no power.",
+    "roles": {
+      "core": "Hesychios gives the teaching: throw the invocation of Jesus Christ into the midst of evil thoughts and they disperse like smoke.",
+      "deepening": "Gregory deepens it: in place of weapons call on the Lord, for the thoughts cannot bear the warmth of prayer in the heart.",
+      "illumination": "Philotheos gives the image: the smoke of kindling troubles the eyes, then the fire gives light; so attentiveness is hard until Jesus draws near.",
+      "application": "Cassian gives the practice: when a passion such as gluttony rises, at once say, 'O God, make speed to save me'.",
+      "encouragement": "Thaddeus encourages: where there is prayer, the fallen spirits have no power."
+    },
+    "no_distortion": "Cassian's verse is a short invocation of God used exactly as the others use the Name; 'evil thoughts' means the demons' suggestions in all five.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five teach invocation of the Lord against thoughts.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, why it works, image, practice, assurance.",
+        "voices": "5 different Fathers (hesychios, gregory-sinai, philotheos-sinai, isaac-cassian, thaddeus-vitovnica); 4 era buckets (byzantine-neptic, egyptian-desert, modern, sinai-palestine).",
+        "fit": "Sayings of 37–66 words, 242 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "Four on invoking Jesus against thoughts; Cassian's application uses the Deus in adjutorium verse rather than the Name, same practice of the arrow prayer.",
+        "agreement": "Consistent.",
+        "progression": "Throw in the Name, they flee the warmth, smoke then light, a concrete cry, prayer disarms the demons; builds.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "37-66 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Hesychios 98, Gregory of Sinai On Prayer 4, Philotheos 29, Cassian 10.10 (Abba Isaac), Thaddeus. Cassian's verse is quoted only inside the saying; our text describes it, as flagged. Verses checked: Ps 117:12 Brenton, 2 Cor 10:5 RSV. Changed: Abba Isaac's gluttony passage is an illustration spoken in the person of any monk, not a confession of his own; the meditation said 'rises in him', now 'speaking in the person of any monk ... a man finds himself'.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

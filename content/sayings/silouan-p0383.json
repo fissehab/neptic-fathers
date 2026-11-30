@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0383",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IX, “On Love”"
+  },
+  "excerpt": {
+    "text": "Here is a thing to marvel at: We look with distaste upon our fellow-man - a human being just like ourselves - if he is poor or dirty, but the Lord, like a loving mother with her children, forgives us all things, and does not turn from the sinner in loathing but even gives him the gift of the Holy Spirit.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 383,
+      "pdf": 393,
+      "scheme": "printed",
+      "printed_end": 383
+    }
+  },
+  "source_note": null,
+  "teaching": "We shrink from the poor and dirty, yet the Lord, like a mother, forgives us everything and gives sinners His Spirit.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "mercy-of-god",
+    "gods-kindness"
+  ],
+  "day_themes": [
+    "love-of-sinners",
+    "not-judging"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "isaiah-disc-05-04",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "If your brother says something to you out of narrow-mindedness, endure it with joy. And if you examine your thoughts according to God's judgment, you will find that you are indeed a sinner.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 71,
+      "pdf": 73,
+      "scheme": "printed",
+      "printed_end": 71
+    }
+  },
+  "source_note": null,
+  "teaching": "Endure a brother's petty words with joy, and examining yourself before God you will see you are a sinner.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "bearing-affliction",
+    "self-accusation"
+  ],
+  "day_themes": [
+    "bearing-wrongs",
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "karpathos-monks-084",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-monks",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 84,
+    "paragraph": null,
+    "abba": null,
+    "label": "84"
+  },
+  "excerpt": {
+    "text": "Do all in your power not to fall, for the strong athlete should not fall. But if you do fall, get up again at once and continue the contest. Even if you fall a thousand times because of the withdrawal of God's grace, rise up again each time, and keep on doing so until the day of your death.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 318,
+      "pdf": 221,
+      "scheme": "printed",
+      "printed_end": 318
+    }
+  },
+  "source_note": null,
+  "teaching": "Try not to fall; but if you fall a thousand times, rise each time until death.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "repentance"
+  ],
+  "subthemes": [
+    "rising-after-falls",
+    "never-giving-up"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "falling-and-rising"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

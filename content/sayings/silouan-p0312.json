@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0312",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IV, “On Peace”"
+  },
+  "excerpt": {
+    "text": "If some misfortune befall you, reflect in this wise: ‘The Lord sees my heart, and if He so will, all will be well both for me and others,’ and then your soul will always be at peace. But if a man murmurs against his fate, saying, ‘This is not right, and that is ill,” he will never know peace in his soul, even though he fast and spend much time in prayer.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 312,
+      "pdf": 322,
+      "scheme": "printed",
+      "printed_end": 312
+    }
+  },
+  "source_note": null,
+  "teaching": "In misfortune, trust that the Lord sees your heart and all will be well; murmuring takes peace away, even from one who fasts and prays.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "stillness"
+  ],
+  "subthemes": [
+    "trust-in-god",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

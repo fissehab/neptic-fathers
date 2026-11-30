@@ -1,0 +1,58 @@
+{
+  "id": "silouan-p0363-c",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. IX, “On Love”"
+  },
+  "excerpt": {
+    "text": "Brethren, before the face of my God I write: Humble your hearts, and while yet on this earth you will see the mercy of the Lord, and know your Heavenly Creator, and your souls will never have their fill of love.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 363,
+      "pdf": 373,
+      "scheme": "printed",
+      "printed_end": 363
+    }
+  },
+  "source_note": null,
+  "teaching": "Humble your hearts and you will see God's mercy on earth and never have your fill of love.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "humility-and-knowledge-of-god",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "humility-of-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

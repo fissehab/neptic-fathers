@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0294-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. II, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "The prayer of the man who prays from habit is always the same, but the prayer of him who prays fervently knows many vicissitudes; now he is engaged in struggle with the enemy, now with himself and his passions, now with other people; and in all this he has need of fortitude.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 294,
+      "pdf": 304,
+      "scheme": "printed",
+      "printed_end": 294
+    }
+  },
+  "source_note": null,
+  "teaching": "Fervent prayer meets struggle with the enemy, the passions and other people, and so needs fortitude.",
+  "senses": {},
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "perseverance-in-prayer",
+    "labor-of-prayer"
+  ],
+  "day_themes": [
+    "courage-and-perseverance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

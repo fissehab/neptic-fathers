@@ -1,0 +1,62 @@
+{
+  "id": "evagrios-prayer-063",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 63,
+    "paragraph": null,
+    "abba": null,
+    "label": "63"
+  },
+  "excerpt": {
+    "text": "The Holy Spirit, out of compassion for our weakness, comes to us even when we are impure. And if only He finds our intellect truly praying to Him, He enters it and puts to flight the whole array of thoughts and ideas circling within it, and He arouses it to a longing for spiritual prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 63,
+      "pdf": 34,
+      "scheme": "printed",
+      "printed_end": 63
+    }
+  },
+  "source_note": null,
+  "teaching": "The Spirit comes even to the impure, and finding the intellect truly praying, drives out its thoughts.",
+  "senses": {
+    "flight": "flight-from-temptation"
+  },
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "grace",
+    "pure-prayer"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "pure-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

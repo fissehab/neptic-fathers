@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0064-c",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "Whenever I am burdened by problems, and when I try to bear all the cares of the monastery and the brotherhood by myself, then there is trouble in store for me and the brethren. Even the easiest job is carried out with great difficulty. But when I commit myself, the brotherhood, and everything else unto the Lord, even the hardest of jobs gets done with ease. There is no pressure, and peace reigns among the brethren.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 64,
+      "pdf": 64,
+      "scheme": "pdf-edition",
+      "printed_end": 64
+    }
+  },
+  "source_note": null,
+  "teaching": "Carrying every care alone makes even easy work hard; committing ourselves and others to the Lord makes the hardest work easy.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "trust-in-god"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,64 @@
+{
+  "id": "symeon-methods-p0070",
+  "status": "published",
+  "use": "main",
+  "saint": "symeon-new-theologian",
+  "speaker": null,
+  "work": "symeon-methods",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "The Three Methods of Prayer"
+  },
+  "excerpt": {
+    "text": "True and unerring attentiveness and prayer mean that the intellect keeps watch over the heart while it prays; it should always be on patrol within the heart, and from within - from the depths of the heart - it should offer up its prayers to God. Once it has tasted within the heart that the Lord is bountiful (cf. Ps. 34:8. LXX), then the intellect will have no desire to leave the heart, and it will repeat the words of the Apostle Peter, 'It is good for us to be here' (Matt. 17:4).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 70,
+      "pdf": 919,
+      "scheme": "printed",
+      "printed_end": 71
+    }
+  },
+  "source_note": null,
+  "teaching": "True prayer is the intellect guarding the heart and praying from its depths; once it tastes God there, it will not leave.",
+  "senses": {
+    "watch": "watch-nepsis",
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "guarding-the-heart",
+    "depth-of-the-heart"
+  ],
+  "day_themes": [
+    "prayer-of-the-heart",
+    "the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

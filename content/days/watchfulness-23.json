@@ -1,0 +1,140 @@
+{
+  "id": "watchfulness-23",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Uproot It While It Is Small",
+  "theme": "watchfulness",
+  "day_theme": "stages-of-a-thought",
+  "sayings": [
+    {
+      "id": "isaac-hom-005-08",
+      "role": "core"
+    },
+    {
+      "id": "neilos-discourse-p0226",
+      "role": "deepening"
+    },
+    {
+      "id": "gregorys-commandments-064",
+      "role": "illumination"
+    },
+    {
+      "id": "thalassios-love4-039",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0157-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Isaac the Syrian, a seventh-century monk who was bishop of Nineveh for five months before withdrawing to live in stillness, writes in his Ascetical Homilies. St Neilos the Ascetic (died about 430), abbot of a monastery near Ankyra in Asia Minor, writes in his Ascetic Discourse. St Gregory of Sinai (died 1346), who taught the prayer of the heart on Mount Athos and in the Balkans, writes in On Commandments and Doctrines. St Thalassios, a seventh-century abbot in Libya and a friend of St Maximos the Confessor, writes in his texts On Love, Self-control and Life in accordance with the Intellect. The works of St Neilos, St Gregory and St Thalassios are in the Philokalia, the collection of writings on watchfulness and prayer. Elder Thaddeus of Vitovnica (1914–2003), a Serbian abbot whom many sought for counsel, speaks in Our Thoughts Determine Our Lives. A passion is a sinful desire grown into a habit of the soul; assent is the mind's consent to a thought.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-005-08": "A transgression should be pulled up while it is still small, for a fault neglected becomes a cruel master, but whoever fights a passion from the start will soon subdue it.",
+      "neilos-discourse-p0226": "A shameful thought formed and kept in the mind is a secret idol, and it is still more dangerous to search again for images already put away, since the mind readily inclines toward a passion once expelled.",
+      "gregorys-commandments-064": "Evil thoughts break in like the current of a river, and when we give our assent to sin the heart is overwhelmed as by a flood.",
+      "thalassios-love4-039": "As a gardener who does not weed chokes his vegetables, so the intellect that does not purify its thoughts wastes its labour.",
+      "thaddeus-p0157-b": "The Holy Fathers teach from experience that if we reject the first suggestion of the evil spirits, the victory is ours without a battle."
+    },
+    "paragraphs": [
+      "St Isaac speaks as a farmer. While the transgression is still small and only blossoming, pluck it up, before it spreads and covers the field. A fault that seems slight, if neglected, becomes an inhuman master, and we find ourselves running before it like a shackled slave; but whoever fights a passion from the start will soon subdue it. St Neilos shows why the beginning matters so much. A shameful thought once formed and kept in the mind becomes a secret idol, and it is more dangerous still to go looking for images that have already been made to disappear, for the mind readily inclines toward a passion it has once expelled. St Gregory of Sinai shows what happens if we wait. Evil thoughts break in like the current of a river, and when we give our assent, the heart is overwhelmed as though by a turbulent flood. St Thalassios brings this back to daily labour: as a gardener who does not weed his garden chokes his vegetables, so the intellect that does not purify its thoughts wastes all its effort. Elder Thaddeus gives the hope the Fathers learned by experience: reject the suggestion of the evil spirits at the first, and the victory is won without a battle.",
+      "The psalm of the exiles by the rivers of Babylon ends with a verse that troubles many readers: [[s1]]. Some of the Fathers, St Jerome among them, read it as a word about the inner life: the infants of Babylon are the first small thoughts of sin, to be dashed while still small against the rock, which is Christ. The Song of Songs speaks in the same spirit of small beginnings: [[s2]]. The vines are only putting out tender grapes, and the little foxes are already at work. The time to guard the vineyard is while the fruit is young.",
+      "In a life full of work and family, the beginning of a fault is usually very small: a sharp word rehearsed in the mind on the way home, an old resentment taken out and looked at again. Elder Thaddeus's word is a mercy here. Such things are easiest to put down while they are new, and putting them down early costs almost nothing."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 136:9",
+        "tr": "brenton",
+        "quote": "Blessed shall he be who shall seize and dash thine infants against the rock",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Song 2:15",
+        "tr": "brenton",
+        "quote": "Take us the little foxes that spoil the vines: for our vines put forth tender grapes",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which small thought or habit, still young in me, can I uproot today before it grows into a master?",
+  "coherence": {
+    "agreement": "A thought or fault must be met at its beginning: a cherished thought becomes a hidden idol and, once consented to, floods the heart, so we weed the mind early, and rejecting the first suggestion wins without a battle.",
+    "roles": {
+      "core": "St Isaac gives the core: pluck up the transgression while it is small, before it covers the field and becomes a cruel master.",
+      "deepening": "St Neilos gives the inner cause: a thought formed and kept in the mind is a secret idol, and the mind inclines again toward a passion already expelled.",
+      "illumination": "St Gregory of Sinai gives the image: evil thoughts break in like a river's current, and assent lets them overwhelm the heart like a flood.",
+      "application": "St Thalassios gives the practice: as a gardener weeds his garden, so the intellect must purify its thoughts or its labour is wasted.",
+      "encouragement": "Elder Thaddeus encourages: the Fathers say from experience that rejecting the first suggestion wins the victory without a battle."
+    },
+    "no_distortion": "'Thought' is the passionate suggestion in all five; 'idol' in Neilos is the image cherished in the mind, the same thing Gregory calls assent.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five teach resisting sin at its first small beginning.",
+        "agreement": "No tension; each sees the danger of letting the beginning grow.",
+        "progression": "Principle, hidden cause, image of the flood, the gardener's practice, the easy victory.",
+        "voices": "5 different Fathers (isaac-syrian, neilos-ascetic, gregory-sinai, thalassios, thaddeus-vitovnica); 3 era buckets (byzantine-neptic, modern, syriac).",
+        "fit": "247 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on uprooting sinful thought early.",
+        "agreement": "No tension.",
+        "progression": "Thalassios's application is a simile, not a practice.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "26-74 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Writer's flag on Ps 136:9 checked. The claim 'Many of the Fathers prayed it' was replaced by the modest and documented 'Some of the Fathers, St Jerome among them, read it as a word about the inner life' (Jerome, Ep. 22.6: the little ones of Babylon are thoughts dashed while small against the rock, which is Christ, cf. 1 Cor 10:4). Context corrected: 'The last four of these are in the Philokalia' was wrong (Isaac's Ascetical Homilies are not; Neilos, Gregory of Sinai and Thalassios are), now names the three; trimmed 'great ... of the Fathers'' to stay within 170 words. Dates checked (Isaac, Neilos d. c.430, Gregory of Sinai d. 1346, Thalassios, Thaddeus). Verses checked: Ps 136:9, Song 2:15 (Brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

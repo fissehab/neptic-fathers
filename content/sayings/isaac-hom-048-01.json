@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-048-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 48,
+    "paragraph": 1,
+    "abba": null,
+    "label": "48"
+  },
+  "excerpt": {
+    "text": "A mouth that always renders thanks receives a blessing from God, and grace descends into the heart that perseveres in thanksgiving. Humility runs in advance of grace, and conceit runs in advance of chastisement.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 229,
+      "pdf": 333,
+      "scheme": "printed",
+      "printed_end": 229
+    }
+  },
+  "source_note": null,
+  "teaching": "Constant thanksgiving draws blessing and grace, and humility runs ahead of grace.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "thanksgiving",
+    "humility"
+  ],
+  "subthemes": [
+    "gratitude",
+    "grace"
+  ],
+  "day_themes": [
+    "thanks-for-all-good",
+    "gratitude-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

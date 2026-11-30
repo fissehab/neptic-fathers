@@ -1,0 +1,58 @@
+{
+  "id": "macarius-hom-15-33",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 33,
+    "abba": null,
+    "label": "15.33"
+  },
+  "excerpt": {
+    "text": "Suppose there were a very great palace, and this were deserted, and became full of every evil smell, and of many dead bodies. Well, the heart is Christ's palace, and it is full of all uncleanness, and of crowds of many wicked spirits. It must be refounded and rebuilt, and its storechambers and bedrooms put in order ; for there Christ the King, with the angels and holy spirits, comes to rest, and to dwell, and to walk in it, and to set His kingdom.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 122,
+      "pdf": 178,
+      "scheme": "mason",
+      "printed_end": 122
+    }
+  },
+  "source_note": null,
+  "teaching": "The heart is Christ's palace, now filled with filth and evil spirits, which must be rebuilt for the King to dwell in it.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "the-heart-as-temple",
+    "cleansing-the-heart"
+  ],
+  "day_themes": [
+    "pure-in-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

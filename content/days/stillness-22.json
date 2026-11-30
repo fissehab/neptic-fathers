@@ -1,0 +1,138 @@
+{
+  "id": "stillness-22",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Peace with God, Peace with All",
+  "theme": "stillness",
+  "day_theme": "peace",
+  "sayings": [
+    {
+      "id": "peter-discourses-p0260",
+      "role": "core"
+    },
+    {
+      "id": "theodoros-century-080",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0104",
+      "role": "illumination"
+    },
+    {
+      "id": "maximos-love4-030",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0318",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Twenty-Four Discourses in the Philokalia. St Theodoros the Great Ascetic, often identified with a ninth-century bishop of Edessa, speaks in A Century of Spiritual Texts, also in the Philokalia. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives of those who had been at war with us, to whom we no longer return an eye for an eye. St Maximos the Confessor (died 662), monk and defender of the faith, writes in his Four Hundred Texts on Love. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, speaks in the writings gathered by his disciple Archimandrite Sophrony. Deiform means made like God by grace. The perfect hatred St Theodoros takes from the psalm is turned only against the demons, never against a person; and by Christ's philosophy St Maximos means the Christian way of life itself.",
+  "meditation": {
+    "meanings": {
+      "peter-discourses-p0260": "The soul is at peace with God when it is at peace with itself and made godlike, and also when it is at peace with all people, even when it suffers terrible things at their hands.",
+      "theodoros-century-080": "We are commanded to bless those who revile us, for while we are at peace with people we are fighting the demons, but when we bear rancour against our brothers we are at peace with the demons.",
+      "thaddeus-p0104": "When two sides are at war one of them must give way for the sake of peace, and we are to be that side, since the Lord has commanded us to love our enemies.",
+      "maximos-love4-030": "When a tempted brother persists in insulting us, we keep our state of love by blessing when abused, praising when slandered and keeping our affection when tricked, for this is the way of Christ.",
+      "silouan-p0318": "Peace of soul comes only as we beg the Lord for love of all people, for if we love our enemies, peace will dwell in us day and night."
+    },
+    "paragraphs": [
+      "St Peter of Damaskos sets the measure high. The soul is at peace with God when it is at peace with itself and has become wholly deiform; and it is at peace with God when it is at peace with all men, even if it suffers terrible things at their hands. Peace with God and peace with our neighbour are not two separate achievements. St Theodoros shows why. We have been commanded not to revile those who revile us but to bless them; for in so far as we are at peace with men we are fighting the demons, and when we feel rancour against our brothers and fight them, we are at peace with the demons. There is a real war, but its enemy is not the one we think. Elder Thaddeus speaks plainly from long experience: when there are two warring sides, one side has to back down for the sake of peace, and we are that side, for the Lord has commanded us to love our enemies. St Maximos makes this concrete. If a brother is tempted and keeps insulting you, do not be driven out of your state of love; when abused, bless; when slandered, praise; when tricked, keep your affection. This is the way of Christ's philosophy, he says, and without it we do not share His company. St Silouan gives the promise that makes it possible. Peace in our souls cannot be had unless we beg the Lord with all our hearts for love of all people; unless we love our enemies, we are only now and then at ease, but if we love them, peace will dwell in us day and night.",
+      "The psalmist speaks as the side that has laid down its arms: [[s1]]. He did not wait for the others to make peace before being peaceable himself. The Apostle puts the work exactly where Elder Thaddeus puts it: [[s2]]. We cannot always end a quarrel, but what depends on us is ours to give, and the peace that comes of it is God's gift in return.",
+      "Most of us carry at least one strained relationship, at work, among neighbours or in the family. Being the side that backs down may mean not answering a sharp word in kind, letting an old grievance rest unspoken, or praying for the person by name before we see them again."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 119:7",
+        "tr": "brenton",
+        "quote": "I was peaceable among them that hated peace; when I spoke to them, they warred against me without a cause",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 12:18",
+        "tr": "rsv",
+        "quote": "If possible, so far as it depends upon you, live peaceably with all",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In the quarrel nearest to me, will I be the side that lays down its arms today, and pray for the other?",
+  "coherence": {
+    "agreement": "The soul is at peace with God only when it is at peace with all people, even those who wrong it; so we bless when insulted, are the side that lays down arms, and receive a peace that dwells in us day and night.",
+    "roles": {
+      "core": "St Peter of Damaskos states it: the soul is at peace with God when it is at peace with all men, even if it suffers terrible things at their hands.",
+      "deepening": "St Theodoros gives the inner reason: peace with people is war on the demons, and rancour towards a brother is peace with them.",
+      "illumination": "Elder Thaddeus gives an image: when two sides are at war one must back down for the sake of peace, and we are that side.",
+      "application": "St Maximos gives the practice: when abused, bless; when slandered, praise; when tricked, keep your affection.",
+      "encouragement": "St Silouan encourages: if we beg for love of all, even enemies, peace will dwell in us day and night."
+    },
+    "no_distortion": "'Peace' throughout is peace of soul with God and neighbour; Theodoros's 'perfect hatred' is hatred of the demons, not of any person; 'enemies' in Thaddeus and Silouan are people who wrong us.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five tie peace of soul to peace with every person.",
+        "agreement": "Consistent; Theodoros's hatred is directed only at demons.",
+        "progression": "Principle, cause, image, practice, promise.",
+        "voices": "Five Fathers; Byzantine, Sinai/Palestine and modern buckets; two modern, not core.",
+        "fit": "Comparable lengths; Theodoros and Silouan slightly longer."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on peace with God through peace with all.",
+        "agreement": "Consistent.",
+        "progression": "Peace with God and men; at peace with men we fight demons; Thaddeus ('we are no longer at war with them': dangling referent) backs down; bless when abused; love enemies and peace dwells. Builds.",
+        "voices": "5 different Fathers, 3 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "43-85 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted, fixed in place. Peter Discourse XXI, Theodoros Century 80, Thaddeus p. 104 (read in source page), Maximos Love 4.30, Silouan p. 328 read. Writer's flag ('perfect hatred'): the context note already says it is turned only against the demons, never against a person, and the meditation's 'its enemy is not the one we think' keeps that; accepted. Thaddeus's saying opens 'We are no longer at war with them'; the source shows 'them' are people who had been at war with us, to whom we no longer return 'an eye for an eye'; the context note now says so. Silouan paraphrase corrected to his wording ('unless we love our enemies, we are only now and then at ease'). The practices in paragraph 3 are inward (not answering in kind, praying for the person) and do not counsel submission to abuse. Verses read in full: Ps 119:7 (brenton); Rom 12:18 (rsv).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

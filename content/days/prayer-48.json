@@ -1,0 +1,138 @@
+{
+  "id": "prayer-48",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Pure Prayer Is Born of Love",
+  "theme": "prayer",
+  "day_theme": "pure-prayer",
+  "sayings": [
+    {
+      "id": "maximos-love2-007",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-rep-p0178",
+      "role": "deepening"
+    },
+    {
+      "id": "theodoros-century-008",
+      "role": "illumination"
+    },
+    {
+      "id": "mark-works-90",
+      "role": "application"
+    },
+    {
+      "id": "evagrios-discrimination-023",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Maximos the Confessor (about 580–662), a monk who suffered for confessing that Christ has a true human will, writes in his Four Hundred Texts on Love. Pope Shenouda III (1923–2012), 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, writes in The Life of Repentance and Purity. St Theodoros the Great Ascetic, perhaps a ninth-century bishop of Edessa, writes in A Century of Spiritual Texts in the Philokalia. St Mark the Monk, a fifth-century ascetic writer, writes Concerning Those Who Imagine That They Are Justified by Works. Evagrios the Solitary (died 399), a monk of the Egyptian desert, writes on the discernment of passions and thoughts. Pure prayer is prayer free of distraction and passion; the incensive power is the soul's capacity for anger, given to resist evil; dispassion is freedom from the passions.",
+  "meditation": {
+    "meanings": {
+      "maximos-love2-007": "We cling to what we love and reject whatever keeps us from it, so the one who loves God cultivates pure prayer and drives out every passion that hinders it.",
+      "shenouda-rep-p0178": "A pure heart does not replace prayer but helps it, for the pure heart holds the love of God, and whoever loves God speaks with Him in prayer.",
+      "theodoros-century-008": "Prayer is a spiritual weapon without which we are taken captive by the enemy, and pure prayer is given by God to the one who cleaves to Him with an upright heart.",
+      "mark-works-90": "Undistracted prayer, persevered in, is a sign of love for God, while careless and distracted prayer is a sign of love of pleasure.",
+      "evagrios-discrimination-023": "Whoever longs for pure prayer must guard his anger, restrain his appetite, avoid rancour and keep the Spirit's teaching, and then dispassion arises and the intellect shines like a star in prayer."
+    },
+    "paragraphs": [
+      "St Maximos the Confessor begins from a law of love. Whatever a man loves he inevitably clings to, and in order not to lose it he rejects whatever keeps him from it; so the one who loves God cultivates pure prayer and drives out every passion that keeps him from it. Pope Shenouda III shows the same bond from the other side. The pure heart does not dispense with prayer but helps it, because it contains the love of God, and whoever loves God speaks with Him and prays; the spiritual person unites the two, purity of heart and prayer. St Theodoros the Great Ascetic recalls that the Fathers define prayer as a spiritual weapon: unless we are armed with it we cannot fight, and are carried off as prisoners to the enemy's country. Yet pure prayer is not our own achievement. It comes to the one who cleaves to God with an upright heart, for it is God who gives prayer to him who prays. St Mark the Monk gives a test we can apply honestly: undistracted prayer, for one who perseveres in it, is a sign of love for God, while careless and distracted prayer is a sign of love of pleasure. Evagrios ends with counsel and a promise. If you long for pure prayer, guard your incensive power; if you desire self-restraint, control your belly; be vigilant in prayer and avoid all rancour, keep the teachings of the Holy Spirit always with you, and use the virtues as your hands to knock at the doors of Scripture. Then dispassion of heart will arise, and in prayer you will see your intellect shine like a star.",
+      "The psalmist speaks with the single love St Maximos describes: [[s1]]. Such a heart has already begun to drive out what stands between it and God, for it wants nothing beside Him. The Lord promised the end of that road: [[s2]]. Purity is not a prize for the strong, but the clearing of the eyes, so that the heart may see the One it loves.",
+      "Our distraction at prayer is often a quiet report on what we love, for the mind runs to what it cares about. Rather than despair, we can let it show us what to bring to God, and ask Him to teach us to love Him more than these."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 72:25",
+        "tr": "brenton",
+        "quote": "For what have I in heaven but thee? and what have I desired upon the earth beside thee?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 5:8",
+        "tr": "rsv",
+        "quote": "Blessed are the pure in heart, for they shall see God.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where does my mind run when I pray, and what does that tell me about what I truly love?",
+  "coherence": {
+    "agreement": "Whoever loves God clings to Him and drives out every passion that hinders pure prayer; the pure heart loves and so prays, prayer is a weapon given by God to the upright, distraction betrays love of pleasure, and guarding anger and appetite makes the intellect shine.",
+    "roles": {
+      "core": "Maximos gives the teaching: what we love we cling to, so the lover of God pursues pure prayer and drives out every passion.",
+      "deepening": "Shenouda deepens it: the pure heart does not replace prayer but helps it, for it contains the love of God, and whoever loves speaks with Him.",
+      "illumination": "Theodoros gives the image: prayer is a spiritual weapon given by God, without which we are carried off as prisoners; it comes to the upright heart.",
+      "application": "Mark gives a test to apply: undistracted prayer is a sign of love for God, distracted prayer of love of pleasure.",
+      "encouragement": "Evagrios gives practice and promise: guard anger and appetite, avoid rancour, and in prayer your intellect will shine like a star."
+    },
+    "no_distortion": "'Knowledge' in Theodoros is spiritual knowledge of God; 'desire' in Evagrios is longing for pure prayer (divine eros).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about pure prayer and love for God.",
+        "agreement": "No tension.",
+        "progression": "Good arc; Mark's 'application' is a test rather than a method, so 4.",
+        "voices": "5 different Fathers (maximos-confessor, shenouda-iii, theodoros-great-ascetic, mark-monk, evagrios); 4 era buckets (byzantine-neptic, egyptian-desert, modern, sinai-palestine).",
+        "fit": "Sayings of 30–84 words, 255 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on pure prayer born of love.",
+        "agreement": "Consistent.",
+        "progression": "Love drives out passion; pure heart prays; prayer the weapon; Mark's test of love by attention (self-examination); Evagrios gives practices with the promise of the shining intellect. Roles slightly blurred but it builds.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "30-84 words; comparable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Maximos Love 2.7, Shenouda III (Repentance and Purity), Theodoros Century 8 (date per Philokalia intro), Mark Works 90, Evagrios Discrimination 23. Pure prayer as God's gift to the one who loves him, not an achievement (said explicitly). Verses checked: Ps 72:25 Brenton, Mt 5:8 RSV. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

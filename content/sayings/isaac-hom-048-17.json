@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-048-17",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 48,
+    "paragraph": 17,
+    "abba": null,
+    "label": "48"
+  },
+  "excerpt": {
+    "text": "When patience greatly increases in our soul, it is a sign that we have secretly received the grace of consolation. The power of patience is stronger than the joyful thoughts that descend into the heart.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 235,
+      "pdf": 339,
+      "scheme": "printed",
+      "printed_end": 235
+    }
+  },
+  "source_note": null,
+  "teaching": "Growing patience is a sign of hidden consolation, and patience is stronger than joyful thoughts.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "patience-in-trials",
+    "hidden-work-of-grace"
+  ],
+  "day_themes": [
+    "patience",
+    "joyful-sorrow"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

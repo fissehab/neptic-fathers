@@ -1,0 +1,59 @@
+{
+  "id": "thaddeus-p0092-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 5, “On Monasticism”"
+  },
+  "excerpt": {
+    "text": "A monastic is one who prays for the salvation of the whole world. It is our duty to pray sincerely for all men, that God may grant peace and joy to all.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 92,
+      "pdf": 92,
+      "scheme": "pdf-edition",
+      "printed_end": 92
+    }
+  },
+  "source_note": null,
+  "teaching": "A monastic prays for the salvation of the whole world, asking God to grant peace and joy to all.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "prayer-for-the-world"
+  ],
+  "day_themes": [
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

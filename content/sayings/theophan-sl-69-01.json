@@ -1,0 +1,63 @@
+{
+  "id": "theophan-sl-69-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 69,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 69"
+  },
+  "excerpt": {
+    "text": "Pray to God and entrust your fate and that of everyone close to you to Him. This is the most reliable way to peace! You should have but one concern — to not do anything that would anger God. You will have firm hope and lasting peace from this.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 280,
+      "pdf": 282,
+      "scheme": "printed",
+      "printed_end": 280
+    }
+  },
+  "source_note": null,
+  "teaching": "Entrust your fate and your loved ones to God and care only not to offend Him; this brings lasting peace.",
+  "senses": {
+    "anger": "anger-righteous"
+  },
+  "roles": [
+    "application",
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "surrender-to-god",
+    "trust-in-god"
+  ],
+  "day_themes": [
+    "surrender-to-gods-will",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-31-03",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 31,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 31"
+  },
+  "excerpt": {
+    "text": "Some think mistakenly that remembrance of death poisons life. It does not poison life, but instead teaches us to be careful and to abstain from everything that does poison life. If we were to remember death a little more, there would be less confusion in our lives, both personal and collective.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 148,
+      "pdf": 150,
+      "scheme": "printed",
+      "printed_end": 148
+    }
+  },
+  "source_note": null,
+  "teaching": "Remembering death does not poison life but guards it, teaching us to avoid what truly poisons it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "memory",
+    "judgment"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

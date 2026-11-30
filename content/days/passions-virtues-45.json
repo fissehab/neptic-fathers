@@ -1,0 +1,140 @@
+{
+  "id": "passions-virtues-45",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Starve the Fire Before It Spreads",
+  "theme": "passions-virtues",
+  "day_theme": "chain-of-sin",
+  "sayings": [
+    {
+      "id": "mark-law-136",
+      "role": "core"
+    },
+    {
+      "id": "brianchaninov-arena-47-p0356",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0158-b",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-57-01",
+      "role": "application"
+    },
+    {
+      "id": "macarius-hom-31-03",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Mark the Monk, a fifth-century ascetic writer, gives short counsels in On the Spiritual Law, in the Philokalia. St Ignatius Brianchaninov (1807–1867), a Russian bishop, writes in The Arena, his book for monks. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives; by a thought from hades he means a suggestion of the evil spirits, not a sign that one is condemned. St Theophan the Recluse (1815–1894), a Russian bishop and recluse, writes in letters to a young woman gathered as The Spiritual Life and How to Be Attuned to It, tracing how a passionate thought becomes feeling, desire and then inclination. The Spiritual Homilies that bear the name of St Macarius the Egyptian, probably written by a monk of Syria or Mesopotamia around the year 400, speak of the heart's inner work. The Fathers call such suggestions logismoi: thoughts that come to the mind and seek its consent.",
+  "meditation": {
+    "meanings": {
+      "mark-law-136": "Sin is like a fire that dies down when it is given little fuel and blazes up the more it is fed.",
+      "brianchaninov-arena-47-p0356": "Virtues and sins each draw their kin after them: one virtue brings another, while one deliberate yielding to a sinful thought, passion or sin leads to further falls that are no longer chosen.",
+      "thaddeus-p0158-b": "A thought that disturbs our inner peace comes from the enemy and must be rejected at once, for if we converse with it, it breeds many others and leads us where we never meant to go.",
+      "theophan-sl-57-01": "If the passionate thought is driven away at once, no sinful feeling, desire or inclination can follow from it.",
+      "macarius-hom-31-03": "If we do not slothfully give the field over to evil thoughts but compel our minds toward the Lord, He will surely come to us and take us to Himself, for all service of God lies in the thoughts."
+    },
+    "paragraphs": [
+      "St Mark gives the day its image: sin is a blazing fire, and it lives on what we give it. The less fuel, the sooner it dies down; the more we feed it, the more it burns. St Ignatius Brianchaninov explains how the fire spreads. Virtues and sins both have kin. One virtue acquired brings another, akin to it and inseparable from it; but one sinful thought deliberately accepted brings an involuntary submission to the next, and one sin freely committed leads to a fall that was never chosen. Elder Thaddeus shows the spreading from within. A thought that disturbs our inner peace must not be accepted but refused at once; enter into conversation with it and we are soon caught in its net, many other thoughts are born from it, and only much later do we see where it has taken us. St Theophan gives the practice in its plainest form, as a row of doors closed early. Drive away the thought, and no feeling follows; drive away the feeling, and there is no desire; drive away the desire, and there is no danger of inclining to the passion. St Macarius ends not in fear but in hope. If we do not grow slothful and hand the field over to unruly thoughts, but compel our minds and turn our thoughts to the Lord, He will surely come to us and take us to Himself.",
+      "St James traces the same chain as St Theophan, link by link: [[s1]]. The Fathers ask us to break it at the first link, before desire has conceived. St Macarius's hope has its prayer in the Psalter, where the one who keeps his eyes on God trusts Him to free him from the very net Elder Thaddeus warns of: [[s2]]. We are not asked to overpower our thoughts by our own strength, only to turn from them to Him.",
+      "The fire seldom begins with a great sin. It begins with a resentment rehearsed on the way home, a worry turned over at night, a small envy allowed to speak. The Fathers do not ask us to argue with such thoughts, which only feeds them, but to refuse them early and turn the mind to the Lord, as often as they return."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jas 1:14-15",
+        "tr": "rsv",
+        "quote": "each person is tempted when he is lured and enticed by his own desire. Then desire when it has conceived gives birth to sin; and sin when it is full-grown brings forth death",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 24:15",
+        "tr": "brenton",
+        "quote": "Mine eyes are continually to the Lord; for he shall draw my feet out of the snare",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which thought keeps returning to me, and will I refuse it at the first moment today instead of feeding it?",
+  "coherence": {
+    "agreement": "Sin grows by what we feed it: one sin and one passion draw another, as one virtue draws another, so the thought must be refused at once, and if we force our thoughts to the Lord He will come to us.",
+    "roles": {
+      "core": "St Mark gives the core in an image: sin is a fire that dies down the less fuel we give it and burns the more we feed it.",
+      "deepening": "St Ignatius Brianchaninov gives the law behind it: one sinful thought, passion or sin draws another akin to it, as one virtue brings another.",
+      "illumination": "Elder Thaddeus shows it from experience: if we converse with a disturbing thought many others are born from it, and only later do we see where it has led us.",
+      "application": "St Theophan gives the practice step by step: drive away the thought and there will be no feeling; drive away the feeling and there will be no desire.",
+      "encouragement": "St Macarius gives the promise: if we do not give the field over to evil thoughts but force them toward the Lord, the Lord will surely come to us."
+    },
+    "no_distortion": "'Thought' is the suggestion (logismos) in Brianchaninov, Thaddeus and Theophan; Theophan's 'desire' is sinful desire; Thaddeus's 'hades' is the source of the thought, not a teaching on hell.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on how sin multiplies when fed and is starved at its start.",
+        "agreement": "Consistent; Brianchaninov's second half (virtue draws virtue) matches Macarius's hope.",
+        "progression": "Image, law, experience, method, promise.",
+        "voices": "Five Fathers; Egyptian, Russian and modern voices.",
+        "fit": "25-88 words; Mark short, Thaddeus long."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on how one sin feeds the next.",
+        "agreement": "No tension.",
+        "progression": "Fire, chain of passions, one thought breeds many, cut the chain at the thought (Theophan), the Lord comes to those who force their thoughts to Him.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "25-88 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept. Strong set.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with correction. All five read; Thaddeus p158 read in context (sayings 15-19: suggestions of 'the spirits of evil', 'spirits under heaven'): 'from hades' means from the evil spirits. The writer's gloss 'the source of such thoughts' was vague; context now reads 'by a thought from hades he means a suggestion of the evil spirits, not a sign that one is condemned', so no reader takes a troubling thought as a mark of damnation. Mark (Spiritual Law 136), Ignatius (Arena ch. 47, for monks), Theophan Letter 57 (sense: lust), Macarius 31.3 (synergy, guarded in para 2: 'not by our own strength') correct. Jas 1:14-15 RSV and Ps 24:15 Brenton checked and fit.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W12",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T12",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ward-matoes-005",
+  "status": "published",
+  "use": "main",
+  "saint": "matoes",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": "matoes",
+    "label": "Matoes 5"
+  },
+  "excerpt": {
+    "text": "A brother went to Abba Matoes and said to him, 'How is it that the monks of Scetis did more than the Scriptures required in loving their enemies more than themselves?' Abba Matoes said to him, 'As for me I have not yet managed to love those who love me as I love myself.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 143,
+      "pdf": 177,
+      "scheme": "printed",
+      "printed_end": 143
+    }
+  },
+  "source_note": null,
+  "teaching": "True love is measured humbly; the elder confesses he has not yet loved even friends as himself.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "perfect-love",
+    "own-sins"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "humility-of-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

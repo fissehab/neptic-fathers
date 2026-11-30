@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-051-15",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 51,
+    "paragraph": 15,
+    "abba": null,
+    "label": "51"
+  },
+  "excerpt": {
+    "text": "If you love gentleness, be peaceful. If you are deemed worthy of peace, you will rejoice at all times. Seek understanding, not gold. Clothe yourself with humility, not fine linen. Gain peace, not a kingdom.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 247,
+      "pdf": 351,
+      "scheme": "printed",
+      "printed_end": 247
+    }
+  },
+  "source_note": null,
+  "teaching": "Love gentleness and peace; seek understanding, humility and peace rather than wealth and power.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love",
+    "stillness"
+  ],
+  "subthemes": [
+    "peace-of-soul",
+    "gentleness"
+  ],
+  "day_themes": [
+    "inner-peace",
+    "peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

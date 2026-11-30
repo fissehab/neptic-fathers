@@ -1,0 +1,141 @@
+{
+  "id": "asceticism-35",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Do the Work First",
+  "theme": "asceticism",
+  "day_theme": "knowledge-through-practice",
+  "sayings": [
+    {
+      "id": "maximos-various4-088",
+      "role": "core"
+    },
+    {
+      "id": "philimon-discourse-p0354",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-theodore-pherme-009",
+      "role": "illumination"
+    },
+    {
+      "id": "shenouda-disc-p0013",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-048-21-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "apostles-fast"
+  ],
+  "context_note": "St Maximos the Confessor (about 580–662), a monk who suffered for confessing that Christ has a true human will, writes in his Various Texts on Theology, the Divine Economy, and Virtue and Vice in the Philokalia. Abba Philimon, an Egyptian anchorite and priest, probably of the sixth century, who lived enclosed in a cave, teaches a younger monk in A Discourse on Abba Philimon in the Philokalia. Abba Theodore of Pherme, a monk of the late fourth and early fifth centuries in the desert of Egypt, is remembered in the Sayings of the Desert Fathers. Pope Shenouda III (1923–2012), the 117th Pope of Alexandria, writes in Discipleship. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, speaks in his Ascetical Homilies. Spiritual knowledge, for St Maximos, is the knowledge of God given to a purified heart, not learning from books.",
+  "meditation": {
+    "meanings": {
+      "maximos-various4-088": "Spiritual knowledge must be embodied in the practice of the virtues and practice animated by knowledge, for knowledge without practice is an illusion and practice without knowledge a lifeless idol.",
+      "philimon-discourse-p0354": "Nothing worth having comes without struggle, for the heart must strive and suffer, and not even earthly blessings come to the idle.",
+      "ward-theodore-pherme-009": "To talk of spiritual things one has never practised is to arrive before setting sail, so one should do the work first and only then travel at the speed of one's words.",
+      "shenouda-disc-p0013": "A disciple of Christ takes what he has been taught as a duty and turns it into his life, rather than hearing words and forgetting them or keeping them only as information.",
+      "isaac-hom-048-21-b": "Blessed is the one whose careful life stirs others to good deeds, for a silent deed reforms others more than words of rebuke spoken by one whose own life is lax."
+    },
+    "paragraphs": [
+      "St Maximos the Confessor sets out the rule. Spiritual knowledge must be embodied in the practice of the virtues, and practice must be animated by knowledge; divide them, and knowledge becomes an unsubstantial illusion while practice becomes a lifeless idol. Neither alone is the divine work. Abba Philimon names the cost of uniting them. We have to struggle; the heart has to strive and to suffer. Nothing worth striving for comes to us while we sleep, and not even the blessings of the earth come without effort. Abba Theodore of Pherme meets a brother who came to speak of things he had never practised, and answers him with gentle irony: you have not yet found a ship nor loaded your cargo, and before sailing you have already reached the city. Do the work first; then you will travel as fast as your words are travelling now. Pope Shenouda brings the same truth to every disciple of the Lord Jesus. What we have heard and been taught is a duty to be carried out, so that what we learned in theory becomes our life; of what use are words heard and forgotten, or kept only as information? St Isaac closes with a blessing on the one who has done the work. He hardly needs to speak: by his careful life he stirs others to beautiful deeds, and his silent deed has more power to reform them than solicitous words of rebuke from one whose own life is lax.",
+      "The Lord ended the Sermon on the Mount with the same distinction between hearing and doing: [[s1]]. The house that stands is not built by the one who knows most about building. St James warns that hearing alone deceives us: [[s2]]. This is the illusion St Maximos speaks of, knowledge never given the substance of a life.",
+      "Most of us know more than we live. We have read about patience and still speak sharply to those we love; we can talk about prayer and have not prayed today. The Fathers do not ask us to know less. They ask us to take one thing we already know and do it, quietly, at home or at work, and to let the doing speak for itself."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 7:24",
+        "tr": "rsv",
+        "quote": "Every one then who hears these words of mine and does them will be like a wise man who built his house upon the rock",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jas 1:22",
+        "tr": "rsv",
+        "quote": "But be doers of the word, and not hearers only, deceiving yourselves",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What is one thing I already know I should do, and will I quietly do it today before speaking of it?",
+  "coherence": {
+    "agreement": "Spiritual knowledge without practice is illusion and practice without knowledge an idol; nothing worth having comes without effort, so we must do the work before we talk of it, turning what we have learned into life, and the silent deed will do more good than words.",
+    "roles": {
+      "core": "St Maximos gives the core: knowledge must be embodied in practice and practice animated by knowledge, or the one is illusion and the other a lifeless idol.",
+      "deepening": "St Philimon gives the reason: the heart has to strive and suffer; things worth striving for do not come to the sleeping or the idle.",
+      "illumination": "Abba Theodore of Pherme lights it with an image: the brother who talks of what he has never done has reached the city before finding a ship; do the work first.",
+      "application": "Pope Shenouda gives the practice: take what you have heard as a duty and carry it out, turning theory into life.",
+      "encouragement": "St Isaac encourages: blessed beyond words is the one whose diligence, without words, stirs others to good; the silent deed has more power than rebuke."
+    },
+    "no_distortion": "'Knowledge' in Maximos is spiritual knowledge (gnosis) joined to the practice of the virtues; 'work' in Theodore is the practice of what one speaks of, not manual labour.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on putting what we know into practice.",
+        "agreement": "Consistent; Isaac's silent deed is Theodore's 'work first' seen in its fruit.",
+        "progression": "Principle, need for effort, image, duty, blessing.",
+        "voices": "Five Fathers; Byzantine, desert, modern and Syriac voices.",
+        "fit": "42-94 words; Maximos long."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Knowledge through practice; Philimon (one must struggle) is about effort in general.",
+        "agreement": "No tension.",
+        "progression": "Theodore's ship story is a fine illumination; Shenouda applies; Isaac's silent deed closes well.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "42-94 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted with correction. All five read; Maximos Various Texts 4.88, Theodore of Pherme 9, Shenouda Discipleship, Isaac Hom. 48 correct. Philimon: the Philokalia introduction says nothing is known of him beyond the Discourse, that he was an Egyptian priest, probably sixth century; the Discourse puts his cave 'not far from the Lavra of the Romans', not stated as near Alexandria. Context changed to 'an Egyptian anchorite and priest, probably of the sixth century, who lived enclosed in a cave'. Mt 7:24 RSV and Jas 1:22 RSV checked and fit.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W12",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T12",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

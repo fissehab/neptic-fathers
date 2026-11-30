@@ -1,0 +1,58 @@
+{
+  "id": "unseen-warfare-1-20-p0099",
+  "status": "published",
+  "use": "main",
+  "saint": "nicodemus-hagiorite",
+  "speaker": null,
+  "work": "unseen_warfare",
+  "translation": "unseen-warfare-op-2020",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 20,
+    "paragraph": null,
+    "abba": null,
+    "label": "I.20"
+  },
+  "excerpt": {
+    "text": "Tell yourself each day that now matters are in our hands but tomorrow it will be in God's hands. He who granted you this morning has not obligated Himself with a vow to grant you the evening as well.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 99,
+      "pdf": 99,
+      "scheme": "pdf-edition",
+      "printed_end": 99
+    }
+  },
+  "source_note": null,
+  "teaching": "Today is in our hands, tomorrow in God's; He who gave you this morning has not promised the evening.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "memory",
+    "providence"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": "catholic-origin",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

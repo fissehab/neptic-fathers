@@ -1,0 +1,61 @@
+{
+  "id": "theophan-sl-17-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 17"
+  },
+  "excerpt": {
+    "text": "Even when you are told to darn your youngest brother’s sock, and you do it for the sake of the Lord’s commandment to listen and help, this will be numbered among the God-pleasing works. Thus each step, each word, even each movement and glance, everything may direct one to walk in God’s will and, consequently, to move each moment toward the ultimate goal.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 93,
+      "pdf": 95,
+      "scheme": "printed",
+      "printed_end": 93
+    }
+  },
+  "source_note": null,
+  "teaching": "Even the smallest task, done for the Lord's commandment, pleases God and moves us toward our final goal.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "small-things",
+    "will-of-god"
+  ],
+  "day_themes": [
+    "obedience-to-god",
+    "simplicity"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

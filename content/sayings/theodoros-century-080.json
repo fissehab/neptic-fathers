@@ -1,0 +1,63 @@
+{
+  "id": "theodoros-century-080",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 80,
+    "paragraph": null,
+    "abba": null,
+    "label": "80"
+  },
+  "excerpt": {
+    "text": "We have been commanded not to revile or abuse in return those who revile and insult us, but rather to speak well of them and to bless them (cf. Matt. 5: 44). For in so far as we are at peace with men we fight against the demons; but when we feel rancor towards our brothers and fight against them, we are at peace with the demons, whom we have been taught to hate ‘with perfect hatred’ (Ps. 139:22), fighting against them without mercy.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 31,
+      "pdf": 264,
+      "scheme": "printed",
+      "printed_end": 31
+    }
+  },
+  "source_note": null,
+  "teaching": "Peace with people is war on the demons; rancor toward brothers is peace with them.",
+  "senses": {
+    "hatred": "hatred-of-sin"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "non-retaliation",
+    "resentment"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

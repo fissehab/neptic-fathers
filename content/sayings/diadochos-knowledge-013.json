@@ -1,0 +1,63 @@
+{
+  "id": "diadochos-knowledge-013",
+  "status": "published",
+  "use": "main",
+  "saint": "diadochos",
+  "speaker": null,
+  "work": "diadochos-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 13,
+    "paragraph": null,
+    "abba": null,
+    "label": "13"
+  },
+  "excerpt": {
+    "text": "I know a man who loves God with great intensity, and yet grieves because he does not love Him as much as he would wish. His soul is ceaselessly filled with burning desire that God should be glorified in him and that he himself should be as nothing. This man does not think of what he is, even when others praise him.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 256,
+      "pdf": 179,
+      "scheme": "printed",
+      "printed_end": 256
+    }
+  },
+  "source_note": null,
+  "teaching": "A man who loves God intensely still grieves at loving Him too little and longs only for God's glory.",
+  "senses": {
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "insatiable-longing",
+    "indifference-to-opinion"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "longing-for-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

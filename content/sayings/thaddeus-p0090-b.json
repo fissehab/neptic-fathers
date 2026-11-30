@@ -1,0 +1,57 @@
+{
+  "id": "thaddeus-p0090-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 4,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 4, “On Serving God and Neighbor”"
+  },
+  "excerpt": {
+    "text": "It is always best to keep silent at large gatherings. Let the others bring out their suggestions. We should keep silent. If you absolutely must say something, then say it so as not to offend anyone’s dignity. It is better not to become involved. Mind your own business and try to keep your peace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 90,
+      "pdf": 90,
+      "scheme": "pdf-edition",
+      "printed_end": 90
+    }
+  },
+  "source_note": null,
+  "teaching": "At large gatherings it is best to keep silent; if we must speak, we should not offend anyone's dignity, and keep our peace.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "silence"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": "'It' is impersonal ('It is always best to keep silent ...'), not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

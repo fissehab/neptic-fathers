@@ -1,0 +1,60 @@
+{
+  "id": "macarius-paraphrase-018",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 18,
+    "paragraph": null,
+    "abba": null,
+    "label": "18"
+  },
+  "excerpt": {
+    "text": "The crown of every good endeavor and the highest of achievements is diligence in prayer. Through it God guiding us and lending a helping hand, we come to acquire the other virtues. It is in prayer that the saints experience communion in the hidden energy of God’s holiness and inner union with it, and their intellect itself is brought through unutterable love into the presence of the Lord.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 292,
+      "pdf": 827,
+      "scheme": "printed",
+      "printed_end": 292
+    }
+  },
+  "source_note": null,
+  "teaching": "Diligence in prayer crowns every effort; through it the other virtues come and the saints are united with God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "prayer-mother-of-virtues",
+    "union-with-god"
+  ],
+  "day_themes": [
+    "prayer-and-the-virtues",
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

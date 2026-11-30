@@ -1,0 +1,61 @@
+{
+  "id": "ward-nisterus-005",
+  "status": "published",
+  "use": "main",
+  "saint": "nisterus",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": "nisterus",
+    "label": "Nisterus 5"
+  },
+  "excerpt": {
+    "text": "Abba Nisterus said that a monk ought to ask himself every night and every morning, 'What have we done that is as God wills and what have we left undone of that which he does not will?' 'He must do this throughout his whole life. This is how Abba Arsenius used to live. Every day strive to come before God without sin. Pray to God in his presence, for he really is present.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 155,
+      "pdf": 189,
+      "scheme": "printed",
+      "printed_end": 155
+    }
+  },
+  "source_note": null,
+  "teaching": "Examine yourself each night and morning before God, and strive daily to stand before him without sin.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "watchfulness",
+    "prayer"
+  ],
+  "subthemes": [
+    "heart-examination",
+    "presence-of-god"
+  ],
+  "day_themes": [
+    "attentiveness",
+    "vigilance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

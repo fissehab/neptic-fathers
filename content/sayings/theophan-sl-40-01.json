@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-40-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 40,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 40"
+  },
+  "excerpt": {
+    "text": "The enemies are powerful, both from the inside and the outside, and you do not know how storms will arise and bewilder you. You stumble and then you fall. That is why you cry out. Lord save me! This is indeed the contrite and humble heart about which the repentant prophet David speaks, saying that his Lord does not despise or disdain him, but listens to him.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 179,
+      "pdf": 181,
+      "scheme": "printed",
+      "printed_end": 179
+    }
+  },
+  "source_note": null,
+  "teaching": "When we stumble and cry, Lord save me, this contrite and humble cry is never despised by God.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "crying-to-god",
+    "contrition"
+  ],
+  "day_themes": [
+    "humility-in-prayer",
+    "hope-against-despair"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

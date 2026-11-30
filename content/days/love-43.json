@@ -1,0 +1,138 @@
+{
+  "id": "love-43",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Hate the Sickness, Never the Person",
+  "theme": "love",
+  "day_theme": "love-of-sinners",
+  "sayings": [
+    {
+      "id": "ward-syncletica-013",
+      "role": "core"
+    },
+    {
+      "id": "isaac-hom-051-28",
+      "role": "deepening"
+    },
+    {
+      "id": "symeon-practical-061",
+      "role": "illumination"
+    },
+    {
+      "id": "maximos-love4-083",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0275",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "Amma Syncletica, a fourth-century Desert Mother of Alexandria who gave away her inheritance and lived in a tomb outside the city, speaks in the alphabetical collection of the Sayings of the Desert Fathers. St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh, writes in the fifty-first of his Ascetical Homilies. St Symeon the New Theologian (949–1022), abbot of St Mamas in Constantinople, writes in his Practical and Theological Texts in the Philokalia. St Maximos the Confessor (about 580–662) writes in his Four Hundred Texts on Love. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks through the book of his disciple Archimandrite Sophrony. A passion, in the Fathers, is a sinful impulse that has taken hold of a person and drives him against his own good; the beguiling materiality of which St Symeon speaks is the pull of passing things on our changeable nature.",
+  "meditation": {
+    "meanings": {
+      "ward-syncletica-013": "We should not hate the person who grieves us, for the devil is the real wrongdoer; we may hate the sickness but never the sick person.",
+      "isaac-hom-051-28": "Since we are all laden with guilt, we must not hate the sinner but hate his sins and weep and pray for him, imitating Christ, who interceded for sinners instead of being angry with them.",
+      "symeon-practical-061": "When we see someone overwhelmed by a passion we should loathe the passion and not the person, and have even more compassion for him, since we too may be tempted in the same way.",
+      "maximos-love4-083": "If someone vilifies us we should hate the vilification and the demon behind it, not the man, and keep the commandment by helping him in any way we can.",
+      "silouan-p0275": "The Holy Spirit teaches us to love our enemies and pity them as our own children, while those who wish torment on their enemies have not learnt divine love."
+    },
+    "paragraphs": [
+      "Amma Syncletica asks a question and answers it with a physician's eye. Why hate the man who has grieved you? It is not he who has done the wrong, but the devil. Hate the sickness, she says, but not the sick person. St Isaac adds why we have no ground to hate: we are all laden with guilt. Even when for God's sake you must oppose a sinner, weep over him; hate his sins and pray for him, that you may imitate Christ, who was not angry with sinners but interceded for them. St Symeon the New Theologian looks at the passion from within. When you see someone overwhelmed by a passion, loathe the passion that fights against him, not the man; and if he is mastered by it, have even greater compassion for him, for you too may be tempted, subject as you are to the same weaknesses. St Maximos makes it concrete for the moment of insult. Has someone vilified you? Hate the vilification and the demon that prompted it, not the man; if you hate him, you have broken the commandment, and what he did in word you do in deed. Show love instead, and help him in any way you can, that you may deliver him from evil. St Silouan names the source of such a heart. The Holy Spirit teaches us to love our enemies, so that the soul pities them as if they were her own children. Those who wish torment on their enemies, he says, think so because they have not learnt divine love from the Holy Spirit; whoever has learnt it sheds tears for the whole world.",
+      "Amma Syncletica's image comes from the Lord's own answer to those who grumbled that He ate with sinners: [[s1]]. He did not hate the sick; He came to them. The psalmist gives the ground of St Symeon's compassion: [[s2]]. God remembers what we are made of, and is patient with us. We who are made of the same dust are asked to look at one another in the same way.",
+      "It is easy to hate someone when we know only the worst thing they have done: the driver who cut us up, the public figure in the news, the neighbour who complained. St Maximos's counsel, to hate the thing and help the person, can begin with one quiet prayer for them, as for someone who is ill."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 5:31",
+        "tr": "rsv",
+        "quote": "Those who are well have no need of a physician, but those who are sick",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 102:14",
+        "tr": "brenton",
+        "quote": "For he knows our frame: remember that we are dust",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whose sin have I confused with the person today, and can I pray for them as for someone who is ill?",
+  "coherence": {
+    "agreement": "We may hate sin and the devil who drives it, but never the person, for we are all guilty and may be tempted the same way; Christ interceded for sinners, and the Spirit teaches us to pity even enemies like our own children.",
+    "roles": {
+      "core": "Amma Syncletica gives the teaching: hate the sickness, not the sick person.",
+      "deepening": "St Isaac deepens it: we are all laden with guilt; hate the sin, pray for the sinner, as Christ interceded for sinners.",
+      "illumination": "St Symeon lights it from our own weakness: have more compassion on one mastered by passion, for you too may be tempted.",
+      "application": "St Maximos gives the practice: when vilified, hate the vilification and the demon, and help the man.",
+      "encouragement": "St Silouan encourages: the Spirit teaches us to love enemies so that we pity them as our own children."
+    },
+    "no_distortion": "'Hatred' in all is hatred of a neighbour, forbidden; what may be hated is sin and the demon. 'Desire' in Symeon is passion (desire-lust); 'hell' in Silouan is eternal torment wished on enemies by those without love.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on distinguishing sin from sinner.",
+        "agreement": "Consistent.",
+        "progression": "Maxim, reason, humility, practice, the Spirit's gift.",
+        "voices": "Egypt, Syria, two Byzantines, modern.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: hate the sin, not the sinner.",
+        "agreement": "Hatred is of neighbour throughout; consonant.",
+        "progression": "Somewhat repetitive (four restate 'hate the passion, not the man'), though Symeon adds compassion and Maximos adds help; Silouan's close lifts it.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 275 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Symeon Practical Texts 61 is by the New Theologian (1-118), as credited; Silouan's 'hell' is eternal torment, not denied. Sin/sinner distinction consistent across all five. No changes. Verses: Lk 5:31 RSV; Ps 102:14 Brenton (103:14) - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

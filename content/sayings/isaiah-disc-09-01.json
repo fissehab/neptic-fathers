@@ -1,0 +1,60 @@
+{
+  "id": "isaiah-disc-09-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 9,
+    "paragraph": null,
+    "abba": null,
+    "label": "9"
+  },
+  "excerpt": {
+    "text": "Think to yourself daily, 'I only have this day to do something in this world', and you will not sin before God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 96,
+      "pdf": 98,
+      "scheme": "printed",
+      "printed_end": 96
+    }
+  },
+  "source_note": null,
+  "teaching": "Tell yourself daily that you have only this one day to act in this world, and you will not sin.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "memory",
+    "eternal-life"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

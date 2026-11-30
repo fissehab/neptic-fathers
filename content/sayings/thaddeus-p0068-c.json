@@ -1,0 +1,62 @@
+{
+  "id": "thaddeus-p0068-c",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 1, “On Thoughts”"
+  },
+  "excerpt": {
+    "text": "If we are united with the Lord with a heart full of faith, the power of Grace works in us. But if we have not yet cleansed ourselves from pride and still feel offended and angered when others say unkind words to us, then the power of God in us is diminishing.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 68,
+      "pdf": 68,
+      "scheme": "pdf-edition",
+      "printed_end": 68
+    }
+  },
+  "source_note": null,
+  "teaching": "Grace works in a heart united to the Lord in faith, but pride and taking offence diminish God's power in us.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "deepening",
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "grace",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

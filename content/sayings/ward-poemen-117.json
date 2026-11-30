@@ -1,0 +1,57 @@
+{
+  "id": "ward-poemen-117",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 117,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 117"
+  },
+  "excerpt": {
+    "text": "A brother asked Abba Poemen, 'What is a hypocrite?' The old man said to him, 'A hypocrite is he who teaches his neighbour something he makes no effort to do himself.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 184,
+      "pdf": 218,
+      "scheme": "printed",
+      "printed_end": 184
+    }
+  },
+  "source_note": null,
+  "teaching": "A hypocrite teaches his neighbour what he does not try to do himself.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "hypocrisy"
+  ],
+  "day_themes": [
+    "pride-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

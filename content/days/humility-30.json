@@ -1,0 +1,138 @@
+{
+  "id": "humility-30",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Insulted, He Kept Silence",
+  "theme": "humility",
+  "day_theme": "bearing-wrongs",
+  "sayings": [
+    {
+      "id": "isaac-hom-005-09",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-08-23",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-moses-003",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0149",
+      "role": "application"
+    },
+    {
+      "id": "ward-john-dwarf-042",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. St John Climacus, abbot of Mount Sinai in the seventh century, describes the stages of patience in The Ladder of Divine Ascent. St Moses the Black, an Ethiopian who had been a robber before he became a monk of Scetis, and who died about 407, is remembered in the Sayings of the Desert Fathers; here the elders insult him at a council to test him. Elder Thaddeus of Vitovnica (1914-2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives. St John the Dwarf, a monk of Scetis of the late fourth and fifth centuries, speaks to his brother in the same collection. A council at Scetis was a gathering of the monks to settle a matter together.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-005-09": "To bear accusations against oneself with humility is the summit of virtue, so great and so hard that the angels marvel at it.",
+      "climacus-ladder-08-23": "Patience begins by accepting dishonour with pain, grows into freedom from pain, and is perfected when dishonour is counted as praise.",
+      "ward-moses-003": "Despised by the elders to test him, Moses felt the grief of the insult and still kept silence.",
+      "thaddeus-p0149": "It is better to bear an insult than to give one, for bearing it we keep our peace, while giving it robs our conscience of peace.",
+      "ward-john-dwarf-042": "Even if men despise us completely, we may rejoice that we are honoured in the sight of God."
+    },
+    "paragraphs": [
+      "St Isaac speaks of this virtue in the highest terms. The man who endures accusations against himself with humility has reached perfection; the holy angels marvel at him, for no other virtue is so great or so hard. St John Climacus shows that it is reached step by step. Its beginning is to accept dishonour with sorrow and bitterness of soul; its middle is to be free from pain; its perfection, if that is possible, is to regard dishonour as praise. He blesses all three: let the first rejoice, let the second be strong, and blessed is the third. St Moses the Black lets us see the virtue in a man. At a council in Scetis the fathers treated him with contempt to test him, asking why this black man came among them, and he kept silence. Afterwards they asked whether it had grieved him. He answered honestly that he had been grieved, but had kept silence. His silence was not the absence of feeling; he felt the wound and still did not answer. Elder Thaddeus gives the reason in the simplest words: it is better to be insulted than to insult, for if we bear an insult we can still keep our peace, but if we insult another our conscience gives us none. St John the Dwarf gives the hope: even if we are entirely despised in the eyes of men, let us rejoice that we are honoured in the sight of God.",
+      "David, when those who sought his hurt spoke against him, kept the same silence as Moses: [[s1]]. And the Apostle Paul describes the paradox that John the Dwarf announces, the life of those who are dishonoured among men and yet held fast by God: [[s2]]. The grief is real, as Moses admitted. But it is not the last word.",
+      "A slight from a relative at a family table, a joke at our expense at work, a message that wounds: in such moments the tongue is quick. To feel the hurt and still say nothing, and then to bring it to God in prayer, is already the first stage of patience that Climacus describes."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 37:13",
+        "tr": "brenton",
+        "quote": "But I, as a deaf man, heard not; and was as a dumb man not opening his mouth",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "2 Cor 6:10",
+        "tr": "rsv",
+        "quote": "as sorrowful, yet always rejoicing; as poor, yet making many rich; as having nothing, and yet possessing everything",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "If I am slighted or insulted today, can I feel the hurt and still keep silence, offering it to God?",
+  "coherence": {
+    "agreement": "To endure accusation humbly is the summit of virtue; patience grows from bitter acceptance to counting dishonour as praise, as Moses felt the insult and kept silence; better to be insulted than to insult, for those despised by men are honoured by God.",
+    "roles": {
+      "core": "St Isaac states it: whoever endures accusation with humility has reached perfection; no virtue is so great or so hard.",
+      "deepening": "Climacus gives the degrees: first to accept dishonour with bitterness, then to be free of pain, then to count dishonour as praise.",
+      "illumination": "Abba Moses illuminates it: scorned at the council for his colour, he was grieved but kept silence.",
+      "application": "Elder Thaddeus applies it: it is better to be insulted than to insult, for bearing insult keeps our peace.",
+      "encouragement": "Abba John encourages: even if we are wholly despised by men, let us rejoice that we are honoured by God."
+    },
+    "no_distortion": "'Silence' in Moses is the virtue of restraint (silence-virtue), not sullen resentment; he admits the grief.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about bearing insult.",
+        "agreement": "Consistent; Moses's honest grief fits Climacus's first degree.",
+        "progression": "Summit, degrees, story, practice, consolation.",
+        "voices": "5 different Fathers; 4 era buckets (egyptian-desert, modern, sinai-palestine, syriac).",
+        "fit": "Sayings of comparable tone, 224 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All are about bearing insult humbly.",
+        "agreement": "Consonant; Moses's silence is the virtue sense.",
+        "progression": "Statement, three stages of patience, Moses's story, Thaddeus's counsel, John the Dwarf's consolation: a clean arc.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Even tone; 29-65 words, 224 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Isaac Hom. 5, Ladder 8.23 (three stages of patience), Moses the Black (Moses 3, grieved yet silent; insult handled with care), Thaddeus, John the Dwarf 42. Verses checked: Ps 37:13 Brenton (deaf and dumb, not opening his mouth; v.14 in the VPL file), 2 Cor 6:10 RSV. Changed: David 'prays as Moses kept silence' to 'kept the same silence as Moses' (the verse is a statement, not a petition); 'the first step of Climacus's ladder' to 'the first stage of patience that Climacus describes' (avoids confusion with the Ladder's Steps).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

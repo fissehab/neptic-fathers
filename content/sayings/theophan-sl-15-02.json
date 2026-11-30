@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-15-02",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 15"
+  },
+  "excerpt": {
+    "text": "The very same prayers, which are not from our heart, but which come only from our head and tongue, do not produce a ray which rises to heaven, and they are not audible there. Those are not even prayers, but only prayer-like modes.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 85,
+      "pdf": 87,
+      "scheme": "printed",
+      "printed_end": 85
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayers said only with the head and tongue, not from the heart, do not rise to God and are not true prayer.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "prayer-of-the-heart",
+    "heart"
+  ],
+  "day_themes": [
+    "prayer-of-the-heart",
+    "attention-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

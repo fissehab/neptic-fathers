@@ -1,0 +1,63 @@
+{
+  "id": "maximos-love4-062",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 62,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.62"
+  },
+  "excerpt": {
+    "text": "He who has been granted the grace of spiritual knowledge and yet harbors resentment, rancor or hatred for anybody, is like someone who lacerates his eyes with thorns and thistles. Hence knowledge must be accompanied by love.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 108,
+      "pdf": 338,
+      "scheme": "printed",
+      "printed_end": 108
+    }
+  },
+  "source_note": null,
+  "teaching": "Spiritual knowledge with resentment or hatred is like tearing one's eyes with thorns; knowledge needs love.",
+  "senses": {
+    "hatred": "hatred-of-neighbour",
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "rancor-excludes-love",
+    "spiritual-knowledge"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

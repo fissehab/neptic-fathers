@@ -1,0 +1,63 @@
+{
+  "id": "mark-law-015",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-law",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "15"
+  },
+  "excerpt": {
+    "text": "Do not grow conceited if you shed tears when you pray. For it is Christ who has touched your eyes and given you spiritual sight.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 111,
+      "pdf": 70,
+      "scheme": "printed",
+      "printed_end": 111
+    }
+  },
+  "source_note": null,
+  "teaching": "Tears in prayer are Christ's gift opening our sight, so they are no ground for conceit.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "humility"
+  ],
+  "subthemes": [
+    "tears",
+    "hiding-virtue"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "humility-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

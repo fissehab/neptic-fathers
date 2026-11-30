@@ -1,0 +1,138 @@
+{
+  "id": "passions-virtues-42",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The one who provokes us is our teacher",
+  "theme": "passions-virtues",
+  "day_theme": "anger-and-meekness",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-29-p0211",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0081-c",
+      "role": "deepening"
+    },
+    {
+      "id": "silouan-p0317-b",
+      "role": "illumination"
+    },
+    {
+      "id": "evagrios-prayer-012",
+      "role": "application"
+    },
+    {
+      "id": "mark-law-114",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Ignatius Brianchaninov (1807–1867), the Russian bishop who gathered the Fathers' teaching for monks of his own day, writes in The Arena; he has just quoted the Scriptures, where the Lord says that He rebukes and chastens those He loves, and he asks why rebuke is joined to trial. Rebuke here means exposure, being shown to oneself as one truly is. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, answers a question on how to keep one's peace under a bad-tempered superior, in writings gathered by his disciple Archimandrite Sophrony. Evagrios the Solitary (c. 345–399), a monk of the Egyptian desert, writes in On Prayer. St Mark the Monk, an ascetic writer of the early fifth century, writes in On the Spiritual Law in the Philokalia. Despondency is the heaviness of soul that loses heart and hope.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-29-p0211": "Every trial exposes the passions hidden in the heart, so that a man who thought himself calm discovers anger, sorrow, despondency, pride and unbelief when trouble comes.",
+      "thaddeus-p0081-c": "Unless we humble ourselves the Lord will keep humbling us, using someone to provoke our anger until we learn to stay calm and peaceful.",
+      "silouan-p0317-b": "A bad-tempered man suffers from an evil spirit because of his pride, and the one under him should pray for his sick soul; then the Lord, seeing his patience, will forgive him and give him unceasing prayer.",
+      "evagrios-prayer-012": "When temptation or contentiousness stirs us to anger, we should remember our prayer and how we will be judged for it, and the disturbance will subside at once.",
+      "mark-law-114": "When harmed or insulted, we should look not at the present but to the future, and we will find that the one who wronged us has brought us much good in this life and the next."
+    },
+    "paragraphs": [
+      "St Ignatius explains why Scripture joins rebuke to trial. Every affliction discloses the passions hidden in the heart and sets them in motion. Until trouble comes, a man imagines himself calm and peaceful; when it comes, passions he did not know he had rise up and make themselves felt, above all anger, sorrow, despondency, pride and unbelief. Elder Thaddeus sees the Lord's hand in the one who provokes us. The Holy Fathers say that unless we humble ourselves, the Lord will not stop humbling us; He will use someone to provoke our anger, and go on doing so until we learn to remain calm and peaceful when provoked. St Silouan looks at the one who provokes. A bad-tempered man is himself suffering at the hands of an evil spirit, because of his pride; the one who serves under him should realise this and pray for his superior's sick soul, and the Lord, seeing his patience, will grant him forgiveness of his sins and prayer without ceasing. Evagrios gives the practice for the moment itself. Whenever a temptation or a feeling of contentiousness comes over you, rousing you to anger or a senseless word, remember your prayer and how you will be judged concerning it, and at once the disorderly movement within you will subside. St Mark gives the long view. When you are harmed, insulted or persecuted, do not think of the present but wait for the future, and you will find that the one who did it has brought you much good, in this life and the next.",
+      "When King David fled from his son Absalom, Shimei came out to curse him and throw stones, and David would not let his men silence him: [[s1]]. God did not will Shimei's malice, which was his own sin; He permitted it, and David accepted it as a humbling from His hand, hoping that the Lord would look on his affliction and return him good for that day's cursing. So too Elder Thaddeus: God makes no one wicked, but uses another's provocation for our healing. The psalm gives the thanksgiving St Mark promises: [[s2]].",
+      "Most of us know who our teacher is: the neighbour who complains, the manager who corrects us in front of others, the relative who knows exactly what to say. St Silouan asks us to see that person as one who also suffers, and to pray for him. It does not make the provocation pleasant. It turns it into a lesson, and the lesson into a gift."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "2 Kgdms 16:11",
+        "tr": "brenton",
+        "quote": "let him curse, because the Lord has told him",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 118:71",
+        "tr": "brenton",
+        "quote": "It is good for me that thou hast afflicted me; that I might learn thine ordinances",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When someone provokes me today, will I remember my prayer and pray for them instead of answering in anger?",
+  "coherence": {
+    "agreement": "Trials and provoking people reveal the anger hidden in us, and God uses them to teach us calm; borne patiently, they do us great good.",
+    "roles": {
+      "core": "St Ignatius gives the core: affliction discloses passions hidden in the heart, above all anger, that we did not know were there.",
+      "deepening": "Elder Thaddeus deepens it: unless we humble ourselves, the Lord will use someone to provoke us until we learn to stay calm.",
+      "illumination": "St Silouan's example: a bad-tempered superior is himself suffering; the subordinate should pray for him, and the Lord rewards his patience.",
+      "application": "Evagrios gives the practice: when anger rises, remember your prayer and how you will be judged, and the movement subsides.",
+      "encouragement": "St Mark encourages: when wronged, look to the future and you will find the one who harmed you has done you much good."
+    },
+    "no_distortion": "'Anger' throughout is the passion revealed by provocation.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about provocation as a teacher.",
+        "agreement": "Consistent.",
+        "progression": "Principle, providence, example, practice, hope.",
+        "voices": "Five Fathers, three buckets, two moderns.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "The provoker as teacher: a distinct angle in the run.",
+        "agreement": "Anger is passion.",
+        "progression": "Ignatius, Thaddeus, Silouan's bad-tempered superior, Evagrios's practice, Mark's 'wait for the future'.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 235 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. 2 Kgdms 16:11 (Brenton), Ps 118:71 (Brenton). 2 Kgdms 16:5-12 read in Brenton: added that God permitted and did not will Shimei's sin, that David took it as a humbling and hoped (v. 12) for good in return (linking St Mark); Thaddeus's \"He will use someone\" read in the same sense of permission. Arena ch. 29 (PDF 211) context verified (Rev 3:19 / Heb 12:5 just quoted; rebuke = exposure). Silouan (PDF 327) answers a query about a bad-tempered superior, as stated. Fixed in place.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gregorys-prayer-005",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "A ship has no need of oars when a fair wind swells the sails and drives it lightly across the salt sea of the passions. But when it is becalmed it has to be propelled by oars or towed by another boat.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 279,
+      "pdf": 1073,
+      "scheme": "printed",
+      "printed_end": 279
+    }
+  },
+  "source_note": null,
+  "teaching": "When grace fills the sails prayer moves without effort; when it is becalmed we must row with psalmody or be helped by others.",
+  "senses": {},
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "asceticism"
+  ],
+  "subthemes": [
+    "synergy",
+    "withdrawal-of-grace"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "dryness-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

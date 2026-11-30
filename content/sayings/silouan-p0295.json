@@ -1,0 +1,59 @@
+{
+  "id": "silouan-p0295",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. II, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "If you are minded to pray in your heart and are not able, repeat the words of your prayer with your lips and keep your mind on the words you are saying, as St. John Climacus explains. In time the Lord will give you interior prayer without distraction, and you will pray with ease.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 295,
+      "pdf": 305,
+      "scheme": "printed",
+      "printed_end": 295
+    }
+  },
+  "source_note": null,
+  "teaching": "If you cannot yet pray in the heart, say the words aloud with attention; in time God gives inner prayer.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "attention",
+    "prayer-of-the-heart"
+  ],
+  "day_themes": [
+    "attention-in-prayer",
+    "jesus-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

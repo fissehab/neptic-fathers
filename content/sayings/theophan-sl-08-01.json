@@ -1,0 +1,60 @@
+{
+  "id": "theophan-sl-08-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 8"
+  },
+  "excerpt": {
+    "text": "Indeed, if we were to examine a little more stringently, we would find that every one of our disturbances and pains of the heart are from the passions. These evil passions, when they are satisfied, give joy, but it is short-lived; and when they are not satisfied, but, on the contrary meet with opposition, then they give rise to long and unbearable grief.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 59,
+      "pdf": 61,
+      "scheme": "printed",
+      "printed_end": 59
+    }
+  },
+  "source_note": null,
+  "teaching": "Every disturbance and pain of the heart comes from the passions, whose joys are brief and whose frustration breeds long grief.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "chain-of-passions",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "dispassion",
+    "inner-peace"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

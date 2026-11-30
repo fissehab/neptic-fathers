@@ -1,0 +1,61 @@
+{
+  "id": "peter-treasury-p0202-b",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-treasury",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Spurious Knowledge"
+  },
+  "excerpt": {
+    "text": "For the more we pray for those who slander and accuse us, the more God pacifies those who bear enmity towards us and also gives us peace through our pure and persistent prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 202,
+      "pdf": 754,
+      "scheme": "printed",
+      "printed_end": 202
+    }
+  },
+  "source_note": null,
+  "teaching": "The more we pray for those who slander us, the more God calms our enemies and gives us peace.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "prayer-for-others",
+    "reconciliation"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": "Begins with 'For', the true start of the sentence; it names its own subject and needs no antecedent.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

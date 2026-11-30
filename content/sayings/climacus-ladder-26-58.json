@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-26-58",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 58,
+    "abba": null,
+    "label": "Step 26, Summary 58"
+  },
+  "excerpt": {
+    "text": "Many have soon obtained forgiveness, but no one has obtained dispassion quickly; this needs considerable time, and love, and longing, and God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 110,
+      "pdf": 110,
+      "scheme": "pdf-edition",
+      "printed_end": 110
+    }
+  },
+  "source_note": null,
+  "teaching": "Forgiveness may come quickly, but dispassion takes long time, love, longing and God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "what-dispassion-is",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "dispassion",
+    "patience"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

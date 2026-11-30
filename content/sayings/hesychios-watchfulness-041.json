@@ -1,0 +1,60 @@
+{
+  "id": "hesychios-watchfulness-041",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 41,
+    "paragraph": null,
+    "abba": null,
+    "label": "41"
+  },
+  "excerpt": {
+    "text": "The more the rain falls on the earth, the softer it makes it; similarly, Christ's holy name gladdens the earth of our heart the more we call upon it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 169,
+      "pdf": 117,
+      "scheme": "printed",
+      "printed_end": 169
+    }
+  },
+  "source_note": null,
+  "teaching": "As rain softens the earth, calling on Christ's name gladdens the heart the more we use it.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "name-of-jesus",
+    "jesus-prayer"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "name-of-jesus"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

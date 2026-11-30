@@ -1,0 +1,139 @@
+{
+  "id": "passions-virtues-24",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Anger outweighs even raising the dead",
+  "theme": "passions-virtues",
+  "day_theme": "anger-and-meekness",
+  "sayings": [
+    {
+      "id": "ward-agathon-019",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-15-08",
+      "role": "deepening"
+    },
+    {
+      "id": "symeon-practical-031",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-poemen-034",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0083-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Abba Agathon, a Desert Father of Scetis in the late fourth century, renowned for his self-control and silence, speaks in the alphabetical collection of the Sayings of the Desert Fathers. Abba Nesteros, an elder of the Egyptian desert, speaks in the fifteenth of St John Cassian's Conferences, on the gifts of God; he has just taught that a holy man is to be admired not for his miracles but for the beauty of his life and his love. St Symeon the New Theologian (949–1022), abbot of St Mamas in Constantinople, writes in his Practical and Theological Texts in the Philokalia; the ancient serpent is the devil who deceived Adam and Eve. Abba Poemen, the fifth-century elder of Scetis, answers a brother's question about St Paul's words to the Thessalonians on not repaying evil for evil. Elder Thaddeus of Vitovnica (1914–2003), a Serbian spiritual father, speaks in Our Thoughts Determine Our Lives, recalling a teaching of the Holy Fathers.",
+  "meditation": {
+    "meanings": {
+      "ward-agathon-019": "An angry man is not acceptable to God, even if he were to raise the dead.",
+      "cassian-conf-15-08": "It is a greater wonder to root out one's own passions, to restrain anger by patience and to drive gloom from one's own heart than to cast out demons or heal the sickness of others.",
+      "symeon-practical-031": "Bitterness at an insult shows that the ancient serpent is still in our breast, and quiet endurance weakens it while a sharp reply feeds it.",
+      "ward-poemen-034": "Passion works in four stages, in the heart, the face, words and deeds, so we stop it at the earliest stage we can, and if we have begun to speak we cut the conversation short.",
+      "thaddeus-p0083-b": "The Fathers say that one born meek has his reward, but one born quick-tempered who learns meekness through humility receives a far greater reward."
+    },
+    "paragraphs": [
+      "Abba Agathon gives the teaching in one startling line: a man who is angry, even if he were to raise the dead, is not acceptable to God. He does not mean that God turns away from those who struggle with a quick temper, as Elder Thaddeus will show; he means that no outward wonder can stand in for a heart at peace with its neighbour. Abba Nesteros goes deeper and turns the scale the other way. It is a greater miracle to root out one's own passions than to cast unclean spirits out of others, a grander sign to restrain the fierce passion of anger by patience than to command the powers of the air, a greater thing to drive gloom from one's own heart than to cure another's fever. The true wonder is hidden and inward. St Symeon shows where the anger lives. Whoever suffers bitterly when slighted or insulted should recognise that he still harbours the ancient serpent in his breast. Quiet endurance or a humble reply weakens it; an acrimonious answer gives it strength to pour its venom into the heart. Abba Poemen gives a practical map of the passion's path, in four stages: first in the heart, then in the face, then in words, and last in deeds. Purify the heart and it will not reach the face; if it reaches the face, do not speak; if you have spoken, cut the conversation short, so as not to render evil for evil. Elder Thaddeus ends with consolation for those born with a quick temper. The Holy Fathers say that the one born meek has already received his reward, but the one who learns meekness through humility will receive a great reward indeed.",
+      "The wise man of Proverbs measures victory as Abba Nesteros does: [[s1]]. The city taken by storm is visible to all; the temper governed is seen by God alone, and He counts it the greater. St Paul, listing what love is before all gifts and wonders, begins here: [[s2]]. Patience with our neighbour is not a small virtue on the way to great ones; it is the first mark of love."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Prov 16:32",
+        "tr": "brenton",
+        "quote": "A man slow to anger is better than a strong man; and he that governs his temper better than he that takes a city",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Cor 13:4",
+        "tr": "rsv",
+        "quote": "Love is patient and kind",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "At which of Abba Poemen's four stages can I stop my anger today: heart, face, words or deeds?",
+  "coherence": {
+    "agreement": "Anger cancels even miracles before God, while restraining it is the greater wonder; it must be stopped at heart, face or tongue.",
+    "roles": {
+      "core": "Abba Agathon gives the core: an angry man, even if he raised the dead, is not acceptable to God.",
+      "deepening": "Abba Nesteros deepens it: it is a greater sign to restrain anger by patience than to command the powers of the air.",
+      "illumination": "St Symeon lights it: bitterness at an insult shows the ancient serpent still in our breast; quiet endurance weakens it.",
+      "application": "Abba Poemen gives the practice: passion moves from heart to face to words to deeds; stop it at the earliest stage you can.",
+      "encouragement": "Elder Thaddeus encourages: the quick-tempered who learn meekness through humility receive a greater reward than the naturally meek."
+    },
+    "no_distortion": "'Anger' in all five is the passion against a neighbour.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about the gravity of anger and its overcoming.",
+        "agreement": "Consistent.",
+        "progression": "Principle, degree, image, practice, hope.",
+        "voices": "Five Fathers, three buckets, one modern.",
+        "fit": "Nesteros and Poemen are long, Agathon short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Anger outweighs spiritual achievement: a distinct angle.",
+        "agreement": "Consonant.",
+        "progression": "Agathon, Nesteros (whose comparison also covers lust and gloom), Symeon's serpent, Poemen's four stages, Thaddeus's reward for acquired meekness.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "327 words; Poemen 98, Nesteros 89."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five sayings in full and checked each credited Father against the stage records; context note, meanings, meditation and question checked against the sayings. Cassian Conf. 15.7-8 (pdf 454-456) read: Nesteros has just said a holy man is commended '…' and love, as the context says; ranking inner victory above miracles is his own teaching. Symeon text 31 is the New Theologian'…'s '…' added a sentence that he does not mean God turns from those who struggle with a quick temper (Thaddeus' saying), but that no outward wonder can stand in for a heart at peace, so the hyperbole cannot wound. Verses: Prov 16:32 (Brenton), 1 Cor 13:4 (RSV), fit.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W7",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T3",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

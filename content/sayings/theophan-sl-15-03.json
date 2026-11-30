@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-15-03",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 15"
+  },
+  "excerpt": {
+    "text": "A humble soul is always bright. The darkening of the soul begins when it begins to think about itself a lot, for such a thing is of the dark forces.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 86,
+      "pdf": 88,
+      "scheme": "printed",
+      "printed_end": 86
+    }
+  },
+  "source_note": null,
+  "teaching": "A humble soul stays bright; darkness begins when the soul becomes absorbed in thinking about itself.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-opinion",
+    "pride-of-mind"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "pride-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

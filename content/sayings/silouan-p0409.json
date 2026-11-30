@@ -1,0 +1,58 @@
+{
+  "id": "silouan-p0409",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 14,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XIV, “Concerning Monks”"
+  },
+  "excerpt": {
+    "text": "Myself, I am not worthy to be called a monk. I have spent over forty years in the monastery and count myself among those at the start of their novitiate; but I know monks who live close to God and to the Mother of God. The Lord is so close to us — closer than the air we breathe.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 409,
+      "pdf": 419,
+      "scheme": "printed",
+      "printed_end": 409
+    }
+  },
+  "source_note": null,
+  "teaching": "After forty years Silouan counts himself a beginner, yet knows the Lord is closer to us than the air we breathe.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "nearness-of-god",
+    "self-abasement"
+  ],
+  "day_themes": [
+    "humility-of-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

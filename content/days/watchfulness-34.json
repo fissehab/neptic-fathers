@@ -1,0 +1,140 @@
+{
+  "id": "watchfulness-34",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Remembrance of Death, Root of the Virtues",
+  "theme": "watchfulness",
+  "day_theme": "remembrance-of-death",
+  "sayings": [
+    {
+      "id": "philotheos-watchfulness-038",
+      "role": "core"
+    },
+    {
+      "id": "hesychios-watchfulness-155",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-sarah-006",
+      "role": "illumination"
+    },
+    {
+      "id": "isaiah-disc-09-01",
+      "role": "application"
+    },
+    {
+      "id": "theophan-sl-31-03",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Philotheos, a monk of the monastery of the Burning Bush on Mount Sinai, probably of the ninth or tenth century, writes in his Forty Texts on Watchfulness. St Hesychios the Priest, linked by tradition with the same monastery and of uncertain date, writes in On Watchfulness and Holiness; both works are in the Philokalia. Amma Sarah, a Desert Mother of fourth- or fifth-century Egypt, speaks in the Sayings of the Desert Fathers. Abba Isaiah (died about 490), a monk of Scetis who later lived as a recluse near Gaza, writes in his Ascetic Discourses. St Theophan the Recluse (1815–1894), a Russian bishop and recluse, writes in The Spiritual Life. The remembrance of death is the ancient practice of keeping one's own end and the judgment before the mind, in hope; the twofold fear of God is the fear of the beginner and the perfect fear that is one with love.",
+  "meditation": {
+    "meanings": {
+      "philotheos-watchfulness-038": "Vivid mindfulness of death embraces many virtues, begetting grief for sin, self-control, prayer and tears, guarding of the heart, detachment, attentiveness and discrimination, and through these the twofold fear of God.",
+      "hesychios-watchfulness-155": "We should remember death as constantly as we breathe, for it displaces cares and vanities, guards the intellect, and gives unceasing prayer and hatred of sin.",
+      "ward-sarah-006": "Amma Sarah placed death before her eyes each time she put out her foot to climb the ladder.",
+      "isaiah-disc-09-01": "If we tell ourselves each day that we have only this day to do something in this world, we will not sin before God.",
+      "theophan-sl-31-03": "Remembrance of death does not poison life but teaches us to keep from what poisons it, and if we remembered death a little more there would be less confusion in our lives."
+    },
+    "paragraphs": [
+      "St Philotheos of Sinai calls vivid mindfulness of death a gathering of many virtues. It begets grief for sin and promotes self-control in all things; it reminds us of hell and is the mother of prayer and tears; it brings guarding of the heart and detachment from material things, attentiveness and discrimination; and these in turn produce the twofold fear of God. St Hesychios goes deeper into why. The remembrance of death displaces all cares and vanities, and so lets us guard the intellect; it gives unceasing prayer and hatred of sin, and is a source of almost every virtue. We should therefore use it, if we can, as we use our own breathing. Amma Sarah shows the same truth in one image from the desert: as she puts out her foot to climb the ladder, she places death before her eyes. Every rung is taken in its light. Abba Isaiah gives a practice anyone can keep: say to yourself each day, I have only this day to do something in this world, and you will not sin before God. St Theophan answers the fear that this will darken life. Remembrance of death does not poison life; it teaches us to keep away from what does poison it, and if we remembered death a little more, there would be less confusion in our lives, both personal and shared.",
+      "David prayed for this very knowledge: [[s1]]. To know our end is to see what we lack, and so to begin asking God for it. St Paul gives the other side, the hope that keeps this remembrance from turning into dread: [[s2]]. Abba Isaiah's one day is this day of salvation. It is short, and it is enough, because God's help is given in it.",
+      "In a household or an office this remembrance need not be spoken of. It shows itself in small ways: making peace before the day ends, not putting off a kindness, holding our plans a little more lightly. As St Theophan says, it clears away confusion and leaves what is needful."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 38:4",
+        "tr": "brenton",
+        "quote": "O Lord, make me to know mine end, and the number of my days, what it is; that I may know what I lack",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "2 Cor 6:2",
+        "tr": "rsv",
+        "quote": "Behold, now is the acceptable time; behold, now is the day of salvation.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "If I had only this one day to do something in this world, what would I no longer put off?",
+  "coherence": {
+    "agreement": "Mindfulness of death is a source of almost every virtue: it begets prayer, tears and watchfulness and displaces vain cares, so we set it before us at every step and live each day as if it were the only one, and it does not darken life but heals it.",
+    "roles": {
+      "core": "St Philotheos gives the teaching: vivid mindfulness of death embraces many virtues, begetting grief, self-control, prayer, tears, guarding of the heart and the fear of God.",
+      "deepening": "St Hesychios deepens it: remembering death displaces cares and vanities, guards the intellect and gives unceasing prayer; we should use it like our breathing.",
+      "illumination": "Amma Sarah gives the image: she sets death before her eyes before she climbs each rung of the ladder.",
+      "application": "Abba Isaiah gives the practice: tell yourself daily, 'I have only this day to do something in this world', and you will not sin before God.",
+      "encouragement": "St Theophan encourages: remembrance of death does not poison life but teaches us to avoid what poisons it; with it there would be less confusion in our lives."
+    },
+    "no_distortion": "'Death' is our own death remembered in the hope of judgment and eternity; 'tears' and 'fear' in Philotheos are compunction and fear of God, not despair.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about the fruit of remembering death.",
+        "agreement": "Consistent; Theophan guards against a morbid reading.",
+        "progression": "Root, its fruits, image of the ladder, daily practice, reassurance.",
+        "voices": "5 different Fathers (philotheos-sinai, hesychios, sarah, isaiah-scetis, theophan-recluse); 3 era buckets (egyptian-desert, russian-athonite, sinai-palestine).",
+        "fit": "213 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on remembrance of death as root of virtue.",
+        "agreement": "No tension.",
+        "progression": "Strong arc.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "22-62 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked Philotheos/Hesychios placement at Sinai, Isaiah d. c.490, Sarah; remembrance of death framed 'in hope'; twofold fear glossed correctly. Verses checked: Ps 38:4 (Brenton), 2 Cor 6:2 (RSV). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

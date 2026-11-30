@@ -1,0 +1,140 @@
+{
+  "id": "watchfulness-39",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Studying the Gospel With the Heart",
+  "theme": "watchfulness",
+  "day_theme": "reading",
+  "sayings": [
+    {
+      "id": "brianchaninov-arena-06-p0072",
+      "role": "core"
+    },
+    {
+      "id": "gregorys-commandments-022",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0046",
+      "role": "illumination"
+    },
+    {
+      "id": "brianchaninov-arena-07-p0075",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-048-11",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St Ignatius Brianchaninov (1807–1867), a Russian bishop and monk, speaks twice today from The Arena, his counsel for those beginning the monastic life. St Gregory of Sinai (died 1346), who taught the prayer of the heart on Mount Athos and in the Balkans, writes in On Commandments and Doctrines, in the Philokalia. Fr Matthew the Poor (1919–2006), a Coptic Orthodox monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh before withdrawing into stillness, writes in his Ascetical Homilies. When these Fathers speak of studying the Gospel they mean prayerful reading of Scripture, received into the heart and lived, not academic learning. The mysteries of the Scriptures are the hidden meanings that God Himself opens to the one who prays.",
+  "meditation": {
+    "meanings": {
+      "brianchaninov-arena-06-p0072": "We should never stop studying the Gospel or think we know it well enough, for the Lord's commandment is infinite, like the Lord who spoke it.",
+      "gregorys-commandments-022": "To seek the meaning of the commandments by study without living them is to take the shadow for the reality, for only by sharing in the truth do we share in its meaning.",
+      "matthew-prayer-p0046": "Perseverance in inward meditation on the Bible shows that true life flows in the heart, for God's word is spirit and life, while a heart that finds such meditation repellent shows hardness of spirit.",
+      "brianchaninov-arena-07-p0075": "When a good thought or impulse comes, we should not rush to act on it but stop and test it against the Gospel.",
+      "isaac-hom-048-11": "We should never approach the Scriptures without prayer, asking the Lord to let us perceive their power, for prayer is the key to understanding them."
+    },
+    "paragraphs": [
+      "St Ignatius Brianchaninov gives the teaching: never stop studying the Gospel until the end of your life, and do not think you know it well enough, even if you know it by heart. The Lord's commandments are expressed in few words, yet they are exceedingly broad; His commandment is infinite, as He who gave it is infinite. St Gregory of Sinai shows why such study can never end in mere knowledge. To try to discover the meaning of the commandments through study and reading without living by them is to mistake the shadow for the reality; only by participating in the truth do we share in its meaning. Fr Matthew the Poor adds the light of experience. Perseverance in inward meditation on the Bible is itself a sign of life flowing in the heart, since the word of God is spirit and life; a heart that finds such meditation repellent shows an impasse and a hardness of spirit. St Ignatius then gives a practice. When a good thought or a good impulse comes, stop; do not rush to carry it out, but check it with the Gospel, and see whether it agrees with the Lord's holy teaching. St Isaac gives the key to all of this: never approach the words of the Scriptures without prayer, but say, Lord, grant me to perceive the power in them; for prayer is the key to their true understanding.",
+      "The longest psalm, a whole song in praise of God's law, says what St Ignatius means: [[s1]]. Every human achievement reaches its end; the commandment never does. And the same psalm gives the prayer St Isaac teaches: [[s2]]. The eyes are unveiled not by cleverness but by God, as they were for the two disciples on the road to Emmaus, whose hearts burned within them while the risen Lord opened the Scriptures.",
+      "A Gospel kept by the bed or carried in a pocket, a few verses read slowly after a short prayer: this is enough to begin. And when a decision presses at home or at work, St Ignatius's counsel is a gentle brake. Before acting even on a good impulse, we can hold it for a moment beside the words of Christ."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 118:96",
+        "tr": "brenton",
+        "quote": "I have seen an end of all perfection; but thy commandment is very broad",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 118:18",
+        "tr": "brenton",
+        "quote": "Unveil thou mine eyes, and I shall perceive wondrous things out of thy law.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before I read Scripture today, will I first ask the Lord to let me perceive the power in it?",
+  "coherence": {
+    "agreement": "The Gospel is never exhausted and is understood only by living it; meditation on it shows the life of the heart, every impulse is to be tested against it, and prayer is the key that opens its meaning.",
+    "roles": {
+      "core": "St Ignatius gives the teaching: never stop studying the Gospel, for the Lord's commandment is infinite like the Lord who spoke it.",
+      "deepening": "St Gregory of Sinai deepens it: to seek the meaning of the commandments without living them is to mistake the shadow for the reality.",
+      "illumination": "Matthew the Poor illumines it: love of meditating on God's word is a sign of life in the heart, and aversion to it a sign of hardness.",
+      "application": "St Ignatius gives the practice: when a good thought or impulse comes, stop and check it against the Gospel before acting.",
+      "encouragement": "St Isaac encourages: never approach the Scriptures without prayer; ask, 'Lord, grant me to perceive the power in them', for prayer is the key."
+    },
+    "no_distortion": "'Study' and 'reading' mean prayerful reading of Scripture throughout, not academic learning.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about reading and living the Gospel.",
+        "agreement": "Consistent.",
+        "progression": "Lifelong study, living it, a sign of the heart, testing impulses, prayer as the key; the fourth step leans to discernment.",
+        "voices": "4 different Fathers (ignatius-brianchaninov, gregory-sinai, matthew-poor, isaac-syrian); 4 era buckets (byzantine-neptic, modern, russian-athonite, syriac).",
+        "fit": "297 words in all; lengths and tone are comparable."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on reading the Gospel with the heart.",
+        "agreement": "No tension.",
+        "progression": "Ignatius's application (check impulses with the Gospel) is a slight sideways step.",
+        "voices": "4 different Fathers, 4 era buckets; one Father appears twice",
+        "fit": "45-87 words; Ignatius twice."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Checked: two Arena sayings in non-adjacent slots; Gregory, Matthew, Isaac; reading framed as prayerful, not academic. Verses checked: Ps 118:96, Ps 118:18 (Brenton); Emmaus allusion (Lk 24:32) accurate. No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W6",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T5",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

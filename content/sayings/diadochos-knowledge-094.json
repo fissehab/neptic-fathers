@@ -1,0 +1,61 @@
+{
+  "id": "diadochos-knowledge-094",
+  "status": "published",
+  "use": "main",
+  "saint": "diadochos",
+  "speaker": null,
+  "work": "diadochos-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 94,
+    "paragraph": null,
+    "abba": null,
+    "label": "94"
+  },
+  "excerpt": {
+    "text": "As wax cannot take the imprint of a seal unless it is warmed or softened thoroughly, so a man cannot receive the seal of God's holiness unless he is tested by labors and weaknesses.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 291,
+      "pdf": 202,
+      "scheme": "printed",
+      "printed_end": 291
+    }
+  },
+  "source_note": null,
+  "teaching": "As wax takes a seal only when softened, a person receives God's holiness only when tested by labours.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "wax-and-clay",
+    "fruit-of-suffering"
+  ],
+  "day_themes": [
+    "use-of-temptations",
+    "trials-as-gifts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

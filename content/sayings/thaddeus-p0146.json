@@ -1,0 +1,60 @@
+{
+  "id": "thaddeus-p0146",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 15,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 15, “Repentance Is a Change of Life”"
+  },
+  "excerpt": {
+    "text": "For it is true that peace and joy is the greatest wealth for a Christian both in this world and the next. We all long for it. We can have many material things, we can have everything we want, but it is all in vain if we do not have peace. And peace comes from the Fountain of Peace, from the Lord.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 146,
+      "pdf": 146,
+      "scheme": "pdf-edition",
+      "printed_end": 146
+    }
+  },
+  "source_note": null,
+  "teaching": "Peace and joy are a Christian's greatest wealth; without them all possessions are vain, and true peace comes from the Lord.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "inner-peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": "'For' is a light affirming connective ('For it is true that ...'); the sentence states its own subject (peace and joy).",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

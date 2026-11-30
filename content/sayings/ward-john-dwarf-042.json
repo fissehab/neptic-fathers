@@ -1,0 +1,58 @@
+{
+  "id": "ward-john-dwarf-042",
+  "status": "published",
+  "use": "main",
+  "saint": "john-dwarf",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 42,
+    "paragraph": null,
+    "abba": "john-dwarf",
+    "label": "John the Dwarf 42"
+  },
+  "excerpt": {
+    "text": "Abba John said to his brother, 'Even if we are entirely de- spised in the eyes of men, let us rejoice that we are honoured in the sight of God.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 95,
+      "pdf": 129,
+      "scheme": "printed",
+      "printed_end": 95
+    }
+  },
+  "source_note": null,
+  "teaching": "Rejoice when despised by men, for we are honoured before God.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "indifference-to-opinion",
+    "joy"
+  ],
+  "day_themes": [
+    "bearing-wrongs"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

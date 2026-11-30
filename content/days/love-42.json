@@ -1,0 +1,140 @@
+{
+  "id": "love-42",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Overcome Evil With Good",
+  "theme": "love",
+  "day_theme": "love-of-enemies",
+  "sayings": [
+    {
+      "id": "ward-poemen-177",
+      "role": "core"
+    },
+    {
+      "id": "isaiah-disc-07-01",
+      "role": "deepening"
+    },
+    {
+      "id": "palamas-decalogue-010",
+      "role": "illumination"
+    },
+    {
+      "id": "climacus-ladder-22-15",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0377",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "Abba Poemen, the much-loved fifth-century elder of Scetis, speaks in the alphabetical collection of the Sayings of the Desert Fathers. Abba Isaiah (died about 490), a monk of Scetis who later lived as a recluse near Gaza, writes in his Ascetic Discourses; the intellect, for him as for the other Fathers, is the eye of the soul, the power by which we know God. St Gregory Palamas (1296–1359), monk of Mount Athos and archbishop of Thessalonica, writes in A New Testament Decalogue, a short rule of Christian life kept in the Philokalia. St John Climacus, abbot of Sinai in the seventh century, writes in Step 22 of The Ladder of Divine Ascent, on vainglory. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks through the book of his disciple Archimandrite Sophrony.",
+  "meditation": {
+    "meanings": {
+      "ward-poemen-177": "Wickedness is not ended by wickedness; if someone wrongs us we should do him good, and by our action destroy his wickedness.",
+      "isaiah-disc-07-01": "Three virtues give light to the intellect, thinking no evil of anyone, doing good to those who wrong us, and bearing calmly what comes, and from them grow love, peace and meekness.",
+      "palamas-decalogue-010": "If we find something lost by someone hostile to us, we should keep it safe for him, and so change him and overcome evil with good, as Christ commands.",
+      "climacus-ladder-22-15": "When we hear that a neighbour or friend has abused us, behind our back or to our face, we should show him love and praise him.",
+      "silouan-p0377": "When someone wrongs or dishonours us we should pray for him as God's creature and constrain our hearts to love our enemies, and the Lord, seeing our good will, will help us in everything."
+    },
+    "paragraphs": [
+      "Abba Poemen states the principle so simply that it is easy to miss how much it asks. Wickedness does not do away with wickedness; if someone does you wrong, do good to him, and by your action you will destroy his wickedness. Abba Isaiah shows what such good does in the one who does it. Three virtues give light to the intellect at all times: to know no evil against anyone, to do good to those who wrong you, and to bear calmly whatever comes your way. They give birth to three greater still, for knowing no evil brings love, doing good to those who wrong you produces peace, and calm endurance brings meekness. St Gregory Palamas gives an example anyone can picture. If you find something lost by a man who is hostile to you, keep it safe for him; in this way you will change him and overcome evil with good, as Christ commands. St John Climacus takes it to the hardest moment, the moment we learn what has been said about us. When you hear that your neighbour or friend has abused you behind your back, or even to your face, show him love and praise him. St Silouan asks us to put all this to the test. When a man affronts you or takes what is yours, pray for him as one of God's creatures, asking the Lord to have pity and turn his heart to repentance, and you will be aware of grace in your soul. To begin with, constrain your heart to love your enemies, and the Lord, seeing your good will, will help you in all things.",
+      "St Gregory is quoting the Apostle: [[s1]]. The Old Testament tells the same truth as a story. David, hunted by King Saul, found him at his mercy in a cave and would not harm him; he cut off only the edge of his robe, and then spoke to him. Saul wept, and said: [[s2]]. David's good did not change Saul for ever, but in that hour it disarmed his wickedness, as Abba Poemen says, and showed Saul his own heart.",
+      "St Silouan's words, to begin with, are a comfort. We are not expected to feel love before we act. The neighbour who blocks the drive, the relative who speaks badly of us, the colleague who makes the day harder: a small good done to them, and a short prayer for them, is the beginning the Lord is waiting to bless."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Rom 12:21",
+        "tr": "rsv",
+        "quote": "Do not be overcome by evil, but overcome evil with good",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "1 Kgdms 24:18",
+        "tr": "brenton",
+        "quote": "Thou art more righteous than I, for thou hast recompensed me good, but I have recompensed thee evil",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Who has wronged me recently, and what one good thing can I quietly do for them today?",
+  "coherence": {
+    "agreement": "Evil is not overcome by evil but by good done to the one who wrongs us, which brings light, peace and love, and the Lord helps whoever constrains his heart to love enemies.",
+    "roles": {
+      "core": "Abba Poemen gives the teaching: wickedness does not end wickedness; do good to the one who wrongs you.",
+      "deepening": "Abba Isaiah deepens it: doing good to those who wrong you gives light to the mind and produces peace.",
+      "illumination": "St Gregory Palamas gives an example: keep a lost thing safe for its hostile owner, and so overcome evil with good.",
+      "application": "St John Climacus gives the practice: when you hear you have been abused, show love and praise him.",
+      "encouragement": "St Silouan encourages: pray for those who wrong you, constrain your heart to love, and the Lord will help."
+    },
+    "no_distortion": "'Evil' is the wrong done to us; no ambiguous senses.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on returning good for evil.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, fruit, example, practice, promise.",
+        "voices": "Egypt, Byzantium, Sinai, modern.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: overcome evil with good.",
+        "agreement": "Consonant.",
+        "progression": "Poemen, Isaiah's three virtues, Palamas's lost article, Climacus's praise, Silouan's 'put this to the test': strong.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Even tone; 262 words, Silouan 91."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Isaiah of Scetis (d. c. 490), Palamas Decalogue quoting Rom 12:21, Climacus Step 22, Silouan. David and Saul retold accurately (1 Kgdms 24, Saul weeps). No changes. Verses: Rom 12:21 RSV; 1 Kgdms 24:18 Brenton (1 Sam 24:17) - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "climacus-ladder-08-14",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": 14,
+    "abba": null,
+    "label": "Step 8.14"
+  },
+  "excerpt": {
+    "text": "If the Holy Spirit is peace of soul, as He is said to be, and as He is in reality, and if anger is disturbance of heart, as it actually is and as it is said to be, then nothing so prevents His presence in us as anger.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 45,
+      "pdf": 45,
+      "scheme": "pdf-edition",
+      "printed_end": 45
+    }
+  },
+  "source_note": null,
+  "teaching": "Nothing so drives away the Holy Spirit, who is peace, as anger, the disturbance of the heart.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "stillness"
+  ],
+  "subthemes": [
+    "anger",
+    "peace-of-soul"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "inner-peace"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

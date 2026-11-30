@@ -40,12 +40,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import APP, CONTENT, ROOT, SITE, read_json, sha256_text  # noqa: E402
+import day_rules  # noqa: E402
 
 BASE_URL = "https://fissehab.github.io/neptic-fathers/"
 BASE_PATH = "/neptic-fathers/"
 KB = 1024
 BUDGETS = {"shell_gz": 150 * KB, "fonts": 150 * KB, "icons_precache": 40 * KB, "data_base_gz": 50 * KB,
-           "data_per_day_gz": int(2.5 * KB), "audio_meta_gz": 80 * KB, "precache_base": 320 * KB, "og": 300 * KB, "file": 5 * KB * KB}
+           "data_per_day_gz": int(2.5 * KB), "data_per_five_day_gz": 4 * KB, "audio_meta_gz": 200 * KB, "precache_base": 320 * KB, "og": 300 * KB, "file": 5 * KB * KB}
 SAYING_DROP = {"teaching", "senses", "scores", "review"}
 DAY_DROP = {"coherence", "review"}
 CSP = ("default-src 'self'; script-src 'self'{hashes}; style-src 'self'; img-src 'self' data: blob:; "
@@ -679,7 +680,7 @@ def in_thread(fn):
 
 
 SCREENSHOTS = [  # (file, css width, css height, scale, form factor, label, path or None for a day page)
-    ("screenshot-day.png", 360, 640, 3, "narrow", "A day's theme and the first of its three sayings", "day"),
+    ("screenshot-day.png", 360, 640, 3, "narrow", "A day's theme and the first of its sayings", "day"),
     ("screenshot-saying.png", 360, 640, 3, "narrow", "A single saying with its full citation", "saying"),
     ("screenshot-wide.png", 1280, 720, 1.5, "wide", "The day's reading on a wide screen", "day"),
 ]
@@ -794,13 +795,17 @@ def measure(out: Path, n_days: int) -> tuple[dict, list[str]]:
     # The recordings' records (src, sha256, duration, cues) have their own allowance (DESIGN Addendum G):
     # measured as the gzipped size they add to the content file, checked against audio_meta_gz.
     audio_meta = 0
+    n_five = 0  # five-saying days (Addendum H) have their own, larger per-day allowance
     for p in data_files:
         if p.exists() and p.name.startswith("content."):
             c = json.loads(p.read_text(encoding="utf-8"))
+            n_five = sum(1 for x in c.get("days", []) if day_rules.format_count(len(x.get("sayings") or [])) == 5)
             bare = dict(c, sayings=[dict(x, audio=None) for x in c.get("sayings", [])],
                         days=[dict(x, audio=None) for x in c.get("days", [])])
             audio_meta = max(0, gz(p.read_bytes()) - gz(dumps(bare).encode()))
-    data_budget = BUDGETS["data_base_gz"] + BUDGETS["data_per_day_gz"] * n_days + min(audio_meta, BUDGETS["audio_meta_gz"])
+    n_five = min(n_five, n_days)
+    data_budget = BUDGETS["data_base_gz"] + BUDGETS["data_per_day_gz"] * (n_days - n_five) + \
+        BUDGETS["data_per_five_day_gz"] * n_five + min(audio_meta, BUDGETS["audio_meta_gz"])
     og = [p for p in (out / "og").glob("*.png")] if (out / "og").exists() else []
     for p in og:
         if p.stat().st_size >= BUDGETS["og"]:
@@ -817,7 +822,7 @@ def measure(out: Path, n_days: int) -> tuple[dict, list[str]]:
     if icons > BUDGETS["icons_precache"]:
         errs.append(f"precached icons {icons / KB:.1f} KB (budget 40 KB)")
     if audio_meta > BUDGETS["audio_meta_gz"]:
-        errs.append(f"recorded-audio records {audio_meta / KB:.1f} KB gzipped (budget 80 KB)")
+        errs.append(f"recorded-audio records {audio_meta / KB:.1f} KB gzipped (budget 200 KB)")
     if data > data_budget:
         errs.append(f"data {data / KB:.1f} KB gzipped (budget {data_budget / KB:.1f} KB for {n_days} days)")
     if rep["precache"] > rep["precache_budget"]:
@@ -828,7 +833,7 @@ def measure(out: Path, n_days: int) -> tuple[dict, list[str]]:
 def budget_report(rep: dict) -> str:
     return (f"budgets: shell {rep['shell_gz'] / KB:.1f}/150 KB gz · fonts {rep['fonts'] / KB:.1f}/150 KB · "
             f"icons {rep['icons_precache'] / KB:.1f}/40 KB · data {rep['data_gz'] / KB:.1f}/{rep['data_budget'] / KB:.1f} KB gz "
-            f"(audio records {rep.get('audio_meta_gz', 0) / KB:.1f}/80 KB) · "
+            f"(audio records {rep.get('audio_meta_gz', 0) / KB:.1f}/200 KB) · "
             f"first install {rep['precache'] / KB:.1f}/{rep['precache_budget'] / KB:.1f} KB · "
             f"{rep['pages']} pages · {rep['og_images']} OG images · site {rep['site_bytes'] / KB / KB:.1f} MB")
 
@@ -1004,7 +1009,7 @@ process.stdout.write(JSON.stringify(buildAskIndex(content)));
         site_image = og_images.site_card(reg, out_dir=out, cache_dir=ROOT / ".cache" / "og", app_dir=app,
                                          base_url=base_url)
     if site_image:
-        site_image = dict(site_image, alt=og_images.SITE_CARD_ALT)
+        site_image = dict(site_image, alt=og_images.site_card_alt(day_rules.predominant_count(reg.days.values())))
 
     def social(title: str, description: str, url: str) -> str:
         return og_images.social_meta({"title": title, "description": description, "url": url}, site_image,

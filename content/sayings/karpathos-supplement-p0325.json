@@ -1,0 +1,64 @@
+{
+  "id": "karpathos-supplement-p0325",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-supplement",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "A Supplement to the One Hundred Texts"
+  },
+  "excerpt": {
+    "text": "When we call upon the name of our Lord Jesus Christ, it is not hard for our conscience to be made pure, and then we are no different from the prophets and the rest of the saints. For God's purpose is not that we should suffer from His anger, but that we should gain salvation through our Lord Jesus Christ, who died for us. So then, whether we are watchful in virtue or sometimes fall asleep, as is likely to happen because of our failings, yet shall we live with Christ.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 325,
+      "pdf": 226,
+      "scheme": "printed",
+      "printed_end": 325
+    }
+  },
+  "source_note": null,
+  "teaching": "Calling on Christ's name purifies the conscience, for God wills our salvation, not our punishment.",
+  "senses": {
+    "anger": "anger-righteous",
+    "watch": "watch-nepsis"
+  },
+  "roles": [
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "prayer",
+    "repentance"
+  ],
+  "subthemes": [
+    "name-of-jesus",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "jesus-prayer",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

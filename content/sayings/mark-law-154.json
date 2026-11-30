@@ -1,0 +1,59 @@
+{
+  "id": "mark-law-154",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 154,
+    "paragraph": null,
+    "abba": null,
+    "label": "154"
+  },
+  "excerpt": {
+    "text": "When you become caught up in evil talk, be angry with yourself and not with the person talking. Listening to evil also makes the messenger evil.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 107,
+      "pdf": 109,
+      "scheme": "printed",
+      "printed_end": 107
+    }
+  },
+  "source_note": null,
+  "teaching": "When drawn into evil talk, blame yourself rather than the speaker, for listening to evil makes us evil.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "idle-talk",
+    "self-accusation"
+  ],
+  "day_themes": [
+    "not-judging",
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

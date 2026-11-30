@@ -1,0 +1,64 @@
+{
+  "id": "climacus-ladder-15-60",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 60,
+    "abba": null,
+    "label": "Step 15.60"
+  },
+  "excerpt": {
+    "text": "Someone told me of an extraordinarily high degree of purity. He said: ‘A certain man, on seeing a beautiful body, thereupon glorified the Creator, and from that one look he was moved to the love of God and to a fountain of tears. And it was wonderful to see how what would have been a cause of destruction for one was for another the supernatural cause of a crown.’ If such a person always feels and behaves in the same way on similar occasions, then he has risen immortal before the general resurrection.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 62,
+      "pdf": 62,
+      "scheme": "pdf-edition",
+      "printed_end": 62
+    }
+  },
+  "source_note": null,
+  "teaching": "A pure man who sees beauty glorifies the Creator and is moved to love of God and tears.",
+  "senses": {
+    "tears": "tears-compunction",
+    "body": "body-temple"
+  },
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "love"
+  ],
+  "subthemes": [
+    "purity",
+    "creation"
+  ],
+  "day_themes": [
+    "pure-in-heart",
+    "chastity"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

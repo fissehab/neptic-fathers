@@ -1,0 +1,139 @@
+{
+  "id": "prayer-26",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "We Sin Because We Forget God",
+  "theme": "prayer",
+  "day_theme": "remembrance-of-god",
+  "sayings": [
+    {
+      "id": "theophan-sl-42-01",
+      "role": "core"
+    },
+    {
+      "id": "silouan-p0292",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0059",
+      "role": "illumination"
+    },
+    {
+      "id": "mark-law-23",
+      "role": "application"
+    },
+    {
+      "id": "gregorys-commandments-061",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Theophan the Recluse (1815–1894), a Russian bishop who lived his last years in seclusion, writes in letters gathered as The Spiritual Life and How to Be Attuned to It. St Silouan the Athonite (1866–1938), a Russian monk of the monastery of St Panteleimon on Mount Athos, speaks in writings gathered by his disciple Archimandrite Sophrony. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, teaches in Our Thoughts Determine Our Lives. St Mark the Monk, a fifth-century ascetic writer, gives short counsels in On the Spiritual Law, in the Philokalia. St Gregory of Sinai (about 1265–1346), who taught the prayer of the heart on Mount Athos, writes On Commandments and Doctrines. Remembrance of God is the continual awareness of His presence; to be deified is to share by grace in the life of God.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-42-01": "God is always with us, but because we do not remember Him we are not with Him, and so we permit ourselves things we would never do if we remembered Him.",
+      "silouan-p0292": "The one who loves the Lord remembers Him, and remembrance gives birth to prayer, through which the grace of the Holy Spirit comes and keeps the soul from sin.",
+      "thaddeus-p0059": "A mind that keeps the Lord constantly in remembrance can be deified, living and moving in God as a fish in water, while to leave Him is spiritual death.",
+      "mark-law-23": "When we do think of God we should multiply our prayers, so that when we forget Him the Lord Himself may remind us.",
+      "gregorys-commandments-061": "Constant mindfulness of God, made firm by prayer, restores the memory and raises it from a natural to a supernatural state."
+    },
+    "paragraphs": [
+      "St Theophan names a fact so simple that it is easily passed over. God is everywhere and always with us, by us and in us; but we are not always with Him, because we do not remember Him, and because we do not remember we allow ourselves many things we would never allow if we remembered God. St Silouan goes beneath forgetfulness to love. He who loves the Lord is mindful of Him, and the thought of God gives birth to prayer; without prayer the soul does not dwell in the love of God, for the grace of the Holy Spirit comes through prayer, and the praying mind, standing humbly before the Face of the Lord, is kept from sin. Elder Thaddeus gives the image of life lived in that remembrance. Knowing that He is in us and we in Him, we move in God like fish in water, and as soon as we leave Him we die spiritually. St Mark the Monk offers a practice for those who forget often: at the times when you do think of God, multiply your prayers, so that when you forget, the Lord may remind you. St Gregory of Sinai adds the hope. The memory itself, wounded and scattered, is restored by constant mindfulness of God made firm by prayer, and lifted from a natural to a supernatural state.",
+      "The psalmist describes the stance St Theophan longs for: [[s1]]. To keep the Lord before one's face is not to picture Him, but to remember that He is truly there, and that remembrance keeps the feet from being moved. St Paul, speaking to the Athenians, said of God what Elder Thaddeus says with his fish in the water: [[s2]]. We do not have to bring God near; we are already in Him. What we ask is the grace not to forget, and St Mark's promise is that even our forgetting can be met by the Lord who reminds us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 15:8",
+        "tr": "brenton",
+        "quote": "I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Acts 17:28",
+        "tr": "rsv",
+        "quote": "In him we live and move and have our being",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "At what moment today am I most likely to forget God, and what short prayer will I place there?",
+  "coherence": {
+    "agreement": "God is always with us but we forget Him, and forgetting leads to sin; remembrance of God begets prayer and grace, makes us live in Him like fish in water, and heals the memory itself.",
+    "roles": {
+      "core": "Theophan gives the teaching: God is always with us, but we are not with Him; because we do not remember Him we allow ourselves many things.",
+      "deepening": "Silouan deepens it: the thought of God begets prayer, and prayer keeps the soul in God's love and from sin; forgetting Him, we cannot pray.",
+      "illumination": "Thaddeus gives the image: knowing He is in us and we in Him, we swim in God like fish in water, and leaving Him we die.",
+      "application": "Mark gives a practice: when you think of God, multiply your prayers, so that when you forget, the Lord may remind you.",
+      "encouragement": "Gregory of Sinai encourages: constant mindfulness of God, made firm by prayer, restores and lifts the memory itself."
+    },
+    "no_distortion": "'Remembrance' is the same in all five: mindfulness of God's presence, not mere recollection of facts.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about remembrance of God against forgetfulness.",
+        "agreement": "No tension.",
+        "progression": "Cause, consequence, image, practice, healing.",
+        "voices": "5 different Fathers (theophan-recluse, silouan, thaddeus-vitovnica, mark-monk, gregory-sinai); 4 era buckets (byzantine-neptic, egyptian-desert, modern, russian-athonite).",
+        "fit": "Sayings of 22–85 words, 243 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on forgetting/remembering God and its consequence for sin and prayer.",
+        "agreement": "Consistent throughout.",
+        "progression": "Forgetting leads to sin, remembrance begets prayer, fish in water, multiply prayers, memory raised; Gregory's encouragement is technical rather than warm.",
+        "voices": "5 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "22-85 words; Gregory dry beside the others."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Theophan Letter 42, Silouan, Thaddeus, Mark (Law 23), Gregory of Sinai 61 (source read with 60: memory deformed and made 'diversified' by the fall, so 'wounded and scattered' is supported). Verses checked: Ps 15:8 Brenton, Acts 17:28 RSV. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

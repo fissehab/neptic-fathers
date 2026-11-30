@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-28-60",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 28,
+    "paragraph": 60,
+    "abba": null,
+    "label": "Step 28.60"
+  },
+  "excerpt": {
+    "text": "He who keeps constant hold of the staff of prayer will not stumble. And even if he does, his fall will not be fatal. For prayer is a devout coercion of God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 124,
+      "pdf": 124,
+      "scheme": "pdf-edition",
+      "printed_end": 124
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever holds fast to prayer will not fall fatally, for prayer is a devout coercion of God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "perseverance-in-prayer",
+    "rising-after-falls"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "faith-in-battle"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

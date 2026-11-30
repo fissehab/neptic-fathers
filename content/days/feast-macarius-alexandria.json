@@ -2,7 +2,7 @@
   "id": "feast-macarius-alexandria",
   "status": "published",
   "kind": "feast",
-  "title": "Judge No One Else",
+  "title": "Judge Those in Your Care, No One Else",
   "theme": "humility",
   "day_theme": "not-judging",
   "sayings": [
@@ -11,27 +11,40 @@
       "role": "core"
     },
     {
-      "id": "ward-poemen-027",
+      "id": "isaac-hom-057-03",
       "role": "deepening"
     },
     {
-      "id": "brianchaninov-arena-36-p0264",
+      "id": "ward-or-015",
+      "role": "illumination"
+    },
+    {
+      "id": "isaiah-disc-05-03",
       "role": "application"
+    },
+    {
+      "id": "climacus-ladder-23-49",
+      "role": "encouragement"
     }
   ],
   "feast_for": "macarius-alexandria",
   "holy_week_position": null,
-  "seasons": [],
-  "context_note": "St Macarius of Alexandria (†c. 393), priest of the monastic settlement of Kellia, was famed for his austerity; this saying from the Sayings of the Desert Fathers records his visit to St Pachomius, founder of the communal monasteries of Tabennisi. Abba Poemen, the fifth-century elder of Scetis most often quoted in the Sayings, speaks of true silence. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, writes in The Arena, his guide for those beginning the monastic life, on zeal toward one's neighbour.",
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Macarius of Alexandria (†c. 393), a merchant of that city who became a monk as an adult, was a priest of Kellia, the settlement of the Cells in the desert south of Alexandria, and was famed for his fasts and vigils; under the Arian emperor Valens he was exiled with St Macarius the Great to an island in the Nile. His saying in the Sayings of the Desert Fathers records a visit to St Pachomius, founder of the communal monasteries of Tabennisi. St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. Abba Or, an early monk of Nitria remembered for never lying, speaks in the same Sayings. Abba Isaiah of Scetis, a fifth-century monk who later lived near Gaza, counsels in his Ascetic Discourses, and St John Climacus, abbot of Sinai in the seventh century, in Step 23 of The Ladder, on pride and blasphemous thoughts.",
   "meditation": {
     "meanings": {
-      "ward-macarius-alex-002": "Those placed in our care are to be corrected and judged with justice, but no one else is ours to judge.",
-      "ward-poemen-027": "One who is outwardly silent but condemns others in his heart is babbling without ceasing, while one who speaks only what profits is truly silent.",
-      "brianchaninov-arena-36-p0264": "True zeal for the Church is keeping the Gospel commandments toward our neighbour, not convicting, teaching or condemning him."
+      "ward-macarius-alex-002": "Those responsible for others should correct and judge justly those in their charge, but judge no one else, for God judges those outside.",
+      "isaac-hom-057-03": "Do not condemn a sinner, for your own course is not yet complete, God has not given up hope for him, and before death he may surpass you.",
+      "ward-or-015": "If you have spoken ill of your brother, go and kneel before him, confess it and promise not to spread it, for detraction is death to the soul.",
+      "isaiah-disc-05-03": "If you need something from your brother, ask him simply instead of grumbling and blaming him in your heart, or the judgement falls on you.",
+      "climacus-ladder-23-49": "Stop judging and condemning your neighbour, and blasphemous thoughts will not trouble you, for judging is their root."
     },
     "paragraphs": [
-      "St Macarius answers St Pachomius, who as abbot had to deal with brothers who would not keep the rule. Correct and judge justly those subject to you, he says, but judge no one else. A superior's duty of correction is real, and it has limits; beyond them lie all the others whom God alone judges. Abba Poemen takes the question within. A man may keep his lips shut while his heart condemns others without pause, and that inner condemnation is ceaseless babbling; another may talk from morning till night and remain truly silent, because he says nothing unprofitable. St Ignatius brings this to the zealous believer. Love for the Orthodox Church is shown by keeping the commandments of the Gospel toward one's neighbour; to make oneself his corrector, teacher and judge is not faith but a foolish zeal born of self-opinion and pride.",
-      "St Paul asks the question to which St Macarius gives the answer: [[s1]]. Each servant stands before his own Master, and God is able to hold him up. The Apostle also shows what we owe a neighbour in place of judgment: [[s2]]. The same mouth that would condemn is given to bless, and the same heart that would babble in silent judgment is given to pray. On the feast of St Macarius of Alexandria, the question concerns the judgments we pass in silence."
+      "On the feast of St Macarius of Alexandria we hear the question St Pachomius put to him: when brothers do not submit to the rule, is it right to correct them? Macarius answers with two different words. To the abbot he says: correct and judge justly those who are subject to you, for this is the care owed by one who has been given charge of others. But he adds at once: judge no one else, for God judges those outside, as the Apostle wrote. The other four Fathers speak of this second kind of judging, the condemning of a neighbour who is not in our charge. St Isaac asks why we strike at the sinner when our own trading voyage has not yet reached harbour. God has not cut off hope for him; he may soon surpass us in virtue and come nearer to God, for death has not yet sealed his life or ours. Abba Or shows how to repair what the tongue has done. If you have spoken evil of your brother and are stricken with remorse, go and kneel before him, tell him you have spoken badly of him and will not spread it further, for detraction is death to the soul. Abba Isaiah carries the watch into the heart. If you need something, do not grumble that your brother did not think of giving it to you, but ask him plainly and simply; if you blame him in your heart, the judgement is yours. St John Climacus gives the promise: stop judging and condemning your neighbour, and blasphemous thoughts will not alarm you, for judging is their occasion and root.",
+      "St Paul asks the question to which St Macarius gives his second answer: [[s1]]. Each servant stands before his own Master, and the Master is able to hold him up. The Lord gives the reason in the Sermon on the Mount: [[s2]].",
+      "The distinction matters in ordinary life. A mother correcting her child, a teacher his pupils, a manager the work entrusted to her, do what St Macarius allowed St Pachomius, if they do it justly. But a neighbour's marriage, a colleague in another department, a stranger's choices, lie outside our charge, and there the Fathers ask only silence, the repair of any harm our tongue has done, and prayer."
     ],
     "scripture": [
       {
@@ -43,49 +56,51 @@
       },
       {
         "id": "s2",
-        "ref": "Rom 13:10",
+        "ref": "Matt 7:1",
         "tr": "rsv",
-        "quote": "Love does no wrong to a neighbor; therefore love is the fulfilling of the law",
+        "quote": "Judge not, that you be not judged",
         "allusion_keywords": null
       }
     ],
     "fathers": []
   },
-  "question": "Whom have I been judging silently in my heart, and how can I keep a commandment of love toward that person today?",
+  "question": "Whose life am I judging today that is not in my care, and will I leave that person to God?",
   "coherence": {
-    "agreement": "Judgment belongs only where God has given responsibility; beyond it, even silent condemnation in the heart is idle babbling, and true zeal is keeping the commandments toward a neighbour rather than convicting him.",
+    "agreement": "Correction belongs to those responsible, and judgement of everyone else belongs to God: the one we despise may yet surpass us, so we repair what our tongue has done, refuse to blame our brother even in the heart, and find that the soul freed from judging is freed from its torments.",
     "roles": {
-      "core": "St Macarius of Alexandria gives the rule: correct justly those in your care, but judge no one else.",
-      "deepening": "St Poemen shows that judging is first an inner act: a silent man whose heart condemns is babbling ceaselessly.",
-      "application": "St Ignatius applies it: do not dare to convict, teach or condemn your neighbour; that is foolish zeal and pride."
+      "core": "St Macarius of Alexandria on his feast: correct and judge justly those entrusted to you, but judge no one else, for God judges those outside.",
+      "deepening": "St Isaac gives the reason: God has not cut off hope for the one you despise; he may yet surpass you, for death has not sealed his life or yours.",
+      "illumination": "Abba Or shows how to mend the harm of judging speech: kneel before the brother you spoke against and promise not to spread it further.",
+      "application": "Abba Isaiah gives the inward practice: do not blame your brother in your heart, but ask him simply for what you need; if you blame him, the judgement falls on you.",
+      "encouragement": "St John Climacus gives the promise: stop judging and condemning your neighbour, and the blasphemous thoughts that grow from that root will no longer alarm you."
     },
-    "no_distortion": "'Judge' in Poemen and Ignatius is condemning (judging-condemning); Macarius' 'correct and judge justly' is a superior's pastoral duty, which the set keeps distinct from condemning others.",
+    "no_distortion": "Macarius's core permits an abbot to correct and judge justly those in his charge, and forbids judging anyone else; 'judge' in the other four is condemning a neighbour, not the responsible correction Macarius allows. Isaiah's 'yours is the judgement' means the blame returns on the one who blames; Climacus's 'blasphemous thoughts' are intrusive thoughts against God, which he traces to judging.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
-      "progression": 4,
-      "voices": 4,
+      "progression": 5,
+      "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three draw the line against condemning others.",
-        "agreement": "Macarius allows pastoral correction, Ignatius forbids self-appointed correction: they agree, and the no-distortion note keeps them apart.",
-        "progression": "Rule, inner root, concrete warning; the step from Poemen to Ignatius is direct.",
-        "voices": "Two desert voices and one Russian: two buckets.",
-        "fit": "Comparable length; Ignatius is more emphatic."
+        "same_teaching": "All five are about not judging those who are not ours to judge.",
+        "agreement": "Macarius's limit is explained by Isaac, repaired in speech by Or, kept in the heart by Isaiah, and rewarded in Climacus.",
+        "progression": "Teaching, reason, remedy, inward practice, promise.",
+        "voices": "Five Fathers: Egypt (three), Syria, Sinai.",
+        "fit": "Climacus is short beside the others; 276 words."
       }
     },
     "reviewer": {
       "same_teaching": 4,
       "agreement": 4,
       "progression": 4,
-      "voices": 4,
+      "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "Not judging, with Macarius's saying drawing the boundary (correct those in your care, judge no one else).",
-        "agreement": "Macarius allows a superior's correction, Ignatius forbids correcting one's neighbour; consistent, because the neighbour is not in one's care. The no-distortion note must keep the two senses of 'judge' apart.",
-        "progression": "Rule, then the inner root (condemning in the heart), then a concrete warning.",
-        "voices": "Three different Fathers (macarius-alexandria, poemen, ignatius-brianchaninov); 2 era buckets (egyptian-desert, russian-athonite).",
-        "fit": "Ignatius is more emphatic."
+        "same_teaching": "Not judging others; Or (repairing slander) and Isaiah (blaming a brother in one's heart) come at it from the side.",
+        "agreement": "Macarius's double use (an abbot's just correction vs judging anyone else) is now declared in no_distortion; Isaiah's 'yours is the judgment' (blame returns on the blamer) is noted too. Holds, but needs the meditation to keep these apart.",
+        "progression": "Rebuilt: feast core, Isaac (do not buffet the sinner), Or's practice of repair, Isaiah, Climacus's close promising peace from blasphemous thoughts to the one who stops judging: a real promise, though oblique.",
+        "voices": "Five Fathers, three buckets; saint's saying first, feast-eligible.",
+        "fit": "Even tone; 28-69 words, 276 in all."
       }
     }
   },
@@ -93,41 +108,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Macarius of Alexandria 2, Poemen 27 and Arena ch. 36 read in context. Life facts (priest of the Cells, austerity, visit to Pachomius, †c. 393) agree with Ward's headnote and saints.json. Rom 14:4 and 13:10 verified. The set keeps a superior's duty to correct apart from condemnation, as Macarius's 1 Cor 5:12-13 requires. fix round 1 re-check (2026-11-28): Rom 14:4 and Rom 13:10 RSV checked; surrounding sentences fit. Still accepted.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (Macarius of Alexandria 2 only; Bashons 6). Life (merchant, priest of Kellia, exiled with Macarius the Great under Valens, †c. 393) matches saints.json; the visit to Pachomius (†346) is chronologically possible. The meditation keeps his two words distinct (just correction of those in our charge; no judgement of others, 1 Cor 5:12) and says the other four speak of the second. Isaac Hom. 57, Or 15, Isaiah 5, Climacus 23.49: faithful. Accepted unchanged. Verses: Rom 14:4, Matt 7:1 (RSV).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": false
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theology-reviewer-B",
+        "by": "T6",
         "state": "accepted, awaiting priest",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ]
   },

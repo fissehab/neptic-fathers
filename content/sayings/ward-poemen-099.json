@@ -1,0 +1,60 @@
+{
+  "id": "ward-poemen-099",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 99,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 99"
+  },
+  "excerpt": {
+    "text": "A brother said to Abba Poemen, 'If I fall into a shameful sin, my conscience devours and accuses me saying: \"Why have you fallen?\" ' The old man said to him, 'At the moment when a man goes astray, if he says, I have sinned, immediately the sin ceases.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 181,
+      "pdf": 215,
+      "scheme": "printed",
+      "printed_end": 181
+    }
+  },
+  "source_note": null,
+  "teaching": "The moment one says, 'I have sinned,' the sin ceases; do not be devoured by accusing thoughts.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "core"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "after-a-fall",
+    "sign-of-forgiveness"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "confession"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

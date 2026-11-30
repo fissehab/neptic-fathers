@@ -1,0 +1,62 @@
+{
+  "id": "maximos-love4-028",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 28,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.28"
+  },
+  "excerpt": {
+    "text": "When talking with other brethren, do not adulterate your usual praise of a brother by surreptitiously introducing censure into the conversation because you still harbor some hidden resentment against him. On the contrary, in the company of others give unmixed praise and pray for him sincerely as if you were praying for yourself; then you will soon be delivered from this destructive hatred.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 103,
+      "pdf": 333,
+      "scheme": "printed",
+      "printed_end": 103
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not slip hidden censure into praise of a brother; praise him fully and pray for him to be freed from resentment.",
+  "senses": {
+    "hatred": "hatred-of-neighbour"
+  },
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "healing-rancor",
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

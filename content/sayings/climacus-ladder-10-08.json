@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-10-08",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": 8,
+    "abba": null,
+    "label": "Step 10.8"
+  },
+  "excerpt": {
+    "text": "Fire and water are incompatible; and so is judging others in one who wants to repent. If you see someone falling into sin at the very moment of his death, even then do not judge him, because the Divine judgment is hidden from men. Some have fallen openly into great sins, but they have done greater good deeds in secret; so their critics were tricked, getting smoke instead of the sun.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 49,
+      "pdf": 49,
+      "scheme": "pdf-edition",
+      "printed_end": 49
+    }
+  },
+  "source_note": null,
+  "teaching": "Never judge, even one dying in sin, for God's judgment is hidden and hidden goodness may outweigh open sin.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "not-judging",
+    "hidden-virtue"
+  ],
+  "day_themes": [
+    "not-judging",
+    "love-of-sinners"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

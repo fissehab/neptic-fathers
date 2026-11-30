@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0497",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 20,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XX, “Thoughts, Advice and Observations on Asceticism”"
+  },
+  "excerpt": {
+    "text": "If you would hold on to prayer, you must love those who offend against you, and pray for them until your soul is reconciled to them, and then the Lord will give you prayer without cease, for He giveth prayer to those who pray for their enemies.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 497,
+      "pdf": 507,
+      "scheme": "printed",
+      "printed_end": 497
+    }
+  },
+  "source_note": null,
+  "teaching": "To keep prayer, love and pray for those who offend you until reconciled; God gives unceasing prayer to those who pray for enemies.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "love"
+  ],
+  "subthemes": [
+    "forgiveness-and-prayer",
+    "reconciliation"
+  ],
+  "day_themes": [
+    "love-of-enemies",
+    "unceasing-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

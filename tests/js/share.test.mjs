@@ -98,6 +98,19 @@ test("day payload: theme, title, three sayings with citations, the /d/ link, nev
   assert.ok(p.text.trim().endsWith(p.url));
 });
 
+test("five-saying day: the payload carries all five sayings; the theme card input numbers I-V", () => {
+  const extra = [4, 5].map((n) => ({ ...S1, id: `test-abba-00${n + 5}`, ref: { ...S1.ref, label: `Testfather ${n}` },
+    excerpt: { ...S1.excerpt, text: `Synthetic saying number ${n} for a five-saying day.` } }));
+  const five = { ...DAY, id: "testing-05", sayings: [{ id: S1.id, role: "core" }, { id: S2.id, role: "deepening" },
+    { id: extra[0].id, role: "illumination" }, { id: S3.id, role: "application" }, { id: extra[1].id, role: "encouragement" }] };
+  share.configure({ ...REG, sayings: [S1, S2, S3, ...extra], days: [five] });
+  const p = share.dayPayload(five);
+  for (const s of [S1, S2, S3, ...extra]) assert.ok(p.text.includes(s.excerpt.text), s.id);
+  const inp = share.themeCardInput(five);
+  assert.equal(inp.sayings.length, 5);
+  assert.equal(inp.pages, "Pages: I p. 10 · III p. 10 · V p. 10");
+});
+
 test("short-excerpt rule: an over-long or withdrawn saying is never shared in full", () => {
   const long = { ...S1, id: "test-abba-002", excerpt: { ...S1.excerpt, text: Array(130).fill("word").join(" ") } };
   const p = share.sayingPayload(long);

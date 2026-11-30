@@ -2,21 +2,29 @@
   "id": "holyweek-5",
   "status": "published",
   "kind": "holy-week",
-  "title": "Coming as Sinners to the Supper",
-  "theme": "humility",
-  "day_theme": "humility-before-god",
+  "title": "Holy Thursday: The Supper and the Garden",
+  "theme": "repentance",
+  "day_theme": "holy-communion",
   "sayings": [
     {
-      "id": "ward-bessarion-007",
+      "id": "philimon-discourse-p0351",
       "role": "core"
     },
     {
-      "id": "brianchaninov-arena-16-p0146",
+      "id": "cassian-conf-23-21",
       "role": "deepening"
     },
     {
-      "id": "cassian-conf-23-21",
+      "id": "thaddeus-p0130",
+      "role": "illumination"
+    },
+    {
+      "id": "hesychios-watchfulness-101",
       "role": "application"
+    },
+    {
+      "id": "evagrios-prayer-031",
+      "role": "encouragement"
     }
   ],
   "feast_for": null,
@@ -24,79 +32,75 @@
   "seasons": [
     "great-lent"
   ],
-  "context_note": "St Bessarion, an Egyptian desert Father of the fourth and fifth centuries, appears in this story from the Sayings of the Desert Fathers. St Ignatius Brianchaninov, a nineteenth-century Russian bishop, writes in The Arena, his guide for those beginning the monastic life, of how humility toward others softens the heart. Abba Theonas, an Egyptian elder speaking in St John Cassian's twenty-third Conference, teaches how those who know themselves sinners should approach the Lord's Communion, the Holy Mysteries of His Body and Blood, which He gave at the Mystical Supper on this day.",
+  "context_note": "Abba Philimon, an Egyptian anchorite of uncertain date, perhaps of the sixth or seventh century, who lived in a cave near Alexandria, teaches in A Discourse on Abba Philimon, in the Philokalia. Abba Theonas, an Egyptian elder of the late fourth century, speaks in the twenty-third of St John Cassian's Conferences, written for the monks of Gaul. Elder Thaddeus of Vitovnica (†2003), a Serbian monk and abbot, speaks of Holy Communion in his counsels. St Hesychios the Priest, linked by tradition with Mount Sinai and of uncertain date, wrote On Watchfulness and Holiness. Evagrios of Pontus (†399), a monk of Kellia, wrote the treatise On Prayer. The divine Mysteries are the Body and Blood of Christ, which He gave to His disciples at the Mystical Supper on this day; the Coptic Church calls it the Thursday of the Covenant.",
   "meditation": {
     "meanings": {
-      "ward-bessarion-007": "When a sinning brother was put out of the church, Bessarion went out with him, confessing that he too was a sinner.",
-      "brianchaninov-arena-16-p0146": "Humility and love toward our neighbour roll away the heart's hardness like a stone from a tomb, so that it comes alive to God.",
-      "cassian-conf-23-21": "Confessing ourselves sinners should not keep us from Communion but send us to it eagerly and humbly for the healing of our souls."
+      "philimon-discourse-p0351": "Before receiving the divine Mysteries, stand in peace and awe in church, as if in heaven with the angels, meeting God and receiving Him into your heart.",
+      "cassian-conf-23-21": "Knowing ourselves sinners is no reason to keep away from Communion; we should hasten to it for healing, humbly, as unworthy of so great a grace.",
+      "thaddeus-p0130": "Christ gives us His Body and Blood without reserve for our eternal life, and so asks of us a pure heart that forgives everyone.",
+      "hesychios-watchfulness-101": "After receiving the Mysteries we must guard the heart even more closely, so that the divine fire of the Lord's Body may consume our sins and free the intellect.",
+      "evagrios-prayer-031": "Do not pray for your own wishes, which may not agree with God's will, but ask always that His will be done in you, for He desires your good."
     },
     "paragraphs": [
-      "When a brother who had sinned was turned out of the church by the priest, St Bessarion rose and went out with him, saying that he too was a sinner. He did not stand above the fallen man but beside him. St Ignatius shows what such humility does in the heart. Through humility and love in our dealings with our neighbour, hardness and callousness are rolled away like a heavy stone from the entrance of a tomb, and the heart revives for communion with God, toward whom it had been dead. Abba Theonas then brings us to the chalice. Knowing ourselves sinners is no reason to keep away from the Lord's Communion; it is a reason to hasten to it more eagerly, seeking a remedy for our wounds with humility of mind and faith, as those who count themselves unworthy of so great a grace.",
-      "On this Thursday the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said: [[s1]]. St Bessarion going out with the excluded brother is a washing of feet. St Peter at first refused to let the Lord wash him, until he learned that without it he would have no part in Christ [[s3]]; we too come to be washed, not because we are clean. The Lord also said why He came: [[s2]]. Abba Theonas teaches us to come to the Mysteries as the sick come to the physician, not as the healthy who need nothing. The question for this holy day is how we will approach."
+      "On this holy Thursday the Lord washes His disciples' feet, gives them His Body and Blood at the Mystical Supper, and goes out to pray in the Garden. Abba Philimon teaches how to stand before such a gift. When you are to receive the divine Mysteries, do not leave until you are at peace; think that you stand in heaven, meeting God with the holy angels and receiving Him into your heart, and prepare yourself with great awe and trembling. Abba Theonas keeps that awe from becoming a reason to stay away. We should not cut ourselves off from Communion because we confess ourselves sinners, but hasten to it all the more for the healing of the soul, seeking a remedy for our wounds with humility and faith, as those unworthy of so great a grace. Elder Thaddeus marvels that Christ gives Himself to us without reserve, His most pure Body and most precious Blood, that we may have eternal life and communion with Him; and so He asks a pure heart of us, and we must forgive everyone from the heart. St Hesychios speaks of what follows. Having received the Mysteries in fear and unworthiness, we must keep a still closer guard over the heart, so that the divine fire of the Lord's Body may consume our sins, drive the evil spirits from the heart and leave the intellect free. Evagrios gives the prayer of the Garden itself: do not pray for your own wishes, but say as you were taught, Thy will be done in me, for He desires what is good for you.",
+      "At the Supper the Lord rose to wash Peter's feet, and when Peter refused He said: [[s1]]. To come to the Mysteries is first to let Him wash us. Later that night, in Gethsemane, He prayed: [[s2]]. The counsel of Evagrios is not a method of prayer but a share in that prayer of the Son.",
+      "Few of us will stand in church through every hour of these days. Yet the condition Elder Thaddeus sets can be met at the kitchen table or the office desk before we go: a name forgiven from the heart, a quarrel let go, so that we come to the Supper not as the clean but as those who forgive and ask to be washed."
     ],
     "scripture": [
       {
         "id": "s1",
-        "ref": "John 13:14",
+        "ref": "John 13:8",
         "tr": "rsv",
-        "quote": "If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another’s feet",
+        "quote": "If I do not wash you, you have no part in me",
         "allusion_keywords": null
       },
       {
         "id": "s2",
-        "ref": "Luke 5:31",
+        "ref": "Luke 22:42",
         "tr": "rsv",
-        "quote": "Those who are well have no need of a physician, but those who are sick",
+        "quote": "nevertheless not my will, but thine, be done",
         "allusion_keywords": null
-      },
-      {
-        "id": "s3",
-        "ref": "John 13:8",
-        "tr": "rsv",
-        "quote": null,
-        "allusion_keywords": [
-          "no part in me"
-        ]
       }
     ],
     "fathers": []
   },
-  "question": "How can I approach Holy Communion humbly, as a sinner seeking healing, and stand beside others who have fallen?",
+  "question": "Before I next receive the Holy Mysteries, whom must I forgive from the heart, and will I do it today?",
   "coherence": {
-    "agreement": "Knowing ourselves sinners, we stand beside the fallen rather than above them; humility and love toward a neighbour roll the stone from the hardened heart, and so we come humbly to the Mysteries as sinners seeking healing.",
+    "agreement": "Christ who gives Himself at the Supper and prays in the Garden asks us to come to His Mysteries in awe and humility, as sinners seeking healing with forgiving hearts, to guard the fire we receive, and to pray with Him: Thy will be done.",
     "roles": {
-      "core": "Abba Bessarion gives the core of Covenant Thursday's humility: when a sinning brother was put out, he went with him, saying, 'I, too, am a sinner.'",
-      "deepening": "St Ignatius shows its fruit: humility and love toward one's neighbour roll hardness away from the heart like the stone from a tomb.",
-      "application": "Abba Theonas applies it to the Lord's table: we do not keep away from Communion because we are sinners, but hasten to it humbly for healing."
+      "core": "Abba Philimon gives the teaching of the Supper: approach the divine Mysteries in awe, as one standing in heaven among the angels and receiving God in the heart.",
+      "deepening": "Abba Theonas (in Cassian) deepens it: we do not stay away because we are sinners, but hasten humbly to Communion for healing.",
+      "illumination": "Elder Thaddeus shows the gift of the upper room: Christ gives Himself without reserve, His Body and Blood, and asks a heart that forgives everyone.",
+      "application": "St Hesychios gives the practice after Communion: guard the heart more strictly, so the divine fire may burn away our sins.",
+      "encouragement": "Evagrios leads us into Gethsemane: pray as the Lord prayed, Thy will be done, for He desires what is good for us."
     },
-    "no_distortion": "'Sinner' is humble self-knowledge in all three; Theonas' 'unworthy' is not a reason to abstain; Bessarion's 'judging' is implied condemnation (judging-condemning).",
+    "no_distortion": "Philimon's 'awe' and Cassian's 'unworthiness' are held together, not opposed: reverence does not keep us away but makes us come humbly. Evagrios's 'do not pray for your wishes' is about surrender to God's will, not about asking nothing at all.",
     "curator": {
       "same_teaching": 5,
       "agreement": 5,
       "progression": 5,
-      "voices": 4,
+      "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three are about the humility of the foot-washing and the Supper.",
-        "agreement": "Consistent; Theonas forbids the false humility that would keep one away.",
-        "progression": "Disposition, its effect on the heart, its expression at Communion.",
-        "voices": "Two desert voices and one Russian: two buckets.",
-        "fit": "Bessarion is brief; the others fuller."
+        "same_teaching": "All five are about receiving the Lord of the Supper and the Garden.",
+        "agreement": "Awe, humble boldness, self-gift, vigilance and surrender agree.",
+        "progression": "From approach, through the gift, to guarding it and to Gethsemane.",
+        "voices": "Egypt (three distinct Fathers), Serbia and Sinai.",
+        "fit": "Hesychios is long; the Gethsemane turn at the end is brief; 364 words."
       }
     },
     "reviewer": {
       "same_teaching": 5,
       "agreement": 5,
-      "progression": 4,
-      "voices": 4,
+      "progression": 5,
+      "voices": 5,
       "fit": 4,
       "why": {
-        "same_teaching": "All three are about humility as recognising oneself a sinner, which unites rather than excludes.",
-        "agreement": "Bessarion goes out with the sinner and Theonas tells sinners not to keep away from Communion; they agree.",
-        "progression": "Example, then humility softening the heart toward God, then approaching the Mysteries humbly; well suited to Holy Thursday.",
-        "voices": "Three different Fathers (bessarion, ignatius-brianchaninov, theonas); 2 era buckets (egyptian-desert, russian-athonite).",
-        "fit": "Theonas opens in lower case."
+        "same_teaching": "Supper (Communion) and Garden ('Thy will be done', Luke 22:42): fits Holy Thursday.",
+        "agreement": "Consistent.",
+        "progression": "Stand in awe at the Mysteries; do not stay away as sinners; He gives Himself, forgive; guard the heart after receiving; Thy will be done. Builds.",
+        "voices": "5 different Fathers, 3 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "60-92 words; on the long side but even."
       }
     }
   },
@@ -104,41 +108,28 @@
     "selection": {
       "curator": "accept",
       "reviewer": "accept",
-      "reason": "Set reviewer: accept (minimum 4). Read blind against the source context before the Curator's notes.",
+      "reason": null,
       "code": null,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "theology": {
       "verdict": "accept",
-      "notes": "Accepted. Bessarion 7, Arena ch. 16 and Cassian Conf. 23.21 (Theonas) read in context. Holy Thursday claims (the Mystical Supper, the washing of the feet) are correct, and Theonas's teaching on frequent Communion with humility is Orthodox. John 13:14, John 13:8 (allusion) and Luke 5:31 verified. Fixed in place: John 13:14 follows the washing (John 13:12), so the order was corrected to 'the Lord washed His disciples' feet and gave them His Body and Blood; after the washing He said'. fix round 1 re-check (2026-11-28, theological-reviewer-A): John 13:14 (Teacher), Mt 9:12 and the John 13:8 allusion (no part in me) RSV; our no part in Christ adjusted to match. NT quotation(s) now RSV, checked against the RSV via verify_scripture; our sentences fit the RSV wording; no seasonal wording false on any date. Still sound.",
-      "date": "2026-11-28"
+      "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Liturgy: Holy Thursday's footwashing, Mystical Supper and prayer in Gethsemane (Byzantine), the Coptic 'Thursday of the Covenant': correct. Corrected 'Before the Supper the Lord knelt to wash Peter's feet' to 'At the Supper the Lord rose to wash ...' (John 13:2-4 RSV: 'during supper ... rose from supper'). Philimon (cave near Alexandria, 6th-7th c.?, per the Philokalia intro), Theonas in Cassian Conf. 23.21 (credited speaker Theonas, context agrees), Thaddeus (†2003, modern, illumination), Hesychios 101 (Sinai, uncertain date), Evagrios On Prayer 31 (cites Luke 22:42): all faithful. Theonas's 'hasten to Communion' beside Philimon's awe is presented as balance, not contradiction. Verses: John 13:8, Luke 22:42 (RSV).",
+      "date": "2026-11-29"
     },
     "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
-        "by": "commentary-writer-C",
-        "date": "2026-11-28",
+        "by": "W9",
+        "date": "2026-11-29",
         "state": "commentary-written-awaiting-theology"
       },
       {
         "stage": "theology",
-        "by": "theological-reviewer-C",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest",
-        "fixed_in_place": true
-      },
-      {
-        "stage": "publish",
-        "by": "lead",
-        "state": "published",
-        "date": "2026-11-28"
-      },
-      {
-        "stage": "theology-recheck",
-        "by": "theological-reviewer-A",
-        "date": "2026-11-28",
-        "state": "theology-accepted-awaiting-priest"
+        "by": "T6",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
       }
     ]
   },

@@ -1,0 +1,61 @@
+{
+  "id": "gregorys-further-005",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-further",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "No one possesses the virtues perfectly in this life, nor does he cut off evil all at once. On the contrary, by small increases of virtue evil gradually ceases to exist.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 254,
+      "pdf": 1056,
+      "scheme": "printed",
+      "printed_end": 254
+    }
+  },
+  "source_note": null,
+  "teaching": "No one is perfect in virtue in this life or cuts off evil at once; evil fades gradually as virtue grows little by little.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "passions-virtues",
+    "asceticism"
+  ],
+  "subthemes": [
+    "small-things",
+    "patience-in-trials"
+  ],
+  "day_themes": [
+    "habit",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

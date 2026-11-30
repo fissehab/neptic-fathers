@@ -1,0 +1,62 @@
+{
+  "id": "ward-macarius-great-036",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 36,
+    "paragraph": null,
+    "abba": "macarius-great",
+    "label": "Macarius the Great 36"
+  },
+  "excerpt": {
+    "text": "Abba Macarius said, 'If we keep remembering the wrongs which men have done us, we destroy the power of the remembrance of God. But if we remind ourselves of the evil deeds of the demons, we shall be invulnerable.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 136,
+      "pdf": 170,
+      "scheme": "printed",
+      "printed_end": 136
+    }
+  },
+  "source_note": null,
+  "teaching": "Remembering wrongs destroys the remembrance of God; turn your vigilance instead against the demons.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "rancor-excludes-love",
+    "memory"
+  ],
+  "day_themes": [
+    "remembrance-of-wrongs",
+    "remembrance-of-god"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

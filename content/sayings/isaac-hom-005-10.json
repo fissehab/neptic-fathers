@@ -1,0 +1,59 @@
+{
+  "id": "isaac-hom-005-10",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 10,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "In each matter about which a man boasts himself, God permits that he change, so that he should be humbled, and learn humility. This is why you must surrender all things to God's foreknowledge, and not believe that there is anything in this life unchanging.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 43,
+      "pdf": 159,
+      "scheme": "printed",
+      "printed_end": 43
+    }
+  },
+  "source_note": null,
+  "teaching": "God lets whatever we boast of change so that we learn humility; entrust everything to His foreknowledge.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "providence",
+    "pride-and-vainglory"
+  ],
+  "day_themes": [
+    "pride-and-humility",
+    "surrender-to-gods-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

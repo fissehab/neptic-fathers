@@ -1,0 +1,140 @@
+{
+  "id": "prayer-24",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Short Prayer Through the Working Day",
+  "theme": "prayer",
+  "day_theme": "work-and-prayer",
+  "sayings": [
+    {
+      "id": "theophan-sl-42-02",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-10-10-c",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-lucius-001",
+      "role": "illumination"
+    },
+    {
+      "id": "brianchaninov-arena-25-p0185",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0097-b",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St Theophan the Recluse (1815–1894), a Russian bishop who spent his last decades in seclusion, writes in letters to a young woman gathered as The Spiritual Life and How to Be Attuned to It. Abba Isaac, an elder of Scetis, teaches in the tenth of St John Cassian's Conferences the constant use of one short verse of the psalms. Abba Lucius, a fifth-century monk of the Enaton near Alexandria, answers in the Sayings of the Desert Fathers some visitors who claimed to pray without ceasing and to do no manual work at all. St Ignatius Brianchaninov (1807–1867), a Russian bishop, counsels in The Arena, his book for monks. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. The Jesus Prayer is the short cry Lord Jesus Christ, have mercy on me, repeated with attention through the day.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-42-02": "Whatever we are doing, walking, sitting, working, eating or going to bed, we should keep repeating Lord, have mercy, or the Jesus Prayer.",
+      "cassian-conf-10-10-c": "The short verse of prayer should go to sleep with us, be our first thought on waking, send us to our knees and then to all our work, and follow us through the whole day.",
+      "ward-lucius-001": "While soaking his reeds and plaiting his ropes, Abba Lucius sat with God and prayed for mercy in the words of the psalm without interruption.",
+      "brianchaninov-arena-25-p0185": "A free moment should not be wasted in idleness or empty daydreaming but used for the Jesus Prayer.",
+      "thaddeus-p0097-b": "Work done from the heart is done for God, and so every task becomes at the same time a prayer."
+    },
+    "paragraphs": [
+      "St Theophan gives the simplest of rules: whether walking, sitting, working, eating or going to bed, repeat over and over, Lord, have mercy, or the fuller cry to the Lord Jesus. Abba Isaac shows how far such a rule can reach. The short verse is to go with us into sleep, until we say it even while sleeping; it is to be the first thing in the mind on waking, to send us down on our knees, and from there to send us out to all our work and business, and to follow us all day long. Abba Lucius shows it lived. Visitors told him they did no manual work but only prayed; he showed them how he prayed without interruption while soaking his reeds and plaiting his ropes, sitting with God and asking His mercy in the words of the psalm. St Ignatius Brianchaninov asks us to notice the small gaps in the day. A free moment need not go to idleness, to building castles in the air or to trivial things; it can be given to the Jesus Prayer. Elder Thaddeus completes the picture from the side of the work itself. Every task done from the heart is done for God, and so it is at the same time a prayer; we are mistaken if we think we do it for anyone else.",
+      "The cry these Fathers teach is very old. Near Jericho a blind man heard that Jesus was passing by, and would not be silenced: [[s1]]. That is the Jesus Prayer in seed. And the psalmist asks God to direct the very work Elder Thaddeus speaks of, the ordinary labour of our hands: [[s2]].",
+      "Most of us cannot leave our desks, kitchens or workshops to pray, and the Fathers do not ask it. A few words carried quietly through the washing up, the journey to work, the waiting room, a few words between one task and the next, can join the whole working day to God, and the work itself, done honestly and from the heart, can be offered to Him."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 18:38",
+        "tr": "rsv",
+        "quote": "Jesus, Son of David, have mercy on me!",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 89:17",
+        "tr": "brenton",
+        "quote": "do thou direct for us the works of our hands",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "During which ordinary task today will I quietly repeat Lord, have mercy, and offer the work itself to God?",
+  "coherence": {
+    "agreement": "A short prayer repeated through walking, eating and working joins the day to God; it can follow us from waking to sleep, as Abba Lucius prayed while plaiting ropes, and work done from the heart for God is itself prayer.",
+    "roles": {
+      "core": "Theophan states it plainly: whether walking, sitting, working or eating, repeat 'Lord, have mercy'.",
+      "deepening": "Cassian takes it a degree further: let the short verse go to sleep with you, be your first waking thought, and follow you to all your work and business.",
+      "illumination": "Abba Lucius shows it lived: soaking reeds and plaiting ropes, he sits with God and prays the psalm without interruption.",
+      "application": "Ignatius gives a small practice: a free moment should not be wasted in idle dreaming but given to the Jesus Prayer.",
+      "encouragement": "Thaddeus consoles: every task done from the heart for God is itself a prayer."
+    },
+    "no_distortion": "Cassian's 'verse' is 'O God, make speed to save me'; Lucius's words are from Psalm 50; both are the same short repeated prayer that Theophan and Ignatius teach.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five join prayer to the day's work.",
+        "agreement": "Consistent: Thaddeus's 'every task is prayer' rests on the short prayer the others teach.",
+        "progression": "Practice-heavy, but it moves from principle to degree to example to small habit to consolation.",
+        "voices": "5 different Fathers (theophan-recluse, isaac-cassian, lucius, ignatius-brianchaninov, thaddeus-vitovnica); 3 era buckets (egyptian-desert, modern, russian-athonite).",
+        "fit": "Sayings of 28–84 words, 255 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on the short prayer carried through the working day.",
+        "agreement": "Thaddeus's 'every task is prayer' leans toward the work itself as prayer rather than the repeated words, but does not contradict.",
+        "progression": "Repeat the words; let the verse follow you all day; Lucius at his ropes; use free moments; work done for God. Builds; encouragement is mild.",
+        "voices": "5 different Fathers, 3 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "28-84 words; comparable. Note Cassian's 'this verse' refers back to Deus in adjutorium, not to Theophan's words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Theophan Letter 42, Cassian 10.10 (verse not quoted in our text), Lucius 1 (Enaton; the Euchites visiting him, correct), Arena ch. 25, Thaddeus. Verses checked: Lk 18:38 RSV (Jericho, Lk 18:35), Ps 89:17 Brenton. Changed: our gloss on Ps 89:17 said the psalmist asks God to 'make our ordinary labour His own'; the verse asks God to direct the work of our hands, so the sentence now says that.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

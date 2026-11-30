@@ -1,0 +1,61 @@
+{
+  "id": "hesychios-watchfulness-138",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 138,
+    "paragraph": null,
+    "abba": null,
+    "label": "138"
+  },
+  "excerpt": {
+    "text": "When under the pressure of stupid thoughts, we will find relief and joy by rebuking ourselves truthfully and unemotionally, or by confessing everything to the Lord as to a human being. In both these ways we will always find tranquility, whatever troubles us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 186,
+      "pdf": 130,
+      "scheme": "printed",
+      "printed_end": 186
+    }
+  },
+  "source_note": null,
+  "teaching": "Under foolish thoughts, calm self-reproach or open confession to the Lord brings relief and peace.",
+  "senses": {},
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "self-accusation",
+    "confession"
+  ],
+  "day_themes": [
+    "self-reproach",
+    "peace-of-soul"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

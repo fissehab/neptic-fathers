@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-25-14",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": 14,
+    "abba": null,
+    "label": "Step 25.14"
+  },
+  "excerpt": {
+    "text": "Know, beloved, that the valleys shall stand deep in corn and spiritual fruit. This valley is a soul low and humble among the mountains, that is, it is filled with labours and virtues, and always remains lowly and steadfast. David did not say, ‘I have fasted’, ‘I have kept vigil’, or ‘I have lain on the bare earth’, but ‘I humbled myself, and soon the Lord saved me.’",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 85,
+      "pdf": 85,
+      "scheme": "pdf-edition",
+      "printed_end": 85
+    }
+  },
+  "source_note": null,
+  "teaching": "A humble soul is a fruitful valley; David was saved not by his fasting and vigils but by humbling himself.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "asceticism"
+  ],
+  "subthemes": [
+    "austerity-without-humility",
+    "safety-of-humility"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "purpose-of-ascesis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

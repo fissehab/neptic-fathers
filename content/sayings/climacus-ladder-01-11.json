@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-01-11",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": 11,
+    "abba": null,
+    "label": "Step 1.11"
+  },
+  "excerpt": {
+    "text": "To lag in the fight at the very outset of the struggle and thereby to furnish proof of our coming defeat is a very hateful and dangerous thing. A firm beginning will certainly be useful for us when we later grow slack. A soul that is strong at first but then relaxes is spurred on by the memory of its former zeal. And in this way new wings are often obtained.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 3,
+      "pdf": 3,
+      "scheme": "pdf-edition",
+      "printed_end": 3
+    }
+  },
+  "source_note": null,
+  "teaching": "A firm beginning matters, for the memory of first zeal later spurs a slackened soul and gives it new wings.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance",
+    "asceticism"
+  ],
+  "subthemes": [
+    "zeal",
+    "fresh-beginning"
+  ],
+  "day_themes": [
+    "fervour",
+    "courage-and-perseverance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

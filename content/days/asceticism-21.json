@@ -1,0 +1,143 @@
+{
+  "id": "asceticism-21",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Fasting Is a Tool, Not a Trophy",
+  "theme": "asceticism",
+  "day_theme": "fasting-as-tool",
+  "sayings": [
+    {
+      "id": "diadochos-knowledge-047",
+      "role": "core"
+    },
+    {
+      "id": "shenouda-spirit-p0036",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-poemen-184",
+      "role": "illumination"
+    },
+    {
+      "id": "thaddeus-p0171",
+      "role": "application"
+    },
+    {
+      "id": "evagrios-asceticism-p0036",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent",
+    "nativity-fast",
+    "apostles-fast",
+    "nineveh"
+  ],
+  "context_note": "St Diadochos, bishop of Photiki in north-western Greece in the fifth century, writes in On Spiritual Knowledge and Discrimination in the Philokalia. Pope Shenouda III (1923-2012), the 117th Pope of Alexandria and Patriarch of the Coptic Orthodox Church, writes in The Spiritual Man. Abba Poemen, the fifth-century elder of Scetis most often quoted among the desert Fathers, answers Abba Isaac in the alphabetical collection of the Sayings of the Desert Fathers. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. Evagrios the Solitary (died 399), a monk of the Egyptian desert, writes in his Outline Teaching on Asceticism and Stillness in the Philokalia. The passions are the disordered movements of soul and body, such as gluttony, anger and pride, which fasting helps to heal; the body itself is God's creation, to be disciplined and never destroyed.",
+  "meditation": {
+    "meanings": {
+      "diadochos-knowledge-047": "Fasting is valuable but nothing to boast of before God, for it is only a tool for training in self-restraint, as an artist does not credit his tools but lets the finished work show his skill.",
+      "shenouda-spirit-p0036": "Long fasting that only presses on the body leaves us with the same faults, but when the soul fasts with the body, together with contrition, repentance and spiritual practice, fasting bears much fruit.",
+      "ward-poemen-184": "The Fathers were taught to kill not their bodies but their passions.",
+      "thaddeus-p0171": "Fasting is not so much abstinence from food as abstinence from impure thoughts.",
+      "evagrios-asceticism-p0036": "Fasting before the Lord according to our strength purges our sins, exalts the soul, sanctifies the mind, drives away the demons and prepares us for God's presence."
+    },
+    "paragraphs": [
+      "St Diadochos sets fasting in its place. It has value in itself, but it is nothing to boast of before God, for it is simply a tool for training those who desire self-restraint. No artist boasts that his work is due to his tools; he waits for the work itself to show his skill. Pope Shenouda shows what happens when the tool is mistaken for the work. A man may fast for forty or fifty-five days and press hard on himself with regard to food, and yet, without depth in the spiritual work of mastering the will, the senses and the mind, come out of the fast with the same character and faults. But one who fasts with spiritual depth, whose soul fasts with his body, with contrition, repentance and spiritual practices, bears much fruit. Abba Poemen names the aim in a single line. When Abba Isaac found him washing his feet and asked why others treated their bodies so harshly, he replied: we have not been taught to kill our bodies, but to kill our passions. Elder Thaddeus carries this inward: fasting is not so much abstinence from food as abstinence from impure thoughts. And Evagrios ends with encouragement, and with a measure. Fast before the Lord according to your strength, for this purges iniquities and sins, exalts the soul, sanctifies the mind, drives away the demons and prepares you for the presence of God.",
+      "The Lord Himself warned against fasting as a display, and sent it into the secret place where St Diadochos keeps it: [[s1]]. The prophet Joel had called Israel to a fast of the heart, the fast that Pope Shenouda describes: [[s2]]. The outward fast is real and asked of us; but what God seeks in it is a turning of the heart.",
+      "For most of us fasting means a simpler table on certain days. These Fathers ask us to let that small discipline reach further: to keep back the sharp word, the idle scrolling, the impure thought, as well as the extra helping, and to do it quietly, for God."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Mt 6:18",
+        "tr": "rsv",
+        "quote": "that your fasting may not be seen by men but by your Father who is in secret",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Joel 2:13",
+        "tr": "brenton",
+        "quote": "and rend your hearts, and not your garments, and turn to the Lord your God",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Alongside any fasting I keep today, which impure thought or passion will I also refuse to feed?",
+  "coherence": {
+    "agreement": "Fasting is a tool for training self-restraint, not an achievement; it bears fruit only when the soul fasts with the body, aims at killing the passions rather than the body, and includes fasting from impure thoughts, and so kept within our strength it prepares us for God.",
+    "roles": {
+      "core": "St Diadochos states it: fasting is simply a tool for training self-restraint, and no artist boasts of his tools.",
+      "deepening": "Pope Shenouda deepens it: one may fast forty days and come out the same; fruit comes when the soul fasts with the body.",
+      "illumination": "Abba Poemen lights it with a story: 'We have not been taught to kill our bodies, but to kill our passions.'",
+      "application": "Elder Thaddeus gives the practice: fasting is not so much abstinence from food as from impure thoughts.",
+      "encouragement": "Evagrios encourages: fast according to your strength, and it will purge your sins, sanctify the mind and prepare you for God's presence."
+    },
+    "no_distortion": "'Body' in Poemen and Shenouda is the body as God's creation to be disciplined, not destroyed; 'fasting' is the same bodily practice in all five, set within its inner purpose.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on fasting as a means to an inner end.",
+        "agreement": "Consistent.",
+        "progression": "Principle, inner depth, story, practice, promise.",
+        "voices": "Five Fathers; Byzantine, modern, Egyptian buckets; two modern, not core.",
+        "fit": "Thaddeus very short; total balanced."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on fasting as a tool for the inner work.",
+        "agreement": "Thaddeus's 'not so much abstinence from food' beside Evagrios's praise of fasting is balanced, not contradictory.",
+        "progression": "Tool not trophy; fasting without depth; kill passions not bodies; abstain from impure thoughts (a definition more than a practice); fast according to strength. Builds.",
+        "voices": "5 different Fathers, 3 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "16-95 words; Thaddeus very short beside Shenouda."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Diadochos 47, Shenouda The Spiritual Man p. 38, Ward Poemen 184, Thaddeus p. 171, Evagrios Outline Teaching read. Evagrios's 'purge you of your iniquities and sins' is his own wording and the meditation sets it within 'according to your strength' and the turning of the heart (Joel 2:13), so it does not read as earning forgiveness. Body sense (temple) explained. Mt 6:18 fits. Verses read in full: Mt 6:18 (rsv); Joel 2:13 (brenton).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

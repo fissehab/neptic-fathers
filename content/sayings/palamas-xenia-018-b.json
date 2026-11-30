@@ -1,0 +1,60 @@
+{
+  "id": "palamas-xenia-018-b",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-xenia",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 18,
+    "paragraph": null,
+    "abba": null,
+    "label": "18"
+  },
+  "excerpt": {
+    "text": "From the dawn till the dusk of this life, He goes round, as in the parable of the vineyard, seeking us out and inviting us to engage in the works of life (cf. Matt. 20:7-15).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 299,
+      "pdf": 1146,
+      "scheme": "printed",
+      "printed_end": 299
+    }
+  },
+  "source_note": null,
+  "teaching": "Throughout life, from dawn to dusk, God goes out like the vineyard owner, seeking us and inviting us to work.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "gods-kindness",
+    "conversion"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

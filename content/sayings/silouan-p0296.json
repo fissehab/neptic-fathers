@@ -1,0 +1,64 @@
+{
+  "id": "silouan-p0296",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. II, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "When the soul loses humility, she loses grace and love for God at the same time, and ardent prayer is extinguished. But when the soul stills her passion and grows humble, the Lord gives her His grace, and then she prays for her enemies as for herself, and sheds scalding tears for the whole world.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 296,
+      "pdf": 306,
+      "scheme": "printed",
+      "printed_end": 297
+    }
+  },
+  "source_note": null,
+  "teaching": "Losing humility costs grace, love and prayer; the humble soul is given grace to weep and pray for all.",
+  "senses": {
+    "world": "world-creation",
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "prayer"
+  ],
+  "subthemes": [
+    "prayer-for-the-world",
+    "safety-of-humility"
+  ],
+  "day_themes": [
+    "humility-in-prayer",
+    "love-of-enemies"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

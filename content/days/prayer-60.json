@@ -1,0 +1,138 @@
+{
+  "id": "prayer-60",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Call the Mind Back Without Despondency",
+  "theme": "prayer",
+  "day_theme": "distraction-in-prayer",
+  "sayings": [
+    {
+      "id": "climacus-ladder-04-92",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0101-b",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0016",
+      "role": "illumination"
+    },
+    {
+      "id": "peter-treasury-p0092",
+      "role": "application"
+    },
+    {
+      "id": "theophan-sl-40-01",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in the step on obedience of The Ladder of Divine Ascent; those under obedience are monks living under the guidance of an elder. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius in Egypt, writes in Orthodox Prayer Life. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, counsels in A Treasury of Divine Knowledge in the Philokalia. St Theophan the Recluse (1815-1894), a Russian bishop who spent his last years in seclusion, writes in the letters published as The Spiritual Life and How to Be Attuned to It. Despondency is the discouragement that tempts us to give up when prayer is hard.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-04-92": "When the mind wanders in prayer we should call it back calmly and constantly, without despondency, for God does not demand undistracted prayer of those still under obedience, and unbroken recollection belongs only to an angel.",
+      "thaddeus-p0101-b": "As a speck of dust blinds the eye, so the slightest care hinders prayer; every movement of the heart must become prayerful, and pure prayer needs a life free of cares.",
+      "matthew-prayer-p0016": "Prayer is not all delight, for God brings us to maturity through many stages of purification, breaking in order to bind up and wounding in order to heal.",
+      "peter-treasury-p0092": "Whatever happens, good or bad, we should neither presume nor despair, but turn from idle things and meditate on God's name at every moment as more precious than breath.",
+      "theophan-sl-40-01": "Because enemies within and without make us stumble and fall, we cry out to the Lord to save us, and this is the contrite and humble heart which, as David says, God does not despise."
+    },
+    "paragraphs": [
+      "St John Climacus is gentle with the wandering mind. Wrestle with your thought constantly, and whenever it wanders, call it back; do not despond when your thoughts are stolen, but stay calm and recall the mind again and again, for God does not require prayer wholly free of distraction from those still under obedience, and unbroken recollection is proper only to an angel. Elder Thaddeus names one of the causes. The Holy Fathers say that as the smallest speck of dust prevents us from seeing, so the slightest care prevents us from praying; and so every movement of the heart is to become prayerful, and a life without cares is needed for pure prayer. Fr Matthew widens the view. Prayer is not all delight or power or tangible gain; to bring us to maturity God leads us through countless stages of purifying and discipline, breaking to bind up, wounding to heal, smiting to embrace. The laborious prayer of many ordinary days is part of that discipline, not a sign that it has failed. St Peter of Damaskos gives the steady middle way: whatever happens, good or bad, neither grow too bold nor fall into despair, but meditate on God's name at every moment and in every place, as something more precious than breath itself. And St Theophan finds consolation in the very place of weakness. The enemies within and without are strong; we stumble and fall, and so we cry out, Lord, save me. That cry, he says, is the contrite and humble heart of which David speaks, which the Lord does not despise.",
+      "St Theophan has in mind the psalm of repentance: [[s1]]. A distracted prayer, gathered up again and again and offered humbly, is such a sacrifice. And in Gethsemane, finding His disciples asleep, the Lord named both their weakness and its remedy: [[s2]]. He did not tell them to stop praying because they were weak, but to watch and pray.",
+      "Most of our prayers will have wandering in them: a meeting, a bill, a quarrel replaying itself. These Fathers ask only that we notice and return, calmly, as many times as it takes, and never let discouragement make us stop."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 50:17",
+        "tr": "brenton",
+        "quote": "Sacrifice to God is a broken spirit: a broken and humbled heart God will not despise",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 26:41",
+        "tr": "rsv",
+        "quote": "Watch and pray that you may not enter into temptation; the spirit indeed is willing, but the flesh is weak",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When my mind wanders in prayer today, will I call it back calmly, without despondency, as often as it takes?",
+  "coherence": {
+    "agreement": "When the mind wanders in prayer we call it back calmly and without despondency, since unbroken recollection belongs to angels; cares are dust in the eye of prayer and God matures us through many purifications, so we neither presume nor despair, and our humble cry for help is never despised.",
+    "roles": {
+      "core": "Climacus gives the teaching: whenever the thought wanders, call it back; do not despond, for unbroken recollection belongs to the angels.",
+      "deepening": "Thaddeus gives the cause: as a speck of dust blinds the eye, the slightest care hinders prayer, so every movement of the heart should be prayerful.",
+      "illumination": "Matthew lights it from God's side: prayer is not all delight; God breaks to bind up and wounds to heal, maturing us through purifications.",
+      "application": "Peter gives the practice: neither grow bold nor despair, whatever happens, and meditate on God's name at every moment.",
+      "encouragement": "Theophan encourages: we stumble and fall and cry 'Lord, save me', and this contrite heart God does not despise."
+    },
+    "no_distortion": "'Obedience' in Climacus is obedience to an elder, unshared; 'despair' in Peter and despondency in Climacus are the same discouragement.",
+    "curator": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about persevering calmly through distraction and weakness; Theophan's falls are wider than distraction alone.",
+        "agreement": "No tension.",
+        "progression": "Clear arc; the encouragement widens the theme slightly.",
+        "voices": "5 different Fathers (john-climacus, thaddeus-vitovnica, matthew-poor, peter-damaskos, theophan-recluse); 4 era buckets (byzantine-neptic, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 52–67 words, 280 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on distraction and recalling the mind; Matthew's illumination is on purification in general.",
+        "agreement": "Thaddeus's 'a carefree life is needed for pure prayer' sets a higher bar than Climacus's gentleness but does not contradict.",
+        "progression": "Recall without despondency; cares as dust; purifying stages; neither bold nor despairing, meditate on the Name; the cry 'Lord save me' heard. Builds.",
+        "voices": "5 different Fathers, 4 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "52-67 words; even."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted unchanged. Ladder 4.92 (step on obedience), Thaddeus p. 101, Matthew p. 14, Peter Treasury p. 664, Theophan Letter 40 read. Matthew's 'God puts to death to bring back to life' is scoped by the meditation to the dryness of prayer, not to suffering generally. Ps 50:17 is the psalm Theophan names; Mt 26:41 is in Gethsemane as stated. Verses read in full: Ps 50:17 (brenton); Mt 26:41 (rsv).",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W2",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T2",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

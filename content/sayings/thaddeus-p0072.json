@@ -1,0 +1,58 @@
+{
+  "id": "thaddeus-p0072",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 2, “On Family Life”"
+  },
+  "excerpt": {
+    "text": "For if you are going to correct someone when you are angry, you will achieve nothing. You will only hurt both the person and yourself. If you want to bring someone onto the right path, to teach and advise him, then you must humble yourself first and talk to the person with a lot of love. He will accept your advice, for he will feel that it is given with love.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 72,
+      "pdf": 72,
+      "scheme": "pdf-edition",
+      "printed_end": 72
+    }
+  },
+  "source_note": null,
+  "teaching": "Correction given in anger achieves nothing; we must first humble ourselves and speak with much love, and then advice is accepted.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "correction-without-anger"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "anger-and-meekness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": "'For' is a light explanatory connective; the excerpt states its own subject (correcting someone in anger) and is complete.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

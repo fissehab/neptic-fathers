@@ -1,0 +1,61 @@
+{
+  "id": "mark-law-008",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-law",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "8"
+  },
+  "excerpt": {
+    "text": "If a man has some spiritual gift and feels compassion for those who do not have it, he preserves the gift because of his compassion. But a boastful man will lose it through succumbing to the temptations of boastfulness.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 110,
+      "pdf": 69,
+      "scheme": "printed",
+      "printed_end": 110
+    }
+  },
+  "source_note": null,
+  "teaching": "A gift is kept by compassion for those who lack it and lost through boasting.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "compassion",
+    "pride-and-vainglory"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "compassion"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

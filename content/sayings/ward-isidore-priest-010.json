@@ -1,0 +1,57 @@
+{
+  "id": "ward-isidore-priest-010",
+  "status": "published",
+  "use": "main",
+  "saint": "isidore-priest",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 10,
+    "paragraph": null,
+    "abba": "isidore-priest",
+    "label": "Isidore the Priest 10"
+  },
+  "excerpt": {
+    "text": "Abba Poemen also said about Abba Isidore that wherever he addressed the brothers in church he said only one thing, 'Forgive your brother, so that you also may be forgiven.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 98,
+      "pdf": 132,
+      "scheme": "printed",
+      "printed_end": 98
+    }
+  },
+  "source_note": null,
+  "teaching": "The one word worth repeating: forgive your brother so that you may be forgiven.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "reconciliation"
+  ],
+  "day_themes": [
+    "forgiveness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

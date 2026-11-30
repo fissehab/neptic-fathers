@@ -58,7 +58,7 @@ export function renderSettings() {
     const rates = [0.7, 0.8, 0.9, 1, 1.1, 1.25];
     const cur = player.getRate();
     listen.append(radios("rate", "Speed", rates.map((r) => [r, `${r}×`]), rates.reduce((a, b) => (Math.abs(b - cur) < Math.abs(a - cur) ? b : a)), (v) => player.setRate(v)));
-    listen.append(radios("listenmode", "Listen plays", [["sayings", "Sayings only"], ["full", "Full lesson"]], player.getMode("day"), (v) => player.setMode(v, "day")));
+    listen.append(radios("listenmode", "Listen plays", [["full", "Full lesson"], ["sayings", "Sayings only"]], player.getMode("day"), (v) => player.setMode(v, "day")));
   } else {
     listen.append(h("p", { class: "note" }, "Listening isn't available in this browser."));
   }

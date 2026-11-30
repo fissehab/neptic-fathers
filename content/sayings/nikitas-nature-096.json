@@ -1,0 +1,59 @@
+{
+  "id": "nikitas-nature-096",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-nature",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 2,
+    "number": 96,
+    "paragraph": null,
+    "abba": null,
+    "label": "96"
+  },
+  "excerpt": {
+    "text": "Invisibly the Lord draws near to all who by practicing the virtues have begun to travel the path of His commandments, and He keeps them company even though they are as yet imperfect in understanding and still unsure as to the true nature of virtue. Rightly are the eyes of their soul impeded, so that they do not recognize their own progress even though the Lord accompanies them, co-operates with them in their efforts to be liberated from the passions, and assists them in the attainment of every form of virtue.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 135,
+      "pdf": 968,
+      "scheme": "printed",
+      "printed_end": 135
+    }
+  },
+  "source_note": null,
+  "teaching": "The Lord invisibly walks with beginners on the way of His commandments, even when they cannot see their progress.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "hidden-work-of-grace",
+    "nearness-of-god"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "grace-and-effort"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

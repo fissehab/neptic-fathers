@@ -1,0 +1,61 @@
+{
+  "id": "macarius-paraphrase-117",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius-paraphrase",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": null,
+    "number": 117,
+    "paragraph": null,
+    "abba": null,
+    "label": "117"
+  },
+  "excerpt": {
+    "text": "It often happens that Satan will insidiously commune with you in your heart and say: 'Think of the evil you have done; your soul is full of lawlessness, you are weighed down by many grievous sins.' Do not let him deceive you when he does this and do not be led to despair on the pretext that you are being humble.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 337,
+      "pdf": 865,
+      "scheme": "printed",
+      "printed_end": 337
+    }
+  },
+  "source_note": "Pseudo-Macarian; paraphrase by St Symeon Metaphrastis (Philokalia vol. 3). Credit as 'Attributed to St Makarios of Egypt'; never a feast core.",
+  "teaching": "When Satan whispers that your sins are too many, do not be deceived into despair disguised as humility.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "against-despair",
+    "false-humility"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "enemy-tactics"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": "Expletive 'It often happens that': no outside referent; the subject (Satan) is named.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,140 @@
+{
+  "id": "stillness-29",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Peace Comes When the Spirit Is Fed",
+  "theme": "stillness",
+  "day_theme": "inner-peace",
+  "sayings": [
+    {
+      "id": "theophan-sl-18-01",
+      "role": "core"
+    },
+    {
+      "id": "thaddeus-p0140",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-24-06",
+      "role": "illumination"
+    },
+    {
+      "id": "theoliptos-innerwork-p0181-c",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-051-16",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Theophan the Recluse (1815-1894), a Russian bishop and recluse, writes in letters gathered as The Spiritual Life and How to Be Attuned to It. Elder Thaddeus of Vitovnica (1914-2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. The Fifty Spiritual Homilies, read under the name of St Macarius the Egyptian, come from a Greek-speaking monk of the late fourth or early fifth century. St Theoliptos, metropolitan of Philadelphia in Asia Minor (died about 1322), writes On the Inner Work in Christ to a monk; just before, he has urged him to stay in his cell and enter the innermost citadel of the soul, where Christ dwells. St Isaac the Syrian, a seventh-century bishop of Nineveh who withdrew to live in stillness, writes in his Ascetical Homilies. The one thing needful is the Lord's word to Martha. Mindfulness of God is His remembrance kept in the heart; the intellect is the soul's highest power, by which it turns to God.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-18-01": "Only the satisfaction of the spirit's needs brings peace, whatever else is lacking, and that is why it is called the one thing needful.",
+      "thaddeus-p0140": "Divine peace, which we must attain in this life, is given by God alone to those who seek Him and long for Him with all their heart.",
+      "macarius-hom-24-06": "As the work of evil is known by the passions, so the grace of God is known by kindness, goodness, cheerfulness and divine gladness.",
+      "theoliptos-innerwork-p0181-c": "In the stillness of the cell, be mindful of God, prostrate the intellect wordlessly before Him, lay bare the state of the heart and cleave to Him in love.",
+      "isaac-hom-051-16": "On no path in this world does the heart find peace until hope in God enters it, makes it peaceful and pours joy into it."
+    },
+    "paragraphs": [
+      "St Theophan names the source of peace. Spiritual needs stand above all others: when they are satisfied, peace exists even if other needs are not; when they are not, there is no peace however richly the rest are met. That is why their satisfaction is called the one thing needful. Elder Thaddeus shows that this peace is not something we can manufacture. In this life we prepare for the Heavenly Kingdom and must attain divine peace, but no one can give it to us; only God gives peace to His creatures, if we seek Him and long for Him with all our heart and desire to become one with Him. St Macarius tells us how to recognise it. As the workings of evil are perceived by the passions, by anger, lust, envy, heaviness and wicked thoughts, so the grace and power of God are perceived by the virtues, by kindness, goodness, cheerfulness and divine gladness. St Theoliptos gives the practice: sitting in your cell, be mindful of God, raising the intellect above all things and prostrating it wordlessly before Him, laying bare the state of your heart and cleaving to Him in love. St Isaac ends with hope. On all the paths men travel in this world they find no peace until they draw near to hope in God; the heart finds no rest from toil and stumbling until hope enters it, makes it peaceful and pours joy into it.",
+      "The Lord spoke St Theophan's word to Martha in her busy house: [[s1]]. He did not scorn her service; He called her to its source. And the Psalmist, in a time of heaviness, speaks to his own soul as St Isaac would have us speak: [[s2]].",
+      "Few of us can withdraw to a cell, but St Theoliptos's practice can be kept in a parked car, a quiet room at lunchtime, or the few minutes after the house has gone to bed: to set everything else aside and, without many words, to show God the state of our heart exactly as it is."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 10:41-42",
+        "tr": "rsv",
+        "quote": "you are anxious and troubled about many things; one thing is needful",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 41:5",
+        "tr": "brenton",
+        "quote": "Wherefore art thou very sad, O my soul? and wherefore dost thou trouble me? hope in God",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What am I anxious about today, and will I lay it open before God and let hope in Him be my peace?",
+  "coherence": {
+    "agreement": "Only the satisfaction of the spirit's need for God brings peace; that peace is given by God alone to those who seek Him, it shows itself in kindness and divine gladness, we feed it by laying the heart open to God, and hope in God fills the heart with peace and joy.",
+    "roles": {
+      "core": "St Theophan states it: when spiritual needs are satisfied there is peace though all else is lacking; that is why it is the one thing needful.",
+      "deepening": "Elder Thaddeus deepens it: no one can give us divine peace; only God gives it, to those who long for Him with all their heart.",
+      "illumination": "St Macarius lights it by contrast: as evil is known by anger, envy and heaviness, so the grace of God is known by kindness, cheerfulness and divine gladness.",
+      "application": "St Theoliptos gives the practice: in your room be mindful of God, lay your heart's state open before Him without words, and cleave to Him in love.",
+      "encouragement": "St Isaac encourages: on every path the heart finds no peace until hope in God enters it, makes it peaceful and pours joy into it."
+    },
+    "no_distortion": "'Peace' is peace of soul from God throughout; Macarius's 'anger' is the passion; Isaac's 'world' is creation, the paths of human life; Thaddeus's 'desire' is longing for God.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on peace as the fruit of the spirit fed by God.",
+        "agreement": "Consistent.",
+        "progression": "Statement, source, signs, practice, hope; Macarius is an analogy rather than a story.",
+        "voices": "Five Fathers; Russian, modern, Egyptian, Byzantine, Syriac buckets; one modern.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Inner peace; Macarius (perceive grace by the virtues) is near.",
+        "agreement": "No tension.",
+        "progression": "Builds to Isaac's peace through hope; Theoliptos opens 'then'.",
+        "voices": "5 different Fathers, 5 era buckets",
+        "fit": "46-72 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Theophan Letter 18, Thaddeus (Dormition homily), Macarius 24.6, Theoliptos (context verified at PDF 1002: stay in the cell and re-enter the innermost citadel of the soul where Christ dwells), Isaac Hom. 51. Lk 10:41-42 (RSV), Ps 41:5 (Brenton) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

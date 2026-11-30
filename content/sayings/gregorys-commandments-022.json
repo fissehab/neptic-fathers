@@ -1,0 +1,61 @@
+{
+  "id": "gregorys-commandments-022",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-commandments",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 22,
+    "paragraph": null,
+    "abba": null,
+    "label": "22"
+  },
+  "excerpt": {
+    "text": "To try to discover the meaning of the commandments through study and reading without actually living in accordance with them is like mistaking the shadow of something for its reality. It is only by participating in the truth that you can share in the meaning of truth.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 216,
+      "pdf": 1027,
+      "scheme": "printed",
+      "printed_end": 216
+    }
+  },
+  "source_note": null,
+  "teaching": "Studying the commandments without living them mistakes the shadow for the reality; only by living truth do we understand it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "asceticism"
+  ],
+  "subthemes": [
+    "knowledge-through-practice",
+    "gospel-commandments"
+  ],
+  "day_themes": [
+    "discernment",
+    "purpose-of-ascesis"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

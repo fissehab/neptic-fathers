@@ -1,0 +1,59 @@
+{
+  "id": "macarius-hom-16-03",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 16,
+    "paragraph": 3,
+    "abba": null,
+    "label": "16.3"
+  },
+  "excerpt": {
+    "text": "As skilled husbandmen, from long experience, in a season of plenty are not entirely without care, but look forward to times of dearth and short supplies, and, on the other hand, when those times of dearth and short supplies overtake them, are not very despondent, in view of changes for the better, so in the spiritual realm, when the soul falls into divers temptations, it neither considers it strange, nor is despondent, because it knows that it is permitted on sufferance to be tested and disciplined by evil. On the other hand, when it is in much wealth and contentment it is not without care, but looks forward to the coming change.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 135,
+      "pdf": 191,
+      "scheme": "mason",
+      "printed_end": 135
+    }
+  },
+  "source_note": null,
+  "teaching": "Like skilled farmers, the soul neither despairs in temptation nor grows careless in times of plenty.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "prosperity-and-adversity",
+    "equanimity"
+  ],
+  "day_themes": [
+    "use-of-temptations"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

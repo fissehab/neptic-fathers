@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-002-08",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": 8,
+    "abba": null,
+    "label": "2"
+  },
+  "excerpt": {
+    "text": "Always lay bare your weakness before God, and you will never be put to the test by aliens when you are found alone, distant from your Helper.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 12,
+      "pdf": 128,
+      "scheme": "printed",
+      "printed_end": 12
+    }
+  },
+  "source_note": null,
+  "teaching": "Constantly confessing our weakness to God keeps us close to our Helper and safe from the enemy.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "prayer"
+  ],
+  "subthemes": [
+    "humility-before-god",
+    "self-distrust"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "humility-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

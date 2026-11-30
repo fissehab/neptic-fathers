@@ -1,0 +1,140 @@
+{
+  "id": "passions-virtues-36",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Patience with people",
+  "theme": "passions-virtues",
+  "day_theme": "patience",
+  "sayings": [
+    {
+      "id": "cassian-vices-p0085",
+      "role": "core"
+    },
+    {
+      "id": "zosimas-refl-11",
+      "role": "deepening"
+    },
+    {
+      "id": "maximos-love4-088",
+      "role": "illumination"
+    },
+    {
+      "id": "silouan-p0447",
+      "role": "application"
+    },
+    {
+      "id": "unseen-warfare-1-40-p0202",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "apostles-fast"
+  ],
+  "context_note": "St John Cassian (c. 360–c. 435), who brought the teaching of the Egyptian desert to Gaul, writes on anger in On the Eight Vices in the Philokalia; he has just warned that a monk angered by his brethren should not seek solitude so that no one will provoke him, for that wish springs from pride. Abba Zosimas, abbot of a monastery near Caesarea in Palestine around the year 500, speaks in his Reflections, whose great theme is the bearing of insult. St Maximos the Confessor (c. 580–662) writes in his Four Hundred Texts on Love, recalling Susanna, the faithful wife in the Book of Daniel who was falsely accused and rescued by God. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, writes in words gathered by his disciple Archimandrite Sophrony. Unseen Warfare, the work of St Nicodemus the Hagiorite revised by St Theophan the Recluse, speaks to one tried by others. Long-suffering is patience that bears with others over time without retaliating.",
+  "meditation": {
+    "meanings": {
+      "cassian-vices-p0085": "We are healed not by others' patience with us but by our patience with our neighbour, and fleeing into solitude with unhealed passions only hides them.",
+      "zosimas-refl-11": "If we bear with an angry or afflicted brother even a little, when he comes to himself and sees how he was borne, he will love us enough to give his life for us.",
+      "maximos-love4-088": "Nothing pains the soul like slander, and only those whose eyes are fixed on God, like Susanna, can bear it, for He alone rescues, convinces people of the truth and gives hope.",
+      "silouan-p0447": "Irritability is a real calamity, a sickness of soul to be healed by lowliness, repentance, and love for one's brother and one's enemies.",
+      "unseen-warfare-1-40-p0202": "The Lord's command to take up the cross applies to each of us personally; He has laid it on our shoulders and knows better than we do what we can bear."
+    },
+    "paragraphs": [
+      "St John Cassian overturns a natural hope. Self-reform and peace come not through the patience others show us, but through our own long-suffering towards our neighbour. If we try to escape this struggle by retreating into solitude, the unhealed passions we take with us are hidden, not erased, and we can no longer see what it is that enslaves us. Abba Zosimas shows what such patience can do for the other person. We have lost our sense of balance, he says; yet if someone bears with his brother even a little when he is angry or afflicted, that brother, when he comes to his senses and sees how he was borne, would give his own life for him. St Maximos turns to the hardest thing to bear from others, slander against our faith or our way of life. No one can be indifferent to it except those who, like Susanna, keep their eyes fixed on God, for He alone can rescue from peril, convince men of the truth and encourage the soul with hope. St Silouan calls irritability, being nervy, a real calamity: a sickness of soul to be healed by lowliness of spirit and repentance, and by loving one's brother and one's enemies. Unseen Warfare gives the courage to stay. The Lord's word, take up your cross, is addressed to you personally; He has laid it on your shoulders now. Do not say it is too heavy, for God understands your strength better than you do.",
+      "Susanna, accused by false witnesses, did not answer them with argument; weeping, she looked up toward heaven, for her heart trusted in the Lord, and when condemned she cried out to God who knows all secrets. Her eyes fixed on God, as St Maximos says, were her whole defence, and He vindicated her. The psalmist prays from the same place: [[s1]]. St Paul asks of us the same bearing with one another that St Cassian calls the way to peace: [[s2]].",
+      "Patience with people is learned where people are: at the table, in a shared office, in a household where the same faults return each day. It is tempting to think we would be holier somewhere quieter. St Cassian says otherwise. The person who tries us may be the very one through whom God is healing us, and our patience may one day, as Abba Zosimas promises, win that person's heart."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 24:15",
+        "tr": "brenton",
+        "quote": "Mine eyes are continually to the Lord; for he shall draw my feet out of the snare",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 15:1",
+        "tr": "rsv",
+        "quote": "We who are strong ought to bear with the failings of the weak, and not to please ourselves",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whose failings will I bear patiently today, without wishing myself somewhere else, away from them?",
+  "coherence": {
+    "agreement": "We are healed not by others' patience with us but by ours with them; enduring a neighbour gently heals us and may win him.",
+    "roles": {
+      "core": "St John Cassian gives the core: peace comes through our long-suffering towards our neighbour, not by fleeing to solitude.",
+      "deepening": "Abba Zosimas deepens it: if we endure an angry brother even a little, when he comes to his senses he would give his life for us.",
+      "illumination": "St Maximos lights it with Susanna: only those whose eyes are fixed on God can bear slander, and God rescues them.",
+      "application": "St Silouan gives the practice: irritability is healed by lowliness, repentance and loving brother and enemy.",
+      "encouragement": "Unseen Warfare encourages: the Lord has put this cross on you, and He knows your strength better than you."
+    },
+    "no_distortion": "'World' in Cassian is the world of the passions, from which flight does not heal us.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about patience with people.",
+        "agreement": "Consistent.",
+        "progression": "Principle, effect, example, practice, encouragement.",
+        "voices": "Five Fathers, five buckets, one modern.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Patience with people; Maximos on Susanna is about slander and God's rescue, Unseen Warfare's cross is general.",
+        "agreement": "Consonant.",
+        "progression": "Cassian, Zosimas, Maximos, Silouan's practice, Unseen Warfare's cross.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "310 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Ps 24:15 (Brenton), Rom 15:1 (RSV) fit. Susanna paraphrase checked against Brenton Sus 34-44: she wept and looked to heaven (v. 35), was condemned (v. 41) and cried to God who knows secrets (v. 42-43), and was heard (v. 44); paraphrase made exact (\"accused\", her cry to God added). Cassian context (PDF 51) verified. Fixed in place.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

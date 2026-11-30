@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-006-09",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": 9,
+    "abba": null,
+    "label": "6"
+  },
+  "excerpt": {
+    "text": "You think that you possess humility. Other men accuse themselves; but while you cannot even bear to be accused by others, you reckon yourself humble. If you are humble, by these things try yourself: whether or not you are troubled when you suffer injustice.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 55,
+      "pdf": 171,
+      "scheme": "printed",
+      "printed_end": 55
+    }
+  },
+  "source_note": null,
+  "teaching": "True humility is tested by whether we stay untroubled when we suffer injustice.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "application",
+    "core"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "false-humility",
+    "bearing-wrongs"
+  ],
+  "day_themes": [
+    "bearing-wrongs",
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

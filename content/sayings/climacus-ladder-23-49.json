@@ -1,0 +1,64 @@
+{
+  "id": "climacus-ladder-23-49",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 23,
+    "paragraph": 49,
+    "abba": null,
+    "label": "Step 23.49"
+  },
+  "excerpt": {
+    "text": "We ought to stop judging and condemning our neighbour, and then blasphemous thoughts will not alarm us; for the former is the occasion and root of the latter.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 80,
+      "pdf": 80,
+      "scheme": "pdf-edition",
+      "printed_end": 80
+    }
+  },
+  "source_note": null,
+  "teaching": "Stop judging your neighbour, and blasphemous thoughts will no longer trouble you, for judging is their root.",
+  "senses": {
+    "judging": "judging-condemning"
+  },
+  "roles": [
+    "core",
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "not-judging",
+    "thoughts"
+  ],
+  "day_themes": [
+    "not-judging",
+    "enemy-tactics"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-07-59",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 7,
+    "paragraph": 59,
+    "abba": null,
+    "label": "Step 7.59"
+  },
+  "excerpt": {
+    "text": "As soon as a baby begins to recognize its father, it is all filled with joy. But if the father goes away for a time on business and then comes home again, the child becomes full of joy and sorrow—joy at seeing the beloved, and sorrow at being deprived for so long of that fair beauty. And a mother sometimes hides herself from her child, and when she sees with what sorrow it seeks her, she is delighted; for thus she teaches it to be attached to her for ever, and fans the flame of its love for her.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 42,
+      "pdf": 42,
+      "scheme": "pdf-edition",
+      "printed_end": 43
+    }
+  },
+  "source_note": null,
+  "teaching": "As a parent hides briefly to deepen a child's love, God withdraws for a time to increase our longing.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "withdrawal-of-grace",
+    "longing-for-god"
+  ],
+  "day_themes": [
+    "love-of-god",
+    "joyful-sorrow"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

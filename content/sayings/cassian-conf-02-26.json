@@ -1,0 +1,60 @@
+{
+  "id": "cassian-conf-02-26",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "moses-cassian",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": 26,
+    "abba": null,
+    "label": "2.26 (Abba Moses)"
+  },
+  "excerpt": {
+    "text": "Both duties must be observed in the same way and with equal care: for we ought most scrupulously to preserve the proper allowance of food for the sake of our abstinence, and in like manner out of charity to show courtesy and encouragement to any of the brethren who may arrive; because it is absolutely ridiculous when you offer food to a brother, nay, to Christ Himself, not to partake of it with him, but to make yourself a stranger to his repast.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 73,
+      "pdf": 93,
+      "scheme": "ccel",
+      "printed_end": 73
+    }
+  },
+  "source_note": null,
+  "teaching": "Keep your measure of abstinence, but out of love share the meal of a visiting brother, who is Christ Himself.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "christ-in-the-poor",
+    "moderation"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "fasting"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

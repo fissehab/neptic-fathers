@@ -1,0 +1,140 @@
+{
+  "id": "love-36",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Forgive Us As We Forgive",
+  "theme": "love",
+  "day_theme": "forgiveness",
+  "sayings": [
+    {
+      "id": "ward-isidore-priest-010",
+      "role": "core"
+    },
+    {
+      "id": "cassian-conf-09-22",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0130-b",
+      "role": "illumination"
+    },
+    {
+      "id": "brianchaninov-arena-15-p0140-b",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0350",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Abba Isidore, priest of Scetis in the late fourth century, is remembered by Abba Poemen in the alphabetical collection of the Sayings of the Desert Fathers. Abba Isaac, an elder of Scetis, explains the Lord's Prayer to St John Cassian and his friend Germanus in the ninth of Cassian's Conferences, written in Gaul in the 420s. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. St Ignatius Brianchaninov (1807–1867), a Russian bishop, writes in The Arena, his counsels for those beginning the monastic life. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks through the book of his disciple Archimandrite Sophrony. The debt of sin is the Lord's own image, in the prayer He taught and in His parable of the unforgiving servant. The holy chalice is the cup of Holy Communion, in which the faithful receive the Body and Blood of Christ.",
+  "meditation": {
+    "meanings": {
+      "ward-isidore-priest-010": "Whenever Abba Isidore spoke to the brothers in church he said only one thing: forgive your brother, so that you too may be forgiven.",
+      "cassian-conf-09-22": "Whoever prays the Lord's Prayer without forgiving his brother from the heart asks not for forgiveness but for his own condemnation, since he asks to be forgiven as he has forgiven.",
+      "thaddeus-p0130-b": "To receive the Lord in Communion while nursing hateful thoughts towards a neighbour is to receive Him not for salvation but for judgment, so each should examine his soul before approaching the chalice.",
+      "brianchaninov-arena-15-p0140-b": "We should treat others as we would have them treat us and forgive their offences from the depth of the heart, so that the heavenly Father may forgive our own vast debt of sin.",
+      "silouan-p0350": "The Lord is quick to forgive the merciful, who bear no ill-will and suffer loss calmly, because they know the mercy of God, which comes from on high and which no one can take from us."
+    },
+    "paragraphs": [
+      "Abba Poemen remembered that whenever Abba Isidore spoke to the brothers in church, he said only one thing: forgive your brother, so that you also may be forgiven. An old priest who preaches a single sentence must believe that it holds everything. Abba Isaac, explaining the Lord's Prayer, shows why it is so grave. Whoever does not forgive from his heart the brother who has offended him calls down upon himself by that prayer not forgiveness but condemnation, for by his own words he asks to be forgiven as he himself has forgiven. Elder Thaddeus brings the same truth to the chalice. If we receive the Lord while breeding hateful thoughts towards a neighbour, we receive Him not unto salvation but unto judgment; so let each of us examine his soul before he draws near. St Ignatius puts it in the shape of the Lord's own rule: treat your neighbours as you would like them to treat you, and forgive their offences from the depth of your heart, so that your heavenly Father may forgive you your countless offences, the terrible debt of sin that could cast you down for ever. St Silouan speaks of the gladness on the other side. The Lord is quick to forgive the sins of the merciful. The merciful man bears no ill-will; he can suffer injury or loss with unconcern, because he knows the mercy of God, and no one can take that mercy from us, for it comes from on high.",
+      "The psalmist knew that no one can stand on his own record: [[s1]]. That is the debt St Ignatius speaks of, and the forgiveness the psalm finds in God alone. The Lord's parable of the unforgiving servant joins the two. The king had cancelled a vast debt, and the servant went out and seized a fellow servant over a small one; the king's question is put to each of us: [[s2]]. The forgiveness we give is not a price paid for the forgiveness we receive; it is the sign that we have truly received it.",
+      "Each time we say the Lord's Prayer, at home, in church or at a bedside, Abba Isaac's warning stands in the middle of it. It need not frighten us. It asks only that before we say the words, forgive us as we forgive, we bring to mind the one face we would rather not think of, and give that person quietly to God."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 129:3-4",
+        "tr": "brenton",
+        "quote": "If thou, O Lord, shouldest mark iniquities, O Lord, who shall stand? For with thee is forgiveness",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 18:33",
+        "tr": "rsv",
+        "quote": "should not you have had mercy on your fellow servant, as I had mercy on you?",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Before I next say the Lord's Prayer, whom do I still need to forgive from the heart?",
+  "coherence": {
+    "agreement": "We are forgiven as we forgive: an unforgiving heart turns the Lord's Prayer and Holy Communion into judgment, so we forgive from the depth of the heart, and the Lord is quick to forgive the merciful.",
+    "roles": {
+      "core": "Abba Isidore's one teaching: forgive your brother, so that you may be forgiven.",
+      "deepening": "Abba Isaac in Cassian deepens it: whoever prays 'forgive us as we forgive' without forgiving asks for his own condemnation.",
+      "illumination": "Elder Thaddeus lights it from the chalice: to receive the Lord while hating a neighbour is to receive Him unto judgment.",
+      "application": "St Ignatius gives the practice: treat others as you would be treated and forgive from the depth of your heart.",
+      "encouragement": "St Silouan encourages: the Lord is quick to forgive the merciful, and no one can take His mercy from us."
+    },
+    "no_distortion": "'Hell' in Brianchaninov is eternal loss, the debt forgiven; forgiveness throughout is forgiving personal offences.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on forgiving as we are forgiven.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, consequence, Eucharist, practice, mercy.",
+        "voices": "Egypt, Russia and two modern voices.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: forgive as we would be forgiven.",
+        "agreement": "Consonant; Ignatius's hell is eternal torment, unshared.",
+        "progression": "Isidore, Isaac's prayer, Thaddeus at the chalice (counsel not image), Ignatius's practice, Silouan's mercy.",
+        "voices": "Five Fathers, three buckets.",
+        "fit": "Even tone; 234 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Isidore the Priest, Abba Isaac on the Lord's Prayer (Conf. 9), Thaddeus on Communion (cf. 1 Cor 11:29), Brianchaninov (debt of sin, prisons of hell), Silouan on mercy. Brianchaninov's language is his own and the meditation already softens it and states that our forgiveness is not a price paid but the sign we have received it - not juridical. Added to the context that the debt of sin is the Lord's own image (the prayer He taught, the unforgiving servant). Set ends in mercy (Silouan); acceptable for Lent. Verses: Ps 129:3-4 Brenton (130:3-4); Mt 18:33 RSV - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

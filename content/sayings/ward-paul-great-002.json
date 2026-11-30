@@ -1,0 +1,61 @@
+{
+  "id": "ward-paul-great-002",
+  "status": "published",
+  "use": "main",
+  "saint": "paul-galatian",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": null,
+    "abba": "paul-great",
+    "label": "Paul the Great 2"
+  },
+  "excerpt": {
+    "text": "Abba Paul said, 'I am in the slough, sinking in up to my neck and I weep in the presence of God, saying, \"Have mercy on me.\" '",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 205,
+      "pdf": 239,
+      "scheme": "printed",
+      "printed_end": 205
+    }
+  },
+  "source_note": null,
+  "teaching": "Sunk in sin, weep before God and cry for mercy.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "repentance",
+    "prayer"
+  ],
+  "subthemes": [
+    "crying-to-god",
+    "mourning-for-sin"
+  ],
+  "day_themes": [
+    "tears-and-mourning",
+    "humility-in-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ward-longinus-001",
+  "status": "published",
+  "use": "main",
+  "saint": "lucius",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "longinus",
+    "label": "Longinus 1"
+  },
+  "excerpt": {
+    "text": "One day Abba Longinus questioned Abba Lucius about three thoughts saying first, 'I want to go into exile.' The old man said to him, 'If you cannot control your tongue, you will not be an exile anywhere. Therefore control your tongue here, and you will be an exile.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 122,
+      "pdf": 156,
+      "scheme": "printed",
+      "printed_end": 122
+    }
+  },
+  "source_note": null,
+  "teaching": "True exile is control of the tongue, not a change of place.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "stillness",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "guarding-the-tongue",
+    "withdrawal"
+  ],
+  "day_themes": [
+    "silence"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

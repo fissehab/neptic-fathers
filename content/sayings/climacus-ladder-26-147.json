@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-26-147",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 147,
+    "abba": null,
+    "label": "Step 26.147"
+  },
+  "excerpt": {
+    "text": "In times of despondency never fail to bear in mind the Lord’s commandment to Peter to forgive a person who sins seventy times seven. For He who gave this command to another will Himself do far more. But when we are exalted let us again remember the saying: He who shall keep the whole spiritual law, and yet stumble in one passion, that is, fall into pride, has become guilty of all.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 103,
+      "pdf": 103,
+      "scheme": "pdf-edition",
+      "printed_end": 103
+    }
+  },
+  "source_note": null,
+  "teaching": "In despondency remember Christ's command to forgive seventy times seven; in exaltation, remember that one passion makes us guilty of all.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "application"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "neither-presumption-nor-despair",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

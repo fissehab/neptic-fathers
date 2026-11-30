@@ -1,0 +1,60 @@
+{
+  "id": "isaiah-disc-05-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": null,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "If a brother cooks something and it does not turn out well, do not say to him, 'You have cooked badly'—as this will mean death for your soul—but examine yourself, thinking that, had you heard this from someone else, you would feel very sad, and then you will find rest.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 69,
+      "pdf": 71,
+      "scheme": "printed",
+      "printed_end": 70
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not criticize a brother's poor work; imagine how you would feel hearing such words, and you will find rest.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "not-comparing",
+    "gentleness"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

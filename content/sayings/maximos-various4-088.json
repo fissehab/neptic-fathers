@@ -1,0 +1,63 @@
+{
+  "id": "maximos-various4-088",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-various",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 88,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.88"
+  },
+  "excerpt": {
+    "text": "He who embodies spiritual knowledge in his practice of the virtues and animates this practice with spiritual knowledge has found the perfect method of accomplishing the divine work. He in whom spiritual knowledge and ascetic practice are not united either makes the first an unsubstantial illusion or turns the second into a lifeless idol. For spiritual knowledge not put into practice does not differ in any way from illusion, lacking such practice to give it real substance; and practice uninformed by intelligence is like an idol, since it has no knowledge to animate it.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 257,
+      "pdf": 493,
+      "scheme": "printed",
+      "printed_end": 257
+    }
+  },
+  "source_note": null,
+  "teaching": "Knowledge must be embodied in practice and practice animated by knowledge, or each becomes an illusion or an idol.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "deepening",
+    "core"
+  ],
+  "themes": [
+    "passions-virtues",
+    "asceticism"
+  ],
+  "subthemes": [
+    "knowledge-through-practice",
+    "discernment"
+  ],
+  "day_themes": [
+    "discernment",
+    "knowledge-through-practice"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

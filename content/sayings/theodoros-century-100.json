@@ -1,0 +1,63 @@
+{
+  "id": "theodoros-century-100",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 100,
+    "paragraph": null,
+    "abba": null,
+    "label": "100"
+  },
+  "excerpt": {
+    "text": "Knowing these things, let us fear God and keep His commandments, so that we may be perfect and entire in the virtues. And having a humbled spirit and a contrite heart, let us repeat unceasingly to the Lord the prayer of the great and divine Arsenios: ‘My God, do not abandon me. I have done nothing good before Thee, but grant me, in Thy compassion, the power to make a start.’ For the whole of our salvation lies in God’s mercy and compassion.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 37,
+      "pdf": 269,
+      "scheme": "printed",
+      "printed_end": 37
+    }
+  },
+  "source_note": null,
+  "teaching": "With a contrite heart pray as Arsenios did: I have done nothing good; grant me to make a start.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance",
+    "prayer"
+  ],
+  "subthemes": [
+    "fresh-beginning",
+    "contrition"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "monologic-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

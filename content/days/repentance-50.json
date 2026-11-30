@@ -1,0 +1,140 @@
+{
+  "id": "repentance-50",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Each day, a new beginning",
+  "theme": "repentance",
+  "day_theme": "daily-new-beginning",
+  "sayings": [
+    {
+      "id": "ward-john-dwarf-034",
+      "role": "core"
+    },
+    {
+      "id": "climacus-ladder-01-12",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-arsenius-005",
+      "role": "illumination"
+    },
+    {
+      "id": "theodoros-century-100",
+      "role": "application"
+    },
+    {
+      "id": "theophan-sl-19-01",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St John the Dwarf, called Kolobos, a fourth- and fifth-century elder of Scetis remembered for his long obedience, speaks in the Sayings of the Desert Fathers. St John Climacus, seventh-century abbot of Sinai, writes in the first step of The Ladder of Divine Ascent, on renunciation. St Arsenius the Great (died about 449), by tradition once a tutor at the imperial court, who became a monk of Scetis, answers a question in the Sayings. St Theodoros the Great Ascetic, perhaps the ninth-century bishop of Edessa, gives the closing words of his Century of Spiritual Texts in the Philokalia; the things he refers to are his teaching just before, on the Preacher's call to fear God and keep His commandments, and on the pure fear that springs from love. St Theophan the Recluse (1815-1894), a Russian bishop and recluse, writes in letters gathered as The Spiritual Life. Fervour is warm zeal for God.",
+  "meditation": {
+    "meanings": {
+      "ward-john-dwarf-034": "Rise early every day and begin again every virtue and commandment of God, with patience, humility, vigilance and frequent prayer.",
+      "climacus-ladder-01-12": "When fervour is lost, the soul should search out why and arm itself against that cause, for fervour returns only by the door through which it left.",
+      "ward-arsenius-005": "Virtue is acquired not by secular learning but by hard work, as the Egyptian peasants show.",
+      "theodoros-century-100": "Having learned to fear God out of love and keep His commandments, we should pray unceasingly with Arsenios that God would not abandon us but grant us the power to make a start.",
+      "theophan-sl-19-01": "Our inner disorder is not our true nature, so we must not believe those who say we cannot change; if we undertake the cure, we can do something about it."
+    },
+    "paragraphs": [
+      "St John the Dwarf counsels a beginning made new each morning: get up early every day and acquire the beginning of every virtue and every commandment of God, with great patience, with fear and long-suffering, in the love of God, with humility, bearing inner distress, vigilant, praying often with reverence, with purity of speech and control of the eyes. St John Climacus speaks to one who has lost the first fervour. Let the soul search out carefully why it was lost and arm itself with all its zeal against that cause, for the former fervour can return only through the same door by which it went out. St Arsenius shows where such beginnings are made. Asked why the learned get nowhere while Egyptian peasants acquire so many virtues, he answered that our secular education gives us nothing, but these peasants acquire the virtues by hard work. St Theodoros opens with the words Knowing these things because he is closing his Century: he has just taught that the fear which keeps God's commandments is not dread of punishment but the clean fear born of love. From there he gives us the prayer of that same Arsenius, to repeat unceasingly with a contrite heart, that God would not abandon him, for he has done nothing good before Him, but would grant him in His compassion the power to make a start; for the whole of our salvation lies in God's mercy and compassion. St Theophan ends by refusing the voice that says we cannot change. Our disorder is not natural to us; do not listen to those who say that is simply how we are made, for if we undertake to cure ourselves, we will be able to do something about it.",
+      "The Psalmist speaks as though Arsenius's prayer had already been answered: [[s1]]. The change is the work of God's right hand, and so St Theophan's confidence and St Theodoros's prayer belong together: we undertake the cure, but, as St Theophan says in the same letter, those who put on Christ receive the power to purify themselves; the power to begin is asked of God and given by Him. The Apostle, after years of labour, still spoke as one beginning: [[s2]].",
+      "Every morning offers this beginning, whatever yesterday held: a quarrel unresolved, a promise broken, a rule of prayer let slip. Arsenius's few words can be said at the bedside or on the stairs: do not abandon me; grant me to make a start."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 76:10",
+        "tr": "brenton",
+        "quote": "And I said, Now I have begun; this is the change of the right hand of the Most High.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Phil 3:13",
+        "tr": "rsv",
+        "quote": "one thing I do, forgetting what lies behind and straining forward to what lies ahead",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Whatever yesterday held, will I ask God today, with St Arsenius, for the power to make a fresh start?",
+  "coherence": {
+    "agreement": "Repentance is a beginning made again every day, in work rather than in learning; we ask God daily for the power to start, and change is truly possible.",
+    "roles": {
+      "core": "Abba John the Dwarf states it: rise early every day and make a beginning of every virtue and commandment of God.",
+      "deepening": "St John Climacus deepens it: when fervour is lost, find the cause and arm yourself against it; it returns by the same door it left.",
+      "illumination": "Abba Arsenius gives the example: the learned get nowhere, while the Egyptian peasants gain the virtues by daily hard work.",
+      "application": "St Theodoros gives the daily practice: repeat unceasingly the prayer of Arsenios, grant me, in Thy compassion, the power to make a start.",
+      "encouragement": "St Theophan encourages: our disorder is not our nature; if we undertake to cure ourselves, we can."
+    },
+    "no_distortion": "'Fervour' is zeal for God; 'education' in Arsenius is secular learning; 'fear of God' in Theodoros is reverent fear.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on beginning again each day.",
+        "agreement": "Consistent: daily effort sustained by grace.",
+        "progression": "Principle, how to recover, example, prayer, hope.",
+        "voices": "5 Fathers (St John the Dwarf, St John Climacus, St Arsenius the Great, St Theodoros the Great Ascetic, St Theophan the Recluse); 3 buckets (egyptian-desert, russian-athonite, sinai-palestine).",
+        "fit": "Five sayings of 336 words together, each 51-83 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Daily new beginning; Arsenius (hard work over learning) is near.",
+        "agreement": "No tension.",
+        "progression": "Begin each day, recover lost fervour, peasants' toil, the prayer 'grant me to make a start', it is not our nature to stay disordered.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "51-83 words; Theodoros opens 'Knowing these things'."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept; note Theodoros's dangling opening.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted with correction (writer's flag checked). Theophan Letter 19 ('if we undertake to cure ourselves') read in context (PDF 102-103): in the same letter he says that everyone who puts on Christ receives the power to purify himself (1 Jn 3:3). Added this to the second paragraph so Theophan's confidence is not read as self-cure beside Theodoros's 'the whole of our salvation lies in God's mercy'. Theodoros 100 context (PDF 268-269: Preacher's 'fear God', fear born of love) verified as stated. Two small trims to keep the meditation within 420 words. John the Dwarf 34, Ladder 1.12, Arsenius 5 checked. Ps 76:10 (Brenton), Phil 3:13 (RSV) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

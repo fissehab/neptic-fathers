@@ -1,0 +1,59 @@
+{
+  "id": "ilias-gnomic-090",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 90,
+    "paragraph": null,
+    "abba": null,
+    "label": "90"
+  },
+  "excerpt": {
+    "text": "Sometimes prayer will fail to bring spiritual refreshment to the intellect, just as a mother's breasts, when they cease to give milk, will not solace her child. At other times the intellect in prayer is like a child that sleeps contentedly in its mother’s arms.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 44,
+      "pdf": 627,
+      "scheme": "printed",
+      "printed_end": 44
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer sometimes brings no comfort, like a dry breast to a child, and sometimes the intellect rests in it like a sleeping infant.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "coldness-in-prayer",
+    "perseverance-in-prayer"
+  ],
+  "day_themes": [
+    "dryness-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

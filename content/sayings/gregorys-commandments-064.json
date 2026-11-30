@@ -1,0 +1,61 @@
+{
+  "id": "gregorys-commandments-064",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-commandments",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 64,
+    "paragraph": null,
+    "abba": null,
+    "label": "64"
+  },
+  "excerpt": {
+    "text": "The irruption of evil thoughts is like the current of a river. We are provoked to sin by such thoughts, and when as a result of this we give our assent to sin our heart is overwhelmed as though by a turbulent flood.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 223,
+      "pdf": 1032,
+      "scheme": "printed",
+      "printed_end": 223
+    }
+  },
+  "source_note": null,
+  "teaching": "Evil thoughts come like a river's current; assent to them floods the heart.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "provocation-and-assent",
+    "stages-of-sin"
+  ],
+  "day_themes": [
+    "stages-of-a-thought",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

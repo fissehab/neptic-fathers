@@ -1,0 +1,63 @@
+{
+  "id": "climacus-ladder-08-06",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": 6,
+    "abba": null,
+    "label": "Step 8.6"
+  },
+  "excerpt": {
+    "text": "As with the appearance of light, darkness retreats, so at the fragrance of humility all anger and bitterness vanishes.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 44,
+      "pdf": 44,
+      "scheme": "pdf-edition",
+      "printed_end": 44
+    }
+  },
+  "source_note": null,
+  "teaching": "As darkness flees the light, anger and bitterness vanish before humility.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "humility-uproots-passions",
+    "anger"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

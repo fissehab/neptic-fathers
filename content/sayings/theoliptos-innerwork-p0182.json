@@ -1,0 +1,59 @@
+{
+  "id": "theoliptos-innerwork-p0182",
+  "status": "published",
+  "use": "main",
+  "saint": "theoliptos",
+  "speaker": null,
+  "work": "theoliptos-innerwork",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 4,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Inner Work in Christ and the Monastic Profession"
+  },
+  "excerpt": {
+    "text": "When there is no conscious understanding of prayer and when the suppliant does not put himself in the presence of Him whom he invokes, how can the soul be gladdened? How can a heart find joy when it only pretends to pray but lacks true prayer?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 182,
+      "pdf": 1003,
+      "scheme": "printed",
+      "printed_end": 182
+    }
+  },
+  "source_note": null,
+  "teaching": "Without attention and a sense of God's presence prayer is only pretence, and the heart cannot find joy in it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "presence-of-god",
+    "distraction-in-prayer"
+  ],
+  "day_themes": [
+    "attention-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "maximos-love2-039",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 2,
+    "number": 39,
+    "paragraph": null,
+    "abba": null,
+    "label": "2.39"
+  },
+  "excerpt": {
+    "text": "The person who has come to know the weakness of human nature has gained experience of divine power. Such a man, having achieved some things and eager to achieve others through this divine power, never belittles anyone. For he knows that just as God has helped him and freed him from many passions and difficulties, so, when God wishes, He is able to help all men, especially those pursuing the spiritual way for His sake.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 72,
+      "pdf": 301,
+      "scheme": "printed",
+      "printed_end": 72
+    }
+  },
+  "source_note": null,
+  "teaching": "Knowing our own weakness and God's help, we belittle no one, since God can help all.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "not-judging",
+    "humility-toward-neighbor"
+  ],
+  "day_themes": [
+    "not-judging",
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

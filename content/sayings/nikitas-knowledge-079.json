@@ -1,0 +1,62 @@
+{
+  "id": "nikitas-knowledge-079",
+  "status": "published",
+  "use": "main",
+  "saint": "nikitas-stithatos",
+  "speaker": null,
+  "work": "nikitas-knowledge",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": 3,
+    "number": 79,
+    "paragraph": null,
+    "abba": null,
+    "label": "79"
+  },
+  "excerpt": {
+    "text": "Incorruptible and imperishable actions are the following: tears of repentance, acts of charity, compassion, prayer, humility, faith, hope, love and whatever else is done in a spirit of devotion. Even while we are still alive such actions help to build us up into a holy temple of God (cf. Eph. 2:21-22), while when we die they accompany us and remain incorruptibly with us for ever.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 165,
+      "pdf": 991,
+      "scheme": "printed",
+      "printed_end": 165
+    }
+  },
+  "source_note": null,
+  "teaching": "Tears, charity, compassion, prayer, humility, faith, hope and love are imperishable; they build us up now and stay with us forever.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "eternal-reward",
+    "virtue"
+  ],
+  "day_themes": [
+    "almsgiving"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.6/40).",
+    "code": null,
+    "lint_override": "'the following' points forward to the list after the colon inside the excerpt, not to material outside it.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

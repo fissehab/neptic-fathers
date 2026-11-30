@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0294",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. II, “On Prayer”"
+  },
+  "excerpt": {
+    "text": "We are given churches to pray in, and in church the holy offices are performed according to books. But we cannot take a church away with us, and books are not always to hand, but interior prayer is always and everywhere possible. The Divine Office is celebrated in church, and the Spirit of God dwells therein, but the soul is the finest of God’s churches, and the man who prays in his heart has the whole world for a church.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 294,
+      "pdf": 304,
+      "scheme": "printed",
+      "printed_end": 294
+    }
+  },
+  "source_note": null,
+  "teaching": "The soul is God's finest church; whoever prays in the heart can pray anywhere, without building or book.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "illumination"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "prayer-of-the-heart",
+    "constant-prayer"
+  ],
+  "day_themes": [
+    "prayer-of-the-heart",
+    "unceasing-prayer"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

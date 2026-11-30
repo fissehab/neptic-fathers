@@ -1,0 +1,138 @@
+{
+  "id": "thanksgiving-27",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "God needs not our thanks; we do",
+  "theme": "thanksgiving",
+  "day_theme": "thanks-in-affliction",
+  "sayings": [
+    {
+      "id": "mark-works-187",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-2-05-p0289",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-arsenius-020",
+      "role": "illumination"
+    },
+    {
+      "id": "mark-works-198",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0337",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Mark the Monk, a fifth-century ascetic writer, speaks twice from his work on those who imagine that they are justified by works, once in the translation of the Counsels on the Spiritual Life and once in the Philokalia. Unseen Warfare is the reworking of Lorenzo Scupoli's Spiritual Combat by St Nicodemus the Hagiorite in 1796 and St Theophan the Recluse in 1886; this passage comes from its second part, The Path to Paradise. St Arsenius the Great (about 354–449), who had served at the imperial court before becoming a monk of Scetis, appears in the Sayings of the Desert Fathers. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks in the writings gathered by Archimandrite Sophrony. Temptation here means trial, any testing that comes upon us. Rancour is lingering bitterness against someone. Physic is an old word for medicine.",
+  "meditation": {
+    "meanings": {
+      "mark-works-187": "Since hardly anyone pleasing to God has been without temptation, we should thank God for everything that happens to us.",
+      "unseen-warfare-2-05-p0289": "God has no need of our thanksgiving, but we greatly need His blessings, and a thankful heart is the place where we receive and keep them.",
+      "ward-arsenius-020": "Ill at Scetis and without even a scrap of linen, Abba Arsenius thanked the Lord for counting him worthy to receive charity in His name.",
+      "mark-works-198": "When a trial comes we should not ask why or through whom it came, but only how to bear it gratefully, without distress or rancour.",
+      "silouan-p0337": "The Lord gives us to understand that affliction must be borne with a grateful heart, and St Silouan, accepting all things as medicine from God's hand and always giving thanks, was enabled to bear every affliction lightly."
+    },
+    "paragraphs": [
+      "St Mark the Monk starts from what the lives of the saints show. If it is hard to find anyone pleasing to God who has not suffered temptation, then we should thank God for everything that happens to us. Unseen Warfare explains whom such thanks serves. God has no need of our thanksgiving; but we are very much in need of His heavenly blessings, and the place where we receive and keep them is a thankful heart. St Arsenius shows what this looks like. Once at Scetis he was ill and had not even a scrap of linen, nor anything with which to buy it. When he received some through another's charity, he said: I give You thanks, Lord, for having counted me worthy to receive this charity in Your name. St Mark returns with a practical rule for every trial: do not try to find out why it came or through whom, but only how to endure it gratefully, without distress or rancour. St Silouan bears witness from a whole life. The Lord in His mercy gives us to understand that we must suffer affliction with a grateful heart. In all his life, he says, he never once rebelled against affliction, but accepted all things as medicine from the hand of God and always gave thanks, and so the Lord enabled him to bear every affliction lightly.",
+      "The psalmist said to God what Unseen Warfare says: [[s1]]. And yet the same Psalter shows God asking for thanks, because thanks opens the way to Him: [[s2]]. Thanksgiving adds nothing to God; it makes room in us for His salvation.",
+      "When something goes wrong, our first questions are usually why, and whose fault. St Mark's counsel can change an ordinary day: a car that will not start, an unkind email, a sudden bill. Instead of searching for the culprit, we ask only how to bear it with thanks, and leave the rest to God. Often the trial is lighter than it first seemed, and we are kinder to the people around us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 15:2",
+        "tr": "brenton",
+        "quote": "I said to the Lord, Thou art my Lord; for thou hast no need of my goodness",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 49:23",
+        "tr": "brenton",
+        "quote": "The sacrifice of praise will glorify me: and that is the way wherein I will shew to him the salvation of God",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When a trial comes today, will I ask only how to bear it gratefully, not why it came or through whom?",
+  "coherence": {
+    "agreement": "Thanks in every circumstance is for our sake: a thankful heart receives and keeps God's blessings and makes every trial light.",
+    "roles": {
+      "core": "St Mark states it: no one pleasing to God escapes temptation, so we should thank Him for everything.",
+      "deepening": "Unseen Warfare deepens it: God has no need of our thanks, but a thankful heart is where His blessings are kept.",
+      "illumination": "Abba Arsenius shows it: ill and destitute at Scetis, he thanked God for being worthy to receive charity.",
+      "application": "St Mark gives a further practice: in each trial ask not why or through whom, but how to endure it gratefully.",
+      "encouragement": "St Silouan encourages: accepting all things as physic from God's hand, he bore every affliction lightly."
+    },
+    "no_distortion": "'Temptation' in Mark is trial; 'physic' in Silouan is medicine.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on thanks amid hardship.",
+        "agreement": "Consistent.",
+        "progression": "Principle, reason, example, practice, promise.",
+        "voices": "4 Fathers (St Mark the Monk, St Nicodemus the Hagiorite and St Theophan the Recluse, St Arsenius the Great, St Silouan the Athonite); 3 buckets (egyptian-desert, modern, russian-athonite).",
+        "fit": "Five sayings of 198 words together, each 26-60 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 4,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Thanks in affliction; title's 'God needs not our thanks' rests only on the deepening.",
+        "agreement": "No tension.",
+        "progression": "Arsenius's story and Mark's 'how to endure gratefully' build well.",
+        "voices": "4 different Fathers, 3 era buckets; one Father appears twice",
+        "fit": "26-60 words; Mark twice."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Five sayings read in full against pool and records (saint/speaker credits checked); context, meanings, meditation and question checked; verses checked in full: Ps 15:2, Ps 49:23 (Brenton). Two Mark sayings from the two translations of the same work (credited once each, not adjacent). No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W5",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T9",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

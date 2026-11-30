@@ -1,0 +1,63 @@
+{
+  "id": "thalassios-love4-079",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 79,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.79"
+  },
+  "excerpt": {
+    "text": "Initially our search for wisdom is prompted by fear; but as we attain our goal we are led forward by love.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 330,
+      "pdf": 570,
+      "scheme": "printed",
+      "printed_end": 330
+    }
+  },
+  "source_note": null,
+  "teaching": "The search for wisdom begins in fear of God but, as we near the goal, love carries us forward.",
+  "senses": {
+    "fear": "fear-of-god"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "love",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "fear-hope-love",
+    "fear-and-love-of-god"
+  ],
+  "day_themes": [
+    "fear-of-god",
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

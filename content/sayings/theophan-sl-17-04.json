@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-17-04",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 17"
+  },
+  "excerpt": {
+    "text": "All troubles come from a mental outlook that is too broad. It is better to humbly cast your eyes down toward your feet, and to figure out which step to take where. This is the truest path.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 94,
+      "pdf": 96,
+      "scheme": "printed",
+      "printed_end": 94
+    }
+  },
+  "source_note": null,
+  "teaching": "Troubles come from looking too broadly; humbly look at your feet and take the next right step.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "small-things",
+    "anxiety"
+  ],
+  "day_themes": [
+    "simplicity",
+    "humility-of-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

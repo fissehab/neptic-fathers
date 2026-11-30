@@ -1,0 +1,140 @@
+{
+  "id": "humility-40",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "I Am Nothing and God Is Everything",
+  "theme": "humility",
+  "day_theme": "humility-before-god",
+  "sayings": [
+    {
+      "id": "macarius-hom-19-08",
+      "role": "core"
+    },
+    {
+      "id": "theognostos-practice-003",
+      "role": "deepening"
+    },
+    {
+      "id": "unseen-warfare-1-34-p0175",
+      "role": "illumination"
+    },
+    {
+      "id": "matthew-prayer-p0124-c",
+      "role": "application"
+    },
+    {
+      "id": "climacus-ladder-25-63",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "nativity-fast"
+  ],
+  "context_note": "The Fifty Spiritual Homilies that bear the name of St Macarius the Egyptian, probably by an unknown monk of the late fourth or early fifth century, open today. St Theognostos, a monk and priest perhaps of the fourteenth century, writes On the Practice of the Virtues in the Philokalia. Unseen Warfare, the book of St Nicodemus the Hagiorite revised by St Theophan the Recluse from a work of Lorenzo Scupoli, offers a prayer of self-giving. Fr Matthew the Poor (1919-2006), a Coptic Orthodox monk of the Monastery of St Macarius in Egypt, writes in Orthodox Prayer Life. St John Climacus, abbot of Mount Sinai in the seventh century, writes on humility in The Ladder of Divine Ascent. When these Fathers say that we are nothing, they do not mean that a person is worthless, for each is made and loved by God; they mean that we have nothing of our own apart from Him.",
+  "meditation": {
+    "meanings": {
+      "macarius-hom-19-08": "The humble cannot fall, being lower than all, and while a proud mind is a great humiliation, a humble mind is a great honour and dignity.",
+      "theognostos-practice-003": "The lower we descend the higher we rise, and when we see that we have nothing and know nothing, we become rich in the Lord through the virtues and spiritual knowledge.",
+      "unseen-warfare-1-34-p0175": "Our knowledge of God, our sense of self, our mind, will, feelings and body are all gifts of God, so that we belong not to ourselves but to Him.",
+      "matthew-prayer-p0124-c": "The moment we know in the depths of the heart that we are nothing and God is everything, the truth sets us free.",
+      "climacus-ladder-25-63": "If pride made some angels into demons, humility can make demons into angels, so those who have fallen may take courage."
+    },
+    "paragraphs": [
+      "The Homilies of St Macarius open the day with a question: the humble never falls, for from where could he fall, being lower than all? A proud mind is a great humiliation; a humble mind is a great exaltation and honour and dignity. The world's measures are reversed. St Theognostos describes the same reversal as a road. The lower you descend, the higher you ascend; when, like the psalmist, you regard yourself as nothing before the Lord, then imperceptibly you will grow great; and when you begin to see that you have nothing and know nothing, you will become rich in the Lord. Unseen Warfare shows what that nothing means. It is not a contempt for what we are, but the discovery that all of it is given: knowledge of God, the sense of self, the thirst for heaven, the mind, the will with its energy, the emotions, the power to enjoy life, the body and its well-being. All were granted by God, and so I do not belong to myself but to God. Fr Matthew names the fruit of this discovery: the moment you know at the bottom of your heart that you are nothing and that God is everything, the truth will have set you free. Free, because there is nothing left to defend. St John Climacus ends with courage for those who have fallen. If the pride of some angels made them demons, no doubt humility can make angels out of demons. No fall is so deep that humility cannot raise us from it.",
+      "Theognostos takes his words from a Psalm, where David, looking on the shortness of his days, says to God: [[s1]]. And the Lord Himself gives the reason in the parable of the vine: [[s2]]. To be nothing apart from Him is to be everything that He makes us in Him.",
+      "Much of the weariness of ordinary life comes from having to be something: competent, admired, in control. Fr Matthew's freedom is not careless; it is the relief of a child who knows the house belongs to his father. We can do today's work wholeheartedly without needing it to prove what we are."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 38:5",
+        "tr": "brenton",
+        "quote": "my existence is as nothing before thee",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jn 15:5",
+        "tr": "rsv",
+        "quote": "He who abides in me, and I in him, he it is that bears much fruit, for apart from me you can do nothing.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "What am I trying to prove about myself today that I could simply lay down before God?",
+  "coherence": {
+    "agreement": "The humble cannot fall, being lowest of all; the lower we descend the higher we rise, for mind, will and body are God's gifts and we belong to Him; knowing we are nothing and God everything sets us free, and humility can make angels out of demons.",
+    "roles": {
+      "core": "St Macarius states it: the humble never falls, for where could he fall, being lower than all? A humble mind is great honour.",
+      "deepening": "St Theognostos deepens it: the lower you descend the higher you ascend; knowing you have nothing, you grow rich in the Lord.",
+      "illumination": "Unseen Warfare lights it by an inventory: mind, will, feeling and body are all God's gifts; I do not belong to myself but to God.",
+      "application": "Fr Matthew applies it: realize at the bottom of your heart that you are nothing and God is everything, and the truth will set you free.",
+      "encouragement": "Climacus encourages: if pride made angels into demons, humility can make angels out of demons; let the fallen take courage."
+    },
+    "no_distortion": "'Nothing' means having nothing of our own apart from God, not worthlessness; 'knowledge' is spiritual (knowledge-gnosis); 'body' in Unseen Warfare is God's gift (body-temple).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about lowliness before God as freedom and height.",
+        "agreement": "Consistent.",
+        "progression": "Statement, paradox, inventory, practice, hope for the fallen.",
+        "voices": "5 different Fathers; 5 era buckets (byzantine-neptic, egyptian-desert, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of comparable tone, 246 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All are about being nothing before God.",
+        "agreement": "Consonant.",
+        "progression": "Core, descent-ascent, Unseen Warfare's meditation (not an image), Matthew's realization (a counsel, not a practice), Climacus's 'those who have fallen may take courage' is a fine close.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Unseen Warfare at 100 words beside 27-31-word sayings; 246 in all."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Macarius Hom. 19.8, Theognostos 3 (cf. Ps 39:5), Unseen Warfare I.34, Matthew the Poor, Ladder 25.63; context and meditation make clear 'nothing' means having nothing of our own apart from God, not worthlessness. Verses checked: Ps 38:5 Brenton (my existence is as nothing before thee), Jn 15:5 RSV. Changed: 'The Homilies of St Macarius begin with a question' to 'open the day with a question'.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

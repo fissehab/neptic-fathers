@@ -1,0 +1,62 @@
+{
+  "id": "thalassios-love4-036",
+  "status": "published",
+  "use": "main",
+  "saint": "thalassios",
+  "speaker": null,
+  "work": "thalassios-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 36,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.36"
+  },
+  "excerpt": {
+    "text": "Prayer with tears, and having no scorn for anyone, destroy pride; but so do chastisements inflicted against our will.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 327,
+      "pdf": 566,
+      "scheme": "printed",
+      "printed_end": 327
+    }
+  },
+  "source_note": null,
+  "teaching": "Tearful prayer and scorning no one destroy pride, as do chastisements we did not choose.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "pride-and-humility",
+    "involuntary-suffering"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "tears-and-mourning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

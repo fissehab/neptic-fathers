@@ -1,0 +1,65 @@
+{
+  "id": "antony-character-170",
+  "status": "published",
+  "use": "main",
+  "saint": "antony-attributed",
+  "speaker": null,
+  "work": "antony-character",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 170,
+    "paragraph": null,
+    "abba": null,
+    "label": "170"
+  },
+  "excerpt": {
+    "text": "When you go to bed with a contented mind, recall the blessings and generous providence of God; be filled with holy thoughts and great joy. Then, while your body sleeps, your soul will keep watch; the closing of your eyes will bring you a true vision of God; your silence will be pregnant with sanctity, and in your sleep you will continue consciously to glorify the God of all with the full strength of your soul.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 355,
+      "pdf": 249,
+      "scheme": "printed",
+      "printed_end": 355
+    }
+  },
+  "source_note": null,
+  "teaching": "Go to sleep recalling God's blessings, and even in sleep the soul will glorify Him.",
+  "senses": {
+    "watch": "watch-nepsis",
+    "silence": "silence-virtue",
+    "body": "body-temple"
+  },
+  "roles": [
+    "application",
+    "encouragement"
+  ],
+  "themes": [
+    "thanksgiving",
+    "prayer"
+  ],
+  "subthemes": [
+    "evening-thanksgiving",
+    "thankful-remembrance"
+  ],
+  "day_themes": [
+    "thanksgiving",
+    "evening-thanksgiving"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "climacus-ladder-04-31",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 31,
+    "abba": null,
+    "label": "Step 4.31"
+  },
+  "excerpt": {
+    "text": "‘Never’, he assured me, ‘have I felt in myself such relief from every conflict and such sweetness of divine light as now. It is the property of angels,’ he continued, ‘not to fall, and even, as some say, it is quite impossible for them to fall. It is the property of men to fall, and to rise again as often as this may happen. But it is the property of devils, and devils alone, not to rise once they have fallen.’",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 17,
+      "pdf": 17,
+      "scheme": "pdf-edition",
+      "printed_end": 17
+    }
+  },
+  "source_note": null,
+  "teaching": "Angels do not fall and demons do not rise, but it is human to fall and rise again as often as we fall.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement",
+    "illumination"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "rising-after-falls",
+    "falling-and-rising"
+  ],
+  "day_themes": [
+    "daily-new-beginning",
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "maximos-love1-037",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 1,
+    "number": 37,
+    "paragraph": null,
+    "abba": null,
+    "label": "1.37"
+  },
+  "excerpt": {
+    "text": "A man who has been assiduous in acquiring the fruits of love will not cease loving even if he suffers a thousand calamities. Let Stephen, the disciple of Christ, and others like him persuade you of the truth of this (cf. Acts 7:60). Our Lord Himself prayed for His murderers and asked the Father to forgive them because they did not know what they were doing (cf. Luke 23:34).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 56,
+      "pdf": 284,
+      "scheme": "printed",
+      "printed_end": 56
+    }
+  },
+  "source_note": null,
+  "teaching": "True love does not stop even under a thousand calamities, as Stephen and Christ prayed for their killers.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "core"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "love-of-enemies",
+    "forgiveness"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

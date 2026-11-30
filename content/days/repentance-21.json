@@ -1,0 +1,140 @@
+{
+  "id": "repentance-21",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Tears in prayer: a gift, not a merit",
+  "theme": "repentance",
+  "day_theme": "tears-and-mourning",
+  "sayings": [
+    {
+      "id": "evagrios-prayer-007",
+      "role": "core"
+    },
+    {
+      "id": "mark-law-015",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0099-c",
+      "role": "illumination"
+    },
+    {
+      "id": "climacus-ladder-28-56",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0216",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "Evagrios the Solitary (died 399), a monk of Nitria and the Kellia in the Egyptian desert, writes in On Prayer, one of the early works of the Philokalia. St Mark the Monk, a fifth-century ascetic writer, speaks in On the Spiritual Law. Elder Thaddeus of Vitovnica (1914–2003), a Serbian spiritual father, is quoted from the talks gathered as Our Thoughts Determine Our Lives. St John Climacus, abbot of Sinai in the seventh century, gives his counsel in the step on prayer of The Ladder of Divine Ascent. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. The tears meant here are tears of compunction, the piercing of the heart by sorrow for sin together with longing for God. A passion is a disordered habit of the soul; by noetic powers Elder Thaddeus means the powers of the nous, the attentive mind of the heart.",
+  "meditation": {
+    "meanings": {
+      "evagrios-prayer-007": "Tears in prayer are a help given us to confess our sins and make peace with God, so we must not exalt ourselves over them and turn the remedy into a new passion.",
+      "mark-law-015": "We must not grow conceited over tears in prayer, because it is Christ who touched our eyes and gave us spiritual sight.",
+      "thaddeus-p0099-c": "When our inner powers are gathered and we see clearly how greatly we have sinned, God sends tears as a purifying rain, and we should hold on to the word that touched the heart.",
+      "climacus-ladder-28-56": "We are to ask with tears, seek with obedience and knock with patience, and so we shall receive, find, and have the door opened to us.",
+      "matthew-prayer-p0216": "Tears of repentance are the snow of our sins melting before the Sun of Righteousness into waters of purification and healing."
+    },
+    "paragraphs": [
+      "Evagrios begins with a warning that only someone who has wept in prayer would need. Tears are not a sign that we are better than others; they are a help given to our prayer, so that we may confess our sins readily and make our peace with the Lord. To be proud of them is to turn the remedy for the passions into one more passion, and so to grieve the very One who gave the grace. St Mark gives the reason in a single line: it is Christ who has touched your eyes and given you spiritual sight. The tears are His work, not ours. Elder Thaddeus shows how they come. When the scattered powers of the soul are gathered within, we see our weakness clearly and understand how greatly we have sinned against justice, truth and love; then God sends a purifying rain, and that rain is tears. When a word touches the heart in this way, he says with the Fathers, we should hold on to it and not let our attention wander. St John Climacus turns all this into a way of praying: ask with tears, seek with obedience, knock with patience. Fr Matthew ends in hope. Our sins have gathered over the heart like drifts of snow; when the Sun of Righteousness rises, they melt and run down as waters of purification and healing.",
+      "The psalmist knew this rain and where it leads: [[s1]]. Tears are a sowing, not a harvest; they are given for the sake of a joy we do not make for ourselves. The Lord says the same near the beginning of His teaching on the mountain: [[s2]]. The comfort is His, as the tears are His, and Evagrios and St Mark guard us from claiming either.",
+      "Most of us do not weep easily, and the Fathers do not ask us to force it. We can do what St John asks: keep asking, keep obeying, keep knocking, in the car, at the sink, beside a sickbed. If one day a word of Scripture or of prayer pierces us, we can stay with it a little, quietly, and give thanks to the One who touched our eyes."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 125:5",
+        "tr": "brenton",
+        "quote": "They that sow in tears shall reap in joy",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Mt 5:4",
+        "tr": "rsv",
+        "quote": "Blessed are those who mourn, for they shall be comforted",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "If a word of prayer or Scripture touches my heart today, will I stay with it quietly and thank Christ for it?",
+  "coherence": {
+    "agreement": "Tears in prayer are Christ's gift for confession and healing, not a merit; we receive them humbly, use them to ask and knock, and trust the Sun of Righteousness to melt our sins.",
+    "roles": {
+      "core": "Evagrios states it plainly: tears in prayer are help given to confess and make peace with God, so they must not become a new passion of self-exaltation.",
+      "deepening": "St Mark gives the reason: it is Christ who touched your eyes and gave you sight, so the tears are His gift and no ground for conceit.",
+      "illumination": "Elder Thaddeus shows from another side how such tears come: when we see our sins clearly, God sends them as a purifying rain.",
+      "application": "St John Climacus gives the practice: ask with tears, seek with obedience, knock with patience.",
+      "encouragement": "Fr Matthew sends us out with hope: when the Sun of Righteousness rises, the snows of sin melt into waters of healing."
+    },
+    "no_distortion": "'Tears' is compunction throughout (tears-compunction); Evagrios's 'anger' is God's just displeasure at pride, not a passion in us.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about tears of compunction in prayer as God's gift.",
+        "agreement": "None bends another: gift, not merit, in every voice.",
+        "progression": "Warning, cause, how they come, practice, hope.",
+        "voices": "5 Fathers (Evagrios the Solitary, St Mark the Monk, Elder Thaddeus of Vitovnica, St John Climacus, Fr Matthew the Poor); 3 buckets (egyptian-desert, modern, sinai-palestine).",
+        "fit": "Five sayings of 277 words together, each 25-85 words."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five treat tears of compunction in prayer as God's gift.",
+        "agreement": "Gift-not-merit holds in every voice; Evagrios's 'anger' is God's, not ours.",
+        "progression": "Core and deepening say nearly the same (do not be proud of tears); Thaddeus's second half drifts to holding on to a word; Climacus and Matthew build well.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "25-85 words; comparable devotional tone."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept. Coherent day on tears as gift; deepening is close to a restatement of the core.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Five sayings read in full against pool and records (saint/speaker credits checked); context, meanings, meditation and question checked; verses checked in full: Ps 125:5 (Brenton), Mt 5:4 (RSV). Tears as gift (compunction sense throughout); 'grieve the One who gave the grace' is a fair gentle rendering of Evagrios' 'provoke to anger'. Dates and works correct. No change.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W5",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T9",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

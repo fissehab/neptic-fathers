@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-22-42",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 22,
+    "paragraph": 42,
+    "abba": null,
+    "label": "Step 22.42"
+  },
+  "excerpt": {
+    "text": "When our praisers, or rather our seducers, begin to praise us, let us briefly call to mind the multitude of our sins, and we shall find ourselves unworthy of what is said or done in our honour.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 76,
+      "pdf": 76,
+      "scheme": "pdf-edition",
+      "printed_end": 76
+    }
+  },
+  "source_note": null,
+  "teaching": "When praised, recall the multitude of your sins and you will find yourself unworthy of honour.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "passions-virtues",
+    "humility"
+  ],
+  "subthemes": [
+    "remembrance-of-sins",
+    "pride-and-vainglory"
+  ],
+  "day_themes": [
+    "vainglory",
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

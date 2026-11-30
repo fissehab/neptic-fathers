@@ -412,7 +412,7 @@ export async function render(saying, format = "square", { theme = "light" } = {}
   return paint(layout, FORMATS[format], theme === "dark" ? DARK_PALETTE : PALETTE);
 }
 
-/** Render the theme card (portrait, all three sayings). Resolves to a PNG Blob. */
+/** Render the theme card (portrait, all the day's sayings). Resolves to a PNG Blob. */
 export async function renderTheme(day) {
   await ensureFonts();
   const layout = layoutTheme(share.themeCardInput(day), sharedMeasure());

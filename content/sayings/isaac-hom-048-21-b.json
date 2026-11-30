@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-048-21-b",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 48,
+    "paragraph": 21,
+    "abba": null,
+    "label": "48"
+  },
+  "excerpt": {
+    "text": "No words can express how greatly that man is blessed who by diligent solicitude over himself can instil zeal in his comrades for beautiful deeds and make the slothful feel shame by the very sight of him. The silent deed has more power to reform other men than solicitous words of rebuke conjoined with a lax way of life.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 236,
+      "pdf": 340,
+      "scheme": "printed",
+      "printed_end": 236
+    }
+  },
+  "source_note": null,
+  "teaching": "A silent example of diligence reforms others more than rebukes from a careless life.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "humility"
+  ],
+  "subthemes": [
+    "community",
+    "hidden-virtue"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "silence"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

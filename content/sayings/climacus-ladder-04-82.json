@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-04-82",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 4,
+    "paragraph": 82,
+    "abba": null,
+    "label": "Step 4.82"
+  },
+  "excerpt": {
+    "text": "Be zealous within your soul, without showing it in the least outwardly, either by visible sign or by word or by a hint. And you will only do this when you stop looking down on your neighbour.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 23,
+      "pdf": 23,
+      "scheme": "pdf-edition",
+      "printed_end": 23
+    }
+  },
+  "source_note": null,
+  "teaching": "Keep your zeal hidden within, which becomes possible only when you stop looking down on your neighbour.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "hiding-virtue",
+    "false-zeal"
+  ],
+  "day_themes": [
+    "not-judging",
+    "vainglory"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

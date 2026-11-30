@@ -1,0 +1,63 @@
+{
+  "id": "isaiah-disc-08-05",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "8"
+  },
+  "excerpt": {
+    "text": "If one acquires a vessel for personal use and cannot find it when necessary, the acquisition is in vain. In the same way, the person who says, \"I fear God\", yet when the time of need arrives—if he is found at a time of vain talk, or anger, or arrogance, or of teaching others about matters he has not reached, or of people-pleasing, or of seeking a reputation among people, and of similar passions—he does not find the fear of God and all of his toils are in vain.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 88,
+      "pdf": 90,
+      "scheme": "printed",
+      "printed_end": 88
+    }
+  },
+  "source_note": null,
+  "teaching": "As a vessel useless when lost, our fear of God is vain if passions have displaced it when the moment of need comes.",
+  "senses": {
+    "fear": "fear-of-god",
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "idle-talk",
+    "people-pleasing"
+  ],
+  "day_themes": [
+    "fear-of-god",
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gregorys-commandments-061",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-sinai",
+  "speaker": null,
+  "work": "gregorys-commandments",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 61,
+    "paragraph": null,
+    "abba": null,
+    "label": "61"
+  },
+  "excerpt": {
+    "text": "The memory is restored above all by constant mindfulness of God consolidated through prayer, for this spiritually elevates the memory from a natural to a supernatural state.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 223,
+      "pdf": 1032,
+      "scheme": "printed",
+      "printed_end": 223
+    }
+  },
+  "source_note": null,
+  "teaching": "Constant mindfulness of God through prayer heals the memory and lifts it above nature.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "watchfulness"
+  ],
+  "subthemes": [
+    "memory",
+    "remembrance-of-god"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 29.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

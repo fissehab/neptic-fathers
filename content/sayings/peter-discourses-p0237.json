@@ -1,0 +1,62 @@
+{
+  "id": "peter-discourses-p0237",
+  "status": "published",
+  "use": "main",
+  "saint": "peter-damaskos",
+  "speaker": null,
+  "work": "peter-discourses",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 3,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "IX: The Remembrance of Christ’s Sufferings"
+  },
+  "excerpt": {
+    "text": "For nothing good can come about without help from above; yet help from above and grace are only granted to those who have resolved to act, as St John Chrysostom says. In this life, all things go in pairs: practice and spiritual knowledge, free will and grace, fear and hope, struggle and reward.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 237,
+      "pdf": 781,
+      "scheme": "printed",
+      "printed_end": 237
+    }
+  },
+  "source_note": null,
+  "teaching": "Nothing good happens without grace, yet grace is given to those resolved to act; free will and grace work in pairs.",
+  "senses": {
+    "fear": "fear-of-god",
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "synergy",
+    "grace"
+  ],
+  "day_themes": [
+    "grace-and-effort",
+    "grace-and-free-will"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.8/40).",
+    "code": null,
+    "lint_override": "Begins with 'For', the true start of the sentence; it names its own subject and needs no antecedent.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

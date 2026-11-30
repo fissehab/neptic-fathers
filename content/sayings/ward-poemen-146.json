@@ -1,0 +1,60 @@
+{
+  "id": "ward-poemen-146",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 146,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 146"
+  },
+  "excerpt": {
+    "text": "A brother asked Abba Poeman about the harm which he was suffering through his thoughts. The old man said to him, 'In this matter it is like a man who has fire on his left and a cup of water on his right. If the fire kindles, he must take water from the cup and extinguish it. The fire is the enemy's seed, and the water is the act of throwing oneself before God.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 187,
+      "pdf": 221,
+      "scheme": "printed",
+      "printed_end": 187
+    }
+  },
+  "source_note": null,
+  "teaching": "When the fire of an evil thought kindles, quench it by throwing yourself before God.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "prayer"
+  ],
+  "subthemes": [
+    "rejecting-thoughts",
+    "crying-to-god"
+  ],
+  "day_themes": [
+    "guarding-thoughts"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

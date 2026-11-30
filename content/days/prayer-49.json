@@ -1,0 +1,140 @@
+{
+  "id": "prayer-49",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "If You Will, You Can Become All Flame",
+  "theme": "prayer",
+  "day_theme": "fire-of-prayer",
+  "sayings": [
+    {
+      "id": "gregorys-commandments-113",
+      "role": "core"
+    },
+    {
+      "id": "maximos-love2-052",
+      "role": "deepening"
+    },
+    {
+      "id": "ward-joseph-panephysis-007",
+      "role": "illumination"
+    },
+    {
+      "id": "theophan-sl-47-02",
+      "role": "application"
+    },
+    {
+      "id": "matthew-prayer-p0056",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St Gregory of Sinai (died 1346), who learned the prayer of the heart on Crete and brought it to Mount Athos, writes in his texts on commandments and doctrines in the Philokalia. St Maximos the Confessor (died 662), monk and defender of the faith, wrote the Four Hundred Texts on Love. Abba Joseph of Panephysis, a hermit of the marshes of the eastern Nile Delta in the late fourth or early fifth century, is visited by Abba Lot in the Sayings of the Desert Fathers. St Theophan the Recluse (1815-1894), a Russian bishop and recluse, writes in letters gathered as The Spiritual Life and How to Be Attuned to It. Fr Matthew the Poor (1919-2006), a Coptic monk of the Monastery of St Macarius, writes in Orthodox Prayer Life. Lot's little office is his daily rule of psalms and prayers. The intellect, in St Maximos, is the soul's highest power, by which it knows God; contemplation is prayer that quietly beholds Him.",
+  "meditation": {
+    "meanings": {
+      "gregorys-commandments-113": "For beginners prayer is like a joyous fire kindled in the heart, and for the perfect like a strong and fragrant light.",
+      "maximos-love2-052": "An intellect joined to God for long periods through prayer and love takes on almost all the divine qualities, but turned toward material things it becomes either self-indulgent or savage.",
+      "ward-joseph-panephysis-007": "To Abba Lot, who kept his measured rule as best he could, Abba Joseph showed with hands like lamps of fire that one who wills can become all flame.",
+      "theophan-sl-47-02": "It is better to say a few prayers properly than to hurry through many, because the warmth of prayerful zeal is hard to keep when prayers are done to excess.",
+      "matthew-prayer-p0056": "Contemplation is not only for hermits but a prayer open to everyone, lay or monk, married or celibate, young or old."
+    },
+    "paragraphs": [
+      "St Gregory of Sinai gives two pictures of one prayer at two stages: for beginners it is like a joyous fire kindled in the heart; for the perfect, like a vigorous, sweet-scented light. St Maximos tells what that fire does over time. The intellect joined to God for long periods through prayer and love becomes wise, good, powerful, compassionate, merciful and long-suffering, holding within itself almost all the divine qualities; but when it withdraws from God and clings to material things, it grows self-indulgent like a domestic animal or fights men like a wild beast. Abba Joseph of Panephysis shows the fire in a living man. Abba Lot came to him having done what he could: his little office, a little fasting, prayer and meditation, peace, the purifying of his thoughts. The old man stood, stretched his hands toward heaven, and his fingers became like ten lamps of fire; if you will, he said, you can become all flame. St Theophan might seem at first to point the other way, for he says we need not do many prayers; better a few performed properly than many hurried, since the heat of prayerful zeal is hard to keep when prayers are done to excess. Yet there is no contradiction. Abba Joseph did not tell Lot to add prayers to his rule; he showed him prayer become fire, and it is that fire which St Theophan guards from being smothered by haste. Fr Matthew closes by opening the door wide: contemplation is not restricted to hermits and ascetics, but is a prayer accessible to everybody, to the man of the world as to the monk, the married as the celibate, the young as the old.",
+      "The two disciples on the road to Emmaus knew this fire before they knew who walked beside them: [[s1]]. And the Psalmist tells how it is kindled, not by strain but by dwelling on God: [[s2]]. The fire Abba Joseph showed is God's gift; the willing he speaks of is our consent to receive it, our hands stretched, as his were, toward heaven.",
+      "Fr Matthew's word matters for anyone who thinks such prayer belongs only to monasteries. A mother praying slowly over a sleeping child, a man praying on the train home, an old woman with her prayer rope by the window: there too the fire can be kindled, and kept alive by praying a little and well."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 24:32",
+        "tr": "rsv",
+        "quote": "Did not our hearts burn within us while he talked to us on the road, while he opened to us the scriptures?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 38:3",
+        "tr": "brenton",
+        "quote": "My heart grew hot within me, and a fire would kindle in my meditation",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Will I pray a little today with all my heart, rather than much in haste, and let the fire be kindled?",
+  "coherence": {
+    "agreement": "Prayer is a joyous fire in the heart of beginners and a fragrant light in the perfect; long union with God in prayer forms His qualities in us, Abba Joseph shows the whole person become flame, we keep the fire by praying a little and well, and this prayer is open to everyone.",
+    "roles": {
+      "core": "Gregory of Sinai gives the teaching: for beginners prayer is like a joyous fire kindled in the heart, for the perfect a vigorous sweet-scented light.",
+      "deepening": "Maximos deepens it: the intellect joined to God for long in prayer and love takes on almost all the divine qualities; withdrawn from Him it grows beastlike.",
+      "illumination": "Abba Joseph lights it in a story: his fingers became like ten lamps of fire, and he said, 'If you will, you can become all flame.'",
+      "application": "Theophan gives the practice: pray a small number of prayers properly rather than many in haste, for the heat of zeal is hard to keep when prayer is overdone.",
+      "encouragement": "Matthew encourages: this prayer is not only for hermits but for the layman and the monk, the married and the celibate, young and old."
+    },
+    "no_distortion": "'Fire', 'heat' and 'flame' mean the warmth of grace and zeal in prayer in all five; 'world' in Matthew is lay life in the world.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about the fire of prayer.",
+        "agreement": "No tension.",
+        "progression": "Teaching, deeper degree, story, how to keep the fire, open to all.",
+        "voices": "5 different Fathers (gregory-sinai, maximos-confessor, joseph-panephysis, theophan-recluse, matthew-poor); 4 era buckets (byzantine-neptic, egyptian-desert, modern, russian-athonite).",
+        "fit": "Sayings of 22–82 words, 295 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 4,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Fire of prayer: Gregory, Joseph, Theophan; Maximos (divine qualities) and Matthew (contemplation for all) are near rather than on fire.",
+        "agreement": "No tension.",
+        "progression": "Joseph's 'all flame' is a fine illumination; Matthew's close is encouraging in its openness to all.",
+        "voices": "5 different Fathers, 4 era buckets",
+        "fit": "22-82 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept, marginally.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged (writer's flag on 'willing' checked). Gregory of Sinai 113, Maximos Love 2.52, Joseph of Panephysis 7, Theophan Letter 47, Matthew. The meditation glosses Abba Joseph's 'if you will' as our consent to receive God's gift, hands stretched toward heaven: synergy with grace first, not Pelagian. Harmonisation of Joseph and Theophan (not more prayers but prayer become fire) is fair to both. Lk 24:32 (RSV), Ps 38:3 (Brenton) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

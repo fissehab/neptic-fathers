@@ -1,0 +1,63 @@
+{
+  "id": "climacus-ladder-22-34",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 22,
+    "paragraph": 34,
+    "abba": null,
+    "label": "Step 22.34"
+  },
+  "excerpt": {
+    "text": "Do not believe the winnower when he suggests that you should display your virtues for the benefit of the hearers. For what shall a man be profited if he shall bring profit to the whole world, and forfeit his soul? Nothing so edifies our neighbour as sincere and humble speech and manners; for this serves as a spur to others never to be puffed-up. And what can be more beneficial than this?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 75,
+      "pdf": 75,
+      "scheme": "pdf-edition",
+      "printed_end": 75
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not display your virtues to edify others; sincere and humble speech edifies best.",
+  "senses": {
+    "world": "world-creation"
+  },
+  "roles": [
+    "application",
+    "illumination"
+  ],
+  "themes": [
+    "humility",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "hiding-virtue",
+    "outward-show"
+  ],
+  "day_themes": [
+    "vainglory",
+    "simplicity"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

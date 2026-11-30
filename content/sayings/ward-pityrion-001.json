@@ -1,0 +1,63 @@
+{
+  "id": "ward-pityrion-001",
+  "status": "published",
+  "use": "main",
+  "saint": "pityrion",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 1,
+    "paragraph": null,
+    "abba": "pityrion",
+    "label": "Pityrion 1"
+  },
+  "excerpt": {
+    "text": "Abba Pityrion, the disciple of Abba Anthony said, 'If anyone wants to drive out the demons, he must first subdue the passions; for he will banish the demon of the passion which he has mastered. For example, the devil accompanies anger; so if you control your anger, the devil of anger will be banished. And so it is with each of the passions.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 200,
+      "pdf": 234,
+      "scheme": "printed",
+      "printed_end": 200
+    }
+  },
+  "source_note": null,
+  "teaching": "To drive out demons, first master the passions; each passion conquered banishes its demon.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "starving-the-passion",
+    "anger"
+  ],
+  "day_themes": [
+    "enemy-tactics",
+    "anger-and-meekness"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

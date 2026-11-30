@@ -1,0 +1,61 @@
+{
+  "id": "silouan-p0347-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 7,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. VII, “On Repentance”"
+  },
+  "excerpt": {
+    "text": "Glory be to the Lord that He gave us repentance. Through repentance we shall all, every one of us, be saved. Only those who refuse to repent will not find salvation, and therein I see their despair, and shed abundant tears of pity for them. They have not known through the Holy Spirit how great is God’s mercy. But if every soul knew the Lord, knew how deeply He loves us, no one would ever despair, or murmur against his lot.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 347,
+      "pdf": 357,
+      "scheme": "printed",
+      "printed_end": 347
+    }
+  },
+  "source_note": null,
+  "teaching": "Repentance saves everyone who accepts it; knowing God's love, no one would despair or complain of his lot.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "repentance-and-hope",
+    "mercy-of-god"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "lifelong-repentance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

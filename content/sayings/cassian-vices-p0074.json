@@ -1,0 +1,60 @@
+{
+  "id": "cassian-vices-p0074",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": null,
+  "work": "cassian-vices",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Control of the Stomach"
+  },
+  "excerpt": {
+    "text": "A clear rule for self-control handed down by the Fathers is this: stop eating while still hungry and do not continue until you are satisfied.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 74,
+      "pdf": 43,
+      "scheme": "printed",
+      "printed_end": 74
+    }
+  },
+  "source_note": null,
+  "teaching": "The Fathers' rule of self-control: stop eating while still hungry.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "fasting",
+    "moderation"
+  ],
+  "day_themes": [
+    "fasting",
+    "moderation"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

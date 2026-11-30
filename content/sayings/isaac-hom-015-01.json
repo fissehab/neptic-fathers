@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-015-01",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 15,
+    "paragraph": 1,
+    "abba": null,
+    "label": "15"
+  },
+  "excerpt": {
+    "text": "If you love purity, in which the Master of all can be seen, do not speak disparagingly of any man or listen to another who maligns his brother. If some quarrel in your presence and you hear words of wrath, close your ears and flee from that place, lest your soul perish from life.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 84,
+      "pdf": 200,
+      "scheme": "printed",
+      "printed_end": 84
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever loves purity must neither speak nor listen to slander, and must leave the place of quarrels.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core"
+  ],
+  "themes": [
+    "purity-of-heart",
+    "humility"
+  ],
+  "subthemes": [
+    "not-judging",
+    "guarding-the-tongue"
+  ],
+  "day_themes": [
+    "not-judging",
+    "pure-in-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

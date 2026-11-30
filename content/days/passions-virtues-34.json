@@ -1,0 +1,138 @@
+{
+  "id": "passions-virtues-34",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Patience, queen of the virtues",
+  "theme": "passions-virtues",
+  "day_theme": "patience",
+  "sayings": [
+    {
+      "id": "gregorys-commandments-084",
+      "role": "core"
+    },
+    {
+      "id": "peter-discourses-p0222",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0122-b",
+      "role": "illumination"
+    },
+    {
+      "id": "mark-law-10",
+      "role": "application"
+    },
+    {
+      "id": "isaac-hom-048-17",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Gregory of Sinai (c. 1265–1346), who taught the prayer of the heart on Mount Athos, writes in On Commandments and Doctrines in the Philokalia, beginning from the Lord's promise in the Gospel of St Luke. St Peter of Damaskos, a Byzantine monk usually placed in the twelfth century, writes on patient endurance in his Twenty-Four Discourses. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. St Mark the Monk, an ascetic writer of the early fifth century, gives his counsel in On the Spiritual Law; the spiritual law is the way of the Spirit by which God governs the inner life, as distinct from the methods of worldly contention. St Isaac the Syrian, the seventh-century bishop of Nineveh who became a solitary, writes in the Ascetical Homilies. Patient endurance, hypomone, is not mere putting up with things but steadfast perseverance in hope.",
+  "meditation": {
+    "meanings": {
+      "gregorys-commandments-084": "The Lord said we would gain our souls by patient endurance, not by fasting or vigils; the patience God gives is the queen of virtues, peace amid strife and serenity amid distress.",
+      "peter-discourses-p0222": "Nothing comes about or is brought to perfection without patient endurance; it guards the good, gives strength in evil, and kills the despair that kills the soul.",
+      "thaddeus-p0122-b": "We must accept life as it is given without asking why, knowing that nothing happens without God's will or permission, and keep our inner peace.",
+      "mark-law-10": "A tangled situation is not resolved by contention but by what the spiritual law asks: patience, prayer and unwavering hope.",
+      "isaac-hom-048-17": "A great growth of patience in the soul is a sign that we have secretly received the grace of consolation, and its power is stronger than joyful thoughts."
+    },
+    "paragraphs": [
+      "St Gregory of Sinai notices what the Lord did and did not say. He promised that we would gain possession of our souls through patient endurance, not through fasting or vigils; and the patience bestowed by God is the queen of virtues, peace amid strife, serenity amid distress, a steadfast base for those who acquire it. St Peter of Damaskos shows why it is the foundation. Patient endurance is required before anything can come about, and once something has come about it is sustained and perfected only through such endurance. In good things it guards; in evil it gives relief and strength, and does not let the tempted soul grow faint-hearted and taste a foretaste of hell. Patient endurance kills the despair that kills the soul. Elder Thaddeus shows its root in faith. We must accept life as it is given to us, without asking why it should be me, knowing that nothing on earth or in heaven happens without the will of God or His permission, and guard our inner peace rather than be absorbed in our hardships. St Mark brings patience to the knot of a difficult situation: do not try to untangle it by contentiousness, but with what the spiritual law calls for, patience and prayer and unwavering hope. St Isaac reveals the consolation hidden within. When patience greatly increases in the soul, it is a sign that we have secretly received the grace of consolation, and its power is stronger than the joyful thoughts that descend into the heart.",
+      "The psalm begins exactly where St Mark's counsel leads: [[s1]]. The waiting comes first; the hearing follows, often unseen. St Paul traces the same path as St Peter, from endurance to a hope that despair cannot touch: [[s2]]. Patience is not a grim holding on; as St Isaac says, it is itself the sign of a hidden consolation.",
+      "Patience is tested in small knots more often than in great trials: a dispute that will not settle, a slow recovery, a relative who does not change. St Mark's three words can be carried into any of them. Instead of pressing harder for a solution, we can wait, pray and hope, and let God untangle what we cannot."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 39:1",
+        "tr": "brenton",
+        "quote": "I waited patiently for the Lord; and he attended to me, and hearkened to my supplication",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Rom 5:4",
+        "tr": "rsv",
+        "quote": "and endurance produces character, and character produces hope",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "In the situation that most tries me today, will I answer with patience, prayer and hope instead of contention?",
+  "coherence": {
+    "agreement": "Patient endurance is the queen of virtues and the foundation of every good, and with prayer and hope it brings peace and consolation.",
+    "roles": {
+      "core": "St Gregory of Sinai gives the core: by patience you gain your souls; it is the queen of virtues, peace amid strife.",
+      "deepening": "St Peter of Damaskos deepens it: nothing comes about or is perfected without endurance, which kills the despair that kills the soul.",
+      "illumination": "Elder Thaddeus lights it from daily life: accept life as given, without asking why me, and keep your inner peace.",
+      "application": "St Mark gives the practice: do not untangle a hard situation by contention, but by patience, prayer and hope.",
+      "encouragement": "St Isaac encourages: growing patience is a sign that we have secretly received the grace of consolation."
+    },
+    "no_distortion": "'Hell' in Peter is the despair of faint-heartedness, not eternal punishment.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about patient endurance.",
+        "agreement": "Consistent.",
+        "progression": "Principle, why, example, practice, hope; the illumination is counsel rather than a story.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Peter long, Mark short."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Patience as queen of virtues.",
+        "agreement": "Peter's hell is despair, unshared; consonant.",
+        "progression": "Gregory, Peter, Thaddeus (statement, not image), Mark's practice, Isaac's consolation.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "278 words, Peter 97."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Ps 39:1 (Brenton), Rom 5:4 (RSV) fit; Luke 21:19 quoted inside Gregory. Thaddeus \"will of God or His permission\" Orthodox. No change needed.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

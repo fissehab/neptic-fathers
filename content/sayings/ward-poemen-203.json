@@ -1,0 +1,63 @@
+{
+  "id": "ward-poemen-203",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 203,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 203"
+  },
+  "excerpt": {
+    "text": "Abba Poemen heard of someone who had gone all week without eating and then had lost his temper. The old man said, 'He could do without food for six days, but he could not cast out anger.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 194,
+      "pdf": 228,
+      "scheme": "printed",
+      "printed_end": 194
+    }
+  },
+  "source_note": null,
+  "teaching": "Fasting is worth little if anger is not cast out.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "deepening",
+    "illumination"
+  ],
+  "themes": [
+    "passions-virtues",
+    "asceticism"
+  ],
+  "subthemes": [
+    "austerity-without-humility",
+    "anger"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "fasting"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

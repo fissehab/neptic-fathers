@@ -1,0 +1,60 @@
+{
+  "id": "evagrios-asceticism-p0032",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-asceticism",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "Outline Teaching on Asceticism and Stillness in the Solitary Life"
+  },
+  "excerpt": {
+    "text": "If you need food or clothes, do not be ashamed to accept what others offer you. To be ashamed to accept is a kind of pride. But if you have more than you require, give to those in need. It is in this way that God wishes His children to manage their affairs.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 32,
+      "pdf": 14,
+      "scheme": "printed",
+      "printed_end": 32
+    }
+  },
+  "source_note": null,
+  "teaching": "Accept help without shame, since refusing it is pride, and give away what you do not need.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "almsgiving",
+    "false-humility"
+  ],
+  "day_themes": [
+    "almsgiving",
+    "humility-of-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.8/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

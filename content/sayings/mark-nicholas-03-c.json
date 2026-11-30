@@ -1,0 +1,61 @@
+{
+  "id": "mark-nicholas-03-c",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-nicholas",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": 2,
+    "abba": null,
+    "label": "3.2"
+  },
+  "excerpt": {
+    "text": "Do not be defeated by anger that causes you to hate your brother. Anger, on account of some pathetic and wretched pretext, causes you both to inflict and to suffer pain, and has you storing up reminders of wicked thoughts about your neighbor, shutting you off from pure prayer directed to God.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 62,
+      "pdf": 64,
+      "scheme": "printed",
+      "printed_end": 62
+    }
+  },
+  "source_note": null,
+  "teaching": "Anger over petty pretexts wounds both sides, stores up grudges against a neighbour and shuts us off from pure prayer.",
+  "senses": {
+    "anger": "anger-passion"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "anger",
+    "rancor-excludes-love"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "remembrance-of-wrongs"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

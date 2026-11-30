@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0300",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 3,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. III, “On Humility”"
+  },
+  "excerpt": {
+    "text": "All will live in love, and their Christ-like humility will make every man happy to see others in greater glory. The humility of Christ dwells in the lowly ones — they are glad to be the least of men.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 300,
+      "pdf": 310,
+      "scheme": "printed",
+      "printed_end": 300
+    }
+  },
+  "source_note": null,
+  "teaching": "Christ's humility makes the lowly glad to be least and happy to see others in greater glory.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "love"
+  ],
+  "subthemes": [
+    "not-envying",
+    "humility-toward-neighbor"
+  ],
+  "day_themes": [
+    "humility-of-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

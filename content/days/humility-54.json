@@ -1,0 +1,138 @@
+{
+  "id": "humility-54",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "True Humility and Its Counterfeits",
+  "theme": "humility",
+  "day_theme": "false-humility",
+  "sayings": [
+    {
+      "id": "isaac-hom-077-08",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0148",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-24-25",
+      "role": "illumination"
+    },
+    {
+      "id": "evagrios-asceticism-p0032",
+      "role": "application"
+    },
+    {
+      "id": "silouan-p0282",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Isaac the Syrian, a seventh-century bishop of Nineveh who became a solitary, writes in his Ascetical Homilies. Fr Matthew the Poor (1919-2006), a Coptic Orthodox monk of the Monastery of St Macarius in Egypt, writes in Orthodox Prayer Life. St John Climacus, abbot of Mount Sinai in the seventh century, writes on meekness and simplicity in The Ladder of Divine Ascent. Evagrios the Solitary (died 399), a deacon of Constantinople who became a monk in the Egyptian desert of Nitria and Kellia, writes in his Outline Teaching on Asceticism and Stillness in the Philokalia. St Silouan the Athonite (1866-1938), a Russian monk of Mount Athos, writes in the notes gathered by his disciple. Today's Fathers distinguish true humility from what imitates it: a gentle temperament, a show of lowliness, or a pride that hides behind shame. Simplicity is singleness of heart without guile or affectation.",
+  "meditation": {
+    "meanings": {
+      "isaac-hom-077-08": "Not everyone naturally gentle or quiet has reached humility, but the one who has something in secret worthy of pride and counts it as dust, earth and ashes.",
+      "matthew-prayer-p0148": "In practising lowliness we must stop at the level proper to our soul, for to pretend to be more foolish, simple or weak than we are is a false humility and a kind of hypocrisy.",
+      "climacus-ladder-24-25": "Natural simplicity is good and blessed, but the simplicity grafted in with toil after repenting of sin leads to the highest humility and meekness and has a far greater reward.",
+      "evagrios-asceticism-p0032": "We should not be ashamed to accept food or clothing when we need them, for such shame is a kind of pride, and what we have beyond our need we should give away.",
+      "silouan-p0282": "As soon as the soul humbles herself the Lord allows her to know Him, and the poorest person can do this, for knowing God needs not money or possessions but only humility."
+    },
+    "paragraphs": [
+      "St Isaac begins by setting aside a common mistake. Not everyone who is naturally gentle, quiet, prudent or meek has reached the stature of humility. The truly humble person is the one who has in secret something worthy of pride and does not pride himself on it, but in his thought counts it as dust, earth and ashes. Fr Matthew warns against the opposite error. Lowliness requires discernment; a person must learn to stop at the level proper to his soul and not lower himself below it. Otherwise he takes on another form of pretence, false humility, pretending to be foolish, naive or weak when he is not, and so engages in hypocrisy under the name of humility. St John Climacus gives a further light, and great hope to those who were not born simple. Excellent and blessed is the simplicity that some have by nature, but not as much as that which is grafted in with toil and trouble after repenting from sin; the first is sheltered, the second leads to the highest humility and meekness, and its reward is infinite. Evagrios brings the matter down to bread and clothing. If you need food or clothes, do not be ashamed to accept what others offer; to be ashamed to accept is a kind of pride. If you have more than you need, give it to those in need. St Silouan ends with joy. The Lord allows the soul to know Him as soon as she humbles herself, and the poorest wretch can do that, for there is no need of money or possessions to know God, only of humility.",
+      "Isaac's words recall Abraham, the friend of God, who spoke boldly to the Lord for the city and yet said: [[s1]]. He was great in God's sight and did not count it his own. The prophet's invitation gives Silouan's joy, a feast open to the poorest: [[s2]].",
+      "Some of us find it far harder to receive than to give: a meal from a neighbour in illness, help from grown children, a kindness we cannot repay. Evagrios calls our refusal by its name. To accept simply, with thanks, can be a quiet act of humility."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gen 18:27",
+        "tr": "brenton",
+        "quote": "Now I have begun to speak to my Lord, and I am earth and ashes.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Isa 55:1",
+        "tr": "brenton",
+        "quote": "all that have no money, go and buy; and eat and drink wine and fat without money or price.",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Is there help I am too proud to accept, or a show of lowliness I could set aside today?",
+  "coherence": {
+    "agreement": "Natural gentleness is not humility, and pretended lowliness is a hypocrisy; simplicity gained by toil after repentance surpasses natural simplicity, refusing help out of shame is pride, and the poorest can humble himself and know God.",
+    "roles": {
+      "core": "St Isaac states it: not everyone naturally gentle or quiet is humble; the humble man reckons as dust what is worthy of pride.",
+      "deepening": "Fr Matthew deepens it: lowering oneself below one's true level is false humility, pretense under the name of humility.",
+      "illumination": "Climacus illuminates it: natural simplicity is blessed, but simplicity won by toil after repentance leads to the highest humility.",
+      "application": "Evagrios applies it: if you need food or clothes, do not be ashamed to accept them; such shame is pride.",
+      "encouragement": "St Silouan encourages: the poorest wretch can humble himself and know God; the Lord gives Himself freely."
+    },
+    "no_distortion": "'Humility' throughout is the true virtue set against its imitations: temperament (Isaac), pretense (Matthew), pride disguised as shame (Evagrios).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five separate true humility from its counterfeits.",
+        "agreement": "Consistent.",
+        "progression": "Statement, deepening, contrast, practice, encouragement; Climacus's contrast is a maxim more than a story.",
+        "voices": "5 different Fathers; 4 era buckets (egyptian-desert, modern, sinai-palestine, syriac).",
+        "fit": "Sayings of comparable tone, 328 words together."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All distinguish true humility from its counterfeits.",
+        "agreement": "Consonant.",
+        "progression": "Isaac's true mark, Matthew's false lowering, Climacus's acquired simplicity, Evagrios's concrete 'do not be ashamed to accept', Silouan's joy: strong.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "328 words; Matthew 97."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked against saints.json/works.json; meanings, meditation and question read for framing. Isaac Hom. 77, Matthew the Poor (false humility), Ladder 24.25, Evagrios (rightly not styled St; died 399), Silouan. Verses checked: Gen 18:27 Brenton, Isa 55:1 Brenton. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W3",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T1",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

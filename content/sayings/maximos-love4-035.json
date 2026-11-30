@@ -1,0 +1,62 @@
+{
+  "id": "maximos-love4-035",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 4,
+    "number": 35,
+    "paragraph": null,
+    "abba": null,
+    "label": "4.35"
+  },
+  "excerpt": {
+    "text": "The deiform soul cannot nurse hatred against a man and yet be at peace with God, the giver of the commandments. ‘For’, He says, ‘if you do not forgive men their faults, neither will your heavenly Father forgive you your faults’ (cf. Matt. 6:14-15). If your brother does not wish to live peaceably with you, nevertheless guard yourself against hatred, praying for him sincerely and not abusing him to anybody.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 104,
+      "pdf": 334,
+      "scheme": "printed",
+      "printed_end": 104
+    }
+  },
+  "source_note": null,
+  "teaching": "We cannot hate anyone and be at peace with God; even if peace is refused, pray and do not speak ill.",
+  "senses": {
+    "hatred": "hatred-of-neighbour"
+  },
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "forgiveness",
+    "rancor-excludes-love"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "love-of-enemies"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

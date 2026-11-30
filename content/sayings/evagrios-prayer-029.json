@@ -1,0 +1,60 @@
+{
+  "id": "evagrios-prayer-029",
+  "status": "published",
+  "use": "main",
+  "saint": "evagrios",
+  "speaker": null,
+  "work": "evagrios-prayer",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 29,
+    "paragraph": null,
+    "abba": null,
+    "label": "29"
+  },
+  "excerpt": {
+    "text": "Sometimes as soon as you start to pray, you pray well; at other times, in spite of great exertion, you do not reach your goal. This is to make you exert yourself still more, so that, having gained the gift of prayer, you keep it safe.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 59,
+      "pdf": 32,
+      "scheme": "printed",
+      "printed_end": 59
+    }
+  },
+  "source_note": null,
+  "teaching": "When prayer does not come easily, it is to make us strive harder and keep the gift once given.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "perseverance-in-prayer",
+    "dryness-in-prayer"
+  ],
+  "day_themes": [
+    "dryness-in-prayer",
+    "perseverance-in-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

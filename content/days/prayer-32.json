@@ -1,0 +1,145 @@
+{
+  "id": "prayer-32",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The Jesus Prayer, Door to Union",
+  "theme": "prayer",
+  "day_theme": "jesus-prayer",
+  "sayings": [
+    {
+      "id": "hesychios-watchfulness-005",
+      "role": "core"
+    },
+    {
+      "id": "unseen-warfare-1-51-p0254",
+      "role": "deepening"
+    },
+    {
+      "id": "climacus-ladder-15-54",
+      "role": "illumination"
+    },
+    {
+      "id": "philimon-discourse-p0347",
+      "role": "application"
+    },
+    {
+      "id": "mark-works-31",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Hesychios the Priest, linked by tradition with the monastery of the Burning Bush on Mount Sinai and perhaps of the eighth or ninth century, wrote On Watchfulness and Holiness. Unseen Warfare is the Orthodox reworking of an Italian book on the spiritual combat, adapted by St Nicodemus the Hagiorite in 1796 and revised by St Theophan the Recluse in 1886. St John Climacus, seventh-century abbot of Sinai, wrote The Ladder of Divine Ascent. Abba Philimon, an Egyptian anchorite of uncertain date, here answers a brother named John whose mind strayed after every wrong thing, in a discourse preserved in the Philokalia. St Mark the Monk, a fifth-century ascetic writer, writes against those who think they are made righteous by works. The Jesus Prayer is the short invocation of the Lord Jesus asking His mercy; Climacus calls it monologic, a prayer of a single phrase. Watchfulness, nepsis, is the heart's sober attention.",
+  "meditation": {
+    "meanings": {
+      "hesychios-watchfulness-005": "Attentiveness is a stillness of heart unbroken by thoughts, in which the heart calls without ceasing on Jesus Christ alone and with His help faces its enemies.",
+      "unseen-warfare-1-51-p0254": "The Jesus Prayer holds the first place because it joins the soul to the Lord Jesus, who is the only door to union with God, the goal of prayer.",
+      "climacus-ladder-15-54": "Let the remembrance of death and the Jesus Prayer go to sleep with you and rise with you, for nothing equals them as aids even in sleep.",
+      "philimon-discourse-p0347": "To a brother whose mind kept straying, Abba Philimon counsels keeping watch in the heart and saying the Jesus Prayer inwardly with awe and trembling.",
+      "mark-works-31": "Prayer is perfect only when the mind calls upon God, and the Lord listens when our thoughts cry out to Him without distraction."
+    },
+    "paragraphs": [
+      "St Hesychios describes the heart that has come to rest. Attentiveness is stillness unbroken by any thought, and in that stillness the heart breathes and calls upon Jesus Christ alone, the Son of God and Himself God; it confesses Him who alone has power to forgive our sins, and with His aid it faces its enemies with courage. Unseen Warfare explains why this prayer holds the chief place: it joins the soul to the Lord Jesus, and He is the only door to union with God, which is the goal of all prayer. St John Climacus gives it to us as a companion for the night. Let the remembrance of death and the Prayer of Jesus go to sleep with you and rise with you, for nothing equals these aids even in sleep; and the remembrance of death, for him, is not gloom but the sobriety that makes each day count before God. Abba Philimon gives the troubled brother the whole practice in a sentence: keep watch in your heart, and with that watchfulness say the prayer in your mind with awe and trembling. St Mark ends with assurance. There is no perfect prayer unless the mind calls upon God, and when our thoughts cry out to Him without distraction, the Lord listens.",
+      "The Gospel shows us one who prayed in this way long before the Fathers taught it: the blind man by the road at Jericho, who would not be silenced: [[s1]]. He had no long words, only the name of the Lord and his own need, and the Lord stopped and asked him what he wanted. The Apostles preached that same name as the one door of which Unseen Warfare speaks: [[s2]]. And the Psalmist knew the trust with which St John bids us lie down: [[s3]].",
+      "This prayer needs no special place. It can be said on the bus, at a sickbed, in a sleepless hour, on the walk to work, while the hands are busy. Said slowly and with reverence, even a few times, with the heart awake to the One who is called upon, it is enough to begin."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Lk 18:38",
+        "tr": "rsv",
+        "quote": "Jesus, Son of David, have mercy on me!",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Acts 4:12",
+        "tr": "rsv",
+        "quote": "there is no other name under heaven given among men by which we must be saved",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
+        "ref": "Ps 3:5",
+        "tr": "brenton",
+        "quote": "I lay down and slept; I awaked; for the Lord will help me",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Tonight, will I let the name of Jesus be the last word on my lips before sleep and the first on waking?",
+  "coherence": {
+    "agreement": "The Jesus Prayer holds first place because it joins the soul to Christ, the only door to union with God; it can go to sleep and rise with us, said inwardly with awe, and the Lord listens when the mind calls on Him without distraction.",
+    "roles": {
+      "core": "Hesychios gives the teaching: the still heart breathes and invokes only Jesus Christ, who forgives sins and helps it face its enemies.",
+      "deepening": "Unseen Warfare explains why: the Jesus Prayer has first place because it joins the soul to Christ, the only door to union with God.",
+      "illumination": "Climacus lights it from the side of the night: let the Prayer, said as a single word, go to sleep with you and rise with you.",
+      "application": "Philimon gives the practice: keep watch in the heart and say in the mind with awe and trembling, 'Lord Jesus Christ, have mercy upon me'.",
+      "encouragement": "Mark encourages: prayer is perfect when the mind calls on God, and the Lord listens when our thoughts cry out to Him without distraction."
+    },
+    "no_distortion": "'Watch' in Philimon is nepsis; Climacus joins the remembrance of death to the Prayer, which does not alter its sense; Mark's 'calls upon God' is the same invocation.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about the invocation of Christ.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, why, the Prayer through the night, practice, the promise that the Lord listens.",
+        "voices": "5 different Fathers (hesychios, nicodemus-hagiorite, john-climacus, philimon, mark-monk); 3 era buckets (egyptian-desert, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 21–53 words, 172 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on the Jesus Prayer.",
+        "agreement": "No tension.",
+        "progression": "Climacus's illumination is a counsel rather than an image; Mark's close is general on undistracted prayer.",
+        "voices": "5 different Fathers, 3 era buckets",
+        "fit": "21-53 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": "Accept.",
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full; context, meanings, meditation and question checked against them and against each saying's credited Father. Accepted unchanged. Hesychios 5, Unseen Warfare I.51 (Christ the only door to union), Ladder 15.54 (remembrance of death rightly glossed as sobriety, not gloom), Philimon (verified in Philokalia PDF 582: brother John whose intellect 'strays after all the wrong things'), Mark 31. Unseen Warfare dating (Nicodemus 1796, Theophan 1886) fine. Lk 18:38, Acts 4:12 (RSV), Ps 3:5 (Brenton) verified.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W10",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T8",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

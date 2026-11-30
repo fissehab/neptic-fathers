@@ -1,0 +1,63 @@
+{
+  "id": "theodoros-century-008",
+  "status": "published",
+  "use": "main",
+  "saint": "theodoros-great-ascetic",
+  "speaker": null,
+  "work": "theodoros-century",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": null,
+    "number": 8,
+    "paragraph": null,
+    "abba": null,
+    "label": "8"
+  },
+  "excerpt": {
+    "text": "The Fathers define prayer as a spiritual weapon. Unless we are armed with it we cannot engage in warfare, but are carried off as prisoners to the enemy’s country. Nor can we acquire pure prayer unless we cleave to God with an upright heart. For it is God who gives prayer to him who prays and who teaches man spiritual knowledge.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 15,
+      "pdf": 251,
+      "scheme": "printed",
+      "printed_end": 15
+    }
+  },
+  "source_note": null,
+  "teaching": "Prayer is the monk's weapon, and pure prayer is God's gift to the one who cleaves to Him uprightly.",
+  "senses": {
+    "knowledge": "knowledge-gnosis"
+  },
+  "roles": [
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "pure-prayer",
+    "praise-of-prayer"
+  ],
+  "day_themes": [
+    "pure-prayer",
+    "praise-of-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

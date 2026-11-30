@@ -1,0 +1,61 @@
+{
+  "id": "isaac-hom-024-05",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 24,
+    "paragraph": 5,
+    "abba": null,
+    "label": "24"
+  },
+  "excerpt": {
+    "text": "There is no prayer so quickly heard as the prayer whereby a man asks to be reconciled with those who are wroth with him. For when he charges himself with the offence, this prayer is immediately answered.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 124,
+      "pdf": 240,
+      "scheme": "printed",
+      "printed_end": 124
+    }
+  },
+  "source_note": null,
+  "teaching": "No prayer is answered so quickly as the prayer to be reconciled with those angry with us, when we take the blame.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "love",
+    "prayer"
+  ],
+  "subthemes": [
+    "reconciliation",
+    "forgiveness-and-prayer"
+  ],
+  "day_themes": [
+    "forgiveness",
+    "self-reproach"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

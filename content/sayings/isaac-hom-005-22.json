@@ -1,0 +1,60 @@
+{
+  "id": "isaac-hom-005-22",
+  "status": "published",
+  "use": "main",
+  "saint": "isaac-syrian",
+  "speaker": null,
+  "work": "isaac",
+  "translation": "isaac-htm-1984",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 5,
+    "paragraph": 22,
+    "abba": null,
+    "label": "5"
+  },
+  "excerpt": {
+    "text": "Seat yourself before the Lord continually, keeping the memory of Him in your heart, lest having lingered outside His memory, you are unable to speak boldly when you enter in before Him, because boldness with God comes from constant conversing with Him and from much prayer.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 48,
+      "pdf": 164,
+      "scheme": "printed",
+      "printed_end": 48
+    }
+  },
+  "source_note": null,
+  "teaching": "Sit continually before the Lord in remembrance, for boldness with God comes from constant converse with Him.",
+  "senses": {},
+  "roles": [
+    "core",
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "remembrance-of-god",
+    "constant-prayer"
+  ],
+  "day_themes": [
+    "remembrance-of-god",
+    "unceasing-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

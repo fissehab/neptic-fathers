@@ -1,0 +1,61 @@
+{
+  "id": "brianchaninov-arena-39-p0283",
+  "status": "published",
+  "use": "main",
+  "saint": "ignatius-brianchaninov",
+  "speaker": null,
+  "work": "arena",
+  "translation": "arena-lazarus-2012",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 39,
+    "paragraph": null,
+    "abba": null,
+    "label": "ch. 39"
+  },
+  "excerpt": {
+    "text": "Just as sweet food, when constantly used, harms the stomach, so human glory unmixed with troubles harms the soul. Just as continual clear weather unbroken by rains causes grass and corn to fade and wither and fruit to be worm-eaten, so from constant earthly happiness and prosperity good qualities dwindle away and vanish in a person, while self-assurance, pride, and impure desires are generated in his heart.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 283,
+      "pdf": 283,
+      "scheme": "pdf-edition",
+      "printed_end": 283
+    }
+  },
+  "source_note": null,
+  "teaching": "Glory and prosperity without trouble harm the soul, breeding pride and impure desires, like endless sunshine withers crops.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "prosperity-and-adversity",
+    "pride-and-vainglory"
+  ],
+  "day_themes": [
+    "trials-as-gifts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

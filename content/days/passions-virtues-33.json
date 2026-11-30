@@ -1,0 +1,141 @@
+{
+  "id": "passions-virtues-33",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Where the heart's disturbance comes from",
+  "theme": "passions-virtues",
+  "day_theme": "dispassion",
+  "sayings": [
+    {
+      "id": "theophan-sl-08-01",
+      "role": "core"
+    },
+    {
+      "id": "gregorys-commandments-038",
+      "role": "deepening"
+    },
+    {
+      "id": "macarius-hom-07-03",
+      "role": "illumination"
+    },
+    {
+      "id": "ward-poemen-149",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0146",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal",
+    "nativity-fast"
+  ],
+  "context_note": "St Theophan the Recluse (1815–1894), the Russian bishop who lived his last decades in seclusion, writes in The Spiritual Life and How to Be Attuned to It, letters of guidance to a young woman. St Gregory of Sinai (c. 1265–1346), who taught the prayer of the heart on Mount Athos, writes in On Commandments and Doctrines in the Philokalia. The Fifty Spiritual Homilies, read in the Church under the name of St Macarius the Egyptian (fourth century), though perhaps written by a Syrian monk of the same age, compare the ways of grace and of sin; endive is a bitter salad leaf that looks like lettuce. Abba Poemen, the fifth-century elder of Scetis most often quoted in the Sayings of the Desert Fathers, answers a brother. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, speaks in Our Thoughts Determine Our Lives. Accidie, or acedia, is the listless weariness of soul that makes every spiritual task seem heavy and urges us to give it up.",
+  "meditation": {
+    "meanings": {
+      "theophan-sl-08-01": "All our inner disturbances come from the passions, which give a brief joy when satisfied and a long, unbearable grief when opposed.",
+      "gregorys-commandments-038": "As the firstfruits of future punishment are hidden in sinners' souls, so a foretaste of future blessings is present in the righteous through the Spirit; a virtuous life is the kingdom of heaven and a life entangled in passion is hell.",
+      "macarius-hom-07-03": "Grace brings joy, peace, love and truth, while sin, however like it may look, is disordered and bitter, as endive resembles lettuce but is bitter.",
+      "ward-poemen-149": "Acedia comes whenever we begin something and there is no worse passion, but whoever recognises it for what it is will find peace.",
+      "thaddeus-p0146": "Peace and joy are the Christian's greatest wealth in this world and the next, and that peace comes from the Lord, the Fountain of Peace."
+    },
+    "paragraphs": [
+      "St Theophan invites an honest look within. If we examine a little more stringently, we find that every disturbance and pain of the heart comes from the passions. Satisfied, they give a joy that is short-lived; opposed, they give rise to long and unbearable grief. He does not deny that hard things come: without the passions, he says, they would still come, but would not torment the heart as the passions do. St Gregory of Sinai, who has just spoken plainly of eternal requital, sees its firstfruits already present. As the firstfruits of future chastisement are secretly present in the souls of sinners, so the foretaste of future blessings is present in the hearts of the righteous through the Spirit; a life lived virtuously is the kingdom of heaven, and a passion-embroiled state is hell. The Homilies of St Macarius give a homely way of telling the two apart. The things of grace come with joy, peace, love and truth; the forms of sin are disordered, and for all their likeness they differ as endive from lettuce, the one sweet and the other bitter. Abba Poemen names the passion that troubles every beginning. Accidie is there every time one begins something, and there is no worse passion; but if a man recognises it for what it is, he will gain peace. Elder Thaddeus gathers up the longing behind it all. Peace and joy are a Christian's greatest wealth, in this world and the next; we may have everything we want and it is all in vain without peace, and peace comes from the Fountain of Peace, from the Lord.",
+      "On the night before His Passion the Lord gave His disciples what Elder Thaddeus calls the greatest wealth: [[s1]]. It is not the brief joy of a passion satisfied, which St Theophan warns soon turns to grief. The psalmist shows where this peace is found: [[s2]]. In those who love the commandments the Spirit gives already in this life the foretaste of the kingdom St Gregory describes.",
+      "When we are unsettled and do not know why, Abba Poemen's counsel is a help: name it. It may be irritation at being crossed, a wish frustrated, or simple reluctance to begin a task. Seen for what it is, the disturbance loses much of its hold. Grief for those we love, or the heaviness of illness, is not what St Theophan means; such sorrow is simply brought to God. And we can turn to the Lord for the peace that is His to give."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jn 14:27",
+        "tr": "rsv",
+        "quote": "Peace I leave with you; my peace I give to you; not as the world gives do I give to you.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 118:165",
+        "tr": "brenton",
+        "quote": "Great peace have they that love thy law: and there is no stumbling-block to them",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When I feel disturbed today, will I stop to name the passion behind it and ask the Lord for His peace?",
+  "coherence": {
+    "agreement": "Our inner disturbances come from the passions, which make a hell of the heart; grace brings peace, and recognising the passion begins it.",
+    "roles": {
+      "core": "St Theophan gives the core: every disturbance and pain of the heart comes from the passions, short joy when fed and long grief when crossed.",
+      "deepening": "St Gregory of Sinai deepens it: a passion-embroiled state is already hell, as a virtuous life is the kingdom.",
+      "illumination": "St Macarius gives the image: endive looks like lettuce but is bitter; grace brings joy and peace, sin only disorder.",
+      "application": "Abba Poemen gives the practice: recognise the passion for what it is, and you gain peace.",
+      "encouragement": "Elder Thaddeus encourages: peace is the Christian's greatest wealth, and it comes from the Fountain of Peace."
+    },
+    "no_distortion": "'Hell' in Gregory is the foretaste of eternal torment in the soul; 'world' in Thaddeus is this life; Poemen speaks of acedia as a case of the passions.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about passion as the source of disturbance and grace as peace.",
+        "agreement": "Consistent.",
+        "progression": "Principle, degree, image, practice, hope.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "Disturbance of heart comes from the passions.",
+        "agreement": "Consonant.",
+        "progression": "Theophan, Gregory, Macarius's endive, Poemen on accidie (narrower), Thaddeus's peace from the Lord.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "271 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Jn 14:27 (RSV), Ps 118:165 (Brenton) fit. Gregory of Sinai 38 read with 36-37 (PDF 1029): he affirms eternal chastisement, the passion-embroiled state being its firstfruits; meditation now says so, so \"hell\" cannot be read as only a psychological state. Theophan Letter 8 (PDF 61) explicitly allows that unpleasant things would come even without passions; added, plus a line that grief and illness are not what he means (protects the grieving and sick). \"Commandments kept become the kingdom\" reworded to the Spirit's gift of a foretaste (no moralism). Fixed in place.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

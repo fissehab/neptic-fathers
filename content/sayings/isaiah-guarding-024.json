@@ -1,0 +1,62 @@
+{
+  "id": "isaiah-guarding-024",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah-guarding",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 24,
+    "paragraph": null,
+    "abba": null,
+    "label": "24"
+  },
+  "excerpt": {
+    "text": "In storms and squalls we need a pilot, and in this present life we need prayer; for we are susceptible to the provocations of our thoughts, both good and bad. If our thought is full of devotion and love of God, it rules over the passions.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 27,
+      "pdf": 11,
+      "scheme": "printed",
+      "printed_end": 27
+    }
+  },
+  "source_note": null,
+  "teaching": "As a ship needs a pilot in storms, our life needs prayer to steer among the thoughts.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "thoughts",
+    "praise-of-prayer"
+  ],
+  "day_themes": [
+    "praise-of-prayer",
+    "guarding-thoughts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

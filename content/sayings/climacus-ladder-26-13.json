@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-26-13",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 13,
+    "abba": null,
+    "label": "Step 26.13"
+  },
+  "excerpt": {
+    "text": "Those who have been humbled by their passions may take courage. For even if they fall into every pit and are trapped in all the snares and suffer all maladies, yet after their restoration to health they become physicians, beacons, lamps, and pilots for all, teaching us the habits of every disease and from their own personal experience able to prevent their neighbours from falling.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 90,
+      "pdf": 90,
+      "scheme": "pdf-edition",
+      "printed_end": 90
+    }
+  },
+  "source_note": null,
+  "teaching": "Those humbled by their passions, once healed, become physicians and guides for others.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "repentance",
+    "humility"
+  ],
+  "subthemes": [
+    "healing",
+    "rising-after-falls"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "daily-new-beginning"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

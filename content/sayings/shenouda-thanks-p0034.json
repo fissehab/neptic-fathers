@@ -1,0 +1,59 @@
+{
+  "id": "shenouda-thanks-p0034",
+  "status": "published",
+  "use": "main",
+  "saint": "shenouda-iii",
+  "speaker": null,
+  "work": "shen_thanks",
+  "translation": "shenouda-thanks-coepa",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 2,
+    "paragraph": null,
+    "abba": null,
+    "label": "Chapter 2: Fields of Thanksgiving"
+  },
+  "excerpt": {
+    "text": "Say to Him, I thank you God for this sickness which gave me more time for prayer, or repentance and granted me humbleness and broken heart and a feeling of my weakness. I thank you God for this sickness which made me feel the love of people. I thank you because this sickness gave me a period of isolation which I spent in bed - which was necessary to me - at least to search out my soul and be with you.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 34,
+      "pdf": 34,
+      "scheme": "printed",
+      "printed_end": 34
+    }
+  },
+  "source_note": null,
+  "teaching": "Thank God even for sickness, which gives time for prayer and repentance, humbles us and lets us feel others' love.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "bearing-affliction",
+    "gratitude"
+  ],
+  "day_themes": [
+    "thanks-in-affliction",
+    "trials-as-gifts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

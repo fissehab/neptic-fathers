@@ -1,0 +1,63 @@
+{
+  "id": "macarius-hom-08-06",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": 6,
+    "abba": null,
+    "label": "8.6"
+  },
+  "excerpt": {
+    "text": "After the sign of the cross, grace now acts thus. It calms all the members and the heart, so that the soul, for much joy, appears like an innocent child, and the man no longer condemns Greek or Jew, sinner or worldling. The inner man regards all men with a pure eye, and the man rejoices over all the world, and desires that all should worship and love, Greeks and Jews.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 68,
+      "pdf": 124,
+      "scheme": "mason",
+      "printed_end": 68
+    }
+  },
+  "source_note": null,
+  "teaching": "Grace makes the soul like an innocent child who condemns no one and rejoices over all the world.",
+  "senses": {
+    "world": "world-creation",
+    "desire": "desire-divine-eros"
+  },
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "grace",
+    "pure-eye"
+  ],
+  "day_themes": [
+    "love-of-neighbour",
+    "not-judging"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

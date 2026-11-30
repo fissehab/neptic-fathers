@@ -1,0 +1,60 @@
+{
+  "id": "climacus-ladder-25-63",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 25,
+    "paragraph": 63,
+    "abba": null,
+    "label": "Step 25.63"
+  },
+  "excerpt": {
+    "text": "If the pride of some of the angels made them demons, no doubt humility can make angels out of demons. So those who have fallen may take courage!",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 89,
+      "pdf": 89,
+      "scheme": "pdf-edition",
+      "printed_end": 89
+    }
+  },
+  "source_note": null,
+  "teaching": "If pride made angels into demons, humility can make demons into angels; let the fallen take courage.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "humility",
+    "repentance"
+  ],
+  "subthemes": [
+    "safety-of-humility",
+    "against-despair"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

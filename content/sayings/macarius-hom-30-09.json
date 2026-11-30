@@ -1,0 +1,59 @@
+{
+  "id": "macarius-hom-30-09",
+  "status": "published",
+  "use": "main",
+  "saint": "macarius-homilies",
+  "speaker": null,
+  "work": "macarius",
+  "translation": "macarius-mason-1921",
+  "ref": {
+    "kind": "homily",
+    "volume": null,
+    "part": null,
+    "number": 30,
+    "paragraph": 9,
+    "abba": null,
+    "label": "30.9"
+  },
+  "excerpt": {
+    "text": "Let us then welcome our God and Lord, the true healer, who alone is able to come and cure our souls, after He has laboured so much for our sake. He is always knocking at the doors of our hearts, that we may open to Him, that He may enter in and rest in our souls, and we may wash and anoint His feet, and He may make His abode with us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 227,
+      "pdf": 283,
+      "scheme": "mason",
+      "printed_end": 227
+    }
+  },
+  "source_note": null,
+  "teaching": "Christ the true healer always knocks at our hearts, that we may open and He may dwell in us.",
+  "senses": {},
+  "roles": [
+    "encouragement",
+    "deepening"
+  ],
+  "themes": [
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "god-the-physician",
+    "christ-in-the-heart"
+  ],
+  "day_themes": [
+    "christ-born-in-us"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

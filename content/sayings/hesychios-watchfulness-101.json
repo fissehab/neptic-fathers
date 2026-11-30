@@ -1,0 +1,65 @@
+{
+  "id": "hesychios-watchfulness-101",
+  "status": "published",
+  "use": "main",
+  "saint": "hesychios",
+  "speaker": null,
+  "work": "hesychios-watchfulness",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 101,
+    "paragraph": null,
+    "abba": null,
+    "label": "101"
+  },
+  "excerpt": {
+    "text": "When in fear, trembling and unworthiness we are yet permitted to receive the divine, undefiled Mysteries of Christ, our King and our God, we should then display even greater watchfulness, strictness and guard over our hearts, so that the divine fire, the body of our Lord Jesus Christ, may consume our sins and stains, great and small. For when that fire enters into us, it at once drives the evil spirits from our heart and remits the sins we have previously committed, leaving the intellect free from the turbulence of wicked thoughts.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 179,
+      "pdf": 125,
+      "scheme": "printed",
+      "printed_end": 179
+    }
+  },
+  "source_note": null,
+  "teaching": "After Holy Communion keep even stricter watch over the heart, so the divine fire may consume our sins.",
+  "senses": {
+    "fear": "fear-of-god",
+    "watch": "watch-nepsis",
+    "body": "body-temple"
+  },
+  "roles": [
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "watchfulness",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "holy-communion",
+    "guarding-the-heart"
+  ],
+  "day_themes": [
+    "holy-communion",
+    "guarding-the-heart"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

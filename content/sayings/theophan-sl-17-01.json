@@ -1,0 +1,59 @@
+{
+  "id": "theophan-sl-17-01",
+  "status": "published",
+  "use": "main",
+  "saint": "theophan-recluse",
+  "speaker": null,
+  "work": "theophan_spiritual_life",
+  "translation": "theophan-dockham-1995",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 17,
+    "paragraph": null,
+    "abba": null,
+    "label": "Letter 17"
+  },
+  "excerpt": {
+    "text": "God gave us this life so that we would have time to prepare for the next one. This one is short, but the next one has no end. Although this life is short, during its course one may lay in provisions for all of eternity. Each good work goes toward this end like a small contribution; from all such contributions comes the overall capital, the interest of which will determine the upkeep of the saver for all of eternity.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 91,
+      "pdf": 93,
+      "scheme": "printed",
+      "printed_end": 91
+    }
+  },
+  "source_note": null,
+  "teaching": "This short life is given to store up, through good works, provisions for an endless eternity.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "watchfulness"
+  ],
+  "subthemes": [
+    "eternal-life",
+    "eternal-reward"
+  ],
+  "day_themes": [
+    "remembrance-of-death"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

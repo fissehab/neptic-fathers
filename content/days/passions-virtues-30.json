@@ -1,0 +1,138 @@
+{
+  "id": "passions-virtues-30",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "The desire to please people",
+  "theme": "passions-virtues",
+  "day_theme": "vainglory",
+  "sayings": [
+    {
+      "id": "mark-disputation-09",
+      "role": "core"
+    },
+    {
+      "id": "palamas-xenia-039",
+      "role": "deepening"
+    },
+    {
+      "id": "matthew-prayer-p0147",
+      "role": "illumination"
+    },
+    {
+      "id": "climacus-ladder-22-42",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0169",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Mark the Monk, an ascetic writer of the early fifth century, writes in his Disputation with an Attorney, in which a monastic elder answers a lawyer's questions. St Gregory Palamas (1296–1359), monk of Mount Athos and archbishop of Thessaloniki, defender of the hesychasts, writes to the nun Xenia, a letter of counsel preserved in the Philokalia. Fr Matthew the Poor (1919–2006), the Coptic monk under whom the Monastery of St Macarius in the Egyptian desert was renewed, writes in Orthodox Prayer Life. St John Climacus, abbot of Mount Sinai in the seventh century, writes in the step on vainglory of The Ladder of Divine Ascent. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk and spiritual father, speaks in Our Thoughts Determine Our Lives. Contrition, for Fr Matthew, is the heart's sorrow for sin before God, which humbles and softens it.",
+  "meditation": {
+    "meanings": {
+      "mark-disputation-09": "The desire to please people is especially deceptive because, unlike the other passions, which show themselves and so lead to repentance, it disguises itself in the words and forms of godliness.",
+      "palamas-xenia-039": "The honour men give is an empty name and no true honour, and seeking it deprives us of the honour that is true.",
+      "matthew-prayer-p0147": "A contrite soul is at peace, and as it grows in grace it shrinks from any turn towards pride or vainglory as a musician shudders at a discordant note.",
+      "climacus-ladder-22-42": "When people begin to praise us, we should briefly remember our many sins, and we will find ourselves unworthy of the honour.",
+      "thaddeus-p0169": "When we demand respect, people turn away from us; when we do not care about it, they gather round us."
+    },
+    "paragraphs": [
+      "St Mark marvels at how seductive the passion to please people is, and how hard to discern. The other passions are obvious to those caught by them, and so they lead their captives to bewail their sins and humble themselves; this one disguises itself with the words and outward forms of godliness, so that those it deceives cannot easily recognise its deceptions. St Gregory Palamas strips away the disguise with a question: what have you to do with honour from men, or rather with its empty name? Such honour is no honour at all, and it deprives you of the true honour. Fr Matthew describes a soul that has found something better. A contrite soul is full of peace, and as it grows in grace, any turn towards pride or vainglory makes it shudder, as a musician shudders at a discordant note in a beautiful symphony. St John Climacus gives the practice for the moment of danger. When those who praise us, or rather seduce us, begin, let us briefly call to mind the multitude of our sins, and we shall find ourselves unworthy of what is said or done in our honour. Elder Thaddeus ends with a gentle paradox drawn from experience, not a way to win regard. When we demand respect and attention, people usually turn their backs on us; when we give it no thought, they flock around us.",
+      "St Paul asked himself the question St Mark would have us learn to ask: [[s1]]. He knew the answer could not be both. The Lord goes further, showing that the desire for human glory is not a small fault beside faith but an obstacle to it: [[s2]]. The true honour St Gregory speaks of is this glory that comes from God alone, and, as Fr Matthew shows, it is the contrite who receive it.",
+      "The wish to please hides well in good people: in the parent who needs to be seen as a good parent, the colleague who cannot bear to disappoint, the believer anxious to be thought devout. St John's remedy is short enough for a busy day. When praise comes, a moment's remembrance of our sins lets it pass through without taking root, and leaves us free to serve rather than to be seen."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Gal 1:10",
+        "tr": "rsv",
+        "quote": "Am I now seeking the favor of men, or of God?",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Jn 5:44",
+        "tr": "rsv",
+        "quote": "How can you believe, who receive glory from one another and do not seek the glory that comes from the only God?",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "When someone praises me today, will I quietly remember my sins and let the praise pass by?",
+  "coherence": {
+    "agreement": "The wish to please people disguises itself as godliness and robs us of true honour; remembering our sins frees us from it.",
+    "roles": {
+      "core": "St Mark gives the core: the passion to please people is seductive and hard to discern, for it wears the forms of godliness.",
+      "deepening": "St Gregory Palamas deepens it: human honour is no honour, and it deprives us of the true.",
+      "illumination": "Fr Matthew's image: a contrite soul shudders at vainglory like a musician at a discordant note.",
+      "application": "St John Climacus gives the practice: when praised, briefly recall your sins and you will find yourself unworthy.",
+      "encouragement": "Elder Thaddeus encourages: when we stop caring for respect, people come to us of themselves."
+    },
+    "no_distortion": "No ambiguous sense is used.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about the desire to please people.",
+        "agreement": "Consistent.",
+        "progression": "Principle, why, image, practice, encouragement.",
+        "voices": "Five Fathers, four buckets, two moderns.",
+        "fit": "Comparable lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All on the desire to please people.",
+        "agreement": "Thaddeus's close promises that people 'flock around us' if we ignore their respect, which risks offering human esteem as the reward.",
+        "progression": "Mark, Palamas, Matthew's discordant note, Climacus's practice, Thaddeus.",
+        "voices": "Five Fathers, four buckets; two moderns.",
+        "fit": "Even tone; 233 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Accepted. All five sayings read in full; the set coheres and no saying misleads alone or together. Gal 1:10, Jn 5:44 (RSV) fit. Mark Disputation 9 read at p. 233. Palamas to Xenia, Matthew the Poor dates correct. Context: \"monastic superior\" -> \"monastic elder\" (the text, PDF 235/p. 233, says elder). Added that Thaddeus's paradox is not a method for winning regard, so the encouragement cannot read as worldly. Fixed in place.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W8",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T10",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

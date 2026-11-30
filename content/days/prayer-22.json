@@ -1,0 +1,138 @@
+{
+  "id": "prayer-22",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Prayer, Mother of Every Virtue",
+  "theme": "prayer",
+  "day_theme": "prayer-and-the-virtues",
+  "sayings": [
+    {
+      "id": "mark-works-035",
+      "role": "core"
+    },
+    {
+      "id": "matthew-prayer-p0030",
+      "role": "deepening"
+    },
+    {
+      "id": "peter-treasury-p0080",
+      "role": "illumination"
+    },
+    {
+      "id": "silouan-p0293",
+      "role": "application"
+    },
+    {
+      "id": "theoliptos-innerwork-p0183",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [],
+  "context_note": "St Mark the Monk, a fifth-century ascetic writer, teaches in his texts On Those who Think that They are Made Righteous by Works, in the Philokalia, that we are made righteous by grace and not by our labours. Fr Matthew the Poor (1919–2006), a Coptic monk of the Monastery of St Macarius in the Egyptian desert, writes in Orthodox Prayer Life. St Peter of Damaskos, a Byzantine monk probably of the twelfth century, writes in his Treasury of Divine Knowledge. St Silouan the Athonite (1866–1938), a Russian monk of the monastery of St Panteleimon on Mount Athos, speaks in writings gathered by his disciple Archimandrite Sophrony. St Theoliptos (about 1250–1322), metropolitan of Philadelphia in Asia Minor, writes On Inner Work in Christ. The bridal chamber is the Gospel image of the wedding feast: the soul's union with Christ the Bridegroom.",
+  "meditation": {
+    "meanings": {
+      "mark-works-035": "Prayer is more than one virtue among others: it is the mother of all the virtues, giving birth to them by uniting us with Christ.",
+      "matthew-prayer-p0030": "Prayer keeps the heart from coveting injustice and the tongue from lies, gives the insight to refuse wrongdoing, and restores each day the peace that the world's injustices take from us.",
+      "peter-treasury-p0080": "Whoever wishes to act rightly should ask God in prayer, and knowledge and power will be given him, so that grace, which God could give without prayer, is seen to be given in answer to it.",
+      "silouan-p0293": "Humility, temperance, confession, obedience and contentment make room for prayer, and to the one who learns the humility of Christ the Lord gives the sweetness of prayer.",
+      "theoliptos-innerwork-p0183": "Whoever clings to prayer in all he does will be led by it into the bridal chamber of glory and joy, for prayer removes every obstacle and makes the path of virtue easy."
+    },
+    "paragraphs": [
+      "St Mark the Monk says that prayer is called a virtue, but is in truth the mother of the virtues, for it gives birth to them through union with Christ. The virtues are not first built by us and then presented to God; they are born where the soul is joined to Him. Fr Matthew the Poor shows what that birth looks like day by day. Prayer restrains the heart from coveting injustice, keeps the feet from the path of sin and the tongue from flattery and lies, gives the insight to refuse any share in wrongdoing, and returns to us each day a new peace in place of the peace that the world's provocations have taken. St Peter of Damaskos looks at the same truth from the side of grace. Let whoever wants to act rightly ask God, and at once knowledge and power will be given him; God could give without our asking, but He gives after prayer. St Silouan turns the matter round. If prayer gives birth to the virtues, the virtues also make a home for prayer: learn the humility of Christ, be temperate, confess, obey, be content, and prayer will feel at home in you. The two directions describe one life, in which prayer and the commandments grow together. St Theoliptos ends with a promise. Cling to prayer in all you do, and it will not rest until it has led you into the bridal chamber, removing every impediment and making the path of virtue easy.",
+      "The Lord Himself gave the reason why the virtues cannot be produced apart from Him: [[s1]]. The union St Mark speaks of is the branch abiding in the vine, and prayer is how the branch abides. The psalmist knew the ease St Theoliptos promises, the running that follows when God has widened the heart: [[s2]]. The commandments grow lighter not because we have grown strong, but because prayer has opened the heart to the One who gives strength.",
+      "The virtues most of us lack are very practical: patience with a colleague, honesty when a small lie would be easier, peace after a day of unfairness. The Fathers do not set these apart from prayer. They send us to ask for them, to bring them before God in the middle of the day, and to keep the small obediences that make room for prayer, so that what we could not produce by ourselves may be born in us."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Jn 15:5",
+        "tr": "rsv",
+        "quote": "I am the vine, you are the branches. He who abides in me, and I in him, he it is that bears much fruit, for apart from me you can do nothing",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 118:32",
+        "tr": "brenton",
+        "quote": "I ran the way of thy commandments, when thou didst enlarge my heart",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Which virtue that I lack will I bring to God in prayer today, instead of trying to manage it alone?",
+  "coherence": {
+    "agreement": "Prayer gives birth to the virtues by uniting us to Christ: it guards heart, feet and tongue, obtains the power to act rightly, is itself made at home by humility, and smooths the whole path of virtue.",
+    "roles": {
+      "core": "Mark gives the teaching: prayer is the mother of the virtues, giving birth to them through union with Christ.",
+      "deepening": "Matthew shows how: prayer restrains the heart from injustice, keeps feet and tongue from sin and renews peace lost each day.",
+      "illumination": "Peter lights it from another side: the one who asks God for help to act rightly receives knowledge and power, so grace follows prayer.",
+      "application": "Silouan gives the practice from the other direction: be humble, temperate, obedient and content, and prayer will feel at home in you.",
+      "encouragement": "Theoliptos promises that prayer, clung to in all activity, removes every impediment and leads into the bridal chamber of joy."
+    },
+    "no_distortion": "'Fear' in Silouan is the fear of God; 'knowledge' in Peter is practical knowledge of what to do; Matthew's 'world' is the world of injustices.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 4,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five are about prayer as the source of the virtues.",
+        "agreement": "Silouan's virtues-for-prayer complements, not contradicts, prayer-for-virtues.",
+        "progression": "Statement, mechanism, example of grace given after prayer, practice, promise.",
+        "voices": "5 different Fathers (mark-monk, matthew-poor, peter-damaskos, silouan, theoliptos); 3 era buckets (byzantine-neptic, egyptian-desert, modern).",
+        "fit": "Sayings of 25–82 words, 304 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 4,
+      "progression": 4,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All five on prayer as the mother/source of the virtues.",
+        "agreement": "Silouan reverses the direction (humility and temperance make prayer at home) but this is the Fathers' reciprocity, not a contradiction.",
+        "progression": "Mother of virtues, how it guards from sin, grace given after prayer, the virtues that make room for prayer, the bridal chamber; builds.",
+        "voices": "5 different Fathers, 3 era buckets, 2 modern; no author in adjacent slots.",
+        "fit": "25-82 words; comparable."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Mark (Works 35), Matthew the Poor, Peter (Treasury), Silouan, Theoliptos sit well: prayer as mother of the virtues; Silouan's reverse direction (virtues make room for prayer) is presented as reciprocity, not tension; Peter's grace-after-prayer kept free of merit language ('what we could not produce by ourselves'). Verses checked: Jn 15:5 RSV, Ps 118:32 Brenton. No changes.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

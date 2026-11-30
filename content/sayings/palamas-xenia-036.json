@@ -1,0 +1,60 @@
+{
+  "id": "palamas-xenia-036",
+  "status": "published",
+  "use": "main",
+  "saint": "gregory-palamas",
+  "speaker": null,
+  "work": "palamas-xenia",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 4,
+    "part": null,
+    "number": 36,
+    "paragraph": null,
+    "abba": null,
+    "label": "36"
+  },
+  "excerpt": {
+    "text": "In your rejoicing you will regard each virtue as a gift, and will not become conceited about it, since it is not your personal achievement; on the contrary, you will grow more humble, and night and day will fix your mental eyes on God, as the eyes of the handmaid - to use the Psalmist's words again - are fixed on the hands other mistress (cf. Ps. 123:2).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 307,
+      "pdf": 1152,
+      "scheme": "printed",
+      "printed_end": 307
+    }
+  },
+  "source_note": null,
+  "teaching": "Regard each virtue as God's gift, not your achievement; this keeps you humble and your eyes fixed on God.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "hidden-virtue",
+    "self-abasement"
+  ],
+  "day_themes": [
+    "humility-before-god",
+    "gratitude-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

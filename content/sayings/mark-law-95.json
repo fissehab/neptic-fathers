@@ -1,0 +1,60 @@
+{
+  "id": "mark-law-95",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-law",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 95,
+    "paragraph": null,
+    "abba": null,
+    "label": "95"
+  },
+  "excerpt": {
+    "text": "Many people have squarely confronted the many circumstances that happen to them, but without prayer and repentance no one has escaped fear.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 101,
+      "pdf": 103,
+      "scheme": "printed",
+      "printed_end": 101
+    }
+  },
+  "source_note": null,
+  "teaching": "Many face hardships bravely, but without prayer and repentance no one escapes fear.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "fear-of-demons",
+    "repentance-and-hope"
+  ],
+  "day_themes": [
+    "faith-in-battle"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

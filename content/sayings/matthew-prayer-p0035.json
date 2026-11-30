@@ -1,0 +1,60 @@
+{
+  "id": "matthew-prayer-p0035",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 1,
+    "number": 1,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 1, ch. 1: A Definition of Prayer and Its Efficacy"
+  },
+  "excerpt": {
+    "text": "A man who does not pray is one who is content with his own condition. He wishes to remain as he is and not be changed, renewed or saved. His life unconsciously changes from bad to worse. He recedes spiritually day after day. The ties that bind him to the earth and the flesh increase without his awareness. His ego remains the source of all his desires and ambitions.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 35,
+      "pdf": 33,
+      "scheme": "printed",
+      "printed_end": 35
+    }
+  },
+  "source_note": null,
+  "teaching": "The one who does not pray is content with himself, refuses renewal, and slides backward with the ego as master of his desires.",
+  "senses": {
+    "desire": "desire-lust"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "no-standing-still",
+    "why-we-pray"
+  ],
+  "day_themes": [
+    "prayer-as-self-knowledge"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,140 @@
+{
+  "id": "prayer-31",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "With Every Breath, the Name in the Heart",
+  "theme": "prayer",
+  "day_theme": "prayer-of-the-heart",
+  "sayings": [
+    {
+      "id": "climacus-ladder-27-61",
+      "role": "core"
+    },
+    {
+      "id": "nikiphoros-watchfulness-p0206",
+      "role": "deepening"
+    },
+    {
+      "id": "thaddeus-p0100-b",
+      "role": "illumination"
+    },
+    {
+      "id": "brianchaninov-arena-24-p0181",
+      "role": "application"
+    },
+    {
+      "id": "hesychios-watchfulness-196",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "paschal"
+  ],
+  "context_note": "St John Climacus, a seventh-century abbot of Sinai, writes in the step on stillness of his Ladder of Divine Ascent. St Nikiphoros the Monk, a thirteenth-century hesychast of Mount Athos, writes On Watchfulness and the Guarding of the Heart in the Philokalia, teaching the intellect to descend into the heart. Elder Thaddeus of Vitovnica (1914–2003), a Serbian monk, recalls his own experience of prayer in Our Thoughts Determine Our Lives. St Ignatius Brianchaninov (1807–1867), a Russian bishop, gives counsel on the Jesus Prayer in The Arena. St Hesychios the Priest, a monk of Sinai of uncertain date, writes On Watchfulness and Holiness. Stillness, hesychia, is the quiet of body and soul in which the mind can rest in God; the intellect, the nous, is the eye of the soul; an intellection is an insight given by God.",
+  "meditation": {
+    "meanings": {
+      "climacus-ladder-27-61": "Let the remembrance of Jesus be joined to every breath, and then you will understand the worth of stillness.",
+      "nikiphoros-watchfulness-p0206": "Once the intellect is established in the heart it should not rest idle but keep repeating the Jesus Prayer, which guards it from distraction and from the demons and daily increases its love for God.",
+      "thaddeus-p0100-b": "Elder Thaddeus tells how, praying constantly, he would hear the Prayer rising from his heart by itself even in conversation, and was filled with joy that nothing could disturb.",
+      "brianchaninov-arena-24-p0181": "The Jesus Prayer should be said unhurriedly, with a short pause after each prayer and gentle, slow breathing, without drifting afterwards into empty daydreams, and we should fall asleep with it.",
+      "hesychios-watchfulness-196": "Blessed is the one whose mind and heart cling to the Jesus Prayer as air to the body, for the holy Name shining in the mind gives birth to countless radiant intellections."
+    },
+    "paragraphs": [
+      "St John Climacus asks that the remembrance of Jesus be present with each breath; then, he says, you will know the value of stillness. Breath goes on whether we notice it or not, and he wants the Name to be as near and as constant. St Nikiphoros the Monk adds that the intellect, once it has found its place in the heart, must not remain there silent and idle. It should keep repeating Lord Jesus Christ, Son of God, have mercy on me, and never stop, for this prayer guards the intellect from distraction, makes it impregnable to the enemy, and day by day increases its love and longing for God. Elder Thaddeus speaks of what he himself was given. He prayed all the time, and often, while talking with someone, he would hear the words of the Prayer coming from his heart on their own; he felt indescribable joy, nothing could make him angry, and thoughts of worldly things had no place in his heart. St Ignatius Brianchaninov keeps us from hurrying after such gifts. Do not say the prayers quickly one after another; make a short pause after each, breathe gently and slowly, do not drift afterwards into empty dreams, and when you go to sleep, fall asleep with the prayer. St Hesychios gives the blessing. Truly blessed is the one whose mind and heart cling to the Prayer as air to the body or flame to wax; as the rising sun makes the daylight, the holy Name shining in the mind gives birth to countless thoughts radiant as the sun.",
+      "The last verse of the psalter calls every breathing thing to praise: [[s1]]. What the psalm asks of all creation, the Fathers ask of each breath of a single person. And the psalmist who had nearly lost his footing found rest in a presence that does not leave: [[s2]]. The Prayer does not create that presence; it remembers it, breath by breath.",
+      "St Ignatius himself warns in The Arena against trying to learn a bodily method of breathing: the union of mind and heart is given by God's grace in its own time. We need not count breaths or force anything. Walking to the shops, lying awake, sitting in a hospital corridor, the Name can be said slowly and gently, as St Ignatius asks, and left to do its quiet work."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Ps 150:6",
+        "tr": "brenton",
+        "quote": "Let every thing that has breath praise the Lord",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 72:23",
+        "tr": "brenton",
+        "quote": "Yet I am continually with thee: thou hast holden my right hand",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Where today can I say the Jesus Prayer slowly, with a pause after each prayer, without hurrying after results?",
+  "coherence": {
+    "agreement": "The remembrance of Jesus is to be joined to every breath and repeated unceasingly in the heart, gently and without haste, until the Prayer sounds there by itself and the Name shines in the mind like the sun.",
+    "roles": {
+      "core": "Climacus gives the teaching: let the remembrance of Jesus be present with each breath.",
+      "deepening": "Nikiphoros deepens it: once the intellect is in the heart it must keep repeating the Prayer, which guards it and increases love for God.",
+      "illumination": "Thaddeus gives an example from his own life: the Prayer sounded in his heart on its own even while he was talking with others, and he was full of joy.",
+      "application": "Ignatius gives the practice: pray unhurriedly, pause, breathe gently and slowly, and fall asleep with the Prayer.",
+      "encouragement": "Hesychios encourages: blessed is the one joined to the Name as air to the body; it shines in the mind like the rising sun."
+    },
+    "no_distortion": "'Desire' in Nikiphoros is longing for God; Thaddeus's 'things of this world' are worldly cares (the passions' sense).",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five are about the Prayer joined to the breath and heart.",
+        "agreement": "No tension.",
+        "progression": "Teaching, deeper degree, lived example, method, blessing.",
+        "voices": "5 different Fathers (john-climacus, nikiphoros-monk, thaddeus-vitovnica, ignatius-brianchaninov, hesychios); 4 era buckets (byzantine-neptic, modern, russian-athonite, sinai-palestine).",
+        "fit": "Sayings of 19–92 words, 318 in all; comparable tone."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 5,
+      "why": {
+        "same_teaching": "All on the Name joined to the breath and the heart.",
+        "agreement": "Consistent.",
+        "progression": "With each breath; repeat without ceasing; Thaddeus's experience; pauses and gentle breathing; blessed as air to the body. Excellent.",
+        "voices": "5 different Fathers, 4 era buckets, 1 modern; no author in adjacent slots.",
+        "fit": "19-92 words; Climacus terse but apt as core."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "All five sayings read in full against their credited Fathers (saint/speaker records); context-note dates, places and works checked; meanings, meditation and question read for framing. Ladder 27.61, Nikiphoros, Thaddeus, Arena ch. 24 (pdf 181 read) and ch. 26 (pdf 189-190: Ignatius advises against trying to learn the breathing 'mechanism'; union of mind and heart is given by grace in its own time), Hesychios 196. As flagged, breathing must not be taught as a technique: the meditation already read Climacus's 'each breath' as constancy and said 'We need not count breaths'; added one sentence that St Ignatius himself warns in The Arena against learning a bodily method of breathing, since the union of mind and heart is given by grace in its own time. Verses checked: Ps 150:6, Ps 72:23 Brenton.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W1",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T7",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

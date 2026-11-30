@@ -1,0 +1,58 @@
+{
+  "id": "mark-nicholas-03-b",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-nicholas",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 3,
+    "paragraph": 1,
+    "abba": null,
+    "label": "3.1"
+  },
+  "excerpt": {
+    "text": "Do not let your mind be obscured by destructive forgetfulness. Do not be hindered by laziness that frustrates the mind and turns it away from life. Do not allow your thinking to be darkened by ignorance, the source of all evils. Do not be enticed by negligence, which is completely evil. Do not be dragged down by the pleasures of the flesh. Do not be worsted by gluttony. Do not be weighed down by sleep.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 61,
+      "pdf": 63,
+      "scheme": "printed",
+      "printed_end": 61
+    }
+  },
+  "source_note": null,
+  "teaching": "Do not let forgetfulness, laziness, ignorance, negligence, pleasure, gluttony or sleep overcome the mind.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "asceticism"
+  ],
+  "subthemes": [
+    "forgetfulness",
+    "listlessness"
+  ],
+  "day_themes": [
+    "vigilance"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

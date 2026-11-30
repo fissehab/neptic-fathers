@@ -1,0 +1,59 @@
+{
+  "id": "climacus-ladder-26-157",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 26,
+    "paragraph": 157,
+    "abba": null,
+    "label": "Step 26.157"
+  },
+  "excerpt": {
+    "text": "An energetic soul rouses the demons against itself. But as our conflicts increase, so do our crowns. He who has never been struck by the enemy will certainly not be crowned. But the warrior who does not flinch despite his incidental falls will be glorified by the angels as a champion.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 104,
+      "pdf": 104,
+      "scheme": "pdf-edition",
+      "printed_end": 104
+    }
+  },
+  "source_note": null,
+  "teaching": "An energetic soul draws the demons' attack, but greater conflicts bring greater crowns to the one who does not flinch.",
+  "senses": {},
+  "roles": [
+    "encouragement"
+  ],
+  "themes": [
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "glory-through-suffering",
+    "perseverance-after-failure"
+  ],
+  "day_themes": [
+    "courage-and-perseverance",
+    "faith-in-battle"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,140 @@
+{
+  "id": "love-55",
+  "status": "published",
+  "kind": "ordinary",
+  "title": "Conquer Hatred With Love",
+  "theme": "love",
+  "day_theme": "forgiveness",
+  "sayings": [
+    {
+      "id": "maximos-love4-022",
+      "role": "core"
+    },
+    {
+      "id": "mark-works-048",
+      "role": "deepening"
+    },
+    {
+      "id": "isaac-hom-048-02",
+      "role": "illumination"
+    },
+    {
+      "id": "silouan-p0281",
+      "role": "application"
+    },
+    {
+      "id": "thaddeus-p0066-d",
+      "role": "encouragement"
+    }
+  ],
+  "feast_for": null,
+  "holy_week_position": null,
+  "seasons": [
+    "great-lent"
+  ],
+  "context_note": "St Maximos the Confessor (about 580–662), the Byzantine monk who suffered mutilation and exile for the Orthodox faith, writes in his Four Hundred Texts on Love. St Mark the Monk, an ascetic writer of the early fifth century, writes in On Those who Think that They are Made Righteous by Works, kept in the Philokalia. St Isaac the Syrian, a seventh-century monk who was briefly bishop of Nineveh, writes in the forty-eighth of his Ascetical Homilies. St Silouan the Athonite (1866–1938), a Russian monk of Mount Athos, speaks through the book of his disciple Archimandrite Sophrony. Elder Thaddeus of Vitovnica (1914–2003), a Serbian spiritual father who taught that our thoughts reach and affect those around us, speaks in Our Thoughts Determine Our Lives. Chastisement, in St Isaac, is God's healing correction, given to restore His image in us, never revenge; in the same passage he speaks of God chastening us while correction is still possible.",
+  "meditation": {
+    "meanings": {
+      "maximos-love4-022": "When resentment towards a brother turns to hatred we must not be overcome but conquer it with love, by praying sincerely for him, accepting or offering an apology, taking the responsibility on ourselves, and waiting patiently for the cloud to pass.",
+      "mark-works-048": "The sign of sincere love is to forgive wrongs done to us, for it was with such love that the Lord loved the world.",
+      "isaac-hom-048-02": "Chastisement given for healing is given in love, while seeking vengeance is loveless, and God chastises with love, never for revenge, seeking to make His image whole.",
+      "silouan-p0281": "We should guard with all our strength the peace God freely gives, and when anyone vexes us constrain ourselves to love him, and the Lord, seeing our effort, will help us with His grace.",
+      "thaddeus-p0066-d": "If we are calm and full of love, thinking only good and kind thoughts, others will stop warring against us, but demanding an eye for an eye is war, and where there is war there can be no peace."
+    },
+    "paragraphs": [
+      "St Maximos begins with something everyone knows. A brother has been the occasion of some trial, and resentment has grown into hatred. Do not let yourself be overcome by it, he says, but conquer it with love. Then he tells us how: by praying to God sincerely for your brother; by accepting his apology, or by offering your own and regarding yourself as responsible for the trial; and by waiting patiently until the cloud has passed. St Mark gives the measure of such love. The sign of sincere love is to forgive the wrongs done to us; it was with such love that the Lord loved the world. St Isaac shows that this is the love of God Himself, even when He corrects us. One who chastises in order to heal chastises with love, but one who seeks vengeance is devoid of love. God chastises with love, not for the sake of revenge, far be it, but seeking to make whole His image. St Silouan brings it to the moment of irritation. With all your might preserve the peace of God that is freely given to us; and when any man vexes you, if need be constrain yourself to love him, and the Lord, seeing your pains, will help you with His grace. Elder Thaddeus describes what such love does around us. If you are calm and full of love, and think only good and kind thoughts, others will stop warring against you even in their thoughts; but if you demand an eye for an eye, that is war, and where there is war there can be no peace.",
+      "The Epistle to the Hebrews speaks of God's discipline as St Isaac does: [[s1]]. His correction is the mark of a Father, not of an avenger. The psalmist gives St Maximos's counsel for the hour of resentment: [[s2]]. Anger that is nursed hardens into the hatred St Maximos warns against; anger that is laid down makes room for the patient waiting until the cloud has passed.",
+      "Hatred in daily life usually begins small: a grievance at work rehearsed on the way home, a family quarrel replayed at night. St Silouan's word, constrain, is honest. Love may not come easily, and we may have to push ourselves towards it. But he promises that the Lord sees the effort and helps."
+    ],
+    "scripture": [
+      {
+        "id": "s1",
+        "ref": "Heb 12:6",
+        "tr": "rsv",
+        "quote": "For the Lord disciplines him whom he loves, and chastises every son whom he receives",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
+        "ref": "Ps 36:8",
+        "tr": "brenton",
+        "quote": "Cease from anger, and forsake wrath: fret not thyself so as to do evil",
+        "allusion_keywords": null
+      }
+    ],
+    "fathers": []
+  },
+  "question": "Towards whom am I nursing resentment, and will I pray for them sincerely today until the cloud has passed?",
+  "coherence": {
+    "agreement": "Hatred is conquered by love: forgiving wrongs is the sign of sincere love, as God's chastisement is love and never revenge, so we constrain ourselves to love the one who vexes us, and calm love disarms those who war against us.",
+    "roles": {
+      "core": "St Maximos gives the teaching: do not be overcome by hatred but conquer it with love, by prayer, apology and waiting for the cloud to pass.",
+      "deepening": "St Mark deepens it: the sign of sincere love is forgiving wrongs, the love with which the Lord loved the world.",
+      "illumination": "St Isaac lights it from God's side: God chastises with love, never for revenge, to make whole His image.",
+      "application": "St Silouan gives the practice: when anyone vexes us, constrain ourselves to love him, and the Lord will help.",
+      "encouragement": "Elder Thaddeus encourages: calm, loving thoughts make others stop warring against us."
+    },
+    "no_distortion": "'Hatred' is hatred of a neighbour; 'chastisement' in Isaac is healing correction; 'world' in Mark is mankind.",
+    "curator": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 5,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All five on overcoming hatred by love.",
+        "agreement": "Consistent.",
+        "progression": "Teaching, sign, God's way, practice, promise.",
+        "voices": "Byzantium, Egypt, Syria and two modern voices.",
+        "fit": "Even lengths."
+      }
+    },
+    "reviewer": {
+      "same_teaching": 5,
+      "agreement": 5,
+      "progression": 4,
+      "voices": 5,
+      "fit": 4,
+      "why": {
+        "same_teaching": "All: conquer hatred with love.",
+        "agreement": "Consonant.",
+        "progression": "Maximos, Mark, Isaac on chastising with love, Silouan, Thaddeus; Thaddeus's 'If you are like that' needs context.",
+        "voices": "Five Fathers, four buckets.",
+        "fit": "Even tone; 241 words."
+      }
+    }
+  },
+  "review": {
+    "selection": {
+      "curator": "accept",
+      "reviewer": "accept",
+      "reason": null,
+      "code": null,
+      "date": "2026-11-29"
+    },
+    "theology": {
+      "verdict": "accept",
+      "notes": "Read all five; Isaac Hom. 48 read in setting (pdf 334, same passage as love-32): God chastises 'seeking to make whole His image' and does not keep wrath until correction is no longer possible. Context note now adds that he speaks of God chastening us while correction is still possible, so 'never revenge' is not read as a universalist claim. Mark 'On Those who Think...' title correct; Thaddeus on thoughts affecting others. Verses: Heb 12:6 RSV; Ps 36:8 Brenton (37:8) - correct.",
+      "date": "2026-11-29"
+    },
+    "priest": "awaiting",
+    "log": [
+      {
+        "stage": "commentary",
+        "by": "W4",
+        "date": "2026-11-29",
+        "state": "commentary-written-awaiting-theology"
+      },
+      {
+        "stage": "theology",
+        "by": "T4",
+        "state": "accepted, awaiting priest",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "audio": {
+    "intro": null,
+    "notes": null
+  }
+}

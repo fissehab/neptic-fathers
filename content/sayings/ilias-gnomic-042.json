@@ -1,0 +1,60 @@
+{
+  "id": "ilias-gnomic-042",
+  "status": "published",
+  "use": "main",
+  "saint": "ilias-presbyter",
+  "speaker": null,
+  "work": "ilias-gnomic",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 3,
+    "part": 1,
+    "number": 42,
+    "paragraph": null,
+    "abba": null,
+    "label": "42"
+  },
+  "excerpt": {
+    "text": "The higher a man ascends in humility, the lower he appears in his own eyes; but if he lacks humility, the higher he appears. The humble man does not wish to be compared even with the most lowly, and is grieved when he is given first place at table (cf. Luke 14:7-10).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 38,
+      "pdf": 623,
+      "scheme": "printed",
+      "printed_end": 38
+    }
+  },
+  "source_note": null,
+  "teaching": "The higher one rises in humility, the lower one seems to oneself; the humble shrink from first place.",
+  "senses": {},
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "self-abasement",
+    "not-comparing"
+  ],
+  "day_themes": [
+    "humility-of-heart",
+    "pride-and-humility"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

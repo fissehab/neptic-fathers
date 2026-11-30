@@ -1,0 +1,59 @@
+{
+  "id": "isaiah-disc-18-02",
+  "status": "published",
+  "use": "main",
+  "saint": "isaiah-scetis",
+  "speaker": null,
+  "work": "isaiah_scetis",
+  "translation": "isaiah-chryssavgis-penkett-2002",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": null,
+    "number": 18,
+    "paragraph": null,
+    "abba": null,
+    "label": "18"
+  },
+  "excerpt": {
+    "text": "However, the person who wishes to pray in a pure manner will first examine what is in his intellect. Is he saying, 'Have mercy on me', and at the same time showing mercy to another who asks for this, or is he saying, 'Forgive me', and at the same time forgiving others?",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 139,
+      "pdf": 141,
+      "scheme": "printed",
+      "printed_end": 140
+    }
+  },
+  "source_note": null,
+  "teaching": "One who would pray purely must first ask whether he shows others the mercy and forgiveness he asks of God.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "prayer"
+  ],
+  "subthemes": [
+    "forgiveness-and-prayer",
+    "self-examination-in-prayer"
+  ],
+  "day_themes": [
+    "pure-prayer",
+    "forgiveness"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 37.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

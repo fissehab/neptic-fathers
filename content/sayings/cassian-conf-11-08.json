@@ -1,0 +1,60 @@
+{
+  "id": "cassian-conf-11-08",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": "chaeremon",
+  "work": "cassian",
+  "translation": "cassian-gibson-1894",
+  "ref": {
+    "kind": "conference",
+    "volume": null,
+    "part": null,
+    "number": 11,
+    "paragraph": 8,
+    "abba": null,
+    "label": "11.8 (Abba Chaeremon)"
+  },
+  "excerpt": {
+    "text": "Lastly it is a much greater thing to be unwilling to forsake good for good's own sake, than it is to withhold consent from evil for fear of evil. For in the former case the good is voluntary, but in the latter it is constrained and as it were violently forced out of a reluctant party either by fear of punishment or by greed of reward.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 350,
+      "pdf": 370,
+      "scheme": "ccel",
+      "printed_end": 350
+    }
+  },
+  "source_note": null,
+  "teaching": "Holding to good for its own sake is far greater than avoiding evil from fear of punishment or desire of reward.",
+  "senses": {
+    "fear": "fear-passion"
+  },
+  "roles": [
+    "deepening"
+  ],
+  "themes": [
+    "love"
+  ],
+  "subthemes": [
+    "perfect-love",
+    "fear-hope-love"
+  ],
+  "day_themes": [
+    "love-of-god"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,59 @@
+{
+  "id": "mark-works-187",
+  "status": "published",
+  "use": "main",
+  "saint": "mark-monk",
+  "speaker": null,
+  "work": "mark-svs-works",
+  "translation": "mark-vivian-casiday-2009",
+  "ref": {
+    "kind": "text",
+    "volume": null,
+    "part": null,
+    "number": 187,
+    "paragraph": null,
+    "abba": null,
+    "label": "187"
+  },
+  "excerpt": {
+    "text": "If it is not easy to find someone pleasing to God who has not suffered temptation, we should thank God for everything that happens to us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 135,
+      "pdf": 137,
+      "scheme": "printed",
+      "printed_end": 135
+    }
+  },
+  "source_note": null,
+  "teaching": "Since no one pleasing to God has escaped temptation, we should thank God for everything that befalls us.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "thanksgiving"
+  ],
+  "subthemes": [
+    "trials",
+    "gratitude"
+  ],
+  "day_themes": [
+    "thanks-in-affliction",
+    "trials-as-gifts"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 32.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "maximos-love3-055",
+  "status": "published",
+  "use": "main",
+  "saint": "maximos-confessor",
+  "speaker": null,
+  "work": "maximos-love",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 2,
+    "part": 3,
+    "number": 55,
+    "paragraph": null,
+    "abba": null,
+    "label": "3.55"
+  },
+  "excerpt": {
+    "text": "He who busies himself with the sins of others, or judges his brother on suspicion, has not yet even begun to repent or to examine himself so as to discover his own sins, which are truly heavier than a great lump of lead; nor does he know why a man becomes heavy-hearted when he loves vanity and chases after falsehood (cf. Ps. 4:1).",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 92,
+      "pdf": 321,
+      "scheme": "printed",
+      "printed_end": 92
+    }
+  },
+  "source_note": null,
+  "teaching": "Whoever busies himself with others' sins has not yet begun to repent or to see his own.",
+  "senses": {},
+  "roles": [
+    "core"
+  ],
+  "themes": [
+    "repentance",
+    "love"
+  ],
+  "subthemes": [
+    "not-judging",
+    "own-sins"
+  ],
+  "day_themes": [
+    "not-judging",
+    "seeing-ones-sins"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 33.2/40).",
+    "code": null,
+    "lint_override": "'He who' opens a generic relative clause that names its own subject; it is not a dangling pronoun.",
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

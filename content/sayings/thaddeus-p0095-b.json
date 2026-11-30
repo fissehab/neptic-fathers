@@ -1,0 +1,59 @@
+{
+  "id": "thaddeus-p0095-b",
+  "status": "published",
+  "use": "main",
+  "saint": "thaddeus-vitovnica",
+  "speaker": null,
+  "work": "thaddeus",
+  "translation": "thaddeus-smiljanic-2009",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 6,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part Two, ch. 6, “On Repentance”"
+  },
+  "excerpt": {
+    "text": "Remembering a sin we have committed does not mean that the sin has not been forgiven. This remembrance of our sins is only a warning to us lest we become proud and sin again. In fact, we—not God—are the ones who cannot forgive ourselves. We cannot forgive ourselves because of our pride. A genuine sign that a sin has been forgiven is the fact that it has not been repeated, and we are at peace.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 95,
+      "pdf": 95,
+      "scheme": "pdf-edition",
+      "printed_end": 95
+    }
+  },
+  "source_note": null,
+  "teaching": "Remembering a sin does not mean it is unforgiven; it is we, through pride, who cannot forgive ourselves; the sign of forgiveness is peace.",
+  "senses": {},
+  "roles": [
+    "deepening",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "sign-of-forgiveness",
+    "remembrance-of-sins"
+  ],
+  "day_themes": [
+    "hope-against-despair"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

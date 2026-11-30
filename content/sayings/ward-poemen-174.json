@@ -1,0 +1,59 @@
+{
+  "id": "ward-poemen-174",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 174,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 174"
+  },
+  "excerpt": {
+    "text": "A brother asked Abba Poemen, 'Some brothers live with me; do you want me to be in charge of them?' The old man said to him, 'No, just work first and foremost, and if they want to live like you, they will see to it themselves.' The brother said to him, 'But it is they themselves, Father who want me to be in charge of them.' The old man said to him, 'No, be their example, not their legislator.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 191,
+      "pdf": 225,
+      "scheme": "printed",
+      "printed_end": 191
+    }
+  },
+  "source_note": null,
+  "teaching": "Lead others by example, not by command.",
+  "senses": {},
+  "roles": [
+    "application",
+    "core",
+    "illumination"
+  ],
+  "themes": [
+    "humility"
+  ],
+  "subthemes": [
+    "spiritual-guidance"
+  ],
+  "day_themes": [
+    "humility-of-heart"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

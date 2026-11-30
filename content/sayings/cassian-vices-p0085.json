@@ -1,0 +1,63 @@
+{
+  "id": "cassian-vices-p0085",
+  "status": "published",
+  "use": "main",
+  "saint": "john-cassian",
+  "speaker": null,
+  "work": "cassian-vices",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "page",
+    "volume": 1,
+    "part": null,
+    "number": null,
+    "paragraph": null,
+    "abba": null,
+    "label": "On Anger"
+  },
+  "excerpt": {
+    "text": "Self-reform and peace are not achieved through the patience which others show us, but through our own long-suffering towards our neighbor. When we try to escape the struggle for long-suffering by retreating into solitude, those unhealed passions we take there with us are merely hidden, not erased; for unless our passions are first purged, solitude and withdrawal from the world not only foster them but also keep them concealed, no longer allowing us to perceive what passion it is that enslaves us.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 85,
+      "pdf": 51,
+      "scheme": "printed",
+      "printed_end": 85
+    }
+  },
+  "source_note": null,
+  "teaching": "Peace comes from our own patience with others; fleeing to solitude only hides unhealed passions.",
+  "senses": {
+    "world": "world-passions"
+  },
+  "roles": [
+    "core",
+    "deepening"
+  ],
+  "themes": [
+    "passions-virtues",
+    "stillness"
+  ],
+  "subthemes": [
+    "patience",
+    "hidden-passions"
+  ],
+  "day_themes": [
+    "patience",
+    "solitude"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 34.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

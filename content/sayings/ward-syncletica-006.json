@@ -1,0 +1,60 @@
+{
+  "id": "ward-syncletica-006",
+  "status": "published",
+  "use": "main",
+  "saint": "syncletica",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 6,
+    "paragraph": null,
+    "abba": "syncletica",
+    "label": "Syncletica 6"
+  },
+  "excerpt": {
+    "text": "She also said, 'If you find yourself in a monastery do not go to another place, for that will harm you a great deal. Just as the bird who abandons the eggs she was sitting on prevents them from hatching, so the monk or the nun grows cold and their faith dies, when they go from one place to another.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 231,
+      "pdf": 265,
+      "scheme": "printed",
+      "printed_end": 231
+    }
+  },
+  "source_note": null,
+  "teaching": "Changing place harms the soul; as abandoned eggs never hatch, faith dies in the restless monk.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application",
+    "deepening"
+  ],
+  "themes": [
+    "stillness"
+  ],
+  "subthemes": [
+    "stability",
+    "staying-in-the-cell"
+  ],
+  "day_themes": [
+    "keeping-the-cell"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 26.2/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

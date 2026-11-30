@@ -1,0 +1,60 @@
+{
+  "id": "silouan-p0428-b",
+  "status": "published",
+  "use": "main",
+  "saint": "silouan",
+  "speaker": null,
+  "work": "silouan",
+  "translation": "silouan-edmonds-1999",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 16,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part II, ch. XVI, “Concerning Spiritual Warfare”"
+  },
+  "excerpt": {
+    "text": "The grace of God is sometimes swift to come, sometimes long withheld; but the wise soul will humble herself and love her neighbour and meekly bear her cross, and thus overcome the attempts of the enemy to sever her from God.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 428,
+      "pdf": 438,
+      "scheme": "printed",
+      "printed_end": 428
+    }
+  },
+  "source_note": null,
+  "teaching": "Grace may come quickly or late; the wise soul stays humble, loves its neighbour and bears its cross meekly.",
+  "senses": {},
+  "roles": [
+    "application"
+  ],
+  "themes": [
+    "spiritual-warfare",
+    "humility"
+  ],
+  "subthemes": [
+    "bearing-the-cross",
+    "withdrawal-of-grace"
+  ],
+  "day_themes": [
+    "patience",
+    "the-cross"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.0/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "karpathos-monks-076",
+  "status": "published",
+  "use": "main",
+  "saint": "john-karpathos",
+  "speaker": null,
+  "work": "karpathos-monks",
+  "translation": "philokalia-pswe",
+  "ref": {
+    "kind": "text",
+    "volume": 1,
+    "part": null,
+    "number": 76,
+    "paragraph": null,
+    "abba": null,
+    "label": "76"
+  },
+  "excerpt": {
+    "text": "Fire makes iron impossible to touch, and likewise frequent prayer renders the intellect more forceful in its warfare against the enemy. That is why the demons strive with all their strength to make us slothful in attentiveness to prayer, for they know that prayer is the intellect's invincible weapon against them.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 316,
+      "pdf": 220,
+      "scheme": "printed",
+      "printed_end": 316
+    }
+  },
+  "source_note": null,
+  "teaching": "Frequent prayer makes the intellect strong as fire makes iron, which is why demons push us to sloth in it.",
+  "senses": {},
+  "roles": [
+    "core",
+    "illumination",
+    "deepening"
+  ],
+  "themes": [
+    "prayer",
+    "spiritual-warfare"
+  ],
+  "subthemes": [
+    "praise-of-prayer",
+    "devil-tactics"
+  ],
+  "day_themes": [
+    "unceasing-prayer",
+    "praise-of-prayer"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

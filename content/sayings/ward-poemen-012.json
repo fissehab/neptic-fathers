@@ -1,0 +1,60 @@
+{
+  "id": "ward-poemen-012",
+  "status": "published",
+  "use": "main",
+  "saint": "poemen",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 12,
+    "paragraph": null,
+    "abba": "poemen",
+    "label": "Poemen 12"
+  },
+  "excerpt": {
+    "text": "A brother questioned Abba Poemen saying, 'I have commit- ted a great sin and I want to do penance for three years.' The old man said to him, 'That is a lot.' The brother said, 'For one year?' The old man said again, 'That is a lot.' Those who were present said, 'For forty days?' He said again, 'That is a lot.' He added, 'I myself say that if a man repents with his whole heart and does not intend to commit the sin any more, God will accept him after only three days.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 169,
+      "pdf": 203,
+      "scheme": "printed",
+      "printed_end": 169
+    }
+  },
+  "source_note": null,
+  "teaching": "Wholehearted repentance with the resolve not to sin again is accepted by God quickly.",
+  "senses": {},
+  "roles": [
+    "core",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance"
+  ],
+  "subthemes": [
+    "mercy-of-god",
+    "sin-and-repentance"
+  ],
+  "day_themes": [
+    "hope-against-despair",
+    "lifelong-repentance"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 35.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

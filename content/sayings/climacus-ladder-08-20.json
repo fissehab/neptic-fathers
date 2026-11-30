@@ -1,0 +1,62 @@
+{
+  "id": "climacus-ladder-08-20",
+  "status": "published",
+  "use": "main",
+  "saint": "john-climacus",
+  "speaker": null,
+  "work": "ladder",
+  "translation": "ladder-moore-1959",
+  "ref": {
+    "kind": "step",
+    "volume": null,
+    "part": null,
+    "number": 8,
+    "paragraph": 20,
+    "abba": null,
+    "label": "Step 8.20"
+  },
+  "excerpt": {
+    "text": "If you want, or rather intend, to take a splinter out of another person, then do not hack at it with a stick instead of a lancet for you will only drive it deeper. And this is a stick—rude speech and rough gestures. And this is a lancet—tempered instruction and patient reprimand.",
+    "ocr": false,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 45,
+      "pdf": 45,
+      "scheme": "pdf-edition",
+      "printed_end": 45
+    }
+  },
+  "source_note": null,
+  "teaching": "Correct another with gentle instruction and patient reproof, not with harsh words and gestures.",
+  "senses": {},
+  "roles": [
+    "application",
+    "illumination",
+    "core"
+  ],
+  "themes": [
+    "love",
+    "passions-virtues"
+  ],
+  "subthemes": [
+    "correction-without-anger",
+    "gentleness"
+  ],
+  "day_themes": [
+    "anger-and-meekness",
+    "love-of-neighbour"
+  ],
+  "review_flag": null,
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 36.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

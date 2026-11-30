@@ -1,0 +1,61 @@
+{
+  "id": "ward-arsenius-020",
+  "status": "published",
+  "use": "main",
+  "saint": "arsenius-great",
+  "speaker": null,
+  "work": "ward",
+  "translation": "ward-1975",
+  "ref": {
+    "kind": "saying",
+    "volume": null,
+    "part": null,
+    "number": 20,
+    "paragraph": null,
+    "abba": "arsenius",
+    "label": "Arsenius 20"
+  },
+  "excerpt": {
+    "text": "Once at Scetis Abba Arsenius was ill and he was without even a scrap of linen. As he had nothing with which to buy any, he received some through another's charity and he said, 'I give you thanks, Lord, for having considered me worthy to receive this charity in your name.'",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 12,
+      "pdf": 46,
+      "scheme": "printed",
+      "printed_end": 12
+    }
+  },
+  "source_note": null,
+  "teaching": "In need, receive charity humbly and thank God for being counted worthy of it.",
+  "senses": {},
+  "roles": [
+    "illumination",
+    "application"
+  ],
+  "themes": [
+    "thanksgiving",
+    "humility"
+  ],
+  "subthemes": [
+    "poverty",
+    "gratitude"
+  ],
+  "day_themes": [
+    "thanks-in-affliction",
+    "gratitude-and-humility"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": true,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 31.4/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}

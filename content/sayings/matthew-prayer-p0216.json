@@ -1,0 +1,62 @@
+{
+  "id": "matthew-prayer-p0216",
+  "status": "published",
+  "use": "main",
+  "saint": "matthew-poor",
+  "speaker": null,
+  "work": "matthew",
+  "translation": "matthew-svs-2003",
+  "ref": {
+    "kind": "chapter",
+    "volume": null,
+    "part": 2,
+    "number": 12,
+    "paragraph": null,
+    "abba": null,
+    "label": "Part 2, ch. 12: Tears"
+  },
+  "excerpt": {
+    "text": "Our sins and impurities start to melt as mountains of snow melt before the heat of the burning sun, and our eyes are opened for the first time to pour a flood of penitential tears. The tears of repentance are nothing other than the snow of sins whose drifts have gathered over the heart. When the Sun of Righteousness rises, the snows melt and turn into the waters of purification and healing.",
+    "ocr": true,
+    "ocr_corrections": [],
+    "page": {
+      "printed": 216,
+      "pdf": 214,
+      "scheme": "printed",
+      "printed_end": 216
+    }
+  },
+  "source_note": null,
+  "teaching": "When Christ rises in the heart, our sins melt like snow and become tears of purification and healing.",
+  "senses": {
+    "tears": "tears-compunction"
+  },
+  "roles": [
+    "illumination",
+    "encouragement"
+  ],
+  "themes": [
+    "repentance",
+    "purity-of-heart"
+  ],
+  "subthemes": [
+    "tears",
+    "cleansing-the-heart"
+  ],
+  "day_themes": [
+    "tears-and-mourning"
+  ],
+  "review_flag": "ocr",
+  "feast_eligible": false,
+  "scores": {},
+  "review": {
+    "curator": "accept",
+    "reviewer": "accept",
+    "reason": "Chosen 2026-11-29 by five independent graders (average 30.6/40).",
+    "code": null,
+    "lint_override": null,
+    "theology": null,
+    "date": "2026-11-29"
+  },
+  "audio": null
+}
