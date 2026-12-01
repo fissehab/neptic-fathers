@@ -17,6 +17,7 @@ const ROUTES = [
 for (const [path, heading] of ROUTES) {
   test(`renders /${path}`, async ({ page }) => {
     const errors = watchErrors(page);
+    if (path === "") await page.clock.setFixedTime(new Date(2026, 10, 28, 9, 0));   // Today: pinned to a date the heading list covers
     await page.goto(path);
     await ready(page);
     if (heading) await expect(page.locator("main h1").first()).toHaveText(new RegExp(heading));

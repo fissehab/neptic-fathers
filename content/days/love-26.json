@@ -41,7 +41,7 @@
     },
     "paragraphs": [
       "St John Climacus begins with an image from the surgeon's table. If you mean to take a splinter out of another person, do not hack at it with a stick instead of a lancet, for you will only drive it deeper. The stick is rude speech and rough gestures; the lancet is tempered instruction and patient reprimand. St Isaac goes to the heart of the matter. Though you presume to send forth your zeal against the weaknesses of others, you have expelled the health of your own soul; labour rather for your own soul's health. If you wish to heal the sick, know that they need loving care more than rebuke. Abba Poemen shows this in an unforgettable scene. Some elders asked him whether they should rouse the brothers who dozed at the synaxis, so that they would stay watchful. For my part, he answered, when I see a brother dozing, I put his head on my knees and let him rest. Elder Thaddeus gives the practice. If you correct someone when you are angry, you will achieve nothing and only hurt both him and yourself. If you want to bring someone onto the right path, humble yourself first and speak to him with a lot of love, and he will accept your advice, for he will feel that it is given with love. St Silouan grounds it all in the way God treats us. The Lord receives us gently and without reproach, as the father in the Gospel did not reproach his prodigal son but clothed him, put a ring on his finger and made a feast. How gently and patiently, then, must we set our brother right.",
-      "The prophet's words, which St Matthew applies to the Lord, describe the lancet of Climacus: [[s1]]. And the father of Silouan's parable did not wait for an apology before he ran: [[s2]]. The correction that heals is the one given by someone who has first run to meet the sinner, as God has run to meet each of us.",
+      "The prophet's words, which St Matthew applies to the Lord, describe the lancet of Climacus: [[s1]]. The Apostle gives the same order as St Isaac and Elder Thaddeus, gentleness toward the one who has fallen and watchfulness over oneself: [[s2]]. And the father of Silouan's parable did not wait for an apology before he ran: [[s3]]. The correction that heals is the one given by someone who has first run to meet the sinner, as God has run to meet each of us.",
       "Parents correcting children, spouses pointing out a fault, a manager speaking to a struggling colleague: each of us must sometimes correct someone. Thaddeus's order is worth keeping. First humble yourself, then speak, and only with love; if anger is still there, it may be wiser to wait."
     ],
     "scripture": [
@@ -54,6 +54,13 @@
       },
       {
         "id": "s2",
+        "ref": "Gal 6:1",
+        "tr": "rsv",
+        "quote": "Brethren, if a man is overtaken in any trespass, you who are spiritual should restore him in a spirit of gentleness. Look to yourself, lest you too be tempted.",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
         "ref": "Lk 15:20",
         "tr": "rsv",
         "quote": "But while he was yet at a distance, his father saw him and had compassion, and ran and embraced him and kissed him.",

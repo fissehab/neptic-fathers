@@ -4,6 +4,7 @@ import { test, expect } from "@playwright/test";
 import { ready } from "./helpers.js";
 
 test("Today shows the theme, three labelled sayings, context, meditation, question and journal in order", async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026, 10, 28, 9, 0));   // a three-saying day in the fixture schedule
   await page.goto("");
   await ready(page);
   const order = await page.evaluate(() => [...document.querySelectorAll("main .theme-label, main h1, main .saying-block, main .context, main .meditation, main .question, main .journal")]
