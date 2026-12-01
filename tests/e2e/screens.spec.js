@@ -109,12 +109,12 @@ for (const theme of ["light", "sepia", "dark"]) {
   });
 }
 
-test("the Install guide button opens the static guide page, not the app's 404", async ({ page }) => {
-  for (const from of ["about/"]) {
-    await page.goto(from);
-    await ready(page);
-    await page.locator('main a.btn[href="guide/"]').first().click();
-    await expect(page).toHaveURL(/\/guide\/$/);
-    await expect(page.locator("h1")).toHaveText("Install The Neptic Fathers");
-  }
+test("the Install guide button opens the PDF guide in a new tab, not the app's 404", async ({ page }) => {
+  await page.goto("about/");
+  await ready(page);
+  const link = page.locator('main a.btn[href="guide/Neptic-Fathers-Install-Guide.pdf"]').first();
+  await expect(link).toHaveAttribute("target", "_blank");
+  const res = await page.request.get("guide/Neptic-Fathers-Install-Guide.pdf");
+  expect(res.status()).toBe(200);
+  expect(res.headers()["content-type"]).toContain("pdf");
 });

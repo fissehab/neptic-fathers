@@ -2,7 +2,7 @@
 
 import { h } from "../dom.js";
 import { ctx, href, pageTitle } from "../blocks.js";
-import { installControl, isStandalone } from "../install.js";
+import { installControl } from "../install.js";
 
 // site_text.about may be a string, a list of paragraphs, or a list of
 // {title, paragraphs} sections (written by the commentary stream).
@@ -20,7 +20,6 @@ function siteSections(value) {
 // Each section is a card with a blue heading (as in LexiMaster's About page).
 function sectionsInto(el, sections) {
   for (const s of sections) {
-    if (s.install && isStandalone()) continue;   // already installed: no install card
     // A long section spans the page, its paragraphs side by side on a wide screen.
     const wide = s.wide && s.paragraphs.length > 1;
     const card = h("section", { class: wide ? "about-card about-wide" : "about-card" });
@@ -28,7 +27,7 @@ function sectionsInto(el, sections) {
     const body = wide ? h("div", { class: "about-cols" }) : card;
     for (const p of s.paragraphs) body.append(h("p", null, p));
     if (wide) card.append(body);
-    // The install section: one-tap Install where the browser offers it, else the steps; always the guide.
+    // The install section: one-tap Install where the browser offers it, else the steps; always the PDF guide.
     if (s.install) { card.append(installControl()); el.append(card); continue; }
     // Optional buttons (e.g. the code on GitHub). External links open in a new tab.
     const links = (s.links || []).filter((l) => l && l.label && l.href);

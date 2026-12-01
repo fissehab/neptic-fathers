@@ -43,7 +43,7 @@
     },
     "paragraphs": [
       "St Isaac teaches how to lead another toward the good: first give comfort to his body and honour him with words of love, for nothing so persuades a man to feel shame and to exchange his evils for what is better as the kindness and honour he receives from you. St Macarius shows the weight of a single word: one evil word makes even the good evil, while one good word makes even the evil good. Abba Isaiah brings this to a monastery kitchen. If a brother cooks something and it turns out badly, do not tell him he has cooked badly, for that is death to your own soul; think instead how sad you would be to hear it, and you will find rest. St John Climacus then seems at first to speak against St Isaac: do not wish to assure everyone in words of your love, but ask God to show them your love without words. The two should not be blurred, but neither are they opposed. Isaac speaks of honouring and comforting one we hope to win for the good; Climacus, writing on the remembrance of death, warns against spending ourselves in professions of affection to all, which leave no time for compunction. Isaac himself, in the same homily, goes on to say that the silent deed has more power to reform others than many words. Abba Joseph ends with mercy for those who feel they can manage none of this. When a brother said he had no strength to bear evil or to work for charity's sake, the old man told him at least to guard his conscience from all evil toward his neighbour, and he would be saved.",
-      "The wise man of the Proverbs knew what St Macarius means: [[s1]]. And the Apostle gives the rule beneath all five sayings: [[s2]]. Kindness here is neither weakness nor flattery; it is the way evil is overcome without our adding to it.",
+      "The wise man of the Proverbs knew what St Macarius means: [[s1]]. St John the Theologian asks, as St Climacus does, for a love that is shown and not only spoken: [[s2]]. And the Apostle gives the rule beneath all five sayings: [[s3]]. Kindness here is neither weakness nor flattery; it is the way evil is overcome without our adding to it.",
       "Many of our failures of love happen at a table: a remark about the food, a sigh over a task done badly, a correction made in front of others. Abba Isaiah's counsel is very simple. Before the word leaves our lips, we can ask how it would sound if it were spoken to us."
     ],
     "scripture": [
@@ -56,6 +56,13 @@
       },
       {
         "id": "s2",
+        "ref": "1 John 3:18",
+        "tr": "rsv",
+        "quote": "let us not love in word or speech but in deed and in truth",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s3",
         "ref": "Rom 12:21",
         "tr": "rsv",
         "quote": "Do not be overcome by evil, but overcome evil with good.",

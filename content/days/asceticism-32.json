@@ -43,7 +43,7 @@
     },
     "paragraphs": [
       "St John Cassian hands on a saying of the Fathers: someone who works is, as a rule, attacked and afflicted by a single demon, while one who does not work is taken prisoner by a thousand evil spirits. Elder Thaddeus shows what work becomes when it is offered to God. Every kind of work on earth and in all the universe is God's work, and as such should be done from the heart, without reservation; then we are freed from our inner resistance, and every action helps our neighbour, beginning with our own family. St Macarius gives the picture of a community in which no labour is lost, because all is shared. The one at work says of the one at prayer that the treasure his brother gains is common, and therefore his; the one who prays says the same of the one who reads; and the worker says that the service he is doing is for the benefit of all. St Theoliptos gives the practice: when you work with others, let your hands do the work while your lips keep silence, and let your intellect be mindful of God. St Theophan ends with encouragement for the smallest tasks. Even darning a younger brother's sock, when it is done for the sake of the Lord's commandment to listen and to help, is numbered among the works pleasing to God; each step, each word, each movement and glance can direct us to walk in God's will and so to move each moment toward our final goal.",
-      "The Psalmist sees human labour as part of the order God has made: [[s1]]. And he prays for the blessing that makes it God's work: [[s2]]. The Lord adds a promise for those who think their tasks too small to matter: [[s3]].",
+      "The Psalmist sees human labour as part of the order God has made: [[s1]]. And he prays for the blessing that makes it God's work: [[s2]]. The Apostle gives the rule Elder Thaddeus lives by: [[s3]]. The Lord adds a promise for those who think their tasks too small to matter: [[s4]].",
       "Most of the day, for most of us, is work: the office, the shop floor, the kitchen, the classroom, the care of children or of the sick. These Fathers do not ask us to escape it in order to find God. They ask us to do it from the heart, quietly, for Him, and to remember, with St Macarius, that what one does, all share."
     ],
     "scripture": [
@@ -63,6 +63,13 @@
       },
       {
         "id": "s3",
+        "ref": "Col 3:23",
+        "tr": "rsv",
+        "quote": "Whatever your task, work heartily, as serving the Lord and not men",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s4",
         "ref": "Lk 16:10",
         "tr": "rsv",
         "quote": "He who is faithful in a very little is faithful also in much",

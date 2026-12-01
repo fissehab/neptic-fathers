@@ -71,14 +71,17 @@ function copyLinkButton() {
 }
 
 /** The install control: one-tap Install where the browser offers it, the iPhone steps, or the way out of an
- *  in-app browser; always with the guide. Re-renders when the install state changes; empty when installed. */
-export function installControl({ guideHref = "guide/" } = {}) {
+ *  in-app browser; always with the guide (the PDF, in a new tab). Re-renders when the install state changes;
+ *  once installed, only the guide (to help install it on another device). */
+export const GUIDE_PDF = "guide/Neptic-Fathers-Install-Guide.pdf";
+export function installControl({ guideHref = GUIDE_PDF } = {}) {
   const box = h("div", { class: "install-control" });
-  const guideLink = () => h("a", { class: "btn", href: guideHref }, "Install guide");
+  const guideLink = () => h("a", { class: "btn", href: guideHref, target: "_blank", rel: "noopener" },
+    "Install guide (PDF)", h("span", { class: "nf-sr" }, " (opens in a new tab)"));
   const render = () => {
-    if (isStandalone()) { box.replaceChildren(); box.hidden = true; return; }
-    box.hidden = false;
-    if (isInAppBrowser()) {
+    if (isStandalone()) {
+      box.replaceChildren(h("p", { class: "install-btns" }, guideLink()));
+    } else if (isInAppBrowser()) {
       box.replaceChildren(h("p", { class: "install-note" }, IN_APP_TEXT), h("p", { class: "install-btns" }, copyLinkButton(), guideLink()));
     } else if (canPrompt()) {
       box.replaceChildren(h("p", { class: "install-btns" },

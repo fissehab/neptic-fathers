@@ -41,19 +41,26 @@
     },
     "paragraphs": [
       "St Isaac speaks like a father setting a child's priorities in order. If you love gentleness, be peaceful; if you are deemed worthy of peace, you will rejoice at all times. Seek understanding, not gold; clothe yourself in humility, not fine linen; gain peace, not a kingdom. Elder Thaddeus says what such peace is for. We Christians have been called to spread upon the earth the atmosphere of heaven, of love, peace, truth and stillness. But it is hard, he admits, because from our youth we have learned anger and disobedience, to return blow for blow and to meet everyone with distrust; much evil has come into our hearts, and now it must go out. St Silouan names the root of our lost peace. Father John of Kronstadt kept his peace of soul by praying for people without cease; we lose ours because we do not love the people of God. The Apostles and saints desired the salvation of the world and prayed ardently for it, and the Holy Spirit gave them strength to love. Abba Joseph gives the practical rule. Everything, however useful or necessary it seems, should be set aside to avoid disturbing anger, and everything that seems unfortunate should be accepted and borne, so that the calm of love and peace is kept unimpaired; nothing is more damaging than anger, nothing more profitable than love. And Abba Isaiah gives the encouragement. When the enemy sees the sign of love on a soul, it keeps its distance in fear, and all the holy powers rejoice with that soul.",
-      "The psalmist does not wait for peace to arrive; he goes after it: [[s1]]. Yet the peace the Fathers speak of is not finally of our making. On the night before His Passion the Lord gave it as His own gift: [[s2]]. St Silouan says the same in his own way: the Holy Spirit gave the saints the strength to love, and with love came peace.",
+      "The Lord Himself pronounced the blessing that gives this day its name: [[s1]]. The psalmist shows that such peace is sought, not waited for: [[s2]]. Yet the peace the Fathers speak of is not finally of our making. On the night before His Passion the Lord gave it as His own gift: [[s3]]. St Silouan says the same in his own way: the Holy Spirit gave the saints the strength to love, and with love came peace.",
       "The things we fight over at home and at work are often small and useful: a plan, a habit, a point of order, being proved right. Abba Joseph's counsel is searching because he does not ask us to give up only what is wrong, but even what is good, when holding on to it would cost us love. He speaks of our own plans and advantages, not of the faith or the truth, which are never ours to trade."
     ],
     "scripture": [
       {
         "id": "s1",
+        "ref": "Mt 5:9",
+        "tr": "rsv",
+        "quote": "Blessed are the peacemakers, for they shall be called sons of God",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
         "ref": "Ps 33:14",
         "tr": "brenton",
         "quote": "Turn away from evil, and do good; seek peace, and pursue it",
         "allusion_keywords": null
       },
       {
-        "id": "s2",
+        "id": "s3",
         "ref": "John 14:27",
         "tr": "rsv",
         "quote": "Peace I leave with you; my peace I give to you; not as the world gives do I give to you",

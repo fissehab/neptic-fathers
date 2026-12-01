@@ -43,19 +43,26 @@
     },
     "paragraphs": [
       "Abba Poemen answers a brother's anxious question with a question of his own. Will a sinner who is converted be forgiven? Will not God, who commanded men to forgive, do as much Himself and even more? For He commanded Peter to forgive until seventy times seven. St John of Karpathos speaks to the soul that cannot believe it can be clean again: no stain is intrinsic. If a man has tar on his hands, a little oil removes it; how much more can you be made clean with the oil of God's mercy. We find no difficulty in washing our clothes; how much easier it is for the Lord to cleanse us from every stain, though we are tempted every day. St Silouan adds that in misfortune we must not lose heart, nor ask whether the Lord will look on us when we have grieved Him, for mercy is the nature of the Lord; we turn to Him in faith like the prodigal son, confessing that we are no longer worthy to be called His sons, and the soul is filled with joy beyond words. St Mark adds a caution about how we remember. Old sins, recalled in detail, harm the one who hopes in God: dwelt on with sorrow, they take away his hope; pictured without sorrow, they bring back the old pollution. He does not forbid us to know that we are sinners; he warns against rehearsing the sins themselves. Pope Shenouda ends with a call to hope. Never lose hope, for despair destroys the soul and surrenders it to the enemy, as if the struggle were of no use; set before yourself those whose sins were worse than yours, and whom the Lord saved.",
-      "The prophet Isaiah speaks the promise St John of Karpathos repeats: [[s1]]. And the Lord's parable shows what St Silouan means by the nature of the Lord. The son had prepared his speech, but [[s2]]. The Father does not wait for the confession to be finished before He embraces.",
+      "The Lord's answer to Peter, which Abba Poemen recalls, sets no limit to forgiveness: [[s1]]. The prophet Isaiah speaks the promise St John of Karpathos repeats: [[s2]]. And the Lord's parable shows what St Silouan means by the nature of the Lord. The son had prepared his speech, but [[s3]]. The Father does not wait for the confession to be finished before He embraces.",
       "Some of us carry an old sin like a stone, taking it out again and again to look at it. St Mark's counsel is a mercy. What has been brought to God in repentance can be left with Him, as the prodigal left the far country behind, and the eyes turned toward the Father's house."
     ],
     "scripture": [
       {
         "id": "s1",
+        "ref": "Mt 18:22",
+        "tr": "rsv",
+        "quote": "I do not say to you seven times, but seventy times seven",
+        "allusion_keywords": null
+      },
+      {
+        "id": "s2",
         "ref": "Isa 1:18",
         "tr": "brenton",
         "quote": "though your sins be as purple, I will make them white as snow",
         "allusion_keywords": null
       },
       {
-        "id": "s2",
+        "id": "s3",
         "ref": "Lk 15:20",
         "tr": "rsv",
         "quote": "while he was yet at a distance, his father saw him and had compassion, and ran and embraced him and kissed him",

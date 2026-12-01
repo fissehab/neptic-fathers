@@ -67,14 +67,16 @@ test("first launch without data and without a connection shows the calm connect 
   await expect(page.locator(".day-title")).toBeVisible();
 });
 
-test("About is the one place to install: guide link, one-tap Install when offered, hidden once installed", async ({ page }) => {
+test("About is the one place to install: PDF guide link, one-tap Install when offered, guide only once installed", async ({ page }) => {
   await page.goto("settings/");
   await page.waitForSelector("main h1");
   await expect(page.getByRole("link", { name: "Install guide" })).toHaveCount(0);   // no duplicate in Settings
   await page.goto("about/");
   await page.waitForSelector("main h1");
   const card = page.locator(".about-card", { has: page.getByRole("heading", { name: "Install it" }) });
-  await expect(card.getByRole("link", { name: "Install guide" })).toHaveAttribute("href", "guide/");
+  const guide = card.getByRole("link", { name: /Install guide/ });
+  await expect(guide).toHaveAttribute("href", "guide/Neptic-Fathers-Install-Guide.pdf");
+  await expect(guide).toHaveAttribute("target", "_blank");
   await expect(card.getByRole("button", { name: "Install the app" })).toHaveCount(0);
   // Chrome/Edge offer the install dialog: the card gains a one-tap Install button.
   await page.evaluate(() => {
@@ -83,14 +85,16 @@ test("About is the one place to install: guide link, one-tap Install when offere
     window.dispatchEvent(e);
   });
   await expect(card.getByRole("button", { name: "Install the app" })).toBeVisible();
-  // As an installed app (display-mode: standalone) the card is gone.
+  // As an installed app (display-mode: standalone) the card keeps only the guide.
   await page.addInitScript(() => {
     const mm = window.matchMedia.bind(window);
     window.matchMedia = (q) => (q.includes("display-mode: standalone") ? { matches: true, media: q, addEventListener() {}, removeEventListener() {} } : mm(q));
   });
   await page.reload();
   await page.waitForSelector("main h1");
-  await expect(page.getByRole("heading", { name: "Install it" })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Install it" })).toBeVisible();
+  await expect(card.getByRole("link", { name: /Install guide/ })).toBeVisible();
+  await expect(card.getByRole("button", { name: "Install the app" })).toHaveCount(0);
 });
 
 test("inside Facebook's browser: Today says how to open it in Safari or Chrome, and About offers Copy link", async ({ browser }) => {

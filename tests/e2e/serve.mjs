@@ -13,7 +13,7 @@ const DATA = process.env.NF_DATA_DIR || join(root, "tests", "fixtures", "ui", "d
 const BASE = "/neptic-fathers/";
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".mjs": "text/javascript; charset=utf-8",
   ".css": "text/css; charset=utf-8", ".json": "application/json", ".woff2": "font/woff2", ".svg": "image/svg+xml",
-  ".png": "image/png", ".md": "text/markdown; charset=utf-8", ".webmanifest": "application/manifest+json" };
+  ".png": "image/png", ".md": "text/markdown; charset=utf-8", ".webmanifest": "application/manifest+json", ".pdf": "application/pdf" };
 
 async function file(path) {
   try { const s = await stat(path); return s.isFile() ? await readFile(path) : null; } catch { return null; }
