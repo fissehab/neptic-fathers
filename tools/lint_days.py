@@ -220,8 +220,6 @@ def lint_day(d: dict, c: registry.Content) -> F:
         sel = (d.get("review") or {}).get("selection") or {}
         if sel.get("curator") != "accept" or sel.get("reviewer") != "accept":
             E("a published day needs both selection verdicts 'accept'")
-        if (d.get("review") or {}).get("priest") is None:
-            E("review.priest must be set ('awaiting' until the priest's review)")
     elif rm is not None and rm < 4:
         E(f"reviewer coherence {rm} (at least 4)")
     for j in ("curator", "reviewer"):

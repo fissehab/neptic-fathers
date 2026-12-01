@@ -106,7 +106,7 @@ def test_reports_rejected_is_locator_only(tmp_path, monkeypatch):
     assert "Abba X 1" in text and "bbbbbbbbbbbbbbbb" in text and "keyword-only" in text
     sel = reports.selected(c)
     assert "2 days built" in sel and "Fixture saying fx-desert-alpha-001" in sel
-    assert "awaiting" in reports.commentary(c)
+    assert "Theology: **" in reports.commentary(c) and "priest" not in reports.commentary(c)
 
 
 def test_schedule_snapshot_appends_once(tmp_path, monkeypatch):

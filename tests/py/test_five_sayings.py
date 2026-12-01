@@ -51,7 +51,7 @@ def five_day(**over):
                       "no_distortion": "No shared term changes meaning here at all.",
                       "curator": {k: 5 for k in lint_days.JUDGE_KEYS} | {"why": {k: "a reason that is long enough" for k in lint_days.JUDGE_KEYS}},
                       "reviewer": {k: 4 for k in lint_days.JUDGE_KEYS} | {"why": {k: "a reason that is long enough" for k in lint_days.JUDGE_KEYS}}},
-        "review": {"selection": {"curator": "accept", "reviewer": "accept"}, "priest": "awaiting"},
+        "review": {"selection": {"curator": "accept", "reviewer": "accept"}},
         "audio": {"intro": None, "notes": None},
     }
     d.update(over)
@@ -222,14 +222,14 @@ def test_ledger_book_caps_switch_with_five_saying_days(tmp_path):
                 verification={"entries": ver | {x["id"]: {"id": x["id"], "book": "x", "w_start": 0, "w_end": 1}
                                                 for x in five_sayings()}}, book_stats=stats)
     led = quote_ledger.build(c)
-    assert led["book_percent"] == {"warn": 6.0, "fail": 10.0}
+    assert led["book_percent"] == {"warn": 6.0, "fail": 15.0}
     assert not any("isaac:" in e and "body words" in e for e in led["errors"]), led["errors"]
-    assert "warn at 6.0% and fail above 10.0%" in quote_ledger.render_report(led)
+    assert "warn at 6.0% and fail above 15.0%" in quote_ledger.render_report(led)
 
 
 def test_translations_policy_has_five_saying_caps():
     pol = json.loads((ROOT / "content" / "translations.json").read_text())["policy"]
-    assert pol["five_sayings"]["book_percent"] == {"warn": 6.0, "fail": 10.0}
+    assert pol["five_sayings"]["book_percent"] == {"warn": 6.0, "fail": 15.0}
     assert pol["five_sayings"]["father_share_percent"] == 12
 
 

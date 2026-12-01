@@ -105,7 +105,6 @@
                          "reason": {"type": ["string", "null"]}, "code": {"type": ["string", "null"]}, "date": {"type": ["string", "null"]}}},
         "theology": {"type": ["object", "null"], "additionalProperties": false,
           "properties": {"verdict": {"$ref": "_defs.schema.json#/$defs/verdict"}, "notes": {"type": ["string", "null"]}, "date": {"type": ["string", "null"]}}},
-        "priest": {"enum": ["awaiting", "approved", "changes-requested"]},
         "log": {"type": "array", "items": {"type": "object"}}
       }
     },

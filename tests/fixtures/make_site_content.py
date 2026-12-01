@@ -109,7 +109,7 @@ def day(did, theme, title, ids, seasons=()):
                       "roles": {"core": "c", "deepening": "d", "application": "a"},
                       "no_distortion": "No shared term changes meaning in the fixture.", "curator": judge, "reviewer": judge},
         "review": {"selection": {"curator": "accept", "reviewer": "accept", "reason": "fixture", "date": "2026-11-28"},
-                   "theology": {"verdict": "accept", "notes": "fixture", "date": "2026-11-28"}, "priest": "awaiting"},
+                   "theology": {"verdict": "accept", "notes": "fixture", "date": "2026-11-28"}},
         "audio": {"intro": None, "notes": None},
     }
 

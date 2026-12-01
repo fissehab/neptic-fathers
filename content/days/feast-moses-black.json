@@ -117,7 +117,6 @@
       "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (Moses 2; Paona 24, 'Martyrdom'). Life (servant, robber band, disciple of Isidore, priest, killed in the raid on Scetis c. 407, honoured as martyr) matches saints.json; no moses-cassian on the day. Pior 3 opens 'When the Fathers asked him what this meant': the meditation supplies the sack of sand behind and the small bag in front, checked against Ward p.199. Climacus 10.6's 'propitiated Him by a genuine conversion' rendered as repentance, not juridically. Isaiah 8, Thalassios 1.84: faithful. 'To keep our sin before us is not despair' guards the reader. Accepted unchanged. Verses: Matt 7:3 (RSV), Ps 50:3 (Brenton; 51:3 KJV).",
       "date": "2026-11-29"
     },
-    "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",

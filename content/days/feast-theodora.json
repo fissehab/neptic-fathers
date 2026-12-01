@@ -115,7 +115,6 @@
       "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (Theodora 6; Baramouda 11). Context (one of three Ammas in the alphabetical collection, conversation with Theophilus) matches saints.json. Climacus 25.14's David quotation is Ps 114:6 (Brenton 'I was brought low, and he delivered me'): correct link. Isaac Hom. 57, Unseen Warfare I.31 (only UW, not core, no Arena/Theophan), Thaddeus p.106: faithful. The meditation states that none of these Fathers despises fasting, so 'only humility saves' cannot read as anti-ascetic. Accepted unchanged. Verses: Ps 114:6 (Brenton), Luke 18:14 (RSV).",
       "date": "2026-11-29"
     },
-    "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",

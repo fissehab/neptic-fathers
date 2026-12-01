@@ -123,7 +123,6 @@
       "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (Epiphanius 16; Bashons 17). Life (b. c. 315 near Eleutheropolis, monastery, bishop of Salamis 367, †403) matches saints.json. 'God sells righteousness' guarded by 'the price is low because the gift is God's'; Peter of Damaskos's 'God becomes his debtor' grounded in Prov 19:17, so no merit-purchase reading. Antony 24 (the doctor in the city), Isaac Hom. 4, Nikitas Stithatos 79 (†c. 1090, Studios, disciple of Symeon the New Theologian): faithful. Accepted unchanged. Verses: Matt 10:42 (RSV), Prov 19:17, Ps 111:9 (Brenton).",
       "date": "2026-11-29"
     },
-    "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",

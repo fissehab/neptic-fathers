@@ -102,7 +102,6 @@
       "notes": "Accepted with one fix in our words. Fixed: the context note said Theophan's correspondent cannot avoid 'the social life of her family'; Letter 4 speaks only of worldly social life she cannot wholly shun, so it now reads 'the social life around her'. Macarius Hom. 15.32, Piamun (Conf. 18.16, with Paphnutius from 18.15) and Theophan Letter 4 verified. Jer 17:9 LXX and Luke 17:21 verified (Piamun himself cites Luke 17:21). | fix round 1 re-check (2026-11-28): changes since last commit reviewed; NT quotations now RSV and our sentences agree with the RSV wording. Piamun (Conf. 18.15-16) quotes Luke 17:21 as 'the kingdom of God is within you' and builds on it (strength of the inner man, not cell, desert or companions). The RSV text reads 'in the midst of you' (RSV margin: 'within you'), and the adjusted sentence ('already in our midst') had moved away from Piamun's sense. Fixed in place: the lead-in now says Piamun reads the verse, as the Fathers commonly do, of the kingdom within us, and the next sentence reads 'If the kingdom is within'. Flagged as a note in work/theology/recheck_C_returns.json in case the lead prefers a different verse. Still accurate, faithful to the Fathers, Orthodox, not moralising; no seasonal wording false on any date. Verdict stays accept.",
       "date": "2026-11-28"
     },
-    "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",

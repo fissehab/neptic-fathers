@@ -122,7 +122,6 @@
       "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (Anthony 9; Tobi 22). Life (b. c. 251 Middle Egypt, †356, Life by Athanasius) matches saints.json. Maximos 5.14 degrees of love, John the Dwarf 39, Thaddeus p.92, Silouan p.371 (two modern, neither core): faithful. Corrected 'St Paul gives the other side of St Antony's warning' to 'had already given the second half', since 1 Cor 8:12 says the same as Antony's second clause, not its opposite. Verses: John 15:13, 1 Cor 8:12 (RSV), Ps 132:1 (Brenton).",
       "date": "2026-11-29"
     },
-    "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",

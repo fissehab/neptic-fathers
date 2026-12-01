@@ -468,7 +468,7 @@ Only sayings and sets that **both** accept, with every score at least 4, enter t
 **Theological Reviewer:**
 - Gets all three sayings in their full contexts and every cited verse in full.
 - Rejects anything inaccurate, speculative, contrary to Orthodox teaching, not truly connected, or stating a Father's view with no support in his saying.
-- `docs/commentary_review.md` holds every day with its references, marked "awaiting priest". The release does not wait for the priest.
+- `docs/commentary_review.md` holds every day with its references and its theological verdict. No priest's review is required (owner decision 2026-11-30).
 
 ### 3.7 Themes, Ask index, glossary, lives, paths
 
@@ -648,7 +648,7 @@ The build computes, and never stores: `words`, `day` (back-link), `card: {square
     "reviewer": {"same_teaching": 5, "agreement": 4, "progression": 4, "voices": 5, "fit": 5, "why": {"…": "…"}}
   },
   "review": {"selection": {"curator": "accept", "reviewer": "accept", "reason": "…", "date": "…"},
-             "theology": {"verdict": "accept", "notes": "…", "date": "…"}, "priest": "awaiting"},
+             "theology": {"verdict": "accept", "notes": "…", "date": "…"}},
   "audio": {"intro": null, "notes": null}      // recorded theme intro; context + meditation + question
 }
 ```
@@ -1333,7 +1333,7 @@ Enforced by `make check`. The data budgets scale with the number of days.
 19. Ward's Abba names are credited as Ward gives them. Identity rulings in `saints.json` govern the distinct-Father check and feasts.
 20. `favorites.md` is absent, so there is no owner priority list. If the owner adds it, curation re-runs with those passages first.
 21. Lives are written from general knowledge in our own words and reviewed. They are not Father quotations.
-22. The priest's review happens after release. Every meditation is marked "awaiting priest".
+22. No priest's review is required (owner decision 2026-11-30); the Theological Reviewer's verdict is the final review.
 23. 150 days is the target and 100 the minimum. Review cost, not supply, sets the size; the reserve allows growth to about 250 days.
 24. No analytics, no account and no server in v1.
 25. Fonts are OFL and self-hosted.
@@ -1503,7 +1503,7 @@ Each batch owns `content/sayings/` files for its works, plus `work/candidates/<b
 
 ### 11.6 Theological review
 
-**Owns:** `review.theology` and `priest: "awaiting"` on every day, the life review notes, and `docs/commentary_review.md` (generated from its records).
+**Owns:** `review.theology` on every day, the life review notes, and `docs/commentary_review.md` (generated from its records).
 
 **Interfaces:** gets all three sayings in their full contexts and every cited verse in full. Rejected work goes back to commentary with notes.
 
@@ -1649,8 +1649,8 @@ floor (both judges ≥ 4 on every sub-score) and the ambiguous-senses rule are u
 five-step arc.
 
 **Book level (`tools/quote_ledger.py`, `content/translations.json` `policy.five_sayings`).** Once any live day
-has five sayings, the per-book cap is warn 6 %, fail 10 % of body words (the owner is seeking the publishers'
-permission), the per-Father share is at most 12 % of sayings, and the Ward/Ladder average-length, Ward per-Abba,
+has five sayings, the per-book cap is warn 6 %, fail 15 % of body words for every book (owner decision 2026-11-30; the owner is
+seeking the publishers' permission), the per-Father share is at most 12 % of sayings, and the Ward/Ladder average-length, Ward per-Abba,
 per-chapter and spacing rules are not applied. Per-saying length rules, per-translation and author caps stay.
 
 **Schema.** `schema/day.schema.json` accepts a three-slot or a five-slot `sayings` array (roles fixed by

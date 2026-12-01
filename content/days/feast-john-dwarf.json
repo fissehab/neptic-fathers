@@ -124,7 +124,6 @@
       "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Feast saint's own saying first (John the Dwarf 21; Paopi 20). Life (Kolobos, the watered stick, priest, died early 5th c. near Antony's mountain) matches saints.json. Mark the Monk, The Mind's Advice to Its Own Soul (Vivian-Casiday; work title checked), Ilias the Presbyter, Theophan Letter 60, Poemen 95: faithful. The penitent thief's 'we indeed justly' used as self-accusation, not as a penal theory. Accepted unchanged. Verses: Matt 11:30, Luke 23:41 (RSV), Ps 31:5 (Brenton).",
       "date": "2026-11-29"
     },
-    "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",

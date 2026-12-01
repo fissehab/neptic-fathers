@@ -117,7 +117,6 @@
       "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Liturgy: Holy Thursday's footwashing, Mystical Supper and prayer in Gethsemane (Byzantine), the Coptic 'Thursday of the Covenant': correct. Corrected 'Before the Supper the Lord knelt to wash Peter's feet' to 'At the Supper the Lord rose to wash ...' (John 13:2-4 RSV: 'during supper ... rose from supper'). Philimon (cave near Alexandria, 6th-7th c.?, per the Philokalia intro), Theonas in Cassian Conf. 23.21 (credited speaker Theonas, context agrees), Thaddeus (†2003, modern, illumination), Hesychios 101 (Sinai, uncertain date), Evagrios On Prayer 31 (cites Luke 22:42): all faithful. Theonas's 'hasten to Communion' beside Philimon's awe is presented as balance, not contradiction. Verses: John 13:8, Luke 22:42 (RSV).",
       "date": "2026-11-29"
     },
-    "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",

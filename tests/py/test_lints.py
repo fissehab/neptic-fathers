@@ -162,7 +162,7 @@ def good_day(**over):
                       "no_distortion": "No shared term changes meaning here at all.",
                       "curator": {k: 5 for k in lint_days.JUDGE_KEYS} | {"why": {k: "a reason that is long enough" for k in lint_days.JUDGE_KEYS}},
                       "reviewer": {k: 4 for k in lint_days.JUDGE_KEYS} | {"why": {k: "a reason that is long enough" for k in lint_days.JUDGE_KEYS}}},
-        "review": {"selection": {"curator": "accept", "reviewer": "accept"}, "priest": "awaiting"},
+        "review": {"selection": {"curator": "accept", "reviewer": "accept"}},
         "audio": {"intro": None, "notes": None},
     }
     d.update(over)

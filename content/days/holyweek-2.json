@@ -117,7 +117,6 @@
       "notes": "All five sayings read in full (source pages consulted where meaning depends on setting); context, meanings, meditation and question checked against each saying and its credited Father (stage sayings saint/speaker); Fathers' dates and places checked against content/saints.json and content/feasts.json; every cited verse checked in full in Brenton / RSV, and check_written.py reports 0 Scripture failures. Liturgy: Bridegroom hymn ('Behold, the Bridegroom comes at midnight') sung at the Matins of the first days of Holy Week; the Coptic 'hours of the Pascha' through day and night of Pascha week: correct. Corrected the context note: it gave Sisoes the Great's life (Antony's mountain, †c. 429), but saints.json records that ward-sisoes-038's speaker is uncertain since several monks bore the name; now 'Abba Sisoes, one of several desert monks of that name'. Isaiah 8 (vessel of the fear of God), Climacus 6.24, Theophan Letter 67 ('little prayer' = Jesus Prayer), Matthew the Poor p.177 (modern, encouragement slot, not core): meanings faithful. Sisoes's 'presents himself to judgement in the state in which he is found' handled as a call to rise, not a threat; the meditation says so. Verses: Matt 25:13 (RSV), Ps 38:4 (Brenton; 39:4 KJV).",
       "date": "2026-11-29"
     },
-    "priest": "awaiting",
     "log": [
       {
         "stage": "commentary",
