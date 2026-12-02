@@ -1,0 +1,94 @@
+{
+ "id": "/neptic-fathers/",
+ "name": "The Neptic Fathers",
+ "short_name": "Neptic Fathers",
+ "description": "Daily Wisdom on Watchfulness and Purity of Heart: one theme and three sayings of the Fathers each day.",
+ "lang": "en",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#F8F4EC",
+ "theme_color": "#F8F4EC",
+ "categories": [
+  "books",
+  "education",
+  "lifestyle"
+ ],
+ "launch_handler": {
+  "client_mode": [
+   "navigate-existing",
+   "auto"
+  ]
+ },
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Today",
+   "short_name": "Today",
+   "url": "./today/",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Journal",
+   "short_name": "Journal",
+   "url": "./journal/",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "icons/screenshot-day.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "A day's theme and the first of its sayings"
+  },
+  {
+   "src": "icons/screenshot-saying.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "A single saying with its full citation"
+  },
+  {
+   "src": "icons/screenshot-wide.png",
+   "sizes": "1920x1080",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "The day's reading on a wide screen"
+  }
+ ]
+}

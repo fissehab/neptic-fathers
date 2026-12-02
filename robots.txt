@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /neptic-fathers/journal/
+Disallow: /neptic-fathers/favorites/
+Disallow: /neptic-fathers/history/
+Disallow: /neptic-fathers/settings/
+Disallow: /neptic-fathers/notebook/
+Disallow: /neptic-fathers/today/
+
+Sitemap: https://fissehab.github.io/neptic-fathers/sitemap.xml

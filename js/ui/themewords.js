@@ -1,0 +1,65 @@
+import { fold, stem } from "../core/normalize.js";
+const WORD = /[\p{L}\p{M}]+(?:['’\-][\p{L}\p{M}]+)*/gu;
+export function themeWordsFor(themes) {
+const out = [];
+for (const t of themes) {
+if (!t) continue;
+if (Array.isArray(t.highlight) && t.highlight.length) out.push(...t.highlight);
+else if (t.label && !/\s/.test(t.label.trim())) out.push(t.label.trim());
+}
+return [...new Set(out.map((x) => String(x).trim()).filter(Boolean))];
+}
+export function themeMatcher(forms) {
+const exact = new Set();
+const stems = new Set();
+for (const f of forms || []) {
+const k = fold(f);
+if (!k) continue;
+exact.add(k);
+if (!k.includes(" ") && k.length >= 4) stems.add(stem(k));
+}
+return (word) => {
+const k = fold(String(word).replace(/['’]s$/i, ""));
+if (!k) return false;
+if (exact.has(k)) return true;
+return k.length >= 4 && stems.has(stem(k));
+};
+}
+export function findThemeWords(text, forms) {
+const match = typeof forms === "function" ? forms : themeMatcher(forms);
+const out = [];
+for (const m of String(text).matchAll(WORD)) {
+if (match(m[0])) out.push({ start: m.index, end: m.index + m[0].length });
+}
+return out;
+}
+export function markThemeWords(root, forms) {
+if (!root || !forms || !forms.length) return 0;
+const match = themeMatcher(forms);
+const doc = root.ownerDocument;
+const walker = doc.createTreeWalker(root, 4  );
+const nodes = [];
+for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+if (!(n.parentElement && n.parentElement.closest("em.nf-theme-word, cite, .saint-name"))) nodes.push(n);
+}
+let count = 0;
+for (const node of nodes) {
+const text = node.nodeValue;
+const hits = findThemeWords(text, match);
+if (!hits.length) continue;
+const frag = doc.createDocumentFragment();
+let last = 0;
+for (const { start, end } of hits) {
+if (start > last) frag.append(text.slice(last, start));
+const em = doc.createElement("em");
+em.className = "nf-theme-word";
+em.textContent = text.slice(start, end);
+frag.append(em);
+last = end;
+count++;
+}
+if (last < text.length) frag.append(text.slice(last));
+node.replaceWith(frag);
+}
+return count;
+}
