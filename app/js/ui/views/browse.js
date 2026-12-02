@@ -120,12 +120,20 @@ function themesList() {
   return wrap;
 }
 
+// A record that is only a doubtful attribution to a saint already listed under the same name
+// (antony-attributed -> antony-great) folds into that saint: one row in the list, one page.
+export function foldedInto(store, p) {
+  const t = p && p.attribution_prefix === "Attributed to" && p.possibly_same && store.saint(p.possibly_same);
+  return t && t.name_line === p.name_line ? t.id : null;
+}
+
 function saintsWithSayings() {
   const store = ctx.store;
   const counts = new Map();
   for (const s of store.mainSayings()) {
     const who = s.speaker || s.saint;
-    counts.set(who, (counts.get(who) || 0) + 1);
+    const id = foldedInto(store, store.saint(who)) || who;
+    counts.set(id, (counts.get(id) || 0) + 1);
   }
   return [...store.saints.values()].filter((p) => counts.has(p.id)).sort((a, b) => byName(a.name_line, b.name_line)).map((p) => [p, counts.get(p.id)]);
 }
@@ -207,8 +215,10 @@ export function renderTheme(id) {
 
 export function renderSaint(id) {
   const store = ctx.store;
+  if (store.saint(id) && foldedInto(store, store.saint(id))) id = foldedInto(store, store.saint(id));
   const p = store.saint(id);
   if (!p) return null;
+  const folded = [...store.saints.values()].filter((x) => foldedInto(store, x) === id);
   const el = h("div");
   el.append(backLink(), pageTitle(p.name_line));
   if (p.descriptor) el.append(h("p", { class: "meta" }, p.descriptor));
@@ -218,7 +228,14 @@ export function renderSaint(id) {
   }
   if (p.life) el.append(h("section", { class: "prose", "aria-labelledby": "life-h" }, h("h2", { id: "life-h", class: "section-title" }, "Life"),
     ...String(p.life).split(/\n\s*\n/).map((x) => h("p", null, x)), h("p", { class: "note" }, "Written for this app.")));
-  const sayings = store.mainSayings().filter((s) => (s.speaker || s.saint) === id || s.saint === id);
+  const ids = new Set([id, ...folded.map((x) => x.id)]);
+  const sayings = store.mainSayings().filter((s) => ids.has(s.speaker || s.saint) || ids.has(s.saint));
+  for (const x of folded) {
+    const n = sayings.filter((s) => (s.speaker || s.saint) === x.id || s.saint === x.id).length;
+    const w = store.work((x.works || [])[0]);
+    const text = String(x.descriptor || "").replace(/\s*\(attributed\)\s*$/i, "");
+    if (n) el.append(h("p", { class: "note" }, `${n === 1 ? "One saying" : `${n} sayings`} below ${n === 1 ? "comes" : "come"} from ${text ? `\u201c${text}\u201d` : "a text"}${w ? ` in ${w.title}` : ""}, printed under his name though its authorship is doubted; ${n === 1 ? "it is" : "they are"} marked \u201cAttributed to\u201d.`));
+  }
   const works = [...new Set([...(p.works || []), ...sayings.map((s) => s.work)])].map((w) => store.work(w)).filter(Boolean);
   if (works.length) el.append(h("h2", { class: "section-title" }, "Works"), h("ul", null, works.map((w) => h("li", null, h("a", { href: href("work", { id: w.id }) }, w.title)))));
   if (sayings.length) {
